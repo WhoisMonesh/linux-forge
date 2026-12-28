@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/keycloak/clients
-cat <<'EOF' > /etc/keycloak/clients/map.json
-{"clientId":"map-app","protocol":"openid-connect","publicClient":false}
-EOF
+grep -n 'LEGACY_DRIFT_IA246' /etc/keycloak/clients/map.json
+sed -i 's|LEGACY_DRIFT_IA246|map-app|g' /etc/keycloak/clients/map.json
+cat /etc/keycloak/clients/map.json
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keycloak/clients/map.json` contained a drifted/misconfigured value (`LEGACY_DRIFT_IA246`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

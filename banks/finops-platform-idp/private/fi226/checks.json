@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/idp/karpenter/form.yaml",
     "contains": "name: pool-form"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/idp/karpenter/form.yaml",
+    "contains": "LEGACY_DRIFT_FI226",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/idp/karpenter/form.yaml",
+    "contains": "apiVersion:"
   }
 ]

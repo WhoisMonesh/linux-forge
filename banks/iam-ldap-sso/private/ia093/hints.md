@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/krb5.conf.d/edge.conf`.
-
----
-
-Ensure `EDGE.INTERNAL` is present.
+Inspect `/etc/krb5.conf.d/edge.conf` first to locate the drifted setting. Update the line so it enforces `EDGE.INTERNAL` without deleting the rest of the file.

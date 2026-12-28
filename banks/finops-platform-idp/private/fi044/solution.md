@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/idp/backstage
-cat <<'EOF' > /opt/idp/backstage/gql.yaml
-apiVersion: backstage.io/v1alpha1
-kind: Component
-metadata:
-  name: gql
-spec:
-  type: service
-  owner: team-gql
-EOF
+grep -n 'owner: team-unassigned' /opt/idp/backstage/gql.yaml
+sed -i 's|owner: team-unassigned|owner: team-gql|g' /opt/idp/backstage/gql.yaml
+cat /opt/idp/backstage/gql.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/backstage/gql.yaml` contained a drifted/misconfigured value (`owner: team-unassigned`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

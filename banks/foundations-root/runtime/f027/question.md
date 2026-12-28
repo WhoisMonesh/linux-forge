@@ -1,3 +1,8 @@
 # Least-Privilege Backup Archive Sudoer
 
-User `backup-mgr` needs passwordless sudo **only** for `/usr/bin/tar`. Create `/etc/sudoers.d/backup-mgr` with mode `0440`.
+Security audit flagged a non-compliant privilege policy in `/etc/sudoers.d/backup-mgr`. A full configuration file is already staged at **`/etc/sudoers.d/backup-mgr`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/sudoers.d/backup-mgr` and remediate the misconfigured/drifted setting so that it enforces **`backup-mgr ALL=(ALL) NOPASSWD:/usr/bin/tar`**.
+- Enforce strict file permissions `0440` on `/etc/sudoers.d/backup-mgr`.
+- Preserve the rest of the existing file structure and verify the change before grading.

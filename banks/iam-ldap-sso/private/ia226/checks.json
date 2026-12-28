@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/keycloak/clients/form.json",
     "contains": "form-app"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/keycloak/clients/form.json",
+    "contains": "LEGACY_DRIFT_IA226",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/keycloak/clients/form.json",
+    "contains": "\"_meta\""
   }
 ]

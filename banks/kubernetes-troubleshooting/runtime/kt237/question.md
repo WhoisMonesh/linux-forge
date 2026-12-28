@@ -1,5 +1,8 @@
 # Fix Service Selector Mismatch (idx)
 
-Service **`idx-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-idx.yaml` points to `wrong-label` instead of `idx`.
+Kubernetes monitoring reported an unhealthy workload associated with manifest **`/opt/k8s-fix/svc-idx.yaml`**.
 
-Update the selector so it reads `app: idx`.
+**Tasks:**
+1. Diagnose the current cluster status with `kubectl get pods -A` and inspect `/opt/k8s-fix/svc-idx.yaml`.
+2. Identify the misconfiguration and update the manifest so the required setting is **`app: idx`**.
+3. Preserve the full manifest structure and re-check `kubectl get pods -A` and `cat /opt/k8s-fix/svc-idx.yaml`.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-hook`.
-
----
-
-Ensure `service: hook` is present.
+Inspect `/etc/pam.d/custom-hook` first to locate the drifted setting. Update the line so it enforces `service: hook` without deleting the rest of the file.

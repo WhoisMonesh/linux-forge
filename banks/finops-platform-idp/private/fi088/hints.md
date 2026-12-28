@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/cron.yaml`.
-
----
-
-Ensure `name: cron-db` is present.
+Inspect `/opt/idp/crossplane/cron.yaml` first to locate the drifted setting. Update the line so it enforces `name: cron-db` without deleting the rest of the file.

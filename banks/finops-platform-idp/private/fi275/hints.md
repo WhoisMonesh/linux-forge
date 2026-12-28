@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/data.yaml`.
-
----
-
-Ensure `team: data` is present.
+Inspect `/opt/idp/finops/data.yaml` first to locate the drifted setting. Update the line so it enforces `team: data` without deleting the rest of the file.

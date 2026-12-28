@@ -1,1 +1,1 @@
-Append the mapping to `/etc/hosts`.
+Run `grep keycloak.internal /etc/hosts` to find the stale IP, then update it to `10.20.30.127` using `sed -i`.

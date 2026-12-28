@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/krb5.conf.d/file.conf`.
-
----
-
-Ensure `FILE.INTERNAL` is present.
+Inspect `/etc/krb5.conf.d/file.conf` first to locate the drifted setting. Update the line so it enforces `FILE.INTERNAL` without deleting the rest of the file.

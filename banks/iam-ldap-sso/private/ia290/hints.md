@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-geo`.
-
----
-
-Ensure `service: geo` is present.
+Inspect `/etc/pam.d/custom-geo` first to locate the drifted setting. Update the line so it enforces `service: geo` without deleting the rest of the file.

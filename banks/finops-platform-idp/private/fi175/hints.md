@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/idx.yaml`.
-
----
-
-Ensure `name: idx-scale` is present.
+Inspect `/opt/idp/keda/idx.yaml` first to locate the drifted setting. Update the line so it enforces `name: idx-scale` without deleting the rest of the file.

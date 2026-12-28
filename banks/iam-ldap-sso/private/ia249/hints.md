@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-acct`.
-
----
-
-Ensure `service: acct` is present.
+Inspect `/etc/pam.d/custom-acct` first to locate the drifted setting. Update the line so it enforces `service: acct` without deleting the rest of the file.

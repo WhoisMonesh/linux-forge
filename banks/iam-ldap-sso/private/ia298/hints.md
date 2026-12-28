@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-iam`.
-
----
-
-Ensure `service: iam` is present.
+Inspect `/etc/pam.d/custom-iam` first to locate the drifted setting. Update the line so it enforces `service: iam` without deleting the rest of the file.

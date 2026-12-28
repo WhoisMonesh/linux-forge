@@ -1,5 +1,1 @@
-Check `/opt/k8s-fix/img-bus.yaml` for the `image:` field.
-
----
-
-Replace `does-not-exist` with `1.27-alpine`.
+Inspect `/opt/k8s-fix/img-bus.yaml` to spot the faulty configuration, then replace it cleanly so `image: nginx:1.27-alpine` is active.

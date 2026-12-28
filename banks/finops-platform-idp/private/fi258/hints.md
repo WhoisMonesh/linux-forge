@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/batch.yaml`.
-
----
-
-Ensure `team: batch` is present.
+Inspect `/opt/idp/finops/batch.yaml` first to locate the drifted setting. Update the line so it enforces `team: batch` without deleting the rest of the file.

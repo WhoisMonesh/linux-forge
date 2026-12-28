@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/app.yaml`.
-
----
-
-Ensure `team: app` is present.
+Inspect `/opt/idp/finops/app.yaml` first to locate the drifted setting. Update the line so it enforces `team: app` without deleting the rest of the file.

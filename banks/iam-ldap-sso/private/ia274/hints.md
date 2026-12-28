@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-cron`.
-
----
-
-Ensure `service: cron` is present.
+Inspect `/etc/pam.d/custom-cron` first to locate the drifted setting. Update the line so it enforces `service: cron` without deleting the rest of the file.

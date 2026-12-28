@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/crm.yaml`.
-
----
-
-Ensure `name: crm-db` is present.
+Inspect `/opt/idp/crossplane/crm.yaml` first to locate the drifted setting. Update the line so it enforces `name: crm-db` without deleting the rest of the file.

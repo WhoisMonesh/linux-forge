@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-calc.yaml`.
-
----
-
-Replace `wrong-label` with `calc`.
+Inspect `/opt/k8s-fix/svc-calc.yaml` to spot the faulty configuration, then replace it cleanly so `app: calc` is active.

@@ -315,7 +315,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i022",
@@ -329,7 +330,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i023",
@@ -343,7 +345,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i024",
@@ -357,7 +360,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i025",
@@ -371,7 +375,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i026",
@@ -385,7 +390,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i027",
@@ -399,7 +405,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i028",
@@ -413,7 +420,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i029",
@@ -427,7 +435,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i030",
@@ -441,7 +450,8 @@
           "label": "fstab(5)",
           "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "i031",
@@ -455,7 +465,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i032",
@@ -469,7 +480,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i033",
@@ -483,7 +495,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i034",
@@ -497,7 +510,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i035",
@@ -511,7 +525,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i036",
@@ -525,7 +540,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i037",
@@ -539,7 +555,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i038",
@@ -553,7 +570,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i039",
@@ -567,7 +585,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i040",
@@ -581,7 +600,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i041",
@@ -595,7 +615,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i042",
@@ -609,7 +630,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i043",
@@ -623,7 +645,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i044",
@@ -637,7 +660,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i045",
@@ -651,7 +675,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i046",
@@ -665,7 +690,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i047",
@@ -679,7 +705,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i048",
@@ -693,7 +720,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i049",
@@ -707,7 +735,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i050",
@@ -721,7 +750,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i051",
@@ -735,7 +765,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i052",
@@ -749,7 +780,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i053",
@@ -763,7 +795,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i054",
@@ -777,7 +810,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i055",
@@ -791,7 +825,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i056",
@@ -805,7 +840,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i057",
@@ -819,7 +855,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i058",
@@ -833,7 +870,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i059",
@@ -847,7 +885,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i060",
@@ -861,7 +900,8 @@
           "label": "ip(8)",
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "i061",

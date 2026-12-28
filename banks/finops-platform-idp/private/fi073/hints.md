@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/bill.yaml`.
-
----
-
-Ensure `name: bill-db` is present.
+Inspect `/opt/idp/crossplane/bill.yaml` first to locate the drifted setting. Update the line so it enforces `name: bill-db` without deleting the rest of the file.

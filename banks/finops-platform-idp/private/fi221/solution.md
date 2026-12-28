@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/idp/karpenter
-cat <<'EOF' > /opt/idp/karpenter/fed.yaml
-apiVersion: karpenter.sh/v1
-kind: NodePool
-metadata:
-  name: pool-fed
-spec:
-  limits:
-    cpu: "100"
-EOF
+grep -n 'LEGACY_DRIFT_FI221' /opt/idp/karpenter/fed.yaml
+sed -i 's|LEGACY_DRIFT_FI221|name: pool-fed|g' /opt/idp/karpenter/fed.yaml
+cat /opt/idp/karpenter/fed.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/karpenter/fed.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_FI221`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

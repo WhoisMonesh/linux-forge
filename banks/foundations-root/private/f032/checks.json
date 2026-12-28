@@ -21,5 +21,22 @@
     "points": 2,
     "path": "/etc/sudoers.d/dns-mgr",
     "mode": "0440"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/sudoers.d/dns-mgr",
+    "contains": "LEGACY_SUDO_RULE_f032",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/sudoers.d/dns-mgr",
+    "contains": "End managed section (f032)"
   }
 ]

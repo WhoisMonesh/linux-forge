@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/gql.yaml`.
-
----
-
-Ensure `name: pool-gql` is present.
+Inspect `/opt/idp/karpenter/gql.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-gql` without deleting the rest of the file.

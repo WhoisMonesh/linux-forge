@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-inv.yaml`.
-
----
-
-Replace `wrong-label` with `inv`.
+Inspect `/opt/k8s-fix/svc-inv.yaml` to spot the faulty configuration, then replace it cleanly so `app: inv` is active.

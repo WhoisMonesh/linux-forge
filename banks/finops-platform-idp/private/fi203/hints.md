@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/cart.yaml`.
-
----
-
-Ensure `name: pool-cart` is present.
+Inspect `/opt/idp/karpenter/cart.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-cart` without deleting the rest of the file.

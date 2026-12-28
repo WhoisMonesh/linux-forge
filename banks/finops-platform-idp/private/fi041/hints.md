@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/fw.yaml`.
-
----
-
-Ensure `owner: team-fw` is present.
+Inspect `/opt/idp/backstage/fw.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-fw` without deleting the rest of the file.

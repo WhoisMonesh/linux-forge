@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/idp/keda
-cat <<'EOF' > /opt/idp/keda/ing.yaml
-apiVersion: keda.sh/v1alpha1
-kind: ScaledObject
-metadata:
-  name: ing-scale
-spec:
-  minReplicaCount: 1
-  maxReplicaCount: 10
-EOF
+grep -n 'LEGACY_DRIFT_FI177' /opt/idp/keda/ing.yaml
+sed -i 's|LEGACY_DRIFT_FI177|name: ing-scale|g' /opt/idp/keda/ing.yaml
+cat /opt/idp/keda/ing.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/keda/ing.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_FI177`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

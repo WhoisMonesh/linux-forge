@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-geo.yaml`.
-
----
-
-Replace `wrong-label` with `geo`.
+Inspect `/opt/k8s-fix/svc-geo.yaml` to spot the faulty configuration, then replace it cleanly so `app: geo` is active.

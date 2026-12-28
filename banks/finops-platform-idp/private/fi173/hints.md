@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/hr.yaml`.
-
----
-
-Ensure `name: hr-scale` is present.
+Inspect `/opt/idp/keda/hr.yaml` first to locate the drifted setting. Update the line so it enforces `name: hr-scale` without deleting the rest of the file.

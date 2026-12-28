@@ -1,3 +1,7 @@
 # Karpenter NodePool: boot (karpenter)
 
-Create Karpenter `NodePool` `pool-boot` capped at 100 vCPUs.
+Configuration drift was detected during routine verification for **`Karpenter NodePool: boot (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/boot.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/karpenter/boot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-boot`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

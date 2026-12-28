@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/meta.yaml`.
-
----
-
-Ensure `name: meta-db` is present.
+Inspect `/opt/idp/crossplane/meta.yaml` first to locate the drifted setting. Update the line so it enforces `name: meta-db` without deleting the rest of the file.

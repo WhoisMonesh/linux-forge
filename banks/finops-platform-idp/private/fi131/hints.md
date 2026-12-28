@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/auth.yaml`.
-
----
-
-Ensure `name: auth-scale` is present.
+Inspect `/opt/idp/keda/auth.yaml` first to locate the drifted setting. Update the line so it enforces `name: auth-scale` without deleting the rest of the file.

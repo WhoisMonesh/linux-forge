@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/app.yaml`.
-
----
-
-Ensure `name: pool-app` is present.
+Inspect `/opt/idp/karpenter/app.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-app` without deleting the rest of the file.

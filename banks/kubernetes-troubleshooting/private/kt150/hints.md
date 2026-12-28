@@ -1,5 +1,1 @@
-Inspect `resources.limits.memory` in `/opt/k8s-fix/oom-cron.yaml`.
-
----
-
-Replace `16Mi` with `512Mi`.
+Inspect `/opt/k8s-fix/oom-cron.yaml` to spot the faulty configuration, then replace it cleanly so `memory: "512Mi"` is active.

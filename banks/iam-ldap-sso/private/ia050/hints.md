@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/iam.ldif`.
-
----
-
-Ensure `uid=iam,ou=users` is present.
+Inspect `/etc/ldap/ldif/iam.ldif` first to locate the drifted setting. Update the line so it enforces `uid=iam,ou=users` without deleting the rest of the file.

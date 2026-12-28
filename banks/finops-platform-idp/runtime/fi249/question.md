@@ -1,3 +1,7 @@
 # FinOps Budget Policy: acct (finops)
 
-Create FinOps monthly budget policy for team `acct`.
+Configuration drift was detected during routine verification for **`FinOps Budget Policy: acct (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/acct.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/finops/acct.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: acct`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

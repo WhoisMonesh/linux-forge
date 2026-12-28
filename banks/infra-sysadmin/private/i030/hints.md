@@ -1,5 +1,1 @@
-Create `/etc/fstab.d/mount-10.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `/mnt/store-10`.
+Inspect `/etc/fstab.d/mount-10.conf` first to locate the drifted setting. Update the line so it enforces `/mnt/store-10` without deleting the rest of the file.

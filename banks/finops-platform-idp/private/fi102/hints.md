@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/form.yaml`.
-
----
-
-Ensure `name: form-db` is present.
+Inspect `/opt/idp/crossplane/form.yaml` first to locate the drifted setting. Update the line so it enforces `name: form-db` without deleting the rest of the file.

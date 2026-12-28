@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/gql.yaml`.
-
----
-
-Ensure `team: gql` is present.
+Inspect `/opt/idp/finops/gql.yaml` first to locate the drifted setting. Update the line so it enforces `team: gql` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Add fstab XFS Mount Entry #08
 
-Write an `xfs` fstab entry mounting UUID `demo-0008` at `/mnt/store-08` into `/etc/fstab.d/mount-08.conf`.
+Configuration drift was detected during routine verification for **`Add fstab XFS Mount Entry #08`**. A full configuration file is already staged at **`/etc/fstab.d/mount-08.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/fstab.d/mount-08.conf` and remediate the misconfigured/drifted setting so that it enforces **`/mnt/store-08`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

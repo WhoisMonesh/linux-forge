@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/backup-mgr` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `backup-mgr ALL=(ALL) NOPASSWD:/usr/bin/tar`.
+Inspect `/etc/sudoers.d/backup-mgr` first to locate the drifted setting. Update the line so it enforces `backup-mgr ALL=(ALL) NOPASSWD:/usr/bin/tar` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

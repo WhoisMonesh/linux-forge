@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/inv.ldif`.
-
----
-
-Ensure `uid=inv,ou=users` is present.
+Inspect `/etc/ldap/ldif/inv.ldif` first to locate the drifted setting. Update the line so it enforces `uid=inv,ou=users` without deleting the rest of the file.

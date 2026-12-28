@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/cert.yaml`.
-
----
-
-Ensure `owner: team-cert` is present.
+Inspect `/opt/idp/backstage/cert.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-cert` without deleting the rest of the file.

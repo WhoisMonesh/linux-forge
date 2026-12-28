@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/krb5.conf.d/iam.conf",
     "contains": "IAM.INTERNAL"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/iam.conf",
+    "contains": "LEGACY_DRIFT_IA112",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/krb5.conf.d/iam.conf",
+    "contains": "End of managed configuration (ia112)"
   }
 ]

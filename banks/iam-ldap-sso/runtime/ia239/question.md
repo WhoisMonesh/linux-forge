@@ -1,3 +1,7 @@
 # OIDC Client Spec: ing (oidc)
 
-Configure confidential OIDC client `ing-app`.
+Configuration drift was detected during routine verification for **`OIDC Client Spec: ing (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/ing.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/keycloak/clients/ing.json` and remediate the misconfigured/drifted setting so that it enforces **`ing-app`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

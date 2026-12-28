@@ -1,3 +1,7 @@
 # OIDC Client Spec: db (oidc)
 
-Configure confidential OIDC client `db-app`.
+Configuration drift was detected during routine verification for **`OIDC Client Spec: db (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/db.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/keycloak/clients/db.json` and remediate the misconfigured/drifted setting so that it enforces **`db-app`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-grpc`.
-
----
-
-Ensure `service: grpc` is present.
+Inspect `/etc/pam.d/custom-grpc` first to locate the drifted setting. Update the line so it enforces `service: grpc` without deleting the rest of the file.

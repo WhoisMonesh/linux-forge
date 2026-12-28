@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/blob.yaml`.
-
----
-
-Ensure `name: pool-blob` is present.
+Inspect `/opt/idp/karpenter/blob.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-blob` without deleting the rest of the file.

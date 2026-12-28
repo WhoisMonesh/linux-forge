@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/idp/keda
-cat <<'EOF' > /opt/idp/keda/gql.yaml
-apiVersion: keda.sh/v1alpha1
-kind: ScaledObject
-metadata:
-  name: gql-scale
-spec:
-  minReplicaCount: 1
-  maxReplicaCount: 10
-EOF
+grep -n 'LEGACY_DRIFT_FI168' /opt/idp/keda/gql.yaml
+sed -i 's|LEGACY_DRIFT_FI168|name: gql-scale|g' /opt/idp/keda/gql.yaml
+cat /opt/idp/keda/gql.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/keda/gql.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_FI168`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

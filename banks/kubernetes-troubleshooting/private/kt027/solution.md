@@ -1,6 +1,7 @@
 ```bash
+grep -n 'broken_cmd' /opt/k8s-fix/crash-data.yaml
 sed -i 's|broken_cmd|sh|g' /opt/k8s-fix/crash-data.yaml
-cat /opt/k8s-fix/crash-data.yaml
+kubectl get pods -A
 ```
 
-**Why:** Replacing `broken_cmd` with `sh` restores valid configuration (`command: ["/bin/sh"]`) without duplicating keys or corrupting the file.
+**Root cause & fix:** Replacing `broken_cmd` with `sh` restores valid configuration (`command: ["/bin/sh"]`) without duplicating keys or corrupting the file.

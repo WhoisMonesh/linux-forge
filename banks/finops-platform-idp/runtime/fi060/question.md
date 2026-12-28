@@ -1,3 +1,7 @@
 # Backstage Component YAML: map (backstage)
 
-Create Backstage service component `map` owned by `team-map`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: map (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/map.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-map`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/keycloak/clients/edge.json`.
-
----
-
-Ensure `edge-app` is present.
+Inspect `/etc/keycloak/clients/edge.json` first to locate the drifted setting. Update the line so it enforces `edge-app` without deleting the rest of the file.

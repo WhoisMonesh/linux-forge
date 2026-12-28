@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/inv.yaml`.
-
----
-
-Ensure `name: inv-db` is present.
+Inspect `/opt/idp/crossplane/inv.yaml` first to locate the drifted setting. Update the line so it enforces `name: inv-db` without deleting the rest of the file.

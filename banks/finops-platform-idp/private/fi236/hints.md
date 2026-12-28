@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/iam.yaml`.
-
----
-
-Ensure `name: pool-iam` is present.
+Inspect `/opt/idp/karpenter/iam.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-iam` without deleting the rest of the file.

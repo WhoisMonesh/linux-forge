@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/log.ldif`.
-
----
-
-Ensure `uid=log,ou=users` is present.
+Inspect `/etc/ldap/ldif/log.ldif` first to locate the drifted setting. Update the line so it enforces `uid=log,ou=users` without deleting the rest of the file.

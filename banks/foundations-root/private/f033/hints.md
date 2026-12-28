@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/tls-renew` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `tls-renew ALL=(ALL) NOPASSWD:/usr/bin/openssl`.
+Inspect `/etc/sudoers.d/tls-renew` first to locate the drifted setting. Update the line so it enforces `tls-renew ALL=(ALL) NOPASSWD:/usr/bin/openssl` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/data.yaml`.
-
----
-
-Ensure `owner: team-data` is present.
+Inspect `/opt/idp/backstage/data.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-data` without deleting the rest of the file.

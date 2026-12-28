@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/idp/finops/api.yaml",
     "contains": "team: api"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/idp/finops/api.yaml",
+    "contains": "LEGACY_DRIFT_FI252",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/idp/finops/api.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

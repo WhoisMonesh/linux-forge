@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/hr.ldif`.
-
----
-
-Ensure `uid=hr,ou=users` is present.
+Inspect `/etc/ldap/ldif/hr.ldif` first to locate the drifted setting. Update the line so it enforces `uid=hr,ou=users` without deleting the rest of the file.

@@ -1,5 +1,8 @@
 # Fix Service Selector Mismatch (inv)
 
-Service **`inv-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-inv.yaml` points to `wrong-label` instead of `inv`.
+Kubernetes monitoring reported an unhealthy workload associated with manifest **`/opt/k8s-fix/svc-inv.yaml`**.
 
-Update the selector so it reads `app: inv`.
+**Tasks:**
+1. Diagnose the current cluster status with `kubectl get pods -A` and inspect `/opt/k8s-fix/svc-inv.yaml`.
+2. Identify the misconfiguration and update the manifest so the required setting is **`app: inv`**.
+3. Preserve the full manifest structure and re-check `kubectl get pods -A` and `cat /opt/k8s-fix/svc-inv.yaml`.

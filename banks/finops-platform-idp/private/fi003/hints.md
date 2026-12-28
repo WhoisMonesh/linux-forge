@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/alert.yaml`.
-
----
-
-Ensure `owner: team-alert` is present.
+Inspect `/opt/idp/backstage/alert.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-alert` without deleting the rest of the file.

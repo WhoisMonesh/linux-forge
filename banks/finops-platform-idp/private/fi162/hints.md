@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/flag.yaml`.
-
----
-
-Ensure `name: flag-scale` is present.
+Inspect `/opt/idp/keda/flag.yaml` first to locate the drifted setting. Update the line so it enforces `name: flag-scale` without deleting the rest of the file.

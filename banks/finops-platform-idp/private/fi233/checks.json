@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/idp/karpenter/ha.yaml",
     "contains": "name: pool-ha"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/idp/karpenter/ha.yaml",
+    "contains": "LEGACY_DRIFT_FI233",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/idp/karpenter/ha.yaml",
+    "contains": "apiVersion:"
   }
 ]

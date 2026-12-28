@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-mesh.yaml`.
-
----
-
-Replace `wrong-label` with `mesh`.
+Inspect `/opt/k8s-fix/svc-mesh.yaml` to spot the faulty configuration, then replace it cleanly so `app: mesh` is active.

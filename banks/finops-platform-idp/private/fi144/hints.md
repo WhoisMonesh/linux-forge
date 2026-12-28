@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/chat.yaml`.
-
----
-
-Ensure `name: chat-scale` is present.
+Inspect `/opt/idp/keda/chat.yaml` first to locate the drifted setting. Update the line so it enforces `name: chat-scale` without deleting the rest of the file.

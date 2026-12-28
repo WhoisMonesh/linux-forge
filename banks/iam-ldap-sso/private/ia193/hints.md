@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/keycloak/clients/auth.json`.
-
----
-
-Ensure `auth-app` is present.
+Inspect `/etc/keycloak/clients/auth.json` first to locate the drifted setting. Update the line so it enforces `auth-app` without deleting the rest of the file.

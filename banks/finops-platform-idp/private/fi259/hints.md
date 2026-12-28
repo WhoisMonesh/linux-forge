@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/bill.yaml`.
-
----
-
-Ensure `team: bill` is present.
+Inspect `/opt/idp/finops/bill.yaml` first to locate the drifted setting. Update the line so it enforces `team: bill` without deleting the rest of the file.

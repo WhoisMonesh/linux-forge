@@ -1,3 +1,7 @@
 # Backstage Component YAML: img (backstage)
 
-Create Backstage service component `img` owned by `team-img`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: img (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/img.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/img.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-img`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

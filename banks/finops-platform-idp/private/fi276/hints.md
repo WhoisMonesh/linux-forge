@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/db.yaml`.
-
----
-
-Ensure `team: db` is present.
+Inspect `/opt/idp/finops/db.yaml` first to locate the drifted setting. Update the line so it enforces `team: db` without deleting the rest of the file.

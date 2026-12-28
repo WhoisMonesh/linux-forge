@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-kiosk`.
-
----
-
-Ensure `service: kiosk` is present.
+Inspect `/etc/pam.d/custom-kiosk` first to locate the drifted setting. Update the line so it enforces `service: kiosk` without deleting the rest of the file.

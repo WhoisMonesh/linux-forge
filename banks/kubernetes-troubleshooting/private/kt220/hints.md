@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-exp.yaml`.
-
----
-
-Replace `wrong-label` with `exp`.
+Inspect `/opt/k8s-fix/svc-exp.yaml` to spot the faulty configuration, then replace it cleanly so `app: exp` is active.

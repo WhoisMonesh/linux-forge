@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/fw-operator` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `fw-operator ALL=(ALL) NOPASSWD:/usr/sbin/ufw`.
+Inspect `/etc/sudoers.d/fw-operator` first to locate the drifted setting. Update the line so it enforces `fw-operator ALL=(ALL) NOPASSWD:/usr/sbin/ufw` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/cms.yaml`.
-
----
-
-Ensure `owner: team-cms` is present.
+Inspect `/opt/idp/backstage/cms.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-cms` without deleting the rest of the file.

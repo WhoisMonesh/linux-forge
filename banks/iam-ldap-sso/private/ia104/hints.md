@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/krb5.conf.d/geo.conf`.
-
----
-
-Ensure `GEO.INTERNAL` is present.
+Inspect `/etc/krb5.conf.d/geo.conf` first to locate the drifted setting. Update the line so it enforces `GEO.INTERNAL` without deleting the rest of the file.

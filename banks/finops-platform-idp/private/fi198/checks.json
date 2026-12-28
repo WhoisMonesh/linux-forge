@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/idp/karpenter/blob.yaml",
     "contains": "name: pool-blob"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/idp/karpenter/blob.yaml",
+    "contains": "LEGACY_DRIFT_FI198",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/idp/karpenter/blob.yaml",
+    "contains": "apiVersion:"
   }
 ]

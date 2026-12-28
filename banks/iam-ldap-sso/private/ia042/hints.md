@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/geo.ldif`.
-
----
-
-Ensure `uid=geo,ou=users` is present.
+Inspect `/etc/ldap/ldif/geo.ldif` first to locate the drifted setting. Update the line so it enforces `uid=geo,ou=users` without deleting the rest of the file.

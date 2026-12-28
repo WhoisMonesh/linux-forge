@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/ldap/ldif
-cat <<'EOF' > /etc/ldap/ldif/blob.ldif
-dn: uid=blob,ou=users,dc=corp,dc=internal
-objectClass: inetOrgPerson
-uid: blob
-cn: blob
-EOF
+grep -n 'LEGACY_DRIFT_IA012' /etc/ldap/ldif/blob.ldif
+sed -i 's|LEGACY_DRIFT_IA012|uid=blob,ou=users|g' /etc/ldap/ldif/blob.ldif
+cat /etc/ldap/ldif/blob.ldif
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/ldap/ldif/blob.ldif` contained a drifted/misconfigured value (`LEGACY_DRIFT_IA012`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

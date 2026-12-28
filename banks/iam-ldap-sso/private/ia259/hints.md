@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-bill`.
-
----
-
-Ensure `service: bill` is present.
+Inspect `/etc/pam.d/custom-bill` first to locate the drifted setting. Update the line so it enforces `service: bill` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Backstage Component YAML: geo (backstage)
 
-Create Backstage service component `geo` owned by `team-geo`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: geo (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/geo.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/geo.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-geo`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/cert.yaml`.
-
----
-
-Ensure `name: cert-scale` is present.
+Inspect `/opt/idp/keda/cert.yaml` first to locate the drifted setting. Update the line so it enforces `name: cert-scale` without deleting the rest of the file.

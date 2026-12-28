@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-map.yaml`.
-
----
-
-Replace `wrong-label` with `map`.
+Inspect `/opt/k8s-fix/svc-map.yaml` to spot the faulty configuration, then replace it cleanly so `app: map` is active.

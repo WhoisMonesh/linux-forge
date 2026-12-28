@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/hook.yaml`.
-
----
-
-Ensure `name: hook-scale` is present.
+Inspect `/opt/idp/keda/hook.yaml` first to locate the drifted setting. Update the line so it enforces `name: hook-scale` without deleting the rest of the file.

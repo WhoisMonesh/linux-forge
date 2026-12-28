@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/evt.yaml`.
-
----
-
-Ensure `name: evt-scale` is present.
+Inspect `/opt/idp/keda/evt.yaml` first to locate the drifted setting. Update the line so it enforces `name: evt-scale` without deleting the rest of the file.

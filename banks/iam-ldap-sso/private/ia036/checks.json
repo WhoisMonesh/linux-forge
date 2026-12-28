@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/ldap/ldif/file.ldif",
     "contains": "uid=file,ou=users"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/ldap/ldif/file.ldif",
+    "contains": "LEGACY_DRIFT_IA036",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/ldap/ldif/file.ldif",
+    "contains": "version: 1"
   }
 ]

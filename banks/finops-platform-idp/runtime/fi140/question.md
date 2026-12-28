@@ -1,3 +1,7 @@
 # KEDA ScaledObject: calc (keda)
 
-Create KEDA `ScaledObject` `calc-scale` (1–10 replicas).
+Configuration drift was detected during routine verification for **`KEDA ScaledObject: calc (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/calc.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/keda/calc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: calc-scale`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

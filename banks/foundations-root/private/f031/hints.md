@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/container-op` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `container-op ALL=(ALL) NOPASSWD:/usr/bin/docker`.
+Inspect `/etc/sudoers.d/container-op` first to locate the drifted setting. Update the line so it enforces `container-op ALL=(ALL) NOPASSWD:/usr/bin/docker` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

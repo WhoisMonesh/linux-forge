@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/cron.yaml`.
-
----
-
-Ensure `team: cron` is present.
+Inspect `/opt/idp/finops/cron.yaml` first to locate the drifted setting. Update the line so it enforces `team: cron` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Create `/etc/fstab.d/mount-01.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `/mnt/store-01`.
+Inspect `/etc/fstab.d/mount-01.conf` first to locate the drifted setting. Update the line so it enforces `/mnt/store-01` without deleting the rest of the file.

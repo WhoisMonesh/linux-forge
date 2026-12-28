@@ -1,3 +1,7 @@
 # Karpenter NodePool: dns (karpenter)
 
-Create Karpenter `NodePool` `pool-dns` capped at 100 vCPUs.
+Configuration drift was detected during routine verification for **`Karpenter NodePool: dns (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/dns.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/karpenter/dns.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-dns`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

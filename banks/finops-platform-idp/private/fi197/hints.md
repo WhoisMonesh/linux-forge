@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/bill.yaml`.
-
----
-
-Ensure `name: pool-bill` is present.
+Inspect `/opt/idp/karpenter/bill.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-bill` without deleting the rest of the file.

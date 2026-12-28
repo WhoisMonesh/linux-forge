@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/idx.ldif`.
-
----
-
-Ensure `uid=idx,ou=users` is present.
+Inspect `/etc/ldap/ldif/idx.ldif` first to locate the drifted setting. Update the line so it enforces `uid=idx,ou=users` without deleting the rest of the file.

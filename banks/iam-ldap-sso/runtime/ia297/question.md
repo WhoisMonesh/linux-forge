@@ -1,3 +1,7 @@
 # PAM Policy Drop-In: hr (pam)
 
-Configure PAM faillock policy for service `hr`.
+Configuration drift was detected during routine verification for **`PAM Policy Drop-In: hr (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-hr`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/pam.d/custom-hr` and remediate the misconfigured/drifted setting so that it enforces **`service: hr`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

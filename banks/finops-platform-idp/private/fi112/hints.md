@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/iam.yaml`.
-
----
-
-Ensure `name: iam-db` is present.
+Inspect `/opt/idp/crossplane/iam.yaml` first to locate the drifted setting. Update the line so it enforces `name: iam-db` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/keycloak/clients/ing.json`.
-
----
-
-Ensure `ing-app` is present.
+Inspect `/etc/keycloak/clients/ing.json` first to locate the drifted setting. Update the line so it enforces `ing-app` without deleting the rest of the file.

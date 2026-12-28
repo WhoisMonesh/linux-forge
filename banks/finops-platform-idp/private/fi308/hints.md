@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/map.yaml`.
-
----
-
-Ensure `team: map` is present.
+Inspect `/opt/idp/finops/map.yaml` first to locate the drifted setting. Update the line so it enforces `team: map` without deleting the rest of the file.

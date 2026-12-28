@@ -1,6 +1,7 @@
 ```bash
+grep -n 'does-not-exist' /opt/k8s-fix/img-gql.yaml
 sed -i 's|does-not-exist|1.27-alpine|g' /opt/k8s-fix/img-gql.yaml
-cat /opt/k8s-fix/img-gql.yaml
+kubectl get pods -A
 ```
 
-**Why:** Replacing `does-not-exist` with `1.27-alpine` restores valid configuration (`image: nginx:1.27-alpine`) without duplicating keys or corrupting the file.
+**Root cause & fix:** Replacing `does-not-exist` with `1.27-alpine` restores valid configuration (`image: nginx:1.27-alpine`) without duplicating keys or corrupting the file.

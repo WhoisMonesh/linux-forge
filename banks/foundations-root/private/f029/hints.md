@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/pkg-updater` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `pkg-updater ALL=(ALL) NOPASSWD:/usr/bin/apt`.
+Inspect `/etc/sudoers.d/pkg-updater` first to locate the drifted setting. Update the line so it enforces `pkg-updater ALL=(ALL) NOPASSWD:/usr/bin/apt` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

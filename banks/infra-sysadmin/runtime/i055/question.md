@@ -1,3 +1,8 @@
-# Register Static Host `kibana.internal`
+# Register Static Host kibana.internal
 
-Add `10.20.30.125 kibana.internal` to `/etc/hosts`.
+DNS/static resolution for **`kibana.internal`** is pointing to a stale address in `/etc/hosts`.
+
+**Tasks:**
+1. Inspect `/etc/hosts` to locate the outdated entry for `kibana.internal`.
+2. Update `kibana.internal` to resolve to **`10.20.30.125`**.
+3. Confirm with `grep kibana.internal /etc/hosts`.

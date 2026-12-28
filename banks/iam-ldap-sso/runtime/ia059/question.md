@@ -1,3 +1,7 @@
 # LDAP OU/User LDIF: mail (ldap)
 
-Create OpenLDAP LDIF entry for user `mail`.
+Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: mail (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/mail.ldif`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/ldap/ldif/mail.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=mail,ou=users`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

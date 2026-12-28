@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/pam.d/custom-img",
     "contains": "service: img"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/pam.d/custom-img",
+    "contains": "LEGACY_DRIFT_IA300",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/pam.d/custom-img",
+    "contains": "End managed section (ia300)"
   }
 ]

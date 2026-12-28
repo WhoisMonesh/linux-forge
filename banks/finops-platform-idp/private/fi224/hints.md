@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/flag.yaml`.
-
----
-
-Ensure `name: pool-flag` is present.
+Inspect `/opt/idp/karpenter/flag.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-flag` without deleting the rest of the file.

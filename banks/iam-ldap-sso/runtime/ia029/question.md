@@ -1,3 +1,7 @@
 # LDAP OU/User LDIF: dns (ldap)
 
-Create OpenLDAP LDIF entry for user `dns`.
+Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: dns (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/dns.ldif`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/ldap/ldif/dns.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=dns,ou=users`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

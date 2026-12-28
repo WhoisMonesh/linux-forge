@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/fstab.d/mount-07.conf",
     "contains": "/mnt/store-07"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/fstab.d/mount-07.conf",
+    "contains": "LEGACY_DRIFT_I027",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/fstab.d/mount-07.conf",
+    "contains": "<mount point>"
   }
 ]

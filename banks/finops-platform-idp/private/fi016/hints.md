@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/calc.yaml`.
-
----
-
-Ensure `owner: team-calc` is present.
+Inspect `/opt/idp/backstage/calc.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-calc` without deleting the rest of the file.

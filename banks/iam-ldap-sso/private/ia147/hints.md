@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/sssd/conf.d/cms.conf`.
-
----
-
-Ensure `[domain/cms.internal]` is present.
+Inspect `/etc/sssd/conf.d/cms.conf` first to locate the drifted setting. Update the line so it enforces `[domain/cms.internal]` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

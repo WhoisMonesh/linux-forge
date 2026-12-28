@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/etl.yaml`.
-
----
-
-Ensure `name: etl-db` is present.
+Inspect `/opt/idp/crossplane/etl.yaml` first to locate the drifted setting. Update the line so it enforces `name: etl-db` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Backstage Component YAML: inv (backstage)
 
-Create Backstage service component `inv` owned by `team-inv`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: inv (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/inv.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/inv.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-inv`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

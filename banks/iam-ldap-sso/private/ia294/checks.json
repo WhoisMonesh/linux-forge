@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/pam.d/custom-gw",
     "contains": "service: gw"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/pam.d/custom-gw",
+    "contains": "LEGACY_DRIFT_IA294",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/pam.d/custom-gw",
+    "contains": "End managed section (ia294)"
   }
 ]

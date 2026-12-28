@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/geo.yaml`.
-
----
-
-Ensure `team: geo` is present.
+Inspect `/opt/idp/finops/geo.yaml` first to locate the drifted setting. Update the line so it enforces `team: geo` without deleting the rest of the file.

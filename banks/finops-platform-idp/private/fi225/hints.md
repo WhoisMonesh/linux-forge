@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/flow.yaml`.
-
----
-
-Ensure `name: pool-flow` is present.
+Inspect `/opt/idp/karpenter/flow.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-flow` without deleting the rest of the file.

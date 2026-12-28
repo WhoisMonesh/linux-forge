@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/deploy-bot` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `deploy-bot ALL=(ALL) NOPASSWD:/usr/bin/systemctl restart nginx`.
+Inspect `/etc/sudoers.d/deploy-bot` first to locate the drifted setting. Update the line so it enforces `deploy-bot ALL=(ALL) NOPASSWD:/usr/bin/systemctl restart nginx` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

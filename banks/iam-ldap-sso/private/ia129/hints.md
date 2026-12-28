@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/sssd/conf.d/app.conf`.
-
----
-
-Ensure `[domain/app.internal]` is present.
+Inspect `/etc/sssd/conf.d/app.conf` first to locate the drifted setting. Update the line so it enforces `[domain/app.internal]` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

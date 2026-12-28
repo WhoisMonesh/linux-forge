@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/cert.yaml`.
-
----
-
-Ensure `name: cert-db` is present.
+Inspect `/opt/idp/crossplane/cert.yaml` first to locate the drifted setting. Update the line so it enforces `name: cert-db` without deleting the rest of the file.

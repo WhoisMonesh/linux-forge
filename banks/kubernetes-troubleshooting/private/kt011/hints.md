@@ -1,5 +1,1 @@
-Inspect `/opt/k8s-fix/crash-bill.yaml` using `cat /opt/k8s-fix/crash-bill.yaml`.
-
----
-
-Change only `broken_cmd` to `sh` (keep `command: ["/bin/..."]` intact!).
+Inspect `/opt/k8s-fix/crash-bill.yaml` to spot the faulty configuration, then replace it cleanly so `command: ["/bin/sh"]` is active.

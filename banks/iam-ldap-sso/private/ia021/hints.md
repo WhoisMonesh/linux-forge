@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/ci.ldif`.
-
----
-
-Ensure `uid=ci,ou=users` is present.
+Inspect `/etc/ldap/ldif/ci.ldif` first to locate the drifted setting. Update the line so it enforces `uid=ci,ou=users` without deleting the rest of the file.

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /opt/idp/crossplane
+cat <<'EOF' > /opt/idp/crossplane/api.yaml
+# Kubernetes / Cloud-Native Manifest (crossplane-resource-claim-ap | finops-platform-idp/fi066)
+apiVersion: platform.internal/v1
+kind: XDatabase
+metadata:
+  LEGACY_DRIFT_FI066
+spec:
+  storageGB: 50
+EOF

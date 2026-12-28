@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/ha.yaml`.
-
----
-
-Ensure `owner: team-ha` is present.
+Inspect `/opt/idp/backstage/ha.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-ha` without deleting the rest of the file.

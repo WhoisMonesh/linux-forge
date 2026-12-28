@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-acct.yaml`.
-
----
-
-Replace `wrong-label` with `acct`.
+Inspect `/opt/k8s-fix/svc-acct.yaml` to spot the faulty configuration, then replace it cleanly so `app: acct` is active.

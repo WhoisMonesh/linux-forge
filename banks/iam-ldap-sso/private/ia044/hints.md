@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/gql.ldif`.
-
----
-
-Ensure `uid=gql,ou=users` is present.
+Inspect `/etc/ldap/ldif/gql.ldif` first to locate the drifted setting. Update the line so it enforces `uid=gql,ou=users` without deleting the rest of the file.

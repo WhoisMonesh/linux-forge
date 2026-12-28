@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-mail.yaml`.
-
----
-
-Replace `wrong-label` with `mail`.
+Inspect `/opt/k8s-fix/svc-mail.yaml` to spot the faulty configuration, then replace it cleanly so `app: mail` is active.

@@ -1,3 +1,7 @@
 # Karpenter NodePool: map (karpenter)
 
-Create Karpenter `NodePool` `pool-map` capped at 100 vCPUs.
+Configuration drift was detected during routine verification for **`Karpenter NodePool: map (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/map.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/karpenter/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-map`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

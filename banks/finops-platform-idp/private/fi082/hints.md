@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/chat.yaml`.
-
----
-
-Ensure `name: chat-db` is present.
+Inspect `/opt/idp/crossplane/chat.yaml` first to locate the drifted setting. Update the line so it enforces `name: chat-db` without deleting the rest of the file.

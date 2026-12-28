@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/api.yaml`.
-
----
-
-Ensure `owner: team-api` is present.
+Inspect `/opt/idp/backstage/api.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-api` without deleting the rest of the file.

@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/idp/backstage
-cat <<'EOF' > /opt/idp/backstage/geo.yaml
-apiVersion: backstage.io/v1alpha1
-kind: Component
-metadata:
-  name: geo
-spec:
-  type: service
-  owner: team-geo
-EOF
+grep -n 'owner: team-unassigned' /opt/idp/backstage/geo.yaml
+sed -i 's|owner: team-unassigned|owner: team-geo|g' /opt/idp/backstage/geo.yaml
+cat /opt/idp/backstage/geo.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/backstage/geo.yaml` contained a drifted/misconfigured value (`owner: team-unassigned`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/cli.yaml`.
-
----
-
-Ensure `owner: team-cli` is present.
+Inspect `/opt/idp/backstage/cli.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-cli` without deleting the rest of the file.

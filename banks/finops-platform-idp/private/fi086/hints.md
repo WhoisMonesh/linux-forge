@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/core.yaml`.
-
----
-
-Ensure `name: core-db` is present.
+Inspect `/opt/idp/crossplane/core.yaml` first to locate the drifted setting. Update the line so it enforces `name: core-db` without deleting the rest of the file.

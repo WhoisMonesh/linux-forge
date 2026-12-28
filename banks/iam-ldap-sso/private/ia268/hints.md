@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-chat`.
-
----
-
-Ensure `service: chat` is present.
+Inspect `/etc/pam.d/custom-chat` first to locate the drifted setting. Update the line so it enforces `service: chat` without deleting the rest of the file.

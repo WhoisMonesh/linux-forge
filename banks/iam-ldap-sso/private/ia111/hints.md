@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/krb5.conf.d/hr.conf`.
-
----
-
-Ensure `HR.INTERNAL` is present.
+Inspect `/etc/krb5.conf.d/hr.conf` first to locate the drifted setting. Update the line so it enforces `HR.INTERNAL` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-grpc.yaml`.
-
----
-
-Replace `wrong-label` with `grpc`.
+Inspect `/opt/k8s-fix/svc-grpc.yaml` to spot the faulty configuration, then replace it cleanly so `app: grpc` is active.

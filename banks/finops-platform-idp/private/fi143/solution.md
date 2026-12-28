@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/idp/keda
-cat <<'EOF' > /opt/idp/keda/cert.yaml
-apiVersion: keda.sh/v1alpha1
-kind: ScaledObject
-metadata:
-  name: cert-scale
-spec:
-  minReplicaCount: 1
-  maxReplicaCount: 10
-EOF
+grep -n 'LEGACY_DRIFT_FI143' /opt/idp/keda/cert.yaml
+sed -i 's|LEGACY_DRIFT_FI143|name: cert-scale|g' /opt/idp/keda/cert.yaml
+cat /opt/idp/keda/cert.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/keda/cert.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_FI143`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

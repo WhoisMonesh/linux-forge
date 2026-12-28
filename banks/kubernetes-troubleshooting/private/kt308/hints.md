@@ -1,5 +1,1 @@
-Inspect `securityContext` in `/opt/k8s-fix/sec-map.yaml`.
-
----
-
-Change `privileged: true` to `privileged: false`.
+Inspect `/opt/k8s-fix/sec-map.yaml` to spot the faulty configuration, then replace it cleanly so `privileged: false` is active.

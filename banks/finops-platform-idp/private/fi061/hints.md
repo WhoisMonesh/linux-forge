@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/mesh.yaml`.
-
----
-
-Ensure `owner: team-mesh` is present.
+Inspect `/opt/idp/backstage/mesh.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-mesh` without deleting the rest of the file.

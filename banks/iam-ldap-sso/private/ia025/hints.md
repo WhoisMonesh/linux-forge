@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/crm.ldif`.
-
----
-
-Ensure `uid=crm,ou=users` is present.
+Inspect `/etc/ldap/ldif/crm.ldif` first to locate the drifted setting. Update the line so it enforces `uid=crm,ou=users` without deleting the rest of the file.

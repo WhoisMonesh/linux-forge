@@ -1,5 +1,8 @@
 # Fix Service Selector Mismatch (job)
 
-Service **`job-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-job.yaml` points to `wrong-label` instead of `job`.
+Kubernetes monitoring reported an unhealthy workload associated with manifest **`/opt/k8s-fix/svc-job.yaml`**.
 
-Update the selector so it reads `app: job`.
+**Tasks:**
+1. Diagnose the current cluster status with `kubectl get pods -A` and inspect `/opt/k8s-fix/svc-job.yaml`.
+2. Identify the misconfiguration and update the manifest so the required setting is **`app: job`**.
+3. Preserve the full manifest structure and re-check `kubectl get pods -A` and `cat /opt/k8s-fix/svc-job.yaml`.

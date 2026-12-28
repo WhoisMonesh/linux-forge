@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/bus.yaml`.
-
----
-
-Ensure `owner: team-bus` is present.
+Inspect `/opt/idp/backstage/bus.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-bus` without deleting the rest of the file.

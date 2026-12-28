@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/idp/finops
-cat <<'EOF' > /opt/idp/finops/meta.yaml
-team: meta
-monthly_budget_usd: 31000
-alert_threshold_pct: 80
-EOF
+grep -n 'LEGACY_DRIFT_FI310' /opt/idp/finops/meta.yaml
+sed -i 's|LEGACY_DRIFT_FI310|team: meta|g' /opt/idp/finops/meta.yaml
+cat /opt/idp/finops/meta.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/finops/meta.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_FI310`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

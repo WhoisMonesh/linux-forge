@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-ha.yaml`.
-
----
-
-Replace `wrong-label` with `ha`.
+Inspect `/opt/k8s-fix/svc-ha.yaml` to spot the faulty configuration, then replace it cleanly so `app: ha` is active.

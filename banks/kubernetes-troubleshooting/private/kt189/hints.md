@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-alert.yaml`.
-
----
-
-Replace `wrong-label` with `alert`.
+Inspect `/opt/k8s-fix/svc-alert.yaml` to spot the faulty configuration, then replace it cleanly so `app: alert` is active.

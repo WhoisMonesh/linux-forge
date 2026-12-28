@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/keycloak/clients/batch.json`.
-
----
-
-Ensure `batch-app` is present.
+Inspect `/etc/keycloak/clients/batch.json` first to locate the drifted setting. Update the line so it enforces `batch-app` without deleting the rest of the file.

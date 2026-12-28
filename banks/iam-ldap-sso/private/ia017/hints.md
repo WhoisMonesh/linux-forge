@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/cart.ldif`.
-
----
-
-Ensure `uid=cart,ou=users` is present.
+Inspect `/etc/ldap/ldif/cart.ldif` first to locate the drifted setting. Update the line so it enforces `uid=cart,ou=users` without deleting the rest of the file.

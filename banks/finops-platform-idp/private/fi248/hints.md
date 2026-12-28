@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/meta.yaml`.
-
----
-
-Ensure `name: pool-meta` is present.
+Inspect `/opt/idp/karpenter/meta.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-meta` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/idx.yaml`.
-
----
-
-Ensure `team: idx` is present.
+Inspect `/opt/idp/finops/idx.yaml` first to locate the drifted setting. Update the line so it enforces `team: idx` without deleting the rest of the file.

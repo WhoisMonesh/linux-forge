@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/cli.yaml`.
-
----
-
-Ensure `team: cli` is present.
+Inspect `/opt/idp/finops/cli.yaml` first to locate the drifted setting. Update the line so it enforces `team: cli` without deleting the rest of the file.

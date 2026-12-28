@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/bill.yaml`.
-
----
-
-Ensure `owner: team-bill` is present.
+Inspect `/opt/idp/backstage/bill.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-bill` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-docs`.
-
----
-
-Ensure `service: docs` is present.
+Inspect `/etc/pam.d/custom-docs` first to locate the drifted setting. Update the line so it enforces `service: docs` without deleting the rest of the file.

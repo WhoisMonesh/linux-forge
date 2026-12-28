@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/acct.yaml`.
-
----
-
-Ensure `name: acct-scale` is present.
+Inspect `/opt/idp/keda/acct.yaml` first to locate the drifted setting. Update the line so it enforces `name: acct-scale` without deleting the rest of the file.

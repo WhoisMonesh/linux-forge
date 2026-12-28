@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/adm.yaml`.
-
----
-
-Ensure `name: adm-db` is present.
+Inspect `/opt/idp/crossplane/adm.yaml` first to locate the drifted setting. Update the line so it enforces `name: adm-db` without deleting the rest of the file.

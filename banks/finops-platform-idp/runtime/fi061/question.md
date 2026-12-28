@@ -1,3 +1,7 @@
 # Backstage Component YAML: mesh (backstage)
 
-Create Backstage service component `mesh` owned by `team-mesh`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: mesh (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/mesh.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-mesh`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/auto.yaml`.
-
----
-
-Ensure `team: auto` is present.
+Inspect `/opt/idp/finops/auto.yaml` first to locate the drifted setting. Update the line so it enforces `team: auto` without deleting the rest of the file.

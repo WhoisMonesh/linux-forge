@@ -1,3 +1,7 @@
 # OIDC Client Spec: fw (oidc)
 
-Configure confidential OIDC client `fw-app`.
+Configuration drift was detected during routine verification for **`OIDC Client Spec: fw (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/fw.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/keycloak/clients/fw.json` and remediate the misconfigured/drifted setting so that it enforces **`fw-app`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

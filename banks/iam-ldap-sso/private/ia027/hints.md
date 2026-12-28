@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/data.ldif`.
-
----
-
-Ensure `uid=data,ou=users` is present.
+Inspect `/etc/ldap/ldif/data.ldif` first to locate the drifted setting. Update the line so it enforces `uid=data,ou=users` without deleting the rest of the file.

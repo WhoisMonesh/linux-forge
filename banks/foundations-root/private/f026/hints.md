@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/log-reader` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `log-reader ALL=(ALL) NOPASSWD:/usr/bin/journalctl`.
+Inspect `/etc/sudoers.d/log-reader` first to locate the drifted setting. Update the line so it enforces `log-reader ALL=(ALL) NOPASSWD:/usr/bin/journalctl` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/idp/keda
+cat <<'EOF' > /opt/idp/keda/iam.yaml
+# Kubernetes / Cloud-Native Manifest (keda-scaledobject-iam-keda | finops-platform-idp/fi174)
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  LEGACY_DRIFT_FI174
+spec:
+  minReplicaCount: 1
+  maxReplicaCount: 10
+EOF

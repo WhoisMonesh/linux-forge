@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/api.yaml`.
-
----
-
-Ensure `name: pool-api` is present.
+Inspect `/opt/idp/karpenter/api.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-api` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Backstage Component YAML: cms (backstage)
 
-Create Backstage service component `cms` owned by `team-cms`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: cms (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/cms.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/cms.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-cms`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

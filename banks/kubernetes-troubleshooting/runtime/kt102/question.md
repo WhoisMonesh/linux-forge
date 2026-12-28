@@ -1,5 +1,8 @@
 # Fix ImagePullBackOff Typo Tag (form)
 
-Pod **`form-web`** is failing with **`ImagePullBackOff`** because `/opt/k8s-fix/img-form.yaml` references non-existent tag `nginx:does-not-exist`.
+Kubernetes monitoring reported an unhealthy workload associated with manifest **`/opt/k8s-fix/img-form.yaml`**.
 
-Update the image tag to **`1.27-alpine`** so it reads `image: nginx:1.27-alpine`.
+**Tasks:**
+1. Diagnose the current cluster status with `kubectl get pods -A` and inspect `/opt/k8s-fix/img-form.yaml`.
+2. Identify the misconfiguration and update the manifest so the required setting is **`image: nginx:1.27-alpine`**.
+3. Preserve the full manifest structure and re-check `kubectl get pods -A` and `cat /opt/k8s-fix/img-form.yaml`.

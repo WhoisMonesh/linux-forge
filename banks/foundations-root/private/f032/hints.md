@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/dns-mgr` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `dns-mgr ALL=(ALL) NOPASSWD:/usr/bin/dig`.
+Inspect `/etc/sudoers.d/dns-mgr` first to locate the drifted setting. Update the line so it enforces `dns-mgr ALL=(ALL) NOPASSWD:/usr/bin/dig` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

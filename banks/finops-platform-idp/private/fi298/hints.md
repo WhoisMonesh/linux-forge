@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/iam.yaml`.
-
----
-
-Ensure `team: iam` is present.
+Inspect `/opt/idp/finops/iam.yaml` first to locate the drifted setting. Update the line so it enforces `team: iam` without deleting the rest of the file.

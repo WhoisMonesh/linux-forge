@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/sssd/conf.d/dns.conf`.
-
----
-
-Ensure `[domain/dns.internal]` is present.
+Inspect `/etc/sssd/conf.d/dns.conf` first to locate the drifted setting. Update the line so it enforces `[domain/dns.internal]` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

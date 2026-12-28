@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/alert.yaml`.
-
----
-
-Ensure `team: alert` is present.
+Inspect `/opt/idp/finops/alert.yaml` first to locate the drifted setting. Update the line so it enforces `team: alert` without deleting the rest of the file.

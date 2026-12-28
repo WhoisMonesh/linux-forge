@@ -1,3 +1,7 @@
 # Backstage Component YAML: auth (backstage)
 
-Create Backstage service component `auth` owned by `team-auth`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: auth (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/auth.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/auth.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-auth`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

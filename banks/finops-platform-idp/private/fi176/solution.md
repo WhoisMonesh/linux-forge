@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/idp/keda
-cat <<'EOF' > /opt/idp/keda/img.yaml
-apiVersion: keda.sh/v1alpha1
-kind: ScaledObject
-metadata:
-  name: img-scale
-spec:
-  minReplicaCount: 1
-  maxReplicaCount: 10
-EOF
+grep -n 'LEGACY_DRIFT_FI176' /opt/idp/keda/img.yaml
+sed -i 's|LEGACY_DRIFT_FI176|name: img-scale|g' /opt/idp/keda/img.yaml
+cat /opt/idp/keda/img.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/idp/keda/img.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_FI176`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

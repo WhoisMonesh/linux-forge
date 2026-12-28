@@ -1,3 +1,7 @@
 # Backstage Component YAML: iam (backstage)
 
-Create Backstage service component `iam` owned by `team-iam`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: iam (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/iam.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/iam.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-iam`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

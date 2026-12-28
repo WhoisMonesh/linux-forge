@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/adm.yaml`.
-
----
-
-Ensure `name: adm-scale` is present.
+Inspect `/opt/idp/keda/adm.yaml` first to locate the drifted setting. Update the line so it enforces `name: adm-scale` without deleting the rest of the file.

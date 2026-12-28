@@ -1,5 +1,1 @@
-Inspect `spec.selector.app` in `/opt/k8s-fix/svc-iam.yaml`.
-
----
-
-Replace `wrong-label` with `iam`.
+Inspect `/opt/k8s-fix/svc-iam.yaml` to spot the faulty configuration, then replace it cleanly so `app: iam` is active.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-cart`.
-
----
-
-Ensure `service: cart` is present.
+Inspect `/etc/pam.d/custom-cart` first to locate the drifted setting. Update the line so it enforces `service: cart` without deleting the rest of the file.

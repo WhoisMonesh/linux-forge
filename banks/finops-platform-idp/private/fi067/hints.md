@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/app.yaml`.
-
----
-
-Ensure `name: app-db` is present.
+Inspect `/opt/idp/crossplane/app.yaml` first to locate the drifted setting. Update the line so it enforces `name: app-db` without deleting the rest of the file.

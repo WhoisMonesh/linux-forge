@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-cert`.
-
----
-
-Ensure `service: cert` is present.
+Inspect `/etc/pam.d/custom-cert` first to locate the drifted setting. Update the line so it enforces `service: cert` without deleting the rest of the file.

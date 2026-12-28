@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/bus.yaml`.
-
----
-
-Ensure `name: bus-scale` is present.
+Inspect `/opt/idp/keda/bus.yaml` first to locate the drifted setting. Update the line so it enforces `name: bus-scale` without deleting the rest of the file.

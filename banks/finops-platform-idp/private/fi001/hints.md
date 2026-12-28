@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/acct.yaml`.
-
----
-
-Ensure `owner: team-acct` is present.
+Inspect `/opt/idp/backstage/acct.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-acct` without deleting the rest of the file.

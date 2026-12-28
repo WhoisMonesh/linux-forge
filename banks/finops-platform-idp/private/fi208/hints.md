@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/karpenter/cli.yaml`.
-
----
-
-Ensure `name: pool-cli` is present.
+Inspect `/opt/idp/karpenter/cli.yaml` first to locate the drifted setting. Update the line so it enforces `name: pool-cli` without deleting the rest of the file.

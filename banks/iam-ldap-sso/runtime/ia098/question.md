@@ -1,3 +1,7 @@
 # Kerberos Realm Config: file (krb5)
 
-Define Kerberos realm `FILE.INTERNAL`.
+Configuration drift was detected during routine verification for **`Kerberos Realm Config: file (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/file.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/krb5.conf.d/file.conf` and remediate the misconfigured/drifted setting so that it enforces **`FILE.INTERNAL`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

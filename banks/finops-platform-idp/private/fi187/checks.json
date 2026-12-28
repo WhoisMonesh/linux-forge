@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/idp/karpenter/acct.yaml",
     "contains": "name: pool-acct"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/idp/karpenter/acct.yaml",
+    "contains": "LEGACY_DRIFT_FI187",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/idp/karpenter/acct.yaml",
+    "contains": "apiVersion:"
   }
 ]

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/job.yaml`.
-
----
-
-Ensure `name: job-db` is present.
+Inspect `/opt/idp/crossplane/job.yaml` first to locate the drifted setting. Update the line so it enforces `name: job-db` without deleting the rest of the file.

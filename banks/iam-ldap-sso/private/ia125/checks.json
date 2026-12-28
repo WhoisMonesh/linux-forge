@@ -21,5 +21,22 @@
     "points": 2,
     "path": "/etc/sssd/conf.d/acct.conf",
     "mode": "0600"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/sssd/conf.d/acct.conf",
+    "contains": "legacy_group_ia125",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/sssd/conf.d/acct.conf",
+    "contains": "End of managed configuration (ia125)"
   }
 ]

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/krb5.conf.d/gql.conf`.
-
----
-
-Ensure `GQL.INTERNAL` is present.
+Inspect `/etc/krb5.conf.d/gql.conf` first to locate the drifted setting. Update the line so it enforces `GQL.INTERNAL` without deleting the rest of the file.

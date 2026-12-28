@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/idp/finops
+cat <<'EOF' > /opt/idp/finops/data.yaml
+---
+# Production YAML configuration (finops-budget-policy-data-fi | finops-platform-idp/fi275)
+LEGACY_DRIFT_FI275
+monthly_budget_usd: 13500
+alert_threshold_pct: 80
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

@@ -1,5 +1,8 @@
 # Fix Service Selector Mismatch (flag)
 
-Service **`flag-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-flag.yaml` points to `wrong-label` instead of `flag`.
+Kubernetes monitoring reported an unhealthy workload associated with manifest **`/opt/k8s-fix/svc-flag.yaml`**.
 
-Update the selector so it reads `app: flag`.
+**Tasks:**
+1. Diagnose the current cluster status with `kubectl get pods -A` and inspect `/opt/k8s-fix/svc-flag.yaml`.
+2. Identify the misconfiguration and update the manifest so the required setting is **`app: flag`**.
+3. Preserve the full manifest structure and re-check `kubectl get pods -A` and `cat /opt/k8s-fix/svc-flag.yaml`.

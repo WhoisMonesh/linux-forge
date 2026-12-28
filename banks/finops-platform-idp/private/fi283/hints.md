@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/fed.yaml`.
-
----
-
-Ensure `team: fed` is present.
+Inspect `/opt/idp/finops/fed.yaml` first to locate the drifted setting. Update the line so it enforces `team: fed` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Karpenter NodePool: mesh (karpenter)
 
-Create Karpenter `NodePool` `pool-mesh` capped at 100 vCPUs.
+Configuration drift was detected during routine verification for **`Karpenter NodePool: mesh (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/mesh.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/karpenter/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-mesh`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

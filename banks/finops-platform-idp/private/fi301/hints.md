@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/ing.yaml`.
-
----
-
-Ensure `team: ing` is present.
+Inspect `/opt/idp/finops/ing.yaml` first to locate the drifted setting. Update the line so it enforces `team: ing` without deleting the rest of the file.

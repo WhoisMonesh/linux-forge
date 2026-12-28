@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/git.yaml`.
-
----
-
-Ensure `name: git-db` is present.
+Inspect `/opt/idp/crossplane/git.yaml` first to locate the drifted setting. Update the line so it enforces `name: git-db` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Backstage Component YAML: fed (backstage)
 
-Create Backstage service component `fed` owned by `team-fed`.
+Configuration drift was detected during routine verification for **`Backstage Component YAML: fed (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/fed.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/backstage/fed.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-fed`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

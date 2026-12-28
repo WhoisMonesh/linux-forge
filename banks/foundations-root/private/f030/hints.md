@@ -1,5 +1,1 @@
-Create `/etc/sudoers.d/storage-op` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `storage-op ALL=(ALL) NOPASSWD:/usr/sbin/lvextend`.
+Inspect `/etc/sudoers.d/storage-op` first to locate the drifted setting. Update the line so it enforces `storage-op ALL=(ALL) NOPASSWD:/usr/sbin/lvextend` without deleting the rest of the file. Remember to set mode `0440` with `chmod`.

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /etc/sssd/conf.d
+cat <<'EOF' > /etc/sssd/conf.d/gw.conf
+# Production configuration: gw.conf (sssd-domain-profile-gw-sssd | ia170)
+# Track: iam-ldap-sso | Environment: production
+legacy_group_ia170
+id_provider = ldap
+auth_provider = krb5
+# End of managed configuration (ia170)
+EOF
+chmod 0644 /etc/sssd/conf.d/gw.conf

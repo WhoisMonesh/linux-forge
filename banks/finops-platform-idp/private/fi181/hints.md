@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/kiosk.yaml`.
-
----
-
-Ensure `name: kiosk-scale` is present.
+Inspect `/opt/idp/keda/kiosk.yaml` first to locate the drifted setting. Update the line so it enforces `name: kiosk-scale` without deleting the rest of the file.

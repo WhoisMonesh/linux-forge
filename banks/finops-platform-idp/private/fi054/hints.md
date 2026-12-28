@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/backstage/inv.yaml`.
-
----
-
-Ensure `owner: team-inv` is present.
+Inspect `/opt/idp/backstage/inv.yaml` first to locate the drifted setting. Update the line so it enforces `owner: team-inv` without deleting the rest of the file.

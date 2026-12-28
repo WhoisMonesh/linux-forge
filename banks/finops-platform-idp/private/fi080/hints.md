@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/cdn.yaml`.
-
----
-
-Ensure `name: cdn-db` is present.
+Inspect `/opt/idp/crossplane/cdn.yaml` first to locate the drifted setting. Update the line so it enforces `name: cdn-db` without deleting the rest of the file.

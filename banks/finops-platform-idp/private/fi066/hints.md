@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/crossplane/api.yaml`.
-
----
-
-Ensure `name: api-db` is present.
+Inspect `/opt/idp/crossplane/api.yaml` first to locate the drifted setting. Update the line so it enforces `name: api-db` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Karpenter NodePool: cms (karpenter)
 
-Create Karpenter `NodePool` `pool-cms` capped at 100 vCPUs.
+Configuration drift was detected during routine verification for **`Karpenter NodePool: cms (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/cms.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/karpenter/cms.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-cms`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/finops/log.yaml`.
-
----
-
-Ensure `team: log` is present.
+Inspect `/opt/idp/finops/log.yaml` first to locate the drifted setting. Update the line so it enforces `team: log` without deleting the rest of the file.

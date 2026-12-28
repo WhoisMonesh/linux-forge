@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/key.ldif`.
-
----
-
-Ensure `uid=key,ou=users` is present.
+Inspect `/etc/ldap/ldif/key.ldif` first to locate the drifted setting. Update the line so it enforces `uid=key,ou=users` without deleting the rest of the file.

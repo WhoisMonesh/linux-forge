@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/ldap/ldif/form.ldif`.
-
----
-
-Ensure `uid=form,ou=users` is present.
+Inspect `/etc/ldap/ldif/form.ldif` first to locate the drifted setting. Update the line so it enforces `uid=form,ou=users` without deleting the rest of the file.

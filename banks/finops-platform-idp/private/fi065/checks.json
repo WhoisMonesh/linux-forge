@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/idp/crossplane/alert.yaml",
     "contains": "name: alert-db"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/idp/crossplane/alert.yaml",
+    "contains": "LEGACY_DRIFT_FI065",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/idp/crossplane/alert.yaml",
+    "contains": "apiVersion:"
   }
 ]

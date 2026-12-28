@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/keycloak/clients/api.json`.
-
----
-
-Ensure `api-app` is present.
+Inspect `/etc/keycloak/clients/api.json` first to locate the drifted setting. Update the line so it enforces `api-app` without deleting the rest of the file.

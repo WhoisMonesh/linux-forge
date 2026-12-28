@@ -1,3 +1,7 @@
 # FinOps Budget Policy: arch (finops)
 
-Create FinOps monthly budget policy for team `arch`.
+Configuration drift was detected during routine verification for **`FinOps Budget Policy: arch (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/arch.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/idp/finops/arch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: arch`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

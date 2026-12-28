@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/idp/keda/cdn.yaml`.
-
----
-
-Ensure `name: cdn-scale` is present.
+Inspect `/opt/idp/keda/cdn.yaml` first to locate the drifted setting. Update the line so it enforces `name: cdn-scale` without deleting the rest of the file.

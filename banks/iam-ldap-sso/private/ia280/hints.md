@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pam.d/custom-etl`.
-
----
-
-Ensure `service: etl` is present.
+Inspect `/etc/pam.d/custom-etl` first to locate the drifted setting. Update the line so it enforces `service: etl` without deleting the rest of the file.
