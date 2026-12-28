@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (alpha)
+# Fix SSH Root Login Enabled (acct)
 
-Break/fix ticket for **`alpha`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-alpha.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-acct.conf`. Change it to **`PermitRootLogin no`**.

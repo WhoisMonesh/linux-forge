@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/crash-iam.yaml` and replace `broken_cmd` with `command: ["/bin/sh"]`.
+Inspect `/opt/k8s-fix/crash-iam.yaml` using `cat /opt/k8s-fix/crash-iam.yaml`.
+
+---
+
+Change only `broken_cmd` to `sh` (keep `command: ["/bin/..."]` intact!).

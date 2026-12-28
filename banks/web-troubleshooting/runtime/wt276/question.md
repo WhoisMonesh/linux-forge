@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (graphql)
+# Fix Tomcat Invalid Connector Port (graphql)
 
-Production incident on **`graphql`**: `/opt/tomcat-fix-graphql/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `graphql` fails to bind because `/opt/tomcat-fix-graphql/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

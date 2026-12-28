@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-cobalt.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-cart.conf` with `cat /etc/fstab.d/fix-cart.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

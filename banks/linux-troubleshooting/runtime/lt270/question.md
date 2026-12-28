@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (echo)
+# Fix Corrupt Cron Schedule Syntax (cli)
 
-Break/fix ticket for **`echo`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-echo` to `0 * * * *`.
+Cron skipped job `cli` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-cli`. Change it to hourly **`0 * * * *`**.

@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (analytics)
+# Fix Tomcat Invalid Connector Port (analytics)
 
-Production incident on **`analytics`**: `/opt/tomcat-fix-analytics/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `analytics` fails to bind because `/opt/tomcat-fix-analytics/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

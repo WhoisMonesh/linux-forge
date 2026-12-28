@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (granite)
+# Fix Broken fstab AutoMount Option (etl)
 
-Break/fix ticket for **`granite`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-granite.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-etl.conf`. Replace it with **`defaults,nofail`**.

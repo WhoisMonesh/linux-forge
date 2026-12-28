@@ -1,1 +1,5 @@
-Inspect `/etc/ssh/sshd_config.d/fix-granite.conf` and replace `PermitRootLogin yes` with `PermitRootLogin no`.
+Inspect `/etc/ssh/sshd_config.d/fix-etl.conf` with `cat /etc/ssh/sshd_config.d/fix-etl.conf`.
+
+---
+
+Replace `PermitRootLogin yes` with `PermitRootLogin no`.

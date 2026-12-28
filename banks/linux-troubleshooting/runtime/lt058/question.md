@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (origin)
+# Fix SSH Root Login Enabled (log)
 
-Break/fix ticket for **`origin`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-origin.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-log.conf`. Change it to **`PermitRootLogin no`**.

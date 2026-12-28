@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed broken_cmd",
+    "desc": "Removed faulty token `broken_cmd`",
     "kind": "file_contains",
     "points": 3,
     "path": "/opt/k8s-fix/crash-exp.yaml",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Fixed to command: [\"/bin/sh\"]",
+    "desc": "Valid configuration `command: [\"/bin/sh\"]`",
     "kind": "file_contains",
     "points": 5,
     "path": "/opt/k8s-fix/crash-exp.yaml",

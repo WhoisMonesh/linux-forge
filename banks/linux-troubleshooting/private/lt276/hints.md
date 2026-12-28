@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-forge` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-db` with `cat /etc/cron.d/fix-db`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

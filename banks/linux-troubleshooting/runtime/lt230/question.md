@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (lens)
+# Fix Sysctl Forwarding Regression (gql)
 
-Break/fix ticket for **`lens`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-lens.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `gql` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-gql.conf`. Update it to **`ip_forward=1`**.

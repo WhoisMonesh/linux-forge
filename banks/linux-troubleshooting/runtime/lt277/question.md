@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (frost)
+# Fix Corrupt Cron Schedule Syntax (dns)
 
-Break/fix ticket for **`frost`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-frost` to `0 * * * *`.
+Cron skipped job `dns` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-dns`. Change it to hourly **`0 * * * *`**.

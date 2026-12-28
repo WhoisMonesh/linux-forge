@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (cedar)
+# Fix Corrupt Cron Schedule Syntax (bus)
 
-Break/fix ticket for **`cedar`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-cedar` to `0 * * * *`.
+Cron skipped job `bus` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-bus`. Change it to hourly **`0 * * * *`**.

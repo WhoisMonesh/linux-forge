@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (crown)
+# Fix Insecure Secret Config Flag (chat)
 
-Break/fix ticket for **`crown`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/crown.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/chat.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

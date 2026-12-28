@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-cert.yaml` and replace `wrong-label` with `app: cert`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-cert.yaml`.
+
+---
+
+Replace `wrong-label` with `cert`.

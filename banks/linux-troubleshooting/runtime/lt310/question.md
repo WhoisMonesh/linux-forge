@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (pilot)
+# Fix Corrupt Cron Schedule Syntax (meta)
 
-Break/fix ticket for **`pilot`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-pilot` to `0 * * * *`.
+Cron skipped job `meta` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-meta`. Change it to hourly **`0 * * * *`**.

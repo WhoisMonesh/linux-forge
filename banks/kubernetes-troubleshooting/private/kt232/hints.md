@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-gw.yaml` and replace `wrong-label` with `app: gw`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-gw.yaml`.
+
+---
+
+Replace `wrong-label` with `gw`.

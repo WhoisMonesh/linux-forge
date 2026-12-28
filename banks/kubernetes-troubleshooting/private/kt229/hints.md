@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-git.yaml` and replace `wrong-label` with `app: git`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-git.yaml`.
+
+---
+
+Replace `wrong-label` with `git`.

@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/oom-bill.yaml` and replace `16Mi` with `memory: "512Mi"`.
+Inspect `resources.limits.memory` in `/opt/k8s-fix/oom-bill.yaml`.
+
+---
+
+Replace `16Mi` with `512Mi`.

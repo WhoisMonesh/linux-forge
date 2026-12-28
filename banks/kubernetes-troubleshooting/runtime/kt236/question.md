@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (iam)
 
-Kubernetes incident on **`iam`**: fix `wrong-label` in `/opt/k8s-fix/svc-iam.yaml` to `app: iam`.
+Service **`iam-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-iam.yaml` points to `wrong-label` instead of `iam`.
+
+Update the selector so it reads `app: iam`.

@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (flare)
+# Fix SSH Root Login Enabled (data)
 
-Break/fix ticket for **`flare`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-flare.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-data.conf`. Change it to **`PermitRootLogin no`**.

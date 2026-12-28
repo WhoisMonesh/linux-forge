@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (theta)
+# Fix Insecure Secret Config Flag (auth)
 
-Break/fix ticket for **`theta`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/theta.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/auth.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

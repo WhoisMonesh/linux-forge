@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (origin)
+# Fix Broken fstab AutoMount Option (log)
 
-Break/fix ticket for **`origin`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-origin.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-log.conf`. Replace it with **`defaults,nofail`**.

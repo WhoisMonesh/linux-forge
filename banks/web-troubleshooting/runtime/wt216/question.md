@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (cms)
 
-Production incident on **`cms`**: `/etc/apache2/sites-enabled/fixssl-cms.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `cms.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-cms.conf`. Change it to **`SSLEngine on`**.

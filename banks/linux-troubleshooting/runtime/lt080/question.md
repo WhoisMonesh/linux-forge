@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (comet)
+# Fix Insecure Secret Config Flag (cdn)
 
-Break/fix ticket for **`comet`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/comet.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/cdn.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

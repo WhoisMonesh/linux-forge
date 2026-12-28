@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (ember)
+# Fix Broken fstab AutoMount Option (core)
 
-Break/fix ticket for **`ember`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-ember.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-core.conf`. Replace it with **`defaults,nofail`**.

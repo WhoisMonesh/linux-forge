@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (files)
+# Fix Tomcat Invalid Connector Port (files)
 
-Production incident on **`files`**: `/opt/tomcat-fix-files/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `files` fails to bind because `/opt/tomcat-fix-files/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

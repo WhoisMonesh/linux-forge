@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (kite)
+# Fix Corrupt Cron Schedule Syntax (form)
 
-Break/fix ticket for **`kite`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-kite` to `0 * * * *`.
+Cron skipped job `form` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-form`. Change it to hourly **`0 * * * *`**.

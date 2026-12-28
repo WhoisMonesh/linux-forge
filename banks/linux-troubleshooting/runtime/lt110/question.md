@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (mercury)
+# Fix Insecure Secret Config Flag (hook)
 
-Break/fix ticket for **`mercury`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/mercury.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/hook.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

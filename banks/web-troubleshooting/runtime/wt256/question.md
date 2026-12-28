@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (cms)
+# Fix Tomcat Invalid Connector Port (cms)
 
-Production incident on **`cms`**: `/opt/tomcat-fix-cms/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `cms` fails to bind because `/opt/tomcat-fix-cms/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

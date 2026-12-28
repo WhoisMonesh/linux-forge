@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-granite` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-etl` with `cat /etc/cron.d/fix-etl`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

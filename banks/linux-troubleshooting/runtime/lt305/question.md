@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (orbit)
+# Fix Corrupt Cron Schedule Syntax (kiosk)
 
-Break/fix ticket for **`orbit`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-orbit` to `0 * * * *`.
+Cron skipped job `kiosk` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-kiosk`. Change it to hourly **`0 * * * *`**.

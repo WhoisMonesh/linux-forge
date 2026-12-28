@@ -1,3 +1,3 @@
 # Fix Nginx 504 Gateway Timeout (api)
 
-Production incident on **`api`**: `/etc/nginx/conf.d/fix504-api.conf` contains a misconfiguration (`proxy_read_timeout 1s;`). Diagnose and repair it to `proxy_read_timeout 60s;`.
+Slow API calls on `api.internal` trigger **504 Gateway Timeout**. Raise `proxy_read_timeout` from `1s` to **`60s`** in `/etc/nginx/conf.d/fix504-api.conf`.

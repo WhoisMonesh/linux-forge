@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (mesh)
+# Fix SSH Root Login Enabled (hr)
 
-Break/fix ticket for **`mesh`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-mesh.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-hr.conf`. Change it to **`PermitRootLogin no`**.

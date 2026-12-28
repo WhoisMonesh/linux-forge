@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (matrix)
+# Fix Insecure Secret Config Flag (gw)
 
-Break/fix ticket for **`matrix`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/matrix.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/gw.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

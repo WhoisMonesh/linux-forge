@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (exp)
 
-Kubernetes incident on **`exp`**: fix `privileged: true` in `/opt/k8s-fix/sec-exp.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-exp.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

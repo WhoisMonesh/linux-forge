@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (granite)
+# Fix Corrupt Cron Schedule Syntax (etl)
 
-Break/fix ticket for **`granite`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-granite` to `0 * * * *`.
+Cron skipped job `etl` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-etl`. Change it to hourly **`0 * * * *`**.

@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/sec-etl.yaml` and replace `privileged: true` with `privileged: false`.
+Inspect `securityContext` in `/opt/k8s-fix/sec-etl.yaml`.
+
+---
+
+Change `privileged: true` to `privileged: false`.

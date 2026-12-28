@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (cart)
 
-Kubernetes incident on **`cart`**: fix `privileged: true` in `/opt/k8s-fix/sec-cart.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-cart.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

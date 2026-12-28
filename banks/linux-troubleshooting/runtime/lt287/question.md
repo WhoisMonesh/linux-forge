@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (kernel)
+# Fix Corrupt Cron Schedule Syntax (flow)
 
-Break/fix ticket for **`kernel`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-kernel` to `0 * * * *`.
+Cron skipped job `flow` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-flow`. Change it to hourly **`0 * * * *`**.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (meadow)
+# Fix Corrupt Cron Schedule Syntax (ha)
 
-Break/fix ticket for **`meadow`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-meadow` to `0 * * * *`.
+Cron skipped job `ha` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-ha`. Change it to hourly **`0 * * * *`**.

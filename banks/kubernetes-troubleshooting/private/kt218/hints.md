@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-etl.yaml` and replace `wrong-label` with `app: etl`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-etl.yaml`.
+
+---
+
+Replace `wrong-label` with `etl`.

@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (cart)
+# Fix Nginx Broken Directive Syntax (cart)
 
-Production incident on **`cart`**: `/etc/nginx/conf.d/fixsyn-cart.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-cart.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

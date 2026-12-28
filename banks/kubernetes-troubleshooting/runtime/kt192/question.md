@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (arch)
 
-Kubernetes incident on **`arch`**: fix `wrong-label` in `/opt/k8s-fix/svc-arch.yaml` to `app: arch`.
+Service **`arch-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-arch.yaml` points to `wrong-label` instead of `arch`.
+
+Update the selector so it reads `app: arch`.

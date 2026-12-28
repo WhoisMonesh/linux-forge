@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (geo)
+# Fix Nginx Broken Directive Syntax (geo)
 
-Production incident on **`geo`**: `/etc/nginx/conf.d/fixsyn-geo.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-geo.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

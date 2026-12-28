@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (events)
+# Fix Tomcat Invalid Connector Port (events)
 
-Production incident on **`events`**: `/opt/tomcat-fix-events/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `events` fails to bind because `/opt/tomcat-fix-events/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

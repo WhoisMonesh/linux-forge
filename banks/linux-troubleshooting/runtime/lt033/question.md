@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (harbor)
+# Fix SSH Root Login Enabled (evt)
 
-Break/fix ticket for **`harbor`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-harbor.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-evt.conf`. Change it to **`PermitRootLogin no`**.

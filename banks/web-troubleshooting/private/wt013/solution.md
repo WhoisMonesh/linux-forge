@@ -1,3 +1,6 @@
 ```bash
-sed -i 's|19999|proxy_pass http://127.0.0.1:8080;|g' /etc/nginx/sites-enabled/fix502-cdn.conf
+sed -i 's|19999|8080|g' /etc/nginx/sites-enabled/fix502-cdn.conf
+cat /etc/nginx/sites-enabled/fix502-cdn.conf
 ```
+
+**Why:** Replacing `19999` with `8080` restores valid configuration (`proxy_pass http://127.0.0.1:8080;`) without duplicating keys or corrupting the file.

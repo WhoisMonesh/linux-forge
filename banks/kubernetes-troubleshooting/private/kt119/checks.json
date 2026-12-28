@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed does-not-exist",
+    "desc": "Removed faulty token `does-not-exist`",
     "kind": "file_contains",
     "points": 3,
     "path": "/opt/k8s-fix/img-kiosk.yaml",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Fixed to image: nginx:1.27-alpine",
+    "desc": "Valid configuration `image: nginx:1.27-alpine`",
     "kind": "file_contains",
     "points": 5,
     "path": "/opt/k8s-fix/img-kiosk.yaml",

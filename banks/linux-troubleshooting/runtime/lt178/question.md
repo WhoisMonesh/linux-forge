@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (nova)
+# Fix Broken fstab AutoMount Option (inv)
 
-Break/fix ticket for **`nova`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-nova.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-inv.conf`. Replace it with **`defaults,nofail`**.

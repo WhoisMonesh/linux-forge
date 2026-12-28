@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (cloud)
+# Fix SSH Root Login Enabled (calc)
 
-Break/fix ticket for **`cloud`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-cloud.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-calc.conf`. Change it to **`PermitRootLogin no`**.

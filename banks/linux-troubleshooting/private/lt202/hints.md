@@ -1,1 +1,5 @@
-Inspect `/etc/sysctl.d/fix-cloud.conf` and replace `ip_forward=0` with `net.ipv4.ip_forward=1`.
+Inspect `/etc/sysctl.d/fix-calc.conf` with `cat /etc/sysctl.d/fix-calc.conf`.
+
+---
+
+Replace `ip_forward=0` with `ip_forward=1`.

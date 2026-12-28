@@ -1,3 +1,3 @@
 # Fix Tomcat Insufficient 64m Heap OOM (auth)
 
-Production incident on **`auth`**: `/opt/tomcat-fix-auth/bin/setenv.sh` contains a misconfiguration (`-Xmx64m`). Diagnose and repair it to `CATALINA_OPTS="-Xmx1024m"`.
+Tomcat for `auth` crashes with **`java.lang.OutOfMemoryError: Java heap space`**. Raise `-Xmx64m` to **`-Xmx1024m`** in `/opt/tomcat-fix-auth/bin/setenv.sh`.

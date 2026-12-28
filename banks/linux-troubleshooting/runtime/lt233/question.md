@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (meadow)
+# Fix Sysctl Forwarding Regression (ha)
 
-Break/fix ticket for **`meadow`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-meadow.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `ha` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-ha.conf`. Update it to **`ip_forward=1`**.

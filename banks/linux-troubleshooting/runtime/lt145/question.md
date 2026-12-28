@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (drift)
+# Fix Broken fstab AutoMount Option (ci)
 
-Break/fix ticket for **`drift`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-drift.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-ci.conf`. Replace it with **`defaults,nofail`**.

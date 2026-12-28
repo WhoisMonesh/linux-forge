@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-nova` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-inv` with `cat /etc/cron.d/fix-inv`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

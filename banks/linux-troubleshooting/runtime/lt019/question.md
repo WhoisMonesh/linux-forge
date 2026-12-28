@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (core)
+# Fix SSH Root Login Enabled (cert)
 
-Break/fix ticket for **`core`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-core.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-cert.conf`. Change it to **`PermitRootLogin no`**.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (cipher)
+# Fix Corrupt Cron Schedule Syntax (cache)
 
-Break/fix ticket for **`cipher`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-cipher` to `0 * * * *`.
+Cron skipped job `cache` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-cache`. Change it to hourly **`0 * * * *`**.

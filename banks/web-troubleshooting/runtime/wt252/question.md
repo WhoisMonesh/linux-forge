@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (catalog)
+# Fix Tomcat Invalid Connector Port (catalog)
 
-Production incident on **`catalog`**: `/opt/tomcat-fix-catalog/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `catalog` fails to bind because `/opt/tomcat-fix-catalog/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

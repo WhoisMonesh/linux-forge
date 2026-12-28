@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (horizon)
+# Fix SSH Root Login Enabled (fed)
 
-Break/fix ticket for **`horizon`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-horizon.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-fed.conf`. Change it to **`PermitRootLogin no`**.

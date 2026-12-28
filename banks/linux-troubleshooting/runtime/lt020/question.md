@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (crown)
+# Fix SSH Root Login Enabled (chat)
 
-Break/fix ticket for **`crown`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-crown.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-chat.conf`. Change it to **`PermitRootLogin no`**.

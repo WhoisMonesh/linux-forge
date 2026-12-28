@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (comet)
+# Fix SSH Root Login Enabled (cdn)
 
-Break/fix ticket for **`comet`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-comet.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-cdn.conf`. Change it to **`PermitRootLogin no`**.

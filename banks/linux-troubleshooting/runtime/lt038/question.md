@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (jet)
+# Fix SSH Root Login Enabled (flag)
 
-Break/fix ticket for **`jet`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-jet.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-flag.conf`. Change it to **`PermitRootLogin no`**.

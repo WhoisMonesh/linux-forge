@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (zeta)
+# Fix Broken fstab AutoMount Option (arch)
 
-Break/fix ticket for **`zeta`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-zeta.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-arch.conf`. Replace it with **`defaults,nofail`**.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (mesh)
+# Fix Corrupt Cron Schedule Syntax (hr)
 
-Break/fix ticket for **`mesh`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-mesh` to `0 * * * *`.
+Cron skipped job `hr` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-hr`. Change it to hourly **`0 * * * *`**.

@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (onyx)
+# Fix Insecure Secret Config Flag (key)
 
-Break/fix ticket for **`onyx`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/onyx.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/key.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (checkout)
+# Fix Tomcat Invalid Connector Port (checkout)
 
-Production incident on **`checkout`**: `/opt/tomcat-fix-checkout/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `checkout` fails to bind because `/opt/tomcat-fix-checkout/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

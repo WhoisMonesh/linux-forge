@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-frost` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-dns` with `cat /etc/cron.d/fix-dns`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (frost)
+# Fix Broken fstab AutoMount Option (dns)
 
-Break/fix ticket for **`frost`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-frost.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-dns.conf`. Replace it with **`defaults,nofail`**.

@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-dns.yaml` and replace `wrong-label` with `app: dns`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-dns.yaml`.
+
+---
+
+Replace `wrong-label` with `dns`.

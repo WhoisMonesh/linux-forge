@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (api)
 
-Kubernetes incident on **`api`**: fix `privileged: true` in `/opt/k8s-fix/sec-api.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-api.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

@@ -108,6 +108,28 @@ def main() -> int:
                 m = BASH_RE.search(sol_text)
                 if not m or not m.group(1).strip():
                     errs.append(f"{full_id}: solution.md missing non-empty ```bash block")
+                else:
+                    bash_cmd = m.group(1)
+                    sm = re.search(r"sed -i 's\|([^|]+)\|([^|]+)\|g'", bash_cmd)
+                    sp = bdir / "runtime" / qid / "setup.sh"
+                    if sm and sp.exists():
+                        old_tok, new_tok = sm.group(1), sm.group(2)
+                        bm = re.search(r"<<'EOF'[^\n]*\n(.*?)\nEOF", sp.read_text(), re.DOTALL)
+                        if bm:
+                            after = bm.group(1).replace(old_tok, new_tok)
+                            for pat in (
+                                r"command:.*command:",
+                                r"image:.*image:",
+                                r"memory:.*memory:",
+                                r"proxy_pass.*proxy_pass",
+                                r"ssl_protocols.*ssl_protocols",
+                                r"Connector.*Connector",
+                                r"net\.ipv4\.net\.ipv4",
+                                r"app:\s*app:",
+                                r"/bin/command:",
+                            ):
+                                if re.search(pat, after):
+                                    errs.append(f"{full_id}: sed solution produces corrupted output matching /{pat}/")
 
                 docs = q.get("docs", [])
                 if not docs:

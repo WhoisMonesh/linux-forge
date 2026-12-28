@@ -1,1 +1,5 @@
-Inspect `/opt/fix-perm/pilot.env` and replace `SECRET_BAD=1` with `SECRET_SAFE=1`.
+Inspect `/opt/fix-perm/meta.env` with `cat /opt/fix-perm/meta.env`.
+
+---
+
+Replace `SECRET_BAD=1` with `SECRET_SAFE=1`.

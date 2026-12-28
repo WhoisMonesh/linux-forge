@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (meadow)
+# Fix Insecure Secret Config Flag (ha)
 
-Break/fix ticket for **`meadow`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/meadow.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/ha.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

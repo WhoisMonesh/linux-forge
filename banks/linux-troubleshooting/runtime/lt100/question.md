@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (jet)
+# Fix Insecure Secret Config Flag (flag)
 
-Break/fix ticket for **`jet`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/jet.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/flag.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

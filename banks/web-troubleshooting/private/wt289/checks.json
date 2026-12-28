@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed -Xmx64m",
+    "desc": "Removed faulty token `-Xmx64m`",
     "kind": "file_contains",
     "points": 3,
     "path": "/opt/tomcat-fix-blog/bin/setenv.sh",
@@ -10,10 +10,10 @@
   },
   {
     "id": "ok",
-    "desc": "Contains CATALINA_OPTS=\"-Xmx1024m\"",
+    "desc": "Valid configuration `-Xmx1024m`",
     "kind": "file_contains",
     "points": 5,
     "path": "/opt/tomcat-fix-blog/bin/setenv.sh",
-    "contains": "CATALINA_OPTS=\"-Xmx1024m\""
+    "contains": "-Xmx1024m"
   }
 ]

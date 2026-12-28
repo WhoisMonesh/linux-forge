@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (lantern)
+# Fix Corrupt Cron Schedule Syntax (fw)
 
-Break/fix ticket for **`lantern`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-lantern` to `0 * * * *`.
+Cron skipped job `fw` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-fw`. Change it to hourly **`0 * * * *`**.

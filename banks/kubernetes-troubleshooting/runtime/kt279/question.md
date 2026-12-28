@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (edge)
 
-Kubernetes incident on **`edge`**: fix `privileged: true` in `/opt/k8s-fix/sec-edge.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-edge.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

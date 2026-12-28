@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (epsilon)
+# Fix SSH Root Login Enabled (app)
 
-Break/fix ticket for **`epsilon`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-epsilon.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-app.conf`. Change it to **`PermitRootLogin no`**.

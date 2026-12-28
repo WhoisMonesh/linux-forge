@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (oxide)
+# Fix Insecure Secret Config Flag (mail)
 
-Break/fix ticket for **`oxide`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/oxide.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/mail.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

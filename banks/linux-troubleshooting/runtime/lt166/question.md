@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (lattice)
+# Fix Broken fstab AutoMount Option (geo)
 
-Break/fix ticket for **`lattice`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-lattice.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-geo.conf`. Replace it with **`defaults,nofail`**.

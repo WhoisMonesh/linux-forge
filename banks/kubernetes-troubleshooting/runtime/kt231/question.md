@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (grpc)
 
-Kubernetes incident on **`grpc`**: fix `wrong-label` in `/opt/k8s-fix/svc-grpc.yaml` to `app: grpc`.
+Service **`grpc-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-grpc.yaml` points to `wrong-label` instead of `grpc`.
+
+Update the selector so it reads `app: grpc`.

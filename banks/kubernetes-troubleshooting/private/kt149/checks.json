@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed 16Mi",
+    "desc": "Removed faulty token `16Mi`",
     "kind": "file_contains",
     "points": 3,
     "path": "/opt/k8s-fix/oom-crm.yaml",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Fixed to memory: \"512Mi\"",
+    "desc": "Valid configuration `memory: \"512Mi\"`",
     "kind": "file_contains",
     "points": 5,
     "path": "/opt/k8s-fix/oom-crm.yaml",

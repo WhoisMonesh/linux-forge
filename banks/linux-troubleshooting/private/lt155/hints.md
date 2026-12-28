@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-glide.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-edge.conf` with `cat /etc/fstab.d/fix-edge.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

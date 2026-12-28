@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed BROKEN_DIRECTIVE on",
+    "desc": "Removed faulty token `BROKEN_DIRECTIVE on`",
     "kind": "file_contains",
     "points": 3,
     "path": "/etc/apache2/sites-enabled/fixsyn-auth.conf",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Contains ServerSignature Off",
+    "desc": "Valid configuration `ServerSignature Off`",
     "kind": "file_contains",
     "points": 5,
     "path": "/etc/apache2/sites-enabled/fixsyn-auth.conf",

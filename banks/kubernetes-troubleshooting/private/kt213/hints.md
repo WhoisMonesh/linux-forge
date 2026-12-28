@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-data.yaml` and replace `wrong-label` with `app: data`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-data.yaml`.
+
+---
+
+Replace `wrong-label` with `data`.

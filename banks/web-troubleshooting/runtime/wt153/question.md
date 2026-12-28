@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (fraud)
+# Fix Nginx Broken Directive Syntax (fraud)
 
-Production incident on **`fraud`**: `/etc/nginx/conf.d/fixsyn-fraud.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-fraud.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

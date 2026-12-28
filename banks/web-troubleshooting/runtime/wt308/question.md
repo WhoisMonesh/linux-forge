@@ -1,3 +1,3 @@
 # Fix Tomcat Insufficient 64m Heap OOM (files)
 
-Production incident on **`files`**: `/opt/tomcat-fix-files/bin/setenv.sh` contains a misconfiguration (`-Xmx64m`). Diagnose and repair it to `CATALINA_OPTS="-Xmx1024m"`.
+Tomcat for `files` crashes with **`java.lang.OutOfMemoryError: Java heap space`**. Raise `-Xmx64m` to **`-Xmx1024m`** in `/opt/tomcat-fix-files/bin/setenv.sh`.

@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (billing)
+# Fix Tomcat Invalid Connector Port (billing)
 
-Production incident on **`billing`**: `/opt/tomcat-fix-billing/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `billing` fails to bind because `/opt/tomcat-fix-billing/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

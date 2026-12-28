@@ -1,3 +1,6 @@
 ```bash
-sed -i 's|does-not-exist|image: nginx:1.27-alpine|g' /opt/k8s-fix/img-adm.yaml
+sed -i 's|does-not-exist|1.27-alpine|g' /opt/k8s-fix/img-adm.yaml
+cat /opt/k8s-fix/img-adm.yaml
 ```
+
+**Why:** Replacing `does-not-exist` with `1.27-alpine` restores valid configuration (`image: nginx:1.27-alpine`) without duplicating keys or corrupting the file.

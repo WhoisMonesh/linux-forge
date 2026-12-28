@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (bridge)
+# Fix Sysctl Forwarding Regression (blob)
 
-Break/fix ticket for **`bridge`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-bridge.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `blob` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-blob.conf`. Update it to **`ip_forward=1`**.

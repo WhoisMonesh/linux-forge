@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (falcon)
+# Fix SSH Root Login Enabled (crm)
 
-Break/fix ticket for **`falcon`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-falcon.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-crm.conf`. Change it to **`PermitRootLogin no`**.

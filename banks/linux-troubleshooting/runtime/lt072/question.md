@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (atlas)
+# Fix Insecure Secret Config Flag (batch)
 
-Break/fix ticket for **`atlas`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/atlas.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/batch.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

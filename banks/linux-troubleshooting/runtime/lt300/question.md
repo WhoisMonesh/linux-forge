@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (nimbus)
+# Fix Corrupt Cron Schedule Syntax (img)
 
-Break/fix ticket for **`nimbus`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-nimbus` to `0 * * * *`.
+Cron skipped job `img` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-img`. Change it to hourly **`0 * * * *`**.

@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed SSLEngine off",
+    "desc": "Removed faulty token `SSLEngine off`",
     "kind": "file_contains",
     "points": 3,
     "path": "/etc/apache2/sites-enabled/fixssl-audit.conf",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Contains SSLEngine on",
+    "desc": "Valid configuration `SSLEngine on`",
     "kind": "file_contains",
     "points": 5,
     "path": "/etc/apache2/sites-enabled/fixssl-audit.conf",

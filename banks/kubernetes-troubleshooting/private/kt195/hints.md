@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-bak.yaml` and replace `wrong-label` with `app: bak`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-bak.yaml`.
+
+---
+
+Replace `wrong-label` with `bak`.

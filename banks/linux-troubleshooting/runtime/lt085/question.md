@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (edge)
+# Fix Insecure Secret Config Flag (cms)
 
-Break/fix ticket for **`edge`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/edge.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/cms.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

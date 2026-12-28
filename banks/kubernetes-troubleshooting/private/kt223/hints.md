@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-fin.yaml` and replace `wrong-label` with `app: fin`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-fin.yaml`.
+
+---
+
+Replace `wrong-label` with `fin`.

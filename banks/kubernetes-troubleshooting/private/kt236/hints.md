@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-iam.yaml` and replace `wrong-label` with `app: iam`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-iam.yaml`.
+
+---
+
+Replace `wrong-label` with `iam`.

@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-beacon` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-bill` with `cat /etc/cron.d/fix-bill`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

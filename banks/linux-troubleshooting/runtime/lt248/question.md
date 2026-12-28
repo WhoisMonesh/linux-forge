@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (pilot)
+# Fix Sysctl Forwarding Regression (meta)
 
-Break/fix ticket for **`pilot`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-pilot.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `meta` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-meta.conf`. Update it to **`ip_forward=1`**.

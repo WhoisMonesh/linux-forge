@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (fiber)
+# Fix Corrupt Cron Schedule Syntax (cron)
 
-Break/fix ticket for **`fiber`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-fiber` to `0 * * * *`.
+Cron skipped job `cron` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-cron`. Change it to hourly **`0 * * * *`**.

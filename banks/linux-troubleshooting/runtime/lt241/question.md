@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (oasis)
+# Fix Sysctl Forwarding Regression (job)
 
-Break/fix ticket for **`oasis`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-oasis.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `job` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-job.conf`. Update it to **`ip_forward=1`**.

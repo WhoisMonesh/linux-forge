@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (grpc)
 
-Production incident on **`grpc`**: `/etc/apache2/sites-enabled/fixssl-grpc.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `grpc.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-grpc.conf`. Change it to **`SSLEngine on`**.

@@ -1,3 +1,3 @@
 # Fix Nginx 504 Gateway Timeout (helpdesk)
 
-Production incident on **`helpdesk`**: `/etc/nginx/conf.d/fix504-helpdesk.conf` contains a misconfiguration (`proxy_read_timeout 1s;`). Diagnose and repair it to `proxy_read_timeout 60s;`.
+Slow API calls on `helpdesk.internal` trigger **504 Gateway Timeout**. Raise `proxy_read_timeout` from `1s` to **`60s`** in `/etc/nginx/conf.d/fix504-helpdesk.conf`.

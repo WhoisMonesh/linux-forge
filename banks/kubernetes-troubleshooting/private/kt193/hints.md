@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-auth.yaml` and replace `wrong-label` with `app: auth`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-auth.yaml`.
+
+---
+
+Replace `wrong-label` with `auth`.

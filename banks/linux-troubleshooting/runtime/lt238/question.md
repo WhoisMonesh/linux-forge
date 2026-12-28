@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (nimbus)
+# Fix Sysctl Forwarding Regression (img)
 
-Break/fix ticket for **`nimbus`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-nimbus.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `img` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-img.conf`. Update it to **`ip_forward=1`**.

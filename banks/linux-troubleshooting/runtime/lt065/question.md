@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (gamma)
+# Fix Insecure Secret Config Flag (alert)
 
-Break/fix ticket for **`gamma`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/gamma.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/alert.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

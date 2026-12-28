@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 mkdir -p /etc/apache2/sites-enabled
 cat <<'EOF' > /etc/apache2/sites-enabled/fixsyn-graphql.conf
-BROKEN_DIRECTIVE on
+<VirtualHost *:80>
+    ServerName graphql.internal
+    DocumentRoot /var/www/graphql
+    BROKEN_DIRECTIVE on
+</VirtualHost>
 EOF

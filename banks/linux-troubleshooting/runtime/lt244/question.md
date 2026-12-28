@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (origin)
+# Fix Sysctl Forwarding Regression (log)
 
-Break/fix ticket for **`origin`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-origin.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `log` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-log.conf`. Update it to **`ip_forward=1`**.

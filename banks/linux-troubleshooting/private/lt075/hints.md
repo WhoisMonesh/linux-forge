@@ -1,1 +1,5 @@
-Inspect `/opt/fix-perm/carbon.env` and replace `SECRET_BAD=1` with `SECRET_SAFE=1`.
+Inspect `/opt/fix-perm/boot.env` with `cat /opt/fix-perm/boot.env`.
+
+---
+
+Replace `SECRET_BAD=1` with `SECRET_SAFE=1`.

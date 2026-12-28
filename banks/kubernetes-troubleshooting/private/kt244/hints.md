@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-log.yaml` and replace `wrong-label` with `app: log`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-log.yaml`.
+
+---
+
+Replace `wrong-label` with `log`.

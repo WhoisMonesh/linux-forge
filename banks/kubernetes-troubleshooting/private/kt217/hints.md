@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-edge.yaml` and replace `wrong-label` with `app: edge`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-edge.yaml`.
+
+---
+
+Replace `wrong-label` with `edge`.

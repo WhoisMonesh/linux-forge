@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (forms)
+# Fix Nginx Broken Directive Syntax (forms)
 
-Production incident on **`forms`**: `/etc/nginx/conf.d/fixsyn-forms.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-forms.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

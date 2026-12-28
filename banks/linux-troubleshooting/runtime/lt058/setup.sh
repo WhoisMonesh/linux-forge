@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 mkdir -p /etc/ssh/sshd_config.d
-cat <<'EOF' > /etc/ssh/sshd_config.d/fix-origin.conf
+cat <<'EOF' > /etc/ssh/sshd_config.d/fix-log.conf
+# SSH policy drop-in for log
 PermitRootLogin yes
+PasswordAuthentication no
+MaxAuthTries 3
 EOF

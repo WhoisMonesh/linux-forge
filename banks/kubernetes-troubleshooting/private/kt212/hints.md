@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-cron.yaml` and replace `wrong-label` with `app: cron`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-cron.yaml`.
+
+---
+
+Replace `wrong-label` with `cron`.

@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (oxide)
+# Fix Broken fstab AutoMount Option (mail)
 
-Break/fix ticket for **`oxide`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-oxide.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-mail.conf`. Replace it with **`defaults,nofail`**.

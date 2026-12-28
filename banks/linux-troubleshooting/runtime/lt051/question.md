@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (nexus)
+# Fix SSH Root Login Enabled (idx)
 
-Break/fix ticket for **`nexus`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-nexus.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-idx.conf`. Change it to **`PermitRootLogin no`**.

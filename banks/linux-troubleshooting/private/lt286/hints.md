@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-jet` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-flag` with `cat /etc/cron.d/fix-flag`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

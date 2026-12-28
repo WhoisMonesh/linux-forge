@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (finance)
+# Fix Tomcat Invalid Connector Port (finance)
 
-Production incident on **`finance`**: `/opt/tomcat-fix-finance/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `finance` fails to bind because `/opt/tomcat-fix-finance/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

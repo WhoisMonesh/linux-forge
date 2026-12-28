@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (forum)
+# Fix Nginx Broken Directive Syntax (forum)
 
-Production incident on **`forum`**: `/etc/nginx/conf.d/fixsyn-forum.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-forum.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-legacy.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-git.conf` with `cat /etc/fstab.d/fix-git.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

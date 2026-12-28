@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (phoenix)
+# Fix SSH Root Login Enabled (mesh)
 
-Break/fix ticket for **`phoenix`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-phoenix.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-mesh.conf`. Change it to **`PermitRootLogin no`**.

@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 mkdir -p /opt/tomcat-fix-crm/conf
 cat <<'EOF' > /opt/tomcat-fix-crm/conf/server.xml
-Connector port="0"
+<Server port="8005" shutdown="SHUTDOWN">
+  <Service name="Catalina">
+    <Connector port="0" protocol="HTTP/1.1" connectionTimeout="20000" />
+  </Service>
+</Server>
 EOF

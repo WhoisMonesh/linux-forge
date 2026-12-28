@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-cedar.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-bus.conf` with `cat /etc/fstab.d/fix-bus.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

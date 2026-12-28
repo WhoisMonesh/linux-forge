@@ -1,1 +1,5 @@
-Inspect `/etc/ssh/sshd_config.d/fix-flare.conf` and replace `PermitRootLogin yes` with `PermitRootLogin no`.
+Inspect `/etc/ssh/sshd_config.d/fix-data.conf` with `cat /etc/ssh/sshd_config.d/fix-data.conf`.
+
+---
+
+Replace `PermitRootLogin yes` with `PermitRootLogin no`.

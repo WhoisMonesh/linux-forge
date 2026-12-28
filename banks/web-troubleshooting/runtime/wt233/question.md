@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (fraud)
 
-Production incident on **`fraud`**: `/etc/apache2/sites-enabled/fixssl-fraud.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `fraud.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-fraud.conf`. Change it to **`SSLEngine on`**.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (cloud)
+# Fix Corrupt Cron Schedule Syntax (calc)
 
-Break/fix ticket for **`cloud`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-cloud` to `0 * * * *`.
+Cron skipped job `calc` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-calc`. Change it to hourly **`0 * * * *`**.

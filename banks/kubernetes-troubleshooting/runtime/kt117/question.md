@@ -1,3 +1,5 @@
 # Fix ImagePullBackOff Typo Tag (job)
 
-Kubernetes incident on **`job`**: fix `does-not-exist` in `/opt/k8s-fix/img-job.yaml` to `image: nginx:1.27-alpine`.
+Pod **`job-web`** is failing with **`ImagePullBackOff`** because `/opt/k8s-fix/img-job.yaml` references non-existent tag `nginx:does-not-exist`.
+
+Update the image tag to **`1.27-alpine`** so it reads `image: nginx:1.27-alpine`.

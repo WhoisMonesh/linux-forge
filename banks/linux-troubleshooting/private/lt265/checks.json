@@ -1,19 +1,19 @@
 [
   {
     "id": "gone",
-    "desc": "Removed INVALID_CRON",
+    "desc": "Removed faulty token `INVALID_CRON`",
     "kind": "file_contains",
     "points": 3,
-    "path": "/etc/cron.d/fix-cobalt",
+    "path": "/etc/cron.d/fix-cart",
     "contains": "INVALID_CRON",
     "absent": true
   },
   {
     "id": "ok",
-    "desc": "Fixed to 0 * * * *",
+    "desc": "Valid configuration `0 * * * *`",
     "kind": "file_contains",
     "points": 5,
-    "path": "/etc/cron.d/fix-cobalt",
+    "path": "/etc/cron.d/fix-cart",
     "contains": "0 * * * *"
   }
 ]

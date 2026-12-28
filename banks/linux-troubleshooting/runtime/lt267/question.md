@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (core)
+# Fix Corrupt Cron Schedule Syntax (cert)
 
-Break/fix ticket for **`core`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-core` to `0 * * * *`.
+Cron skipped job `cert` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-cert`. Change it to hourly **`0 * * * *`**.

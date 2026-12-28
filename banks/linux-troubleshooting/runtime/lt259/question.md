@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (beacon)
+# Fix Corrupt Cron Schedule Syntax (bill)
 
-Break/fix ticket for **`beacon`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-beacon` to `0 * * * *`.
+Cron skipped job `bill` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-bill`. Change it to hourly **`0 * * * *`**.

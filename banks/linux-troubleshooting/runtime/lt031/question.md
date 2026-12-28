@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (glide)
+# Fix SSH Root Login Enabled (edge)
 
-Break/fix ticket for **`glide`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-glide.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-edge.conf`. Change it to **`PermitRootLogin no`**.

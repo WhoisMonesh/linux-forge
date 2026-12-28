@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (lens)
+# Fix Broken fstab AutoMount Option (gql)
 
-Break/fix ticket for **`lens`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-lens.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-gql.conf`. Replace it with **`defaults,nofail`**.

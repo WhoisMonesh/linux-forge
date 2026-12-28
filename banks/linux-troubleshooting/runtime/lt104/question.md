@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (lattice)
+# Fix Insecure Secret Config Flag (geo)
 
-Break/fix ticket for **`lattice`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/lattice.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/geo.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

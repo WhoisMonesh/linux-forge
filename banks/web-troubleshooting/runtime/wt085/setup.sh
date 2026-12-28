@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 mkdir -p /etc/apache2/sites-enabled
 cat <<'EOF' > /etc/apache2/sites-enabled/fixsyn-assets.conf
-BROKEN_DIRECTIVE on
+<VirtualHost *:80>
+    ServerName assets.internal
+    DocumentRoot /var/www/assets
+    BROKEN_DIRECTIVE on
+</VirtualHost>
 EOF

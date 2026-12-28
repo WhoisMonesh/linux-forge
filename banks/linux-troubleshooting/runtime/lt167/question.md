@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (legacy)
+# Fix Broken fstab AutoMount Option (git)
 
-Break/fix ticket for **`legacy`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-legacy.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-git.conf`. Replace it with **`defaults,nofail`**.

@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (fin)
 
-Kubernetes incident on **`fin`**: fix `wrong-label` in `/opt/k8s-fix/svc-fin.yaml` to `app: fin`.
+Service **`fin-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-fin.yaml` points to `wrong-label` instead of `fin`.
+
+Update the selector so it reads `app: fin`.

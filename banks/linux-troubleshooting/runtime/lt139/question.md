@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (cipher)
+# Fix Broken fstab AutoMount Option (cache)
 
-Break/fix ticket for **`cipher`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-cipher.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-cache.conf`. Replace it with **`defaults,nofail`**.

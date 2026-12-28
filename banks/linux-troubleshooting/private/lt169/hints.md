@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-lunar.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-grpc.conf` with `cat /etc/fstab.d/fix-grpc.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

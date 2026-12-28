@@ -1,3 +1,3 @@
 # Fix Tomcat Insufficient 64m Heap OOM (checkout)
 
-Production incident on **`checkout`**: `/opt/tomcat-fix-checkout/bin/setenv.sh` contains a misconfiguration (`-Xmx64m`). Diagnose and repair it to `CATALINA_OPTS="-Xmx1024m"`.
+Tomcat for `checkout` crashes with **`java.lang.OutOfMemoryError: Java heap space`**. Raise `-Xmx64m` to **`-Xmx1024m`** in `/opt/tomcat-fix-checkout/bin/setenv.sh`.

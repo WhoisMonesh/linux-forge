@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (cdn)
+# Fix Tomcat Invalid Connector Port (cdn)
 
-Production incident on **`cdn`**: `/opt/tomcat-fix-cdn/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `cdn` fails to bind because `/opt/tomcat-fix-cdn/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

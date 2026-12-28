@@ -1,5 +1,5 @@
-Inspect `/etc/nginx/conf.d/fix504-hr.conf` to find `proxy_read_timeout 1s;`.
+Inspect `/etc/nginx/conf.d/fix504-hr.conf` with `cat /etc/nginx/conf.d/fix504-hr.conf`.
 
 ---
 
-Replace it with `proxy_read_timeout 60s;`.
+Replace `proxy_read_timeout 1s;` with `proxy_read_timeout 60s;`.

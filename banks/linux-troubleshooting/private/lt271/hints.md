@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-edge` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cms` with `cat /etc/cron.d/fix-cms`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

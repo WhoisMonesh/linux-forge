@@ -1,1 +1,5 @@
-Inspect `/etc/ssh/sshd_config.d/fix-epsilon.conf` and replace `PermitRootLogin yes` with `PermitRootLogin no`.
+Inspect `/etc/ssh/sshd_config.d/fix-app.conf` with `cat /etc/ssh/sshd_config.d/fix-app.conf`.
+
+---
+
+Replace `PermitRootLogin yes` with `PermitRootLogin no`.

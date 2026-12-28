@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (nova)
+# Fix Insecure Secret Config Flag (inv)
 
-Break/fix ticket for **`nova`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/nova.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/inv.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

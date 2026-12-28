@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-horizon` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-fed` with `cat /etc/cron.d/fix-fed`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

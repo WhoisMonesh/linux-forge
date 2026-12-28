@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (gamma)
+# Fix Sysctl Forwarding Regression (alert)
 
-Break/fix ticket for **`gamma`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-gamma.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `alert` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-alert.conf`. Update it to **`ip_forward=1`**.

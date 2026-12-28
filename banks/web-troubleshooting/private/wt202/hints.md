@@ -1,5 +1,5 @@
-Inspect `/etc/apache2/sites-enabled/fixssl-admin.conf` to find `SSLEngine off`.
+Inspect `/etc/apache2/sites-enabled/fixssl-admin.conf` with `cat /etc/apache2/sites-enabled/fixssl-admin.conf`.
 
 ---
 
-Replace it with `SSLEngine on`.
+Replace `SSLEngine off` with `SSLEngine on`.

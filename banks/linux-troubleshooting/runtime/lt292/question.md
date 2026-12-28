@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (lens)
+# Fix Corrupt Cron Schedule Syntax (gql)
 
-Break/fix ticket for **`lens`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-lens` to `0 * * * *`.
+Cron skipped job `gql` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-gql`. Change it to hourly **`0 * * * *`**.

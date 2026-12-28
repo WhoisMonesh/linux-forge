@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-pilot` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-meta` with `cat /etc/cron.d/fix-meta`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

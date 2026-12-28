@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (cipher)
+# Fix Insecure Secret Config Flag (cache)
 
-Break/fix ticket for **`cipher`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/cipher.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/cache.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

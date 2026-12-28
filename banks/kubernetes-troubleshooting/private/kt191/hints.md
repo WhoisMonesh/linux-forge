@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-app.yaml` and replace `wrong-label` with `app: app`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-app.yaml`.
+
+---
+
+Replace `wrong-label` with `app`.

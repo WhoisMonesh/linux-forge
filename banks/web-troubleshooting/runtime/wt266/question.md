@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (export)
+# Fix Tomcat Invalid Connector Port (export)
 
-Production incident on **`export`**: `/opt/tomcat-fix-export/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `export` fails to bind because `/opt/tomcat-fix-export/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

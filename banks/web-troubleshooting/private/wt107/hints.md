@@ -1,5 +1,5 @@
-Inspect `/etc/apache2/sites-enabled/fixsyn-feed.conf` to find `BROKEN_DIRECTIVE on`.
+Inspect `/etc/apache2/sites-enabled/fixsyn-feed.conf` with `cat /etc/apache2/sites-enabled/fixsyn-feed.conf`.
 
 ---
 
-Replace it with `ServerSignature Off`.
+Replace `BROKEN_DIRECTIVE on` with `ServerSignature Off`.

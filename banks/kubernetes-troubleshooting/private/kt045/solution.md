@@ -1,3 +1,6 @@
 ```bash
-sed -i 's|broken_cmd|command: ["/bin/sh"]|g' /opt/k8s-fix/crash-grpc.yaml
+sed -i 's|broken_cmd|sh|g' /opt/k8s-fix/crash-grpc.yaml
+cat /opt/k8s-fix/crash-grpc.yaml
 ```
+
+**Why:** Replacing `broken_cmd` with `sh` restores valid configuration (`command: ["/bin/sh"]`) without duplicating keys or corrupting the file.

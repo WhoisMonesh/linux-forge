@@ -1,5 +1,5 @@
-Inspect `/opt/tomcat-fix-config/bin/setenv.sh` to find `-Xmx64m`.
+Inspect `/opt/tomcat-fix-config/bin/setenv.sh` with `cat /opt/tomcat-fix-config/bin/setenv.sh`.
 
 ---
 
-Replace it with `CATALINA_OPTS="-Xmx1024m"`.
+Replace `-Xmx64m` with `-Xmx1024m`.

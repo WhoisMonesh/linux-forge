@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (chat)
+# Fix Nginx Broken Directive Syntax (chat)
 
-Production incident on **`chat`**: `/etc/nginx/conf.d/fixsyn-chat.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-chat.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

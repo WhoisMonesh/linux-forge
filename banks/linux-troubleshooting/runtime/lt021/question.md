@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (drift)
+# Fix SSH Root Login Enabled (ci)
 
-Break/fix ticket for **`drift`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-drift.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-ci.conf`. Change it to **`PermitRootLogin no`**.

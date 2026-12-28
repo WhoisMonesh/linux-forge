@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-cloud` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-calc` with `cat /etc/cron.d/fix-calc`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

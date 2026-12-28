@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (api)
+# Fix Nginx Broken Directive Syntax (api)
 
-Production incident on **`api`**: `/etc/nginx/conf.d/fixsyn-api.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-api.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

@@ -1,1 +1,5 @@
-Inspect `/opt/fix-perm/atlas.env` and replace `SECRET_BAD=1` with `SECRET_SAFE=1`.
+Inspect `/opt/fix-perm/batch.env` with `cat /opt/fix-perm/batch.env`.
+
+---
+
+Replace `SECRET_BAD=1` with `SECRET_SAFE=1`.

@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (kite)
+# Fix Broken fstab AutoMount Option (form)
 
-Break/fix ticket for **`kite`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-kite.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-form.conf`. Replace it with **`defaults,nofail`**.

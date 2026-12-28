@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (audit)
+# Fix Tomcat Invalid Connector Port (audit)
 
-Production incident on **`audit`**: `/opt/tomcat-fix-audit/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `audit` fails to bind because `/opt/tomcat-fix-audit/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

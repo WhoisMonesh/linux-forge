@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/img-meta.yaml` and replace `does-not-exist` with `image: nginx:1.27-alpine`.
+Check `/opt/k8s-fix/img-meta.yaml` for the `image:` field.
+
+---
+
+Replace `does-not-exist` with `1.27-alpine`.

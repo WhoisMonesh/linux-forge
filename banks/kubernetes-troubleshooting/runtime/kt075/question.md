@@ -1,3 +1,5 @@
 # Fix ImagePullBackOff Typo Tag (boot)
 
-Kubernetes incident on **`boot`**: fix `does-not-exist` in `/opt/k8s-fix/img-boot.yaml` to `image: nginx:1.27-alpine`.
+Pod **`boot-web`** is failing with **`ImagePullBackOff`** because `/opt/k8s-fix/img-boot.yaml` references non-existent tag `nginx:does-not-exist`.
+
+Update the image tag to **`1.27-alpine`** so it reads `image: nginx:1.27-alpine`.

@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 mkdir -p /opt/fix-perm
-cat <<'EOF' > /opt/fix-perm/epsilon.env
+cat <<'EOF' > /opt/fix-perm/app.env
+# Runtime env for app
+APP_ENV=production
 SECRET_BAD=1
+LOG_LEVEL=info
 EOF

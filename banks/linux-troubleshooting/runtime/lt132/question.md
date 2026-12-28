@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (omega)
+# Fix Broken fstab AutoMount Option (auto)
 
-Break/fix ticket for **`omega`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-omega.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-auto.conf`. Replace it with **`defaults,nofail`**.

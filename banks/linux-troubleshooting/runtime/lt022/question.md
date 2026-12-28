@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (echo)
+# Fix SSH Root Login Enabled (cli)
 
-Break/fix ticket for **`echo`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-echo.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-cli.conf`. Change it to **`PermitRootLogin no`**.

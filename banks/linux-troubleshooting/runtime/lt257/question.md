@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (apex)
+# Fix Corrupt Cron Schedule Syntax (bak)
 
-Break/fix ticket for **`apex`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-apex` to `0 * * * *`.
+Cron skipped job `bak` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-bak`. Change it to hourly **`0 * * * *`**.

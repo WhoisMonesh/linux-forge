@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (file)
 
-Kubernetes incident on **`file`**: fix `wrong-label` in `/opt/k8s-fix/svc-file.yaml` to `app: file`.
+Service **`file-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-file.yaml` points to `wrong-label` instead of `file`.
+
+Update the selector so it reads `app: file`.

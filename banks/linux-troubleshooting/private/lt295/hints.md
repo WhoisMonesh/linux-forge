@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-meadow` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-ha` with `cat /etc/cron.d/fix-ha`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

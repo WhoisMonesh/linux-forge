@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (ember)
+# Fix SSH Root Login Enabled (core)
 
-Break/fix ticket for **`ember`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-ember.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-core.conf`. Change it to **`PermitRootLogin no`**.

@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (lattice)
+# Fix Sysctl Forwarding Regression (geo)
 
-Break/fix ticket for **`lattice`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-lattice.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `geo` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-geo.conf`. Update it to **`ip_forward=1`**.

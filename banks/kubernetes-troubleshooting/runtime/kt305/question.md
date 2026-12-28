@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (kiosk)
 
-Kubernetes incident on **`kiosk`**: fix `privileged: true` in `/opt/k8s-fix/sec-kiosk.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-kiosk.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

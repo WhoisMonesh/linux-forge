@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (beacon)
+# Fix Broken fstab AutoMount Option (bill)
 
-Break/fix ticket for **`beacon`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-beacon.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-bill.conf`. Replace it with **`defaults,nofail`**.

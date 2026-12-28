@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-batch.yaml` and replace `wrong-label` with `app: batch`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-batch.yaml`.
+
+---
+
+Replace `wrong-label` with `batch`.

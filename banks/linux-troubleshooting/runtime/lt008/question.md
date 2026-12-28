@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (omega)
+# Fix SSH Root Login Enabled (auto)
 
-Break/fix ticket for **`omega`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-omega.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-auto.conf`. Change it to **`PermitRootLogin no`**.

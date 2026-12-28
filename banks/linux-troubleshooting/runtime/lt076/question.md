@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (cedar)
+# Fix Insecure Secret Config Flag (bus)
 
-Break/fix ticket for **`cedar`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/cedar.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/bus.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

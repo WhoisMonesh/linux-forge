@@ -1,3 +1,3 @@
 # Fix Tomcat Insufficient 64m Heap OOM (admin)
 
-Production incident on **`admin`**: `/opt/tomcat-fix-admin/bin/setenv.sh` contains a misconfiguration (`-Xmx64m`). Diagnose and repair it to `CATALINA_OPTS="-Xmx1024m"`.
+Tomcat for `admin` crashes with **`java.lang.OutOfMemoryError: Java heap space`**. Raise `-Xmx64m` to **`-Xmx1024m`** in `/opt/tomcat-fix-admin/bin/setenv.sh`.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (beta)
+# Fix Corrupt Cron Schedule Syntax (adm)
 
-Break/fix ticket for **`beta`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-beta` to `0 * * * *`.
+Cron skipped job `adm` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-adm`. Change it to hourly **`0 * * * *`**.

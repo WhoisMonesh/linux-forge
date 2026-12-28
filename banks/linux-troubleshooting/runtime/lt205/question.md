@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (core)
+# Fix Sysctl Forwarding Regression (cert)
 
-Break/fix ticket for **`core`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-core.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `cert` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-cert.conf`. Update it to **`ip_forward=1`**.

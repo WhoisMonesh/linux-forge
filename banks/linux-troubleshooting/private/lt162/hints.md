@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-jet.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-flag.conf` with `cat /etc/fstab.d/fix-flag.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

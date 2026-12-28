@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (beacon)
+# Fix Insecure Secret Config Flag (bill)
 
-Break/fix ticket for **`beacon`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/beacon.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/bill.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

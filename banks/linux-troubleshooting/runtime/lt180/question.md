@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (onyx)
+# Fix Broken fstab AutoMount Option (key)
 
-Break/fix ticket for **`onyx`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-onyx.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-key.conf`. Replace it with **`defaults,nofail`**.

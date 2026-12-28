@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (downloads)
+# Fix Tomcat Invalid Connector Port (downloads)
 
-Production incident on **`downloads`**: `/opt/tomcat-fix-downloads/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `downloads` fails to bind because `/opt/tomcat-fix-downloads/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

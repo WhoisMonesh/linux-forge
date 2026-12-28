@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (helix)
+# Fix Sysctl Forwarding Regression (exp)
 
-Break/fix ticket for **`helix`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-helix.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `exp` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-exp.conf`. Update it to **`ip_forward=1`**.

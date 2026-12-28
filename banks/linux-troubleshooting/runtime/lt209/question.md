@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (edge)
+# Fix Sysctl Forwarding Regression (cms)
 
-Break/fix ticket for **`edge`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-edge.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `cms` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-cms.conf`. Update it to **`ip_forward=1`**.

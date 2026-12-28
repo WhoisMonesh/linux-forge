@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (drift)
+# Fix Corrupt Cron Schedule Syntax (ci)
 
-Break/fix ticket for **`drift`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-drift` to `0 * * * *`.
+Cron skipped job `ci` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-ci`. Change it to hourly **`0 * * * *`**.

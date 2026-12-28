@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (audit)
 
-Production incident on **`audit`**: `/etc/apache2/sites-enabled/fixssl-audit.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `audit.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-audit.conf`. Change it to **`SSLEngine on`**.

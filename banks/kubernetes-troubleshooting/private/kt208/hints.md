@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-cli.yaml` and replace `wrong-label` with `app: cli`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-cli.yaml`.
+
+---
+
+Replace `wrong-label` with `cli`.

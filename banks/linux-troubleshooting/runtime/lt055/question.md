@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (oasis)
+# Fix SSH Root Login Enabled (job)
 
-Break/fix ticket for **`oasis`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-oasis.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-job.conf`. Change it to **`PermitRootLogin no`**.

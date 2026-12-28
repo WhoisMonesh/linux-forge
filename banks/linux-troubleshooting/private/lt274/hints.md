@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-fiber` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cron` with `cat /etc/cron.d/fix-cron`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

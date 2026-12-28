@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (meteor)
+# Fix Sysctl Forwarding Regression (iam)
 
-Break/fix ticket for **`meteor`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-meteor.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `iam` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-iam.conf`. Update it to **`ip_forward=1`**.

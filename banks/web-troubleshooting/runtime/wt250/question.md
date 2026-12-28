@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (booking)
+# Fix Tomcat Invalid Connector Port (booking)
 
-Production incident on **`booking`**: `/opt/tomcat-fix-booking/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `booking` fails to bind because `/opt/tomcat-fix-booking/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

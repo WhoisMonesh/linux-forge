@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (idx)
 
-Kubernetes incident on **`idx`**: fix `wrong-label` in `/opt/k8s-fix/svc-idx.yaml` to `app: idx`.
+Service **`idx-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-idx.yaml` points to `wrong-label` instead of `idx`.
+
+Update the selector so it reads `app: idx`.

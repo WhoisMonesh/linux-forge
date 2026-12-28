@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (calc)
 
-Kubernetes incident on **`calc`**: fix `privileged: true` in `/opt/k8s-fix/sec-calc.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-calc.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

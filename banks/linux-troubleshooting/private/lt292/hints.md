@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-lens` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-gql` with `cat /etc/cron.d/fix-gql`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

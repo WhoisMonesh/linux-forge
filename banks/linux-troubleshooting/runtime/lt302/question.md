@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (nova)
+# Fix Corrupt Cron Schedule Syntax (inv)
 
-Break/fix ticket for **`nova`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-nova` to `0 * * * *`.
+Cron skipped job `inv` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-inv`. Change it to hourly **`0 * * * *`**.

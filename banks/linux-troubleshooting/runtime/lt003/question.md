@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (gamma)
+# Fix SSH Root Login Enabled (alert)
 
-Break/fix ticket for **`gamma`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-gamma.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-alert.conf`. Change it to **`PermitRootLogin no`**.

@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (mesh)
+# Fix Sysctl Forwarding Regression (hr)
 
-Break/fix ticket for **`mesh`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-mesh.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `hr` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-hr.conf`. Update it to **`ip_forward=1`**.

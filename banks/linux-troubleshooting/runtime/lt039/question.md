@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (kernel)
+# Fix SSH Root Login Enabled (flow)
 
-Break/fix ticket for **`kernel`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-kernel.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-flow.conf`. Change it to **`PermitRootLogin no`**.

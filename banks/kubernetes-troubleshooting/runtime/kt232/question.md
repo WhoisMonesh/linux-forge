@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (gw)
 
-Kubernetes incident on **`gw`**: fix `wrong-label` in `/opt/k8s-fix/svc-gw.yaml` to `app: gw`.
+Service **`gw-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-gw.yaml` points to `wrong-label` instead of `gw`.
+
+Update the selector so it reads `app: gw`.

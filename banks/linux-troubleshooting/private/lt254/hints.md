@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-zeta` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-arch` with `cat /etc/cron.d/fix-arch`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

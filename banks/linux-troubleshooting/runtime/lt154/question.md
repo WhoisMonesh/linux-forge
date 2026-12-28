@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (fusion)
+# Fix Broken fstab AutoMount Option (docs)
 
-Break/fix ticket for **`fusion`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-fusion.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-docs.conf`. Replace it with **`defaults,nofail`**.

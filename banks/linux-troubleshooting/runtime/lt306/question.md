@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (origin)
+# Fix Corrupt Cron Schedule Syntax (log)
 
-Break/fix ticket for **`origin`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-origin` to `0 * * * *`.
+Cron skipped job `log` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-log`. Change it to hourly **`0 * * * *`**.

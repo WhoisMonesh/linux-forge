@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (bridge)
+# Fix SSH Root Login Enabled (blob)
 
-Break/fix ticket for **`bridge`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-bridge.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-blob.conf`. Change it to **`PermitRootLogin no`**.

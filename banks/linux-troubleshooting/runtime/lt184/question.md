@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (peak)
+# Fix Broken fstab AutoMount Option (map)
 
-Break/fix ticket for **`peak`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-peak.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-map.conf`. Replace it with **`defaults,nofail`**.

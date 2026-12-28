@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (helix)
+# Fix Corrupt Cron Schedule Syntax (exp)
 
-Break/fix ticket for **`helix`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-helix` to `0 * * * *`.
+Cron skipped job `exp` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-exp`. Change it to hourly **`0 * * * *`**.

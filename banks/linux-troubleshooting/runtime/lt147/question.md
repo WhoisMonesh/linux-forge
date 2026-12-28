@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (edge)
+# Fix Broken fstab AutoMount Option (cms)
 
-Break/fix ticket for **`edge`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-edge.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-cms.conf`. Replace it with **`defaults,nofail`**.

@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 mkdir -p /etc/fstab.d
-cat <<'EOF' > /etc/fstab.d/fix-flare.conf
-UUID=bad-flare /mnt/flare ext4 invalid_opt 0 0
+cat <<'EOF' > /etc/fstab.d/fix-data.conf
+# Data mount for data
+UUID=bad-data /mnt/data ext4 invalid_opt 0 0
 EOF

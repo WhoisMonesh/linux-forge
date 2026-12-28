@@ -1,1 +1,5 @@
-Inspect `/opt/fix-perm/apex.env` and replace `SECRET_BAD=1` with `SECRET_SAFE=1`.
+Inspect `/opt/fix-perm/bak.env` with `cat /opt/fix-perm/bak.env`.
+
+---
+
+Replace `SECRET_BAD=1` with `SECRET_SAFE=1`.

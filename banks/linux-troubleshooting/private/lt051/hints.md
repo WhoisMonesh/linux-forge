@@ -1,1 +1,5 @@
-Inspect `/etc/ssh/sshd_config.d/fix-nexus.conf` and replace `PermitRootLogin yes` with `PermitRootLogin no`.
+Inspect `/etc/ssh/sshd_config.d/fix-idx.conf` with `cat /etc/ssh/sshd_config.d/fix-idx.conf`.
+
+---
+
+Replace `PermitRootLogin yes` with `PermitRootLogin no`.

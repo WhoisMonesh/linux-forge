@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (carbon)
+# Fix SSH Root Login Enabled (boot)
 
-Break/fix ticket for **`carbon`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-carbon.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-boot.conf`. Change it to **`PermitRootLogin no`**.

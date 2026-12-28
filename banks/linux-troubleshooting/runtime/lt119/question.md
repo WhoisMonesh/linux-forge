@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (orbit)
+# Fix Insecure Secret Config Flag (kiosk)
 
-Break/fix ticket for **`orbit`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/orbit.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/kiosk.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

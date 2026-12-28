@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (audit)
+# Fix Nginx Broken Directive Syntax (audit)
 
-Production incident on **`audit`**: `/etc/nginx/conf.d/fixsyn-audit.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-audit.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

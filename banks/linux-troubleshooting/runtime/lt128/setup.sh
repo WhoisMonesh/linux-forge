@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 mkdir -p /etc/fstab.d
-cat <<'EOF' > /etc/fstab.d/fix-delta.conf
-UUID=bad-delta /mnt/delta ext4 invalid_opt 0 0
+cat <<'EOF' > /etc/fstab.d/fix-api.conf
+# Data mount for api
+UUID=bad-api /mnt/api ext4 invalid_opt 0 0
 EOF

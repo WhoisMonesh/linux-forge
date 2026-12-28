@@ -1,1 +1,5 @@
-Inspect `/etc/ssh/sshd_config.d/fix-legacy.conf` and replace `PermitRootLogin yes` with `PermitRootLogin no`.
+Inspect `/etc/ssh/sshd_config.d/fix-git.conf` with `cat /etc/ssh/sshd_config.d/fix-git.conf`.
+
+---
+
+Replace `PermitRootLogin yes` with `PermitRootLogin no`.

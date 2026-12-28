@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (cloud)
+# Fix Insecure Secret Config Flag (calc)
 
-Break/fix ticket for **`cloud`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/cloud.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/calc.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

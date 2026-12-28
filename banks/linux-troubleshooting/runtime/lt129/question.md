@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (epsilon)
+# Fix Broken fstab AutoMount Option (app)
 
-Break/fix ticket for **`epsilon`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-epsilon.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-app.conf`. Replace it with **`defaults,nofail`**.

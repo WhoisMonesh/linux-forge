@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 mkdir -p /opt/fix-perm
-cat <<'EOF' > /opt/fix-perm/delta.env
+cat <<'EOF' > /opt/fix-perm/api.env
+# Runtime env for api
+APP_ENV=production
 SECRET_BAD=1
+LOG_LEVEL=info
 EOF

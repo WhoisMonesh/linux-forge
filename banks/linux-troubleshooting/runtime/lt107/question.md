@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (lunar)
+# Fix Insecure Secret Config Flag (grpc)
 
-Break/fix ticket for **`lunar`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/lunar.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/grpc.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

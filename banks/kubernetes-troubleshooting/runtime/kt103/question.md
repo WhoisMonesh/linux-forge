@@ -1,3 +1,5 @@
 # Fix ImagePullBackOff Typo Tag (fw)
 
-Kubernetes incident on **`fw`**: fix `does-not-exist` in `/opt/k8s-fix/img-fw.yaml` to `image: nginx:1.27-alpine`.
+Pod **`fw-web`** is failing with **`ImagePullBackOff`** because `/opt/k8s-fix/img-fw.yaml` references non-existent tag `nginx:does-not-exist`.
+
+Update the image tag to **`1.27-alpine`** so it reads `image: nginx:1.27-alpine`.

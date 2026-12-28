@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (horizon)
+# Fix Insecure Secret Config Flag (fed)
 
-Break/fix ticket for **`horizon`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/horizon.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/fed.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

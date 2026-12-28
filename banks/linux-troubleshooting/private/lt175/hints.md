@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-nexus.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-idx.conf` with `cat /etc/fstab.d/fix-idx.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (ing)
 
-Kubernetes incident on **`ing`**: fix `privileged: true` in `/opt/k8s-fix/sec-ing.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-ing.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

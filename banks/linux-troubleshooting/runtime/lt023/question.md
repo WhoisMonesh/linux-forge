@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (edge)
+# Fix SSH Root Login Enabled (cms)
 
-Break/fix ticket for **`edge`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-edge.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-cms.conf`. Change it to **`PermitRootLogin no`**.

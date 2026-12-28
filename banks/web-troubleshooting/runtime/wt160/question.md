@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (identity)
+# Fix Nginx Broken Directive Syntax (identity)
 
-Production incident on **`identity`**: `/etc/nginx/conf.d/fixsyn-identity.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-identity.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

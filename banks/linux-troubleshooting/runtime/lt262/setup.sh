@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 mkdir -p /etc/cron.d
-cat <<'EOF' > /etc/cron.d/fix-cedar
-INVALID_CRON root /usr/local/bin/cedar.sh
+cat <<'EOF' > /etc/cron.d/fix-bus
+# Scheduled maintenance for bus
+INVALID_CRON root /usr/local/bin/bus.sh
 EOF

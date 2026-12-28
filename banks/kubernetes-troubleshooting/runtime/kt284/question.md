@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (file)
 
-Kubernetes incident on **`file`**: fix `privileged: true` in `/opt/k8s-fix/sec-file.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-file.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

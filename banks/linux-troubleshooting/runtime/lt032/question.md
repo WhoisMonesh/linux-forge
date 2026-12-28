@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (granite)
+# Fix SSH Root Login Enabled (etl)
 
-Break/fix ticket for **`granite`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-granite.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-etl.conf`. Change it to **`PermitRootLogin no`**.

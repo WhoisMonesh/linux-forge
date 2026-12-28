@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-oasis` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-job` with `cat /etc/cron.d/fix-job`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

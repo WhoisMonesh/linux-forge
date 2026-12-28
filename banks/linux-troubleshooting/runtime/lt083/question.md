@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (drift)
+# Fix Insecure Secret Config Flag (ci)
 
-Break/fix ticket for **`drift`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/drift.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/ci.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

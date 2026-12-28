@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (cobalt)
+# Fix SSH Root Login Enabled (cart)
 
-Break/fix ticket for **`cobalt`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-cobalt.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-cart.conf`. Change it to **`PermitRootLogin no`**.

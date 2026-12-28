@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (helpdesk)
 
-Production incident on **`helpdesk`**: `/etc/apache2/sites-enabled/fixssl-helpdesk.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `helpdesk.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-helpdesk.conf`. Change it to **`SSLEngine on`**.

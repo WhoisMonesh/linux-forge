@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (theta)
+# Fix Corrupt Cron Schedule Syntax (auth)
 
-Break/fix ticket for **`theta`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-theta` to `0 * * * *`.
+Cron skipped job `auth` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-auth`. Change it to hourly **`0 * * * *`**.

@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (catalog)
+# Fix Nginx Broken Directive Syntax (catalog)
 
-Production incident on **`catalog`**: `/etc/nginx/conf.d/fixsyn-catalog.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-catalog.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

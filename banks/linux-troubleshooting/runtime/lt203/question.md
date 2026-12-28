@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (cobalt)
+# Fix Sysctl Forwarding Regression (cart)
 
-Break/fix ticket for **`cobalt`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-cobalt.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `cart` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-cart.conf`. Update it to **`ip_forward=1`**.

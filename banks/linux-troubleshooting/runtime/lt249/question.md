@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (alpha)
+# Fix Corrupt Cron Schedule Syntax (acct)
 
-Break/fix ticket for **`alpha`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-alpha` to `0 * * * *`.
+Cron skipped job `acct` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-acct`. Change it to hourly **`0 * * * *`**.

@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (mesh)
+# Fix Insecure Secret Config Flag (hr)
 
-Break/fix ticket for **`mesh`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/mesh.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/hr.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

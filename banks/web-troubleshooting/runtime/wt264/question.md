@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (erp)
+# Fix Tomcat Invalid Connector Port (erp)
 
-Production incident on **`erp`**: `/opt/tomcat-fix-erp/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `erp` fails to bind because `/opt/tomcat-fix-erp/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-arch.yaml` and replace `wrong-label` with `app: arch`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-arch.yaml`.
+
+---
+
+Replace `wrong-label` with `arch`.

@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (alpha)
+# Fix Insecure Secret Config Flag (acct)
 
-Break/fix ticket for **`alpha`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/alpha.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/acct.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 mkdir -p /etc/apache2/sites-enabled
 cat <<'EOF' > /etc/apache2/sites-enabled/fixsyn-billing.conf
-BROKEN_DIRECTIVE on
+<VirtualHost *:80>
+    ServerName billing.internal
+    DocumentRoot /var/www/billing
+    BROKEN_DIRECTIVE on
+</VirtualHost>
 EOF

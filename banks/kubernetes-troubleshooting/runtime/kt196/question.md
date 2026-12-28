@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (batch)
 
-Kubernetes incident on **`batch`**: fix `wrong-label` in `/opt/k8s-fix/svc-batch.yaml` to `app: batch`.
+Service **`batch-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-batch.yaml` points to `wrong-label` instead of `batch`.
+
+Update the selector so it reads `app: batch`.

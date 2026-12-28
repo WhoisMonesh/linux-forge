@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 mkdir -p /etc/ssh/sshd_config.d
-cat <<'EOF' > /etc/ssh/sshd_config.d/fix-legacy.conf
+cat <<'EOF' > /etc/ssh/sshd_config.d/fix-git.conf
+# SSH policy drop-in for git
 PermitRootLogin yes
+PasswordAuthentication no
+MaxAuthTries 3
 EOF

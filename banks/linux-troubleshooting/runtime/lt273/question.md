@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (falcon)
+# Fix Corrupt Cron Schedule Syntax (crm)
 
-Break/fix ticket for **`falcon`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-falcon` to `0 * * * *`.
+Cron skipped job `crm` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-crm`. Change it to hourly **`0 * * * *`**.

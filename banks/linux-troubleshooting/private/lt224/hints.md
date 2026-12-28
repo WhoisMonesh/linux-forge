@@ -1,1 +1,5 @@
-Inspect `/etc/sysctl.d/fix-jet.conf` and replace `ip_forward=0` with `net.ipv4.ip_forward=1`.
+Inspect `/etc/sysctl.d/fix-flag.conf` with `cat /etc/sysctl.d/fix-flag.conf`.
+
+---
+
+Replace `ip_forward=0` with `ip_forward=1`.

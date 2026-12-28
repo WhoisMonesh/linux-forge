@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (alpha)
+# Fix Broken fstab AutoMount Option (acct)
 
-Break/fix ticket for **`alpha`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-alpha.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-acct.conf`. Replace it with **`defaults,nofail`**.

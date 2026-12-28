@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (fraud)
+# Fix Tomcat Invalid Connector Port (fraud)
 
-Production incident on **`fraud`**: `/opt/tomcat-fix-fraud/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `fraud` fails to bind because `/opt/tomcat-fix-fraud/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (gamma)
+# Fix Broken fstab AutoMount Option (alert)
 
-Break/fix ticket for **`gamma`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-gamma.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-alert.conf`. Replace it with **`defaults,nofail`**.

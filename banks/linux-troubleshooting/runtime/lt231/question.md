@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (lunar)
+# Fix Sysctl Forwarding Regression (grpc)
 
-Break/fix ticket for **`lunar`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-lunar.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `grpc` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-grpc.conf`. Update it to **`ip_forward=1`**.

@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (forge)
+# Fix Broken fstab AutoMount Option (db)
 
-Break/fix ticket for **`forge`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-forge.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-db.conf`. Replace it with **`defaults,nofail`**.

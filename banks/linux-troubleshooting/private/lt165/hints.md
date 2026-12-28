@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-lantern.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-fw.conf` with `cat /etc/fstab.d/fix-fw.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (beacon)
+# Fix SSH Root Login Enabled (bill)
 
-Break/fix ticket for **`beacon`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-beacon.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-bill.conf`. Change it to **`PermitRootLogin no`**.

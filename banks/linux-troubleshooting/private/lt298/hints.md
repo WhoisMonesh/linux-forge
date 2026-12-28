@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-meteor` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-iam` with `cat /etc/cron.d/fix-iam`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

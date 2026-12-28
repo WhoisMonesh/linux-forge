@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-echo` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cli` with `cat /etc/cron.d/fix-cli`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

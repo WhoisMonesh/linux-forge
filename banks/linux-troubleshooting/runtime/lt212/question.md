@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (fiber)
+# Fix Sysctl Forwarding Regression (cron)
 
-Break/fix ticket for **`fiber`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-fiber.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `cron` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-cron.conf`. Update it to **`ip_forward=1`**.

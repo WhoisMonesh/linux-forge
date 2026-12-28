@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (lantern)
+# Fix Insecure Secret Config Flag (fw)
 
-Break/fix ticket for **`lantern`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/lantern.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/fw.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

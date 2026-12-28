@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (hr)
+# Fix Tomcat Invalid Connector Port (hr)
 
-Production incident on **`hr`**: `/opt/tomcat-fix-hr/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `hr` fails to bind because `/opt/tomcat-fix-hr/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

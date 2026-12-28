@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-chat.yaml` and replace `wrong-label` with `app: chat`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-chat.yaml`.
+
+---
+
+Replace `wrong-label` with `chat`.

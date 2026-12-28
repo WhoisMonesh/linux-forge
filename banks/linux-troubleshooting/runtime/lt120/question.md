@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (origin)
+# Fix Insecure Secret Config Flag (log)
 
-Break/fix ticket for **`origin`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/origin.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/log.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

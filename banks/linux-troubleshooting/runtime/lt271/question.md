@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (edge)
+# Fix Corrupt Cron Schedule Syntax (cms)
 
-Break/fix ticket for **`edge`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-edge` to `0 * * * *`.
+Cron skipped job `cms` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-cms`. Change it to hourly **`0 * * * *`**.

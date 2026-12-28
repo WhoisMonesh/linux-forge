@@ -1,19 +1,19 @@
 [
   {
     "id": "gone",
-    "desc": "Removed ip_forward=0",
+    "desc": "Removed faulty token `ip_forward=0`",
     "kind": "file_contains",
     "points": 3,
-    "path": "/etc/sysctl.d/fix-flare.conf",
+    "path": "/etc/sysctl.d/fix-data.conf",
     "contains": "ip_forward=0",
     "absent": true
   },
   {
     "id": "ok",
-    "desc": "Fixed to net.ipv4.ip_forward=1",
+    "desc": "Valid configuration `net.ipv4.ip_forward=1`",
     "kind": "file_contains",
     "points": 5,
-    "path": "/etc/sysctl.d/fix-flare.conf",
+    "path": "/etc/sysctl.d/fix-data.conf",
     "contains": "net.ipv4.ip_forward=1"
   }
 ]

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (omega)
+# Fix Corrupt Cron Schedule Syntax (auto)
 
-Break/fix ticket for **`omega`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-omega` to `0 * * * *`.
+Cron skipped job `auto` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-auto`. Change it to hourly **`0 * * * *`**.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (peak)
+# Fix Corrupt Cron Schedule Syntax (map)
 
-Break/fix ticket for **`peak`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-peak` to `0 * * * *`.
+Cron skipped job `map` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-map`. Change it to hourly **`0 * * * *`**.

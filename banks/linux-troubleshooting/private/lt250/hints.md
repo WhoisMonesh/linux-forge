@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-beta` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-adm` with `cat /etc/cron.d/fix-adm`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

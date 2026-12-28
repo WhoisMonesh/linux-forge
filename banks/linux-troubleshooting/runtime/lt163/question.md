@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (kernel)
+# Fix Broken fstab AutoMount Option (flow)
 
-Break/fix ticket for **`kernel`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-kernel.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-flow.conf`. Replace it with **`defaults,nofail`**.

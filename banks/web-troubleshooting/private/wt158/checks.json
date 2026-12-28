@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed BROKEN_DIRECTIVE foo;",
+    "desc": "Removed faulty token `BROKEN_DIRECTIVE foo;`",
     "kind": "file_contains",
     "points": 3,
     "path": "/etc/nginx/conf.d/fixsyn-helpdesk.conf",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Contains server_tokens off;",
+    "desc": "Valid configuration `server_tokens off;`",
     "kind": "file_contains",
     "points": 5,
     "path": "/etc/nginx/conf.d/fixsyn-helpdesk.conf",

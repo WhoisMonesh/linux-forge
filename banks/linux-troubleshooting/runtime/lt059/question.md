@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (oxide)
+# Fix SSH Root Login Enabled (mail)
 
-Break/fix ticket for **`oxide`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-oxide.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-mail.conf`. Change it to **`PermitRootLogin no`**.

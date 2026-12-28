@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (zeta)
+# Fix SSH Root Login Enabled (arch)
 
-Break/fix ticket for **`zeta`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-zeta.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-arch.conf`. Change it to **`PermitRootLogin no`**.

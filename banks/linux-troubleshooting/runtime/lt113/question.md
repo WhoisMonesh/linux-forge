@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (nexus)
+# Fix Insecure Secret Config Flag (idx)
 
-Break/fix ticket for **`nexus`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/nexus.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/idx.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

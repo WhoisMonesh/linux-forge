@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (job)
 
-Kubernetes incident on **`job`**: fix `wrong-label` in `/opt/k8s-fix/svc-job.yaml` to `app: job`.
+Service **`job-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-job.yaml` points to `wrong-label` instead of `job`.
+
+Update the selector so it reads `app: job`.

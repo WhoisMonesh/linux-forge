@@ -1,3 +1,5 @@
 # Fix OOMKilled Low Memory Limit (etl)
 
-Kubernetes incident on **`etl`**: fix `16Mi` in `/opt/k8s-fix/oom-etl.yaml` to `memory: "512Mi"`.
+Container **`api`** inside `/opt/k8s-fix/oom-etl.yaml` is repeatedly **`OOMKilled`** (exit code 137) due to a `16Mi` memory limit.
+
+Raise the memory limit from `16Mi` to **`512Mi`**.

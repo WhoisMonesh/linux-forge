@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (lunar)
+# Fix Broken fstab AutoMount Option (grpc)
 
-Break/fix ticket for **`lunar`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-lunar.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-grpc.conf`. Replace it with **`defaults,nofail`**.

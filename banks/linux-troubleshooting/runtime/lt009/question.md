@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (apex)
+# Fix SSH Root Login Enabled (bak)
 
-Break/fix ticket for **`apex`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-apex.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-bak.conf`. Change it to **`PermitRootLogin no`**.

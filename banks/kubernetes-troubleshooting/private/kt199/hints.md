@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-boot.yaml` and replace `wrong-label` with `app: boot`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-boot.yaml`.
+
+---
+
+Replace `wrong-label` with `boot`.

@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (dashboard)
+# Fix Tomcat Invalid Connector Port (dashboard)
 
-Production incident on **`dashboard`**: `/opt/tomcat-fix-dashboard/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `dashboard` fails to bind because `/opt/tomcat-fix-dashboard/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

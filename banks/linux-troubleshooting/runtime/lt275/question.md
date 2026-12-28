@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (flare)
+# Fix Corrupt Cron Schedule Syntax (data)
 
-Break/fix ticket for **`flare`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-flare` to `0 * * * *`.
+Cron skipped job `data` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-data`. Change it to hourly **`0 * * * *`**.

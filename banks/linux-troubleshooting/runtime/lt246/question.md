@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (peak)
+# Fix Sysctl Forwarding Regression (map)
 
-Break/fix ticket for **`peak`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-peak.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `map` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-map.conf`. Update it to **`ip_forward=1`**.

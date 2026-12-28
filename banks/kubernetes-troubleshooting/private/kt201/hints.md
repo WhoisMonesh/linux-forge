@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-cache.yaml` and replace `wrong-label` with `app: cache`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-cache.yaml`.
+
+---
+
+Replace `wrong-label` with `cache`.

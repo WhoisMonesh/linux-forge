@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (onyx)
+# Fix Corrupt Cron Schedule Syntax (key)
 
-Break/fix ticket for **`onyx`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-onyx` to `0 * * * *`.
+Cron skipped job `key` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-key`. Change it to hourly **`0 * * * *`**.

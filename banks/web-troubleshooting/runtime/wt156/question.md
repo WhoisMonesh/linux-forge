@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (graphql)
+# Fix Nginx Broken Directive Syntax (graphql)
 
-Production incident on **`graphql`**: `/etc/nginx/conf.d/fixsyn-graphql.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-graphql.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

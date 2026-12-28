@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 mkdir -p /etc/nginx/conf.d
 cat <<'EOF' > /etc/nginx/conf.d/fix504-flags.conf
-proxy_read_timeout 1s;
+server {
+    listen 80;
+    server_name flags.internal;
+    proxy_connect_timeout 5s;
+    proxy_read_timeout 1s;
+    proxy_send_timeout 15s;
+}
 EOF

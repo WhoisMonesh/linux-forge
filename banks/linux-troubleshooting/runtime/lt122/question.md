@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (peak)
+# Fix Insecure Secret Config Flag (map)
 
-Break/fix ticket for **`peak`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/peak.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/map.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

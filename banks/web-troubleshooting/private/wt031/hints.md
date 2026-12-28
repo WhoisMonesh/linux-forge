@@ -1,5 +1,5 @@
-Inspect `/etc/nginx/sites-enabled/fix502-forms.conf` to find `19999`.
+Inspect `/etc/nginx/sites-enabled/fix502-forms.conf` with `cat /etc/nginx/sites-enabled/fix502-forms.conf`.
 
 ---
 
-Replace it with `proxy_pass http://127.0.0.1:8080;`.
+Replace `19999` with `8080`.

@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-fw.yaml` and replace `wrong-label` with `app: fw`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-fw.yaml`.
+
+---
+
+Replace `wrong-label` with `fw`.

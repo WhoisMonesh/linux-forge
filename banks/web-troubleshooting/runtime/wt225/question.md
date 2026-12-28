@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (events)
 
-Production incident on **`events`**: `/etc/apache2/sites-enabled/fixssl-events.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `events.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-events.conf`. Change it to **`SSLEngine on`**.

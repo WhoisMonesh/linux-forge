@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (cedar)
+# Fix SSH Root Login Enabled (bus)
 
-Break/fix ticket for **`cedar`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-cedar.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-bus.conf`. Change it to **`PermitRootLogin no`**.

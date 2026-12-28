@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (fusion)
+# Fix SSH Root Login Enabled (docs)
 
-Break/fix ticket for **`fusion`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-fusion.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-docs.conf`. Change it to **`PermitRootLogin no`**.

@@ -1,3 +1,3 @@
 # Fix Apache Invalid Directive Syntax (cdn)
 
-Production incident on **`cdn`**: `/etc/apache2/sites-enabled/fixsyn-cdn.conf` contains a misconfiguration (`BROKEN_DIRECTIVE on`). Diagnose and repair it to `ServerSignature Off`.
+`apachectl configtest` fails on `/etc/apache2/sites-enabled/fixsyn-cdn.conf` due to invalid directive **`BROKEN_DIRECTIVE on`**. Replace it with **`ServerSignature Off`**.

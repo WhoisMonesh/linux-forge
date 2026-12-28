@@ -1,3 +1,3 @@
 # Fix Tomcat Insufficient 64m Heap OOM (cms)
 
-Production incident on **`cms`**: `/opt/tomcat-fix-cms/bin/setenv.sh` contains a misconfiguration (`-Xmx64m`). Diagnose and repair it to `CATALINA_OPTS="-Xmx1024m"`.
+Tomcat for `cms` crashes with **`java.lang.OutOfMemoryError: Java heap space`**. Raise `-Xmx64m` to **`-Xmx1024m`** in `/opt/tomcat-fix-cms/bin/setenv.sh`.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (horizon)
+# Fix Corrupt Cron Schedule Syntax (fed)
 
-Break/fix ticket for **`horizon`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-horizon` to `0 * * * *`.
+Cron skipped job `fed` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-fed`. Change it to hourly **`0 * * * *`**.

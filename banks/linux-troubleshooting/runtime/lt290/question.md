@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (lattice)
+# Fix Corrupt Cron Schedule Syntax (geo)
 
-Break/fix ticket for **`lattice`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-lattice` to `0 * * * *`.
+Cron skipped job `geo` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-geo`. Change it to hourly **`0 * * * *`**.

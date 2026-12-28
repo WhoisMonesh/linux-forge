@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (omega)
+# Fix Sysctl Forwarding Regression (auto)
 
-Break/fix ticket for **`omega`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-omega.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `auto` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-auto.conf`. Update it to **`ip_forward=1`**.

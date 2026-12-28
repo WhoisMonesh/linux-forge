@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-falcon` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-crm` with `cat /etc/cron.d/fix-crm`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

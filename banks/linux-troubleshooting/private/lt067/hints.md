@@ -1,1 +1,5 @@
-Inspect `/opt/fix-perm/epsilon.env` and replace `SECRET_BAD=1` with `SECRET_SAFE=1`.
+Inspect `/opt/fix-perm/app.env` with `cat /opt/fix-perm/app.env`.
+
+---
+
+Replace `SECRET_BAD=1` with `SECRET_SAFE=1`.

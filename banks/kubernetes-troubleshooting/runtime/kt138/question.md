@@ -1,3 +1,5 @@
 # Fix OOMKilled Low Memory Limit (bus)
 
-Kubernetes incident on **`bus`**: fix `16Mi` in `/opt/k8s-fix/oom-bus.yaml` to `memory: "512Mi"`.
+Container **`api`** inside `/opt/k8s-fix/oom-bus.yaml` is repeatedly **`OOMKilled`** (exit code 137) due to a `16Mi` memory limit.
+
+Raise the memory limit from `16Mi` to **`512Mi`**.

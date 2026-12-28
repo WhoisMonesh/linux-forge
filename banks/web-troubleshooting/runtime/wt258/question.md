@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (crm)
+# Fix Tomcat Invalid Connector Port (crm)
 
-Production incident on **`crm`**: `/opt/tomcat-fix-crm/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `crm` fails to bind because `/opt/tomcat-fix-crm/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

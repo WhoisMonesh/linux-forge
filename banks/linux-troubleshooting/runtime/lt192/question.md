@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (zeta)
+# Fix Sysctl Forwarding Regression (arch)
 
-Break/fix ticket for **`zeta`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-zeta.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `arch` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-arch.conf`. Update it to **`ip_forward=1`**.

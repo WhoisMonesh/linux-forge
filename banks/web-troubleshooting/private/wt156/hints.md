@@ -1,5 +1,5 @@
-Inspect `/etc/nginx/conf.d/fixsyn-graphql.conf` to find `BROKEN_DIRECTIVE foo;`.
+Inspect `/etc/nginx/conf.d/fixsyn-graphql.conf` with `cat /etc/nginx/conf.d/fixsyn-graphql.conf`.
 
 ---
 
-Replace it with `server_tokens off;`.
+Replace `BROKEN_DIRECTIVE foo;` with `server_tokens off;`.

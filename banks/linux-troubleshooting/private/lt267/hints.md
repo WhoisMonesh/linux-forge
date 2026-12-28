@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-core` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cert` with `cat /etc/cron.d/fix-cert`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

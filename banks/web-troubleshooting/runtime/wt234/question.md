@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (gateway)
 
-Production incident on **`gateway`**: `/etc/apache2/sites-enabled/fixssl-gateway.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `gateway.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-gateway.conf`. Change it to **`SSLEngine on`**.

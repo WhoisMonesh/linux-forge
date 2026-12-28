@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (etl)
 
-Kubernetes incident on **`etl`**: fix `privileged: true` in `/opt/k8s-fix/sec-etl.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-etl.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

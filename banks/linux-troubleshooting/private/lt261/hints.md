@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-carbon` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-boot` with `cat /etc/cron.d/fix-boot`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

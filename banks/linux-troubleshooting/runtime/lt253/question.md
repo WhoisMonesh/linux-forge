@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (epsilon)
+# Fix Corrupt Cron Schedule Syntax (app)
 
-Break/fix ticket for **`epsilon`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-epsilon` to `0 * * * *`.
+Cron skipped job `app` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-app`. Change it to hourly **`0 * * * *`**.

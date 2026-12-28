@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (atlas)
+# Fix Corrupt Cron Schedule Syntax (batch)
 
-Break/fix ticket for **`atlas`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-atlas` to `0 * * * *`.
+Cron skipped job `batch` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-batch`. Change it to hourly **`0 * * * *`**.

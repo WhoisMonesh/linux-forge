@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (db)
 
-Kubernetes incident on **`db`**: fix `wrong-label` in `/opt/k8s-fix/svc-db.yaml` to `app: db`.
+Service **`db-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-db.yaml` points to `wrong-label` instead of `db`.
+
+Update the selector so it reads `app: db`.

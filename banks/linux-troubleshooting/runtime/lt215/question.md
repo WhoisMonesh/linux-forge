@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (frost)
+# Fix Sysctl Forwarding Regression (dns)
 
-Break/fix ticket for **`frost`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-frost.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `dns` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-dns.conf`. Update it to **`ip_forward=1`**.

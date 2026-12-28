@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (orbit)
+# Fix SSH Root Login Enabled (kiosk)
 
-Break/fix ticket for **`orbit`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-orbit.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-kiosk.conf`. Change it to **`PermitRootLogin no`**.

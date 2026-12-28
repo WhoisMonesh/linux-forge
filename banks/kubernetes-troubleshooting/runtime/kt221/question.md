@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (fed)
 
-Kubernetes incident on **`fed`**: fix `wrong-label` in `/opt/k8s-fix/svc-fed.yaml` to `app: fed`.
+Service **`fed-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-fed.yaml` points to `wrong-label` instead of `fed`.
+
+Update the selector so it reads `app: fed`.

@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (node)
+# Fix SSH Root Login Enabled (ing)
 
-Break/fix ticket for **`node`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-node.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-ing.conf`. Change it to **`PermitRootLogin no`**.

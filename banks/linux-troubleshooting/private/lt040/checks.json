@@ -1,19 +1,19 @@
 [
   {
     "id": "gone",
-    "desc": "Removed PermitRootLogin yes",
+    "desc": "Removed faulty token `PermitRootLogin yes`",
     "kind": "file_contains",
     "points": 3,
-    "path": "/etc/ssh/sshd_config.d/fix-kite.conf",
+    "path": "/etc/ssh/sshd_config.d/fix-form.conf",
     "contains": "PermitRootLogin yes",
     "absent": true
   },
   {
     "id": "ok",
-    "desc": "Fixed to PermitRootLogin no",
+    "desc": "Valid configuration `PermitRootLogin no`",
     "kind": "file_contains",
     "points": 5,
-    "path": "/etc/ssh/sshd_config.d/fix-kite.conf",
+    "path": "/etc/ssh/sshd_config.d/fix-form.conf",
     "contains": "PermitRootLogin no"
   }
 ]

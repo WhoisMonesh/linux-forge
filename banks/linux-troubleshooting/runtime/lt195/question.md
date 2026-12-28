@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (apex)
+# Fix Sysctl Forwarding Regression (bak)
 
-Break/fix ticket for **`apex`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-apex.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `bak` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-bak.conf`. Update it to **`ip_forward=1`**.

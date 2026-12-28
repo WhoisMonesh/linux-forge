@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-cms.yaml` and replace `wrong-label` with `app: cms`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-cms.yaml`.
+
+---
+
+Replace `wrong-label` with `cms`.

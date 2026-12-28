@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (cdn)
 
-Production incident on **`cdn`**: `/etc/apache2/sites-enabled/fixssl-cdn.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `cdn.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-cdn.conf`. Change it to **`SSLEngine on`**.

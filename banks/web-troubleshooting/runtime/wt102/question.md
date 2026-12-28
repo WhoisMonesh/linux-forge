@@ -1,3 +1,3 @@
 # Fix Apache Invalid Directive Syntax (downloads)
 
-Production incident on **`downloads`**: `/etc/apache2/sites-enabled/fixsyn-downloads.conf` contains a misconfiguration (`BROKEN_DIRECTIVE on`). Diagnose and repair it to `ServerSignature Off`.
+`apachectl configtest` fails on `/etc/apache2/sites-enabled/fixsyn-downloads.conf` due to invalid directive **`BROKEN_DIRECTIVE on`**. Replace it with **`ServerSignature Off`**.

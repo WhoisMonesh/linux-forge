@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (lunar)
+# Fix Corrupt Cron Schedule Syntax (grpc)
 
-Break/fix ticket for **`lunar`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-lunar` to `0 * * * *`.
+Cron skipped job `grpc` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-grpc`. Change it to hourly **`0 * * * *`**.

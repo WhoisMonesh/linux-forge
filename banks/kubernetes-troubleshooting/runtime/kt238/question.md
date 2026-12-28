@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (img)
 
-Kubernetes incident on **`img`**: fix `wrong-label` in `/opt/k8s-fix/svc-img.yaml` to `app: img`.
+Service **`img-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-img.yaml` points to `wrong-label` instead of `img`.
+
+Update the selector so it reads `app: img`.

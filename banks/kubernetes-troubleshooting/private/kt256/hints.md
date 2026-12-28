@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/sec-auto.yaml` and replace `privileged: true` with `privileged: false`.
+Inspect `securityContext` in `/opt/k8s-fix/sec-auto.yaml`.
+
+---
+
+Change `privileged: true` to `privileged: false`.

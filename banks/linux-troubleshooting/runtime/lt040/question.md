@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (kite)
+# Fix SSH Root Login Enabled (form)
 
-Break/fix ticket for **`kite`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-kite.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-form.conf`. Change it to **`PermitRootLogin no`**.

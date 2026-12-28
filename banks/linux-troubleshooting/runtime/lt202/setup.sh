@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 mkdir -p /etc/sysctl.d
-cat <<'EOF' > /etc/sysctl.d/fix-cloud.conf
+cat <<'EOF' > /etc/sysctl.d/fix-calc.conf
+# Kernel routing policy for calc
+net.ipv4.tcp_syncookies=1
 net.ipv4.ip_forward=0
+vm.swappiness=10
 EOF

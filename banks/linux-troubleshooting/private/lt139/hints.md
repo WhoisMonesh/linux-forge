@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-cipher.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-cache.conf` with `cat /etc/fstab.d/fix-cache.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

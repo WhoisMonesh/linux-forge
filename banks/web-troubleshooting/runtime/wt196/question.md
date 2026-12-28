@@ -1,3 +1,3 @@
 # Fix Weak TLSv1.0 Protocol Outage (graphql)
 
-Production incident on **`graphql`**: `/etc/nginx/conf.d/fixtls-graphql.conf` contains a misconfiguration (`TLSv1 TLSv1.1;`). Diagnose and repair it to `ssl_protocols TLSv1.2 TLSv1.3;`.
+Security scan flagged deprecated **`TLSv1 TLSv1.1`** in `/etc/nginx/conf.d/fixtls-graphql.conf`. Upgrade `ssl_protocols` to **`TLSv1.2 TLSv1.3`**.

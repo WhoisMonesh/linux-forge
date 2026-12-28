@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (nexus)
+# Fix Corrupt Cron Schedule Syntax (idx)
 
-Break/fix ticket for **`nexus`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-nexus` to `0 * * * *`.
+Cron skipped job `idx` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-idx`. Change it to hourly **`0 * * * *`**.

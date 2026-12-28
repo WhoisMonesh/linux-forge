@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (legacy)
+# Fix Sysctl Forwarding Regression (git)
 
-Break/fix ticket for **`legacy`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-legacy.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `git` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-git.conf`. Update it to **`ip_forward=1`**.

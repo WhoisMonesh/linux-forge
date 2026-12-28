@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (matrix)
+# Fix SSH Root Login Enabled (gw)
 
-Break/fix ticket for **`matrix`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-matrix.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-gw.conf`. Change it to **`PermitRootLogin no`**.

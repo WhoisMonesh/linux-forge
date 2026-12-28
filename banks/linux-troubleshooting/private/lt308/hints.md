@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-peak` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-map` with `cat /etc/cron.d/fix-map`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

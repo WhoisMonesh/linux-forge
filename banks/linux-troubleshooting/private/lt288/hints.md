@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-kite` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-form` with `cat /etc/cron.d/fix-form`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

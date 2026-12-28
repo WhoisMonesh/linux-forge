@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (harbor)
+# Fix Sysctl Forwarding Regression (evt)
 
-Break/fix ticket for **`harbor`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-harbor.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `evt` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-evt.conf`. Update it to **`ip_forward=1`**.

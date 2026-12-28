@@ -1,19 +1,19 @@
 [
   {
     "id": "gone",
-    "desc": "Removed invalid_opt",
+    "desc": "Removed faulty token `invalid_opt`",
     "kind": "file_contains",
     "points": 3,
-    "path": "/etc/fstab.d/fix-jet.conf",
+    "path": "/etc/fstab.d/fix-flag.conf",
     "contains": "invalid_opt",
     "absent": true
   },
   {
     "id": "ok",
-    "desc": "Fixed to defaults,nofail",
+    "desc": "Valid configuration `defaults,nofail`",
     "kind": "file_contains",
     "points": 5,
-    "path": "/etc/fstab.d/fix-jet.conf",
+    "path": "/etc/fstab.d/fix-flag.conf",
     "contains": "defaults,nofail"
   }
 ]

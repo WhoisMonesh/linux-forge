@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (flare)
+# Fix Sysctl Forwarding Regression (data)
 
-Break/fix ticket for **`flare`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-flare.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `data` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-data.conf`. Update it to **`ip_forward=1`**.

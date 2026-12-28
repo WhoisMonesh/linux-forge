@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-img.yaml` and replace `wrong-label` with `app: img`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-img.yaml`.
+
+---
+
+Replace `wrong-label` with `img`.

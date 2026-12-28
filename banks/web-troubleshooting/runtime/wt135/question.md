@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (checkout)
+# Fix Nginx Broken Directive Syntax (checkout)
 
-Production incident on **`checkout`**: `/etc/nginx/conf.d/fixsyn-checkout.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-checkout.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

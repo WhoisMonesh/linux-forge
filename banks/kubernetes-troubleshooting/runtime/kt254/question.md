@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (arch)
 
-Kubernetes incident on **`arch`**: fix `privileged: true` in `/opt/k8s-fix/sec-arch.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-arch.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

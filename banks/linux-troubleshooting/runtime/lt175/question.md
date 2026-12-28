@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (nexus)
+# Fix Broken fstab AutoMount Option (idx)
 
-Break/fix ticket for **`nexus`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-nexus.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-idx.conf`. Replace it with **`defaults,nofail`**.

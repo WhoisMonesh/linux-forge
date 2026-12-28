@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (img)
 
-Kubernetes incident on **`img`**: fix `privileged: true` in `/opt/k8s-fix/sec-img.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-img.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

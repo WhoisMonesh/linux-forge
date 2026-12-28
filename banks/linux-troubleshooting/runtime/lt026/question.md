@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (fiber)
+# Fix SSH Root Login Enabled (cron)
 
-Break/fix ticket for **`fiber`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-fiber.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-cron.conf`. Change it to **`PermitRootLogin no`**.

@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (db)
 
-Kubernetes incident on **`db`**: fix `privileged: true` in `/opt/k8s-fix/sec-db.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-db.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

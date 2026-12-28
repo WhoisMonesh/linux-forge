@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (crown)
+# Fix Sysctl Forwarding Regression (chat)
 
-Break/fix ticket for **`crown`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-crown.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `chat` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-chat.conf`. Update it to **`ip_forward=1`**.

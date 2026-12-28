@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (phoenix)
+# Fix Insecure Secret Config Flag (mesh)
 
-Break/fix ticket for **`phoenix`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/phoenix.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/mesh.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

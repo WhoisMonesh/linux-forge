@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (cipher)
+# Fix SSH Root Login Enabled (cache)
 
-Break/fix ticket for **`cipher`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-cipher.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-cache.conf`. Change it to **`PermitRootLogin no`**.

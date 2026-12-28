@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-idx.yaml` and replace `wrong-label` with `app: idx`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-idx.yaml`.
+
+---
+
+Replace `wrong-label` with `idx`.

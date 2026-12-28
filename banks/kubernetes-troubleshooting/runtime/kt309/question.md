@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (mesh)
 
-Kubernetes incident on **`mesh`**: fix `privileged: true` in `/opt/k8s-fix/sec-mesh.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-mesh.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

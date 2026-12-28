@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (identity)
+# Fix Tomcat Invalid Connector Port (identity)
 
-Production incident on **`identity`**: `/opt/tomcat-fix-identity/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `identity` fails to bind because `/opt/tomcat-fix-identity/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (admin)
 
-Production incident on **`admin`**: `/etc/apache2/sites-enabled/fixssl-admin.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `admin.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-admin.conf`. Change it to **`SSLEngine on`**.

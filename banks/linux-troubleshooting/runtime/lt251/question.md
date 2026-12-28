@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (gamma)
+# Fix Corrupt Cron Schedule Syntax (alert)
 
-Break/fix ticket for **`gamma`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-gamma` to `0 * * * *`.
+Cron skipped job `alert` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-alert`. Change it to hourly **`0 * * * *`**.

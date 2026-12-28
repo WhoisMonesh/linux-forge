@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-crm.yaml` and replace `wrong-label` with `app: crm`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-crm.yaml`.
+
+---
+
+Replace `wrong-label` with `crm`.

@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (mesh)
+# Fix Broken fstab AutoMount Option (hr)
 
-Break/fix ticket for **`mesh`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-mesh.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-hr.conf`. Replace it with **`defaults,nofail`**.

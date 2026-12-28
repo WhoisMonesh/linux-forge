@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (ci)
 
-Kubernetes incident on **`ci`**: fix `wrong-label` in `/opt/k8s-fix/svc-ci.yaml` to `app: ci`.
+Service **`ci-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-ci.yaml` points to `wrong-label` instead of `ci`.
+
+Update the selector so it reads `app: ci`.

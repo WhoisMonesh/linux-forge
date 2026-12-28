@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (bridge)
+# Fix Broken fstab AutoMount Option (blob)
 
-Break/fix ticket for **`bridge`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-bridge.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-blob.conf`. Replace it with **`defaults,nofail`**.

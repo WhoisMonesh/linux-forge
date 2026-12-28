@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed proxy_read_timeout 1s;",
+    "desc": "Removed faulty token `proxy_read_timeout 1s;`",
     "kind": "file_contains",
     "points": 3,
     "path": "/etc/nginx/conf.d/fix504-geo.conf",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Contains proxy_read_timeout 60s;",
+    "desc": "Valid configuration `proxy_read_timeout 60s;`",
     "kind": "file_contains",
     "points": 5,
     "path": "/etc/nginx/conf.d/fix504-geo.conf",

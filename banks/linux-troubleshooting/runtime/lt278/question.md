@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (fusion)
+# Fix Corrupt Cron Schedule Syntax (docs)
 
-Break/fix ticket for **`fusion`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-fusion` to `0 * * * *`.
+Cron skipped job `docs` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-docs`. Change it to hourly **`0 * * * *`**.

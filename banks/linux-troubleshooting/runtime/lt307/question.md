@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (oxide)
+# Fix Corrupt Cron Schedule Syntax (mail)
 
-Break/fix ticket for **`oxide`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-oxide` to `0 * * * *`.
+Cron skipped job `mail` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-mail`. Change it to hourly **`0 * * * *`**.

@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (cloud)
+# Fix Sysctl Forwarding Regression (calc)
 
-Break/fix ticket for **`cloud`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-cloud.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `calc` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-calc.conf`. Update it to **`ip_forward=1`**.

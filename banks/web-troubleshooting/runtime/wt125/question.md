@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (assets)
+# Fix Nginx Broken Directive Syntax (assets)
 
-Production incident on **`assets`**: `/etc/nginx/conf.d/fixsyn-assets.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-assets.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (analytics)
 
-Production incident on **`analytics`**: `/etc/apache2/sites-enabled/fixssl-analytics.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `analytics.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-analytics.conf`. Change it to **`SSLEngine on`**.

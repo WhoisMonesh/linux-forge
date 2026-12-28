@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-bill.yaml` and replace `wrong-label` with `app: bill`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-bill.yaml`.
+
+---
+
+Replace `wrong-label` with `bill`.

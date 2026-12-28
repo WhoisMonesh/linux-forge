@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (acct)
 
-Kubernetes incident on **`acct`**: fix `wrong-label` in `/opt/k8s-fix/svc-acct.yaml` to `app: acct`.
+Service **`acct-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-acct.yaml` points to `wrong-label` instead of `acct`.
+
+Update the selector so it reads `app: acct`.

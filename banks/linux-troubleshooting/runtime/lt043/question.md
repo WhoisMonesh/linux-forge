@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (legacy)
+# Fix SSH Root Login Enabled (git)
 
-Break/fix ticket for **`legacy`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-legacy.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-git.conf`. Change it to **`PermitRootLogin no`**.

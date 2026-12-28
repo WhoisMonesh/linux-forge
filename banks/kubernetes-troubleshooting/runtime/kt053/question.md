@@ -1,3 +1,7 @@
 # Fix CrashLoopBackOff Bad Command (ing)
 
-Kubernetes incident on **`ing`**: fix `broken_cmd` in `/opt/k8s-fix/crash-ing.yaml` to `command: ["/bin/sh"]`.
+Deployment **`ing-deploy`** in namespace `prod` is stuck in **`CrashLoopBackOff`** because `/opt/k8s-fix/crash-ing.yaml` starts `/bin/broken_cmd`.
+
+1. Inspect `/opt/k8s-fix/crash-ing.yaml`.
+2. Replace `broken_cmd` with `sh` so the container runs `command: ["/bin/sh"]`.
+3. Confirm the YAML is clean with `cat /opt/k8s-fix/crash-ing.yaml`.

@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (data)
 
-Kubernetes incident on **`data`**: fix `privileged: true` in `/opt/k8s-fix/sec-data.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-data.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

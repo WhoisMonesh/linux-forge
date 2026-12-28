@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-comet` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cdn` with `cat /etc/cron.d/fix-cdn`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

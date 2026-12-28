@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (beta)
+# Fix Sysctl Forwarding Regression (adm)
 
-Break/fix ticket for **`beta`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-beta.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `adm` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-adm.conf`. Update it to **`ip_forward=1`**.

@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (peak)
+# Fix SSH Root Login Enabled (map)
 
-Break/fix ticket for **`peak`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-peak.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-map.conf`. Change it to **`PermitRootLogin no`**.

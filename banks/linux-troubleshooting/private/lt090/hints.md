@@ -1,1 +1,5 @@
-Inspect `/opt/fix-perm/forge.env` and replace `SECRET_BAD=1` with `SECRET_SAFE=1`.
+Inspect `/opt/fix-perm/db.env` with `cat /opt/fix-perm/db.env`.
+
+---
+
+Replace `SECRET_BAD=1` with `SECRET_SAFE=1`.

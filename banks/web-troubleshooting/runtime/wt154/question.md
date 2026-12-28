@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (gateway)
+# Fix Nginx Broken Directive Syntax (gateway)
 
-Production incident on **`gateway`**: `/etc/nginx/conf.d/fixsyn-gateway.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-gateway.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

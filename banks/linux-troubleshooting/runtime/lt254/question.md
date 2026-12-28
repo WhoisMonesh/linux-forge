@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (zeta)
+# Fix Corrupt Cron Schedule Syntax (arch)
 
-Break/fix ticket for **`zeta`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-zeta` to `0 * * * *`.
+Cron skipped job `arch` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-arch`. Change it to hourly **`0 * * * *`**.

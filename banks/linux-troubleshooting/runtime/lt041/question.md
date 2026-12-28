@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (lantern)
+# Fix SSH Root Login Enabled (fw)
 
-Break/fix ticket for **`lantern`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-lantern.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-fw.conf`. Change it to **`PermitRootLogin no`**.

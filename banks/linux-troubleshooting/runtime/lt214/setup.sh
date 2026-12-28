@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 mkdir -p /etc/sysctl.d
-cat <<'EOF' > /etc/sysctl.d/fix-forge.conf
+cat <<'EOF' > /etc/sysctl.d/fix-db.conf
+# Kernel routing policy for db
+net.ipv4.tcp_syncookies=1
 net.ipv4.ip_forward=0
+vm.swappiness=10
 EOF

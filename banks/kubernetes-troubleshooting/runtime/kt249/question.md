@@ -1,3 +1,5 @@
 # Fix Privileged Container Security Risk (acct)
 
-Kubernetes incident on **`acct`**: fix `privileged: true` in `/opt/k8s-fix/sec-acct.yaml` to `privileged: false`.
+Security admission rejected `/opt/k8s-fix/sec-acct.yaml` because container **`worker`** sets `privileged: true`.
+
+Remediate it to **`privileged: false`**.

@@ -1,3 +1,3 @@
 # Fix Tomcat Insufficient 64m Heap OOM (hr)
 
-Production incident on **`hr`**: `/opt/tomcat-fix-hr/bin/setenv.sh` contains a misconfiguration (`-Xmx64m`). Diagnose and repair it to `CATALINA_OPTS="-Xmx1024m"`.
+Tomcat for `hr` crashes with **`java.lang.OutOfMemoryError: Java heap space`**. Raise `-Xmx64m` to **`-Xmx1024m`** in `/opt/tomcat-fix-hr/bin/setenv.sh`.

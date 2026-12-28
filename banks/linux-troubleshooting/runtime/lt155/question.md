@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (glide)
+# Fix Broken fstab AutoMount Option (edge)
 
-Break/fix ticket for **`glide`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-glide.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-edge.conf`. Replace it with **`defaults,nofail`**.

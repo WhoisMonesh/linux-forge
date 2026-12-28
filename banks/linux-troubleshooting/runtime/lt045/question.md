@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (lunar)
+# Fix SSH Root Login Enabled (grpc)
 
-Break/fix ticket for **`lunar`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-lunar.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-grpc.conf`. Change it to **`PermitRootLogin no`**.

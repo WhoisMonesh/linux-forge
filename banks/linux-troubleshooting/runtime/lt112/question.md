@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (meteor)
+# Fix Insecure Secret Config Flag (iam)
 
-Break/fix ticket for **`meteor`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/meteor.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/iam.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

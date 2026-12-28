@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (jade)
+# Fix Broken fstab AutoMount Option (fin)
 
-Break/fix ticket for **`jade`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-jade.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-fin.conf`. Replace it with **`defaults,nofail`**.

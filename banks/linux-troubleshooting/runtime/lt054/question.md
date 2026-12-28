@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (nova)
+# Fix SSH Root Login Enabled (inv)
 
-Break/fix ticket for **`nova`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-nova.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-inv.conf`. Change it to **`PermitRootLogin no`**.

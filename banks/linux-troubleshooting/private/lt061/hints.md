@@ -1,1 +1,5 @@
-Inspect `/etc/ssh/sshd_config.d/fix-phoenix.conf` and replace `PermitRootLogin yes` with `PermitRootLogin no`.
+Inspect `/etc/ssh/sshd_config.d/fix-mesh.conf` with `cat /etc/ssh/sshd_config.d/fix-mesh.conf`.
+
+---
+
+Replace `PermitRootLogin yes` with `PermitRootLogin no`.

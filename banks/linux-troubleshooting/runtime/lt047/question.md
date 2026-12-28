@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (meadow)
+# Fix SSH Root Login Enabled (ha)
 
-Break/fix ticket for **`meadow`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-meadow.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-ha.conf`. Change it to **`PermitRootLogin no`**.

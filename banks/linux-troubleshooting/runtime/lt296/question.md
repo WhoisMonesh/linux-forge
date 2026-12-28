@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (mercury)
+# Fix Corrupt Cron Schedule Syntax (hook)
 
-Break/fix ticket for **`mercury`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-mercury` to `0 * * * *`.
+Cron skipped job `hook` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-hook`. Change it to hourly **`0 * * * *`**.

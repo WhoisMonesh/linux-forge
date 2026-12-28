@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (helix)
+# Fix Insecure Secret Config Flag (exp)
 
-Break/fix ticket for **`helix`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/helix.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/exp.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

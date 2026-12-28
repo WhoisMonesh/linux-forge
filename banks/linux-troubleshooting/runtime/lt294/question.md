@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (matrix)
+# Fix Corrupt Cron Schedule Syntax (gw)
 
-Break/fix ticket for **`matrix`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-matrix` to `0 * * * *`.
+Cron skipped job `gw` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-gw`. Change it to hourly **`0 * * * *`**.

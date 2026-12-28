@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed wrong-label",
+    "desc": "Removed faulty token `wrong-label`",
     "kind": "file_contains",
     "points": 3,
     "path": "/opt/k8s-fix/svc-mail.yaml",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Fixed to app: mail",
+    "desc": "Valid configuration `app: mail`",
     "kind": "file_contains",
     "points": 5,
     "path": "/opt/k8s-fix/svc-mail.yaml",

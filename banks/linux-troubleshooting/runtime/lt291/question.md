@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (legacy)
+# Fix Corrupt Cron Schedule Syntax (git)
 
-Break/fix ticket for **`legacy`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-legacy` to `0 * * * *`.
+Cron skipped job `git` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-git`. Change it to hourly **`0 * * * *`**.

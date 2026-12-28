@@ -1,3 +1,6 @@
 ```bash
-sed -i 's|PermitRootLogin yes|PermitRootLogin no|g' /etc/ssh/sshd_config.d/fix-matrix.conf
+sed -i 's|PermitRootLogin yes|PermitRootLogin no|g' /etc/ssh/sshd_config.d/fix-gw.conf
+cat /etc/ssh/sshd_config.d/fix-gw.conf
 ```
+
+**Why:** Replacing `PermitRootLogin yes` with `PermitRootLogin no` restores valid configuration (`PermitRootLogin no`) without duplicating keys or corrupting the file.

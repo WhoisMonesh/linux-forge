@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (dashboard)
 
-Production incident on **`dashboard`**: `/etc/apache2/sites-enabled/fixssl-dashboard.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `dashboard.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-dashboard.conf`. Change it to **`SSLEngine on`**.

@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (beta)
+# Fix SSH Root Login Enabled (adm)
 
-Break/fix ticket for **`beta`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-beta.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-adm.conf`. Change it to **`PermitRootLogin no`**.

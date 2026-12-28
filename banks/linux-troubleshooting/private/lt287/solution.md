@@ -1,3 +1,6 @@
 ```bash
-sed -i 's|INVALID_CRON|0 * * * *|g' /etc/cron.d/fix-kernel
+sed -i 's|INVALID_CRON|0 * * * *|g' /etc/cron.d/fix-flow
+cat /etc/cron.d/fix-flow
 ```
+
+**Why:** Replacing `INVALID_CRON` with `0 * * * *` restores valid configuration (`0 * * * *`) without duplicating keys or corrupting the file.

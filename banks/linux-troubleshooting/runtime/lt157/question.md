@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (harbor)
+# Fix Broken fstab AutoMount Option (evt)
 
-Break/fix ticket for **`harbor`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-harbor.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-evt.conf`. Replace it with **`defaults,nofail`**.

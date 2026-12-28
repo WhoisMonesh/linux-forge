@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (comet)
+# Fix Broken fstab AutoMount Option (cdn)
 
-Break/fix ticket for **`comet`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-comet.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-cdn.conf`. Replace it with **`defaults,nofail`**.

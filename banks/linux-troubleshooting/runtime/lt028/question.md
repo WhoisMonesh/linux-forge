@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (forge)
+# Fix SSH Root Login Enabled (db)
 
-Break/fix ticket for **`forge`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-forge.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-db.conf`. Change it to **`PermitRootLogin no`**.

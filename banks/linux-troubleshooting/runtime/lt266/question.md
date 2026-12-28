@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (comet)
+# Fix Corrupt Cron Schedule Syntax (cdn)
 
-Break/fix ticket for **`comet`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-comet` to `0 * * * *`.
+Cron skipped job `cdn` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-cdn`. Change it to hourly **`0 * * * *`**.

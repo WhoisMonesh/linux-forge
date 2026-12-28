@@ -1,1 +1,5 @@
-Inspect `/etc/fstab.d/fix-meteor.conf` and replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-iam.conf` with `cat /etc/fstab.d/fix-iam.conf`.
+
+---
+
+Replace `invalid_opt` with `defaults,nofail`.

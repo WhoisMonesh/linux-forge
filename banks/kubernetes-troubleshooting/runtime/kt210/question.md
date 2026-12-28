@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (core)
 
-Kubernetes incident on **`core`**: fix `wrong-label` in `/opt/k8s-fix/svc-core.yaml` to `app: core`.
+Service **`core-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-core.yaml` points to `wrong-label` instead of `core`.
+
+Update the selector so it reads `app: core`.

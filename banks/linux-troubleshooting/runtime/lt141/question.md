@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (cobalt)
+# Fix Broken fstab AutoMount Option (cart)
 
-Break/fix ticket for **`cobalt`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-cobalt.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-cart.conf`. Replace it with **`defaults,nofail`**.

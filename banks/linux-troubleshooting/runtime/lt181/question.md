@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (orbit)
+# Fix Broken fstab AutoMount Option (kiosk)
 
-Break/fix ticket for **`orbit`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-orbit.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-kiosk.conf`. Replace it with **`defaults,nofail`**.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (jade)
+# Fix Corrupt Cron Schedule Syntax (fin)
 
-Break/fix ticket for **`jade`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-jade` to `0 * * * *`.
+Cron skipped job `fin` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-fin`. Change it to hourly **`0 * * * *`**.

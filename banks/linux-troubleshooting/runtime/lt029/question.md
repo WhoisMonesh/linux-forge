@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (frost)
+# Fix SSH Root Login Enabled (dns)
 
-Break/fix ticket for **`frost`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-frost.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-dns.conf`. Change it to **`PermitRootLogin no`**.

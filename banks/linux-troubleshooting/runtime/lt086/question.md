@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (ember)
+# Fix Insecure Secret Config Flag (core)
 
-Break/fix ticket for **`ember`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/ember.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/core.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

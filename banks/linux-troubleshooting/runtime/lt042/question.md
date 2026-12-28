@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (lattice)
+# Fix SSH Root Login Enabled (geo)
 
-Break/fix ticket for **`lattice`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-lattice.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-geo.conf`. Change it to **`PermitRootLogin no`**.

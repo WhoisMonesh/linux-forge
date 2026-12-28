@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (harbor)
+# Fix Insecure Secret Config Flag (evt)
 
-Break/fix ticket for **`harbor`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/harbor.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/evt.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

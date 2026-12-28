@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (cart)
+# Fix Tomcat Invalid Connector Port (cart)
 
-Production incident on **`cart`**: `/opt/tomcat-fix-cart/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `cart` fails to bind because `/opt/tomcat-fix-cart/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

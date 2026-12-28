@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-onyx` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-key` with `cat /etc/cron.d/fix-key`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

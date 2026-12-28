@@ -1,7 +1,7 @@
 [
   {
     "id": "gone",
-    "desc": "Removed wrong-label",
+    "desc": "Removed faulty token `wrong-label`",
     "kind": "file_contains",
     "points": 3,
     "path": "/opt/k8s-fix/svc-geo.yaml",
@@ -10,7 +10,7 @@
   },
   {
     "id": "ok",
-    "desc": "Fixed to app: geo",
+    "desc": "Valid configuration `app: geo`",
     "kind": "file_contains",
     "points": 5,
     "path": "/opt/k8s-fix/svc-geo.yaml",

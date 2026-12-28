@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (crm)
 
-Production incident on **`crm`**: `/etc/apache2/sites-enabled/fixssl-crm.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `crm.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-crm.conf`. Change it to **`SSLEngine on`**.

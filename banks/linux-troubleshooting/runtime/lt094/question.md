@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (granite)
+# Fix Insecure Secret Config Flag (etl)
 
-Break/fix ticket for **`granite`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/granite.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/etl.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

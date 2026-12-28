@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (meteor)
+# Fix SSH Root Login Enabled (iam)
 
-Break/fix ticket for **`meteor`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-meteor.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-iam.conf`. Change it to **`PermitRootLogin no`**.

@@ -1,3 +1,6 @@
 ```bash
-sed -i 's|invalid_opt|defaults,nofail|g' /etc/fstab.d/fix-matrix.conf
+sed -i 's|invalid_opt|defaults,nofail|g' /etc/fstab.d/fix-gw.conf
+cat /etc/fstab.d/fix-gw.conf
 ```
+
+**Why:** Replacing `invalid_opt` with `defaults,nofail` restores valid configuration (`defaults,nofail`) without duplicating keys or corrupting the file.

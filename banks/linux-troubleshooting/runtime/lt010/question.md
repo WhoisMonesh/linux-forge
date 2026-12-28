@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (atlas)
+# Fix SSH Root Login Enabled (batch)
 
-Break/fix ticket for **`atlas`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-atlas.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-batch.conf`. Change it to **`PermitRootLogin no`**.

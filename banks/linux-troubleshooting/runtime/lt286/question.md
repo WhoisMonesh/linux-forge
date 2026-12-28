@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (jet)
+# Fix Corrupt Cron Schedule Syntax (flag)
 
-Break/fix ticket for **`jet`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-jet` to `0 * * * *`.
+Cron skipped job `flag` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-flag`. Change it to hourly **`0 * * * *`**.

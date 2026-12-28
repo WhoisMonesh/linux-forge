@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (fiber)
+# Fix Broken fstab AutoMount Option (cron)
 
-Break/fix ticket for **`fiber`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-fiber.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-cron.conf`. Replace it with **`defaults,nofail`**.

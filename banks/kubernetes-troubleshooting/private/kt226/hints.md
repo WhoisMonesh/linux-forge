@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-form.yaml` and replace `wrong-label` with `app: form`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-form.yaml`.
+
+---
+
+Replace `wrong-label` with `form`.

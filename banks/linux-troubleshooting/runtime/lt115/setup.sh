@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 mkdir -p /opt/fix-perm
-cat <<'EOF' > /opt/fix-perm/node.env
+cat <<'EOF' > /opt/fix-perm/ing.env
+# Runtime env for ing
+APP_ENV=production
 SECRET_BAD=1
+LOG_LEVEL=info
 EOF

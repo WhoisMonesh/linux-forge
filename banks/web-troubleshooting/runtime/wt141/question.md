@@ -1,3 +1,3 @@
-# Fix Nginx Broken Brace/Directive (docs)
+# Fix Nginx Broken Directive Syntax (docs)
 
-Production incident on **`docs`**: `/etc/nginx/conf.d/fixsyn-docs.conf` contains a misconfiguration (`BROKEN_DIRECTIVE foo;`). Diagnose and repair it to `server_tokens off;`.
+`nginx -t` fails on `/etc/nginx/conf.d/fixsyn-docs.conf` due to unknown directive **`BROKEN_DIRECTIVE foo;`**. Replace it with **`server_tokens off;`**.

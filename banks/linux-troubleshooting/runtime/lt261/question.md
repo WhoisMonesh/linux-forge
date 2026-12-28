@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (carbon)
+# Fix Corrupt Cron Schedule Syntax (boot)
 
-Break/fix ticket for **`carbon`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-carbon` to `0 * * * *`.
+Cron skipped job `boot` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-boot`. Change it to hourly **`0 * * * *`**.

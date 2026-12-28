@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (delta)
+# Fix Corrupt Cron Schedule Syntax (api)
 
-Break/fix ticket for **`delta`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-delta` to `0 * * * *`.
+Cron skipped job `api` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-api`. Change it to hourly **`0 * * * *`**.

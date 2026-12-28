@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (nova)
+# Fix Sysctl Forwarding Regression (inv)
 
-Break/fix ticket for **`nova`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-nova.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `inv` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-inv.conf`. Update it to **`ip_forward=1`**.

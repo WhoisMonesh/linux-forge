@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (node)
+# Fix Insecure Secret Config Flag (ing)
 
-Break/fix ticket for **`node`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/node.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/ing.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

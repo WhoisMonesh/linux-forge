@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (meteor)
+# Fix Corrupt Cron Schedule Syntax (iam)
 
-Break/fix ticket for **`meteor`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-meteor` to `0 * * * *`.
+Cron skipped job `iam` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-iam`. Change it to hourly **`0 * * * *`**.

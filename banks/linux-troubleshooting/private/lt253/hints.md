@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-epsilon` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-app` with `cat /etc/cron.d/fix-app`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

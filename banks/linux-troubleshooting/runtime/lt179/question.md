@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (oasis)
+# Fix Broken fstab AutoMount Option (job)
 
-Break/fix ticket for **`oasis`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-oasis.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-job.conf`. Replace it with **`defaults,nofail`**.

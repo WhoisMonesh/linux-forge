@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (iron)
+# Fix Broken fstab AutoMount Option (file)
 
-Break/fix ticket for **`iron`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-iron.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-file.conf`. Replace it with **`defaults,nofail`**.

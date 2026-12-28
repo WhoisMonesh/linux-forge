@@ -1,3 +1,3 @@
-# Fix Sysctl Forwarding Regression (epsilon)
+# Fix Sysctl Forwarding Regression (app)
 
-Break/fix ticket for **`epsilon`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-epsilon.conf` to `net.ipv4.ip_forward=1`.
+Container/VPN routing broke on `app` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-app.conf`. Update it to **`ip_forward=1`**.

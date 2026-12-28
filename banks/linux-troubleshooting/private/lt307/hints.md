@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-oxide` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-mail` with `cat /etc/cron.d/fix-mail`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (lens)
+# Fix SSH Root Login Enabled (gql)
 
-Break/fix ticket for **`lens`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-lens.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-gql.conf`. Change it to **`PermitRootLogin no`**.

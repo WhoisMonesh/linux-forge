@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-flare` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-data` with `cat /etc/cron.d/fix-data`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

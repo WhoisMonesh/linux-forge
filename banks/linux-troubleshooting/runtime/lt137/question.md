@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (carbon)
+# Fix Broken fstab AutoMount Option (boot)
 
-Break/fix ticket for **`carbon`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-carbon.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-boot.conf`. Replace it with **`defaults,nofail`**.

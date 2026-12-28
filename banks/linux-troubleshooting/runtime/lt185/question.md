@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (phoenix)
+# Fix Broken fstab AutoMount Option (mesh)
 
-Break/fix ticket for **`phoenix`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-phoenix.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-mesh.conf`. Replace it with **`defaults,nofail`**.

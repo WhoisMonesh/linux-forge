@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (node)
+# Fix Corrupt Cron Schedule Syntax (ing)
 
-Break/fix ticket for **`node`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-node` to `0 * * * *`.
+Cron skipped job `ing` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-ing`. Change it to hourly **`0 * * * *`**.

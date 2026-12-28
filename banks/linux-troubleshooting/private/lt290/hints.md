@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-lattice` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-geo` with `cat /etc/cron.d/fix-geo`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

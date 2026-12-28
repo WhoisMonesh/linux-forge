@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (iron)
+# Fix Corrupt Cron Schedule Syntax (file)
 
-Break/fix ticket for **`iron`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-iron` to `0 * * * *`.
+Cron skipped job `file` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-file`. Change it to hourly **`0 * * * *`**.

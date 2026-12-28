@@ -1,5 +1,5 @@
-Inspect `/etc/nginx/conf.d/fixtls-auth.conf` to find `TLSv1 TLSv1.1;`.
+Inspect `/etc/nginx/conf.d/fixtls-auth.conf` with `cat /etc/nginx/conf.d/fixtls-auth.conf`.
 
 ---
 
-Replace it with `ssl_protocols TLSv1.2 TLSv1.3;`.
+Replace `TLSv1 TLSv1.1` with `TLSv1.2 TLSv1.3`.

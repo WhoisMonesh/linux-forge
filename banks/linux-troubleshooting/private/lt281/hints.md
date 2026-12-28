@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-harbor` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-evt` with `cat /etc/cron.d/fix-evt`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (glide)
+# Fix Corrupt Cron Schedule Syntax (edge)
 
-Break/fix ticket for **`glide`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-glide` to `0 * * * *`.
+Cron skipped job `edge` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-edge`. Change it to hourly **`0 * * * *`**.

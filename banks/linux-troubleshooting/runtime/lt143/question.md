@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (core)
+# Fix Broken fstab AutoMount Option (cert)
 
-Break/fix ticket for **`core`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-core.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-cert.conf`. Replace it with **`defaults,nofail`**.

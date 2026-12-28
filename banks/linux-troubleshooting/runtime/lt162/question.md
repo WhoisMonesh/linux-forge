@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (jet)
+# Fix Broken fstab AutoMount Option (flag)
 
-Break/fix ticket for **`jet`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-jet.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-flag.conf`. Replace it with **`defaults,nofail`**.

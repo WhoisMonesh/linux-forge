@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (forge)
+# Fix Corrupt Cron Schedule Syntax (db)
 
-Break/fix ticket for **`forge`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-forge` to `0 * * * *`.
+Cron skipped job `db` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-db`. Change it to hourly **`0 * * * *`**.

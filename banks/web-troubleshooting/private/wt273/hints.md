@@ -1,5 +1,5 @@
-Inspect `/opt/tomcat-fix-fraud/conf/server.xml` to find `port="0"`.
+Inspect `/opt/tomcat-fix-fraud/conf/server.xml` with `cat /opt/tomcat-fix-fraud/conf/server.xml`.
 
 ---
 
-Replace it with `Connector port="8080"`.
+Replace `port="0"` with `port="8080"`.

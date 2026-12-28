@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (bridge)
+# Fix Corrupt Cron Schedule Syntax (blob)
 
-Break/fix ticket for **`bridge`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-bridge` to `0 * * * *`.
+Cron skipped job `blob` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-blob`. Change it to hourly **`0 * * * *`**.

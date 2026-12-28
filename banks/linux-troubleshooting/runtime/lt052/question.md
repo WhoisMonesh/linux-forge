@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (nimbus)
+# Fix SSH Root Login Enabled (img)
 
-Break/fix ticket for **`nimbus`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-nimbus.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-img.conf`. Change it to **`PermitRootLogin no`**.

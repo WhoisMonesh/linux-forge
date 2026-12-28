@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (meadow)
+# Fix Broken fstab AutoMount Option (ha)
 
-Break/fix ticket for **`meadow`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-meadow.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-ha.conf`. Replace it with **`defaults,nofail`**.

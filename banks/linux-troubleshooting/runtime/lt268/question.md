@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (crown)
+# Fix Corrupt Cron Schedule Syntax (chat)
 
-Break/fix ticket for **`crown`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-crown` to `0 * * * *`.
+Cron skipped job `chat` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-chat`. Change it to hourly **`0 * * * *`**.

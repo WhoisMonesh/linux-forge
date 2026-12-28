@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (lens)
+# Fix Insecure Secret Config Flag (gql)
 
-Break/fix ticket for **`lens`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/lens.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/gql.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

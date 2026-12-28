@@ -1,3 +1,3 @@
 # Fix Nginx 502 Bad Gateway Upstream (graphql)
 
-Production incident on **`graphql`**: `/etc/nginx/sites-enabled/fix502-graphql.conf` contains a misconfiguration (`19999`). Diagnose and repair it to `proxy_pass http://127.0.0.1:8080;`.
+Nginx returns **502 Bad Gateway** on `graphql.internal` — the upstream port in `/etc/nginx/sites-enabled/fix502-graphql.conf` is wrong (`19999` instead of `8080`).

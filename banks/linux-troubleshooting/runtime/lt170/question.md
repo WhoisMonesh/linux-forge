@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (matrix)
+# Fix Broken fstab AutoMount Option (gw)
 
-Break/fix ticket for **`matrix`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-matrix.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-gw.conf`. Replace it with **`defaults,nofail`**.

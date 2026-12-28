@@ -1,1 +1,5 @@
-Inspect `/opt/k8s-fix/svc-evt.yaml` and replace `wrong-label` with `app: evt`.
+Inspect `spec.selector.app` in `/opt/k8s-fix/svc-evt.yaml`.
+
+---
+
+Replace `wrong-label` with `evt`.

@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (delta)
+# Fix Insecure Secret Config Flag (api)
 
-Break/fix ticket for **`delta`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/delta.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/api.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

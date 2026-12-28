@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (graphql)
 
-Production incident on **`graphql`**: `/etc/apache2/sites-enabled/fixssl-graphql.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `graphql.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-graphql.conf`. Change it to **`SSLEngine on`**.

@@ -1,3 +1,3 @@
-# Fix Corrupt Cron Schedule Syntax (oasis)
+# Fix Corrupt Cron Schedule Syntax (job)
 
-Break/fix ticket for **`oasis`**: repair the faulty setting (`INVALID_CRON`) inside `/etc/cron.d/fix-oasis` to `0 * * * *`.
+Cron skipped job `job` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-job`. Change it to hourly **`0 * * * *`**.

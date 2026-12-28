@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (omega)
+# Fix Insecure Secret Config Flag (auto)
 
-Break/fix ticket for **`omega`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/omega.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/auto.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

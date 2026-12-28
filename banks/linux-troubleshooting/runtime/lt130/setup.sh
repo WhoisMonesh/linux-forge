@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 mkdir -p /etc/fstab.d
-cat <<'EOF' > /etc/fstab.d/fix-zeta.conf
-UUID=bad-zeta /mnt/zeta ext4 invalid_opt 0 0
+cat <<'EOF' > /etc/fstab.d/fix-arch.conf
+# Data mount for arch
+UUID=bad-arch /mnt/arch ext4 invalid_opt 0 0
 EOF

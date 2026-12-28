@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (falcon)
+# Fix Broken fstab AutoMount Option (crm)
 
-Break/fix ticket for **`falcon`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-falcon.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-crm.conf`. Replace it with **`defaults,nofail`**.

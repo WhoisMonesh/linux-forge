@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 mkdir -p /etc/fstab.d
-cat <<'EOF' > /etc/fstab.d/fix-nova.conf
-UUID=bad-nova /mnt/nova ext4 invalid_opt 0 0
+cat <<'EOF' > /etc/fstab.d/fix-inv.conf
+# Data mount for inv
+UUID=bad-inv /mnt/inv ext4 invalid_opt 0 0
 EOF

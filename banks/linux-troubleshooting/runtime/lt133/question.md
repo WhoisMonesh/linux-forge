@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (apex)
+# Fix Broken fstab AutoMount Option (bak)
 
-Break/fix ticket for **`apex`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-apex.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-bak.conf`. Replace it with **`defaults,nofail`**.

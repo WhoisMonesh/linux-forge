@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (jade)
+# Fix SSH Root Login Enabled (fin)
 
-Break/fix ticket for **`jade`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-jade.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-fin.conf`. Change it to **`PermitRootLogin no`**.

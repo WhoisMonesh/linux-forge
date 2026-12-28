@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (kernel)
+# Fix Insecure Secret Config Flag (flow)
 
-Break/fix ticket for **`kernel`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/kernel.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/flow.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

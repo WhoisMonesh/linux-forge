@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (cedar)
+# Fix Broken fstab AutoMount Option (bus)
 
-Break/fix ticket for **`cedar`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-cedar.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-bus.conf`. Replace it with **`defaults,nofail`**.

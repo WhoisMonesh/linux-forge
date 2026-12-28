@@ -1,3 +1,3 @@
-# Fix Broken fstab AutoMount Option (echo)
+# Fix Broken fstab AutoMount Option (cli)
 
-Break/fix ticket for **`echo`**: repair the faulty setting (`invalid_opt`) inside `/etc/fstab.d/fix-echo.conf` to `defaults,nofail`.
+Boot stalled due to invalid mount option **`invalid_opt`** in `/etc/fstab.d/fix-cli.conf`. Replace it with **`defaults,nofail`**.

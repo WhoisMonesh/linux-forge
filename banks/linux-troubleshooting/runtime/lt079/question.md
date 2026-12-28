@@ -1,3 +1,3 @@
-# Fix Insecure World-Readable Secret (cobalt)
+# Fix Insecure Secret Config Flag (cart)
 
-Break/fix ticket for **`cobalt`**: repair the faulty setting (`SECRET_BAD=1`) inside `/opt/fix-perm/cobalt.env` to `SECRET_SAFE=1`.
+Secret check failed on `/opt/fix-perm/cart.env` (`SECRET_BAD=1`). Replace it with **`SECRET_SAFE=1`**.

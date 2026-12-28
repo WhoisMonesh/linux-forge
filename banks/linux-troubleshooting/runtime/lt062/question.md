@@ -1,3 +1,3 @@
-# Fix SSH Root Login Enabled (pilot)
+# Fix SSH Root Login Enabled (meta)
 
-Break/fix ticket for **`pilot`**: repair the faulty setting (`PermitRootLogin yes`) inside `/etc/ssh/sshd_config.d/fix-pilot.conf` to `PermitRootLogin no`.
+Audit flagged **`PermitRootLogin yes`** in `/etc/ssh/sshd_config.d/fix-meta.conf`. Change it to **`PermitRootLogin no`**.

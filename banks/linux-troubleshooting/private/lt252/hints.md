@@ -1,1 +1,5 @@
-Inspect `/etc/cron.d/fix-delta` and replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-api` with `cat /etc/cron.d/fix-api`.
+
+---
+
+Replace `INVALID_CRON` with `0 * * * *`.

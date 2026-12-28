@@ -1,3 +1,3 @@
 # Fix Apache SSL Disabled Flag (accounts)
 
-Production incident on **`accounts`**: `/etc/apache2/sites-enabled/fixssl-accounts.conf` contains a misconfiguration (`SSLEngine off`). Diagnose and repair it to `SSLEngine on`.
+HTTPS fails on `accounts.internal` because **`SSLEngine off`** is set in `/etc/apache2/sites-enabled/fixssl-accounts.conf`. Change it to **`SSLEngine on`**.

@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (geo)
 
-Kubernetes incident on **`geo`**: fix `wrong-label` in `/opt/k8s-fix/svc-geo.yaml` to `app: geo`.
+Service **`geo-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-geo.yaml` points to `wrong-label` instead of `geo`.
+
+Update the selector so it reads `app: geo`.

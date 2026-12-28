@@ -1,3 +1,3 @@
-# Fix Tomcat Wrong Shutdown Port (auth)
+# Fix Tomcat Invalid Connector Port (auth)
 
-Production incident on **`auth`**: `/opt/tomcat-fix-auth/conf/server.xml` contains a misconfiguration (`port="0"`). Diagnose and repair it to `Connector port="8080"`.
+Tomcat for `auth` fails to bind because `/opt/tomcat-fix-auth/conf/server.xml` has `Connector port="0"`. Update it to **`port="8080"`**.

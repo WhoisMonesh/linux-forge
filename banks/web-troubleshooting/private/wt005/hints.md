@@ -1,5 +1,5 @@
-Inspect `/etc/nginx/sites-enabled/fix502-assets.conf` to find `19999`.
+Inspect `/etc/nginx/sites-enabled/fix502-assets.conf` with `cat /etc/nginx/sites-enabled/fix502-assets.conf`.
 
 ---
 
-Replace it with `proxy_pass http://127.0.0.1:8080;`.
+Replace `19999` with `8080`.

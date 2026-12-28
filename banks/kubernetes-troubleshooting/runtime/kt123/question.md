@@ -1,3 +1,5 @@
 # Fix ImagePullBackOff Typo Tag (mesh)
 
-Kubernetes incident on **`mesh`**: fix `does-not-exist` in `/opt/k8s-fix/img-mesh.yaml` to `image: nginx:1.27-alpine`.
+Pod **`mesh-web`** is failing with **`ImagePullBackOff`** because `/opt/k8s-fix/img-mesh.yaml` references non-existent tag `nginx:does-not-exist`.
+
+Update the image tag to **`1.27-alpine`** so it reads `image: nginx:1.27-alpine`.

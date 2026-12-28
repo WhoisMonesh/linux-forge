@@ -1,3 +1,5 @@
 # Fix Service Selector Mismatch (edge)
 
-Kubernetes incident on **`edge`**: fix `wrong-label` in `/opt/k8s-fix/svc-edge.yaml` to `app: edge`.
+Service **`edge-svc`** has **0 endpoints** because its selector in `/opt/k8s-fix/svc-edge.yaml` points to `wrong-label` instead of `edge`.
+
+Update the selector so it reads `app: edge`.
