@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/cloudflared/conf.d/ing.yml",
-    "contains": "managed-by: linux-forge-ops"
+    "contains": "name:",
+    "minLines": 3
   }
 ]

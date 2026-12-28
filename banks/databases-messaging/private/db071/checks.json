@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 4 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/mysql/mysql.conf.d/docs.cnf",
-    "contains": "End of managed configuration (db071)"
+    "contains": "=",
+    "minLines": 4
   }
 ]

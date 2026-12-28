@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 2 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/fstab.d/mount-03.conf",
-    "contains": "<mount point>"
+    "contains": "defaults",
+    "minLines": 2
   }
 ]

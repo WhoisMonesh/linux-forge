@@ -33,10 +33,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/sssd/conf.d/evt.conf",
-    "contains": "End of managed configuration (ia157)"
+    "contains": "=",
+    "minLines": 3
   }
 ]

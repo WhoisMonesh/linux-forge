@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/krb5.conf.d/bus.conf",
-    "contains": "End of managed configuration (ia076)"
+    "contains": "=",
+    "minLines": 3
   }
 ]

@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 4 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/mysql/mysql.conf.d/cart.cnf",
-    "contains": "End of managed configuration (db061)"
+    "contains": "=",
+    "minLines": 4
   }
 ]

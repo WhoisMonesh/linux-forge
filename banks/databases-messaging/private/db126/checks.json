@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 4 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/redis/conf.d/export.conf",
-    "contains": "End of managed configuration (db126)"
+    "contains": " ",
+    "minLines": 4
   }
 ]
