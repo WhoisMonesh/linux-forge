@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 4 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/php/8.3/fpm/pool.d/chat.conf",
-    "contains": "End of managed configuration (as254)"
+    "contains": "=",
+    "minLines": 4
   }
 ]

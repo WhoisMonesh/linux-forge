@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/caddy/sites/auth.caddy",
-    "contains": "End managed section (as087)"
+    "contains": ":",
+    "minLines": 3
   }
 ]

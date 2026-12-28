@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 4 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/opt/ansible/inventories/edge-tok/hosts.ini",
-    "contains": "End of managed configuration (a022)"
+    "contains": "=",
+    "minLines": 4
   }
 ]

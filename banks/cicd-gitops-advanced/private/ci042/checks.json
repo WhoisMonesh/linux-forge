@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 5 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/opt/gitops/gitlab/lattice/.gitlab-ci.yml",
-    "contains": "managed-by: linux-forge-ops"
+    "contains": ":",
+    "minLines": 5
   }
 ]

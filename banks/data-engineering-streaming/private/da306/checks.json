@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 6 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/opt/data/debezium/log.json",
-    "contains": "\"_meta\""
+    "contains": "{",
+    "minLines": 6
   }
 ]

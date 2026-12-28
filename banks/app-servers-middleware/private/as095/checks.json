@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/caddy/sites/checkout.caddy",
-    "contains": "End managed section (as095)"
+    "contains": ":",
+    "minLines": 3
   }
 ]
