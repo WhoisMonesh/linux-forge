@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/pm2
-cat <<'EOF' > /etc/pm2/email.json
-{"apps":[{"name":"email","instances":"max","exec_mode":"cluster","env":{"PORT":8723}}]}
-EOF
+grep -n '19999' /etc/pm2/email.json
+sed -i 's|19999|8723|g' /etc/pm2/email.json
+cat /etc/pm2/email.json
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/pm2/email.json` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/ansible/inventories/stage
-cat <<'EOF' > /opt/ansible/inventories/stage/hosts.ini
-[stage_web]
-stage-web-01 ansible_host=10.10.1.10
-stage-web-02 ansible_host=10.10.1.11
-
-[stage_db]
-stage-db-01 ansible_host=10.10.2.10
-EOF
+grep -n 'legacy_group_a003' /opt/ansible/inventories/stage/hosts.ini
+sed -i 's|legacy_group_a003|[stage_web]|g' /opt/ansible/inventories/stage/hosts.ini
+cat /opt/ansible/inventories/stage/hosts.ini
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/ansible/inventories/stage/hosts.ini` contained a drifted/misconfigured value (`legacy_group_a003`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

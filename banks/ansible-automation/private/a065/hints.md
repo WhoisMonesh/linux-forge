@@ -1,5 +1,1 @@
-Create `/opt/ansible/group_vars/kafka_broker.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `role_name: kafka_broker`.
+Inspect `/opt/ansible/group_vars/kafka_broker.yml` first to locate the drifted setting. Update the line so it enforces `role_name: kafka_broker` without deleting the rest of the file.

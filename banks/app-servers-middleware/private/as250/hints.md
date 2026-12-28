@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/php/8.3/fpm/pool.d/booking.conf`.
-
----
-
-Ensure `8750` is present.
+Inspect `/etc/php/8.3/fpm/pool.d/booking.conf` first to locate the drifted setting. Update the line so it enforces `8750` without deleting the rest of the file.

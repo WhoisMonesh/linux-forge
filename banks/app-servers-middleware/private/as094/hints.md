@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/chat.caddy`.
-
----
-
-Ensure `8594` is present.
+Inspect `/etc/caddy/sites/chat.caddy` first to locate the drifted setting. Update the line so it enforces `8594` without deleting the rest of the file.

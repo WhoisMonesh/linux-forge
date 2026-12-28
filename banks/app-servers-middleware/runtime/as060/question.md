@@ -1,3 +1,7 @@
 # Traefik Dynamic Router: data (traefik)
 
-Create `traefik` configuration for `data` listening/forwarding on port **`8560`** at `/etc/traefik/dynamic/data.yml`.
+Configuration drift was detected during routine verification for **`Traefik Dynamic Router: data (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/data.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/traefik/dynamic/data.yml` and remediate the misconfigured/drifted setting so that it enforces **`8560`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

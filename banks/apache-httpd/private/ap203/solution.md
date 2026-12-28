@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/rewrite-email.conf
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^email\.corp\.internal$
-RewriteRule ^/(.*)$ https://email.corp.internal/$1 [R=301,L]
-EOF
+grep -n 'LEGACY_DRIFT_AP203' /etc/apache2/conf-available/rewrite-email.conf
+sed -i 's|LEGACY_DRIFT_AP203|https://email.corp.internal/|g' /etc/apache2/conf-available/rewrite-email.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/rewrite-email.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP203`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

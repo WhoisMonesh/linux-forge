@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/sites-available/ingest-ssl.conf`.
-
----
-
-Ensure `SSLProtocol all -SSLv3 -TLSv1 -TLSv1.1` is present.
+Inspect `/etc/apache2/sites-available/ingest-ssl.conf` first to locate the drifted setting. Update the line so it enforces `SSLProtocol all -SSLv3 -TLSv1 -TLSv1.1` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/audit.cfg`.
-
----
-
-Ensure `8506` is present.
+Inspect `/etc/haproxy/conf.d/audit.cfg` first to locate the drifted setting. Update the line so it enforces `8506` without deleting the rest of the file.

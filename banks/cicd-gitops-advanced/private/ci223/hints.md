@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/legacy.yaml`.
+Inspect `/opt/gitops/flux/legacy.yaml` first to locate the drifted setting. Update the line so it enforces `name: legacy` without deleting the rest of the file.

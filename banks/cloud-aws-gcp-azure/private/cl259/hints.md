@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/cloud-init/core.yaml`.
+Inspect `/opt/cloud/cloud-init/core.yaml` first to locate the drifted setting. Update the line so it enforces `hostname: core-node` without deleting the rest of the file.

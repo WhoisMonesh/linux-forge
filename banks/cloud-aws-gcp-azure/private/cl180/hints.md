@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/gcp/iam/peak.yaml`.
+Inspect `/opt/cloud/gcp/iam/peak.yaml` first to locate the drifted setting. Update the line so it enforces `serviceAccount:peak@prod-proj.iam.gserviceaccount.com` without deleting the rest of the file.

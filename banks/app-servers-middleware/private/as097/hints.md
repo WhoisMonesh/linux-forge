@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/config.caddy`.
-
----
-
-Ensure `8597` is present.
+Inspect `/etc/caddy/sites/config.caddy` first to locate the drifted setting. Update the line so it enforces `8597` without deleting the rest of the file.

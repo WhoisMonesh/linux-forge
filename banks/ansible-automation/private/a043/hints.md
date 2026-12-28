@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/harden-ssh.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `PermitRootLogin no`.
+Inspect `/opt/ansible/playbooks/harden-ssh.yml` first to locate the drifted setting. Update the line so it enforces `PermitRootLogin no` without deleting the rest of the file.

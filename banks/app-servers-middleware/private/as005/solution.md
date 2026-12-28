@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/haproxy/conf.d
-cat <<'EOF' > /etc/haproxy/conf.d/assets.cfg
-frontend fe_assets
-    bind *:8505
-    default_backend be_assets
-backend be_assets
-    option httpchk GET /healthz
-    server s1 127.0.0.1:9505 check
-EOF
+grep -n '19999' /etc/haproxy/conf.d/assets.cfg
+sed -i 's|19999|8505|g' /etc/haproxy/conf.d/assets.cfg
+cat /etc/haproxy/conf.d/assets.cfg
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/haproxy/conf.d/assets.cfg` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

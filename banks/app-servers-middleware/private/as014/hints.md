@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/chat.cfg`.
-
----
-
-Ensure `8514` is present.
+Inspect `/etc/haproxy/conf.d/chat.cfg` first to locate the drifted setting. Update the line so it enforces `8514` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Gunicorn WSGI Worker: billing (gunicorn)
 
-Create `gunicorn` configuration for `billing` listening/forwarding on port **`8628`** at `/etc/gunicorn.d/billing.py`.
+Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: billing (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/billing.py`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/gunicorn.d/billing.py` and remediate the misconfigured/drifted setting so that it enforces **`8628`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

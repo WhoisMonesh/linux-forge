@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/uwsgi/apps-available/geo.ini`.
-
----
-
-Ensure `8695` is present.
+Inspect `/etc/uwsgi/apps-available/geo.ini` first to locate the drifted setting. Update the line so it enforces `8695` without deleting the rest of the file.

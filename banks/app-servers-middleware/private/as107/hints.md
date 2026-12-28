@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/feed.caddy`.
-
----
-
-Ensure `8607` is present.
+Inspect `/etc/caddy/sites/feed.caddy` first to locate the drifted setting. Update the line so it enforces `8607` without deleting the rest of the file.

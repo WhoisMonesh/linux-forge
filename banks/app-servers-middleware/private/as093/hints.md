@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/cdn.caddy`.
-
----
-
-Ensure `8593` is present.
+Inspect `/etc/caddy/sites/cdn.caddy` first to locate the drifted setting. Update the line so it enforces `8593` without deleting the rest of the file.

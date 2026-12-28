@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/pm2
-cat <<'EOF' > /etc/pm2/graphql.json
-{"apps":[{"name":"graphql","instances":"max","exec_mode":"cluster","env":{"PORT":8736}}]}
-EOF
+grep -n '19999' /etc/pm2/graphql.json
+sed -i 's|19999|8736|g' /etc/pm2/graphql.json
+cat /etc/pm2/graphql.json
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/pm2/graphql.json` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

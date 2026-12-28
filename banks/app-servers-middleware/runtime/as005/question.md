@@ -1,3 +1,7 @@
 # HAProxy Frontend/Backend: assets (haproxy)
 
-Create `haproxy` configuration for `assets` listening/forwarding on port **`8505`** at `/etc/haproxy/conf.d/assets.cfg`.
+Traffic monitoring reported degraded or misrouted responses for **`HAProxy Frontend/Backend: assets (haproxy)`**. A full configuration file is already staged at **`/etc/haproxy/conf.d/assets.cfg`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/haproxy/conf.d/assets.cfg` and remediate the misconfigured/drifted setting so that it enforces **`8505`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

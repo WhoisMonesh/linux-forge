@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/proxy-forms.conf
-ProxyPass /forms http://127.0.0.1:9230/forms
-ProxyPassReverse /forms http://127.0.0.1:9230/forms
-EOF
+grep -n 'STALE_ADDR_AP091' /etc/apache2/conf-available/proxy-forms.conf
+sed -i 's|STALE_ADDR_AP091|127.0.0.1:9230/forms|g' /etc/apache2/conf-available/proxy-forms.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/proxy-forms.conf` contained a drifted/misconfigured value (`STALE_ADDR_AP091`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

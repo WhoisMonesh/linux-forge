@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/dr/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[dr_web]`.
+Inspect `/opt/ansible/inventories/dr/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[dr_web]` without deleting the rest of the file.

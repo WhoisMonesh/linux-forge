@@ -1,3 +1,7 @@
 # Varnish Cache Backend: booking (varnish)
 
-Create `varnish` configuration for `booking` listening/forwarding on port **`8790`** at `/etc/varnish/vcl.d/booking.vcl`.
+Configuration drift was detected during routine verification for **`Varnish Cache Backend: booking (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/booking.vcl`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/varnish/vcl.d/booking.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8790`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

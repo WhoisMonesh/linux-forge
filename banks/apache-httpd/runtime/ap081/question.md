@@ -1,3 +1,7 @@
 # Apache ProxyPass Reverse for docs
 
-Configure Apache `ProxyPass` and `ProxyPassReverse` routing `/docs` to `http://127.0.0.1:9220/docs` in `/etc/apache2/conf-available/proxy-docs.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache ProxyPass Reverse for docs`**. A full configuration file is already staged at **`/etc/apache2/conf-available/proxy-docs.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/proxy-docs.conf` and remediate the misconfigured/drifted setting so that it enforces **`127.0.0.1:9220/docs`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

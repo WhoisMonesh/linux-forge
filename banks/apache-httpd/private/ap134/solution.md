@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/sites-available
-cat <<'EOF' > /etc/apache2/sites-available/chat-ssl.conf
-<VirtualHost *:443>
-    ServerName chat.corp.internal
-    SSLEngine on
-    SSLProtocol all -SSLv3 -TLSv1 -TLSv1.1
-    SSLCertificateFile /etc/ssl/certs/chat.crt
-    SSLCertificateKeyFile /etc/ssl/private/chat.key
-</VirtualHost>
-EOF
+grep -n 'LEGACY_DRIFT_AP134' /etc/apache2/sites-available/chat-ssl.conf
+sed -i 's|LEGACY_DRIFT_AP134|SSLProtocol all -SSLv3 -TLSv1 -TLSv1.1|g' /etc/apache2/sites-available/chat-ssl.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/sites-available/chat-ssl.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP134`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

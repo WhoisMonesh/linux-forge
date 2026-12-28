@@ -1,3 +1,7 @@
 # Caddy Reverse Proxy: booking (caddy)
 
-Create `caddy` configuration for `booking` listening/forwarding on port **`8590`** at `/etc/caddy/sites/booking.caddy`.
+Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: booking (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/booking.caddy`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/caddy/sites/booking.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8590`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

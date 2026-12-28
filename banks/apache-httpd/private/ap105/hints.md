@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/proxy-jobs.conf`.
-
----
-
-Ensure `127.0.0.1:9244/jobs` is present.
+Inspect `/etc/apache2/conf-available/proxy-jobs.conf` first to locate the drifted setting. Update the line so it enforces `127.0.0.1:9244/jobs` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/sites-available/config.conf`.
-
----
-
-Ensure `ServerName config.corp.internal` is present.
+Inspect `/etc/apache2/sites-available/config.conf` first to locate the drifted setting. Update the line so it enforces `ServerName config.corp.internal` without deleting the rest of the file.

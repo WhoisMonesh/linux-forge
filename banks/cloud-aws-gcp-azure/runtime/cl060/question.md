@@ -1,3 +1,7 @@
 # AWS IAM Least-Privilege Policy for peak
 
-Author a least-privilege AWS IAM read policy for S3 bucket `peak-bucket` at `/opt/cloud/aws/iam/peak.json`.
+Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for peak`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/peak.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/aws/iam/peak.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::peak-bucket/*`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

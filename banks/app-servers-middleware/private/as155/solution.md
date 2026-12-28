@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/gunicorn.d
-cat <<'EOF' > /etc/gunicorn.d/geo.py
-bind = "127.0.0.1:8655"
-workers = 4
-timeout = 60
-accesslog = "/var/log/geo-gunicorn.log"
-EOF
+grep -n '19999' /etc/gunicorn.d/geo.py
+sed -i 's|19999|8655|g' /etc/gunicorn.d/geo.py
+head -n 30 /etc/gunicorn.d/geo.py
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/gunicorn.d/geo.py` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

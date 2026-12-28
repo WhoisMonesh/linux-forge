@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: accounts (php-fpm)
 
-Create `php-fpm` configuration for `accounts` listening/forwarding on port **`8741`** at `/etc/php/8.3/fpm/pool.d/accounts.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: accounts (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/accounts.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/accounts.conf` and remediate the misconfigured/drifted setting so that it enforces **`8741`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

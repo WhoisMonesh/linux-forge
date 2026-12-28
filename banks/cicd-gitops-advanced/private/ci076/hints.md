@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/jenkins/cloud/Jenkinsfile`.
+Inspect `/opt/gitops/jenkins/cloud/Jenkinsfile` first to locate the drifted setting. Update the line so it enforces `Build-cloud` without deleting the rest of the file.

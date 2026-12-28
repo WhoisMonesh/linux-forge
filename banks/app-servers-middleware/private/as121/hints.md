@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/accounts.py`.
-
----
-
-Ensure `8621` is present.
+Inspect `/etc/gunicorn.d/accounts.py` first to locate the drifted setting. Update the line so it enforces `8621` without deleting the rest of the file.

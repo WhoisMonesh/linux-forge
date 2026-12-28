@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/billing.vcl`.
-
----
-
-Ensure `8788` is present.
+Inspect `/etc/varnish/vcl.d/billing.vcl` first to locate the drifted setting. Update the line so it enforces `8788` without deleting the rest of the file.

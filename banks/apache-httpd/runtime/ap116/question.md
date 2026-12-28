@@ -1,3 +1,7 @@
 # Apache ProxyPass Reverse for mobile
 
-Configure Apache `ProxyPass` and `ProxyPassReverse` routing `/mobile` to `http://127.0.0.1:9255/mobile` in `/etc/apache2/conf-available/proxy-mobile.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache ProxyPass Reverse for mobile`**. A full configuration file is already staged at **`/etc/apache2/conf-available/proxy-mobile.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/proxy-mobile.conf` and remediate the misconfigured/drifted setting so that it enforces **`127.0.0.1:9255/mobile`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

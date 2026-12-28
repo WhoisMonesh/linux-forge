@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/aws/s3/omega-lifecycle.json`.
+Inspect `/opt/cloud/aws/s3/omega-lifecycle.json` first to locate the drifted setting. Update the line so it enforces `expire-omega` without deleting the rest of the file.

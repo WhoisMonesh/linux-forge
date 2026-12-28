@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /opt/gitops/flux
+cat <<'EOF' > /opt/gitops/flux/lens.yaml
+# Kubernetes / Cloud-Native Manifest (flux-kustomization-cr-for-le | cicd-gitops-advanced/ci224)
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  LEGACY_DRIFT_CI224
+  namespace: flux-system
+spec:
+  interval: 5m
+  prune: true
+EOF

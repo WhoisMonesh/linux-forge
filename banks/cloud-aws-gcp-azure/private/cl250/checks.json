@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cloud/cloud-init/atlas.yaml",
     "contains": "hostname: atlas-node"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/atlas.yaml",
+    "contains": "LEGACY_DRIFT_CL250",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cloud/cloud-init/atlas.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

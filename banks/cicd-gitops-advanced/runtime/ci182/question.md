@@ -1,3 +1,7 @@
 # Flux Kustomization CR for beta
 
-Create a Flux v1 `Kustomization` reconciling `beta` every `5m` at `/opt/gitops/flux/beta.yaml`.
+Configuration drift was detected during routine verification for **`Flux Kustomization CR for beta`**. A full configuration file is already staged at **`/opt/gitops/flux/beta.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/flux/beta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: beta`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

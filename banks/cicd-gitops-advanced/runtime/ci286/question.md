@@ -1,3 +1,7 @@
 # Trivy Security Gate Config for matrix
 
-Create a Trivy CI gate failing builds on `CRITICAL`/`HIGH` CVEs for `matrix` at `/opt/gitops/trivy/matrix.yaml`.
+Configuration drift was detected during routine verification for **`Trivy Security Gate Config for matrix`**. A full configuration file is already staged at **`/opt/gitops/trivy/matrix.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/trivy/matrix.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: matrix`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

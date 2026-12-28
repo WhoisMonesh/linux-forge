@@ -1,3 +1,7 @@
 # Ansible: Harden OpenSSH Playbook
 
-Author Ansible playbook `/opt/ansible/playbooks/harden-ssh.yml` targeting `hosts: all` with `become: true` applying `PermitRootLogin no`.
+Compliance scan reported a policy violation on **`Ansible: Harden OpenSSH Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/harden-ssh.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/playbooks/harden-ssh.yml` and remediate the misconfigured/drifted setting so that it enforces **`PermitRootLogin no`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

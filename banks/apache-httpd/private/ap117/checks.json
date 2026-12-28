@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-notify.conf",
     "contains": "127.0.0.1:9256/notify"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/proxy-notify.conf",
+    "contains": "STALE_ADDR_AP117",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/apache2/conf-available/proxy-notify.conf",
+    "contains": "</VirtualHost>"
   }
 ]

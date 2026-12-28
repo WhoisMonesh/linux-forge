@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/gitops/jenkins/flare
-cat <<'EOF' > /opt/gitops/jenkins/flare/Jenkinsfile
-pipeline {
-  agent any
-  stages {
-    stage('Build-flare') { steps { sh 'echo build flare' } }
-  }
-}
-EOF
+grep -n 'LEGACY_DRIFT_CI087' /opt/gitops/jenkins/flare/Jenkinsfile
+sed -i 's|LEGACY_DRIFT_CI087|Build-flare|g' /opt/gitops/jenkins/flare/Jenkinsfile
+cat /opt/gitops/jenkins/flare/Jenkinsfile
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/gitops/jenkins/flare/Jenkinsfile` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI087`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

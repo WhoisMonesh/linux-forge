@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/sec-ingest.conf
-<Directory /var/www/ingest>
-    Options -Indexes -FollowSymLinks
-    Header always set X-Content-Type-Options nosniff
-    Header always set X-Frame-Options DENY
-</Directory>
-EOF
+grep -n 'LEGACY_DRIFT_AP282' /etc/apache2/conf-available/sec-ingest.conf
+sed -i 's|LEGACY_DRIFT_AP282|Options -Indexes|g' /etc/apache2/conf-available/sec-ingest.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/sec-ingest.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP282`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

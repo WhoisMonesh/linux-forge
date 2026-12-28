@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/aws/iam
-cat <<'EOF' > /opt/cloud/aws/iam/cedar.json
-{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":["s3:GetObject"],"Resource":"arn:aws:s3:::cedar-bucket/*"}]}
-EOF
+grep -n 'arn_legacy_cl014' /opt/cloud/aws/iam/cedar.json
+sed -i 's|arn_legacy_cl014|arn:aws:s3:::cedar-bucket/*|g' /opt/cloud/aws/iam/cedar.json
+cat /opt/cloud/aws/iam/cedar.json
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/aws/iam/cedar.json` contained a drifted/misconfigured value (`arn_legacy_cl014`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,3 +1,7 @@
 # Ansible: Configure UFW Firewall Playbook
 
-Author Ansible playbook `/opt/ansible/playbooks/install-ufw.yml` targeting `hosts: all` with `become: true` applying `ufw`.
+Configuration drift was detected during routine verification for **`Ansible: Configure UFW Firewall Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-ufw.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/playbooks/install-ufw.yml` and remediate the misconfigured/drifted setting so that it enforces **`ufw`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

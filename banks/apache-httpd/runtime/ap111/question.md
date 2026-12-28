@@ -1,3 +1,7 @@
 # Apache ProxyPass Reverse for mail
 
-Configure Apache `ProxyPass` and `ProxyPassReverse` routing `/mail` to `http://127.0.0.1:9250/mail` in `/etc/apache2/conf-available/proxy-mail.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache ProxyPass Reverse for mail`**. A full configuration file is already staged at **`/etc/apache2/conf-available/proxy-mail.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/proxy-mail.conf` and remediate the misconfigured/drifted setting so that it enforces **`127.0.0.1:9250/mail`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

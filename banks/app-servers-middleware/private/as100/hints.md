@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/data.caddy`.
-
----
-
-Ensure `8600` is present.
+Inspect `/etc/caddy/sites/data.caddy` first to locate the drifted setting. Update the line so it enforces `8600` without deleting the rest of the file.

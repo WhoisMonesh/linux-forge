@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/install-ufw.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `ufw`.
+Inspect `/opt/ansible/playbooks/install-ufw.yml` first to locate the drifted setting. Update the line so it enforces `ufw` without deleting the rest of the file.

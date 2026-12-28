@@ -1,3 +1,7 @@
 # Cloud-Init Bootstrap User-Data for beacon
 
-Create a Cloud-Init bootstrap config setting hostname `beacon-node` and installing `curl` + `fail2ban` at `/opt/cloud/cloud-init/beacon.yaml`.
+Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for beacon`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/beacon.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/cloud-init/beacon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: beacon-node`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

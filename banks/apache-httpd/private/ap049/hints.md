@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/sites-available/links.conf`.
-
----
-
-Ensure `ServerName links.corp.internal` is present.
+Inspect `/etc/apache2/sites-available/links.conf` first to locate the drifted setting. Update the line so it enforces `ServerName links.corp.internal` without deleting the rest of the file.

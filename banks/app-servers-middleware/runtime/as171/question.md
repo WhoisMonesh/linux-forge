@@ -1,3 +1,7 @@
 # uWSGI App Config: cart (uwsgi)
 
-Create `uwsgi` configuration for `cart` listening/forwarding on port **`8671`** at `/etc/uwsgi/apps-available/cart.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: cart (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/cart.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/cart.ini` and remediate the misconfigured/drifted setting so that it enforces **`8671`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

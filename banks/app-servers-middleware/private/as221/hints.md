@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/docs.json`.
-
----
-
-Ensure `8721` is present.
+Inspect `/etc/pm2/docs.json` first to locate the drifted setting. Update the line so it enforces `8721` without deleting the rest of the file.

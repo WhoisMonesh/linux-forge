@@ -1,3 +1,7 @@
 # Varnish Cache Backend: email (varnish)
 
-Create `varnish` configuration for `email` listening/forwarding on port **`8803`** at `/etc/varnish/vcl.d/email.vcl`.
+Configuration drift was detected during routine verification for **`Varnish Cache Backend: email (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/email.vcl`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/varnish/vcl.d/email.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8803`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

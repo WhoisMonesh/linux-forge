@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/billing.py`.
-
----
-
-Ensure `8628` is present.
+Inspect `/etc/gunicorn.d/billing.py` first to locate the drifted setting. Update the line so it enforces `8628` without deleting the rest of the file.

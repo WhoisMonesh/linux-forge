@@ -1,3 +1,7 @@
 # Build Ansible Inventory for EDGE-SIN
 
-Create an INI Ansible inventory at `/opt/ansible/inventories/edge-sin/hosts.ini` defining `[edge-sin_web]` and `[edge-sin_db]` host groups.
+Configuration drift was detected during routine verification for **`Build Ansible Inventory for EDGE-SIN`**. A full configuration file is already staged at **`/opt/ansible/inventories/edge-sin/hosts.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/inventories/edge-sin/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[edge-sin_web]`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

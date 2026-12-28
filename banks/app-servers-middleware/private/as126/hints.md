@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/audit.py`.
-
----
-
-Ensure `8626` is present.
+Inspect `/etc/gunicorn.d/audit.py` first to locate the drifted setting. Update the line so it enforces `8626` without deleting the rest of the file.

@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/azure
-cat <<'EOF' > /opt/cloud/azure/meteor.bicep
-resource stg_meteor 'Microsoft.Storage/storageAccounts@2023-01-01' = {
-  name: 'stgmeteorlf'
-  location: 'centralindia'
-  sku: { name: 'Standard_LRS' }
-  kind: 'StorageV2'
-}
-EOF
+grep -n 'LEGACY_DRIFT_CL230' /opt/cloud/azure/meteor.bicep
+sed -i 's|LEGACY_DRIFT_CL230|stgmeteorlf|g' /opt/cloud/azure/meteor.bicep
+cat /opt/cloud/azure/meteor.bicep
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/azure/meteor.bicep` contained a drifted/misconfigured value (`LEGACY_DRIFT_CL230`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

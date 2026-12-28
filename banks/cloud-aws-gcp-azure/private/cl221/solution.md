@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/azure
-cat <<'EOF' > /opt/cloud/azure/lantern.bicep
-resource stg_lantern 'Microsoft.Storage/storageAccounts@2023-01-01' = {
-  name: 'stglanternlf'
-  location: 'centralindia'
-  sku: { name: 'Standard_LRS' }
-  kind: 'StorageV2'
-}
-EOF
+grep -n 'LEGACY_DRIFT_CL221' /opt/cloud/azure/lantern.bicep
+sed -i 's|LEGACY_DRIFT_CL221|stglanternlf|g' /opt/cloud/azure/lantern.bicep
+cat /opt/cloud/azure/lantern.bicep
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/azure/lantern.bicep` contained a drifted/misconfigured value (`LEGACY_DRIFT_CL221`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

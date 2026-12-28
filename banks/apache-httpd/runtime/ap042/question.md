@@ -1,3 +1,8 @@
 # Apache VirtualHost for ingest.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/ingest.conf` for `ingest.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for ingest.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/ingest.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/ingest.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName ingest.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/ingest.conf` to `/etc/apache2/sites-available/ingest.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # Flux Kustomization CR for mesh
 
-Create a Flux v1 `Kustomization` reconciling `mesh` every `5m` at `/opt/gitops/flux/mesh.yaml`.
+Configuration drift was detected during routine verification for **`Flux Kustomization CR for mesh`**. A full configuration file is already staged at **`/opt/gitops/flux/mesh.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/flux/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: mesh`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

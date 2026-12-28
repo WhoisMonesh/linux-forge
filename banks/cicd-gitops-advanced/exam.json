@@ -35,7 +35,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci002",
@@ -49,7 +50,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci003",
@@ -63,7 +65,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci004",
@@ -77,7 +80,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci005",
@@ -91,7 +95,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci006",
@@ -105,7 +110,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci007",
@@ -119,7 +125,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci008",
@@ -133,7 +140,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci009",
@@ -147,7 +155,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci010",
@@ -161,7 +170,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci011",
@@ -175,7 +185,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci012",
@@ -189,7 +200,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci013",
@@ -203,7 +215,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci014",
@@ -217,7 +230,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci015",
@@ -231,7 +245,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci016",
@@ -245,7 +260,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci017",
@@ -259,7 +275,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci018",
@@ -273,7 +290,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci019",
@@ -287,7 +305,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci020",
@@ -301,7 +320,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci021",
@@ -315,7 +335,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci022",
@@ -329,7 +350,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci023",
@@ -343,7 +365,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci024",
@@ -357,7 +380,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci025",
@@ -371,7 +395,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci026",
@@ -385,7 +410,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci027",
@@ -399,7 +425,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci028",
@@ -413,7 +440,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci029",
@@ -427,7 +455,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci030",
@@ -441,7 +470,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci031",
@@ -455,7 +485,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci032",
@@ -469,7 +500,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci033",
@@ -483,7 +515,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci034",
@@ -497,7 +530,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci035",
@@ -511,7 +545,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci036",
@@ -525,7 +560,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci037",
@@ -539,7 +575,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci038",
@@ -553,7 +590,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci039",
@@ -567,7 +605,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci040",
@@ -581,7 +620,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci041",
@@ -595,7 +635,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci042",
@@ -609,7 +650,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci043",
@@ -623,7 +665,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci044",
@@ -637,7 +680,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci045",
@@ -651,7 +695,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci046",
@@ -665,7 +710,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci047",
@@ -679,7 +725,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci048",
@@ -693,7 +740,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci049",
@@ -707,7 +755,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci050",
@@ -721,7 +770,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci051",
@@ -735,7 +785,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci052",
@@ -749,7 +800,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci053",
@@ -763,7 +815,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci054",
@@ -777,7 +830,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci055",
@@ -791,7 +845,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci056",
@@ -805,7 +860,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci057",
@@ -819,7 +875,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci058",
@@ -833,7 +890,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci059",
@@ -847,7 +905,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci060",
@@ -861,7 +920,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci061",
@@ -875,7 +935,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci062",
@@ -889,7 +950,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci063",
@@ -903,7 +965,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci064",
@@ -917,7 +980,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci065",
@@ -931,7 +995,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci066",
@@ -945,7 +1010,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci067",
@@ -959,7 +1025,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci068",
@@ -973,7 +1040,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci069",
@@ -987,7 +1055,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci070",
@@ -1001,7 +1070,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci071",
@@ -1015,7 +1085,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci072",
@@ -1029,7 +1100,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci073",
@@ -1043,7 +1115,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci074",
@@ -1057,7 +1130,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci075",
@@ -1071,7 +1145,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci076",
@@ -1085,7 +1160,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci077",
@@ -1099,7 +1175,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci078",
@@ -1113,7 +1190,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci079",
@@ -1127,7 +1205,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci080",
@@ -1141,7 +1220,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci081",
@@ -1155,7 +1235,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci082",
@@ -1169,7 +1250,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci083",
@@ -1183,7 +1265,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci084",
@@ -1197,7 +1280,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci085",
@@ -1211,7 +1295,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci086",
@@ -1225,7 +1310,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci087",
@@ -1239,7 +1325,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci088",
@@ -1253,7 +1340,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci089",
@@ -1267,7 +1355,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci090",
@@ -1281,7 +1370,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci091",
@@ -1295,7 +1385,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci092",
@@ -1309,7 +1400,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci093",
@@ -1323,7 +1415,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci094",
@@ -1337,7 +1430,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci095",
@@ -1351,7 +1445,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci096",
@@ -1365,7 +1460,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci097",
@@ -1379,7 +1475,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci098",
@@ -1393,7 +1490,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci099",
@@ -1407,7 +1505,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci100",
@@ -1421,7 +1520,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci101",
@@ -1435,7 +1535,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci102",
@@ -1449,7 +1550,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci103",
@@ -1463,7 +1565,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci104",
@@ -1477,7 +1580,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci105",
@@ -1491,7 +1595,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci106",
@@ -1505,7 +1610,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci107",
@@ -1519,7 +1625,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci108",
@@ -1533,7 +1640,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci109",
@@ -1547,7 +1655,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci110",
@@ -1561,7 +1670,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci111",
@@ -1575,7 +1685,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci112",
@@ -1589,7 +1700,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci113",
@@ -1603,7 +1715,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci114",
@@ -1617,7 +1730,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci115",
@@ -1631,7 +1745,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci116",
@@ -1645,7 +1760,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci117",
@@ -1659,7 +1775,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci118",
@@ -1673,7 +1790,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci119",
@@ -1687,7 +1805,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci120",
@@ -1701,7 +1820,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci121",
@@ -1715,7 +1835,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci122",
@@ -1729,7 +1850,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci123",
@@ -1743,7 +1865,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci124",
@@ -1757,7 +1880,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci125",
@@ -1771,7 +1895,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci126",
@@ -1785,7 +1910,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci127",
@@ -1799,7 +1925,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci128",
@@ -1813,7 +1940,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci129",
@@ -1827,7 +1955,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci130",
@@ -1841,7 +1970,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci131",
@@ -1855,7 +1985,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci132",
@@ -1869,7 +2000,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci133",
@@ -1883,7 +2015,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci134",
@@ -1897,7 +2030,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci135",
@@ -1911,7 +2045,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci136",
@@ -1925,7 +2060,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci137",
@@ -1939,7 +2075,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci138",
@@ -1953,7 +2090,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci139",
@@ -1967,7 +2105,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci140",
@@ -1981,7 +2120,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci141",
@@ -1995,7 +2135,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci142",
@@ -2009,7 +2150,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci143",
@@ -2023,7 +2165,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci144",
@@ -2037,7 +2180,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci145",
@@ -2051,7 +2195,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci146",
@@ -2065,7 +2210,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci147",
@@ -2079,7 +2225,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci148",
@@ -2093,7 +2240,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci149",
@@ -2107,7 +2255,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci150",
@@ -2121,7 +2270,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci151",
@@ -2135,7 +2285,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci152",
@@ -2149,7 +2300,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci153",
@@ -2163,7 +2315,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci154",
@@ -2177,7 +2330,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci155",
@@ -2191,7 +2345,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci156",
@@ -2205,7 +2360,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci157",
@@ -2219,7 +2375,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci158",
@@ -2233,7 +2390,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci159",
@@ -2247,7 +2405,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci160",
@@ -2261,7 +2420,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci161",
@@ -2275,7 +2435,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci162",
@@ -2289,7 +2450,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci163",
@@ -2303,7 +2465,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci164",
@@ -2317,7 +2480,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci165",
@@ -2331,7 +2495,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci166",
@@ -2345,7 +2510,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci167",
@@ -2359,7 +2525,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci168",
@@ -2373,7 +2540,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci169",
@@ -2387,7 +2555,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci170",
@@ -2401,7 +2570,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci171",
@@ -2415,7 +2585,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci172",
@@ -2429,7 +2600,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci173",
@@ -2443,7 +2615,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci174",
@@ -2457,7 +2630,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci175",
@@ -2471,7 +2645,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci176",
@@ -2485,7 +2660,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci177",
@@ -2499,7 +2675,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci178",
@@ -2513,7 +2690,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci179",
@@ -2527,7 +2705,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci180",
@@ -2541,7 +2720,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci181",
@@ -2555,7 +2735,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci182",
@@ -2569,7 +2750,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci183",
@@ -2583,7 +2765,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci184",
@@ -2597,7 +2780,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci185",
@@ -2611,7 +2795,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci186",
@@ -2625,7 +2810,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci187",
@@ -2639,7 +2825,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci188",
@@ -2653,7 +2840,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci189",
@@ -2667,7 +2855,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci190",
@@ -2681,7 +2870,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci191",
@@ -2695,7 +2885,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci192",
@@ -2709,7 +2900,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci193",
@@ -2723,7 +2915,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci194",
@@ -2737,7 +2930,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci195",
@@ -2751,7 +2945,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci196",
@@ -2765,7 +2960,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci197",
@@ -2779,7 +2975,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci198",
@@ -2793,7 +2990,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci199",
@@ -2807,7 +3005,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci200",
@@ -2821,7 +3020,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci201",
@@ -2835,7 +3035,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci202",
@@ -2849,7 +3050,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci203",
@@ -2863,7 +3065,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci204",
@@ -2877,7 +3080,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci205",
@@ -2891,7 +3095,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci206",
@@ -2905,7 +3110,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci207",
@@ -2919,7 +3125,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci208",
@@ -2933,7 +3140,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci209",
@@ -2947,7 +3155,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci210",
@@ -2961,7 +3170,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci211",
@@ -2975,7 +3185,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci212",
@@ -2989,7 +3200,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci213",
@@ -3003,7 +3215,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci214",
@@ -3017,7 +3230,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci215",
@@ -3031,7 +3245,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci216",
@@ -3045,7 +3260,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci217",
@@ -3059,7 +3275,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci218",
@@ -3073,7 +3290,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci219",
@@ -3087,7 +3305,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci220",
@@ -3101,7 +3320,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci221",
@@ -3115,7 +3335,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci222",
@@ -3129,7 +3350,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci223",
@@ -3143,7 +3365,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci224",
@@ -3157,7 +3380,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci225",
@@ -3171,7 +3395,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci226",
@@ -3185,7 +3410,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci227",
@@ -3199,7 +3425,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci228",
@@ -3213,7 +3440,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci229",
@@ -3227,7 +3455,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci230",
@@ -3241,7 +3470,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci231",
@@ -3255,7 +3485,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci232",
@@ -3269,7 +3500,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci233",
@@ -3283,7 +3515,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci234",
@@ -3297,7 +3530,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci235",
@@ -3311,7 +3545,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci236",
@@ -3325,7 +3560,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci237",
@@ -3339,7 +3575,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci238",
@@ -3353,7 +3590,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci239",
@@ -3367,7 +3605,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci240",
@@ -3381,7 +3620,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci241",
@@ -3395,7 +3635,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci242",
@@ -3409,7 +3650,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci243",
@@ -3423,7 +3665,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci244",
@@ -3437,7 +3680,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci245",
@@ -3451,7 +3695,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci246",
@@ -3465,7 +3710,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci247",
@@ -3479,7 +3725,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci248",
@@ -3493,7 +3740,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci249",
@@ -3507,7 +3755,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci250",
@@ -3521,7 +3770,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci251",
@@ -3535,7 +3785,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci252",
@@ -3549,7 +3800,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci253",
@@ -3563,7 +3815,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci254",
@@ -3577,7 +3830,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci255",
@@ -3591,7 +3845,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci256",
@@ -3605,7 +3860,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci257",
@@ -3619,7 +3875,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci258",
@@ -3633,7 +3890,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci259",
@@ -3647,7 +3905,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci260",
@@ -3661,7 +3920,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci261",
@@ -3675,7 +3935,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci262",
@@ -3689,7 +3950,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci263",
@@ -3703,7 +3965,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci264",
@@ -3717,7 +3980,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci265",
@@ -3731,7 +3995,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci266",
@@ -3745,7 +4010,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci267",
@@ -3759,7 +4025,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci268",
@@ -3773,7 +4040,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci269",
@@ -3787,7 +4055,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci270",
@@ -3801,7 +4070,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci271",
@@ -3815,7 +4085,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci272",
@@ -3829,7 +4100,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci273",
@@ -3843,7 +4115,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci274",
@@ -3857,7 +4130,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci275",
@@ -3871,7 +4145,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci276",
@@ -3885,7 +4160,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci277",
@@ -3899,7 +4175,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci278",
@@ -3913,7 +4190,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci279",
@@ -3927,7 +4205,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci280",
@@ -3941,7 +4220,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci281",
@@ -3955,7 +4235,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci282",
@@ -3969,7 +4250,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci283",
@@ -3983,7 +4265,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci284",
@@ -3997,7 +4280,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci285",
@@ -4011,7 +4295,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci286",
@@ -4025,7 +4310,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci287",
@@ -4039,7 +4325,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci288",
@@ -4053,7 +4340,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci289",
@@ -4067,7 +4355,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci290",
@@ -4081,7 +4370,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci291",
@@ -4095,7 +4385,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci292",
@@ -4109,7 +4400,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci293",
@@ -4123,7 +4415,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci294",
@@ -4137,7 +4430,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci295",
@@ -4151,7 +4445,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci296",
@@ -4165,7 +4460,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci297",
@@ -4179,7 +4475,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci298",
@@ -4193,7 +4490,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci299",
@@ -4207,7 +4505,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "ci300",
@@ -4221,7 +4520,8 @@
           "label": "GitOps & CI/CD Docs",
           "url": "https://argo-cd.readthedocs.io/"
         }
-      ]
+      ],
+      "points": 9
     }
   ]
 }

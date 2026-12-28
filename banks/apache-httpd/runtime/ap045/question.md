@@ -1,3 +1,8 @@
 # Apache VirtualHost for jobs.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/jobs.conf` for `jobs.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for jobs.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/jobs.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/jobs.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName jobs.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/jobs.conf` to `/etc/apache2/sites-available/jobs.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

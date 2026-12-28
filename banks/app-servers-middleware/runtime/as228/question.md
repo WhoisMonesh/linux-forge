@@ -1,3 +1,7 @@
 # PM2 Node Cluster Config: files (pm2)
 
-Create `pm2` configuration for `files` listening/forwarding on port **`8728`** at `/etc/pm2/files.json`.
+Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: files (pm2)`**. A full configuration file is already staged at **`/etc/pm2/files.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/pm2/files.json` and remediate the misconfigured/drifted setting so that it enforces **`8728`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

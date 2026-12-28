@@ -1,5 +1,1 @@
-Create `/opt/ansible/group_vars/blue_green.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `role_name: blue_green`.
+Inspect `/opt/ansible/group_vars/blue_green.yml` first to locate the drifted setting. Update the line so it enforces `role_name: blue_green` without deleting the rest of the file.

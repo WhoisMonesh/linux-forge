@@ -1,5 +1,1 @@
-Create `/opt/ansible/handlers/restart_kafka.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `restart kafka`.
+Inspect `/opt/ansible/handlers/restart_kafka.yml` first to locate the drifted setting. Update the line so it enforces `restart kafka` without deleting the rest of the file.

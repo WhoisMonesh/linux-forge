@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/feed.py`.
-
----
-
-Ensure `8647` is present.
+Inspect `/etc/gunicorn.d/feed.py` first to locate the drifted setting. Update the line so it enforces `8647` without deleting the rest of the file.

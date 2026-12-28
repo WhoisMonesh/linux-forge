@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/uwsgi/apps-available/forum.ini`.
-
----
-
-Ensure `8692` is present.
+Inspect `/etc/uwsgi/apps-available/forum.ini` first to locate the drifted setting. Update the line so it enforces `8692` without deleting the rest of the file.

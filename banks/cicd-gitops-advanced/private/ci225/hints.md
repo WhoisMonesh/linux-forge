@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/lunar.yaml`.
+Inspect `/opt/gitops/flux/lunar.yaml` first to locate the drifted setting. Update the line so it enforces `name: lunar` without deleting the rest of the file.

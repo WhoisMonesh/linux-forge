@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/fraud.yml`.
-
----
-
-Ensure `8573` is present.
+Inspect `/etc/traefik/dynamic/fraud.yml` first to locate the drifted setting. Update the line so it enforces `8573` without deleting the rest of the file.

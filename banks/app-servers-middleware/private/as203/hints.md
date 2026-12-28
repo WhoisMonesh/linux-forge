@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/analytics.json`.
-
----
-
-Ensure `8703` is present.
+Inspect `/etc/pm2/analytics.json` first to locate the drifted setting. Update the line so it enforces `8703` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Apache ProxyPass Reverse for kiosk
 
-Configure Apache `ProxyPass` and `ProxyPassReverse` routing `/kiosk` to `http://127.0.0.1:9245/kiosk` in `/etc/apache2/conf-available/proxy-kiosk.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache ProxyPass Reverse for kiosk`**. A full configuration file is already staged at **`/etc/apache2/conf-available/proxy-kiosk.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/proxy-kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`127.0.0.1:9245/kiosk`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

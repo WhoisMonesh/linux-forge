@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/azure/legacy.bicep`.
+Inspect `/opt/cloud/azure/legacy.bicep` first to locate the drifted setting. Update the line so it enforces `stglegacylf` without deleting the rest of the file.

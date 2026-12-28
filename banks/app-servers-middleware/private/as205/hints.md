@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/assets.json`.
-
----
-
-Ensure `8705` is present.
+Inspect `/etc/pm2/assets.json` first to locate the drifted setting. Update the line so it enforces `8705` without deleting the rest of the file.

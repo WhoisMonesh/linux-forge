@@ -1,3 +1,7 @@
 # Apache Rewrite HTTP to HTTPS for config
 
-Add a permanent 301 HTTPS rewrite rule for `config.corp.internal` in `/etc/apache2/conf-available/rewrite-config.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache Rewrite HTTP to HTTPS for config`**. A full configuration file is already staged at **`/etc/apache2/conf-available/rewrite-config.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/rewrite-config.conf` and remediate the misconfigured/drifted setting so that it enforces **`https://config.corp.internal/`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

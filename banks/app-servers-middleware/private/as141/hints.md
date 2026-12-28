@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/docs.py`.
-
----
-
-Ensure `8641` is present.
+Inspect `/etc/gunicorn.d/docs.py` first to locate the drifted setting. Update the line so it enforces `8641` without deleting the rest of the file.

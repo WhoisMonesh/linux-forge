@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /opt/gitops/jenkins/iron
+cat <<'EOF' > /opt/gitops/jenkins/iron/Jenkinsfile
+// Declarative Jenkins CI/CD pipeline (jenkinsfile-pipeline-for-iro / ci096)
+pipeline {
+  agent any
+  stages {
+    stage('LEGACY_DRIFT_CI096') { steps { sh 'echo build iron' } }
+  }
+}
+EOF

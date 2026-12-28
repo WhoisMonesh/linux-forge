@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/cms.vcl`.
-
----
-
-Ensure `8796` is present.
+Inspect `/etc/varnish/vcl.d/cms.vcl` first to locate the drifted setting. Update the line so it enforces `8796` without deleting the rest of the file.

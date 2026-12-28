@@ -1,3 +1,7 @@
 # Trivy Security Gate Config for drift
 
-Create a Trivy CI gate failing builds on `CRITICAL`/`HIGH` CVEs for `drift` at `/opt/gitops/trivy/drift.yaml`.
+Configuration drift was detected during routine verification for **`Trivy Security Gate Config for drift`**. A full configuration file is already staged at **`/opt/gitops/trivy/drift.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/trivy/drift.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: drift`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

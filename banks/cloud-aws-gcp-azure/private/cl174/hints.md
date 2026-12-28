@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/gcp/iam/nova.yaml`.
+Inspect `/opt/cloud/gcp/iam/nova.yaml` first to locate the drifted setting. Update the line so it enforces `serviceAccount:nova@prod-proj.iam.gserviceaccount.com` without deleting the rest of the file.

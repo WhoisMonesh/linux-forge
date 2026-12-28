@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/gunicorn.d
-cat <<'EOF' > /etc/gunicorn.d/downloads.py
-bind = "127.0.0.1:8642"
-workers = 4
-timeout = 60
-accesslog = "/var/log/downloads-gunicorn.log"
-EOF
+grep -n '19999' /etc/gunicorn.d/downloads.py
+sed -i 's|19999|8642|g' /etc/gunicorn.d/downloads.py
+head -n 30 /etc/gunicorn.d/downloads.py
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/gunicorn.d/downloads.py` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

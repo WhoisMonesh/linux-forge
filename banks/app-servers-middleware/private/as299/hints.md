@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/dashboard.vcl`.
-
----
-
-Ensure `8799` is present.
+Inspect `/etc/varnish/vcl.d/dashboard.vcl` first to locate the drifted setting. Update the line so it enforces `8799` without deleting the rest of the file.

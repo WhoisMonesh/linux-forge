@@ -1,3 +1,7 @@
 # Jenkinsfile Pipeline for kernel
 
-Create a declarative `Jenkinsfile` with stage `Build-kernel` at `/opt/gitops/jenkins/kernel/Jenkinsfile`.
+Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for kernel`**. A full configuration file is already staged at **`/opt/gitops/jenkins/kernel/Jenkinsfile`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/jenkins/kernel/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-kernel`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

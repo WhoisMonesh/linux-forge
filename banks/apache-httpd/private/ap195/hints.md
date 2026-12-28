@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/rewrite-checkout.conf`.
-
----
-
-Ensure `https://checkout.corp.internal/` is present.
+Inspect `/etc/apache2/conf-available/rewrite-checkout.conf` first to locate the drifted setting. Update the line so it enforces `https://checkout.corp.internal/` without deleting the rest of the file.

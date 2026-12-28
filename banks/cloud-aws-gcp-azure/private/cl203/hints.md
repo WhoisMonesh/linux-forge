@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/azure/edge.bicep`.
+Inspect `/opt/cloud/azure/edge.bicep` first to locate the drifted setting. Update the line so it enforces `stgedgelf` without deleting the rest of the file.

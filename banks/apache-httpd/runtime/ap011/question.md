@@ -1,3 +1,8 @@
 # Apache VirtualHost for cart.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/cart.conf` for `cart.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for cart.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/cart.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/cart.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName cart.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/cart.conf` to `/etc/apache2/sites-available/cart.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

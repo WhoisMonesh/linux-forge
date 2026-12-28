@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/azure/epsilon.bicep`.
+Inspect `/opt/cloud/azure/epsilon.bicep` first to locate the drifted setting. Update the line so it enforces `stgepsilonlf` without deleting the rest of the file.

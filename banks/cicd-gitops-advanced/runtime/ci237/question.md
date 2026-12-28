@@ -1,3 +1,7 @@
 # Flux Kustomization CR for orbit
 
-Create a Flux v1 `Kustomization` reconciling `orbit` every `5m` at `/opt/gitops/flux/orbit.yaml`.
+Configuration drift was detected during routine verification for **`Flux Kustomization CR for orbit`**. A full configuration file is already staged at **`/opt/gitops/flux/orbit.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/flux/orbit.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: orbit`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

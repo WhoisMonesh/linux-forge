@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/assets.py`.
-
----
-
-Ensure `8625` is present.
+Inspect `/etc/gunicorn.d/assets.py` first to locate the drifted setting. Update the line so it enforces `8625` without deleting the rest of the file.

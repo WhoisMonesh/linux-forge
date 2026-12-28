@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/eu-west/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[eu-west_web]`.
+Inspect `/opt/ansible/inventories/eu-west/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[eu-west_web]` without deleting the rest of the file.

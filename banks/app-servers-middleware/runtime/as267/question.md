@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: feed (php-fpm)
 
-Create `php-fpm` configuration for `feed` listening/forwarding on port **`8767`** at `/etc/php/8.3/fpm/pool.d/feed.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: feed (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/feed.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/feed.conf` and remediate the misconfigured/drifted setting so that it enforces **`8767`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

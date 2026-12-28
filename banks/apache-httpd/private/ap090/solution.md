@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/proxy-flags.conf
-ProxyPass /flags http://127.0.0.1:9229/flags
-ProxyPassReverse /flags http://127.0.0.1:9229/flags
-EOF
+grep -n 'STALE_ADDR_AP090' /etc/apache2/conf-available/proxy-flags.conf
+sed -i 's|STALE_ADDR_AP090|127.0.0.1:9229/flags|g' /etc/apache2/conf-available/proxy-flags.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/proxy-flags.conf` contained a drifted/misconfigured value (`STALE_ADDR_AP090`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

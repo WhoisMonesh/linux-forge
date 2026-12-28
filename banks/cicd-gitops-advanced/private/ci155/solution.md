@@ -1,14 +1,7 @@
 ```bash
-mkdir -p /opt/gitops/argocd
-cat <<'EOF' > /opt/gitops/argocd/horizon.yaml
-apiVersion: argoproj.io/v1alpha1
-kind: Application
-metadata:
-  name: horizon
-  namespace: argocd
-spec:
-  syncPolicy:
-    automated:
-      prune: true
-EOF
+grep -n 'LEGACY_DRIFT_CI155' /opt/gitops/argocd/horizon.yaml
+sed -i 's|LEGACY_DRIFT_CI155|name: horizon|g' /opt/gitops/argocd/horizon.yaml
+cat /opt/gitops/argocd/horizon.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/gitops/argocd/horizon.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI155`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

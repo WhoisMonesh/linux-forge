@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/proxy-assets.conf`.
-
----
-
-Ensure `127.0.0.1:9204/assets` is present.
+Inspect `/etc/apache2/conf-available/proxy-assets.conf` first to locate the drifted setting. Update the line so it enforces `127.0.0.1:9204/assets` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/forms.cfg`.
-
----
-
-Ensure `8531` is present.
+Inspect `/etc/haproxy/conf.d/forms.cfg` first to locate the drifted setting. Update the line so it enforces `8531` without deleting the rest of the file.

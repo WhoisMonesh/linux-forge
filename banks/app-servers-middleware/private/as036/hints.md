@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/graphql.cfg`.
-
----
-
-Ensure `8536` is present.
+Inspect `/etc/haproxy/conf.d/graphql.cfg` first to locate the drifted setting. Update the line so it enforces `8536` without deleting the rest of the file.

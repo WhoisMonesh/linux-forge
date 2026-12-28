@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/haproxy/conf.d
-cat <<'EOF' > /etc/haproxy/conf.d/gateway.cfg
-frontend fe_gateway
-    bind *:8534
-    default_backend be_gateway
-backend be_gateway
-    option httpchk GET /healthz
-    server s1 127.0.0.1:9534 check
-EOF
+grep -n '19999' /etc/haproxy/conf.d/gateway.cfg
+sed -i 's|19999|8534|g' /etc/haproxy/conf.d/gateway.cfg
+cat /etc/haproxy/conf.d/gateway.cfg
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/haproxy/conf.d/gateway.cfg` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

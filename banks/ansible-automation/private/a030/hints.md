@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/install-postgres.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `postgresql`.
+Inspect `/opt/ansible/playbooks/install-postgres.yml` first to locate the drifted setting. Update the line so it enforces `postgresql` without deleting the rest of the file.

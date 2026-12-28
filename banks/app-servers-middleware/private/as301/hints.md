@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/docs.vcl`.
-
----
-
-Ensure `8801` is present.
+Inspect `/etc/varnish/vcl.d/docs.vcl` first to locate the drifted setting. Update the line so it enforces `8801` without deleting the rest of the file.

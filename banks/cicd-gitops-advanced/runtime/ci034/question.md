@@ -1,3 +1,7 @@
 # GitLab CI Pipeline for helix
 
-Create a multi-stage `.gitlab-ci.yml` for `helix` at `/opt/gitops/gitlab/helix/.gitlab-ci.yml`.
+Configuration drift was detected during routine verification for **`GitLab CI Pipeline for helix`**. A full configuration file is already staged at **`/opt/gitops/gitlab/helix/.gitlab-ci.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/gitlab/helix/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_helix:`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # Cloud-Init Bootstrap User-Data for alpha
 
-Create a Cloud-Init bootstrap config setting hostname `alpha-node` and installing `curl` + `fail2ban` at `/opt/cloud/cloud-init/alpha.yaml`.
+Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for alpha`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/alpha.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/cloud-init/alpha.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: alpha-node`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

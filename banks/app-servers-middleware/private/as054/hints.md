@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/chat.yml`.
-
----
-
-Ensure `8554` is present.
+Inspect `/etc/traefik/dynamic/chat.yml` first to locate the drifted setting. Update the line so it enforces `8554` without deleting the rest of the file.

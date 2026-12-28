@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/crm.json`.
-
----
-
-Ensure `8718` is present.
+Inspect `/etc/pm2/crm.json` first to locate the drifted setting. Update the line so it enforces `8718` without deleting the rest of the file.

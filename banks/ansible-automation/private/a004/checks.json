@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/inventories/uat/hosts.ini",
     "contains": "[uat_web]"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/inventories/uat/hosts.ini",
+    "contains": "legacy_group_a004",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/inventories/uat/hosts.ini",
+    "contains": "End of managed configuration (a004)"
   }
 ]

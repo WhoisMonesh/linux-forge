@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/jet.yaml`.
+Inspect `/opt/gitops/flux/jet.yaml` first to locate the drifted setting. Update the line so it enforces `name: jet` without deleting the rest of the file.

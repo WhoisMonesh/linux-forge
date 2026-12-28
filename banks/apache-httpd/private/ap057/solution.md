@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/apache2/sites-available
-cat <<'EOF' > /etc/apache2/sites-available/notify.conf
-<VirtualHost *:80>
-    ServerName notify.corp.internal
-    DocumentRoot /var/www/notify
-</VirtualHost>
-EOF
-ln -sfn /etc/apache2/sites-available/notify.conf /etc/apache2/sites-enabled/notify.conf && apachectl configtest
+grep -n 'ServerName legacy-ap057.invalid' /etc/apache2/sites-available/notify.conf
+sed -i 's|ServerName legacy-ap057.invalid|ServerName notify.corp.internal|g' /etc/apache2/sites-available/notify.conf
+ln -sfn /etc/apache2/sites-available/notify.conf /etc/apache2/sites-enabled/notify.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/sites-available/notify.conf` contained a drifted/misconfigured value (`ServerName legacy-ap057.invalid`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

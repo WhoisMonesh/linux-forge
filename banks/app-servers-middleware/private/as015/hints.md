@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/checkout.cfg`.
-
----
-
-Ensure `8515` is present.
+Inspect `/etc/haproxy/conf.d/checkout.cfg` first to locate the drifted setting. Update the line so it enforces `8515` without deleting the rest of the file.

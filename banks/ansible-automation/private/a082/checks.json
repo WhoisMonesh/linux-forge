@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/group_vars/swap_setup.yml",
     "contains": "role_name: swap_setup"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/swap_setup.yml",
+    "contains": "LEGACY_DRIFT_A082",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/group_vars/swap_setup.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

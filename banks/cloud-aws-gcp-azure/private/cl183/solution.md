@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/azure
-cat <<'EOF' > /opt/cloud/azure/gamma.bicep
-resource stg_gamma 'Microsoft.Storage/storageAccounts@2023-01-01' = {
-  name: 'stggammalf'
-  location: 'centralindia'
-  sku: { name: 'Standard_LRS' }
-  kind: 'StorageV2'
-}
-EOF
+grep -n 'LEGACY_DRIFT_CL183' /opt/cloud/azure/gamma.bicep
+sed -i 's|LEGACY_DRIFT_CL183|stggammalf|g' /opt/cloud/azure/gamma.bicep
+cat /opt/cloud/azure/gamma.bicep
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/azure/gamma.bicep` contained a drifted/misconfigured value (`LEGACY_DRIFT_CL183`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/argocd/carbon.yaml`.
+Inspect `/opt/gitops/argocd/carbon.yaml` first to locate the drifted setting. Update the line so it enforces `name: carbon` without deleting the rest of the file.

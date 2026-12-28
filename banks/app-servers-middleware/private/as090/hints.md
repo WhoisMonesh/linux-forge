@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/booking.caddy`.
-
----
-
-Ensure `8590` is present.
+Inspect `/etc/caddy/sites/booking.caddy` first to locate the drifted setting. Update the line so it enforces `8590` without deleting the rest of the file.

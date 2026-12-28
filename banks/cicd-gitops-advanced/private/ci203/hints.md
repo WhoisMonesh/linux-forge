@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/edge.yaml`.
+Inspect `/opt/gitops/flux/edge.yaml` first to locate the drifted setting. Update the line so it enforces `name: edge` without deleting the rest of the file.

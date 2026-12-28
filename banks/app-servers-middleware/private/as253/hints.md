@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/php/8.3/fpm/pool.d/cdn.conf`.
-
----
-
-Ensure `8753` is present.
+Inspect `/etc/php/8.3/fpm/pool.d/cdn.conf` first to locate the drifted setting. Update the line so it enforces `8753` without deleting the rest of the file.

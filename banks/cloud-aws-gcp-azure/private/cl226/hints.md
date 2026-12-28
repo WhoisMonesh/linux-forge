@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/azure/matrix.bicep`.
+Inspect `/opt/cloud/azure/matrix.bicep` first to locate the drifted setting. Update the line so it enforces `stgmatrixlf` without deleting the rest of the file.

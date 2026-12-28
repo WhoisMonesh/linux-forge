@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/identity.vcl`.
-
----
-
-Ensure `8820` is present.
+Inspect `/etc/varnish/vcl.d/identity.vcl` first to locate the drifted setting. Update the line so it enforces `8820` without deleting the rest of the file.

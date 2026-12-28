@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: blog (php-fpm)
 
-Create `php-fpm` configuration for `blog` listening/forwarding on port **`8749`** at `/etc/php/8.3/fpm/pool.d/blog.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: blog (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/blog.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/blog.conf` and remediate the misconfigured/drifted setting so that it enforces **`8749`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

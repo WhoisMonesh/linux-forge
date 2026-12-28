@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/php/8.3/fpm/pool.d
-cat <<'EOF' > /etc/php/8.3/fpm/pool.d/billing.conf
-[billing]
-user = www-data
-group = www-data
-listen = 127.0.0.1:8748
-pm = dynamic
-pm.max_children = 25
-EOF
+grep -n '19999' /etc/php/8.3/fpm/pool.d/billing.conf
+sed -i 's|19999|8748|g' /etc/php/8.3/fpm/pool.d/billing.conf
+cat /etc/php/8.3/fpm/pool.d/billing.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/php/8.3/fpm/pool.d/billing.conf` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

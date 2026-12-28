@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: cdn (php-fpm)
 
-Create `php-fpm` configuration for `cdn` listening/forwarding on port **`8753`** at `/etc/php/8.3/fpm/pool.d/cdn.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: cdn (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/cdn.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/cdn.conf` and remediate the misconfigured/drifted setting so that it enforces **`8753`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

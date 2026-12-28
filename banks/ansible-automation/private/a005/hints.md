@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/preprod/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[preprod_web]`.
+Inspect `/opt/ansible/inventories/preprod/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[preprod_web]` without deleting the rest of the file.

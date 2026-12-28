@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/gateway.json`.
-
----
-
-Ensure `8734` is present.
+Inspect `/etc/pm2/gateway.json` first to locate the drifted setting. Update the line so it enforces `8734` without deleting the rest of the file.

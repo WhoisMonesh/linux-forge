@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/uwsgi/apps-available/cms.ini`.
-
----
-
-Ensure `8676` is present.
+Inspect `/etc/uwsgi/apps-available/cms.ini` first to locate the drifted setting. Update the line so it enforces `8676` without deleting the rest of the file.

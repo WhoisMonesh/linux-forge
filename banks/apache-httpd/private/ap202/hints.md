@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/rewrite-downloads.conf`.
-
----
-
-Ensure `https://downloads.corp.internal/` is present.
+Inspect `/etc/apache2/conf-available/rewrite-downloads.conf` first to locate the drifted setting. Update the line so it enforces `https://downloads.corp.internal/` without deleting the rest of the file.

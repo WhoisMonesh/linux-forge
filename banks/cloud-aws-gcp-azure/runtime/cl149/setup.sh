@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /opt/cloud/gcp/iam
+cat <<'EOF' > /opt/cloud/gcp/iam/frost.yaml
+---
+# Production YAML configuration (gcp-iam-role-binding-spec-fo | cloud-aws-gcp-azure/cl149)
+bindings:
+  - role: roles/storage.objectViewer
+    members:
+      - LEGACY_DRIFT_CL149
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

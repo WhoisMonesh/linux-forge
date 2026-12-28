@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/mercury.yaml`.
+Inspect `/opt/gitops/flux/mercury.yaml` first to locate the drifted setting. Update the line so it enforces `name: mercury` without deleting the rest of the file.

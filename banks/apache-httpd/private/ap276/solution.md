@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/sec-graphql.conf
-<Directory /var/www/graphql>
-    Options -Indexes -FollowSymLinks
-    Header always set X-Content-Type-Options nosniff
-    Header always set X-Frame-Options DENY
-</Directory>
-EOF
+grep -n 'LEGACY_DRIFT_AP276' /etc/apache2/conf-available/sec-graphql.conf
+sed -i 's|LEGACY_DRIFT_AP276|Options -Indexes|g' /etc/apache2/conf-available/sec-graphql.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/sec-graphql.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP276`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

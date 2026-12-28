@@ -1,3 +1,7 @@
 # Flux Kustomization CR for atlas
 
-Create a Flux v1 `Kustomization` reconciling `atlas` every `5m` at `/opt/gitops/flux/atlas.yaml`.
+Configuration drift was detected during routine verification for **`Flux Kustomization CR for atlas`**. A full configuration file is already staged at **`/opt/gitops/flux/atlas.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/flux/atlas.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: atlas`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

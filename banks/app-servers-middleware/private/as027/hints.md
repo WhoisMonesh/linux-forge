@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/feed.cfg`.
-
----
-
-Ensure `8527` is present.
+Inspect `/etc/haproxy/conf.d/feed.cfg` first to locate the drifted setting. Update the line so it enforces `8527` without deleting the rest of the file.

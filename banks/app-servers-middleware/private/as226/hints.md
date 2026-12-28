@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/export.json`.
-
----
-
-Ensure `8726` is present.
+Inspect `/etc/pm2/export.json` first to locate the drifted setting. Update the line so it enforces `8726` without deleting the rest of the file.

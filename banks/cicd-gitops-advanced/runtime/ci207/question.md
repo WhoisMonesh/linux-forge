@@ -1,3 +1,7 @@
 # Flux Kustomization CR for flare
 
-Create a Flux v1 `Kustomization` reconciling `flare` every `5m` at `/opt/gitops/flux/flare.yaml`.
+Configuration drift was detected during routine verification for **`Flux Kustomization CR for flare`**. A full configuration file is already staged at **`/opt/gitops/flux/flare.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/flux/flare.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: flare`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

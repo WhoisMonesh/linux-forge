@@ -1,3 +1,7 @@
 # Gunicorn WSGI Worker: identity (gunicorn)
 
-Create `gunicorn` configuration for `identity` listening/forwarding on port **`8660`** at `/etc/gunicorn.d/identity.py`.
+Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: identity (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/identity.py`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/gunicorn.d/identity.py` and remediate the misconfigured/drifted setting so that it enforces **`8660`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

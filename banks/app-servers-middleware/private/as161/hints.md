@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/uwsgi/apps-available/accounts.ini`.
-
----
-
-Ensure `8661` is present.
+Inspect `/etc/uwsgi/apps-available/accounts.ini` first to locate the drifted setting. Update the line so it enforces `8661` without deleting the rest of the file.

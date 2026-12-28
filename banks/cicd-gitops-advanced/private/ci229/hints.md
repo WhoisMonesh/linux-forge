@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/mesh.yaml`.
+Inspect `/opt/gitops/flux/mesh.yaml` first to locate the drifted setting. Update the line so it enforces `name: mesh` without deleting the rest of the file.

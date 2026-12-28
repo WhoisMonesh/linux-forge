@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/azure
-cat <<'EOF' > /opt/cloud/azure/onyx.bicep
-resource stg_onyx 'Microsoft.Storage/storageAccounts@2023-01-01' = {
-  name: 'stgonyxlf'
-  location: 'centralindia'
-  sku: { name: 'Standard_LRS' }
-  kind: 'StorageV2'
-}
-EOF
+grep -n 'LEGACY_DRIFT_CL236' /opt/cloud/azure/onyx.bicep
+sed -i 's|LEGACY_DRIFT_CL236|stgonyxlf|g' /opt/cloud/azure/onyx.bicep
+cat /opt/cloud/azure/onyx.bicep
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/azure/onyx.bicep` contained a drifted/misconfigured value (`LEGACY_DRIFT_CL236`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

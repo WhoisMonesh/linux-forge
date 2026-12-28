@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/data.py`.
-
----
-
-Ensure `8640` is present.
+Inspect `/etc/gunicorn.d/data.py` first to locate the drifted setting. Update the line so it enforces `8640` without deleting the rest of the file.

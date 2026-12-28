@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/helpdesk.caddy`.
-
----
-
-Ensure `8618` is present.
+Inspect `/etc/caddy/sites/helpdesk.caddy` first to locate the drifted setting. Update the line so it enforces `8618` without deleting the rest of the file.

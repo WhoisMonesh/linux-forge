@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+mkdir -p /etc/apache2/conf-available
+cat <<'EOF' > /etc/apache2/conf-available/sec-export.conf
+# Apache HTTP Server VirtualHost configuration (sec-export.conf)
+# Track: apache-httpd | Change-ID: ap266
+<VirtualHost *:80>
+    ServerAdmin webmaster@corp.internal
+    # Managed config for apache-security-headers-limi
+    <Directory /var/www/export>
+        LEGACY_DRIFT_AP266 -FollowSymLinks
+        Header always set X-Content-Type-Options nosniff
+        Header always set X-Frame-Options DENY
+    </Directory>
+</VirtualHost>
+
+# Security headers & access logging baseline
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+ServerTokens Prod
+TraceEnable Off
+ErrorLog ${APACHE_LOG_DIR}/ap266-error.log
+CustomLog ${APACHE_LOG_DIR}/ap266-access.log combined
+EOF

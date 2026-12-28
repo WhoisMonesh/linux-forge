@@ -1,3 +1,7 @@
 # uWSGI App Config: blog (uwsgi)
 
-Create `uwsgi` configuration for `blog` listening/forwarding on port **`8669`** at `/etc/uwsgi/apps-available/blog.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: blog (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/blog.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/blog.ini` and remediate the misconfigured/drifted setting so that it enforces **`8669`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

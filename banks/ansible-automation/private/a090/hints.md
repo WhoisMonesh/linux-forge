@@ -1,5 +1,1 @@
-Create `/opt/ansible/handlers/restart_sshd.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `restart sshd`.
+Inspect `/opt/ansible/handlers/restart_sshd.yml` first to locate the drifted setting. Update the line so it enforces `restart sshd` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Azure ARM/Bicep Storage Spec for flare
 
-Author an Azure Bicep StorageV2 resource for `flare` at `/opt/cloud/azure/flare.bicep`.
+Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for flare`**. A full configuration file is already staged at **`/opt/cloud/azure/flare.bicep`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/azure/flare.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgflarelf`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

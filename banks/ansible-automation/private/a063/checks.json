@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/group_vars/postgres_ha.yml",
     "contains": "role_name: postgres_ha"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/postgres_ha.yml",
+    "contains": "LEGACY_DRIFT_A063",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/group_vars/postgres_ha.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

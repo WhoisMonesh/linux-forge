@@ -1,3 +1,7 @@
 # Vault/Vars Config for Role sysctl_tuning
 
-Create Ansible variable file `/opt/ansible/group_vars/sysctl_tuning.yml` setting `role_name: sysctl_tuning`, `app_env: production`, and `enable_tls: true`.
+Configuration drift was detected during routine verification for **`Vault/Vars Config for Role sysctl_tuning`**. A full configuration file is already staged at **`/opt/ansible/group_vars/sysctl_tuning.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/group_vars/sysctl_tuning.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: sysctl_tuning`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

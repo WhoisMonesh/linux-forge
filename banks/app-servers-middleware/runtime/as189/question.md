@@ -1,3 +1,7 @@
 # uWSGI App Config: finance (uwsgi)
 
-Create `uwsgi` configuration for `finance` listening/forwarding on port **`8689`** at `/etc/uwsgi/apps-available/finance.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: finance (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/finance.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/finance.ini` and remediate the misconfigured/drifted setting so that it enforces **`8689`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

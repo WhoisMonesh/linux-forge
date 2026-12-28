@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/downloads.yml`.
-
----
-
-Ensure `8562` is present.
+Inspect `/etc/traefik/dynamic/downloads.yml` first to locate the drifted setting. Update the line so it enforces `8562` without deleting the rest of the file.

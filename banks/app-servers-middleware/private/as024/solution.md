@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/haproxy/conf.d
-cat <<'EOF' > /etc/haproxy/conf.d/erp.cfg
-frontend fe_erp
-    bind *:8524
-    default_backend be_erp
-backend be_erp
-    option httpchk GET /healthz
-    server s1 127.0.0.1:9524 check
-EOF
+grep -n '19999' /etc/haproxy/conf.d/erp.cfg
+sed -i 's|19999|8524|g' /etc/haproxy/conf.d/erp.cfg
+cat /etc/haproxy/conf.d/erp.cfg
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/haproxy/conf.d/erp.cfg` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

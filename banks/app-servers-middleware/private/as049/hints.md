@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/blog.yml`.
-
----
-
-Ensure `8549` is present.
+Inspect `/etc/traefik/dynamic/blog.yml` first to locate the drifted setting. Update the line so it enforces `8549` without deleting the rest of the file.

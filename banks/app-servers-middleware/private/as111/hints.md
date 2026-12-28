@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/forms.caddy`.
-
----
-
-Ensure `8611` is present.
+Inspect `/etc/caddy/sites/forms.caddy` first to locate the drifted setting. Update the line so it enforces `8611` without deleting the rest of the file.

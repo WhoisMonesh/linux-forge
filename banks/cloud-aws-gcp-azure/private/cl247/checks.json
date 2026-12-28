@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cloud/cloud-init/theta.yaml",
     "contains": "hostname: theta-node"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/theta.yaml",
+    "contains": "LEGACY_DRIFT_CL247",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cloud/cloud-init/theta.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

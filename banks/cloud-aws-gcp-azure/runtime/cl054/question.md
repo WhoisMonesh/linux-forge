@@ -1,3 +1,7 @@
 # AWS IAM Least-Privilege Policy for nova
 
-Author a least-privilege AWS IAM read policy for S3 bucket `nova-bucket` at `/opt/cloud/aws/iam/nova.json`.
+Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for nova`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/nova.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/aws/iam/nova.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::nova-bucket/*`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/inventories/ap-south/hosts.ini",
     "contains": "[ap-south_web]"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/inventories/ap-south/hosts.ini",
+    "contains": "legacy_group_a015",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/inventories/ap-south/hosts.ini",
+    "contains": "End of managed configuration (a015)"
   }
 ]

@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/gcp/iam/nexus.yaml`.
+Inspect `/opt/cloud/gcp/iam/nexus.yaml` first to locate the drifted setting. Update the line so it enforces `serviceAccount:nexus@prod-proj.iam.gserviceaccount.com` without deleting the rest of the file.

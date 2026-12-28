@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/gcp/iam/granite.yaml`.
+Inspect `/opt/cloud/gcp/iam/granite.yaml` first to locate the drifted setting. Update the line so it enforces `serviceAccount:granite@prod-proj.iam.gserviceaccount.com` without deleting the rest of the file.

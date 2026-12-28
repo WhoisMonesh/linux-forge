@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/admin.json`.
-
----
-
-Ensure `8702` is present.
+Inspect `/etc/pm2/admin.json` first to locate the drifted setting. Update the line so it enforces `8702` without deleting the rest of the file.

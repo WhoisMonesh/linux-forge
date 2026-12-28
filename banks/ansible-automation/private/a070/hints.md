@@ -1,5 +1,1 @@
-Create `/opt/ansible/group_vars/ssh_hardening.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `role_name: ssh_hardening`.
+Inspect `/opt/ansible/group_vars/ssh_hardening.yml` first to locate the drifted setting. Update the line so it enforces `role_name: ssh_hardening` without deleting the rest of the file.

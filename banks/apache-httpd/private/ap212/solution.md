@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/rewrite-forum.conf
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^forum\.corp\.internal$
-RewriteRule ^/(.*)$ https://forum.corp.internal/$1 [R=301,L]
-EOF
+grep -n 'LEGACY_DRIFT_AP212' /etc/apache2/conf-available/rewrite-forum.conf
+sed -i 's|LEGACY_DRIFT_AP212|https://forum.corp.internal/|g' /etc/apache2/conf-available/rewrite-forum.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/rewrite-forum.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP212`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

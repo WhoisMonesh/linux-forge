@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/nimbus.yaml`.
+Inspect `/opt/gitops/flux/nimbus.yaml` first to locate the drifted setting. Update the line so it enforces `name: nimbus` without deleting the rest of the file.

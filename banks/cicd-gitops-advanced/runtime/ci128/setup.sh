@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+mkdir -p /opt/gitops/argocd
+cat <<'EOF' > /opt/gitops/argocd/omega.yaml
+# Kubernetes / Cloud-Native Manifest (argo-cd-application-cr-for-o | cicd-gitops-advanced/ci128)
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  LEGACY_DRIFT_CI128
+  namespace: argocd
+spec:
+  syncPolicy:
+    automated:
+      prune: true
+EOF

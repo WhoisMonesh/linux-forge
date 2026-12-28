@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/flare.yaml`.
+Inspect `/opt/gitops/flux/flare.yaml` first to locate the drifted setting. Update the line so it enforces `name: flare` without deleting the rest of the file.

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /opt/gitops/flux
+cat <<'EOF' > /opt/gitops/flux/carbon.yaml
+# Kubernetes / Cloud-Native Manifest (flux-kustomization-cr-for-ca | cicd-gitops-advanced/ci193)
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  LEGACY_DRIFT_CI193
+  namespace: flux-system
+spec:
+  interval: 5m
+  prune: true
+EOF

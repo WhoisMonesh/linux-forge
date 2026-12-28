@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/flags.vcl`.
-
----
-
-Ensure `8810` is present.
+Inspect `/etc/varnish/vcl.d/flags.vcl` first to locate the drifted setting. Update the line so it enforces `8810` without deleting the rest of the file.

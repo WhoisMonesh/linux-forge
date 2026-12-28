@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/group_vars/sudoers_mgmt.yml",
     "contains": "role_name: sudoers_mgmt"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/sudoers_mgmt.yml",
+    "contains": "LEGACY_DRIFT_A075",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/group_vars/sudoers_mgmt.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

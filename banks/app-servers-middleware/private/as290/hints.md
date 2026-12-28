@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/booking.vcl`.
-
----
-
-Ensure `8790` is present.
+Inspect `/etc/varnish/vcl.d/booking.vcl` first to locate the drifted setting. Update the line so it enforces `8790` without deleting the rest of the file.

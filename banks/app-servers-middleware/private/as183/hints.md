@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/uwsgi/apps-available/email.ini`.
-
----
-
-Ensure `8683` is present.
+Inspect `/etc/uwsgi/apps-available/email.ini` first to locate the drifted setting. Update the line so it enforces `8683` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/export.yml`.
-
----
-
-Ensure `8566` is present.
+Inspect `/etc/traefik/dynamic/export.yml` first to locate the drifted setting. Update the line so it enforces `8566` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/sec-graphql.conf`.
-
----
-
-Ensure `Options -Indexes` is present.
+Inspect `/etc/apache2/conf-available/sec-graphql.conf` first to locate the drifted setting. Update the line so it enforces `Options -Indexes` without deleting the rest of the file.

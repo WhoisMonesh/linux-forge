@@ -1,3 +1,7 @@
 # AWS IAM Least-Privilege Policy for frost
 
-Author a least-privilege AWS IAM read policy for S3 bucket `frost-bucket` at `/opt/cloud/aws/iam/frost.json`.
+Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for frost`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/frost.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/aws/iam/frost.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::frost-bucket/*`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

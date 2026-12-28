@@ -1,3 +1,7 @@
 # uWSGI App Config: flags (uwsgi)
 
-Create `uwsgi` configuration for `flags` listening/forwarding on port **`8690`** at `/etc/uwsgi/apps-available/flags.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: flags (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/flags.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/flags.ini` and remediate the misconfigured/drifted setting so that it enforces **`8690`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

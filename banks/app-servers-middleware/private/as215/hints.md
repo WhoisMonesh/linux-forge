@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/checkout.json`.
-
----
-
-Ensure `8715` is present.
+Inspect `/etc/pm2/checkout.json` first to locate the drifted setting. Update the line so it enforces `8715` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/data.yml`.
-
----
-
-Ensure `8560` is present.
+Inspect `/etc/traefik/dynamic/data.yml` first to locate the drifted setting. Update the line so it enforces `8560` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Argo CD Application CR for falcon
 
-Create an automated-sync Argo CD `Application` manifest for `falcon` at `/opt/gitops/argocd/falcon.yaml`.
+Configuration drift was detected during routine verification for **`Argo CD Application CR for falcon`**. A full configuration file is already staged at **`/opt/gitops/argocd/falcon.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/argocd/falcon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: falcon`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

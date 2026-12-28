@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/haproxy/conf.d
-cat <<'EOF' > /etc/haproxy/conf.d/helpdesk.cfg
-frontend fe_helpdesk
-    bind *:8538
-    default_backend be_helpdesk
-backend be_helpdesk
-    option httpchk GET /healthz
-    server s1 127.0.0.1:9538 check
-EOF
+grep -n '19999' /etc/haproxy/conf.d/helpdesk.cfg
+sed -i 's|19999|8538|g' /etc/haproxy/conf.d/helpdesk.cfg
+cat /etc/haproxy/conf.d/helpdesk.cfg
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/haproxy/conf.d/helpdesk.cfg` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/frost.yaml`.
+Inspect `/opt/gitops/flux/frost.yaml` first to locate the drifted setting. Update the line so it enforces `name: frost` without deleting the rest of the file.

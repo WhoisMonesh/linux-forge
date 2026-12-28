@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/azure
-cat <<'EOF' > /opt/cloud/azure/beacon.bicep
-resource stg_beacon 'Microsoft.Storage/storageAccounts@2023-01-01' = {
-  name: 'stgbeaconlf'
-  location: 'centralindia'
-  sku: { name: 'Standard_LRS' }
-  kind: 'StorageV2'
-}
-EOF
+grep -n 'LEGACY_DRIFT_CL191' /opt/cloud/azure/beacon.bicep
+sed -i 's|LEGACY_DRIFT_CL191|stgbeaconlf|g' /opt/cloud/azure/beacon.bicep
+cat /opt/cloud/azure/beacon.bicep
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/azure/beacon.bicep` contained a drifted/misconfigured value (`LEGACY_DRIFT_CL191`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

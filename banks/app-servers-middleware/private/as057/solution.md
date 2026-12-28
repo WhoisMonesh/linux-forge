@@ -1,15 +1,7 @@
 ```bash
-mkdir -p /etc/traefik/dynamic
-cat <<'EOF' > /etc/traefik/dynamic/config.yml
-http:
-  routers:
-    config:
-      rule: "Host(`config.internal`)"
-      service: config-svc
-  services:
-    config-svc:
-      loadBalancer:
-        servers:
-          - url: "http://127.0.0.1:8557"
-EOF
+grep -n '19999' /etc/traefik/dynamic/config.yml
+sed -i 's|19999|8557|g' /etc/traefik/dynamic/config.yml
+cat /etc/traefik/dynamic/config.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/traefik/dynamic/config.yml` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

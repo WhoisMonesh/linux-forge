@@ -1,3 +1,7 @@
 # Azure ARM/Bicep Storage Spec for frost
 
-Author an Azure Bicep StorageV2 resource for `frost` at `/opt/cloud/azure/frost.bicep`.
+Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for frost`**. A full configuration file is already staged at **`/opt/cloud/azure/frost.bicep`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/azure/frost.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgfrostlf`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

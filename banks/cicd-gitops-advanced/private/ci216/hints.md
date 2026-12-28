@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/iron.yaml`.
+Inspect `/opt/gitops/flux/iron.yaml` first to locate the drifted setting. Update the line so it enforces `name: iron` without deleting the rest of the file.

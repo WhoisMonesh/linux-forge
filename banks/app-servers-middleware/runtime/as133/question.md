@@ -1,3 +1,7 @@
 # Gunicorn WSGI Worker: cdn (gunicorn)
 
-Create `gunicorn` configuration for `cdn` listening/forwarding on port **`8633`** at `/etc/gunicorn.d/cdn.py`.
+Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: cdn (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/cdn.py`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/gunicorn.d/cdn.py` and remediate the misconfigured/drifted setting so that it enforces **`8633`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

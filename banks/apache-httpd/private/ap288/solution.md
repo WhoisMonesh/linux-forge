@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/sec-legal.conf
-<Directory /var/www/legal>
-    Options -Indexes -FollowSymLinks
-    Header always set X-Content-Type-Options nosniff
-    Header always set X-Frame-Options DENY
-</Directory>
-EOF
+grep -n 'LEGACY_DRIFT_AP288' /etc/apache2/conf-available/sec-legal.conf
+sed -i 's|LEGACY_DRIFT_AP288|Options -Indexes|g' /etc/apache2/conf-available/sec-legal.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/sec-legal.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP288`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

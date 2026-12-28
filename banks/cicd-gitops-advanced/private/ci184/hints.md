@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/delta.yaml`.
+Inspect `/opt/gitops/flux/delta.yaml` first to locate the drifted setting. Update the line so it enforces `name: delta` without deleting the rest of the file.

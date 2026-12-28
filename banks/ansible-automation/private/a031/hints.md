@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/install-redis.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `redis-server`.
+Inspect `/opt/ansible/playbooks/install-redis.yml` first to locate the drifted setting. Update the line so it enforces `redis-server` without deleting the rest of the file.

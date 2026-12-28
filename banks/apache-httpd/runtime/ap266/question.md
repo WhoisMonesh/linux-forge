@@ -1,3 +1,7 @@
 # Apache Security Headers & Limits for export
 
-Disable directory listing and enforce security headers for `/var/www/export` in `/etc/apache2/conf-available/sec-export.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache Security Headers & Limits for export`**. A full configuration file is already staged at **`/etc/apache2/conf-available/sec-export.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/sec-export.conf` and remediate the misconfigured/drifted setting so that it enforces **`Options -Indexes`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

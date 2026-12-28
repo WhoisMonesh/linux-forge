@@ -1,3 +1,7 @@
 # uWSGI App Config: chat (uwsgi)
 
-Create `uwsgi` configuration for `chat` listening/forwarding on port **`8674`** at `/etc/uwsgi/apps-available/chat.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: chat (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/chat.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/chat.ini` and remediate the misconfigured/drifted setting so that it enforces **`8674`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

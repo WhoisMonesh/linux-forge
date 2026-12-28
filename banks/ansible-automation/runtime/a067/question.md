@@ -1,3 +1,7 @@
 # Vault/Vars Config for Role prom_scrape
 
-Create Ansible variable file `/opt/ansible/group_vars/prom_scrape.yml` setting `role_name: prom_scrape`, `app_env: production`, and `enable_tls: true`.
+Configuration drift was detected during routine verification for **`Vault/Vars Config for Role prom_scrape`**. A full configuration file is already staged at **`/opt/ansible/group_vars/prom_scrape.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/group_vars/prom_scrape.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: prom_scrape`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

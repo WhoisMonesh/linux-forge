@@ -1,3 +1,7 @@
 # Varnish Cache Backend: hr (varnish)
 
-Create `varnish` configuration for `hr` listening/forwarding on port **`8819`** at `/etc/varnish/vcl.d/hr.vcl`.
+Configuration drift was detected during routine verification for **`Varnish Cache Backend: hr (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/hr.vcl`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/varnish/vcl.d/hr.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8819`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

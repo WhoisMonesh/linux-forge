@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cloud/gcp/iam/cipher.yaml",
     "contains": "serviceAccount:cipher@prod-proj.iam.gserviceaccount.com"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/cipher.yaml",
+    "contains": "LEGACY_DRIFT_CL135",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cloud/gcp/iam/cipher.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

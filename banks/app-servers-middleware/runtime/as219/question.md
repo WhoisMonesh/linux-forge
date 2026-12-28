@@ -1,3 +1,7 @@
 # PM2 Node Cluster Config: dashboard (pm2)
 
-Create `pm2` configuration for `dashboard` listening/forwarding on port **`8719`** at `/etc/pm2/dashboard.json`.
+Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: dashboard (pm2)`**. A full configuration file is already staged at **`/etc/pm2/dashboard.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/pm2/dashboard.json` and remediate the misconfigured/drifted setting so that it enforces **`8719`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

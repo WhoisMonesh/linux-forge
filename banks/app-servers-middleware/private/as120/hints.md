@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/identity.caddy`.
-
----
-
-Ensure `8620` is present.
+Inspect `/etc/caddy/sites/identity.caddy` first to locate the drifted setting. Update the line so it enforces `8620` without deleting the rest of the file.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/bridge.yaml`.
+Inspect `/opt/gitops/flux/bridge.yaml` first to locate the drifted setting. Update the line so it enforces `name: bridge` without deleting the rest of the file.

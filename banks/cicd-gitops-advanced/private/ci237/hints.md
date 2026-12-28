@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/orbit.yaml`.
+Inspect `/opt/gitops/flux/orbit.yaml` first to locate the drifted setting. Update the line so it enforces `name: orbit` without deleting the rest of the file.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/node.yaml`.
+Inspect `/opt/gitops/flux/node.yaml` first to locate the drifted setting. Update the line so it enforces `name: node` without deleting the rest of the file.

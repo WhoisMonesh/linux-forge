@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/jenkins/ember/Jenkinsfile`.
+Inspect `/opt/gitops/jenkins/ember/Jenkinsfile` first to locate the drifted setting. Update the line so it enforces `Build-ember` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # uWSGI App Config: feed (uwsgi)
 
-Create `uwsgi` configuration for `feed` listening/forwarding on port **`8687`** at `/etc/uwsgi/apps-available/feed.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: feed (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/feed.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/feed.ini` and remediate the misconfigured/drifted setting so that it enforces **`8687`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

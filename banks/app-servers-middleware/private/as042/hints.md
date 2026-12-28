@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/admin.yml`.
-
----
-
-Ensure `8542` is present.
+Inspect `/etc/traefik/dynamic/admin.yml` first to locate the drifted setting. Update the line so it enforces `8542` without deleting the rest of the file.

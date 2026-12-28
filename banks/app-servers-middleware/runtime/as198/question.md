@@ -1,3 +1,7 @@
 # uWSGI App Config: helpdesk (uwsgi)
 
-Create `uwsgi` configuration for `helpdesk` listening/forwarding on port **`8698`** at `/etc/uwsgi/apps-available/helpdesk.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: helpdesk (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/helpdesk.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/helpdesk.ini` and remediate the misconfigured/drifted setting so that it enforces **`8698`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/api.json`.
-
----
-
-Ensure `8704` is present.
+Inspect `/etc/pm2/api.json` first to locate the drifted setting. Update the line so it enforces `8704` without deleting the rest of the file.

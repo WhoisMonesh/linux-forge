@@ -1,15 +1,7 @@
 ```bash
-mkdir -p /etc/traefik/dynamic
-cat <<'EOF' > /etc/traefik/dynamic/identity.yml
-http:
-  routers:
-    identity:
-      rule: "Host(`identity.internal`)"
-      service: identity-svc
-  services:
-    identity-svc:
-      loadBalancer:
-        servers:
-          - url: "http://127.0.0.1:8580"
-EOF
+grep -n '19999' /etc/traefik/dynamic/identity.yml
+sed -i 's|19999|8580|g' /etc/traefik/dynamic/identity.yml
+cat /etc/traefik/dynamic/identity.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/traefik/dynamic/identity.yml` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

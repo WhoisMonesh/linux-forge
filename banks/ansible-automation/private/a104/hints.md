@@ -1,5 +1,1 @@
-Create `/opt/ansible/handlers/restart_haproxy.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `restart haproxy`.
+Inspect `/opt/ansible/handlers/restart_haproxy.yml` first to locate the drifted setting. Update the line so it enforces `restart haproxy` without deleting the rest of the file.

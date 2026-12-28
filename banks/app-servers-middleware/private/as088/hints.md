@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/billing.caddy`.
-
----
-
-Ensure `8588` is present.
+Inspect `/etc/caddy/sites/billing.caddy` first to locate the drifted setting. Update the line so it enforces `8588` without deleting the rest of the file.

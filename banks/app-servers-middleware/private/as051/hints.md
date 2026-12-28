@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/cart.yml`.
-
----
-
-Ensure `8551` is present.
+Inspect `/etc/traefik/dynamic/cart.yml` first to locate the drifted setting. Update the line so it enforces `8551` without deleting the rest of the file.

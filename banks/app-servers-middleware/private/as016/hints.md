@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/cms.cfg`.
-
----
-
-Ensure `8516` is present.
+Inspect `/etc/haproxy/conf.d/cms.cfg` first to locate the drifted setting. Update the line so it enforces `8516` without deleting the rest of the file.

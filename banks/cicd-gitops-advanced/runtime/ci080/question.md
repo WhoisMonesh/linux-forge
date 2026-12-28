@@ -1,3 +1,7 @@
 # Jenkinsfile Pipeline for crown
 
-Create a declarative `Jenkinsfile` with stage `Build-crown` at `/opt/gitops/jenkins/crown/Jenkinsfile`.
+Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for crown`**. A full configuration file is already staged at **`/opt/gitops/jenkins/crown/Jenkinsfile`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/jenkins/crown/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-crown`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

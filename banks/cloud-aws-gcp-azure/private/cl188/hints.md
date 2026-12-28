@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/azure/omega.bicep`.
+Inspect `/opt/cloud/azure/omega.bicep` first to locate the drifted setting. Update the line so it enforces `stgomegalf` without deleting the rest of the file.

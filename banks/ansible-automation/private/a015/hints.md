@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/ap-south/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[ap-south_web]`.
+Inspect `/opt/ansible/inventories/ap-south/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[ap-south_web]` without deleting the rest of the file.

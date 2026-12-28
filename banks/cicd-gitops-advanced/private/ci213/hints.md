@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/harbor.yaml`.
+Inspect `/opt/gitops/flux/harbor.yaml` first to locate the drifted setting. Update the line so it enforces `name: harbor` without deleting the rest of the file.

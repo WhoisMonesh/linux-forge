@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/events.py`.
-
----
-
-Ensure `8645` is present.
+Inspect `/etc/gunicorn.d/events.py` first to locate the drifted setting. Update the line so it enforces `8645` without deleting the rest of the file.

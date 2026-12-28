@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/haproxy/conf.d
-cat <<'EOF' > /etc/haproxy/conf.d/grpc.cfg
-frontend fe_grpc
-    bind *:8537
-    default_backend be_grpc
-backend be_grpc
-    option httpchk GET /healthz
-    server s1 127.0.0.1:9537 check
-EOF
+grep -n '19999' /etc/haproxy/conf.d/grpc.cfg
+sed -i 's|19999|8537|g' /etc/haproxy/conf.d/grpc.cfg
+cat /etc/haproxy/conf.d/grpc.cfg
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/haproxy/conf.d/grpc.cfg` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

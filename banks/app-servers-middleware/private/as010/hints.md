@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/booking.cfg`.
-
----
-
-Ensure `8510` is present.
+Inspect `/etc/haproxy/conf.d/booking.cfg` first to locate the drifted setting. Update the line so it enforces `8510` without deleting the rest of the file.

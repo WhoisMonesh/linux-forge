@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/uat/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[uat_web]`.
+Inspect `/opt/ansible/inventories/uat/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[uat_web]` without deleting the rest of the file.

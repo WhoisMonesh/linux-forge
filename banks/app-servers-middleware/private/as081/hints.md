@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/accounts.caddy`.
-
----
-
-Ensure `8581` is present.
+Inspect `/etc/caddy/sites/accounts.caddy` first to locate the drifted setting. Update the line so it enforces `8581` without deleting the rest of the file.

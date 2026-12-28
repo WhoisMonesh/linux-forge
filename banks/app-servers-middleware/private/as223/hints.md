@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/pm2/email.json`.
-
----
-
-Ensure `8723` is present.
+Inspect `/etc/pm2/email.json` first to locate the drifted setting. Update the line so it enforces `8723` without deleting the rest of the file.

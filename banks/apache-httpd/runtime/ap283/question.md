@@ -1,3 +1,7 @@
 # Apache Security Headers & Limits for inventory
 
-Disable directory listing and enforce security headers for `/var/www/inventory` in `/etc/apache2/conf-available/sec-inventory.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache Security Headers & Limits for inventory`**. A full configuration file is already staged at **`/etc/apache2/conf-available/sec-inventory.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/sec-inventory.conf` and remediate the misconfigured/drifted setting so that it enforces **`Options -Indexes`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

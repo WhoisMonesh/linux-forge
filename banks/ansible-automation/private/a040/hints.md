@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/install-htop.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `htop`.
+Inspect `/opt/ansible/playbooks/install-htop.yml` first to locate the drifted setting. Update the line so it enforces `htop` without deleting the rest of the file.

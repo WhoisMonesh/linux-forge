@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/argocd/lunar.yaml`.
+Inspect `/opt/gitops/argocd/lunar.yaml` first to locate the drifted setting. Update the line so it enforces `name: lunar` without deleting the rest of the file.

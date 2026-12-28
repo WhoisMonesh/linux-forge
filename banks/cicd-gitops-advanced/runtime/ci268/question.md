@@ -1,3 +1,7 @@
 # Trivy Security Gate Config for forge
 
-Create a Trivy CI gate failing builds on `CRITICAL`/`HIGH` CVEs for `forge` at `/opt/gitops/trivy/forge.yaml`.
+Configuration drift was detected during routine verification for **`Trivy Security Gate Config for forge`**. A full configuration file is already staged at **`/opt/gitops/trivy/forge.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/trivy/forge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: forge`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

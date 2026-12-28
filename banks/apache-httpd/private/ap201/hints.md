@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/rewrite-docs.conf`.
-
----
-
-Ensure `https://docs.corp.internal/` is present.
+Inspect `/etc/apache2/conf-available/rewrite-docs.conf` first to locate the drifted setting. Update the line so it enforces `https://docs.corp.internal/` without deleting the rest of the file.

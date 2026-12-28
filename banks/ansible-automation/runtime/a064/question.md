@@ -1,3 +1,7 @@
 # Vault/Vars Config for Role redis_cluster
 
-Create Ansible variable file `/opt/ansible/group_vars/redis_cluster.yml` setting `role_name: redis_cluster`, `app_env: production`, and `enable_tls: true`.
+Configuration drift was detected during routine verification for **`Vault/Vars Config for Role redis_cluster`**. A full configuration file is already staged at **`/opt/ansible/group_vars/redis_cluster.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/group_vars/redis_cluster.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: redis_cluster`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

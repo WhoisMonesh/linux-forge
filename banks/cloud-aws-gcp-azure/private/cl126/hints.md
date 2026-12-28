@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/gcp/iam/zeta.yaml`.
+Inspect `/opt/cloud/gcp/iam/zeta.yaml` first to locate the drifted setting. Update the line so it enforces `serviceAccount:zeta@prod-proj.iam.gserviceaccount.com` without deleting the rest of the file.

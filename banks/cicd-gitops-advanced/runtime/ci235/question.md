@@ -1,3 +1,7 @@
 # Flux Kustomization CR for oasis
 
-Create a Flux v1 `Kustomization` reconciling `oasis` every `5m` at `/opt/gitops/flux/oasis.yaml`.
+Configuration drift was detected during routine verification for **`Flux Kustomization CR for oasis`**. A full configuration file is already staged at **`/opt/gitops/flux/oasis.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/flux/oasis.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: oasis`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # AWS IAM Least-Privilege Policy for granite
 
-Author a least-privilege AWS IAM read policy for S3 bucket `granite-bucket` at `/opt/cloud/aws/iam/granite.json`.
+Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for granite`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/granite.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/aws/iam/granite.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::granite-bucket/*`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

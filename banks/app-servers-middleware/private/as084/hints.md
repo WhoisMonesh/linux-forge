@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/api.caddy`.
-
----
-
-Ensure `8584` is present.
+Inspect `/etc/caddy/sites/api.caddy` first to locate the drifted setting. Update the line so it enforces `8584` without deleting the rest of the file.

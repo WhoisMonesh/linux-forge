@@ -1,3 +1,7 @@
 # Varnish Cache Backend: flags (varnish)
 
-Create `varnish` configuration for `flags` listening/forwarding on port **`8810`** at `/etc/varnish/vcl.d/flags.vcl`.
+Configuration drift was detected during routine verification for **`Varnish Cache Backend: flags (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/flags.vcl`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/varnish/vcl.d/flags.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8810`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

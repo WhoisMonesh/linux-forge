@@ -1,3 +1,7 @@
 # Argo CD Application CR for delta
 
-Create an automated-sync Argo CD `Application` manifest for `delta` at `/opt/gitops/argocd/delta.yaml`.
+Configuration drift was detected during routine verification for **`Argo CD Application CR for delta`**. A full configuration file is already staged at **`/opt/gitops/argocd/delta.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/argocd/delta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: delta`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

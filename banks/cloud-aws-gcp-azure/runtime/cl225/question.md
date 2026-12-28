@@ -1,3 +1,7 @@
 # Azure ARM/Bicep Storage Spec for lunar
 
-Author an Azure Bicep StorageV2 resource for `lunar` at `/opt/cloud/azure/lunar.bicep`.
+Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for lunar`**. A full configuration file is already staged at **`/opt/cloud/azure/lunar.bicep`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/azure/lunar.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stglunarlf`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

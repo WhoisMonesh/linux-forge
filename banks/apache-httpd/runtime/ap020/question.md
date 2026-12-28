@@ -1,3 +1,8 @@
 # Apache VirtualHost for data.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/data.conf` for `data.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for data.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/data.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/data.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName data.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/data.conf` to `/etc/apache2/sites-available/data.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # Cloud-Init Bootstrap User-Data for matrix
 
-Create a Cloud-Init bootstrap config setting hostname `matrix-node` and installing `curl` + `fail2ban` at `/opt/cloud/cloud-init/matrix.yaml`.
+Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for matrix`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/matrix.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/cloud-init/matrix.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: matrix-node`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

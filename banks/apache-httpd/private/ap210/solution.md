@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/rewrite-flags.conf
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^flags\.corp\.internal$
-RewriteRule ^/(.*)$ https://flags.corp.internal/$1 [R=301,L]
-EOF
+grep -n 'LEGACY_DRIFT_AP210' /etc/apache2/conf-available/rewrite-flags.conf
+sed -i 's|LEGACY_DRIFT_AP210|https://flags.corp.internal/|g' /etc/apache2/conf-available/rewrite-flags.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/rewrite-flags.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP210`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

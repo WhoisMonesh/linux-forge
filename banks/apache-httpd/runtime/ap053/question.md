@@ -1,3 +1,8 @@
 # Apache VirtualHost for media.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/media.conf` for `media.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for media.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/media.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/media.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName media.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/media.conf` to `/etc/apache2/sites-available/media.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

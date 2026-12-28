@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/aws/iam/atlas.json`.
+Inspect `/opt/cloud/aws/iam/atlas.json` first to locate the drifted setting. Update the line so it enforces `arn:aws:s3:::atlas-bucket/*` without deleting the rest of the file.

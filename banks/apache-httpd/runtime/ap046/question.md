@@ -1,3 +1,8 @@
 # Apache VirtualHost for kiosk.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/kiosk.conf` for `kiosk.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for kiosk.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/kiosk.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName kiosk.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/kiosk.conf` to `/etc/apache2/sites-available/kiosk.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

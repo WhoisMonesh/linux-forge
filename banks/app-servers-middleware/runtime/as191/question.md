@@ -1,3 +1,7 @@
 # uWSGI App Config: forms (uwsgi)
 
-Create `uwsgi` configuration for `forms` listening/forwarding on port **`8691`** at `/etc/uwsgi/apps-available/forms.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: forms (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/forms.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/forms.ini` and remediate the misconfigured/drifted setting so that it enforces **`8691`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

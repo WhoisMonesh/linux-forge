@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+mkdir -p /etc/apache2/sites-available
+cat <<'EOF' > /etc/apache2/sites-available/finance-ssl.conf
+# Apache HTTP Server VirtualHost configuration (finance-ssl.conf)
+# Track: apache-httpd | Change-ID: ap149
+<VirtualHost *:443>
+    ServerName finance.corp.internal
+    SSLEngine on
+    LEGACY_DRIFT_AP149
+    SSLCertificateFile /etc/ssl/certs/finance.crt
+    SSLCertificateKeyFile /etc/ssl/private/finance.key
+</VirtualHost>
+
+# Security headers & access logging baseline
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+ServerTokens Prod
+TraceEnable Off
+ErrorLog ${APACHE_LOG_DIR}/ap149-error.log
+CustomLog ${APACHE_LOG_DIR}/ap149-access.log combined
+EOF

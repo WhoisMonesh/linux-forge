@@ -1,3 +1,7 @@
 # Azure ARM/Bicep Storage Spec for meteor
 
-Author an Azure Bicep StorageV2 resource for `meteor` at `/opt/cloud/azure/meteor.bicep`.
+Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for meteor`**. A full configuration file is already staged at **`/opt/cloud/azure/meteor.bicep`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/azure/meteor.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgmeteorlf`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # Cloud-Init Bootstrap User-Data for lunar
 
-Create a Cloud-Init bootstrap config setting hostname `lunar-node` and installing `curl` + `fail2ban` at `/opt/cloud/cloud-init/lunar.yaml`.
+Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for lunar`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/lunar.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/cloud-init/lunar.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: lunar-node`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

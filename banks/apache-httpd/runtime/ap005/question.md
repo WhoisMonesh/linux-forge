@@ -1,3 +1,8 @@
 # Apache VirtualHost for assets.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/assets.conf` for `assets.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for assets.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/assets.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/assets.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName assets.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/assets.conf` to `/etc/apache2/sites-available/assets.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

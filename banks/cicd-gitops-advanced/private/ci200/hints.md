@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/crown.yaml`.
+Inspect `/opt/gitops/flux/crown.yaml` first to locate the drifted setting. Update the line so it enforces `name: crown` without deleting the rest of the file.

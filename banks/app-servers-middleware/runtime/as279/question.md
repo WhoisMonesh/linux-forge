@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: hr (php-fpm)
 
-Create `php-fpm` configuration for `hr` listening/forwarding on port **`8779`** at `/etc/php/8.3/fpm/pool.d/hr.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: hr (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/hr.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/hr.conf` and remediate the misconfigured/drifted setting so that it enforces **`8779`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

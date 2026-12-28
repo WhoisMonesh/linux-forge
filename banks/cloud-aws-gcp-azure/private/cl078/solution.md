@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/aws/s3
-cat <<'EOF' > /opt/cloud/aws/s3/comet-lifecycle.json
-{"Rules":[{"ID":"expire-comet","Status":"Enabled","Expiration":{"Days":90}}]}
-EOF
+grep -n 'LEGACY_DRIFT_CL078' /opt/cloud/aws/s3/comet-lifecycle.json
+sed -i 's|LEGACY_DRIFT_CL078|expire-comet|g' /opt/cloud/aws/s3/comet-lifecycle.json
+cat /opt/cloud/aws/s3/comet-lifecycle.json
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/aws/s3/comet-lifecycle.json` contained a drifted/misconfigured value (`LEGACY_DRIFT_CL078`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

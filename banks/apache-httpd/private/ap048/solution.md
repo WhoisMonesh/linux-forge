@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/apache2/sites-available
-cat <<'EOF' > /etc/apache2/sites-available/legal.conf
-<VirtualHost *:80>
-    ServerName legal.corp.internal
-    DocumentRoot /var/www/legal
-</VirtualHost>
-EOF
-ln -sfn /etc/apache2/sites-available/legal.conf /etc/apache2/sites-enabled/legal.conf && apachectl configtest
+grep -n 'ServerName legacy-ap048.invalid' /etc/apache2/sites-available/legal.conf
+sed -i 's|ServerName legacy-ap048.invalid|ServerName legal.corp.internal|g' /etc/apache2/sites-available/legal.conf
+ln -sfn /etc/apache2/sites-available/legal.conf /etc/apache2/sites-enabled/legal.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/sites-available/legal.conf` contained a drifted/misconfigured value (`ServerName legacy-ap048.invalid`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

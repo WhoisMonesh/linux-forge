@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/apache2/conf-available
-cat <<'EOF' > /etc/apache2/conf-available/rewrite-erp.conf
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^erp\.corp\.internal$
-RewriteRule ^/(.*)$ https://erp.corp.internal/$1 [R=301,L]
-EOF
+grep -n 'LEGACY_DRIFT_AP204' /etc/apache2/conf-available/rewrite-erp.conf
+sed -i 's|LEGACY_DRIFT_AP204|https://erp.corp.internal/|g' /etc/apache2/conf-available/rewrite-erp.conf
+apachectl configtest
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/rewrite-erp.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP204`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

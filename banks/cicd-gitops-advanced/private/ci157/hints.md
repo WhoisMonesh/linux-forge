@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/argocd/jade.yaml`.
+Inspect `/opt/gitops/argocd/jade.yaml` first to locate the drifted setting. Update the line so it enforces `name: jade` without deleting the rest of the file.

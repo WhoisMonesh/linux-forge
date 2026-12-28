@@ -1,3 +1,8 @@
 # Apache VirtualHost for orders.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/orders.conf` for `orders.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for orders.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/orders.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/orders.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName orders.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/orders.conf` to `/etc/apache2/sites-available/orders.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

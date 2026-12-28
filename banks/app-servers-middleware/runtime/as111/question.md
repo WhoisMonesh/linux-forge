@@ -1,3 +1,7 @@
 # Caddy Reverse Proxy: forms (caddy)
 
-Create `caddy` configuration for `forms` listening/forwarding on port **`8611`** at `/etc/caddy/sites/forms.caddy`.
+Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: forms (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/forms.caddy`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/caddy/sites/forms.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8611`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

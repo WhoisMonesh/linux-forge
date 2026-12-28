@@ -1,3 +1,7 @@
 # Jenkinsfile Pipeline for oasis
 
-Create a declarative `Jenkinsfile` with stage `Build-oasis` at `/opt/gitops/jenkins/oasis/Jenkinsfile`.
+Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for oasis`**. A full configuration file is already staged at **`/opt/gitops/jenkins/oasis/Jenkinsfile`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/jenkins/oasis/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-oasis`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

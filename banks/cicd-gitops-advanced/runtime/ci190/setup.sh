@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /opt/gitops/flux
+cat <<'EOF' > /opt/gitops/flux/atlas.yaml
+# Kubernetes / Cloud-Native Manifest (flux-kustomization-cr-for-at | cicd-gitops-advanced/ci190)
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  LEGACY_DRIFT_CI190
+  namespace: flux-system
+spec:
+  interval: 5m
+  prune: true
+EOF

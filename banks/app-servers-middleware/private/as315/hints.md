@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/geo.vcl`.
-
----
-
-Ensure `8815` is present.
+Inspect `/etc/varnish/vcl.d/geo.vcl` first to locate the drifted setting. Update the line so it enforces `8815` without deleting the rest of the file.

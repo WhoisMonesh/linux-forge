@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/gitops/trivy
-cat <<'EOF' > /opt/gitops/trivy/matrix.yaml
-severity:
-  - CRITICAL
-  - HIGH
-exit-code: 1
-# scan target: matrix
-EOF
+grep -n 'LEGACY_DRIFT_CI286' /opt/gitops/trivy/matrix.yaml
+sed -i 's|LEGACY_DRIFT_CI286|scan target: matrix|g' /opt/gitops/trivy/matrix.yaml
+cat /opt/gitops/trivy/matrix.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/gitops/trivy/matrix.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI286`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

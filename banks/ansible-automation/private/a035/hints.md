@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/install-loki.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `loki`.
+Inspect `/opt/ansible/playbooks/install-loki.yml` first to locate the drifted setting. Update the line so it enforces `loki` without deleting the rest of the file.

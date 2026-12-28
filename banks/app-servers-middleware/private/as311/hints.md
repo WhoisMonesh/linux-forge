@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/forms.vcl`.
-
----
-
-Ensure `8811` is present.
+Inspect `/etc/varnish/vcl.d/forms.vcl` first to locate the drifted setting. Update the line so it enforces `8811` without deleting the rest of the file.

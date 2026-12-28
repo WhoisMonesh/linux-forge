@@ -1,3 +1,7 @@
 # Trivy Security Gate Config for apex
 
-Create a Trivy CI gate failing builds on `CRITICAL`/`HIGH` CVEs for `apex` at `/opt/gitops/trivy/apex.yaml`.
+Configuration drift was detected during routine verification for **`Trivy Security Gate Config for apex`**. A full configuration file is already staged at **`/opt/gitops/trivy/apex.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/trivy/apex.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: apex`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

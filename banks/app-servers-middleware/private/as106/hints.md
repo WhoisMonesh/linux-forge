@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/export.caddy`.
-
----
-
-Ensure `8606` is present.
+Inspect `/etc/caddy/sites/export.caddy` first to locate the drifted setting. Update the line so it enforces `8606` without deleting the rest of the file.

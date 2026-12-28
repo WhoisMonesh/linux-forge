@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/azure/jade.bicep`.
+Inspect `/opt/cloud/azure/jade.bicep` first to locate the drifted setting. Update the line so it enforces `stgjadelf` without deleting the rest of the file.

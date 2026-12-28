@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: erp (php-fpm)
 
-Create `php-fpm` configuration for `erp` listening/forwarding on port **`8764`** at `/etc/php/8.3/fpm/pool.d/erp.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: erp (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/erp.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/erp.conf` and remediate the misconfigured/drifted setting so that it enforces **`8764`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

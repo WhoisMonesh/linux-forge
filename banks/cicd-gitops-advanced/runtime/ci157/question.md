@@ -1,3 +1,7 @@
 # Argo CD Application CR for jade
 
-Create an automated-sync Argo CD `Application` manifest for `jade` at `/opt/gitops/argocd/jade.yaml`.
+Configuration drift was detected during routine verification for **`Argo CD Application CR for jade`**. A full configuration file is already staged at **`/opt/gitops/argocd/jade.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/argocd/jade.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: jade`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

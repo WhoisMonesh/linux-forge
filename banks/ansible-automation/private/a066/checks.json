@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/group_vars/elk_shipper.yml",
     "contains": "role_name: elk_shipper"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/elk_shipper.yml",
+    "contains": "LEGACY_DRIFT_A066",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/group_vars/elk_shipper.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

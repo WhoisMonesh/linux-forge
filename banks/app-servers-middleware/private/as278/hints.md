@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/php/8.3/fpm/pool.d/helpdesk.conf`.
-
----
-
-Ensure `8778` is present.
+Inspect `/etc/php/8.3/fpm/pool.d/helpdesk.conf` first to locate the drifted setting. Update the line so it enforces `8778` without deleting the rest of the file.

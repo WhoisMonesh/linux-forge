@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/handlers/reload_ufw.yml",
     "contains": "reload ufw"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/handlers/reload_ufw.yml",
+    "contains": "LEGACY_DRIFT_A102",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/handlers/reload_ufw.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

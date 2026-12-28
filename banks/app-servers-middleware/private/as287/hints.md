@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/auth.vcl`.
-
----
-
-Ensure `8787` is present.
+Inspect `/etc/varnish/vcl.d/auth.vcl` first to locate the drifted setting. Update the line so it enforces `8787` without deleting the rest of the file.

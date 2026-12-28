@@ -1,3 +1,7 @@
 # Varnish Cache Backend: dashboard (varnish)
 
-Create `varnish` configuration for `dashboard` listening/forwarding on port **`8799`** at `/etc/varnish/vcl.d/dashboard.vcl`.
+Configuration drift was detected during routine verification for **`Varnish Cache Backend: dashboard (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/dashboard.vcl`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/varnish/vcl.d/dashboard.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8799`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

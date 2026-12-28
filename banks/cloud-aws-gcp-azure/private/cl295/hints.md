@@ -1,1 +1,1 @@
-Write the required file to `/opt/cloud/cloud-init/oasis.yaml`.
+Inspect `/opt/cloud/cloud-init/oasis.yaml` first to locate the drifted setting. Update the line so it enforces `hostname: oasis-node` without deleting the rest of the file.

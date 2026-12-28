@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/gitops/argocd/harbor.yaml",
     "contains": "name: harbor"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/gitops/argocd/harbor.yaml",
+    "contains": "LEGACY_DRIFT_CI153",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/gitops/argocd/harbor.yaml",
+    "contains": "apiVersion:"
   }
 ]

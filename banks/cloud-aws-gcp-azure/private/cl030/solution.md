@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/aws/iam
-cat <<'EOF' > /opt/cloud/aws/iam/fusion.json
-{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":["s3:GetObject"],"Resource":"arn:aws:s3:::fusion-bucket/*"}]}
-EOF
+grep -n 'arn_legacy_cl030' /opt/cloud/aws/iam/fusion.json
+sed -i 's|arn_legacy_cl030|arn:aws:s3:::fusion-bucket/*|g' /opt/cloud/aws/iam/fusion.json
+cat /opt/cloud/aws/iam/fusion.json
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/aws/iam/fusion.json` contained a drifted/misconfigured value (`arn_legacy_cl030`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

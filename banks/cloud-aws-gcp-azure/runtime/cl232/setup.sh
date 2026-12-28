@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+mkdir -p /opt/cloud/azure
+cat <<'EOF' > /opt/cloud/azure/nimbus.bicep
+// Azure Bicep infrastructure template (azure-arm-bicep-storage-spec / cl232)
+targetScope = 'resourceGroup'
+
+@description('Azure region for deployment')
+param location string = resourceGroup().location
+
+@description('Deployment environment tag')
+param environment string = 'prod'
+
+resource stg_nimbus 'Microsoft.Storage/storageAccounts@2023-01-01' = {
+  name: 'LEGACY_DRIFT_CL232'
+  location: 'centralindia'
+  sku: { name: 'Standard_LRS' }
+  kind: 'StorageV2'
+}
+EOF

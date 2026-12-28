@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/blog.py`.
-
----
-
-Ensure `8629` is present.
+Inspect `/etc/gunicorn.d/blog.py` first to locate the drifted setting. Update the line so it enforces `8629` without deleting the rest of the file.

@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/varnish/vcl.d
-cat <<'EOF' > /etc/varnish/vcl.d/billing.vcl
-backend billing_backend {
-    .host = "127.0.0.1";
-    .port = "8788";
-    .probe = { .url = "/healthz"; .interval = 5s; }
-}
-EOF
+grep -n '19999' /etc/varnish/vcl.d/billing.vcl
+sed -i 's|19999|8788|g' /etc/varnish/vcl.d/billing.vcl
+cat /etc/varnish/vcl.d/billing.vcl
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/varnish/vcl.d/billing.vcl` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

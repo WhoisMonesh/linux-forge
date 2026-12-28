@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: chat (php-fpm)
 
-Create `php-fpm` configuration for `chat` listening/forwarding on port **`8754`** at `/etc/php/8.3/fpm/pool.d/chat.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: chat (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/chat.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/chat.conf` and remediate the misconfigured/drifted setting so that it enforces **`8754`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

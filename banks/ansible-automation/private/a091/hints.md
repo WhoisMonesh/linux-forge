@@ -1,5 +1,1 @@
-Create `/opt/ansible/handlers/reload_sshd.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `reload sshd`.
+Inspect `/opt/ansible/handlers/reload_sshd.yml` first to locate the drifted setting. Update the line so it enforces `reload sshd` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Jenkinsfile Pipeline for carbon
 
-Create a declarative `Jenkinsfile` with stage `Build-carbon` at `/opt/gitops/jenkins/carbon/Jenkinsfile`.
+Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for carbon`**. A full configuration file is already staged at **`/opt/gitops/jenkins/carbon/Jenkinsfile`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/gitops/jenkins/carbon/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-carbon`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/caddy/sites/geo.caddy`.
-
----
-
-Ensure `8615` is present.
+Inspect `/etc/caddy/sites/geo.caddy` first to locate the drifted setting. Update the line so it enforces `8615` without deleting the rest of the file.

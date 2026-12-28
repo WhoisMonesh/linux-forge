@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/ansible/playbooks/configure-hosts.yml",
     "contains": "/etc/hosts"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/configure-hosts.yml",
+    "contains": "LEGACY_DRIFT_A051",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/ansible/playbooks/configure-hosts.yml",
+    "contains": "Ansible Automation YAML"
   }
 ]

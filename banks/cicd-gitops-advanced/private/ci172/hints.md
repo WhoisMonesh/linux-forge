@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/argocd/nimbus.yaml`.
+Inspect `/opt/gitops/argocd/nimbus.yaml` first to locate the drifted setting. Update the line so it enforces `name: nimbus` without deleting the rest of the file.

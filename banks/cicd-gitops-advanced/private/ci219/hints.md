@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/kernel.yaml`.
+Inspect `/opt/gitops/flux/kernel.yaml` first to locate the drifted setting. Update the line so it enforces `name: kernel` without deleting the rest of the file.

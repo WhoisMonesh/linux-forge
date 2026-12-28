@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /opt/cloud/gcp/iam
+cat <<'EOF' > /opt/cloud/gcp/iam/peak.yaml
+---
+# Production YAML configuration (gcp-iam-role-binding-spec-fo | cloud-aws-gcp-azure/cl180)
+bindings:
+  - role: roles/storage.objectViewer
+    members:
+      - LEGACY_DRIFT_CL180
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

@@ -1,3 +1,7 @@
 # AWS IAM Least-Privilege Policy for jet
 
-Author a least-privilege AWS IAM read policy for S3 bucket `jet-bucket` at `/opt/cloud/aws/iam/jet.json`.
+Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for jet`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/jet.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/aws/iam/jet.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::jet-bucket/*`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

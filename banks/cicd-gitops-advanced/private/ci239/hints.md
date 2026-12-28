@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/oxide.yaml`.
+Inspect `/opt/gitops/flux/oxide.yaml` first to locate the drifted setting. Update the line so it enforces `name: oxide` without deleting the rest of the file.

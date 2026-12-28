@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/edge-lax/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[edge-lax_web]`.
+Inspect `/opt/ansible/inventories/edge-lax/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[edge-lax_web]` without deleting the rest of the file.

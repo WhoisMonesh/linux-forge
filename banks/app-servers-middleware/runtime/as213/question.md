@@ -1,3 +1,7 @@
 # PM2 Node Cluster Config: cdn (pm2)
 
-Create `pm2` configuration for `cdn` listening/forwarding on port **`8713`** at `/etc/pm2/cdn.json`.
+Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: cdn (pm2)`**. A full configuration file is already staged at **`/etc/pm2/cdn.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/pm2/cdn.json` and remediate the misconfigured/drifted setting so that it enforces **`8713`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

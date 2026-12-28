@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cloud/cloud-init/echo.yaml",
     "contains": "hostname: echo-node"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/echo.yaml",
+    "contains": "LEGACY_DRIFT_CL262",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cloud/cloud-init/echo.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

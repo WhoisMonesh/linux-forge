@@ -1,3 +1,7 @@
 # Build Ansible Inventory for EDGE-YYZ
 
-Create an INI Ansible inventory at `/opt/ansible/inventories/edge-yyz/hosts.ini` defining `[edge-yyz_web]` and `[edge-yyz_db]` host groups.
+Configuration drift was detected during routine verification for **`Build Ansible Inventory for EDGE-YYZ`**. A full configuration file is already staged at **`/opt/ansible/inventories/edge-yyz/hosts.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/inventories/edge-yyz/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[edge-yyz_web]`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

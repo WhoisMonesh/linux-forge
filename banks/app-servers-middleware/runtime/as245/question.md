@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: assets (php-fpm)
 
-Create `php-fpm` configuration for `assets` listening/forwarding on port **`8745`** at `/etc/php/8.3/fpm/pool.d/assets.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: assets (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/assets.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/assets.conf` and remediate the misconfigured/drifted setting so that it enforces **`8745`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

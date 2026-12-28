@@ -1,3 +1,7 @@
 # Gunicorn WSGI Worker: export (gunicorn)
 
-Create `gunicorn` configuration for `export` listening/forwarding on port **`8646`** at `/etc/gunicorn.d/export.py`.
+Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: export (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/export.py`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/gunicorn.d/export.py` and remediate the misconfigured/drifted setting so that it enforces **`8646`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/haproxy/conf.d
-cat <<'EOF' > /etc/haproxy/conf.d/fraud.cfg
-frontend fe_fraud
-    bind *:8533
-    default_backend be_fraud
-backend be_fraud
-    option httpchk GET /healthz
-    server s1 127.0.0.1:9533 check
-EOF
+grep -n '19999' /etc/haproxy/conf.d/fraud.cfg
+sed -i 's|19999|8533|g' /etc/haproxy/conf.d/fraud.cfg
+cat /etc/haproxy/conf.d/fraud.cfg
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/haproxy/conf.d/fraud.cfg` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

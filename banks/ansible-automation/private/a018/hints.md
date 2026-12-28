@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/edge-nyc/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[edge-nyc_web]`.
+Inspect `/opt/ansible/inventories/edge-nyc/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[edge-nyc_web]` without deleting the rest of the file.

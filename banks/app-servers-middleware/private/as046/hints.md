@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/traefik/dynamic/audit.yml`.
-
----
-
-Ensure `8546` is present.
+Inspect `/etc/traefik/dynamic/audit.yml` first to locate the drifted setting. Update the line so it enforces `8546` without deleting the rest of the file.

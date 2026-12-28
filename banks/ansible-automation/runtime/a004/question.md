@@ -1,3 +1,7 @@
 # Build Ansible Inventory for UAT
 
-Create an INI Ansible inventory at `/opt/ansible/inventories/uat/hosts.ini` defining `[uat_web]` and `[uat_db]` host groups.
+Configuration drift was detected during routine verification for **`Build Ansible Inventory for UAT`**. A full configuration file is already staged at **`/opt/ansible/inventories/uat/hosts.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/inventories/uat/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[uat_web]`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

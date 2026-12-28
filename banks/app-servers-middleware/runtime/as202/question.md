@@ -1,3 +1,7 @@
 # PM2 Node Cluster Config: admin (pm2)
 
-Create `pm2` configuration for `admin` listening/forwarding on port **`8702`** at `/etc/pm2/admin.json`.
+Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: admin (pm2)`**. A full configuration file is already staged at **`/etc/pm2/admin.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/pm2/admin.json` and remediate the misconfigured/drifted setting so that it enforces **`8702`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

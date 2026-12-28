@@ -1,3 +1,7 @@
 # AWS IAM Least-Privilege Policy for iron
 
-Author a least-privilege AWS IAM read policy for S3 bucket `iron-bucket` at `/opt/cloud/aws/iam/iron.json`.
+Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for iron`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/iron.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/aws/iam/iron.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::iron-bucket/*`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

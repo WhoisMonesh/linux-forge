@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /opt/cloud/aws/iam
-cat <<'EOF' > /opt/cloud/aws/iam/core.json
-{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":["s3:GetObject"],"Resource":"arn:aws:s3:::core-bucket/*"}]}
-EOF
+grep -n 'arn_legacy_cl019' /opt/cloud/aws/iam/core.json
+sed -i 's|arn_legacy_cl019|arn:aws:s3:::core-bucket/*|g' /opt/cloud/aws/iam/core.json
+cat /opt/cloud/aws/iam/core.json
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cloud/aws/iam/core.json` contained a drifted/misconfigured value (`arn_legacy_cl019`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

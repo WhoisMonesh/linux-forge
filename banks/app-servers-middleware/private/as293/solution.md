@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/varnish/vcl.d
-cat <<'EOF' > /etc/varnish/vcl.d/cdn.vcl
-backend cdn_backend {
-    .host = "127.0.0.1";
-    .port = "8793";
-    .probe = { .url = "/healthz"; .interval = 5s; }
-}
-EOF
+grep -n '19999' /etc/varnish/vcl.d/cdn.vcl
+sed -i 's|19999|8793|g' /etc/varnish/vcl.d/cdn.vcl
+cat /etc/varnish/vcl.d/cdn.vcl
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/varnish/vcl.d/cdn.vcl` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

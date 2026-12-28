@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/pm2
-cat <<'EOF' > /etc/pm2/admin.json
-{"apps":[{"name":"admin","instances":"max","exec_mode":"cluster","env":{"PORT":8702}}]}
-EOF
+grep -n '19999' /etc/pm2/admin.json
+sed -i 's|19999|8702|g' /etc/pm2/admin.json
+cat /etc/pm2/admin.json
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/pm2/admin.json` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

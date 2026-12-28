@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/uwsgi/apps-available/grpc.ini`.
-
----
-
-Ensure `8697` is present.
+Inspect `/etc/uwsgi/apps-available/grpc.ini` first to locate the drifted setting. Update the line so it enforces `8697` without deleting the rest of the file.

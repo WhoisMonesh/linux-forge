@@ -1,3 +1,7 @@
 # Apache Rewrite HTTP to HTTPS for flags
 
-Add a permanent 301 HTTPS rewrite rule for `flags.corp.internal` in `/etc/apache2/conf-available/rewrite-flags.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache Rewrite HTTP to HTTPS for flags`**. A full configuration file is already staged at **`/etc/apache2/conf-available/rewrite-flags.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/rewrite-flags.conf` and remediate the misconfigured/drifted setting so that it enforces **`https://flags.corp.internal/`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

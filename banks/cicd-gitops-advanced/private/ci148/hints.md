@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/argocd/forge.yaml`.
+Inspect `/opt/gitops/argocd/forge.yaml` first to locate the drifted setting. Update the line so it enforces `name: forge` without deleting the rest of the file.

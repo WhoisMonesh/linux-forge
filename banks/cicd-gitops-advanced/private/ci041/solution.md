@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/gitops/gitlab/lantern
-cat <<'EOF' > /opt/gitops/gitlab/lantern/.gitlab-ci.yml
-stages: [test, build, deploy]
-test_lantern:
-  stage: test
-  script:
-    - echo testing lantern
-EOF
+grep -n 'LEGACY_DRIFT_CI041' /opt/gitops/gitlab/lantern/.gitlab-ci.yml
+sed -i 's|LEGACY_DRIFT_CI041|test_lantern:|g' /opt/gitops/gitlab/lantern/.gitlab-ci.yml
+cat /opt/gitops/gitlab/lantern/.gitlab-ci.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/gitops/gitlab/lantern/.gitlab-ci.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI041`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

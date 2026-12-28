@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/deploy-webapp.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `git`.
+Inspect `/opt/ansible/playbooks/deploy-webapp.yml` first to locate the drifted setting. Update the line so it enforces `git` without deleting the rest of the file.

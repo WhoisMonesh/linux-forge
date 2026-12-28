@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/beacon.yaml`.
+Inspect `/opt/gitops/flux/beacon.yaml` first to locate the drifted setting. Update the line so it enforces `name: beacon` without deleting the rest of the file.

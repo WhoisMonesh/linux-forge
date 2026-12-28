@@ -1,5 +1,1 @@
-Create `/opt/ansible/group_vars/auditd_cis.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `role_name: auditd_cis`.
+Inspect `/opt/ansible/group_vars/auditd_cis.yml` first to locate the drifted setting. Update the line so it enforces `role_name: auditd_cis` without deleting the rest of the file.

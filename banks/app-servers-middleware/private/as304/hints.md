@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/varnish/vcl.d/erp.vcl`.
-
----
-
-Ensure `8804` is present.
+Inspect `/etc/varnish/vcl.d/erp.vcl` first to locate the drifted setting. Update the line so it enforces `8804` without deleting the rest of the file.

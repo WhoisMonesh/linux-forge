@@ -1,3 +1,8 @@
 # Apache VirtualHost for legal.corp.internal
 
-Create an Apache VirtualHost in `/etc/apache2/sites-available/legal.conf` for `legal.corp.internal` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for legal.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/legal.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/sites-available/legal.conf` and remediate the misconfigured/drifted setting so that it enforces **`ServerName legal.corp.internal`**.
+- Enable the config by linking `/etc/apache2/sites-enabled/legal.conf` to `/etc/apache2/sites-available/legal.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: booking (php-fpm)
 
-Create `php-fpm` configuration for `booking` listening/forwarding on port **`8750`** at `/etc/php/8.3/fpm/pool.d/booking.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: booking (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/booking.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/booking.conf` and remediate the misconfigured/drifted setting so that it enforces **`8750`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

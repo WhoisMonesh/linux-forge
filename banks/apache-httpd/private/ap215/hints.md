@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/rewrite-geo.conf`.
-
----
-
-Ensure `https://geo.corp.internal/` is present.
+Inspect `/etc/apache2/conf-available/rewrite-geo.conf` first to locate the drifted setting. Update the line so it enforces `https://geo.corp.internal/` without deleting the rest of the file.

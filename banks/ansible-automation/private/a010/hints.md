@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/canary/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[canary_web]`.
+Inspect `/opt/ansible/inventories/canary/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[canary_web]` without deleting the rest of the file.

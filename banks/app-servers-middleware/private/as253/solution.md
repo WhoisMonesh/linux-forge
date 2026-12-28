@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/php/8.3/fpm/pool.d
-cat <<'EOF' > /etc/php/8.3/fpm/pool.d/cdn.conf
-[cdn]
-user = www-data
-group = www-data
-listen = 127.0.0.1:8753
-pm = dynamic
-pm.max_children = 25
-EOF
+grep -n '19999' /etc/php/8.3/fpm/pool.d/cdn.conf
+sed -i 's|19999|8753|g' /etc/php/8.3/fpm/pool.d/cdn.conf
+cat /etc/php/8.3/fpm/pool.d/cdn.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/php/8.3/fpm/pool.d/cdn.conf` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

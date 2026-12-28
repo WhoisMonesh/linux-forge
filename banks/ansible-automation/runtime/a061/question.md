@@ -1,3 +1,7 @@
 # Vault/Vars Config for Role nginx_vhost
 
-Create Ansible variable file `/opt/ansible/group_vars/nginx_vhost.yml` setting `role_name: nginx_vhost`, `app_env: production`, and `enable_tls: true`.
+Traffic monitoring reported degraded or misrouted responses for **`Vault/Vars Config for Role nginx_vhost`**. A full configuration file is already staged at **`/opt/ansible/group_vars/nginx_vhost.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/group_vars/nginx_vhost.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: nginx_vhost`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

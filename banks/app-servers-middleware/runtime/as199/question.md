@@ -1,3 +1,7 @@
 # uWSGI App Config: hr (uwsgi)
 
-Create `uwsgi` configuration for `hr` listening/forwarding on port **`8699`** at `/etc/uwsgi/apps-available/hr.ini`.
+Configuration drift was detected during routine verification for **`uWSGI App Config: hr (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/hr.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/uwsgi/apps-available/hr.ini` and remediate the misconfigured/drifted setting so that it enforces **`8699`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

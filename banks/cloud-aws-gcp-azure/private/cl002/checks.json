@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cloud/aws/iam/beta.json",
     "contains": "arn:aws:s3:::beta-bucket/*"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cloud/aws/iam/beta.json",
+    "contains": "arn_legacy_cl002",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cloud/aws/iam/beta.json",
+    "contains": "\"_meta\""
   }
 ]

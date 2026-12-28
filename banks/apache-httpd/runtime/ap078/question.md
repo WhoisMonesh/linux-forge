@@ -1,3 +1,7 @@
 # Apache ProxyPass Reverse for crm
 
-Configure Apache `ProxyPass` and `ProxyPassReverse` routing `/crm` to `http://127.0.0.1:9217/crm` in `/etc/apache2/conf-available/proxy-crm.conf`.
+Traffic monitoring reported degraded or misrouted responses for **`Apache ProxyPass Reverse for crm`**. A full configuration file is already staged at **`/etc/apache2/conf-available/proxy-crm.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apache2/conf-available/proxy-crm.conf` and remediate the misconfigured/drifted setting so that it enforces **`127.0.0.1:9217/crm`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

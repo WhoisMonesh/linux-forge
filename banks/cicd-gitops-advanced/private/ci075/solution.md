@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/gitops/jenkins/cipher
-cat <<'EOF' > /opt/gitops/jenkins/cipher/Jenkinsfile
-pipeline {
-  agent any
-  stages {
-    stage('Build-cipher') { steps { sh 'echo build cipher' } }
-  }
-}
-EOF
+grep -n 'LEGACY_DRIFT_CI075' /opt/gitops/jenkins/cipher/Jenkinsfile
+sed -i 's|LEGACY_DRIFT_CI075|Build-cipher|g' /opt/gitops/jenkins/cipher/Jenkinsfile
+cat /opt/gitops/jenkins/cipher/Jenkinsfile
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/gitops/jenkins/cipher/Jenkinsfile` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI075`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

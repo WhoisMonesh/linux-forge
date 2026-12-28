@@ -1,5 +1,1 @@
-Create `/opt/ansible/handlers/restart_fail2ban.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `restart fail2ban`.
+Inspect `/opt/ansible/handlers/restart_fail2ban.yml` first to locate the drifted setting. Update the line so it enforces `restart fail2ban` without deleting the rest of the file.

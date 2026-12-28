@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/haproxy/conf.d
-cat <<'EOF' > /etc/haproxy/conf.d/hr.cfg
-frontend fe_hr
-    bind *:8539
-    default_backend be_hr
-backend be_hr
-    option httpchk GET /healthz
-    server s1 127.0.0.1:9539 check
-EOF
+grep -n '19999' /etc/haproxy/conf.d/hr.cfg
+sed -i 's|19999|8539|g' /etc/haproxy/conf.d/hr.cfg
+cat /etc/haproxy/conf.d/hr.cfg
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/haproxy/conf.d/hr.cfg` contained a drifted/misconfigured value (`19999`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

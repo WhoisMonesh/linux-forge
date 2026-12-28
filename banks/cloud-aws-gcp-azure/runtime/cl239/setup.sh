@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+mkdir -p /opt/cloud/azure
+cat <<'EOF' > /opt/cloud/azure/oxide.bicep
+// Azure Bicep infrastructure template (azure-arm-bicep-storage-spec / cl239)
+targetScope = 'resourceGroup'
+
+@description('Azure region for deployment')
+param location string = resourceGroup().location
+
+@description('Deployment environment tag')
+param environment string = 'prod'
+
+resource stg_oxide 'Microsoft.Storage/storageAccounts@2023-01-01' = {
+  name: 'LEGACY_DRIFT_CL239'
+  location: 'centralindia'
+  sku: { name: 'Standard_LRS' }
+  kind: 'StorageV2'
+}
+EOF

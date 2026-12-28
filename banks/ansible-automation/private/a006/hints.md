@@ -1,5 +1,1 @@
-Create `/opt/ansible/inventories/prod/hosts.ini` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `[prod_web]`.
+Inspect `/opt/ansible/inventories/prod/hosts.ini` first to locate the drifted setting. Update the line so it enforces `[prod_web]` without deleting the rest of the file.

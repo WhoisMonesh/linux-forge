@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/chat.py`.
-
----
-
-Ensure `8634` is present.
+Inspect `/etc/gunicorn.d/chat.py` first to locate the drifted setting. Update the line so it enforces `8634` without deleting the rest of the file.

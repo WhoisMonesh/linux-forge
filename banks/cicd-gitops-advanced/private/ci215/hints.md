@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/flux/horizon.yaml`.
+Inspect `/opt/gitops/flux/horizon.yaml` first to locate the drifted setting. Update the line so it enforces `name: horizon` without deleting the rest of the file.

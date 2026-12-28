@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/gunicorn.d/dashboard.py`.
-
----
-
-Ensure `8639` is present.
+Inspect `/etc/gunicorn.d/dashboard.py` first to locate the drifted setting. Update the line so it enforces `8639` without deleting the rest of the file.

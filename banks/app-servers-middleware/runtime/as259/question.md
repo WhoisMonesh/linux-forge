@@ -1,3 +1,7 @@
 # PHP-FPM Pool Config: dashboard (php-fpm)
 
-Create `php-fpm` configuration for `dashboard` listening/forwarding on port **`8759`** at `/etc/php/8.3/fpm/pool.d/dashboard.conf`.
+Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: dashboard (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/dashboard.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/dashboard.conf` and remediate the misconfigured/drifted setting so that it enforces **`8759`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

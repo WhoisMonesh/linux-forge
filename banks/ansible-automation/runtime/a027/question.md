@@ -1,3 +1,7 @@
 # Build Ansible Inventory for EDGE-LAX
 
-Create an INI Ansible inventory at `/opt/ansible/inventories/edge-lax/hosts.ini` defining `[edge-lax_web]` and `[edge-lax_db]` host groups.
+Configuration drift was detected during routine verification for **`Build Ansible Inventory for EDGE-LAX`**. A full configuration file is already staged at **`/opt/ansible/inventories/edge-lax/hosts.ini`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/ansible/inventories/edge-lax/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[edge-lax_web]`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

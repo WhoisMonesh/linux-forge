@@ -1,13 +1,7 @@
 ```bash
-mkdir -p /opt/gitops/flux
-cat <<'EOF' > /opt/gitops/flux/core.yaml
-apiVersion: kustomize.toolkit.fluxcd.io/v1
-kind: Kustomization
-metadata:
-  name: core
-  namespace: flux-system
-spec:
-  interval: 5m
-  prune: true
-EOF
+grep -n 'LEGACY_DRIFT_CI199' /opt/gitops/flux/core.yaml
+sed -i 's|LEGACY_DRIFT_CI199|name: core|g' /opt/gitops/flux/core.yaml
+cat /opt/gitops/flux/core.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/gitops/flux/core.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI199`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

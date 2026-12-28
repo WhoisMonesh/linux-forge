@@ -1,3 +1,7 @@
 # Traefik Dynamic Router: grpc (traefik)
 
-Create `traefik` configuration for `grpc` listening/forwarding on port **`8577`** at `/etc/traefik/dynamic/grpc.yml`.
+Configuration drift was detected during routine verification for **`Traefik Dynamic Router: grpc (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/grpc.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/traefik/dynamic/grpc.yml` and remediate the misconfigured/drifted setting so that it enforces **`8577`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

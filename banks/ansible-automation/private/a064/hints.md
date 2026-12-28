@@ -1,5 +1,1 @@
-Create `/opt/ansible/group_vars/redis_cluster.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `role_name: redis_cluster`.
+Inspect `/opt/ansible/group_vars/redis_cluster.yml` first to locate the drifted setting. Update the line so it enforces `role_name: redis_cluster` without deleting the rest of the file.

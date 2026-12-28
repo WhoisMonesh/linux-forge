@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apache2/conf-available/rewrite-chat.conf`.
-
----
-
-Ensure `https://chat.corp.internal/` is present.
+Inspect `/etc/apache2/conf-available/rewrite-chat.conf` first to locate the drifted setting. Update the line so it enforces `https://chat.corp.internal/` without deleting the rest of the file.

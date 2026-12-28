@@ -1,1 +1,1 @@
-Write the required file to `/opt/gitops/argocd/core.yaml`.
+Inspect `/opt/gitops/argocd/core.yaml` first to locate the drifted setting. Update the line so it enforces `name: core` without deleting the rest of the file.

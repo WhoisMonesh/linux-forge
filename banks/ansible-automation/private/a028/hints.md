@@ -1,5 +1,1 @@
-Create `/opt/ansible/playbooks/install-nginx.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `nginx`.
+Inspect `/opt/ansible/playbooks/install-nginx.yml` first to locate the drifted setting. Update the line so it enforces `nginx` without deleting the rest of the file.

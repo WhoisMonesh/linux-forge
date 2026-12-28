@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cloud/gcp/iam/meadow.yaml",
     "contains": "serviceAccount:meadow@prod-proj.iam.gserviceaccount.com"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/meadow.yaml",
+    "contains": "LEGACY_DRIFT_CL167",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cloud/gcp/iam/meadow.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

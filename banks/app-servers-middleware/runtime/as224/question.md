@@ -1,3 +1,7 @@
 # PM2 Node Cluster Config: erp (pm2)
 
-Create `pm2` configuration for `erp` listening/forwarding on port **`8724`** at `/etc/pm2/erp.json`.
+Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: erp (pm2)`**. A full configuration file is already staged at **`/etc/pm2/erp.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/pm2/erp.json` and remediate the misconfigured/drifted setting so that it enforces **`8724`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

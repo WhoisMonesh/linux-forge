@@ -1,3 +1,7 @@
 # Cloud-Init Bootstrap User-Data for apex
 
-Create a Cloud-Init bootstrap config setting hostname `apex-node` and installing `curl` + `fail2ban` at `/opt/cloud/cloud-init/apex.yaml`.
+Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for apex`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/apex.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/cloud-init/apex.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: apex-node`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

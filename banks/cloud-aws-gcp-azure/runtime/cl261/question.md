@@ -1,3 +1,7 @@
 # Cloud-Init Bootstrap User-Data for drift
 
-Create a Cloud-Init bootstrap config setting hostname `drift-node` and installing `curl` + `fail2ban` at `/opt/cloud/cloud-init/drift.yaml`.
+Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for drift`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/drift.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cloud/cloud-init/drift.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: drift-node`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

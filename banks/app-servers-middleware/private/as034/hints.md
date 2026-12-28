@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/haproxy/conf.d/gateway.cfg`.
-
----
-
-Ensure `8534` is present.
+Inspect `/etc/haproxy/conf.d/gateway.cfg` first to locate the drifted setting. Update the line so it enforces `8534` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # PM2 Node Cluster Config: finance (pm2)
 
-Create `pm2` configuration for `finance` listening/forwarding on port **`8729`** at `/etc/pm2/finance.json`.
+Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: finance (pm2)`**. A full configuration file is already staged at **`/etc/pm2/finance.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/pm2/finance.json` and remediate the misconfigured/drifted setting so that it enforces **`8729`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # Traefik Dynamic Router: catalog (traefik)
 
-Create `traefik` configuration for `catalog` listening/forwarding on port **`8552`** at `/etc/traefik/dynamic/catalog.yml`.
+Configuration drift was detected during routine verification for **`Traefik Dynamic Router: catalog (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/catalog.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/traefik/dynamic/catalog.yml` and remediate the misconfigured/drifted setting so that it enforces **`8552`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

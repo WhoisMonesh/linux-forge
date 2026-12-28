@@ -1,14 +1,7 @@
 ```bash
-mkdir -p /opt/gitops/argocd
-cat <<'EOF' > /opt/gitops/argocd/cloud.yaml
-apiVersion: argoproj.io/v1alpha1
-kind: Application
-metadata:
-  name: cloud
-  namespace: argocd
-spec:
-  syncPolicy:
-    automated:
-      prune: true
-EOF
+grep -n 'LEGACY_DRIFT_CI136' /opt/gitops/argocd/cloud.yaml
+sed -i 's|LEGACY_DRIFT_CI136|name: cloud|g' /opt/gitops/argocd/cloud.yaml
+cat /opt/gitops/argocd/cloud.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/gitops/argocd/cloud.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI136`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
