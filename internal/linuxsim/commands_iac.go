@@ -9,9 +9,15 @@ import (
 )
 
 func (sb *Sandbox) cmdAnsible(c *cmdCtx, args []string) {
-	if len(args) == 0 {
-		fmt.Fprintln(c.stderr, "usage: ansible <host-pattern> [-i inventory] [-m module] [-a args]")
-		c.exit = 2
+	if len(args) == 0 || args[0] == "-h" || args[0] == "--help" {
+		fmt.Fprintln(c.stdout, "usage: ansible <host-pattern> [-i inventory] [-m module] [-a args] [--version]")
+		if len(args) == 0 {
+			c.exit = 2
+		}
+		return
+	}
+	if args[0] == "--version" {
+		fmt.Fprintln(c.stdout, "ansible [core 2.17.6]\n  python version = 3.12.3")
 		return
 	}
 	host := args[0]
@@ -59,6 +65,17 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 	inv := ""
 	for i := 0; i < len(args); i++ {
 		switch args[i] {
+		case "-h", "--help":
+			fmt.Fprintln(c.stdout, `usage: ansible-playbook [options] playbook.yml
+  --syntax-check      Validate YAML syntax & hosts field
+  --check, -C         Dry-run without mutating system state
+  -i INVENTORY        Inventory file or inline host list (e.g. -i localhost,)
+  -c CONNECTION       Connection type (e.g. local, ssh)
+  --version           Show ansible-playbook version`)
+			return
+		case "--version":
+			fmt.Fprintln(c.stdout, "ansible-playbook [core 2.17.6]\n  python version = 3.12.3")
+			return
 		case "--syntax-check":
 			syntaxOnly = true
 		case "--check", "-C":
@@ -359,8 +376,24 @@ func (sb *Sandbox) cmdAnsibleVault(c *cmdCtx, args []string) {
 }
 
 func (sb *Sandbox) cmdTerraform(c *cmdCtx, args []string) {
-	if len(args) == 0 {
-		fmt.Fprintln(c.stdout, "Usage: terraform [init|validate|plan|apply|destroy|fmt|output|state|workspace]")
+	if len(args) == 0 || args[0] == "help" || args[0] == "-h" || args[0] == "--help" {
+		fmt.Fprintln(c.stdout, `Usage: terraform [global options] <subcommand> [args]
+
+Main commands:
+  init       Prepare working directory for Terraform
+  validate   Check .tf syntax, braces, and drifted blocks
+  plan       Show actual resources parsed from .tf files
+  apply      Create resources and write terraform.tfstate
+  state list List managed resources from terraform.tfstate
+  destroy    Clear managed resources from state
+  fmt        Format .tf configuration files
+  output     Show output values
+  workspace  Manage workspaces
+  version    Show the current Terraform version`)
+		return
+	}
+	if args[0] == "version" || args[0] == "-version" || args[0] == "--version" {
+		fmt.Fprintln(c.stdout, "Terraform v1.10.3\non linux_amd64")
 		return
 	}
 	cwd := c.session.Cwd

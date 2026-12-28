@@ -186,4 +186,36 @@ func TestSystemdLVMUFWPipesAndScripts(t *testing.T) {
 	if code != 0 || !strings.Contains(out, "aws_vpc.main") {
 		t.Fatalf("expected terraform state list to show aws_vpc.main, got code=%d out=%q", code, out)
 	}
+	out, _, code = sb.Exec(s, "terraform --help")
+	if code != 0 || !strings.Contains(out, "validate") || !strings.Contains(out, "apply") {
+		t.Fatalf("expected terraform --help output, got code=%d out=%q", code, out)
+	}
+	if vout, _, vcode := sb.Exec(s, "terraform version"); vcode != 0 || !strings.Contains(vout, "Terraform v") {
+		t.Fatalf("expected terraform version output, got code=%d out=%q", vcode, vout)
+	}
+
+	// Real apachectl configtest + -S scanning staged VirtualHosts
+	sb.Exec(s, "mkdir -p /etc/apache2/sites-available /etc/apache2/sites-enabled")
+	sb.Exec(s, "cat <<'EOF' > /etc/apache2/sites-available/accounts.conf\n<VirtualHost *:80>\n  ServerName legacy-ap001.invalid\n</VirtualHost>\nEOF")
+	if _, _, acode := sb.Exec(s, "apachectl configtest"); acode == 0 {
+		t.Fatalf("expected apachectl configtest to fail on legacy-ap001.invalid")
+	}
+	sb.Exec(s, "sed -i 's|legacy-ap001.invalid|accounts.corp.internal|g' /etc/apache2/sites-available/accounts.conf")
+	if _, aerr, acode := sb.Exec(s, "apachectl configtest"); acode != 0 || !strings.Contains(aerr, "Syntax OK") {
+		t.Fatalf("expected apachectl configtest Syntax OK, got code=%d err=%q", acode, aerr)
+	}
+	if sout, _, scode := sb.Exec(s, "apachectl -S"); scode != 0 || !strings.Contains(sout, "accounts.corp.internal") {
+		t.Fatalf("expected apachectl -S to list accounts.corp.internal, got code=%d out=%q", scode, sout)
+	}
+
+	// Real haproxy -c -f validation
+	sb.Exec(s, "mkdir -p /etc/haproxy")
+	sb.Exec(s, "cat <<'EOF' > /etc/haproxy/test.cfg\nfrontend app\n  bind *:19999\nEOF")
+	if _, _, hcode := sb.Exec(s, "haproxy -c -f /etc/haproxy/test.cfg"); hcode == 0 {
+		t.Fatalf("expected haproxy -c -f to fail on 19999")
+	}
+	sb.Exec(s, "sed -i 's|19999|8080|g' /etc/haproxy/test.cfg")
+	if hout, _, hcode := sb.Exec(s, "haproxy -c -f /etc/haproxy/test.cfg"); hcode != 0 || !strings.Contains(hout, "valid") {
+		t.Fatalf("expected haproxy -c -f valid, got code=%d out=%q", hcode, hout)
+	}
 }

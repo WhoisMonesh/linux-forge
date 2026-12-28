@@ -267,27 +267,46 @@ func (sb *Sandbox) cmdFirewallCmd(c *cmdCtx, args []string) {
 }
 
 func (sb *Sandbox) cmdNginx(c *cmdCtx, args []string) {
-	if len(args) > 0 && args[0] == "-t" {
+	if len(args) == 0 || args[0] == "-h" || args[0] == "--help" {
+		fmt.Fprintln(c.stdout, "Usage: nginx [-h] [-v] [-V] [-t] [-T] [-s reload|stop]")
+		return
+	}
+	if args[0] == "-v" || args[0] == "-V" {
+		fmt.Fprintln(c.stderr, "nginx version: nginx/1.24.0 (Ubuntu)")
+		return
+	}
+	if args[0] == "-t" || args[0] == "-T" {
 		conf, _ := sb.readFileLocked("/etc/nginx/nginx.conf")
 		if strings.Count(conf, "{") != strings.Count(conf, "}") {
 			fmt.Fprintln(c.stderr, "nginx: [emerg] unexpected end of file, expecting \"}\" in /etc/nginx/nginx.conf")
 			c.exit = 1
 			return
 		}
-		if names, err := sb.listDirLocked("/etc/nginx/sites-enabled"); err == nil {
+		bad := false
+		for _, dir := range []string{"/etc/nginx/sites-enabled", "/etc/nginx/sites-available"} {
+			names, err := sb.listDirLocked(dir)
+			if err != nil {
+				continue
+			}
 			for _, n := range names {
-				raw, _ := sb.readFileLocked("/etc/nginx/sites-enabled/" + n)
+				fp := dir + "/" + n
+				raw, _ := sb.readFileLocked(fp)
 				if strings.Count(raw, "{") != strings.Count(raw, "}") {
-					fmt.Fprintf(c.stderr, "nginx: [emerg] unmatched brace in /etc/nginx/sites-enabled/%s\n", n)
-					c.exit = 1
-					return
+					fmt.Fprintf(c.stderr, "nginx: [emerg] unmatched brace in %s\n", fp)
+					bad = true
 				}
-				if strings.Contains(raw, "BROKEN_DIRECTIVE") || strings.Contains(raw, "server_name_typo") {
-					fmt.Fprintf(c.stderr, "nginx: [emerg] unknown directive in /etc/nginx/sites-enabled/%s\n", n)
-					c.exit = 1
-					return
+				if strings.Contains(raw, "BROKEN_DIRECTIVE") || strings.Contains(raw, "server_name_typo") || strings.Contains(raw, "LEGACY_DRIFT_") {
+					fmt.Fprintf(c.stderr, "nginx: [emerg] invalid/drifted directive in %s\n", fp)
+					bad = true
+				}
+				if args[0] == "-T" {
+					fmt.Fprintf(c.stdout, "# configuration file %s:\n%s\n", fp, raw)
 				}
 			}
+		}
+		if bad {
+			c.exit = 1
+			return
 		}
 		fmt.Fprintln(c.stderr, "nginx: the configuration file /etc/nginx/nginx.conf syntax is ok\nnginx: configuration file /etc/nginx/nginx.conf test is successful")
 		return
