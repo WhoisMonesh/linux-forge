@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/enable_nat.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "enable_nat"`.
+Inspect `/opt/terraform/vars/enable_nat.tf` first to locate the drifted setting. Update the line so it enforces `variable "enable_nat"` without deleting the rest of the file.

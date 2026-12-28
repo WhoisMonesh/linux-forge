@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/exports.d/bak.exports",
     "contains": "/srv/nfs/bak"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/exports.d/bak.exports",
+    "contains": "LEGACY_DRIFT_ST133",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/exports.d/bak.exports",
+    "contains": "End managed section (st133)"
   }
 ]

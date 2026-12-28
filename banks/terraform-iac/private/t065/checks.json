@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/modules/alb/main.tf",
     "contains": "module \"alb\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/modules/alb/main.tf",
+    "contains": "LEGACY_DRIFT_T065",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/modules/alb/main.tf",
+    "contains": "required_version"
   }
 ]

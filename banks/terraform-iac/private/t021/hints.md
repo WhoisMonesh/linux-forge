@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_iam_role_eks_node.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_iam_role" "eks_node"`.
+Inspect `/opt/terraform/resources/aws_iam_role_eks_node.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_iam_role" "eks_node"` without deleting the rest of the file.

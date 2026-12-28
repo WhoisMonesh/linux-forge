@@ -1,3 +1,7 @@
 # Samba Share Block: dns (smb)
 
-Define authenticated Samba share `[dns]` pointing to `/srv/smb/dns`.
+Configuration drift was detected during routine verification for **`Samba Share Block: dns (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/dns.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/samba/conf.d/dns.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/dns`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

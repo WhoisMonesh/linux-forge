@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-ingest.service`.
-
----
-
-Ensure `Description=Apache Tomcat for ingest` is present.
+Inspect `/etc/systemd/system/tomcat-ingest.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for ingest` without deleting the rest of the file.

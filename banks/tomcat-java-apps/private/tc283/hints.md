@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-inventory.service`.
-
----
-
-Ensure `Description=Apache Tomcat for inventory` is present.
+Inspect `/etc/systemd/system/tomcat-inventory.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for inventory` without deleting the rest of the file.

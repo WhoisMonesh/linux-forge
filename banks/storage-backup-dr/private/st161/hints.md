@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/fin.exports`.
-
----
-
-Ensure `/srv/nfs/fin` is present.
+Inspect `/etc/exports.d/fin.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/fin` without deleting the rest of the file.

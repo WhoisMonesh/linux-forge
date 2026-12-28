@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_subnet_private_a.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_subnet" "private_a"`.
+Inspect `/opt/terraform/resources/aws_subnet_private_a.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_subnet" "private_a"` without deleting the rest of the file.

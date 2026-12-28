@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/samba/conf.d
-cat <<'EOF' > /etc/samba/conf.d/img.conf
-[img]
-  path = /srv/smb/img
-  read only = no
-  valid users = @img
-EOF
+grep -n 'LEGACY_DRIFT_ST238' /etc/samba/conf.d/img.conf
+sed -i 's|LEGACY_DRIFT_ST238|path = /srv/smb/img|g' /etc/samba/conf.d/img.conf
+cat /etc/samba/conf.d/img.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/samba/conf.d/img.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ST238`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,3 +1,7 @@
 # TF Security Group: HTTP Redirect Security Group
 
-Define Terraform security group `sg_http_redirect` allowing internal TCP port `80` from `10.0.0.0/16` in `/opt/terraform/security/sg_http_redirect.tf`.
+Configuration drift was detected during routine verification for **`TF Security Group: HTTP Redirect Security Group`**. A full configuration file is already staged at **`/opt/terraform/security/sg_http_redirect.tf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/terraform/security/sg_http_redirect.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 80`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

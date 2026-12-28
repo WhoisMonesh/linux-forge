@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-orders/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/ordersDS"` is present.
+Inspect `/opt/tomcat-orders/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/ordersDS"` without deleting the rest of the file.

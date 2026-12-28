@@ -1,3 +1,8 @@
 # Tomcat RBAC Role Config for fraud
 
-Add least-privilege `manager-script` deploy user `deploy-fraud` in `/opt/tomcat-fraud/conf/tomcat-users.xml` with mode `0600`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat RBAC Role Config for fraud`**. A full configuration file is already staged at **`/opt/tomcat-fraud/conf/tomcat-users.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-fraud/conf/tomcat-users.xml` and remediate the misconfigured/drifted setting so that it enforces **`username="deploy-fraud"`**.
+- Enforce strict file permissions `0600` on `/opt/tomcat-fraud/conf/tomcat-users.xml`.
+- Preserve the rest of the existing file structure and verify the change before grading.

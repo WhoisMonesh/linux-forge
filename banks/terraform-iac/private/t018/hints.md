@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_lb_target_group_api.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_lb_target_group" "api"`.
+Inspect `/opt/terraform/resources/aws_lb_target_group_api.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_lb_target_group" "api"` without deleting the rest of the file.

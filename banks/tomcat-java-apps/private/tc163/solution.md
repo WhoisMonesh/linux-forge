@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/tomcat-inventory/conf
-cat <<'EOF' > /opt/tomcat-inventory/conf/context.xml
-<Context>
-  <Resource name="jdbc/inventoryDS" auth="Container" type="javax.sql.DataSource" maxTotal="50" maxIdle="10" url="jdbc:postgresql://db.internal:5432/inventory" />
-</Context>
-EOF
+grep -n 'LEGACY_DRIFT_TC163' /opt/tomcat-inventory/conf/context.xml
+sed -i 's|LEGACY_DRIFT_TC163|name="jdbc/inventoryDS"|g' /opt/tomcat-inventory/conf/context.xml
+grep -n 'context' /opt/tomcat-inventory/conf/context.xml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/tomcat-inventory/conf/context.xml` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC163`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

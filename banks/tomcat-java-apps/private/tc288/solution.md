@@ -1,16 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/tomcat-legal.service
-[Unit]
-Description=Apache Tomcat for legal
-After=network.target
-[Service]
-Type=forking
-User=tomcat
-ExecStart=/opt/tomcat-legal/bin/startup.sh
-ExecStop=/opt/tomcat-legal/bin/shutdown.sh
-Restart=on-failure
-[Install]
-WantedBy=multi-user.target
-EOF
+grep -n 'LEGACY_DRIFT_TC288' /etc/systemd/system/tomcat-legal.service
+sed -i 's|LEGACY_DRIFT_TC288|Description=Apache Tomcat for legal|g' /etc/systemd/system/tomcat-legal.service
+cat /etc/systemd/system/tomcat-legal.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/tomcat-legal.service` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC288`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

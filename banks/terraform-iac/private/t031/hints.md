@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/google_compute_network_vpc.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "google_compute_network" "vpc"`.
+Inspect `/opt/terraform/resources/google_compute_network_vpc.tf` first to locate the drifted setting. Update the line so it enforces `resource "google_compute_network" "vpc"` without deleting the rest of the file.

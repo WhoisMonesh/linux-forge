@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-graphql/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/graphqlDS"` is present.
+Inspect `/opt/tomcat-graphql/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/graphqlDS"` without deleting the rest of the file.

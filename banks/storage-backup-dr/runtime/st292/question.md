@@ -1,3 +1,8 @@
 # Restic Backup Script: gql (restic)
 
-Create executable Restic backup script for `/srv/gql`.
+Automated health/ops job **`Restic Backup Script: gql (restic)`** is failing during execution in the `storage-backup-dr` environment. A full configuration file is already staged at **`/usr/local/bin/restic-gql.sh`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/usr/local/bin/restic-gql.sh` and remediate the misconfigured/drifted setting so that it enforces **`restic backup /srv/gql`**.
+- Ensure `/usr/local/bin/restic-gql.sh` has executable permissions (`chmod +x`).
+- Preserve the rest of the existing file structure and verify the change before grading.

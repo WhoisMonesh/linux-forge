@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/key.exports`.
-
----
-
-Ensure `/srv/nfs/key` is present.
+Inspect `/etc/exports.d/key.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/key` without deleting the rest of the file.

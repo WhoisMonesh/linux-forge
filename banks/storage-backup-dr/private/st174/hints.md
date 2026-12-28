@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/iam.exports`.
-
----
-
-Ensure `/srv/nfs/iam` is present.
+Inspect `/etc/exports.d/iam.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/iam` without deleting the rest of the file.

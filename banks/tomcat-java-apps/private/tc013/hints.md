@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-cdn/conf/server.xml`.
-
----
-
-Ensure `port="8412"` is present.
+Inspect `/opt/tomcat-cdn/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8412"` without deleting the rest of the file.

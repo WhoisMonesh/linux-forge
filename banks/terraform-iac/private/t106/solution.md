@@ -1,14 +1,7 @@
 ```bash
-mkdir -p /opt/terraform/security
-cat <<'EOF' > /opt/terraform/security/sg_minio_9000.tf
-resource "aws_security_group" "sg_minio_9000" {
-  name = "sg_minio_9000"
-  ingress {
-    from_port = 9000
-    to_port   = 9000
-    protocol  = "tcp"
-    cidr_blocks = ["10.0.0.0/16"]
-  }
-}
-EOF
+grep -n 'LEGACY_DRIFT_T106' /opt/terraform/security/sg_minio_9000.tf
+sed -i 's|LEGACY_DRIFT_T106|from_port = 9000|g' /opt/terraform/security/sg_minio_9000.tf
+grep -nE 'resource|module|variable|output' /opt/terraform/security/sg_minio_9000.tf
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/terraform/security/sg_minio_9000.tf` contained a drifted/misconfigured value (`LEGACY_DRIFT_T106`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

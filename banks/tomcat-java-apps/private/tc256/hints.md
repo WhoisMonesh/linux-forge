@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-cms.service`.
-
----
-
-Ensure `Description=Apache Tomcat for cms` is present.
+Inspect `/etc/systemd/system/tomcat-cms.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for cms` without deleting the rest of the file.

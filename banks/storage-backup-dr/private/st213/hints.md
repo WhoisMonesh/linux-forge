@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/data.conf`.
-
----
-
-Ensure `path = /srv/smb/data` is present.
+Inspect `/etc/samba/conf.d/data.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/data` without deleting the rest of the file.

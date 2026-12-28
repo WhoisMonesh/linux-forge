@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-orders/conf/server.xml`.
-
----
-
-Ensure `port="8458"` is present.
+Inspect `/opt/tomcat-orders/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8458"` without deleting the rest of the file.

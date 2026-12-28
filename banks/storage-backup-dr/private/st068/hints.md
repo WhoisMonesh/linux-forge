@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/arch.conf`.
-
----
-
-Ensure `/dev/md/arch` is present.
+Inspect `/etc/mdadm/conf.d/arch.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/arch` without deleting the rest of the file.

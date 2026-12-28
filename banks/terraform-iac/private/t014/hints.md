@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_elasticache_cluster_redis.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_elasticache_cluster" "redis"`.
+Inspect `/opt/terraform/resources/aws_elasticache_cluster_redis.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_elasticache_cluster" "redis"` without deleting the rest of the file.

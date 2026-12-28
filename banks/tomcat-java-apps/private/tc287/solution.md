@@ -1,16 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/tomcat-ledger.service
-[Unit]
-Description=Apache Tomcat for ledger
-After=network.target
-[Service]
-Type=forking
-User=tomcat
-ExecStart=/opt/tomcat-ledger/bin/startup.sh
-ExecStop=/opt/tomcat-ledger/bin/shutdown.sh
-Restart=on-failure
-[Install]
-WantedBy=multi-user.target
-EOF
+grep -n 'LEGACY_DRIFT_TC287' /etc/systemd/system/tomcat-ledger.service
+sed -i 's|LEGACY_DRIFT_TC287|Description=Apache Tomcat for ledger|g' /etc/systemd/system/tomcat-ledger.service
+cat /etc/systemd/system/tomcat-ledger.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/tomcat-ledger.service` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC287`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

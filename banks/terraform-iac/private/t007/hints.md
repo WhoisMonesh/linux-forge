@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_instance_web.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_instance" "web"`.
+Inspect `/opt/terraform/resources/aws_instance_web.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_instance" "web"` without deleting the rest of the file.

@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /opt/tomcat-members/conf
-cat <<'EOF' > /opt/tomcat-members/conf/server.xml
-<Connector port="8453" protocol="HTTP/1.1" maxThreads="200" connectionTimeout="20000" redirectPort="8443" />
-EOF
+grep -n 'port="19999"' /opt/tomcat-members/conf/server.xml
+sed -i 's|port="19999"|port="8453"|g' /opt/tomcat-members/conf/server.xml
+grep -n 'Connector' /opt/tomcat-members/conf/server.xml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/tomcat-members/conf/server.xml` contained a drifted/misconfigured value (`port="19999"`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

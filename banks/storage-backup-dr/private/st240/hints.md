@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/inv.conf`.
-
----
-
-Ensure `path = /srv/smb/inv` is present.
+Inspect `/etc/samba/conf.d/inv.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/inv` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # mdadm RAID Array Config: gw (mdadm)
 
-Define RAID-1 mdadm metadata config for `/dev/md/gw`.
+Configuration drift was detected during routine verification for **`mdadm RAID Array Config: gw (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/gw.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/mdadm/conf.d/gw.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/gw`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

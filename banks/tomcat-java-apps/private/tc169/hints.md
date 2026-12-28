@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-links/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/linksDS"` is present.
+Inspect `/opt/tomcat-links/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/linksDS"` without deleting the rest of the file.

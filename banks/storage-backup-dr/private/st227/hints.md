@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/fw.conf`.
-
----
-
-Ensure `path = /srv/smb/fw` is present.
+Inspect `/etc/samba/conf.d/fw.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/fw` without deleting the rest of the file.

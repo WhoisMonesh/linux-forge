@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8451 for maps
 
-Configure Tomcat HTTP connector on port **`8451`** (`maxThreads="200"`) in `/opt/tomcat-maps/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8451 for maps`**. A full configuration file is already staged at **`/opt/tomcat-maps/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-maps/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8451"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

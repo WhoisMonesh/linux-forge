@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-media/conf/server.xml`.
-
----
-
-Ensure `port="8452"` is present.
+Inspect `/opt/tomcat-media/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8452"` without deleting the rest of the file.

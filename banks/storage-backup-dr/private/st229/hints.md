@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/git.conf`.
-
----
-
-Ensure `path = /srv/smb/git` is present.
+Inspect `/etc/samba/conf.d/git.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/git` without deleting the rest of the file.

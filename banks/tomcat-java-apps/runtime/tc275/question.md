@@ -1,3 +1,7 @@
 # Tomcat Systemd Service Unit for geo
 
-Author systemd unit `/etc/systemd/system/tomcat-geo.service` running as non-root `User=tomcat`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat Systemd Service Unit for geo`**. A full configuration file is already staged at **`/etc/systemd/system/tomcat-geo.service`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/tomcat-geo.service` and remediate the misconfigured/drifted setting so that it enforces **`Description=Apache Tomcat for geo`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-media.service`.
-
----
-
-Ensure `Description=Apache Tomcat for media` is present.
+Inspect `/etc/systemd/system/tomcat-media.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for media` without deleting the rest of the file.

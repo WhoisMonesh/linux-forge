@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/terraform/resources
-cat <<'EOF' > /opt/terraform/resources/azurerm_resource_group_core.tf
-resource "azurerm_resource_group" "core" {
-  location = "centralindia"
-}
-EOF
+grep -n 'LEGACY_RESOURCE_t033' /opt/terraform/resources/azurerm_resource_group_core.tf
+sed -i 's|LEGACY_RESOURCE_t033|resource "azurerm_resource_group" "core"|g' /opt/terraform/resources/azurerm_resource_group_core.tf
+grep -nE 'resource|module|variable|output' /opt/terraform/resources/azurerm_resource_group_core.tf
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/terraform/resources/azurerm_resource_group_core.tf` contained a drifted/misconfigured value (`LEGACY_RESOURCE_t033`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

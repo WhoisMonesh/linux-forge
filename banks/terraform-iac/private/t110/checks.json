@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/security/sg_ntp_123.tf",
     "contains": "from_port = 123"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/security/sg_ntp_123.tf",
+    "contains": "LEGACY_DRIFT_T110",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/security/sg_ntp_123.tf",
+    "contains": "required_version"
   }
 ]

@@ -1,3 +1,8 @@
 # Tomcat RBAC Role Config for forum
 
-Add least-privilege `manager-script` deploy user `deploy-forum` in `/opt/tomcat-forum/conf/tomcat-users.xml` with mode `0600`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat RBAC Role Config for forum`**. A full configuration file is already staged at **`/opt/tomcat-forum/conf/tomcat-users.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-forum/conf/tomcat-users.xml` and remediate the misconfigured/drifted setting so that it enforces **`username="deploy-forum"`**.
+- Enforce strict file permissions `0600` on `/opt/tomcat-forum/conf/tomcat-users.xml`.
+- Preserve the rest of the existing file structure and verify the change before grading.

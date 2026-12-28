@@ -1,3 +1,7 @@
 # NFS Export Definition: docs (nfs)
 
-Export `/srv/nfs/docs` to subnet `10.20.30.0/24` in NFS.
+Configuration drift was detected during routine verification for **`NFS Export Definition: docs (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/docs.exports`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/exports.d/docs.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/docs`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

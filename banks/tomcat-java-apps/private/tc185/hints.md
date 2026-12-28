@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-assets/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-assets"` is present.
+Inspect `/opt/tomcat-assets/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-assets"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

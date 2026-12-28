@@ -1,5 +1,1 @@
-Write the required configuration to `/usr/local/bin/restic-cert.sh`.
-
----
-
-Ensure `restic backup /srv/cert` is present.
+Inspect `/usr/local/bin/restic-cert.sh` first to locate the drifted setting. Update the line so it enforces `restic backup /srv/cert` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

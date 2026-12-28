@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/idx.conf`.
-
----
-
-Ensure `path = /srv/smb/idx` is present.
+Inspect `/etc/samba/conf.d/idx.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/idx` without deleting the rest of the file.

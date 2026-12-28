@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/idx.conf`.
-
----
-
-Ensure `/dev/md/idx` is present.
+Inspect `/etc/mdadm/conf.d/idx.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/idx` without deleting the rest of the file.

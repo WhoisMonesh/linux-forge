@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/zfs/conf.d/chat.conf",
     "contains": "tank/chat"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/chat.conf",
+    "contains": "LEGACY_DRIFT_ST020",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/zfs/conf.d/chat.conf",
+    "contains": "End of managed configuration (st020)"
   }
 ]

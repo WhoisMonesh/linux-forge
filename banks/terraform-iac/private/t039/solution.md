@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/terraform/vars
-cat <<'EOF' > /opt/terraform/vars/max_nodes.tf
-variable "max_nodes" {
-  type    = number
-  default = 10
-}
-EOF
+grep -n 'LEGACY_DRIFT_T039' /opt/terraform/vars/max_nodes.tf
+sed -i 's|LEGACY_DRIFT_T039|variable "max_nodes"|g' /opt/terraform/vars/max_nodes.tf
+grep -nE 'resource|module|variable|output' /opt/terraform/vars/max_nodes.tf
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/terraform/vars/max_nodes.tf` contained a drifted/misconfigured value (`LEGACY_DRIFT_T039`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

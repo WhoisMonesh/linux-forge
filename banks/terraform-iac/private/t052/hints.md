@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/replica_count.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "replica_count"`.
+Inspect `/opt/terraform/vars/replica_count.tf` first to locate the drifted setting. Update the line so it enforces `variable "replica_count"` without deleting the rest of the file.

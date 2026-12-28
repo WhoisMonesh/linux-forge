@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/form.conf`.
-
----
-
-Ensure `/dev/md/form` is present.
+Inspect `/etc/mdadm/conf.d/form.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/form` without deleting the rest of the file.

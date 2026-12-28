@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/fed.conf`.
-
----
-
-Ensure `path = /srv/smb/fed` is present.
+Inspect `/etc/samba/conf.d/fed.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/fed` without deleting the rest of the file.

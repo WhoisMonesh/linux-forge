@@ -1,3 +1,8 @@
 # Fix Nginx 504 Gateway Timeout (chat)
 
-Slow API calls on `chat.internal` trigger **504 Gateway Timeout**. Raise `proxy_read_timeout` from `1s` to **`60s`** in `/etc/nginx/conf.d/fix504-chat.conf`.
+HTTP/TLS health checks are failing for the site configured in **`/etc/nginx/conf.d/fix504-chat.conf`**.
+
+**Tasks:**
+1. Inspect `/etc/nginx/conf.d/fix504-chat.conf` (and run `nginx -t` or `apachectl configtest` where applicable) to pinpoint the faulty directive.
+2. Remediate the misconfiguration so the file enforces **`proxy_read_timeout 60s;`**.
+3. Preserve the full virtual host/server block and verify the updated configuration.

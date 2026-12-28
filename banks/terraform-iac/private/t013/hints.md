@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_db_instance_postgres.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_db_instance" "postgres"`.
+Inspect `/opt/terraform/resources/aws_db_instance_postgres.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_db_instance" "postgres"` without deleting the rest of the file.

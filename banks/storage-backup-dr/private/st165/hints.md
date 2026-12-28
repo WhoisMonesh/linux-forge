@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/fw.exports`.
-
----
-
-Ensure `/srv/nfs/fw` is present.
+Inspect `/etc/exports.d/fw.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/fw` without deleting the rest of the file.

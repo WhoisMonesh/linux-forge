@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-downloads/conf/server.xml`.
-
----
-
-Ensure `port="8421"` is present.
+Inspect `/opt/tomcat-downloads/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8421"` without deleting the rest of the file.

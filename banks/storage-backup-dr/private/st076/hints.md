@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/bus.conf`.
-
----
-
-Ensure `/dev/md/bus` is present.
+Inspect `/etc/mdadm/conf.d/bus.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/bus` without deleting the rest of the file.

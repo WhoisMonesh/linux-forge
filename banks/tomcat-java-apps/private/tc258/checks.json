@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/systemd/system/tomcat-crm.service",
     "contains": "Description=Apache Tomcat for crm"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-crm.service",
+    "contains": "LEGACY_DRIFT_TC258",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/systemd/system/tomcat-crm.service",
+    "contains": "[Install]"
   }
 ]

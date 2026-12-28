@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/dns.conf`.
-
----
-
-Ensure `/dev/md/dns` is present.
+Inspect `/etc/mdadm/conf.d/dns.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/dns` without deleting the rest of the file.

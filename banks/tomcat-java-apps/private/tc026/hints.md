@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-export/conf/server.xml`.
-
----
-
-Ensure `port="8425"` is present.
+Inspect `/opt/tomcat-export/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8425"` without deleting the rest of the file.

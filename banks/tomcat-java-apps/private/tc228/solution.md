@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/tomcat-legal/conf
-cat <<'EOF' > /opt/tomcat-legal/conf/tomcat-users.xml
-<tomcat-users>
-  <role rolename="manager-script"/>
-  <user username="deploy-legal" password="CHANGE_ME" roles="manager-script"/>
-</tomcat-users>
-EOF
+grep -n 'LEGACY_DRIFT_TC228' /opt/tomcat-legal/conf/tomcat-users.xml
+sed -i 's|LEGACY_DRIFT_TC228|username="deploy-legal"|g' /opt/tomcat-legal/conf/tomcat-users.xml
 chmod 0600 /opt/tomcat-legal/conf/tomcat-users.xml
+cat /opt/tomcat-legal/conf/tomcat-users.xml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/tomcat-legal/conf/tomcat-users.xml` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC228`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Tightening permissions to `0600` satisfies least-privilege policy.

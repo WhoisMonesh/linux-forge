@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8427 for files
 
-Configure Tomcat HTTP connector on port **`8427`** (`maxThreads="200"`) in `/opt/tomcat-files/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8427 for files`**. A full configuration file is already staged at **`/opt/tomcat-files/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-files/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8427"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

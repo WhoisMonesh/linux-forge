@@ -1,3 +1,8 @@
 # Tomcat JVM Heap & G1GC Tuning (1792m) for members
 
-Create executable `/opt/tomcat-members/bin/setenv.sh` configuring `-Xms1792m -Xmx1792m -XX:+UseG1GC`.
+Automated health/ops job **`Tomcat JVM Heap & G1GC Tuning (1792m) for members`** is failing during execution in the `tomcat-java-apps` environment. A full configuration file is already staged at **`/opt/tomcat-members/bin/setenv.sh`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-members/bin/setenv.sh` and remediate the misconfigured/drifted setting so that it enforces **`-Xmx1792m`**.
+- Ensure `/opt/tomcat-members/bin/setenv.sh` has executable permissions (`chmod +x`).
+- Preserve the rest of the existing file structure and verify the change before grading.

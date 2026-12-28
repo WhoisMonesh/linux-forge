@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/data.conf`.
-
----
-
-Ensure `/dev/md/data` is present.
+Inspect `/etc/mdadm/conf.d/data.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/data` without deleting the rest of the file.

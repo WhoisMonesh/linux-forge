@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/enable_https.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "enable_https"`.
+Inspect `/opt/terraform/vars/enable_https.tf` first to locate the drifted setting. Update the line so it enforces `variable "enable_https"` without deleting the rest of the file.

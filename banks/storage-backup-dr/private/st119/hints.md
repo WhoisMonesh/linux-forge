@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/kiosk.conf`.
-
----
-
-Ensure `/dev/md/kiosk` is present.
+Inspect `/etc/mdadm/conf.d/kiosk.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/kiosk` without deleting the rest of the file.

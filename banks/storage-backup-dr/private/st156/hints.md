@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/etl.exports`.
-
----
-
-Ensure `/srv/nfs/etl` is present.
+Inspect `/etc/exports.d/etl.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/etl` without deleting the rest of the file.

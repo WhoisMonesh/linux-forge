@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-legal/conf/server.xml`.
-
----
-
-Ensure `port="8447"` is present.
+Inspect `/opt/tomcat-legal/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8447"` without deleting the rest of the file.

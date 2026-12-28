@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-dashboard/bin/setenv.sh`.
-
----
-
-Ensure `-Xmx1024m` is present.
+Inspect `/opt/tomcat-dashboard/bin/setenv.sh` first to locate the drifted setting. Update the line so it enforces `-Xmx1024m` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

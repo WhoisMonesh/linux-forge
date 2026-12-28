@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-accounts.service`.
-
----
-
-Ensure `Description=Apache Tomcat for accounts` is present.
+Inspect `/etc/systemd/system/tomcat-accounts.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for accounts` without deleting the rest of the file.

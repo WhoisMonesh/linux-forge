@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-geo/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-geo"` is present.
+Inspect `/opt/tomcat-geo/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-geo"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

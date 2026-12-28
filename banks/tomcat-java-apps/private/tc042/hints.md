@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-ingest/conf/server.xml`.
-
----
-
-Ensure `port="8441"` is present.
+Inspect `/opt/tomcat-ingest/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8441"` without deleting the rest of the file.

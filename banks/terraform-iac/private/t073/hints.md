@@ -1,5 +1,1 @@
-Create `/opt/terraform/modules/route53_zone/main.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `module "route53_zone"`.
+Inspect `/opt/terraform/modules/route53_zone/main.tf` first to locate the drifted setting. Update the line so it enforces `module "route53_zone"` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-chat/bin/setenv.sh`.
-
----
-
-Ensure `-Xmx1792m` is present.
+Inspect `/opt/tomcat-chat/bin/setenv.sh` first to locate the drifted setting. Update the line so it enforces `-Xmx1792m` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

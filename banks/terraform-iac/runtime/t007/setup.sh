@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+mkdir -p /opt/terraform/resources
+cat <<'EOF' > /opt/terraform/resources/aws_instance_web.tf
+# Terraform production configuration (terraform-resource-aws-insta / t007)
+terraform {
+  required_version = ">= 1.7.0"
+}
+
+variable "environment" {
+  type        = string
+  default     = "production"
+  description = "Target deployment environment for t007"
+}
+
+locals {
+  common_tags = {
+    managed_by = "terraform"
+    change_id  = "t007"
+    env        = var.environment
+  }
+}
+
+LEGACY_RESOURCE_t007 {
+  instance_type = "t3.medium"
+}
+EOF

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-chat/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-chat"` is present.
+Inspect `/opt/tomcat-chat/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-chat"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

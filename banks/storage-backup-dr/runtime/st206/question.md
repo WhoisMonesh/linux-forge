@@ -1,3 +1,7 @@
 # Samba Share Block: chat (smb)
 
-Define authenticated Samba share `[chat]` pointing to `/srv/smb/chat`.
+Configuration drift was detected during routine verification for **`Samba Share Block: chat (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/chat.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/samba/conf.d/chat.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/chat`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

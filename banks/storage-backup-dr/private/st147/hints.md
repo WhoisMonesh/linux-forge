@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/cms.exports`.
-
----
-
-Ensure `/srv/nfs/cms` is present.
+Inspect `/etc/exports.d/cms.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/cms` without deleting the rest of the file.

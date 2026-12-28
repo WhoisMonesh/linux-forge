@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-flags.service`.
-
----
-
-Ensure `Description=Apache Tomcat for flags` is present.
+Inspect `/etc/systemd/system/tomcat-flags.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for flags` without deleting the rest of the file.

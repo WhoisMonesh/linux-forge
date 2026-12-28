@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-fraud.service`.
-
----
-
-Ensure `Description=Apache Tomcat for fraud` is present.
+Inspect `/etc/systemd/system/tomcat-fraud.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for fraud` without deleting the rest of the file.

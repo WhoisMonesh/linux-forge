@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8445 for kiosk
 
-Configure Tomcat HTTP connector on port **`8445`** (`maxThreads="200"`) in `/opt/tomcat-kiosk/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8445 for kiosk`**. A full configuration file is already staged at **`/opt/tomcat-kiosk/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-kiosk/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8445"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-images/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-images"` is present.
+Inspect `/opt/tomcat-images/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-images"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

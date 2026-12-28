@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/vars/db_engine_version.tf",
     "contains": "variable \"db_engine_version\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/vars/db_engine_version.tf",
+    "contains": "LEGACY_DRIFT_T042",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/vars/db_engine_version.tf",
+    "contains": "required_version"
   }
 ]

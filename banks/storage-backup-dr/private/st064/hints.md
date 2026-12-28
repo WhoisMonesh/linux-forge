@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/adm.conf`.
-
----
-
-Ensure `/dev/md/adm` is present.
+Inspect `/etc/mdadm/conf.d/adm.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/adm` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Create `/opt/terraform/modules/kms_key/main.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `module "kms_key"`.
+Inspect `/opt/terraform/modules/kms_key/main.tf` first to locate the drifted setting. Update the line so it enforces `module "kms_key"` without deleting the rest of the file.

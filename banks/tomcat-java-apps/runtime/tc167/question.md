@@ -1,3 +1,7 @@
 # Tomcat JNDI DataSource for ledger
 
-Define JNDI PostgreSQL DataSource `jdbc/ledgerDS` (`maxTotal="50"`) in `/opt/tomcat-ledger/conf/context.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat JNDI DataSource for ledger`**. A full configuration file is already staged at **`/opt/tomcat-ledger/conf/context.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-ledger/conf/context.xml` and remediate the misconfigured/drifted setting so that it enforces **`name="jdbc/ledgerDS"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

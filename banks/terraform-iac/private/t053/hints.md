@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/backup_window.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "backup_window"`.
+Inspect `/opt/terraform/vars/backup_window.tf` first to locate the drifted setting. Update the line so it enforces `variable "backup_window"` without deleting the rest of the file.

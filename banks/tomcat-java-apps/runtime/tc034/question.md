@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8433 for gateway
 
-Configure Tomcat HTTP connector on port **`8433`** (`maxThreads="200"`) in `/opt/tomcat-gateway/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8433 for gateway`**. A full configuration file is already staged at **`/opt/tomcat-gateway/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-gateway/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8433"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

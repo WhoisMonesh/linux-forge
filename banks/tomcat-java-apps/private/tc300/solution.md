@@ -1,16 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/tomcat-partner.service
-[Unit]
-Description=Apache Tomcat for partner
-After=network.target
-[Service]
-Type=forking
-User=tomcat
-ExecStart=/opt/tomcat-partner/bin/startup.sh
-ExecStop=/opt/tomcat-partner/bin/shutdown.sh
-Restart=on-failure
-[Install]
-WantedBy=multi-user.target
-EOF
+grep -n 'LEGACY_DRIFT_TC300' /etc/systemd/system/tomcat-partner.service
+sed -i 's|LEGACY_DRIFT_TC300|Description=Apache Tomcat for partner|g' /etc/systemd/system/tomcat-partner.service
+cat /etc/systemd/system/tomcat-partner.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/tomcat-partner.service` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC300`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

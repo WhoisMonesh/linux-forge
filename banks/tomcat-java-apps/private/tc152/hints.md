@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-forum/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/forumDS"` is present.
+Inspect `/opt/tomcat-forum/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/forumDS"` without deleting the rest of the file.

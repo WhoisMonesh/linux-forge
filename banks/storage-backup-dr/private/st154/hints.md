@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/docs.exports`.
-
----
-
-Ensure `/srv/nfs/docs` is present.
+Inspect `/etc/exports.d/docs.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/docs` without deleting the rest of the file.

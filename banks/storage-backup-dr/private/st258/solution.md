@@ -1,9 +1,8 @@
 ```bash
-mkdir -p /usr/local/bin
-cat <<'EOF' > /usr/local/bin/restic-batch.sh
-#!/usr/bin/env bash
-set -euo pipefail
-echo restic backup /srv/batch
-EOF
+grep -n 'LEGACY_DRIFT_ST258' /usr/local/bin/restic-batch.sh
+sed -i 's|LEGACY_DRIFT_ST258|restic backup /srv/batch|g' /usr/local/bin/restic-batch.sh
 chmod +x /usr/local/bin/restic-batch.sh
+ls -l /usr/local/bin/restic-batch.sh && head -n 25 /usr/local/bin/restic-batch.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/usr/local/bin/restic-batch.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_ST258`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

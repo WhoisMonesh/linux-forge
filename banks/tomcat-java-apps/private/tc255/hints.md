@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-checkout.service`.
-
----
-
-Ensure `Description=Apache Tomcat for checkout` is present.
+Inspect `/etc/systemd/system/tomcat-checkout.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for checkout` without deleting the rest of the file.

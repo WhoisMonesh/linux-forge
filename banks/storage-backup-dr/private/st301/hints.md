@@ -1,5 +1,1 @@
-Write the required configuration to `/usr/local/bin/restic-ing.sh`.
-
----
-
-Ensure `restic backup /srv/ing` is present.
+Inspect `/usr/local/bin/restic-ing.sh` first to locate the drifted setting. Update the line so it enforces `restic backup /srv/ing` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/eks_version.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "eks_version"`.
+Inspect `/opt/terraform/vars/eks_version.tf` first to locate the drifted setting. Update the line so it enforces `variable "eks_version"` without deleting the rest of the file.

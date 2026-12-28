@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/resources/aws_lb_target_group_api.tf",
     "contains": "resource \"aws_lb_target_group\" \"api\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/resources/aws_lb_target_group_api.tf",
+    "contains": "LEGACY_RESOURCE_t018",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/resources/aws_lb_target_group_api.tf",
+    "contains": "required_version"
   }
 ]

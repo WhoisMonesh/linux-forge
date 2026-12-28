@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/environment.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "environment"`.
+Inspect `/opt/terraform/vars/environment.tf` first to locate the drifted setting. Update the line so it enforces `variable "environment"` without deleting the rest of the file.

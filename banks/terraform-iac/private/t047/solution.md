@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/terraform/vars
-cat <<'EOF' > /opt/terraform/vars/domain_name.tf
-variable "domain_name" {
-  type    = string
-  default = "app.example.com"
-}
-EOF
+grep -n 'LEGACY_DRIFT_T047' /opt/terraform/vars/domain_name.tf
+sed -i 's|LEGACY_DRIFT_T047|variable "domain_name"|g' /opt/terraform/vars/domain_name.tf
+grep -nE 'resource|module|variable|output' /opt/terraform/vars/domain_name.tf
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/terraform/vars/domain_name.tf` contained a drifted/misconfigured value (`LEGACY_DRIFT_T047`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

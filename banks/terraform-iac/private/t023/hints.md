@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_ecr_repository_api.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_ecr_repository" "api"`.
+Inspect `/opt/terraform/resources/aws_ecr_repository_api.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_ecr_repository" "api"` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-finance/bin/setenv.sh`.
-
----
-
-Ensure `-Xmx1536m` is present.
+Inspect `/opt/tomcat-finance/bin/setenv.sh` first to locate the drifted setting. Update the line so it enforces `-Xmx1536m` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

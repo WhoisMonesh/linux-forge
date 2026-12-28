@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-helpdesk/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-helpdesk"` is present.
+Inspect `/opt/tomcat-helpdesk/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-helpdesk"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

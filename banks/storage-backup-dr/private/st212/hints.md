@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/cron.conf`.
-
----
-
-Ensure `path = /srv/smb/cron` is present.
+Inspect `/etc/samba/conf.d/cron.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/cron` without deleting the rest of the file.

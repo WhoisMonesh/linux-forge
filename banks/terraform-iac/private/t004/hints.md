@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_internet_gateway_igw.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_internet_gateway" "igw"`.
+Inspect `/opt/terraform/resources/aws_internet_gateway_igw.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_internet_gateway" "igw"` without deleting the rest of the file.

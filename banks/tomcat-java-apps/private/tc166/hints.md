@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-kiosk/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/kioskDS"` is present.
+Inspect `/opt/tomcat-kiosk/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/kioskDS"` without deleting the rest of the file.

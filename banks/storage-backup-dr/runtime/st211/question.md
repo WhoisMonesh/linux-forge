@@ -1,3 +1,7 @@
 # Samba Share Block: crm (smb)
 
-Define authenticated Samba share `[crm]` pointing to `/srv/smb/crm`.
+Configuration drift was detected during routine verification for **`Samba Share Block: crm (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/crm.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/samba/conf.d/crm.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/crm`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-erp/bin/setenv.sh`.
-
----
-
-Ensure `-Xmx2304m` is present.
+Inspect `/opt/tomcat-erp/bin/setenv.sh` first to locate the drifted setting. Update the line so it enforces `-Xmx2304m` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

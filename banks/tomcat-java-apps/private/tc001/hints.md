@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-accounts/conf/server.xml`.
-
----
-
-Ensure `port="8400"` is present.
+Inspect `/opt/tomcat-accounts/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8400"` without deleting the rest of the file.

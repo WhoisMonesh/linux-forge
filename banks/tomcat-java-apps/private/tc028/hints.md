@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-files/conf/server.xml`.
-
----
-
-Ensure `port="8427"` is present.
+Inspect `/opt/tomcat-files/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8427"` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-analytics.service`.
-
----
-
-Ensure `Description=Apache Tomcat for analytics` is present.
+Inspect `/etc/systemd/system/tomcat-analytics.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for analytics` without deleting the rest of the file.

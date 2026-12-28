@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-checkout/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/checkoutDS"` is present.
+Inspect `/opt/tomcat-checkout/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/checkoutDS"` without deleting the rest of the file.

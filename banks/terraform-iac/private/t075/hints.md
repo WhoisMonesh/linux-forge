@@ -1,5 +1,1 @@
-Create `/opt/terraform/modules/waf_acl/main.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `module "waf_acl"`.
+Inspect `/opt/terraform/modules/waf_acl/main.tf` first to locate the drifted setting. Update the line so it enforces `module "waf_acl"` without deleting the rest of the file.

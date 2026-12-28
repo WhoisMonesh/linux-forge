@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-ingest/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/ingestDS"` is present.
+Inspect `/opt/tomcat-ingest/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/ingestDS"` without deleting the rest of the file.

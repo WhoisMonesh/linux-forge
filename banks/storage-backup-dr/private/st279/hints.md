@@ -1,5 +1,1 @@
-Write the required configuration to `/usr/local/bin/restic-edge.sh`.
-
----
-
-Ensure `restic backup /srv/edge` is present.
+Inspect `/usr/local/bin/restic-edge.sh` first to locate the drifted setting. Update the line so it enforces `restic backup /srv/edge` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

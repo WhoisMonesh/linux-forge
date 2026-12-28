@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/inv.exports`.
-
----
-
-Ensure `/srv/nfs/inv` is present.
+Inspect `/etc/exports.d/inv.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/inv` without deleting the rest of the file.

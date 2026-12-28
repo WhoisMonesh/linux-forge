@@ -1,3 +1,8 @@
 # Tomcat RBAC Role Config for email
 
-Add least-privilege `manager-script` deploy user `deploy-email` in `/opt/tomcat-email/conf/tomcat-users.xml` with mode `0600`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat RBAC Role Config for email`**. A full configuration file is already staged at **`/opt/tomcat-email/conf/tomcat-users.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-email/conf/tomcat-users.xml` and remediate the misconfigured/drifted setting so that it enforces **`username="deploy-email"`**.
+- Enforce strict file permissions `0600` on `/opt/tomcat-email/conf/tomcat-users.xml`.
+- Preserve the rest of the existing file structure and verify the change before grading.

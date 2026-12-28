@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/mail.exports`.
-
----
-
-Ensure `/srv/nfs/mail` is present.
+Inspect `/etc/exports.d/mail.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/mail` without deleting the rest of the file.

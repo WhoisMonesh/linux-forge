@@ -1,5 +1,1 @@
-Inspect `/etc/apache2/sites-enabled/fixssl-audit.conf` with `cat /etc/apache2/sites-enabled/fixssl-audit.conf`.
-
----
-
-Replace `SSLEngine off` with `SSLEngine on`.
+Inspect `/etc/apache2/sites-enabled/fixssl-audit.conf` to spot the faulty configuration, then replace it cleanly so `SSLEngine on` is active.

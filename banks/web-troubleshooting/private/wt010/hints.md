@@ -1,5 +1,1 @@
-Inspect `/etc/nginx/sites-enabled/fix502-booking.conf` with `cat /etc/nginx/sites-enabled/fix502-booking.conf`.
-
----
-
-Replace `19999` with `8080`.
+Inspect `/etc/nginx/sites-enabled/fix502-booking.conf` to spot the faulty configuration, then replace it cleanly so `proxy_pass http://127.0.0.1:8080;` is active.

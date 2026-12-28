@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/terraform/modules/redis
-cat <<'EOF' > /opt/terraform/modules/redis/main.tf
-module "redis" {
-  source = "./modules/redis"
-  env    = var.environment
-}
-EOF
+grep -n 'LEGACY_DRIFT_T064' /opt/terraform/modules/redis/main.tf
+sed -i 's|LEGACY_DRIFT_T064|module "redis"|g' /opt/terraform/modules/redis/main.tf
+grep -nE 'resource|module|variable|output' /opt/terraform/modules/redis/main.tf
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/terraform/modules/redis/main.tf` contained a drifted/misconfigured value (`LEGACY_DRIFT_T064`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

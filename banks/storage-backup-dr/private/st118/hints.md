@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/key.conf`.
-
----
-
-Ensure `/dev/md/key` is present.
+Inspect `/etc/mdadm/conf.d/key.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/key` without deleting the rest of the file.

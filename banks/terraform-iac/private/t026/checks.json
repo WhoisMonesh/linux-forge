@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/resources/aws_launch_template_app.tf",
     "contains": "resource \"aws_launch_template\" \"app\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/resources/aws_launch_template_app.tf",
+    "contains": "LEGACY_RESOURCE_t026",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/resources/aws_launch_template_app.tf",
+    "contains": "required_version"
   }
 ]

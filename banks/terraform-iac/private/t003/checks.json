@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/resources/aws_subnet_private_a.tf",
     "contains": "resource \"aws_subnet\" \"private_a\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/resources/aws_subnet_private_a.tf",
+    "contains": "LEGACY_RESOURCE_t003",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/resources/aws_subnet_private_a.tf",
+    "contains": "required_version"
   }
 ]

@@ -1,16 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/tomcat-finance.service
-[Unit]
-Description=Apache Tomcat for finance
-After=network.target
-[Service]
-Type=forking
-User=tomcat
-ExecStart=/opt/tomcat-finance/bin/startup.sh
-ExecStop=/opt/tomcat-finance/bin/shutdown.sh
-Restart=on-failure
-[Install]
-WantedBy=multi-user.target
-EOF
+grep -n 'LEGACY_DRIFT_TC269' /etc/systemd/system/tomcat-finance.service
+sed -i 's|LEGACY_DRIFT_TC269|Description=Apache Tomcat for finance|g' /etc/systemd/system/tomcat-finance.service
+cat /etc/systemd/system/tomcat-finance.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/tomcat-finance.service` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC269`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

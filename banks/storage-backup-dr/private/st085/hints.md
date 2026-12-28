@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/cms.conf`.
-
----
-
-Ensure `/dev/md/cms` is present.
+Inspect `/etc/mdadm/conf.d/cms.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/cms` without deleting the rest of the file.

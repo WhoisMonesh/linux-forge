@@ -1,16 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/tomcat-maps.service
-[Unit]
-Description=Apache Tomcat for maps
-After=network.target
-[Service]
-Type=forking
-User=tomcat
-ExecStart=/opt/tomcat-maps/bin/startup.sh
-ExecStop=/opt/tomcat-maps/bin/shutdown.sh
-Restart=on-failure
-[Install]
-WantedBy=multi-user.target
-EOF
+grep -n 'LEGACY_DRIFT_TC292' /etc/systemd/system/tomcat-maps.service
+sed -i 's|LEGACY_DRIFT_TC292|Description=Apache Tomcat for maps|g' /etc/systemd/system/tomcat-maps.service
+cat /etc/systemd/system/tomcat-maps.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/tomcat-maps.service` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC292`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

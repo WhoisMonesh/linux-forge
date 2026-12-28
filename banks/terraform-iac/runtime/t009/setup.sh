@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+mkdir -p /opt/terraform/resources
+cat <<'EOF' > /opt/terraform/resources/aws_s3_bucket_assets.tf
+# Terraform production configuration (terraform-resource-aws-s3-bu / t009)
+terraform {
+  required_version = ">= 1.7.0"
+}
+
+variable "environment" {
+  type        = string
+  default     = "production"
+  description = "Target deployment environment for t009"
+}
+
+locals {
+  common_tags = {
+    managed_by = "terraform"
+    change_id  = "t009"
+    env        = var.environment
+  }
+}
+
+LEGACY_RESOURCE_t009 {
+  bucket = "prod-assets-lf"
+}
+EOF

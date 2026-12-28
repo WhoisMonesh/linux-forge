@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/multi_az.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "multi_az"`.
+Inspect `/opt/terraform/vars/multi_az.tf` first to locate the drifted setting. Update the line so it enforces `variable "multi_az"` without deleting the rest of the file.

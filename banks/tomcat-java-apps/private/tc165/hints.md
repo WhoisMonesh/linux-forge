@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-jobs/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/jobsDS"` is present.
+Inspect `/opt/tomcat-jobs/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/jobsDS"` without deleting the rest of the file.

@@ -13,5 +13,14 @@
     "points": 4,
     "path": "/opt/tomcat-hr/conf/context.xml",
     "contains": "name=\"jdbc/hrDS\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/tomcat-hr/conf/context.xml",
+    "contains": "LEGACY_DRIFT_TC159",
+    "absent": true
   }
 ]

@@ -1,5 +1,1 @@
-Create `/opt/terraform/modules/cloudfront/main.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `module "cloudfront"`.
+Inspect `/opt/terraform/modules/cloudfront/main.tf` first to locate the drifted setting. Update the line so it enforces `module "cloudfront"` without deleting the rest of the file.

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /etc/zfs/conf.d
+cat <<'EOF' > /etc/zfs/conf.d/cli.conf
+# Production configuration: cli.conf (zfs-dataset-policy-cli-zfs | st022)
+# Track: storage-backup-dr | Environment: production
+dataset=LEGACY_DRIFT_ST022
+compression=lz4
+atime=off
+quota=50G
+# End of managed configuration (st022)
+EOF

@@ -1,3 +1,7 @@
 # Terraform Module Call: nat_gateway
 
-Create reusable Terraform module invocation `nat_gateway` inside `/opt/terraform/modules/nat_gateway/main.tf`.
+Configuration drift was detected during routine verification for **`Terraform Module Call: nat_gateway`**. A full configuration file is already staged at **`/opt/terraform/modules/nat_gateway/main.tf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/terraform/modules/nat_gateway/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "nat_gateway"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

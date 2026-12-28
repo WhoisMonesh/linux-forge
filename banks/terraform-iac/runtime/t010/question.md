@@ -1,3 +1,7 @@
 # Terraform Resource: aws_s3_bucket.backups
 
-Define Terraform resource `aws_s3_bucket.backups` in `/opt/terraform/resources/aws_s3_bucket_backups.tf` with `bucket = "prod-backups-lf"`.
+Configuration drift was detected during routine verification for **`Terraform Resource: aws_s3_bucket.backups`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_s3_bucket_backups.tf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/terraform/resources/aws_s3_bucket_backups.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_s3_bucket" "backups"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

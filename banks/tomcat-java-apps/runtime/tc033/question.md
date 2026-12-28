@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8432 for fraud
 
-Configure Tomcat HTTP connector on port **`8432`** (`maxThreads="200"`) in `/opt/tomcat-fraud/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8432 for fraud`**. A full configuration file is already staged at **`/opt/tomcat-fraud/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-fraud/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8432"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

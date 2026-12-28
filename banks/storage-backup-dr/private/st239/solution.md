@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/samba/conf.d
-cat <<'EOF' > /etc/samba/conf.d/ing.conf
-[ing]
-  path = /srv/smb/ing
-  read only = no
-  valid users = @ing
-EOF
+grep -n 'LEGACY_DRIFT_ST239' /etc/samba/conf.d/ing.conf
+sed -i 's|LEGACY_DRIFT_ST239|path = /srv/smb/ing|g' /etc/samba/conf.d/ing.conf
+cat /etc/samba/conf.d/ing.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/samba/conf.d/ing.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ST239`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

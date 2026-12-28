@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_route_table_pub_rt.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_route_table" "pub_rt"`.
+Inspect `/opt/terraform/resources/aws_route_table_pub_rt.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_route_table" "pub_rt"` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/geo.conf`.
-
----
-
-Ensure `/dev/md/geo` is present.
+Inspect `/etc/mdadm/conf.d/geo.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/geo` without deleting the rest of the file.

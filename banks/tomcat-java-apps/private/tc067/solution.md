@@ -1,8 +1,8 @@
 ```bash
-mkdir -p /opt/tomcat-auth/bin
-cat <<'EOF' > /opt/tomcat-auth/bin/setenv.sh
-#!/usr/bin/env bash
-export CATALINA_OPTS="-Xms2048m -Xmx2048m -XX:+UseG1GC -XX:+HeapDumpOnOutOfMemoryError"
-EOF
+grep -n 'LEGACY_DRIFT_TC067' /opt/tomcat-auth/bin/setenv.sh
+sed -i 's|LEGACY_DRIFT_TC067|-Xmx2048m|g' /opt/tomcat-auth/bin/setenv.sh
 chmod +x /opt/tomcat-auth/bin/setenv.sh
+ls -l /opt/tomcat-auth/bin/setenv.sh && head -n 25 /opt/tomcat-auth/bin/setenv.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/tomcat-auth/bin/setenv.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC067`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

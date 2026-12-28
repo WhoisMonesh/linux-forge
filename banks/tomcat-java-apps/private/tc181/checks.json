@@ -21,5 +21,22 @@
     "points": 2,
     "path": "/opt/tomcat-accounts/conf/tomcat-users.xml",
     "mode": "0600"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/tomcat-accounts/conf/tomcat-users.xml",
+    "contains": "LEGACY_DRIFT_TC181",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/tomcat-accounts/conf/tomcat-users.xml",
+    "contains": "</configuration>"
   }
 ]

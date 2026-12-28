@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_ecs_cluster_apps.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_ecs_cluster" "apps"`.
+Inspect `/opt/terraform/resources/aws_ecs_cluster_apps.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_ecs_cluster" "apps"` without deleting the rest of the file.

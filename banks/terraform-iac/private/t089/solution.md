@@ -1,14 +1,7 @@
 ```bash
-mkdir -p /opt/terraform/security
-cat <<'EOF' > /opt/terraform/security/sg_https_only.tf
-resource "aws_security_group" "sg_https_only" {
-  name = "sg_https_only"
-  ingress {
-    from_port = 443
-    to_port   = 443
-    protocol  = "tcp"
-    cidr_blocks = ["10.0.0.0/16"]
-  }
-}
-EOF
+grep -n 'LEGACY_DRIFT_T089' /opt/terraform/security/sg_https_only.tf
+sed -i 's|LEGACY_DRIFT_T089|from_port = 443|g' /opt/terraform/security/sg_https_only.tf
+grep -nE 'resource|module|variable|output' /opt/terraform/security/sg_https_only.tf
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/terraform/security/sg_https_only.tf` contained a drifted/misconfigured value (`LEGACY_DRIFT_T089`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

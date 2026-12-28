@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-flags/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-flags"` is present.
+Inspect `/opt/tomcat-flags/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-flags"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

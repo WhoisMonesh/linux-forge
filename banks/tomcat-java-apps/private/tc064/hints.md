@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-api/bin/setenv.sh`.
-
----
-
-Ensure `-Xmx1280m` is present.
+Inspect `/opt/tomcat-api/bin/setenv.sh` first to locate the drifted setting. Update the line so it enforces `-Xmx1280m` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

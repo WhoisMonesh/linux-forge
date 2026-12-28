@@ -1,3 +1,7 @@
 # Samba Share Block: gql (smb)
 
-Define authenticated Samba share `[gql]` pointing to `/srv/smb/gql`.
+Configuration drift was detected during routine verification for **`Samba Share Block: gql (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/gql.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/samba/conf.d/gql.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/gql`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

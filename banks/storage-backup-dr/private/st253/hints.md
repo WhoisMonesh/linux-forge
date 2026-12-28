@@ -1,5 +1,1 @@
-Write the required configuration to `/usr/local/bin/restic-app.sh`.
-
----
-
-Ensure `restic backup /srv/app` is present.
+Inspect `/usr/local/bin/restic-app.sh` first to locate the drifted setting. Update the line so it enforces `restic backup /srv/app` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

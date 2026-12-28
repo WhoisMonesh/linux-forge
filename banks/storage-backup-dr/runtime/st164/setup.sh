@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+mkdir -p /etc/exports.d
+cat <<'EOF' > /etc/exports.d/form.exports
+# Production configuration (form.exports | storage-backup-dr/st164)
+LEGACY_DRIFT_ST164 10.20.30.0/24(rw,sync,no_subtree_check)
+# End managed section (st164)
+EOF

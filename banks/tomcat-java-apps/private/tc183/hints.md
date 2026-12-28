@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-analytics/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-analytics"` is present.
+Inspect `/opt/tomcat-analytics/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-analytics"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

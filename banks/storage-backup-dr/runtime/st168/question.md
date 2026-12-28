@@ -1,3 +1,7 @@
 # NFS Export Definition: gql (nfs)
 
-Export `/srv/nfs/gql` to subnet `10.20.30.0/24` in NFS.
+Configuration drift was detected during routine verification for **`NFS Export Definition: gql (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/gql.exports`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/exports.d/gql.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/gql`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

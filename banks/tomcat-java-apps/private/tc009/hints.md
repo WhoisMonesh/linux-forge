@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-blog/conf/server.xml`.
-
----
-
-Ensure `port="8408"` is present.
+Inspect `/opt/tomcat-blog/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8408"` without deleting the rest of the file.

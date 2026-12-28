@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/ha.conf`.
-
----
-
-Ensure `/dev/md/ha` is present.
+Inspect `/etc/mdadm/conf.d/ha.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/ha` without deleting the rest of the file.

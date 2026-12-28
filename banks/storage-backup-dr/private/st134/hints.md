@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/batch.exports`.
-
----
-
-Ensure `/srv/nfs/batch` is present.
+Inspect `/etc/exports.d/batch.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/batch` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-oauth/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/oauthDS"` is present.
+Inspect `/opt/tomcat-oauth/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/oauthDS"` without deleting the rest of the file.

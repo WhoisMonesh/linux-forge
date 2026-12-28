@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-notify/bin/setenv.sh`.
-
----
-
-Ensure `-Xmx512m` is present.
+Inspect `/opt/tomcat-notify/bin/setenv.sh` first to locate the drifted setting. Update the line so it enforces `-Xmx512m` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

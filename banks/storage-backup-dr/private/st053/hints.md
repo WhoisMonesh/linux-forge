@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/zfs/conf.d/ing.conf`.
-
----
-
-Ensure `tank/ing` is present.
+Inspect `/etc/zfs/conf.d/ing.conf` first to locate the drifted setting. Update the line so it enforces `tank/ing` without deleting the rest of the file.

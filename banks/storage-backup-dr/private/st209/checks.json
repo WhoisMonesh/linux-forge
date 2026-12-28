@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/samba/conf.d/cms.conf",
     "contains": "path = /srv/smb/cms"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/samba/conf.d/cms.conf",
+    "contains": "LEGACY_DRIFT_ST209",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/samba/conf.d/cms.conf",
+    "contains": "End of managed configuration (st209)"
   }
 ]

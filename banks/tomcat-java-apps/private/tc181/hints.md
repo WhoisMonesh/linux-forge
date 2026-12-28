@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-accounts/conf/tomcat-users.xml`.
-
----
-
-Ensure `username="deploy-accounts"` is present.
+Inspect `/opt/tomcat-accounts/conf/tomcat-users.xml` first to locate the drifted setting. Update the line so it enforces `username="deploy-accounts"` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

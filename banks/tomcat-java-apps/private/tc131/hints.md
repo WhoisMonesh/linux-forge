@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-cart/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/cartDS"` is present.
+Inspect `/opt/tomcat-cart/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/cartDS"` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-partner/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/partnerDS"` is present.
+Inspect `/opt/tomcat-partner/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/partnerDS"` without deleting the rest of the file.

@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/tomcat-oauth/conf
-cat <<'EOF' > /opt/tomcat-oauth/conf/context.xml
-<Context>
-  <Resource name="jdbc/oauthDS" auth="Container" type="javax.sql.DataSource" maxTotal="50" maxIdle="10" url="jdbc:postgresql://db.internal:5432/oauth" />
-</Context>
-EOF
+grep -n 'LEGACY_DRIFT_TC178' /opt/tomcat-oauth/conf/context.xml
+sed -i 's|LEGACY_DRIFT_TC178|name="jdbc/oauthDS"|g' /opt/tomcat-oauth/conf/context.xml
+grep -n 'context' /opt/tomcat-oauth/conf/context.xml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/tomcat-oauth/conf/context.xml` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC178`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

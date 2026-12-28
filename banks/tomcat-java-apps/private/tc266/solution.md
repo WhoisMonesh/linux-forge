@@ -1,16 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/tomcat-export.service
-[Unit]
-Description=Apache Tomcat for export
-After=network.target
-[Service]
-Type=forking
-User=tomcat
-ExecStart=/opt/tomcat-export/bin/startup.sh
-ExecStop=/opt/tomcat-export/bin/shutdown.sh
-Restart=on-failure
-[Install]
-WantedBy=multi-user.target
-EOF
+grep -n 'LEGACY_DRIFT_TC266' /etc/systemd/system/tomcat-export.service
+sed -i 's|LEGACY_DRIFT_TC266|Description=Apache Tomcat for export|g' /etc/systemd/system/tomcat-export.service
+cat /etc/systemd/system/tomcat-export.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/tomcat-export.service` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC266`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

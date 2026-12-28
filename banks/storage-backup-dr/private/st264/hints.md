@@ -1,5 +1,1 @@
-Write the required configuration to `/usr/local/bin/restic-calc.sh`.
-
----
-
-Ensure `restic backup /srv/calc` is present.
+Inspect `/usr/local/bin/restic-calc.sh` first to locate the drifted setting. Update the line so it enforces `restic backup /srv/calc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

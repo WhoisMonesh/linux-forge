@@ -1,5 +1,1 @@
-Inspect `/opt/tomcat-fix-accounts/bin/setenv.sh` with `cat /opt/tomcat-fix-accounts/bin/setenv.sh`.
-
----
-
-Replace `-Xmx64m` with `-Xmx1024m`.
+Inspect `/opt/tomcat-fix-accounts/bin/setenv.sh` to spot the faulty configuration, then replace it cleanly so `-Xmx1024m` is active.

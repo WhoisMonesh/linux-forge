@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/exports.d/docs.exports",
     "contains": "/srv/nfs/docs"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/exports.d/docs.exports",
+    "contains": "LEGACY_DRIFT_ST154",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/exports.d/docs.exports",
+    "contains": "End managed section (st154)"
   }
 ]

@@ -1,5 +1,1 @@
-Create `/opt/terraform/security/sg_redis_priv.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `from_port = 6379`.
+Inspect `/opt/terraform/security/sg_redis_priv.tf` first to locate the drifted setting. Update the line so it enforces `from_port = 6379` without deleting the rest of the file.

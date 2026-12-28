@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+mkdir -p /usr/local/bin
+cat <<'EOF' > /usr/local/bin/restic-file.sh
+#!/usr/bin/env bash
+# Production automation script: restic-file.sh (restic-backup-script-file-re / st284)
+LOG_PREFIX="[st284]"
+log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*"; }
+trap 'log "ERROR: failed at line $LINENO"' ERR
+
+log "Starting restic-file.sh"
+set -euo pipefail
+echo LEGACY_DRIFT_ST284
+log "Completed restic-file.sh"
+EOF
+chmod 0644 /usr/local/bin/restic-file.sh

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-finance/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/financeDS"` is present.
+Inspect `/opt/tomcat-finance/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/financeDS"` without deleting the rest of the file.

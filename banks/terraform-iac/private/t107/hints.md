@@ -1,5 +1,1 @@
-Create `/opt/terraform/security/sg_elastic_9200.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `from_port = 9200`.
+Inspect `/opt/terraform/security/sg_elastic_9200.tf` first to locate the drifted setting. Update the line so it enforces `from_port = 9200` without deleting the rest of the file.

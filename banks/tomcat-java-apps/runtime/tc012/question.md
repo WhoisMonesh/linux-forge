@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8411 for catalog
 
-Configure Tomcat HTTP connector on port **`8411`** (`maxThreads="200"`) in `/opt/tomcat-catalog/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8411 for catalog`**. A full configuration file is already staged at **`/opt/tomcat-catalog/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-catalog/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8411"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

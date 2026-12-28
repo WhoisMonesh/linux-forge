@@ -1,3 +1,7 @@
 # Terraform Resource: aws_nat_gateway.nat
 
-Define Terraform resource `aws_nat_gateway.nat` in `/opt/terraform/resources/aws_nat_gateway_nat.tf` with `allocation_id = aws_eip.nat.id`.
+Configuration drift was detected during routine verification for **`Terraform Resource: aws_nat_gateway.nat`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_nat_gateway_nat.tf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/terraform/resources/aws_nat_gateway_nat.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_nat_gateway" "nat"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

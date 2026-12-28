@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-media/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/mediaDS"` is present.
+Inspect `/opt/tomcat-media/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/mediaDS"` without deleting the rest of the file.

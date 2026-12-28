@@ -1,5 +1,1 @@
-Inspect `/etc/apache2/sites-enabled/fixsyn-audit.conf` with `cat /etc/apache2/sites-enabled/fixsyn-audit.conf`.
-
----
-
-Replace `BROKEN_DIRECTIVE on` with `ServerSignature Off`.
+Inspect `/etc/apache2/sites-enabled/fixsyn-audit.conf` to spot the faulty configuration, then replace it cleanly so `ServerSignature Off` is active.

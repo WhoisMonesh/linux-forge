@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-notify.service`.
-
----
-
-Ensure `Description=Apache Tomcat for notify` is present.
+Inspect `/etc/systemd/system/tomcat-notify.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for notify` without deleting the rest of the file.

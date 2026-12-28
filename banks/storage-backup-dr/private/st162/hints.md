@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/exports.d/flag.exports`.
-
----
-
-Ensure `/srv/nfs/flag` is present.
+Inspect `/etc/exports.d/flag.exports` first to locate the drifted setting. Update the line so it enforces `/srv/nfs/flag` without deleting the rest of the file.

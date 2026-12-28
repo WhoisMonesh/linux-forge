@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/zfs/conf.d/cron.conf`.
-
----
-
-Ensure `tank/cron` is present.
+Inspect `/etc/zfs/conf.d/cron.conf` first to locate the drifted setting. Update the line so it enforces `tank/cron` without deleting the rest of the file.

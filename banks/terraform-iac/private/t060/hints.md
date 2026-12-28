@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/spot_enabled.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "spot_enabled"`.
+Inspect `/opt/terraform/vars/spot_enabled.tf` first to locate the drifted setting. Update the line so it enforces `variable "spot_enabled"` without deleting the rest of the file.

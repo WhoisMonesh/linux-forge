@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/resources/azurerm_resource_group_core.tf",
     "contains": "resource \"azurerm_resource_group\" \"core\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/resources/azurerm_resource_group_core.tf",
+    "contains": "LEGACY_RESOURCE_t033",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/resources/azurerm_resource_group_core.tf",
+    "contains": "required_version"
   }
 ]

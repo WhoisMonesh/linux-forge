@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+mkdir -p /opt/terraform/resources
+cat <<'EOF' > /opt/terraform/resources/aws_internet_gateway_igw.tf
+# Terraform production configuration (terraform-resource-aws-inter / t004)
+terraform {
+  required_version = ">= 1.7.0"
+}
+
+variable "environment" {
+  type        = string
+  default     = "production"
+  description = "Target deployment environment for t004"
+}
+
+locals {
+  common_tags = {
+    managed_by = "terraform"
+    change_id  = "t004"
+    env        = var.environment
+  }
+}
+
+LEGACY_RESOURCE_t004 {
+  vpc_id = aws_vpc.main.id
+}
+EOF

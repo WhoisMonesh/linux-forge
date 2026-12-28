@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/kms_rotation.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "kms_rotation"`.
+Inspect `/opt/terraform/vars/kms_rotation.tf` first to locate the drifted setting. Update the line so it enforces `variable "kms_rotation"` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/samba/conf.d/cache.conf`.
-
----
-
-Ensure `path = /srv/smb/cache` is present.
+Inspect `/etc/samba/conf.d/cache.conf` first to locate the drifted setting. Update the line so it enforces `path = /srv/smb/cache` without deleting the rest of the file.

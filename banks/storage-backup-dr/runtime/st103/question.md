@@ -1,3 +1,7 @@
 # mdadm RAID Array Config: fw (mdadm)
 
-Define RAID-1 mdadm metadata config for `/dev/md/fw`.
+Configuration drift was detected during routine verification for **`mdadm RAID Array Config: fw (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/fw.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/mdadm/conf.d/fw.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/fw`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

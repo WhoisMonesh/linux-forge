@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/tomcat-graphql/conf
-cat <<'EOF' > /opt/tomcat-graphql/conf/context.xml
-<Context>
-  <Resource name="jdbc/graphqlDS" auth="Container" type="javax.sql.DataSource" maxTotal="50" maxIdle="10" url="jdbc:postgresql://db.internal:5432/graphql" />
-</Context>
-EOF
+grep -n 'LEGACY_DRIFT_TC156' /opt/tomcat-graphql/conf/context.xml
+sed -i 's|LEGACY_DRIFT_TC156|name="jdbc/graphqlDS"|g' /opt/tomcat-graphql/conf/context.xml
+grep -n 'context' /opt/tomcat-graphql/conf/context.xml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/tomcat-graphql/conf/context.xml` contained a drifted/misconfigured value (`LEGACY_DRIFT_TC156`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

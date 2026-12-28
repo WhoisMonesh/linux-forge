@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/security/sg_consul_mesh.tf",
     "contains": "from_port = 8500"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/security/sg_consul_mesh.tf",
+    "contains": "LEGACY_DRIFT_T101",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/security/sg_consul_mesh.tf",
+    "contains": "required_version"
   }
 ]

@@ -1,3 +1,7 @@
 # NFS Export Definition: cache (nfs)
 
-Export `/srv/nfs/cache` to subnet `10.20.30.0/24` in NFS.
+Configuration drift was detected during routine verification for **`NFS Export Definition: cache (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/cache.exports`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/exports.d/cache.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/cache`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

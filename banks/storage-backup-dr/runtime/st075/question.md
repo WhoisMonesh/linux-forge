@@ -1,3 +1,7 @@
 # mdadm RAID Array Config: boot (mdadm)
 
-Define RAID-1 mdadm metadata config for `/dev/md/boot`.
+Configuration drift was detected during routine verification for **`mdadm RAID Array Config: boot (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/boot.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/mdadm/conf.d/boot.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/boot`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

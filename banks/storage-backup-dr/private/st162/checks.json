@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/exports.d/flag.exports",
     "contains": "/srv/nfs/flag"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/exports.d/flag.exports",
+    "contains": "LEGACY_DRIFT_ST162",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/exports.d/flag.exports",
+    "contains": "End managed section (st162)"
   }
 ]

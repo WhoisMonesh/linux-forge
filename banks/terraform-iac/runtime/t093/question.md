@@ -1,3 +1,7 @@
 # TF Security Group: Private MySQL SG
 
-Define Terraform security group `sg_mysql_priv` allowing internal TCP port `3306` from `10.0.0.0/16` in `/opt/terraform/security/sg_mysql_priv.tf`.
+Configuration drift was detected during routine verification for **`TF Security Group: Private MySQL SG`**. A full configuration file is already staged at **`/opt/terraform/security/sg_mysql_priv.tf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/terraform/security/sg_mysql_priv.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 3306`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

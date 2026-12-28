@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/terraform/resources
-cat <<'EOF' > /opt/terraform/resources/aws_sns_topic_alerts.tf
-resource "aws_sns_topic" "alerts" {
-  name = "ops-alerts"
-}
-EOF
+grep -n 'LEGACY_RESOURCE_t028' /opt/terraform/resources/aws_sns_topic_alerts.tf
+sed -i 's|LEGACY_RESOURCE_t028|resource "aws_sns_topic" "alerts"|g' /opt/terraform/resources/aws_sns_topic_alerts.tf
+grep -nE 'resource|module|variable|output' /opt/terraform/resources/aws_sns_topic_alerts.tf
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/terraform/resources/aws_sns_topic_alerts.tf` contained a drifted/misconfigured value (`LEGACY_RESOURCE_t028`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

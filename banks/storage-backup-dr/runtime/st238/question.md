@@ -1,3 +1,7 @@
 # Samba Share Block: img (smb)
 
-Define authenticated Samba share `[img]` pointing to `/srv/smb/img`.
+Configuration drift was detected during routine verification for **`Samba Share Block: img (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/img.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/samba/conf.d/img.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/img`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

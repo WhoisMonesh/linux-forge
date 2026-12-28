@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/aws_sns_topic_alerts.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "aws_sns_topic" "alerts"`.
+Inspect `/opt/terraform/resources/aws_sns_topic_alerts.tf` first to locate the drifted setting. Update the line so it enforces `resource "aws_sns_topic" "alerts"` without deleting the rest of the file.

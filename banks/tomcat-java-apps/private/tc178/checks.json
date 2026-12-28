@@ -13,5 +13,14 @@
     "points": 4,
     "path": "/opt/tomcat-oauth/conf/context.xml",
     "contains": "name=\"jdbc/oauthDS\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/tomcat-oauth/conf/context.xml",
+    "contains": "LEGACY_DRIFT_TC178",
+    "absent": true
   }
 ]

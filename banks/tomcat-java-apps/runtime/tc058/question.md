@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8457 for oauth
 
-Configure Tomcat HTTP connector on port **`8457`** (`maxThreads="200"`) in `/opt/tomcat-oauth/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8457 for oauth`**. A full configuration file is already staged at **`/opt/tomcat-oauth/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-oauth/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8457"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

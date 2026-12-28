@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/zfs/conf.d/iam.conf`.
-
----
-
-Ensure `tank/iam` is present.
+Inspect `/etc/zfs/conf.d/iam.conf` first to locate the drifted setting. Update the line so it enforces `tank/iam` without deleting the rest of the file.

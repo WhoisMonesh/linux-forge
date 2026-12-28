@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/terraform/modules/kms_key/main.tf",
     "contains": "module \"kms_key\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/modules/kms_key/main.tf",
+    "contains": "LEGACY_DRIFT_T068",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/terraform/modules/kms_key/main.tf",
+    "contains": "required_version"
   }
 ]

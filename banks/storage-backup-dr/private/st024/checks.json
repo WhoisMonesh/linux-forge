@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/zfs/conf.d/core.conf",
     "contains": "tank/core"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/core.conf",
+    "contains": "LEGACY_DRIFT_ST024",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/zfs/conf.d/core.conf",
+    "contains": "End of managed configuration (st024)"
   }
 ]

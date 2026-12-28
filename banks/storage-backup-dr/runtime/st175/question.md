@@ -1,3 +1,7 @@
 # NFS Export Definition: idx (nfs)
 
-Export `/srv/nfs/idx` to subnet `10.20.30.0/24` in NFS.
+Configuration drift was detected during routine verification for **`NFS Export Definition: idx (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/idx.exports`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/exports.d/idx.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/idx`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

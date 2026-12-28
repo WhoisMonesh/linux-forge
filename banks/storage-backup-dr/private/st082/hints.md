@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mdadm/conf.d/chat.conf`.
-
----
-
-Ensure `/dev/md/chat` is present.
+Inspect `/etc/mdadm/conf.d/chat.conf` first to locate the drifted setting. Update the line so it enforces `/dev/md/chat` without deleting the rest of the file.

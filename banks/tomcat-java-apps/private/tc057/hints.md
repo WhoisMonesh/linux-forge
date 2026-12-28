@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-notify/conf/server.xml`.
-
----
-
-Ensure `port="8456"` is present.
+Inspect `/opt/tomcat-notify/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8456"` without deleting the rest of the file.

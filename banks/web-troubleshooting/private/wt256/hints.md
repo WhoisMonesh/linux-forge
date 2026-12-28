@@ -1,5 +1,1 @@
-Inspect `/opt/tomcat-fix-cms/conf/server.xml` with `cat /opt/tomcat-fix-cms/conf/server.xml`.
-
----
-
-Replace `port="0"` with `port="8080"`.
+Inspect `/opt/tomcat-fix-cms/conf/server.xml` to spot the faulty configuration, then replace it cleanly so `Connector port="8080"` is active.

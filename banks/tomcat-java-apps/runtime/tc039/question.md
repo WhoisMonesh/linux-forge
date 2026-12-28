@@ -1,3 +1,7 @@
 # Tomcat HTTP Connector Port 8438 for hr
 
-Configure Tomcat HTTP connector on port **`8438`** (`maxThreads="200"`) in `/opt/tomcat-hr/conf/server.xml`.
+Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8438 for hr`**. A full configuration file is already staged at **`/opt/tomcat-hr/conf/server.xml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-hr/conf/server.xml` and remediate the misconfigured/drifted setting so that it enforces **`port="8438"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/tomcat-oauth.service`.
-
----
-
-Ensure `Description=Apache Tomcat for oauth` is present.
+Inspect `/etc/systemd/system/tomcat-oauth.service` first to locate the drifted setting. Update the line so it enforces `Description=Apache Tomcat for oauth` without deleting the rest of the file.

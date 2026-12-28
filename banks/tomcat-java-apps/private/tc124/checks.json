@@ -13,5 +13,14 @@
     "points": 4,
     "path": "/opt/tomcat-api/conf/context.xml",
     "contains": "name=\"jdbc/apiDS\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/tomcat-api/conf/context.xml",
+    "contains": "LEGACY_DRIFT_TC124",
+    "absent": true
   }
 ]

@@ -1,5 +1,1 @@
-Create `/opt/terraform/resources/azurerm_resource_group_core.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `resource "azurerm_resource_group" "core"`.
+Inspect `/opt/terraform/resources/azurerm_resource_group_core.tf` first to locate the drifted setting. Update the line so it enforces `resource "azurerm_resource_group" "core"` without deleting the rest of the file.

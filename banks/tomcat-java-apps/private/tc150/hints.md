@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-flags/conf/context.xml`.
-
----
-
-Ensure `name="jdbc/flagsDS"` is present.
+Inspect `/opt/tomcat-flags/conf/context.xml` first to locate the drifted setting. Update the line so it enforces `name="jdbc/flagsDS"` without deleting the rest of the file.

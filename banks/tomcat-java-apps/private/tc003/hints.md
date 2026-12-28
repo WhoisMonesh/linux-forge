@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-analytics/conf/server.xml`.
-
----
-
-Ensure `port="8402"` is present.
+Inspect `/opt/tomcat-analytics/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8402"` without deleting the rest of the file.

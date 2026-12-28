@@ -1,9 +1,8 @@
 ```bash
-mkdir -p /usr/local/bin
-cat <<'EOF' > /usr/local/bin/restic-cms.sh
-#!/usr/bin/env bash
-set -euo pipefail
-echo restic backup /srv/cms
-EOF
+grep -n 'LEGACY_DRIFT_ST271' /usr/local/bin/restic-cms.sh
+sed -i 's|LEGACY_DRIFT_ST271|restic backup /srv/cms|g' /usr/local/bin/restic-cms.sh
 chmod +x /usr/local/bin/restic-cms.sh
+ls -l /usr/local/bin/restic-cms.sh && head -n 25 /usr/local/bin/restic-cms.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/usr/local/bin/restic-cms.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_ST271`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

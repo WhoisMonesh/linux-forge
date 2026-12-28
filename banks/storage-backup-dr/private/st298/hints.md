@@ -1,5 +1,1 @@
-Write the required configuration to `/usr/local/bin/restic-iam.sh`.
-
----
-
-Ensure `restic backup /srv/iam` is present.
+Inspect `/usr/local/bin/restic-iam.sh` first to locate the drifted setting. Update the line so it enforces `restic backup /srv/iam` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

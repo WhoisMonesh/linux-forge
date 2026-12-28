@@ -1,5 +1,1 @@
-Inspect `/opt/tomcat-fix-crm/conf/server.xml` with `cat /opt/tomcat-fix-crm/conf/server.xml`.
-
----
-
-Replace `port="0"` with `port="8080"`.
+Inspect `/opt/tomcat-fix-crm/conf/server.xml` to spot the faulty configuration, then replace it cleanly so `Connector port="8080"` is active.

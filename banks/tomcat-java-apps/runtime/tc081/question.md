@@ -1,3 +1,8 @@
 # Tomcat JVM Heap & G1GC Tuning (1536m) for docs
 
-Create executable `/opt/tomcat-docs/bin/setenv.sh` configuring `-Xms1536m -Xmx1536m -XX:+UseG1GC`.
+Automated health/ops job **`Tomcat JVM Heap & G1GC Tuning (1536m) for docs`** is failing during execution in the `tomcat-java-apps` environment. A full configuration file is already staged at **`/opt/tomcat-docs/bin/setenv.sh`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/tomcat-docs/bin/setenv.sh` and remediate the misconfigured/drifted setting so that it enforces **`-Xmx1536m`**.
+- Ensure `/opt/tomcat-docs/bin/setenv.sh` has executable permissions (`chmod +x`).
+- Preserve the rest of the existing file structure and verify the change before grading.

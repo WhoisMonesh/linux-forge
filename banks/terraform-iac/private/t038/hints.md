@@ -1,5 +1,1 @@
-Create `/opt/terraform/vars/min_nodes.tf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `variable "min_nodes"`.
+Inspect `/opt/terraform/vars/min_nodes.tf` first to locate the drifted setting. Update the line so it enforces `variable "min_nodes"` without deleting the rest of the file.

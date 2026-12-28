@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/tomcat-mobile/conf/server.xml`.
-
----
-
-Ensure `port="8455"` is present.
+Inspect `/opt/tomcat-mobile/conf/server.xml` first to locate the drifted setting. Update the line so it enforces `port="8455"` without deleting the rest of the file.
