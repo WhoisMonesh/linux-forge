@@ -88,6 +88,9 @@ ART
     if [ -f "$INSTALL_DIR/deploy/linux/compose.yaml" ]; then
       run docker compose -f "$INSTALL_DIR/deploy/linux/compose.yaml" down -v --remove-orphans </dev/null || true
     fi
+    if [ -f "$INSTALL_DIR/deploy/k3s/compose.yaml" ]; then
+      run docker compose -f "$INSTALL_DIR/deploy/k3s/compose.yaml" down -v --remove-orphans </dev/null || true
+    fi
     if [ "$DRY_RUN" -eq 1 ]; then
       printf "  %b[dry-run]%b docker rm -f / volume rm / network rm / rmi for label=com.linux-forge.managed=true and name=linux-forge*\n" "${YELLOW}" "${RESET}"
     else
@@ -120,6 +123,9 @@ ART
     step "Removing linux-forge Podman containers, volumes, networks & images"
     if [ -f "$INSTALL_DIR/deploy/linux/compose.yaml" ]; then
       run podman compose -f "$INSTALL_DIR/deploy/linux/compose.yaml" down -v --remove-orphans </dev/null 2>/dev/null || true
+    fi
+    if [ -f "$INSTALL_DIR/deploy/k3s/compose.yaml" ]; then
+      run podman compose -f "$INSTALL_DIR/deploy/k3s/compose.yaml" down -v --remove-orphans </dev/null 2>/dev/null || true
     fi
     if [ "$DRY_RUN" -eq 1 ]; then
       printf "  %b[dry-run]%b podman rm -f / volume rm / network rm / rmi for linux-forge*\n" "${YELLOW}" "${RESET}"

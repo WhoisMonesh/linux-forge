@@ -1,0 +1,35 @@
+name: linux-forge-k3s
+
+services:
+  k3s:
+    image: rancher/k3s:v1.31.4-k3s1
+    container_name: linux-forge-k3s
+    hostname: linux-forge-k3s
+    privileged: true
+    command: ["server", "--disable=traefik", "--write-kubeconfig-mode=644"]
+    environment:
+      K3S_KUBECONFIG_OUTPUT: /output/kubeconfig.yaml
+      K3S_KUBECONFIG_MODE: "644"
+    labels:
+      com.linux-forge.managed: "true"
+      com.linux-forge.role: "k3s"
+    ports:
+      - "6443:6443"
+    volumes:
+      - linux-forge-k3s-data:/var/lib/rancher/k3s
+      - ../../.data/k3s:/output
+    networks:
+      - linux-forge-net
+    restart: unless-stopped
+
+volumes:
+  linux-forge-k3s-data:
+    name: linux-forge-k3s-data
+    labels:
+      com.linux-forge.managed: "true"
+
+networks:
+  linux-forge-net:
+    name: linux-forge-net
+    labels:
+      com.linux-forge.managed: "true"

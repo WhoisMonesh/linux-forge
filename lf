@@ -151,12 +151,40 @@ case "$cmd" in
       exit 1
     fi
     ;;
+  k3s-up)
+    mkdir -p .data/k3s
+    chmod +x deploy/k3s/bootstrap-keda.sh
+    rt="$(detect_runtime)"
+    if [ "$rt" = "podman" ]; then
+      podman compose -f deploy/k3s/compose.yaml up -d
+    else
+      docker compose -f deploy/k3s/compose.yaml up -d
+    fi
+    ./deploy/k3s/bootstrap-keda.sh
+    ;;
+  k3s-down)
+    if command -v docker >/dev/null 2>&1; then
+      docker compose -f deploy/k3s/compose.yaml down -v --remove-orphans || true
+    fi
+    if command -v podman >/dev/null 2>&1; then
+      podman compose -f deploy/k3s/compose.yaml down -v --remove-orphans 2>/dev/null || true
+    fi
+    rm -rf .data/k3s
+    ;;
+  k3s-status)
+    KCFG="$(pwd)/.data/k3s/kubeconfig.yaml"
+    if [ -s "$KCFG" ]; then
+      KUBECONFIG="$KCFG" kubectl get nodes,pods -A
+    else
+      echo "k3s is not running yet. Start with './lf k3s-up' (requires OrbStack/Docker/Podman)."
+    fi
+    ;;
   reset-state)
     rm -rf .data
     echo "Cleared .data sandbox and history state"
     ;;
   *)
-    echo "usage: ./lf {doctor|validate|test|build|up [--profile=sandbox|docker]|dev|docker-up|docker-down|docker-reset|lab-shell [id]|reset-state}"
+    echo "usage: ./lf {doctor|validate|test|build|up [--profile=sandbox|docker]|dev|docker-up|docker-down|docker-reset|lab-shell [id]|k3s-up|k3s-down|k3s-status|reset-state}"
     exit 1
     ;;
 esac

@@ -153,7 +153,7 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("GET /api/results/markdown", s.handleResultsMarkdown)
 	s.mux.HandleFunc("GET /api/reference", s.handleReference)
 	s.mux.HandleFunc("GET /api/guides", s.handleGuides)
-	s.mux.Handle("GET /api/terminal", linuxsim.WSHandler(func() (*linuxsim.Sandbox, string) {
+	sandboxWS := linuxsim.WSHandler(func() (*linuxsim.Sandbox, string) {
 		snap := s.sessions.Snapshot()
 		user := "root"
 		if b, ok := s.banks[snap.BankID]; ok && b.Environment.DefaultUser != "" {
@@ -162,7 +162,20 @@ func (s *Server) routes() {
 		return s.sandbox, user
 	}, func() bool {
 		return s.sessions.Snapshot().Status == session.StateRunning
-	}))
+	})
+	s.mux.HandleFunc("GET /api/terminal", func(w http.ResponseWriter, r *http.Request) {
+		if s.sessions.Snapshot().Status != session.StateRunning {
+			http.Error(w, "terminal locked: start a lab session first", http.StatusForbidden)
+			return
+		}
+		if s.cfg.Profile == "docker" {
+			if engine, ok := detectRunningLabContainer(); ok {
+				serveContainerWS(w, r, engine)
+				return
+			}
+		}
+		sandboxWS.ServeHTTP(w, r)
+	})
 	s.mountStatic()
 }
 
