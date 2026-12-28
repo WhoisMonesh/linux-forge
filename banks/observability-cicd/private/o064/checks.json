@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 6 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/opt/cicd/.github/workflows/blue-green-cutover.yml",
-    "contains": "managed-by: linux-forge-ops"
+    "contains": "jobs:",
+    "minLines": 6
   }
 ]

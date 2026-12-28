@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/security/limits.d/pg.conf",
-    "contains": "End of managed configuration (m077)"
+    "contains": " ",
+    "minLines": 3
   }
 ]

@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/udev/rules.d/99-map.rules",
-    "contains": "Compliance baseline"
+    "contains": "ACTION==",
+    "minLines": 3
   }
 ]

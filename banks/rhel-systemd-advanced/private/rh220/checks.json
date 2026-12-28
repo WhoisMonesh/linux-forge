@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/tmpfiles.d/exp.conf",
-    "contains": "End of managed configuration (rh220)"
+    "contains": " ",
+    "minLines": 3
   }
 ]

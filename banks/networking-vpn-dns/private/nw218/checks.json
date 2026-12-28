@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 4 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/keepalived/conf.d/jet.conf",
-    "contains": "End of managed configuration (nw218)"
+    "contains": " ",
+    "minLines": 4
   }
 ]

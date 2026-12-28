@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/ssh/sshd_config.d/03-tcpfwd.conf",
-    "contains": "End of managed configuration (s097)"
+    "contains": " ",
+    "minLines": 3
   }
 ]

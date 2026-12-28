@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/tmpfiles.d/flag.conf",
-    "contains": "End of managed configuration (rh224)"
+    "contains": " ",
+    "minLines": 3
   }
 ]

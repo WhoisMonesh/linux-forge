@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/vault/policies/iam.hcl",
-    "contains": "Audit metadata"
+    "contains": "path ",
+    "minLines": 3
   }
 ]

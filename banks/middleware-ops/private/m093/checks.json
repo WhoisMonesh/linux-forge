@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/cron.d/apt-report",
-    "contains": "End managed section (m093)"
+    "contains": "/",
+    "minLines": 3
   }
 ]

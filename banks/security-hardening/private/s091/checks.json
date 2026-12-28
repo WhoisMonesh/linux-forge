@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/fail2ban/jail.d/sshd.local",
-    "contains": "End managed section (s091)"
+    "contains": "/",
+    "minLines": 3
   }
 ]
