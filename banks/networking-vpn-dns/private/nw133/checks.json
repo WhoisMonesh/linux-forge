@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-carbon.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-carbon.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51832",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-carbon.conf",
+    "contains": "ListenPort = 51832"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-carbon.conf",
+    "mode": "0600"
+  }
+]

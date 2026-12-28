@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/cart.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/cart.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-cart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/cart.json",
+    "contains": "cdc-cart"
+  }
+]

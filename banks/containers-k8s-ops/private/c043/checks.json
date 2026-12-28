@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/jaeger-all/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/jaeger-all/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains jaeger-all:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/jaeger-all/docker-compose.yml",
+    "contains": "jaeger-all:"
+  }
+]

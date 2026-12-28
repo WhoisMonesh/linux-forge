@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-grpc.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-grpc.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-grpc.path",
+    "contains": "PathChanged=/opt/watch/grpc"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/granite.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/granite.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: granite-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/granite.yaml",
+    "contains": "hostname: granite-node"
+  }
+]

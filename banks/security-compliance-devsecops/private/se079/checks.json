@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/cart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/cart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-cart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/cart.yaml",
+    "contains": "name: enforce-cart"
+  }
+]

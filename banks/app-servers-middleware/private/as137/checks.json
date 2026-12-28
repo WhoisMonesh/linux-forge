@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/config.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/config.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8637",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/config.py",
+    "contains": "8637"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group logging exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "logging"
+  },
+  {
+    "id": "u",
+    "desc": "User uma-log exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "uma-log"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /usr/sbin/nologin",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "uma-log",
+    "shell": "/usr/sbin/nologin"
+  },
+  {
+    "id": "m",
+    "desc": "uma-log in logging",
+    "kind": "user_group",
+    "points": 2,
+    "user": "uma-log",
+    "group": "logging"
+  }
+]

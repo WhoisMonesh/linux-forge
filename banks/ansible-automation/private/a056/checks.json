@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/backup-db.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/backup-db.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains pg_dump",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/backup-db.yml",
+    "contains": "pg_dump"
+  }
+]

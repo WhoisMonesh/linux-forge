@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/erp.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/erp.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8524",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/erp.cfg",
+    "contains": "8524"
+  }
+]

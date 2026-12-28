@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/cdn.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/cdn.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=cdn,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/cdn.ldif",
+    "contains": "uid=cdn,ou=users"
+  }
+]

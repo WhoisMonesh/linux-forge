@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed BROKEN_DIRECTIVE foo;",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/etc/nginx/conf.d/fixsyn-events.conf",
+    "contains": "BROKEN_DIRECTIVE foo;",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Contains server_tokens off;",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/etc/nginx/conf.d/fixsyn-events.conf",
+    "contains": "server_tokens off;"
+  }
+]

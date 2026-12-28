@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/horizon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/horizon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: horizon-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/horizon.yaml",
+    "contains": "hostname: horizon-node"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/restic-mesh.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/restic-mesh.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restic backup /srv/mesh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/restic-mesh.sh",
+    "contains": "restic backup /srv/mesh"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/restic-mesh.sh"
+  }
+]

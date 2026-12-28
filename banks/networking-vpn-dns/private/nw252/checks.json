@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/bridge.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/bridge.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet bridge_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/bridge.nft",
+    "contains": "table inet bridge_filter"
+  }
+]

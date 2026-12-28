@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/dns.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/dns.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: dns_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/dns.yaml",
+    "contains": "name: dns_cluster"
+  }
+]

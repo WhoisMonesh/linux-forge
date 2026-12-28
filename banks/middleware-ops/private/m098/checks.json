@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/geoip-update exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/geoip-update"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 45 3 * * * root /usr/local/bin/geoip-upd",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/geoip-update",
+    "contains": "45 3 * * * root /usr/local/bin/geoip-update.sh"
+  }
+]

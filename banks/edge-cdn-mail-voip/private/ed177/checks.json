@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/ing.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/ing.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_ing",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/ing.conf",
+    "contains": "allow_ing"
+  }
+]

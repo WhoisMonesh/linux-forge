@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/core.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/core.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/core/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/core.hcl",
+    "contains": "secret/data/core/*"
+  }
+]

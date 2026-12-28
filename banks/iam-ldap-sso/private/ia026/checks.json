@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/cron.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/cron.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=cron,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/cron.ldif",
+    "contains": "uid=cron,ou=users"
+  }
+]

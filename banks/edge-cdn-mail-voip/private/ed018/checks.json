@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/cdn.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/cdn.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdn.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/cdn.cf",
+    "contains": "cdn.corp.internal"
+  }
+]

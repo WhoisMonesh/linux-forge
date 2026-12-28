@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/geo.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/geo.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains geo_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/geo.sql",
+    "contains": "geo_logs"
+  }
+]

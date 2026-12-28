@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/email.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/email.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8523",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/email.cfg",
+    "contains": "8523"
+  }
+]

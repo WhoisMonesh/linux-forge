@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/carbon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/carbon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: carbon-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/carbon.yaml",
+    "contains": "hostname: carbon-node"
+  }
+]

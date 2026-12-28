@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/gql.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/gql.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package gql.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/gql.rego",
+    "contains": "package gql.authz"
+  }
+]

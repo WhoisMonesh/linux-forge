@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/fiber.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/fiber.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet fiber_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/fiber.nft",
+    "contains": "table inet fiber_filter"
+  }
+]

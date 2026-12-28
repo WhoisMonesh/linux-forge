@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/chat.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/chat.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/chat.md",
+    "contains": "Runbook: chat"
+  }
+]

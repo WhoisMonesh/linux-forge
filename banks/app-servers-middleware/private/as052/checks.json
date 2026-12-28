@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/traefik/dynamic/catalog.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/traefik/dynamic/catalog.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8552",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/traefik/dynamic/catalog.yml",
+    "contains": "8552"
+  }
+]

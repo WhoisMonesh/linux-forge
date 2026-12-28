@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/crm.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/crm.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/crm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/crm.conf",
+    "contains": "/run/crm"
+  }
+]

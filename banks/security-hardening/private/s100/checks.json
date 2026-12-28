@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/issue.net exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/issue.net"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Authorized access only",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/issue.net",
+    "contains": "Authorized access only"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/cache exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/cache"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/cache",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/cache",
+    "contains": "/usr/local/bin/cache"
+  }
+]

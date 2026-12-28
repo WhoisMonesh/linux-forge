@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/etl_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/etl_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains etl_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/etl_dag.py",
+    "contains": "etl_pipeline"
+  }
+]

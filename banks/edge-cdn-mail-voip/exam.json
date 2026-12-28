@@ -1,0 +1,4368 @@
+{
+  "id": "edge-cdn-mail-voip",
+  "title": "Edge, Mail (Postfix/Dovecot), Squid & Suricata",
+  "certification": "EDGE",
+  "track": "Edge & Mail Ops",
+  "level": "intermediate",
+  "description": "310 unique practical labs covering Postfix SMTP, Dovecot IMAP, Squid forward proxy, Cloudflared tunnels, and Suricata IDS rules.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Postfix SMTP": 20,
+    "Dovecot IMAP": 20,
+    "Squid Proxy": 20,
+    "Cloudflared": 20,
+    "Suricata IDS": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "edge-c-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "ed001",
+      "title": "Postfix Transport Map: acct (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed002",
+      "title": "Postfix Transport Map: adm (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed003",
+      "title": "Postfix Transport Map: alert (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed004",
+      "title": "Postfix Transport Map: api (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed005",
+      "title": "Postfix Transport Map: app (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed006",
+      "title": "Postfix Transport Map: arch (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed007",
+      "title": "Postfix Transport Map: auth (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed008",
+      "title": "Postfix Transport Map: auto (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed009",
+      "title": "Postfix Transport Map: bak (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed010",
+      "title": "Postfix Transport Map: batch (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed011",
+      "title": "Postfix Transport Map: bill (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed012",
+      "title": "Postfix Transport Map: blob (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed013",
+      "title": "Postfix Transport Map: boot (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed014",
+      "title": "Postfix Transport Map: bus (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed015",
+      "title": "Postfix Transport Map: cache (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed016",
+      "title": "Postfix Transport Map: calc (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed017",
+      "title": "Postfix Transport Map: cart (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed018",
+      "title": "Postfix Transport Map: cdn (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed019",
+      "title": "Postfix Transport Map: cert (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed020",
+      "title": "Postfix Transport Map: chat (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed021",
+      "title": "Postfix Transport Map: ci (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed022",
+      "title": "Postfix Transport Map: cli (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed023",
+      "title": "Postfix Transport Map: cms (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed024",
+      "title": "Postfix Transport Map: core (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed025",
+      "title": "Postfix Transport Map: crm (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed026",
+      "title": "Postfix Transport Map: cron (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed027",
+      "title": "Postfix Transport Map: data (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed028",
+      "title": "Postfix Transport Map: db (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed029",
+      "title": "Postfix Transport Map: dns (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed030",
+      "title": "Postfix Transport Map: docs (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed031",
+      "title": "Postfix Transport Map: edge (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed032",
+      "title": "Postfix Transport Map: etl (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed033",
+      "title": "Postfix Transport Map: evt (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed034",
+      "title": "Postfix Transport Map: exp (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed035",
+      "title": "Postfix Transport Map: fed (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed036",
+      "title": "Postfix Transport Map: file (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed037",
+      "title": "Postfix Transport Map: fin (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed038",
+      "title": "Postfix Transport Map: flag (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed039",
+      "title": "Postfix Transport Map: flow (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed040",
+      "title": "Postfix Transport Map: form (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed041",
+      "title": "Postfix Transport Map: fw (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed042",
+      "title": "Postfix Transport Map: geo (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed043",
+      "title": "Postfix Transport Map: git (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed044",
+      "title": "Postfix Transport Map: gql (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed045",
+      "title": "Postfix Transport Map: grpc (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed046",
+      "title": "Postfix Transport Map: gw (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed047",
+      "title": "Postfix Transport Map: ha (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed048",
+      "title": "Postfix Transport Map: hook (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed049",
+      "title": "Postfix Transport Map: hr (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed050",
+      "title": "Postfix Transport Map: iam (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed051",
+      "title": "Postfix Transport Map: idx (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed052",
+      "title": "Postfix Transport Map: img (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed053",
+      "title": "Postfix Transport Map: ing (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed054",
+      "title": "Postfix Transport Map: inv (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed055",
+      "title": "Postfix Transport Map: job (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed056",
+      "title": "Postfix Transport Map: key (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed057",
+      "title": "Postfix Transport Map: kiosk (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed058",
+      "title": "Postfix Transport Map: log (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed059",
+      "title": "Postfix Transport Map: mail (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed060",
+      "title": "Postfix Transport Map: map (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed061",
+      "title": "Postfix Transport Map: mesh (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed062",
+      "title": "Postfix Transport Map: meta (postfix)",
+      "domain": "Postfix SMTP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed063",
+      "title": "Dovecot Mailbox Config: acct (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed064",
+      "title": "Dovecot Mailbox Config: adm (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed065",
+      "title": "Dovecot Mailbox Config: alert (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed066",
+      "title": "Dovecot Mailbox Config: api (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed067",
+      "title": "Dovecot Mailbox Config: app (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed068",
+      "title": "Dovecot Mailbox Config: arch (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed069",
+      "title": "Dovecot Mailbox Config: auth (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed070",
+      "title": "Dovecot Mailbox Config: auto (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed071",
+      "title": "Dovecot Mailbox Config: bak (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed072",
+      "title": "Dovecot Mailbox Config: batch (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed073",
+      "title": "Dovecot Mailbox Config: bill (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed074",
+      "title": "Dovecot Mailbox Config: blob (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed075",
+      "title": "Dovecot Mailbox Config: boot (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed076",
+      "title": "Dovecot Mailbox Config: bus (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed077",
+      "title": "Dovecot Mailbox Config: cache (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed078",
+      "title": "Dovecot Mailbox Config: calc (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed079",
+      "title": "Dovecot Mailbox Config: cart (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed080",
+      "title": "Dovecot Mailbox Config: cdn (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed081",
+      "title": "Dovecot Mailbox Config: cert (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed082",
+      "title": "Dovecot Mailbox Config: chat (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed083",
+      "title": "Dovecot Mailbox Config: ci (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed084",
+      "title": "Dovecot Mailbox Config: cli (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed085",
+      "title": "Dovecot Mailbox Config: cms (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed086",
+      "title": "Dovecot Mailbox Config: core (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed087",
+      "title": "Dovecot Mailbox Config: crm (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed088",
+      "title": "Dovecot Mailbox Config: cron (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed089",
+      "title": "Dovecot Mailbox Config: data (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed090",
+      "title": "Dovecot Mailbox Config: db (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed091",
+      "title": "Dovecot Mailbox Config: dns (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed092",
+      "title": "Dovecot Mailbox Config: docs (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed093",
+      "title": "Dovecot Mailbox Config: edge (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed094",
+      "title": "Dovecot Mailbox Config: etl (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed095",
+      "title": "Dovecot Mailbox Config: evt (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed096",
+      "title": "Dovecot Mailbox Config: exp (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed097",
+      "title": "Dovecot Mailbox Config: fed (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed098",
+      "title": "Dovecot Mailbox Config: file (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed099",
+      "title": "Dovecot Mailbox Config: fin (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed100",
+      "title": "Dovecot Mailbox Config: flag (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed101",
+      "title": "Dovecot Mailbox Config: flow (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed102",
+      "title": "Dovecot Mailbox Config: form (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed103",
+      "title": "Dovecot Mailbox Config: fw (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed104",
+      "title": "Dovecot Mailbox Config: geo (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed105",
+      "title": "Dovecot Mailbox Config: git (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed106",
+      "title": "Dovecot Mailbox Config: gql (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed107",
+      "title": "Dovecot Mailbox Config: grpc (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed108",
+      "title": "Dovecot Mailbox Config: gw (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed109",
+      "title": "Dovecot Mailbox Config: ha (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed110",
+      "title": "Dovecot Mailbox Config: hook (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed111",
+      "title": "Dovecot Mailbox Config: hr (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed112",
+      "title": "Dovecot Mailbox Config: iam (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed113",
+      "title": "Dovecot Mailbox Config: idx (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed114",
+      "title": "Dovecot Mailbox Config: img (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed115",
+      "title": "Dovecot Mailbox Config: ing (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed116",
+      "title": "Dovecot Mailbox Config: inv (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed117",
+      "title": "Dovecot Mailbox Config: job (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed118",
+      "title": "Dovecot Mailbox Config: key (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed119",
+      "title": "Dovecot Mailbox Config: kiosk (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed120",
+      "title": "Dovecot Mailbox Config: log (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed121",
+      "title": "Dovecot Mailbox Config: mail (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed122",
+      "title": "Dovecot Mailbox Config: map (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed123",
+      "title": "Dovecot Mailbox Config: mesh (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed124",
+      "title": "Dovecot Mailbox Config: meta (dovecot)",
+      "domain": "Dovecot IMAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed125",
+      "title": "Squid ACL Policy: acct (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed126",
+      "title": "Squid ACL Policy: adm (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed127",
+      "title": "Squid ACL Policy: alert (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed128",
+      "title": "Squid ACL Policy: api (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed129",
+      "title": "Squid ACL Policy: app (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed130",
+      "title": "Squid ACL Policy: arch (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed131",
+      "title": "Squid ACL Policy: auth (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed132",
+      "title": "Squid ACL Policy: auto (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed133",
+      "title": "Squid ACL Policy: bak (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed134",
+      "title": "Squid ACL Policy: batch (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed135",
+      "title": "Squid ACL Policy: bill (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed136",
+      "title": "Squid ACL Policy: blob (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed137",
+      "title": "Squid ACL Policy: boot (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed138",
+      "title": "Squid ACL Policy: bus (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed139",
+      "title": "Squid ACL Policy: cache (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed140",
+      "title": "Squid ACL Policy: calc (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed141",
+      "title": "Squid ACL Policy: cart (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed142",
+      "title": "Squid ACL Policy: cdn (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed143",
+      "title": "Squid ACL Policy: cert (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed144",
+      "title": "Squid ACL Policy: chat (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed145",
+      "title": "Squid ACL Policy: ci (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed146",
+      "title": "Squid ACL Policy: cli (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed147",
+      "title": "Squid ACL Policy: cms (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed148",
+      "title": "Squid ACL Policy: core (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed149",
+      "title": "Squid ACL Policy: crm (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed150",
+      "title": "Squid ACL Policy: cron (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed151",
+      "title": "Squid ACL Policy: data (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed152",
+      "title": "Squid ACL Policy: db (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed153",
+      "title": "Squid ACL Policy: dns (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed154",
+      "title": "Squid ACL Policy: docs (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed155",
+      "title": "Squid ACL Policy: edge (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed156",
+      "title": "Squid ACL Policy: etl (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed157",
+      "title": "Squid ACL Policy: evt (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed158",
+      "title": "Squid ACL Policy: exp (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed159",
+      "title": "Squid ACL Policy: fed (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed160",
+      "title": "Squid ACL Policy: file (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed161",
+      "title": "Squid ACL Policy: fin (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed162",
+      "title": "Squid ACL Policy: flag (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed163",
+      "title": "Squid ACL Policy: flow (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed164",
+      "title": "Squid ACL Policy: form (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed165",
+      "title": "Squid ACL Policy: fw (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed166",
+      "title": "Squid ACL Policy: geo (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed167",
+      "title": "Squid ACL Policy: git (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed168",
+      "title": "Squid ACL Policy: gql (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed169",
+      "title": "Squid ACL Policy: grpc (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed170",
+      "title": "Squid ACL Policy: gw (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed171",
+      "title": "Squid ACL Policy: ha (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed172",
+      "title": "Squid ACL Policy: hook (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed173",
+      "title": "Squid ACL Policy: hr (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed174",
+      "title": "Squid ACL Policy: iam (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed175",
+      "title": "Squid ACL Policy: idx (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed176",
+      "title": "Squid ACL Policy: img (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed177",
+      "title": "Squid ACL Policy: ing (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed178",
+      "title": "Squid ACL Policy: inv (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed179",
+      "title": "Squid ACL Policy: job (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed180",
+      "title": "Squid ACL Policy: key (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed181",
+      "title": "Squid ACL Policy: kiosk (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed182",
+      "title": "Squid ACL Policy: log (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed183",
+      "title": "Squid ACL Policy: mail (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed184",
+      "title": "Squid ACL Policy: map (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed185",
+      "title": "Squid ACL Policy: mesh (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed186",
+      "title": "Squid ACL Policy: meta (squid)",
+      "domain": "Squid Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed187",
+      "title": "Cloudflare Tunnel Ingress: acct (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed188",
+      "title": "Cloudflare Tunnel Ingress: adm (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed189",
+      "title": "Cloudflare Tunnel Ingress: alert (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed190",
+      "title": "Cloudflare Tunnel Ingress: api (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed191",
+      "title": "Cloudflare Tunnel Ingress: app (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed192",
+      "title": "Cloudflare Tunnel Ingress: arch (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed193",
+      "title": "Cloudflare Tunnel Ingress: auth (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed194",
+      "title": "Cloudflare Tunnel Ingress: auto (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed195",
+      "title": "Cloudflare Tunnel Ingress: bak (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed196",
+      "title": "Cloudflare Tunnel Ingress: batch (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed197",
+      "title": "Cloudflare Tunnel Ingress: bill (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed198",
+      "title": "Cloudflare Tunnel Ingress: blob (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed199",
+      "title": "Cloudflare Tunnel Ingress: boot (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed200",
+      "title": "Cloudflare Tunnel Ingress: bus (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed201",
+      "title": "Cloudflare Tunnel Ingress: cache (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed202",
+      "title": "Cloudflare Tunnel Ingress: calc (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed203",
+      "title": "Cloudflare Tunnel Ingress: cart (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed204",
+      "title": "Cloudflare Tunnel Ingress: cdn (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed205",
+      "title": "Cloudflare Tunnel Ingress: cert (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed206",
+      "title": "Cloudflare Tunnel Ingress: chat (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed207",
+      "title": "Cloudflare Tunnel Ingress: ci (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed208",
+      "title": "Cloudflare Tunnel Ingress: cli (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed209",
+      "title": "Cloudflare Tunnel Ingress: cms (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed210",
+      "title": "Cloudflare Tunnel Ingress: core (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed211",
+      "title": "Cloudflare Tunnel Ingress: crm (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed212",
+      "title": "Cloudflare Tunnel Ingress: cron (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed213",
+      "title": "Cloudflare Tunnel Ingress: data (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed214",
+      "title": "Cloudflare Tunnel Ingress: db (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed215",
+      "title": "Cloudflare Tunnel Ingress: dns (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed216",
+      "title": "Cloudflare Tunnel Ingress: docs (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed217",
+      "title": "Cloudflare Tunnel Ingress: edge (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed218",
+      "title": "Cloudflare Tunnel Ingress: etl (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed219",
+      "title": "Cloudflare Tunnel Ingress: evt (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed220",
+      "title": "Cloudflare Tunnel Ingress: exp (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed221",
+      "title": "Cloudflare Tunnel Ingress: fed (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed222",
+      "title": "Cloudflare Tunnel Ingress: file (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed223",
+      "title": "Cloudflare Tunnel Ingress: fin (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed224",
+      "title": "Cloudflare Tunnel Ingress: flag (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed225",
+      "title": "Cloudflare Tunnel Ingress: flow (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed226",
+      "title": "Cloudflare Tunnel Ingress: form (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed227",
+      "title": "Cloudflare Tunnel Ingress: fw (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed228",
+      "title": "Cloudflare Tunnel Ingress: geo (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed229",
+      "title": "Cloudflare Tunnel Ingress: git (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed230",
+      "title": "Cloudflare Tunnel Ingress: gql (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed231",
+      "title": "Cloudflare Tunnel Ingress: grpc (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed232",
+      "title": "Cloudflare Tunnel Ingress: gw (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed233",
+      "title": "Cloudflare Tunnel Ingress: ha (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed234",
+      "title": "Cloudflare Tunnel Ingress: hook (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed235",
+      "title": "Cloudflare Tunnel Ingress: hr (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed236",
+      "title": "Cloudflare Tunnel Ingress: iam (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed237",
+      "title": "Cloudflare Tunnel Ingress: idx (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed238",
+      "title": "Cloudflare Tunnel Ingress: img (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed239",
+      "title": "Cloudflare Tunnel Ingress: ing (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed240",
+      "title": "Cloudflare Tunnel Ingress: inv (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed241",
+      "title": "Cloudflare Tunnel Ingress: job (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed242",
+      "title": "Cloudflare Tunnel Ingress: key (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed243",
+      "title": "Cloudflare Tunnel Ingress: kiosk (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed244",
+      "title": "Cloudflare Tunnel Ingress: log (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed245",
+      "title": "Cloudflare Tunnel Ingress: mail (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed246",
+      "title": "Cloudflare Tunnel Ingress: map (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed247",
+      "title": "Cloudflare Tunnel Ingress: mesh (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed248",
+      "title": "Cloudflare Tunnel Ingress: meta (cf)",
+      "domain": "Cloudflared",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed249",
+      "title": "Suricata Alert Rule: acct (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed250",
+      "title": "Suricata Alert Rule: adm (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed251",
+      "title": "Suricata Alert Rule: alert (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed252",
+      "title": "Suricata Alert Rule: api (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed253",
+      "title": "Suricata Alert Rule: app (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed254",
+      "title": "Suricata Alert Rule: arch (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed255",
+      "title": "Suricata Alert Rule: auth (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed256",
+      "title": "Suricata Alert Rule: auto (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed257",
+      "title": "Suricata Alert Rule: bak (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed258",
+      "title": "Suricata Alert Rule: batch (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed259",
+      "title": "Suricata Alert Rule: bill (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed260",
+      "title": "Suricata Alert Rule: blob (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed261",
+      "title": "Suricata Alert Rule: boot (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed262",
+      "title": "Suricata Alert Rule: bus (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed263",
+      "title": "Suricata Alert Rule: cache (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed264",
+      "title": "Suricata Alert Rule: calc (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed265",
+      "title": "Suricata Alert Rule: cart (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed266",
+      "title": "Suricata Alert Rule: cdn (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed267",
+      "title": "Suricata Alert Rule: cert (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed268",
+      "title": "Suricata Alert Rule: chat (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed269",
+      "title": "Suricata Alert Rule: ci (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed270",
+      "title": "Suricata Alert Rule: cli (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed271",
+      "title": "Suricata Alert Rule: cms (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed272",
+      "title": "Suricata Alert Rule: core (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed273",
+      "title": "Suricata Alert Rule: crm (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed274",
+      "title": "Suricata Alert Rule: cron (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed275",
+      "title": "Suricata Alert Rule: data (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed276",
+      "title": "Suricata Alert Rule: db (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed277",
+      "title": "Suricata Alert Rule: dns (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed278",
+      "title": "Suricata Alert Rule: docs (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed279",
+      "title": "Suricata Alert Rule: edge (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed280",
+      "title": "Suricata Alert Rule: etl (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed281",
+      "title": "Suricata Alert Rule: evt (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed282",
+      "title": "Suricata Alert Rule: exp (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed283",
+      "title": "Suricata Alert Rule: fed (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed284",
+      "title": "Suricata Alert Rule: file (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed285",
+      "title": "Suricata Alert Rule: fin (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed286",
+      "title": "Suricata Alert Rule: flag (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed287",
+      "title": "Suricata Alert Rule: flow (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed288",
+      "title": "Suricata Alert Rule: form (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed289",
+      "title": "Suricata Alert Rule: fw (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed290",
+      "title": "Suricata Alert Rule: geo (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed291",
+      "title": "Suricata Alert Rule: git (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed292",
+      "title": "Suricata Alert Rule: gql (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed293",
+      "title": "Suricata Alert Rule: grpc (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed294",
+      "title": "Suricata Alert Rule: gw (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed295",
+      "title": "Suricata Alert Rule: ha (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed296",
+      "title": "Suricata Alert Rule: hook (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed297",
+      "title": "Suricata Alert Rule: hr (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed298",
+      "title": "Suricata Alert Rule: iam (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed299",
+      "title": "Suricata Alert Rule: idx (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed300",
+      "title": "Suricata Alert Rule: img (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed301",
+      "title": "Suricata Alert Rule: ing (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed302",
+      "title": "Suricata Alert Rule: inv (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed303",
+      "title": "Suricata Alert Rule: job (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed304",
+      "title": "Suricata Alert Rule: key (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed305",
+      "title": "Suricata Alert Rule: kiosk (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed306",
+      "title": "Suricata Alert Rule: log (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed307",
+      "title": "Suricata Alert Rule: mail (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed308",
+      "title": "Suricata Alert Rule: map (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed309",
+      "title": "Suricata Alert Rule: mesh (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    },
+    {
+      "id": "ed310",
+      "title": "Suricata Alert Rule: meta (suricata)",
+      "domain": "Suricata IDS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Postfix & Squid Docs",
+          "url": "https://www.postfix.org/documentation.html"
+        }
+      ]
+    }
+  ]
+}

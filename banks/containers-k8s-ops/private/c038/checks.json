@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/sonar-db/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/sonar-db/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains sonar-db:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/sonar-db/docker-compose.yml",
+    "contains": "sonar-db:"
+  }
+]

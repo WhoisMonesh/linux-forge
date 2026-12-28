@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_app created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_app"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_data created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_data"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /srv/app-data",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/srv/app-data"
+  }
+]

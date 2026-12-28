@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/origin.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/origin.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: origin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/origin.yaml",
+    "contains": "name: origin"
+  }
+]

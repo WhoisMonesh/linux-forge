@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/idx exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/idx"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/idx",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/idx",
+    "contains": "/usr/local/bin/idx"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/gw_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/gw_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains gw_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/gw_dag.py",
+    "contains": "gw_pipeline"
+  }
+]

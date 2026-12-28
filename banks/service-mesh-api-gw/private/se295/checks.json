@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/ha.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/ha.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: ha-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/ha.yaml",
+    "contains": "id: ha-up"
+  }
+]

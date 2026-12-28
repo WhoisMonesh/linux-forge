@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/flag.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/flag.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe flag",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/flag.rules",
+    "contains": "Probe flag"
+  }
+]

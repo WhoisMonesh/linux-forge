@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/boot.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/boot.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: boot-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/boot.yaml",
+    "contains": "name: boot-svc"
+  }
+]

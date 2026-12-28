@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/gql.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/gql.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/gql.yaml",
+    "contains": "service: gql"
+  }
+]

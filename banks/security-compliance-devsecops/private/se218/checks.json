@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/etl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/etl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/etl",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/etl",
+    "contains": "/usr/local/bin/etl"
+  }
+]

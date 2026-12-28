@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mdadm/conf.d/meta.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mdadm/conf.d/meta.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /dev/md/meta",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mdadm/conf.d/meta.conf",
+    "contains": "/dev/md/meta"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/form.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/form.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-form",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/form.yaml",
+    "contains": "name: enforce-form"
+  }
+]

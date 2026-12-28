@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/mesh.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/mesh.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/mesh/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/mesh.hcl",
+    "contains": "secret/data/mesh/*"
+  }
+]

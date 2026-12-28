@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/hook.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/hook.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: hook",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/hook.md",
+    "contains": "Runbook: hook"
+  }
+]

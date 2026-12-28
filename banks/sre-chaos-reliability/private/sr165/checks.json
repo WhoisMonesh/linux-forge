@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/fw.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/fw.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/fw.yaml",
+    "contains": "service: fw"
+  }
+]

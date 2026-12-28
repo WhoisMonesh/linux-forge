@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/cli.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/cli.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/cli",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/cli.conf",
+    "contains": "/run/cli"
+  }
+]

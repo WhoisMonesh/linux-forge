@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/auth.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/auth.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-auth",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/auth.yaml",
+    "contains": "name: kill-auth"
+  }
+]

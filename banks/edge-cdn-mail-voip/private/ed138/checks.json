@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/bus.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/bus.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_bus",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/bus.conf",
+    "contains": "allow_bus"
+  }
+]

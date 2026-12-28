@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/evt.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/evt.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-evt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/evt.json",
+    "contains": "cdc-evt"
+  }
+]

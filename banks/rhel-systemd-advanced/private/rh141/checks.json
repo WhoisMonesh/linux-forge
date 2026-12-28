@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-cart.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-cart.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice cart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-cart.slice",
+    "contains": "Description=Slice cart"
+  }
+]

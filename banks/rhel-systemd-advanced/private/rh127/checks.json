@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-alert.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-alert.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice alert",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-alert.slice",
+    "contains": "Description=Slice alert"
+  }
+]

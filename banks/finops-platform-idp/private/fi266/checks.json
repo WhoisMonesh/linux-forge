@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/finops/cdn.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/finops/cdn.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains team: cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/finops/cdn.yaml",
+    "contains": "team: cdn"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/php/8.3/fpm/pool.d/auth.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/php/8.3/fpm/pool.d/auth.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8747",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/php/8.3/fpm/pool.d/auth.conf",
+    "contains": "8747"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/cache.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/cache.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_cache",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/cache.conf",
+    "contains": "allow_cache"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/cedar.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/cedar.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet cedar_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/cedar.nft",
+    "contains": "table inet cedar_filter"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/nimbus-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/nimbus-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-nimbus",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/nimbus-lifecycle.json",
+    "contains": "expire-nimbus"
+  }
+]

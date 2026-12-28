@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/mail.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/mail.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: mail-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/mail.yaml",
+    "contains": "name: mail-db"
+  }
+]

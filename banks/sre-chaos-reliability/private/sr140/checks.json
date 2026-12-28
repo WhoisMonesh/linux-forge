@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/calc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/calc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: calc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/calc.yaml",
+    "contains": "service: calc"
+  }
+]

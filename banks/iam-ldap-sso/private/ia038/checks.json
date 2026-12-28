@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/flag.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/flag.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=flag,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/flag.ldif",
+    "contains": "uid=flag,ou=users"
+  }
+]

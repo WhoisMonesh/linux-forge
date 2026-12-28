@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/git.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/git.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/git/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/git.hcl",
+    "contains": "secret/data/git/*"
+  }
+]

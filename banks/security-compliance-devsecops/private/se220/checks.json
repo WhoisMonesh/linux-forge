@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/exp exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/exp"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/exp",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/exp",
+    "contains": "/usr/local/bin/exp"
+  }
+]

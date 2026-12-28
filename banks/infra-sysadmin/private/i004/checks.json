@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_logs created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_logs"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_audit created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_audit"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/log/audit-vol",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/log/audit-vol"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/etl.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/etl.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-etl",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/etl.json",
+    "contains": "cdc-etl"
+  }
+]

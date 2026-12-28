@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/blob.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/blob.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: blob",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/blob.md",
+    "contains": "Game Day: blob"
+  }
+]

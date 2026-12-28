@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/limitreq.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/limitreq.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains limit_req_zone",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/limitreq.conf",
+    "contains": "limit_req_zone"
+  }
+]

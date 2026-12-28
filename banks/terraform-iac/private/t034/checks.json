@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/aws_region.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/aws_region.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"aws_region\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/aws_region.tf",
+    "contains": "variable \"aws_region\""
+  }
+]

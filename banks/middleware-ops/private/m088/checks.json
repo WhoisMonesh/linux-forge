@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/queue-depth exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/queue-depth"
+  },
+  {
+    "id": "body",
+    "desc": "Contains */15 * * * * root /usr/local/bin/queue-d",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/queue-depth",
+    "contains": "*/15 * * * * root /usr/local/bin/queue-depth.sh"
+  }
+]

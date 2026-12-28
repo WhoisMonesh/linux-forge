@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/gql.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/gql.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: gql-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/gql.yaml",
+    "contains": "name: gql-db"
+  }
+]

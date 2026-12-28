@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-invoice/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-invoice/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/invoiceDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-invoice/conf/context.xml",
+    "contains": "name=\"jdbc/invoiceDS\""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/fail2ban/jail.d/nginx-auth.local exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/fail2ban/jail.d/nginx-auth.local"
+  },
+  {
+    "id": "body",
+    "desc": "Contains enabled = true",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/fail2ban/jail.d/nginx-auth.local",
+    "contains": "enabled = true"
+  }
+]

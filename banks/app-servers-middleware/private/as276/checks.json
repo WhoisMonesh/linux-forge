@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/php/8.3/fpm/pool.d/graphql.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/php/8.3/fpm/pool.d/graphql.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8776",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/php/8.3/fpm/pool.d/graphql.conf",
+    "contains": "8776"
+  }
+]

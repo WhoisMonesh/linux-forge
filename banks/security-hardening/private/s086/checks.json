@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/audit/rules.d/selinux.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/audit/rules.d/selinux.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -w /etc/selinux/ -p wa -k mac",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/audit/rules.d/selinux.rules",
+    "contains": "-w /etc/selinux/ -p wa -k mac"
+  }
+]

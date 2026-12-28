@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "net.core.rmem_max=16777216",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "net.core.rmem_max",
+    "equals": "16777216"
+  }
+]

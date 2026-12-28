@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/ci.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/ci.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ci_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/ci.sql",
+    "contains": "ci_logs"
+  }
+]

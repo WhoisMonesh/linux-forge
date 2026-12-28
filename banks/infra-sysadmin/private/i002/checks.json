@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_pg created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_pg"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_wal created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_wal"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/lib/pg-wal",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/lib/pg-wal"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/node.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/node.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/node.yaml",
+    "contains": "name: node"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/img.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/img.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains IMG.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/img.conf",
+    "contains": "IMG.INTERNAL"
+  }
+]

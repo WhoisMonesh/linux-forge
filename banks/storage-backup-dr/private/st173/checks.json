@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/hr.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/hr.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/hr",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/hr.exports",
+    "contains": "/srv/nfs/hr"
+  }
+]

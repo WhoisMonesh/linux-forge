@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/acct.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/acct.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: acct-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/acct.yaml",
+    "contains": "name: acct-scale"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/blob.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/blob.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe blob",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/blob.rules",
+    "contains": "Probe blob"
+  }
+]

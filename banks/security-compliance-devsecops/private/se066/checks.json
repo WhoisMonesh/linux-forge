@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/api.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/api.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-api",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/api.yaml",
+    "contains": "name: enforce-api"
+  }
+]

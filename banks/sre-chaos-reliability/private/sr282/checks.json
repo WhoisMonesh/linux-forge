@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/exp.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/exp.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: exp",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/exp.md",
+    "contains": "Game Day: exp"
+  }
+]

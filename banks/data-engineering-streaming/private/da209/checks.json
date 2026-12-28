@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/cms.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/cms.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cms_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/cms.sql",
+    "contains": "cms_logs"
+  }
+]

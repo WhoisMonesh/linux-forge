@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/map.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/map.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains MAP.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/map.conf",
+    "contains": "MAP.INTERNAL"
+  }
+]

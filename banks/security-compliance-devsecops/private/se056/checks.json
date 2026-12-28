@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/key.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/key.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package key.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/key.rego",
+    "contains": "package key.authz"
+  }
+]

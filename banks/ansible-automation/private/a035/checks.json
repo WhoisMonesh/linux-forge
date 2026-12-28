@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/install-loki.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/install-loki.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains loki",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/install-loki.yml",
+    "contains": "loki"
+  }
+]

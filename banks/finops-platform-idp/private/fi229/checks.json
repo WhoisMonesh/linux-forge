@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/git.yaml",
+    "contains": "name: pool-git"
+  }
+]

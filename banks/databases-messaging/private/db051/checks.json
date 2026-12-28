@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mysql/mysql.conf.d/accounts.cnf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/accounts.cnf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains # accounts",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mysql/mysql.conf.d/accounts.cnf",
+    "contains": "# accounts"
+  }
+]

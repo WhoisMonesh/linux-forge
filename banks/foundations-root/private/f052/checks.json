@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:dba-acl:rwx",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/schema.sql",
+    "contains": "u:dba-acl:rwx"
+  }
+]

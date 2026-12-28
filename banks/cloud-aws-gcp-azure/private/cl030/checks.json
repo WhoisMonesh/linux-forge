@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/iam/fusion.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/iam/fusion.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains arn:aws:s3:::fusion-bucket/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/iam/fusion.json",
+    "contains": "arn:aws:s3:::fusion-bucket/*"
+  }
+]

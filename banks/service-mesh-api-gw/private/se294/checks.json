@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/gw.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/gw.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: gw-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/gw.yaml",
+    "contains": "id: gw-up"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/crm.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/crm.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8638",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/crm.py",
+    "contains": "8638"
+  }
+]

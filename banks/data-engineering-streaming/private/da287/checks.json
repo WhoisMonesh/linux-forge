@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/flow.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/flow.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-flow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/flow.json",
+    "contains": "cdc-flow"
+  }
+]

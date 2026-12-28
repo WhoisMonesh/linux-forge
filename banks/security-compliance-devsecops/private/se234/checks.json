@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/hook exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/hook"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/hook",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/hook",
+    "contains": "/usr/local/bin/hook"
+  }
+]

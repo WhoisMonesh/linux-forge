@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pm2/export.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pm2/export.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8726",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pm2/export.json",
+    "contains": "8726"
+  }
+]

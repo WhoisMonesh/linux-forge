@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group mlops exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "mlops"
+  },
+  {
+    "id": "u",
+    "desc": "User grace-ml exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "grace-ml"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "grace-ml",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "grace-ml in mlops",
+    "kind": "user_group",
+    "points": 2,
+    "user": "grace-ml",
+    "group": "mlops"
+  },
+  {
+    "id": "sp",
+    "desc": "grace-ml in docker",
+    "kind": "user_group",
+    "points": 1,
+    "user": "grace-ml",
+    "group": "docker"
+  }
+]

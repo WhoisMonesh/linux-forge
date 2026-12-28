@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:qa-acl:rw",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/testplan.md",
+    "contains": "u:qa-acl:rw"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/go-api/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/go-api/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM golang:1.23-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/go-api/Dockerfile",
+    "contains": "FROM golang:1.23-alpine"
+  }
+]

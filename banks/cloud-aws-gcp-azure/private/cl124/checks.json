@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/delta.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/delta.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:delta@prod-proj.iam.gservic",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/delta.yaml",
+    "contains": "serviceAccount:delta@prod-proj.iam.gserviceaccount.com"
+  }
+]

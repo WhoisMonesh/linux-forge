@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-downloads/conf/server.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-downloads/conf/server.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains port=\"8421\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-downloads/conf/server.xml",
+    "contains": "port=\"8421\""
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container pay-mock running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "pay-mock"
+  }
+]

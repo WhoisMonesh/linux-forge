@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/geo.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/geo.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: geo-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/geo.yaml",
+    "contains": "name: geo-scale"
+  }
+]

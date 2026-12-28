@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/ci exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/ci"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/ci",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/ci",
+    "contains": "/usr/local/bin/ci"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/batch.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/batch.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-batch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/batch.yaml",
+    "contains": "name: enforce-batch"
+  }
+]

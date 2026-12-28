@@ -1,0 +1,10 @@
+[
+  {
+    "id": "m",
+    "desc": "SUID stripped (0755)",
+    "kind": "file_mode",
+    "points": 6,
+    "path": "/opt/suid-audit/adm-wrap",
+    "mode": "0755"
+  }
+]

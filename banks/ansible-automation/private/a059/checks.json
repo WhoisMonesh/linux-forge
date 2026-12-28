@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/set-timezone.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/set-timezone.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains UTC",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/set-timezone.yml",
+    "contains": "UTC"
+  }
+]

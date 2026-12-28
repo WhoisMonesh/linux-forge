@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-map exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-map"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: map",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-map",
+    "contains": "service: map"
+  }
+]

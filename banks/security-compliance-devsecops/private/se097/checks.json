@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/fed.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/fed.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-fed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/fed.yaml",
+    "contains": "name: enforce-fed"
+  }
+]

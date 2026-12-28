@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/terraform-plan.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/terraform-plan.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: terraform-plan",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/terraform-plan.yml",
+    "contains": "name: terraform-plan"
+  }
+]

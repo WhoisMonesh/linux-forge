@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/acct_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/acct_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains acct_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/acct_dag.py",
+    "contains": "acct_pipeline"
+  }
+]

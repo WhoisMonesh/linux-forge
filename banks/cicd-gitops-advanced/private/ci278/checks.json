@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/jet.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/jet.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: jet",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/jet.yaml",
+    "contains": "scan target: jet"
+  }
+]

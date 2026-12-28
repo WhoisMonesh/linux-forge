@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains UUID=",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-blkid.txt",
+    "contains": "UUID="
+  }
+]

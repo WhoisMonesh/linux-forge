@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/cipher.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/cipher.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cipher.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/cipher.corefile",
+    "contains": "cipher.local:53"
+  }
+]

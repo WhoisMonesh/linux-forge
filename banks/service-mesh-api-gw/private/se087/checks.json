@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-crm.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-crm.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: crm-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-crm.yaml",
+    "contains": "name: crm-strict"
+  }
+]

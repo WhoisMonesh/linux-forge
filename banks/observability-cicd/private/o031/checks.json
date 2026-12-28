@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/docker-stdout.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/docker-stdout.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: docker-stdout",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/docker-stdout.yml",
+    "contains": "name: docker-stdout"
+  }
+]

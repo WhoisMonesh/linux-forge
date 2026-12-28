@@ -1,0 +1,4228 @@
+{
+  "id": "apache-httpd",
+  "title": "Apache HTTP Server (httpd) Mastery",
+  "certification": "APACHE",
+  "track": "Web Servers",
+  "level": "intermediate",
+  "description": "300 unique practical labs covering Apache VirtualHosts, mod_proxy reverse proxies, mod_ssl TLS hardening, mod_rewrite redirects, and security headers.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "VirtualHosts & Routing": 20,
+    "mod_proxy & Load Balancing": 20,
+    "mod_ssl & TLS Hardening": 20,
+    "mod_rewrite & Redirects": 20,
+    "MPM, Headers & Hardening": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "apache-web-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "ap001",
+      "title": "Apache VirtualHost for accounts.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap002",
+      "title": "Apache VirtualHost for admin.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap003",
+      "title": "Apache VirtualHost for analytics.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap004",
+      "title": "Apache VirtualHost for api.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap005",
+      "title": "Apache VirtualHost for assets.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap006",
+      "title": "Apache VirtualHost for audit.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap007",
+      "title": "Apache VirtualHost for auth.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap008",
+      "title": "Apache VirtualHost for billing.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap009",
+      "title": "Apache VirtualHost for blog.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap010",
+      "title": "Apache VirtualHost for booking.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap011",
+      "title": "Apache VirtualHost for cart.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap012",
+      "title": "Apache VirtualHost for catalog.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap013",
+      "title": "Apache VirtualHost for cdn.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap014",
+      "title": "Apache VirtualHost for chat.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap015",
+      "title": "Apache VirtualHost for checkout.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap016",
+      "title": "Apache VirtualHost for cms.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap017",
+      "title": "Apache VirtualHost for config.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap018",
+      "title": "Apache VirtualHost for crm.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap019",
+      "title": "Apache VirtualHost for dashboard.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap020",
+      "title": "Apache VirtualHost for data.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap021",
+      "title": "Apache VirtualHost for docs.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap022",
+      "title": "Apache VirtualHost for downloads.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap023",
+      "title": "Apache VirtualHost for email.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap024",
+      "title": "Apache VirtualHost for erp.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap025",
+      "title": "Apache VirtualHost for events.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap026",
+      "title": "Apache VirtualHost for export.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap027",
+      "title": "Apache VirtualHost for feed.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap028",
+      "title": "Apache VirtualHost for files.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap029",
+      "title": "Apache VirtualHost for finance.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap030",
+      "title": "Apache VirtualHost for flags.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap031",
+      "title": "Apache VirtualHost for forms.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap032",
+      "title": "Apache VirtualHost for forum.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap033",
+      "title": "Apache VirtualHost for fraud.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap034",
+      "title": "Apache VirtualHost for gateway.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap035",
+      "title": "Apache VirtualHost for geo.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap036",
+      "title": "Apache VirtualHost for graphql.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap037",
+      "title": "Apache VirtualHost for grpc.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap038",
+      "title": "Apache VirtualHost for helpdesk.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap039",
+      "title": "Apache VirtualHost for hr.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap040",
+      "title": "Apache VirtualHost for identity.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap041",
+      "title": "Apache VirtualHost for images.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap042",
+      "title": "Apache VirtualHost for ingest.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap043",
+      "title": "Apache VirtualHost for inventory.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap044",
+      "title": "Apache VirtualHost for invoice.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap045",
+      "title": "Apache VirtualHost for jobs.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap046",
+      "title": "Apache VirtualHost for kiosk.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap047",
+      "title": "Apache VirtualHost for ledger.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap048",
+      "title": "Apache VirtualHost for legal.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap049",
+      "title": "Apache VirtualHost for links.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap050",
+      "title": "Apache VirtualHost for loyalty.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap051",
+      "title": "Apache VirtualHost for mail.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap052",
+      "title": "Apache VirtualHost for maps.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap053",
+      "title": "Apache VirtualHost for media.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap054",
+      "title": "Apache VirtualHost for members.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap055",
+      "title": "Apache VirtualHost for metrics.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap056",
+      "title": "Apache VirtualHost for mobile.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap057",
+      "title": "Apache VirtualHost for notify.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap058",
+      "title": "Apache VirtualHost for oauth.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap059",
+      "title": "Apache VirtualHost for orders.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap060",
+      "title": "Apache VirtualHost for partner.corp.internal",
+      "domain": "VirtualHosts & Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap061",
+      "title": "Apache ProxyPass Reverse for accounts",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap062",
+      "title": "Apache ProxyPass Reverse for admin",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap063",
+      "title": "Apache ProxyPass Reverse for analytics",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap064",
+      "title": "Apache ProxyPass Reverse for api",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap065",
+      "title": "Apache ProxyPass Reverse for assets",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap066",
+      "title": "Apache ProxyPass Reverse for audit",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap067",
+      "title": "Apache ProxyPass Reverse for auth",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap068",
+      "title": "Apache ProxyPass Reverse for billing",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap069",
+      "title": "Apache ProxyPass Reverse for blog",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap070",
+      "title": "Apache ProxyPass Reverse for booking",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap071",
+      "title": "Apache ProxyPass Reverse for cart",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap072",
+      "title": "Apache ProxyPass Reverse for catalog",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap073",
+      "title": "Apache ProxyPass Reverse for cdn",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap074",
+      "title": "Apache ProxyPass Reverse for chat",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap075",
+      "title": "Apache ProxyPass Reverse for checkout",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap076",
+      "title": "Apache ProxyPass Reverse for cms",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap077",
+      "title": "Apache ProxyPass Reverse for config",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap078",
+      "title": "Apache ProxyPass Reverse for crm",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap079",
+      "title": "Apache ProxyPass Reverse for dashboard",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap080",
+      "title": "Apache ProxyPass Reverse for data",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap081",
+      "title": "Apache ProxyPass Reverse for docs",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap082",
+      "title": "Apache ProxyPass Reverse for downloads",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap083",
+      "title": "Apache ProxyPass Reverse for email",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap084",
+      "title": "Apache ProxyPass Reverse for erp",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap085",
+      "title": "Apache ProxyPass Reverse for events",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap086",
+      "title": "Apache ProxyPass Reverse for export",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap087",
+      "title": "Apache ProxyPass Reverse for feed",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap088",
+      "title": "Apache ProxyPass Reverse for files",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap089",
+      "title": "Apache ProxyPass Reverse for finance",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap090",
+      "title": "Apache ProxyPass Reverse for flags",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap091",
+      "title": "Apache ProxyPass Reverse for forms",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap092",
+      "title": "Apache ProxyPass Reverse for forum",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap093",
+      "title": "Apache ProxyPass Reverse for fraud",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap094",
+      "title": "Apache ProxyPass Reverse for gateway",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap095",
+      "title": "Apache ProxyPass Reverse for geo",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap096",
+      "title": "Apache ProxyPass Reverse for graphql",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap097",
+      "title": "Apache ProxyPass Reverse for grpc",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap098",
+      "title": "Apache ProxyPass Reverse for helpdesk",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap099",
+      "title": "Apache ProxyPass Reverse for hr",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap100",
+      "title": "Apache ProxyPass Reverse for identity",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap101",
+      "title": "Apache ProxyPass Reverse for images",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap102",
+      "title": "Apache ProxyPass Reverse for ingest",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap103",
+      "title": "Apache ProxyPass Reverse for inventory",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap104",
+      "title": "Apache ProxyPass Reverse for invoice",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap105",
+      "title": "Apache ProxyPass Reverse for jobs",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap106",
+      "title": "Apache ProxyPass Reverse for kiosk",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap107",
+      "title": "Apache ProxyPass Reverse for ledger",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap108",
+      "title": "Apache ProxyPass Reverse for legal",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap109",
+      "title": "Apache ProxyPass Reverse for links",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap110",
+      "title": "Apache ProxyPass Reverse for loyalty",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap111",
+      "title": "Apache ProxyPass Reverse for mail",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap112",
+      "title": "Apache ProxyPass Reverse for maps",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap113",
+      "title": "Apache ProxyPass Reverse for media",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap114",
+      "title": "Apache ProxyPass Reverse for members",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap115",
+      "title": "Apache ProxyPass Reverse for metrics",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap116",
+      "title": "Apache ProxyPass Reverse for mobile",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap117",
+      "title": "Apache ProxyPass Reverse for notify",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap118",
+      "title": "Apache ProxyPass Reverse for oauth",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap119",
+      "title": "Apache ProxyPass Reverse for orders",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap120",
+      "title": "Apache ProxyPass Reverse for partner",
+      "domain": "mod_proxy & Load Balancing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap121",
+      "title": "Apache SSL VirtualHost for accounts",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap122",
+      "title": "Apache SSL VirtualHost for admin",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap123",
+      "title": "Apache SSL VirtualHost for analytics",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap124",
+      "title": "Apache SSL VirtualHost for api",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap125",
+      "title": "Apache SSL VirtualHost for assets",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap126",
+      "title": "Apache SSL VirtualHost for audit",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap127",
+      "title": "Apache SSL VirtualHost for auth",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap128",
+      "title": "Apache SSL VirtualHost for billing",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap129",
+      "title": "Apache SSL VirtualHost for blog",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap130",
+      "title": "Apache SSL VirtualHost for booking",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap131",
+      "title": "Apache SSL VirtualHost for cart",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap132",
+      "title": "Apache SSL VirtualHost for catalog",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap133",
+      "title": "Apache SSL VirtualHost for cdn",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap134",
+      "title": "Apache SSL VirtualHost for chat",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap135",
+      "title": "Apache SSL VirtualHost for checkout",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap136",
+      "title": "Apache SSL VirtualHost for cms",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap137",
+      "title": "Apache SSL VirtualHost for config",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap138",
+      "title": "Apache SSL VirtualHost for crm",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap139",
+      "title": "Apache SSL VirtualHost for dashboard",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap140",
+      "title": "Apache SSL VirtualHost for data",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap141",
+      "title": "Apache SSL VirtualHost for docs",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap142",
+      "title": "Apache SSL VirtualHost for downloads",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap143",
+      "title": "Apache SSL VirtualHost for email",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap144",
+      "title": "Apache SSL VirtualHost for erp",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap145",
+      "title": "Apache SSL VirtualHost for events",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap146",
+      "title": "Apache SSL VirtualHost for export",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap147",
+      "title": "Apache SSL VirtualHost for feed",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap148",
+      "title": "Apache SSL VirtualHost for files",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap149",
+      "title": "Apache SSL VirtualHost for finance",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap150",
+      "title": "Apache SSL VirtualHost for flags",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap151",
+      "title": "Apache SSL VirtualHost for forms",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap152",
+      "title": "Apache SSL VirtualHost for forum",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap153",
+      "title": "Apache SSL VirtualHost for fraud",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap154",
+      "title": "Apache SSL VirtualHost for gateway",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap155",
+      "title": "Apache SSL VirtualHost for geo",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap156",
+      "title": "Apache SSL VirtualHost for graphql",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap157",
+      "title": "Apache SSL VirtualHost for grpc",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap158",
+      "title": "Apache SSL VirtualHost for helpdesk",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap159",
+      "title": "Apache SSL VirtualHost for hr",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap160",
+      "title": "Apache SSL VirtualHost for identity",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap161",
+      "title": "Apache SSL VirtualHost for images",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap162",
+      "title": "Apache SSL VirtualHost for ingest",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap163",
+      "title": "Apache SSL VirtualHost for inventory",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap164",
+      "title": "Apache SSL VirtualHost for invoice",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap165",
+      "title": "Apache SSL VirtualHost for jobs",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap166",
+      "title": "Apache SSL VirtualHost for kiosk",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap167",
+      "title": "Apache SSL VirtualHost for ledger",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap168",
+      "title": "Apache SSL VirtualHost for legal",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap169",
+      "title": "Apache SSL VirtualHost for links",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap170",
+      "title": "Apache SSL VirtualHost for loyalty",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap171",
+      "title": "Apache SSL VirtualHost for mail",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap172",
+      "title": "Apache SSL VirtualHost for maps",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap173",
+      "title": "Apache SSL VirtualHost for media",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap174",
+      "title": "Apache SSL VirtualHost for members",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap175",
+      "title": "Apache SSL VirtualHost for metrics",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap176",
+      "title": "Apache SSL VirtualHost for mobile",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap177",
+      "title": "Apache SSL VirtualHost for notify",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap178",
+      "title": "Apache SSL VirtualHost for oauth",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap179",
+      "title": "Apache SSL VirtualHost for orders",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap180",
+      "title": "Apache SSL VirtualHost for partner",
+      "domain": "mod_ssl & TLS Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap181",
+      "title": "Apache Rewrite HTTP to HTTPS for accounts",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap182",
+      "title": "Apache Rewrite HTTP to HTTPS for admin",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap183",
+      "title": "Apache Rewrite HTTP to HTTPS for analytics",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap184",
+      "title": "Apache Rewrite HTTP to HTTPS for api",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap185",
+      "title": "Apache Rewrite HTTP to HTTPS for assets",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap186",
+      "title": "Apache Rewrite HTTP to HTTPS for audit",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap187",
+      "title": "Apache Rewrite HTTP to HTTPS for auth",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap188",
+      "title": "Apache Rewrite HTTP to HTTPS for billing",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap189",
+      "title": "Apache Rewrite HTTP to HTTPS for blog",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap190",
+      "title": "Apache Rewrite HTTP to HTTPS for booking",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap191",
+      "title": "Apache Rewrite HTTP to HTTPS for cart",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap192",
+      "title": "Apache Rewrite HTTP to HTTPS for catalog",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap193",
+      "title": "Apache Rewrite HTTP to HTTPS for cdn",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap194",
+      "title": "Apache Rewrite HTTP to HTTPS for chat",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap195",
+      "title": "Apache Rewrite HTTP to HTTPS for checkout",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap196",
+      "title": "Apache Rewrite HTTP to HTTPS for cms",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap197",
+      "title": "Apache Rewrite HTTP to HTTPS for config",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap198",
+      "title": "Apache Rewrite HTTP to HTTPS for crm",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap199",
+      "title": "Apache Rewrite HTTP to HTTPS for dashboard",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap200",
+      "title": "Apache Rewrite HTTP to HTTPS for data",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap201",
+      "title": "Apache Rewrite HTTP to HTTPS for docs",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap202",
+      "title": "Apache Rewrite HTTP to HTTPS for downloads",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap203",
+      "title": "Apache Rewrite HTTP to HTTPS for email",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap204",
+      "title": "Apache Rewrite HTTP to HTTPS for erp",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap205",
+      "title": "Apache Rewrite HTTP to HTTPS for events",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap206",
+      "title": "Apache Rewrite HTTP to HTTPS for export",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap207",
+      "title": "Apache Rewrite HTTP to HTTPS for feed",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap208",
+      "title": "Apache Rewrite HTTP to HTTPS for files",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap209",
+      "title": "Apache Rewrite HTTP to HTTPS for finance",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap210",
+      "title": "Apache Rewrite HTTP to HTTPS for flags",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap211",
+      "title": "Apache Rewrite HTTP to HTTPS for forms",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap212",
+      "title": "Apache Rewrite HTTP to HTTPS for forum",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap213",
+      "title": "Apache Rewrite HTTP to HTTPS for fraud",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap214",
+      "title": "Apache Rewrite HTTP to HTTPS for gateway",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap215",
+      "title": "Apache Rewrite HTTP to HTTPS for geo",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap216",
+      "title": "Apache Rewrite HTTP to HTTPS for graphql",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap217",
+      "title": "Apache Rewrite HTTP to HTTPS for grpc",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap218",
+      "title": "Apache Rewrite HTTP to HTTPS for helpdesk",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap219",
+      "title": "Apache Rewrite HTTP to HTTPS for hr",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap220",
+      "title": "Apache Rewrite HTTP to HTTPS for identity",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap221",
+      "title": "Apache Rewrite HTTP to HTTPS for images",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap222",
+      "title": "Apache Rewrite HTTP to HTTPS for ingest",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap223",
+      "title": "Apache Rewrite HTTP to HTTPS for inventory",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap224",
+      "title": "Apache Rewrite HTTP to HTTPS for invoice",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap225",
+      "title": "Apache Rewrite HTTP to HTTPS for jobs",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap226",
+      "title": "Apache Rewrite HTTP to HTTPS for kiosk",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap227",
+      "title": "Apache Rewrite HTTP to HTTPS for ledger",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap228",
+      "title": "Apache Rewrite HTTP to HTTPS for legal",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap229",
+      "title": "Apache Rewrite HTTP to HTTPS for links",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap230",
+      "title": "Apache Rewrite HTTP to HTTPS for loyalty",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap231",
+      "title": "Apache Rewrite HTTP to HTTPS for mail",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap232",
+      "title": "Apache Rewrite HTTP to HTTPS for maps",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap233",
+      "title": "Apache Rewrite HTTP to HTTPS for media",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap234",
+      "title": "Apache Rewrite HTTP to HTTPS for members",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap235",
+      "title": "Apache Rewrite HTTP to HTTPS for metrics",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap236",
+      "title": "Apache Rewrite HTTP to HTTPS for mobile",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap237",
+      "title": "Apache Rewrite HTTP to HTTPS for notify",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap238",
+      "title": "Apache Rewrite HTTP to HTTPS for oauth",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap239",
+      "title": "Apache Rewrite HTTP to HTTPS for orders",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap240",
+      "title": "Apache Rewrite HTTP to HTTPS for partner",
+      "domain": "mod_rewrite & Redirects",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap241",
+      "title": "Apache Security Headers & Limits for accounts",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap242",
+      "title": "Apache Security Headers & Limits for admin",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap243",
+      "title": "Apache Security Headers & Limits for analytics",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap244",
+      "title": "Apache Security Headers & Limits for api",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap245",
+      "title": "Apache Security Headers & Limits for assets",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap246",
+      "title": "Apache Security Headers & Limits for audit",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap247",
+      "title": "Apache Security Headers & Limits for auth",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap248",
+      "title": "Apache Security Headers & Limits for billing",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap249",
+      "title": "Apache Security Headers & Limits for blog",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap250",
+      "title": "Apache Security Headers & Limits for booking",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap251",
+      "title": "Apache Security Headers & Limits for cart",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap252",
+      "title": "Apache Security Headers & Limits for catalog",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap253",
+      "title": "Apache Security Headers & Limits for cdn",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap254",
+      "title": "Apache Security Headers & Limits for chat",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap255",
+      "title": "Apache Security Headers & Limits for checkout",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap256",
+      "title": "Apache Security Headers & Limits for cms",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap257",
+      "title": "Apache Security Headers & Limits for config",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap258",
+      "title": "Apache Security Headers & Limits for crm",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap259",
+      "title": "Apache Security Headers & Limits for dashboard",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap260",
+      "title": "Apache Security Headers & Limits for data",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap261",
+      "title": "Apache Security Headers & Limits for docs",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap262",
+      "title": "Apache Security Headers & Limits for downloads",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap263",
+      "title": "Apache Security Headers & Limits for email",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap264",
+      "title": "Apache Security Headers & Limits for erp",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap265",
+      "title": "Apache Security Headers & Limits for events",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap266",
+      "title": "Apache Security Headers & Limits for export",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap267",
+      "title": "Apache Security Headers & Limits for feed",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap268",
+      "title": "Apache Security Headers & Limits for files",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap269",
+      "title": "Apache Security Headers & Limits for finance",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap270",
+      "title": "Apache Security Headers & Limits for flags",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap271",
+      "title": "Apache Security Headers & Limits for forms",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap272",
+      "title": "Apache Security Headers & Limits for forum",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap273",
+      "title": "Apache Security Headers & Limits for fraud",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap274",
+      "title": "Apache Security Headers & Limits for gateway",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap275",
+      "title": "Apache Security Headers & Limits for geo",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap276",
+      "title": "Apache Security Headers & Limits for graphql",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap277",
+      "title": "Apache Security Headers & Limits for grpc",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap278",
+      "title": "Apache Security Headers & Limits for helpdesk",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap279",
+      "title": "Apache Security Headers & Limits for hr",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap280",
+      "title": "Apache Security Headers & Limits for identity",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap281",
+      "title": "Apache Security Headers & Limits for images",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap282",
+      "title": "Apache Security Headers & Limits for ingest",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap283",
+      "title": "Apache Security Headers & Limits for inventory",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap284",
+      "title": "Apache Security Headers & Limits for invoice",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap285",
+      "title": "Apache Security Headers & Limits for jobs",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap286",
+      "title": "Apache Security Headers & Limits for kiosk",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap287",
+      "title": "Apache Security Headers & Limits for ledger",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap288",
+      "title": "Apache Security Headers & Limits for legal",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap289",
+      "title": "Apache Security Headers & Limits for links",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap290",
+      "title": "Apache Security Headers & Limits for loyalty",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap291",
+      "title": "Apache Security Headers & Limits for mail",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap292",
+      "title": "Apache Security Headers & Limits for maps",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap293",
+      "title": "Apache Security Headers & Limits for media",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap294",
+      "title": "Apache Security Headers & Limits for members",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap295",
+      "title": "Apache Security Headers & Limits for metrics",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap296",
+      "title": "Apache Security Headers & Limits for mobile",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap297",
+      "title": "Apache Security Headers & Limits for notify",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap298",
+      "title": "Apache Security Headers & Limits for oauth",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap299",
+      "title": "Apache Security Headers & Limits for orders",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    },
+    {
+      "id": "ap300",
+      "title": "Apache Security Headers & Limits for partner",
+      "domain": "MPM, Headers & Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache HTTPD Docs",
+          "url": "https://httpd.apache.org/docs/2.4/"
+        }
+      ]
+    }
+  ]
+}

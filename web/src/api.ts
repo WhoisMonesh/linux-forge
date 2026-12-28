@@ -1,0 +1,181 @@
+export interface BankSummary {
+  id: string;
+  title: string;
+  certification: string;
+  track?: string;
+  level?: string;
+  description?: string;
+  examType: "hands-on" | "mcq";
+  duration: string;
+  durationSec: number;
+  masterySec: number;
+  passingScore: number;
+  examLength: number;
+  questionCount: number;
+  domainWeights: Record<string, number>;
+  hasTips: boolean;
+}
+
+export interface SessionSnapshot {
+  state: "idle" | "running" | "ended";
+  bankId?: string;
+  bankTitle?: string;
+  examType?: "hands-on" | "mcq";
+  mode?: "training" | "mastery" | "exam";
+  seed?: string;
+  startedAt?: string;
+  durationSeconds: number;
+  remainingSec?: number;
+  expired?: boolean;
+  helpAllowed?: boolean;
+  answers?: Record<string, number[]>;
+  questions?: {
+    id: string;
+    title: string;
+    domain: string;
+    difficulty?: string;
+    weight: number;
+    targetSeconds?: number;
+    hintCount: number;
+  }[];
+}
+
+export interface QuestionDetail {
+  id: string;
+  title: string;
+  domain: string;
+  weight: number;
+  targetSeconds?: number;
+  params?: Record<string, string>;
+  markdown: string;
+  docs?: { label: string; url: string }[];
+  options?: string[];
+  multi?: boolean;
+}
+
+export interface CheckResult {
+  id: string;
+  desc: string;
+  kind: string;
+  points: number;
+  earned: number;
+  passed: boolean;
+  message: string;
+  actual?: string;
+  expect?: string;
+}
+
+export interface QuestionResult {
+  id: string;
+  title: string;
+  domain: string;
+  earned: number;
+  total: number;
+  verdict: "correct" | "partial" | "failed";
+  checks?: CheckResult[];
+  selected?: number[];
+  correct?: number[];
+  options?: string[];
+  solution?: string;
+}
+
+export interface Results {
+  bankId: string;
+  certification: string;
+  mode: string;
+  seed: string;
+  elapsedSeconds: number;
+  earned: number;
+  total: number;
+  percent: number;
+  passingScore: number;
+  passed: boolean;
+  durationMs: number;
+  questions: QuestionResult[];
+  domains: { domain: string; earned: number; total: number; weightPct: number; questionCount: number }[];
+}
+
+export interface Attempt {
+  id: string;
+  bankId: string;
+  certification: string;
+  mode: string;
+  seed: string;
+  at: string;
+  percent: number;
+  passed: boolean;
+  elapsedSeconds: number;
+  domains?: { domain: string; earned: number; total: number }[];
+}
+
+export interface Analytics {
+  totalAttempts: number;
+  passCount: number;
+  passRate: number;
+  currentStreak: number;
+  bestScore: number;
+  avgScore: number;
+  recentTrend?: number[];
+}
+
+export interface SystemOverview {
+  hostname: string;
+  distro: string;
+  kernel: string;
+  uptime: string;
+  users: { name: string; uid: number; gid: number; shell: string; home: string; locked: boolean }[];
+  groups: { name: string; gid: number; members: string[] }[];
+  units: { name: string; active: string; subState: string; enabled: boolean; loadState: string; mainPid: number }[];
+  processes: { pid: number; user: string; command: string; port?: number }[];
+  ufwEnabled: boolean;
+  ufwDefault: string;
+  ufwRules: { num: number; to: string; action: string; from: string }[];
+  disks: { name: string; size: string; type: string; fsType?: string; mount?: string }[];
+  vgs: { name: string; sizeGb: number; freeGb: number; pvs: string[] }[];
+  lvs: { name: string; vg: string; path: string; sizeGb: number; mount?: string }[];
+  mounts: { source: string; target: string; fsType: string; sizeGb: number; usedGb: number }[];
+  containers: { name: string; image: string; status: string; running: boolean; ports: string }[];
+  crontabs: Record<string, string[]>;
+  journal: { time: string; unit: string; level: string; message: string }[];
+}
+
+async function req<T>(url: string, init?: RequestInit): Promise<T> {
+  const res = await fetch(url, {
+    ...init,
+    headers: { "Content-Type": "application/json", ...(init?.headers || {}) },
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+  return data as T;
+}
+
+export const api = {
+  info: () => req<{ name: string; version: string; profile: string; totalTracks: number; totalTasks: number }>("/api/info"),
+  banks: () => req<{ banks: BankSummary[] }>("/api/banks"),
+  bankDetail: (id: string) => req<{ tips: string }>(`/api/banks/${id}`),
+  session: () => req<SessionSnapshot>("/api/session"),
+  start: (bankId: string, mode: string, seed: string, domains: string[], adaptive: boolean) =>
+    req<{ seed: string; questionCount: number }>("/api/session/start", {
+      method: "POST",
+      body: JSON.stringify({ bankId, mode, seed, domains, adaptive }),
+    }),
+  end: () => req<Results>("/api/session/end", { method: "POST" }),
+  reset: () => req<{ ok: boolean }>("/api/session", { method: "DELETE" }),
+  focus: (qid: string) => req<{ ok: boolean }>("/api/session/focus", { method: "PUT", body: JSON.stringify({ qid }) }),
+  question: (id: string) => req<QuestionDetail>(`/api/questions/${id}`),
+  hint: (id: string, n: number) => req<{ markdown: string }>(`/api/questions/${id}/hints/${n}`),
+  solution: (id: string) => req<{ markdown: string }>(`/api/questions/${id}/solution`),
+  answer: (id: string, selected: number[]) =>
+    req<{ ok: boolean }>(`/api/questions/${id}/answer`, { method: "PUT", body: JSON.stringify({ selected }) }),
+  checkOne: (id: string) => req<QuestionResult>(`/api/questions/${id}/check`, { method: "POST" }),
+  checkAll: () => req<Results>("/api/questions/check-all", { method: "POST" }),
+  resetOne: (id: string) => req<{ ok: boolean }>(`/api/questions/${id}/reset`, { method: "POST" }),
+  results: () => req<Results>("/api/results"),
+  history: () => req<{ attempts: Attempt[] }>("/api/history"),
+  analytics: () => req<Analytics>("/api/analytics"),
+  importHistory: (items: Attempt[]) =>
+    req<{ added: number }>("/api/history/import", { method: "POST", body: JSON.stringify(items) }),
+  systemOverview: () => req<SystemOverview>("/api/system/overview"),
+  systemReset: () => req<{ ok: boolean }>("/api/system/reset", { method: "POST" }),
+  reference: () => req<{ items: { category: string; cmd: string; desc: string }[] }>("/api/reference"),
+};

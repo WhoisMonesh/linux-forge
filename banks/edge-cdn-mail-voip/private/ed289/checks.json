@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/fw.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/fw.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/fw.rules",
+    "contains": "Probe fw"
+  }
+]

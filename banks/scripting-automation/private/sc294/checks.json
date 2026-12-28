@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/nova.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/nova.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:nova')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/nova.py",
+    "contains": "import sys; print('ok:nova')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/nova.py"
+  }
+]

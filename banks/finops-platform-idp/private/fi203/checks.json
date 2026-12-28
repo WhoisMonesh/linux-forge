@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/cart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/cart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-cart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/cart.yaml",
+    "contains": "name: pool-cart"
+  }
+]

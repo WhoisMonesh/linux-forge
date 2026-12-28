@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/bak.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/bak.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_bak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/bak.conf",
+    "contains": "allow_bak"
+  }
+]

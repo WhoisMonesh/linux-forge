@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/nats-broker/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/nats-broker/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM nats:2.10-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/nats-broker/Dockerfile",
+    "contains": "FROM nats:2.10-alpine"
+  }
+]

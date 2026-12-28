@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/flag.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/flag.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-flag",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/flag.yaml",
+    "contains": "name: enforce-flag"
+  }
+]

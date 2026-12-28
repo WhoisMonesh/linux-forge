@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/search-latency-p99.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/search-latency-p99.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 300ms",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/search-latency-p99.md",
+    "contains": "300ms"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/tomcat-orders.service exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-orders.service"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Apache Tomcat for orders",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-orders.service",
+    "contains": "Description=Apache Tomcat for orders"
+  }
+]

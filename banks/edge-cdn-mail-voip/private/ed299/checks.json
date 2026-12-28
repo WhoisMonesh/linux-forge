@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/idx.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/idx.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe idx",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/idx.rules",
+    "contains": "Probe idx"
+  }
+]

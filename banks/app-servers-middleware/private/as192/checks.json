@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/uwsgi/apps-available/forum.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/uwsgi/apps-available/forum.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8692",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/uwsgi/apps-available/forum.ini",
+    "contains": "8692"
+  }
+]

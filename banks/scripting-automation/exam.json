@@ -1,0 +1,4228 @@
+{
+  "id": "scripting-automation",
+  "title": "Bash & Python Ops Automation",
+  "certification": "SCRIPT",
+  "track": "Automation",
+  "level": "intermediate",
+  "description": "300 unique executable scripting labs covering Bash HTTP healthchecks, tarball backups, log scanning, security audits, and Python ops utilities.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Bash HTTP Healthchecks": 20,
+    "Bash Backup Automation": 20,
+    "Bash Log & Alert Scripts": 20,
+    "Bash Security & Audit": 20,
+    "Python Ops Scripts": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "auto-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "sc001",
+      "title": "Automation Healthcheck Script: alpha.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc002",
+      "title": "Automation Healthcheck Script: beta.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc003",
+      "title": "Automation Healthcheck Script: gamma.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc004",
+      "title": "Automation Healthcheck Script: delta.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc005",
+      "title": "Automation Healthcheck Script: epsilon.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc006",
+      "title": "Automation Healthcheck Script: zeta.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc007",
+      "title": "Automation Healthcheck Script: theta.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc008",
+      "title": "Automation Healthcheck Script: omega.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc009",
+      "title": "Automation Healthcheck Script: apex.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc010",
+      "title": "Automation Healthcheck Script: atlas.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc011",
+      "title": "Automation Healthcheck Script: beacon.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc012",
+      "title": "Automation Healthcheck Script: bridge.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc013",
+      "title": "Automation Healthcheck Script: carbon.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc014",
+      "title": "Automation Healthcheck Script: cedar.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc015",
+      "title": "Automation Healthcheck Script: cipher.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc016",
+      "title": "Automation Healthcheck Script: cloud.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc017",
+      "title": "Automation Healthcheck Script: cobalt.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc018",
+      "title": "Automation Healthcheck Script: comet.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc019",
+      "title": "Automation Healthcheck Script: core.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc020",
+      "title": "Automation Healthcheck Script: crown.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc021",
+      "title": "Automation Healthcheck Script: drift.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc022",
+      "title": "Automation Healthcheck Script: echo.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc023",
+      "title": "Automation Healthcheck Script: edge.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc024",
+      "title": "Automation Healthcheck Script: ember.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc025",
+      "title": "Automation Healthcheck Script: falcon.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc026",
+      "title": "Automation Healthcheck Script: fiber.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc027",
+      "title": "Automation Healthcheck Script: flare.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc028",
+      "title": "Automation Healthcheck Script: forge.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc029",
+      "title": "Automation Healthcheck Script: frost.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc030",
+      "title": "Automation Healthcheck Script: fusion.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc031",
+      "title": "Automation Healthcheck Script: glide.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc032",
+      "title": "Automation Healthcheck Script: granite.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc033",
+      "title": "Automation Healthcheck Script: harbor.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc034",
+      "title": "Automation Healthcheck Script: helix.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc035",
+      "title": "Automation Healthcheck Script: horizon.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc036",
+      "title": "Automation Healthcheck Script: iron.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc037",
+      "title": "Automation Healthcheck Script: jade.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc038",
+      "title": "Automation Healthcheck Script: jet.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc039",
+      "title": "Automation Healthcheck Script: kernel.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc040",
+      "title": "Automation Healthcheck Script: kite.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc041",
+      "title": "Automation Healthcheck Script: lantern.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc042",
+      "title": "Automation Healthcheck Script: lattice.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc043",
+      "title": "Automation Healthcheck Script: legacy.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc044",
+      "title": "Automation Healthcheck Script: lens.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc045",
+      "title": "Automation Healthcheck Script: lunar.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc046",
+      "title": "Automation Healthcheck Script: matrix.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc047",
+      "title": "Automation Healthcheck Script: meadow.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc048",
+      "title": "Automation Healthcheck Script: mercury.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc049",
+      "title": "Automation Healthcheck Script: mesh.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc050",
+      "title": "Automation Healthcheck Script: meteor.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc051",
+      "title": "Automation Healthcheck Script: nexus.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc052",
+      "title": "Automation Healthcheck Script: nimbus.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc053",
+      "title": "Automation Healthcheck Script: node.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc054",
+      "title": "Automation Healthcheck Script: nova.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc055",
+      "title": "Automation Healthcheck Script: oasis.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc056",
+      "title": "Automation Healthcheck Script: onyx.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc057",
+      "title": "Automation Healthcheck Script: orbit.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc058",
+      "title": "Automation Healthcheck Script: origin.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc059",
+      "title": "Automation Healthcheck Script: oxide.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc060",
+      "title": "Automation Healthcheck Script: peak.sh",
+      "domain": "Bash HTTP Healthchecks",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc061",
+      "title": "Automation Backup Script: alpha.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc062",
+      "title": "Automation Backup Script: beta.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc063",
+      "title": "Automation Backup Script: gamma.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc064",
+      "title": "Automation Backup Script: delta.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc065",
+      "title": "Automation Backup Script: epsilon.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc066",
+      "title": "Automation Backup Script: zeta.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc067",
+      "title": "Automation Backup Script: theta.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc068",
+      "title": "Automation Backup Script: omega.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc069",
+      "title": "Automation Backup Script: apex.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc070",
+      "title": "Automation Backup Script: atlas.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc071",
+      "title": "Automation Backup Script: beacon.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc072",
+      "title": "Automation Backup Script: bridge.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc073",
+      "title": "Automation Backup Script: carbon.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc074",
+      "title": "Automation Backup Script: cedar.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc075",
+      "title": "Automation Backup Script: cipher.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc076",
+      "title": "Automation Backup Script: cloud.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc077",
+      "title": "Automation Backup Script: cobalt.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc078",
+      "title": "Automation Backup Script: comet.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc079",
+      "title": "Automation Backup Script: core.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc080",
+      "title": "Automation Backup Script: crown.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc081",
+      "title": "Automation Backup Script: drift.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc082",
+      "title": "Automation Backup Script: echo.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc083",
+      "title": "Automation Backup Script: edge.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc084",
+      "title": "Automation Backup Script: ember.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc085",
+      "title": "Automation Backup Script: falcon.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc086",
+      "title": "Automation Backup Script: fiber.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc087",
+      "title": "Automation Backup Script: flare.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc088",
+      "title": "Automation Backup Script: forge.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc089",
+      "title": "Automation Backup Script: frost.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc090",
+      "title": "Automation Backup Script: fusion.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc091",
+      "title": "Automation Backup Script: glide.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc092",
+      "title": "Automation Backup Script: granite.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc093",
+      "title": "Automation Backup Script: harbor.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc094",
+      "title": "Automation Backup Script: helix.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc095",
+      "title": "Automation Backup Script: horizon.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc096",
+      "title": "Automation Backup Script: iron.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc097",
+      "title": "Automation Backup Script: jade.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc098",
+      "title": "Automation Backup Script: jet.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc099",
+      "title": "Automation Backup Script: kernel.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc100",
+      "title": "Automation Backup Script: kite.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc101",
+      "title": "Automation Backup Script: lantern.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc102",
+      "title": "Automation Backup Script: lattice.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc103",
+      "title": "Automation Backup Script: legacy.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc104",
+      "title": "Automation Backup Script: lens.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc105",
+      "title": "Automation Backup Script: lunar.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc106",
+      "title": "Automation Backup Script: matrix.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc107",
+      "title": "Automation Backup Script: meadow.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc108",
+      "title": "Automation Backup Script: mercury.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc109",
+      "title": "Automation Backup Script: mesh.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc110",
+      "title": "Automation Backup Script: meteor.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc111",
+      "title": "Automation Backup Script: nexus.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc112",
+      "title": "Automation Backup Script: nimbus.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc113",
+      "title": "Automation Backup Script: node.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc114",
+      "title": "Automation Backup Script: nova.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc115",
+      "title": "Automation Backup Script: oasis.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc116",
+      "title": "Automation Backup Script: onyx.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc117",
+      "title": "Automation Backup Script: orbit.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc118",
+      "title": "Automation Backup Script: origin.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc119",
+      "title": "Automation Backup Script: oxide.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc120",
+      "title": "Automation Backup Script: peak.sh",
+      "domain": "Bash Backup Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc121",
+      "title": "Automation Logscan Script: alpha.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc122",
+      "title": "Automation Logscan Script: beta.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc123",
+      "title": "Automation Logscan Script: gamma.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc124",
+      "title": "Automation Logscan Script: delta.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc125",
+      "title": "Automation Logscan Script: epsilon.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc126",
+      "title": "Automation Logscan Script: zeta.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc127",
+      "title": "Automation Logscan Script: theta.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc128",
+      "title": "Automation Logscan Script: omega.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc129",
+      "title": "Automation Logscan Script: apex.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc130",
+      "title": "Automation Logscan Script: atlas.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc131",
+      "title": "Automation Logscan Script: beacon.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc132",
+      "title": "Automation Logscan Script: bridge.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc133",
+      "title": "Automation Logscan Script: carbon.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc134",
+      "title": "Automation Logscan Script: cedar.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc135",
+      "title": "Automation Logscan Script: cipher.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc136",
+      "title": "Automation Logscan Script: cloud.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc137",
+      "title": "Automation Logscan Script: cobalt.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc138",
+      "title": "Automation Logscan Script: comet.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc139",
+      "title": "Automation Logscan Script: core.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc140",
+      "title": "Automation Logscan Script: crown.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc141",
+      "title": "Automation Logscan Script: drift.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc142",
+      "title": "Automation Logscan Script: echo.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc143",
+      "title": "Automation Logscan Script: edge.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc144",
+      "title": "Automation Logscan Script: ember.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc145",
+      "title": "Automation Logscan Script: falcon.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc146",
+      "title": "Automation Logscan Script: fiber.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc147",
+      "title": "Automation Logscan Script: flare.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc148",
+      "title": "Automation Logscan Script: forge.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc149",
+      "title": "Automation Logscan Script: frost.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc150",
+      "title": "Automation Logscan Script: fusion.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc151",
+      "title": "Automation Logscan Script: glide.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc152",
+      "title": "Automation Logscan Script: granite.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc153",
+      "title": "Automation Logscan Script: harbor.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc154",
+      "title": "Automation Logscan Script: helix.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc155",
+      "title": "Automation Logscan Script: horizon.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc156",
+      "title": "Automation Logscan Script: iron.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc157",
+      "title": "Automation Logscan Script: jade.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc158",
+      "title": "Automation Logscan Script: jet.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc159",
+      "title": "Automation Logscan Script: kernel.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc160",
+      "title": "Automation Logscan Script: kite.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc161",
+      "title": "Automation Logscan Script: lantern.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc162",
+      "title": "Automation Logscan Script: lattice.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc163",
+      "title": "Automation Logscan Script: legacy.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc164",
+      "title": "Automation Logscan Script: lens.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc165",
+      "title": "Automation Logscan Script: lunar.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc166",
+      "title": "Automation Logscan Script: matrix.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc167",
+      "title": "Automation Logscan Script: meadow.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc168",
+      "title": "Automation Logscan Script: mercury.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc169",
+      "title": "Automation Logscan Script: mesh.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc170",
+      "title": "Automation Logscan Script: meteor.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc171",
+      "title": "Automation Logscan Script: nexus.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc172",
+      "title": "Automation Logscan Script: nimbus.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc173",
+      "title": "Automation Logscan Script: node.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc174",
+      "title": "Automation Logscan Script: nova.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc175",
+      "title": "Automation Logscan Script: oasis.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc176",
+      "title": "Automation Logscan Script: onyx.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc177",
+      "title": "Automation Logscan Script: orbit.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc178",
+      "title": "Automation Logscan Script: origin.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc179",
+      "title": "Automation Logscan Script: oxide.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc180",
+      "title": "Automation Logscan Script: peak.sh",
+      "domain": "Bash Log & Alert Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc181",
+      "title": "Automation Audit Script: alpha.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc182",
+      "title": "Automation Audit Script: beta.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc183",
+      "title": "Automation Audit Script: gamma.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc184",
+      "title": "Automation Audit Script: delta.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc185",
+      "title": "Automation Audit Script: epsilon.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc186",
+      "title": "Automation Audit Script: zeta.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc187",
+      "title": "Automation Audit Script: theta.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc188",
+      "title": "Automation Audit Script: omega.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc189",
+      "title": "Automation Audit Script: apex.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc190",
+      "title": "Automation Audit Script: atlas.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc191",
+      "title": "Automation Audit Script: beacon.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc192",
+      "title": "Automation Audit Script: bridge.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc193",
+      "title": "Automation Audit Script: carbon.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc194",
+      "title": "Automation Audit Script: cedar.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc195",
+      "title": "Automation Audit Script: cipher.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc196",
+      "title": "Automation Audit Script: cloud.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc197",
+      "title": "Automation Audit Script: cobalt.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc198",
+      "title": "Automation Audit Script: comet.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc199",
+      "title": "Automation Audit Script: core.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc200",
+      "title": "Automation Audit Script: crown.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc201",
+      "title": "Automation Audit Script: drift.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc202",
+      "title": "Automation Audit Script: echo.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc203",
+      "title": "Automation Audit Script: edge.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc204",
+      "title": "Automation Audit Script: ember.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc205",
+      "title": "Automation Audit Script: falcon.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc206",
+      "title": "Automation Audit Script: fiber.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc207",
+      "title": "Automation Audit Script: flare.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc208",
+      "title": "Automation Audit Script: forge.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc209",
+      "title": "Automation Audit Script: frost.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc210",
+      "title": "Automation Audit Script: fusion.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc211",
+      "title": "Automation Audit Script: glide.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc212",
+      "title": "Automation Audit Script: granite.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc213",
+      "title": "Automation Audit Script: harbor.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc214",
+      "title": "Automation Audit Script: helix.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc215",
+      "title": "Automation Audit Script: horizon.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc216",
+      "title": "Automation Audit Script: iron.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc217",
+      "title": "Automation Audit Script: jade.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc218",
+      "title": "Automation Audit Script: jet.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc219",
+      "title": "Automation Audit Script: kernel.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc220",
+      "title": "Automation Audit Script: kite.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc221",
+      "title": "Automation Audit Script: lantern.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc222",
+      "title": "Automation Audit Script: lattice.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc223",
+      "title": "Automation Audit Script: legacy.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc224",
+      "title": "Automation Audit Script: lens.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc225",
+      "title": "Automation Audit Script: lunar.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc226",
+      "title": "Automation Audit Script: matrix.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc227",
+      "title": "Automation Audit Script: meadow.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc228",
+      "title": "Automation Audit Script: mercury.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc229",
+      "title": "Automation Audit Script: mesh.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc230",
+      "title": "Automation Audit Script: meteor.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc231",
+      "title": "Automation Audit Script: nexus.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc232",
+      "title": "Automation Audit Script: nimbus.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc233",
+      "title": "Automation Audit Script: node.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc234",
+      "title": "Automation Audit Script: nova.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc235",
+      "title": "Automation Audit Script: oasis.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc236",
+      "title": "Automation Audit Script: onyx.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc237",
+      "title": "Automation Audit Script: orbit.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc238",
+      "title": "Automation Audit Script: origin.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc239",
+      "title": "Automation Audit Script: oxide.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc240",
+      "title": "Automation Audit Script: peak.sh",
+      "domain": "Bash Security & Audit",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc241",
+      "title": "Automation Pycheck Script: alpha.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc242",
+      "title": "Automation Pycheck Script: beta.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc243",
+      "title": "Automation Pycheck Script: gamma.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc244",
+      "title": "Automation Pycheck Script: delta.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc245",
+      "title": "Automation Pycheck Script: epsilon.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc246",
+      "title": "Automation Pycheck Script: zeta.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc247",
+      "title": "Automation Pycheck Script: theta.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc248",
+      "title": "Automation Pycheck Script: omega.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc249",
+      "title": "Automation Pycheck Script: apex.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc250",
+      "title": "Automation Pycheck Script: atlas.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc251",
+      "title": "Automation Pycheck Script: beacon.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc252",
+      "title": "Automation Pycheck Script: bridge.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc253",
+      "title": "Automation Pycheck Script: carbon.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc254",
+      "title": "Automation Pycheck Script: cedar.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc255",
+      "title": "Automation Pycheck Script: cipher.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc256",
+      "title": "Automation Pycheck Script: cloud.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc257",
+      "title": "Automation Pycheck Script: cobalt.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc258",
+      "title": "Automation Pycheck Script: comet.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc259",
+      "title": "Automation Pycheck Script: core.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc260",
+      "title": "Automation Pycheck Script: crown.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc261",
+      "title": "Automation Pycheck Script: drift.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc262",
+      "title": "Automation Pycheck Script: echo.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc263",
+      "title": "Automation Pycheck Script: edge.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc264",
+      "title": "Automation Pycheck Script: ember.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc265",
+      "title": "Automation Pycheck Script: falcon.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc266",
+      "title": "Automation Pycheck Script: fiber.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc267",
+      "title": "Automation Pycheck Script: flare.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc268",
+      "title": "Automation Pycheck Script: forge.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc269",
+      "title": "Automation Pycheck Script: frost.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc270",
+      "title": "Automation Pycheck Script: fusion.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc271",
+      "title": "Automation Pycheck Script: glide.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc272",
+      "title": "Automation Pycheck Script: granite.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc273",
+      "title": "Automation Pycheck Script: harbor.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc274",
+      "title": "Automation Pycheck Script: helix.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc275",
+      "title": "Automation Pycheck Script: horizon.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc276",
+      "title": "Automation Pycheck Script: iron.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc277",
+      "title": "Automation Pycheck Script: jade.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc278",
+      "title": "Automation Pycheck Script: jet.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc279",
+      "title": "Automation Pycheck Script: kernel.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc280",
+      "title": "Automation Pycheck Script: kite.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc281",
+      "title": "Automation Pycheck Script: lantern.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc282",
+      "title": "Automation Pycheck Script: lattice.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc283",
+      "title": "Automation Pycheck Script: legacy.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc284",
+      "title": "Automation Pycheck Script: lens.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc285",
+      "title": "Automation Pycheck Script: lunar.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc286",
+      "title": "Automation Pycheck Script: matrix.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc287",
+      "title": "Automation Pycheck Script: meadow.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc288",
+      "title": "Automation Pycheck Script: mercury.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc289",
+      "title": "Automation Pycheck Script: mesh.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc290",
+      "title": "Automation Pycheck Script: meteor.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc291",
+      "title": "Automation Pycheck Script: nexus.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc292",
+      "title": "Automation Pycheck Script: nimbus.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc293",
+      "title": "Automation Pycheck Script: node.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc294",
+      "title": "Automation Pycheck Script: nova.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc295",
+      "title": "Automation Pycheck Script: oasis.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc296",
+      "title": "Automation Pycheck Script: onyx.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc297",
+      "title": "Automation Pycheck Script: orbit.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc298",
+      "title": "Automation Pycheck Script: origin.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc299",
+      "title": "Automation Pycheck Script: oxide.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "sc300",
+      "title": "Automation Pycheck Script: peak.py",
+      "domain": "Python Ops Scripts",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GNU Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    }
+  ]
+}

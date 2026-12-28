@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/beacon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/beacon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: beacon",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/beacon.yaml",
+    "contains": "scan target: beacon"
+  }
+]

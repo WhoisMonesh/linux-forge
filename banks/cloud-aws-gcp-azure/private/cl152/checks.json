@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/granite.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/granite.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:granite@prod-proj.iam.gserv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/granite.yaml",
+    "contains": "serviceAccount:granite@prod-proj.iam.gserviceaccount.com"
+  }
+]

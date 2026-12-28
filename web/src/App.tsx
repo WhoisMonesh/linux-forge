@@ -1,0 +1,1020 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  api,
+  type Analytics,
+  type Attempt,
+  type BankSummary,
+  type QuestionDetail,
+  type QuestionResult,
+  type Results,
+  type SessionSnapshot,
+  type SystemOverview,
+} from "./api";
+import { Markdown } from "./components/Markdown";
+import { TerminalPane } from "./TerminalPane";
+
+type Screen = "tracks" | "roadmaps" | "mode" | "reference" | "progress";
+
+const ROADMAPS = [
+  {
+    id: "linux-root",
+    title: "Linux Root & SysAdmin Mastery",
+    badge: "Beginner → Pro",
+    summary: "Complete path from creating root/sudo users and ACLs to LVM storage, DNS, firewalling, and break/fix recovery.",
+    steps: [
+      { trackId: "foundations-root", note: "Root, users, sudoers, ACLs, immutable bits, links, CLI pipelines" },
+      { trackId: "infra-sysadmin", note: "LVM, ext4/xfs fstab, /etc/hosts, UFW, kernel sysctl" },
+      { trackId: "scripting-automation", note: "Bash & Python healthcheck, backup, logscan, audit scripts" },
+      { trackId: "linux-troubleshooting", note: "310 break/fix tickets: SSH, secrets, fstab, sysctl, cron" },
+      { trackId: "linux-cert-mcq", note: "140 exam-style RHCSA / LFCS / DevOps verification MCQs" },
+    ],
+  },
+  {
+    id: "middleware-web",
+    title: "Middleware, Apache, Tomcat & Web Servers",
+    badge: "Middleware Specialist",
+    summary: "Master web proxies, JVM app servers, WSGI/Node/PHP pools, reverse proxies, and live 502/504/TLS troubleshooting.",
+    steps: [
+      { trackId: "apache-httpd", note: "VirtualHosts, mod_proxy, mod_ssl, mod_rewrite, security headers" },
+      { trackId: "middleware-ops", note: "Nginx reverse proxy, custom systemd units, journald, cron" },
+      { trackId: "tomcat-java-apps", note: "server.xml connectors, setenv.sh G1GC heap, JNDI pools, RBAC" },
+      { trackId: "app-servers-middleware", note: "HAProxy, Traefik, Caddy, Gunicorn, uWSGI, PM2, PHP-FPM, Varnish" },
+      { trackId: "web-troubleshooting", note: "320 break/fix labs: 502/504, syntax errors, TLS, Tomcat OOM" },
+    ],
+  },
+  {
+    id: "devops-iac",
+    title: "DevOps, Ansible, Terraform & GitOps Engineer",
+    badge: "Automation & IaC",
+    summary: "Automate fleets, provision cloud infrastructure, containerize workloads, and ship safely via CI/CD & GitOps.",
+    steps: [
+      { trackId: "scripting-automation", note: "Production Bash & Python ops automation" },
+      { trackId: "ansible-automation", note: "Inventories, playbooks, group_vars/vault, handlers" },
+      { trackId: "terraform-iac", note: "Resources, variables, modules, workspaces, security groups" },
+      { trackId: "containers-k8s-ops", note: "Dockerfiles, Compose, K8s manifests, RBAC, Helm charts" },
+      { trackId: "cicd-gitops-advanced", note: "GitLab CI, Jenkinsfiles, Argo CD, Flux, Trivy gates" },
+    ],
+  },
+  {
+    id: "cloud-platform",
+    title: "Cloud, Networking & Platform Engineer",
+    badge: "Platform Track",
+    summary: "Design multi-cloud IAM/storage, private DNS/VPN meshes, HA failover, and full-stack SRE observability.",
+    steps: [
+      { trackId: "networking-vpn-dns", note: "BIND9 zones, CoreDNS, WireGuard VPN, Keepalived VRRP, nftables" },
+      { trackId: "cloud-aws-gcp-azure", note: "AWS IAM/S3, GCP IAM, Azure Bicep, Cloud-Init" },
+      { trackId: "containers-k8s-ops", note: "Containerized workloads & Helm deployment" },
+      { trackId: "databases-messaging", note: "PostgreSQL, MySQL, Redis, RabbitMQ, Kafka, Elastic" },
+      { trackId: "observability-cicd", note: "Prometheus alerts, Loki pipelines, GitHub Actions, SLOs" },
+    ],
+  },
+  {
+    id: "sec-sre",
+    title: "Security Hardening & Production SRE",
+    badge: "Defense & Reliability",
+    summary: "Lock down Linux hosts, remediate incidents under pressure, and engineer measurable SLO reliability.",
+    steps: [
+      { trackId: "security-hardening", note: "CIS SSH, account lockouts, SUID cleanup, auditd, fail2ban" },
+      { trackId: "devops-sre", note: "Incident response, log forensics, TLS certs, Docker ops" },
+      { trackId: "linux-troubleshooting", note: "Live Linux break/fix recovery drills" },
+      { trackId: "web-troubleshooting", note: "Apache/Nginx/Tomcat production outage repair" },
+      { trackId: "observability-cicd", note: "Prometheus alerting, logging, and SLO runbooks" },
+    ],
+  },
+  {
+    id: "platform-data-idp",
+    title: "Internal Developer Platform, Data & Storage",
+    badge: "Staff / Platform",
+    summary: "Build self-service Backstage/Crossplane platforms, autoscaling FinOps, ZFS/RAID/DR storage, and Airflow/Spark/dbt pipelines.",
+    steps: [
+      { trackId: "storage-backup-dr", note: "ZFS datasets, mdadm RAID, NFS, Samba, Restic DR backups" },
+      { trackId: "rhel-systemd-advanced", note: "systemd .socket/.path/.slice, tmpfiles.d, udev rules" },
+      { trackId: "data-engineering-streaming", note: "Airflow DAGs, Spark submit, dbt SQL, ClickHouse, Debezium CDC" },
+      { trackId: "finops-platform-idp", note: "Backstage IDP, Crossplane, KEDA, Karpenter, FinOps budgets" },
+      { trackId: "sre-chaos-reliability", note: "Chaos Mesh, k6 load testing, burn-rate SLOs, game days" },
+    ],
+  },
+  {
+    id: "devsec-mesh-k8s",
+    title: "DevSecOps, IAM, Service Mesh & K8s Rescue",
+    badge: "Zero Trust & K8s",
+    summary: "Enterprise identity, mTLS meshes, admission/runtime security, mail/edge proxies, and live Kubernetes break/fix recovery.",
+    steps: [
+      { trackId: "iam-ldap-sso", note: "OpenLDAP, Kerberos, SSSD, OIDC/Keycloak, PAM faillock" },
+      { trackId: "service-mesh-api-gw", note: "Istio VirtualService/mTLS, Envoy, Kong, APISIX" },
+      { trackId: "security-compliance-devsecops", note: "OPA Rego, Kyverno, Falco rules, AppArmor, Vault HCL" },
+      { trackId: "edge-cdn-mail-voip", note: "Postfix, Dovecot, Squid, Cloudflared, Suricata IDS" },
+      { trackId: "kubernetes-troubleshooting", note: "310 K8s break/fix labs: CrashLoop, ImagePull, OOM, RBAC" },
+    ],
+  },
+];
+
+function fmtClock(sec: number): string {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
+
+export function App() {
+  const [screen, setScreen] = useState<Screen>("tracks");
+  const [theme, setTheme] = useState<"dark" | "light">(() => (localStorage.getItem("lf.theme") as "dark" | "light") || "dark");
+  const [banks, setBanks] = useState<BankSummary[]>([]);
+  const [info, setInfo] = useState<{ totalTracks: number; totalTasks: number; profile: string } | null>(null);
+  const [session, setSession] = useState<SessionSnapshot>({ state: "idle", durationSeconds: 0 });
+  const [results, setResults] = useState<Results | null>(null);
+  const [history, setHistory] = useState<Attempt[]>([]);
+  const [analytics, setAnalytics] = useState<Analytics | null>(null);
+  const [refs, setRefs] = useState<{ category: string; cmd: string; desc: string }[]>([]);
+  const [refQuery, setRefQuery] = useState("");
+  const [levelFilter, setLevelFilter] = useState("all");
+  const [trackQuery, setTrackQuery] = useState("");
+  const [selectedBankId, setSelectedBankId] = useState<string | null>(null);
+  const [pickedDomains, setPickedDomains] = useState<string[]>([]);
+  const [seed, setSeed] = useState("");
+  const [adaptive, setAdaptive] = useState(true);
+  const [starting, setStarting] = useState(false);
+  const [error, setError] = useState("");
+  const [toast, setToast] = useState("");
+
+  // Active exam state
+  const [activeQ, setActiveQ] = useState(0);
+  const [qDetail, setQDetail] = useState<QuestionDetail | null>(null);
+  const [viewed, setViewed] = useState<Set<string>>(new Set());
+  const [flagged, setFlagged] = useState<Set<string>>(new Set());
+  const [checkMap, setCheckMap] = useState<Record<string, "correct" | "partial" | "failed">>({});
+  const [hint, setHint] = useState("");
+  const [solution, setSolution] = useState("");
+  const [liveCheck, setLiveCheck] = useState<QuestionResult | null>(null);
+  const [rightTab, setRightTab] = useState<"terminal" | "system" | "ref">("terminal");
+  const [sysOv, setSysOv] = useState<SystemOverview | null>(null);
+  const [tipsMd, setTipsMd] = useState("");
+  const [tipsOpen, setTipsOpen] = useState(false);
+  const [paneWidth, setPaneWidth] = useState(460);
+  const [tick, setTick] = useState(0);
+  const dragging = useRef(false);
+  const fileRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("lf.theme", theme);
+  }, [theme]);
+
+  const refresh = async () => {
+    const [b, s, h, a, inf, rf] = await Promise.all([
+      api.banks(),
+      api.session(),
+      api.history(),
+      api.analytics(),
+      api.info(),
+      api.reference(),
+    ]);
+    setBanks(b.banks);
+    setSession(s);
+    setHistory(h.attempts);
+    setAnalytics(a);
+    setInfo(inf);
+    setRefs(rf.items);
+    if (s.state === "ended") {
+      api.results().then(setResults).catch(() => {});
+    }
+  };
+
+  useEffect(() => {
+    refresh().catch((e) => setError(e.message));
+  }, []);
+
+  useEffect(() => {
+    if (session.state !== "running") return;
+    const t = setInterval(() => setTick((x) => x + 1), 1000);
+    return () => clearInterval(t);
+  }, [session.state]);
+
+  useEffect(() => {
+    if (session.state !== "running" || rightTab !== "system") return;
+    const load = () => api.systemOverview().then(setSysOv).catch(() => {});
+    load();
+    const t = setInterval(load, 4000);
+    return () => clearInterval(t);
+  }, [session.state, rightTab]);
+
+  const currentMeta = session.questions?.[activeQ];
+
+  useEffect(() => {
+    if (session.state !== "running" || !currentMeta) return;
+    setHint("");
+    setSolution("");
+    setLiveCheck(null);
+    setViewed((prev) => new Set(prev).add(currentMeta.id));
+    api.question(currentMeta.id).then(setQDetail).catch((e) => setError(e.message));
+    api.focus(currentMeta.id).catch(() => {});
+  }, [session.state, currentMeta?.id]);
+
+  useEffect(() => {
+    const onMove = (e: MouseEvent) => {
+      if (dragging.current) setPaneWidth(Math.min(760, Math.max(300, e.clientX)));
+    };
+    const onUp = () => {
+      dragging.current = false;
+      document.body.style.cursor = "";
+    };
+    window.addEventListener("mousemove", onMove);
+    window.addEventListener("mouseup", onUp);
+    return () => {
+      window.removeEventListener("mousemove", onMove);
+      window.removeEventListener("mouseup", onUp);
+    };
+  }, []);
+
+  const selectedBank = useMemo(() => banks.find((b) => b.id === selectedBankId) || null, [banks, selectedBankId]);
+  const filteredBanks = useMemo(
+    () =>
+      banks.filter((b) => {
+        const lvlOk = levelFilter === "all" || (b.level || "").toLowerCase() === levelFilter;
+        const q = trackQuery.trim().toLowerCase();
+        const qOk = !q || b.title.toLowerCase().includes(q) || (b.description || "").toLowerCase().includes(q) || b.certification.toLowerCase().includes(q);
+        return lvlOk && qOk;
+      }),
+    [banks, levelFilter, trackQuery]
+  );
+  const filteredRefs = useMemo(() => {
+    const q = refQuery.trim().toLowerCase();
+    if (!q) return refs;
+    return refs.filter((r) => r.cmd.toLowerCase().includes(q) || r.desc.toLowerCase().includes(q) || r.category.toLowerCase().includes(q));
+  }, [refs, refQuery]);
+
+  const bestByBank = useMemo(() => {
+    const m: Record<string, { count: number; best: number; passed: boolean }> = {};
+    for (const a of history) {
+      const c = m[a.bankId] || { count: 0, best: 0, passed: false };
+      c.count++;
+      if (a.percent > c.best) c.best = a.percent;
+      if (a.passed) c.passed = true;
+      m[a.bankId] = c;
+    }
+    return m;
+  }, [history]);
+
+  const startSession = async (mode: "training" | "mastery" | "exam") => {
+    if (!selectedBank) return;
+    setStarting(true);
+    setError("");
+    try {
+      await api.start(selectedBank.id, mode, seed.trim(), pickedDomains, adaptive);
+      setActiveQ(0);
+      setViewed(new Set());
+      setFlagged(new Set());
+      setCheckMap({});
+      setResults(null);
+      setRightTab("terminal");
+      await refresh();
+    } catch (e: unknown) {
+      setError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setStarting(false);
+    }
+  };
+
+  const endExam = async () => {
+    try {
+      const r = await api.end();
+      setResults(r);
+      await refresh();
+    } catch (e: unknown) {
+      setError(e instanceof Error ? e.message : String(e));
+    }
+  };
+
+  const backToLobby = async () => {
+    await api.reset();
+    setResults(null);
+    setQDetail(null);
+    setScreen("tracks");
+    await refresh();
+  };
+
+  const runCheckAll = async () => {
+    setToast("Grading all tasks in parallel...");
+    try {
+      const r = await api.checkAll();
+      const map: Record<string, "correct" | "partial" | "failed"> = {};
+      let ok = 0;
+      for (const q of r.questions) {
+        map[q.id] = q.verdict;
+        if (q.verdict === "correct") ok++;
+      }
+      setCheckMap(map);
+      setToast(`Check All: ${ok}/${r.questions.length} passed (${r.percent}%)`);
+    } catch (e: unknown) {
+      setToast(e instanceof Error ? e.message : String(e));
+    }
+  };
+
+  const downloadMarkdownReport = (r: Results) => {
+    const lines = [
+      `# linux-forge Lab Report — ${r.certification}`,
+      ``,
+      `- **Track:** \`${r.bankId}\``,
+      `- **Mode:** ${r.mode}`,
+      `- **Seed:** \`${r.seed}\``,
+      `- **Score:** ${r.percent}% (${r.passed ? "PASSED" : "NEEDS PRACTICE"}, threshold ${r.passingScore}%)`,
+      `- **Points:** ${r.earned}/${r.total}`,
+      ``,
+      `## Task Breakdown`,
+      ...r.questions.map((q) => `- **${q.id} — ${q.title}**: ${q.verdict.toUpperCase()} (${q.earned}/${q.total})`),
+    ];
+    const blob = new Blob([lines.join("\n")], { type: "text/markdown" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `linux-forge-${r.bankId}-${r.seed}.md`;
+    a.click();
+  };
+
+  const openTips = async (bankId: string) => {
+    const d = await api.bankDetail(bankId);
+    setTipsMd(d.tips || "No tips available.");
+    setTipsOpen(true);
+  };
+
+  const toggleOption = async (idx: number) => {
+    if (!qDetail) return;
+    const prev = session.answers?.[qDetail.id] || [];
+    const next = qDetail.multi ? (prev.includes(idx) ? prev.filter((x) => x !== idx) : [...prev, idx]) : [idx];
+    await api.answer(qDetail.id, next);
+    setSession((s) => ({ ...s, answers: { ...(s.answers || {}), [qDetail.id]: next } }));
+  };
+
+  // Running timer
+  let clockText = "Untimed";
+  let timerCls = "timer";
+  if (session.state === "running" && session.durationSeconds > 0 && session.startedAt) {
+    const elapsed = Math.floor((Date.now() - new Date(session.startedAt).getTime()) / 1000) + tick * 0;
+    const rem = Math.max(0, session.durationSeconds - elapsed);
+    clockText = fmtClock(rem);
+    if (rem <= 300) timerCls += " danger";
+    else if (rem <= 900) timerCls += " warn";
+  }
+
+  // ==================== ACTIVE LAB / EXAM ====================
+  if (session.state === "running") {
+    return (
+      <div className="exam-wrap">
+        <header className="topbar">
+          <div className="row">
+            <span className="brand-badge">$_</span>
+            <strong>{session.bankTitle}</strong>
+            <span className="pill pill-green">{session.mode}</span>
+            <span className="pill pill-cyan">seed: {session.seed}</span>
+          </div>
+          <div className="row">
+            {toast && <span className="pill pill-amber">{toast}</span>}
+            <span className={timerCls}>{clockText}</span>
+            {session.bankId && (
+              <button className="btn btn-sm" onClick={() => openTips(session.bankId!)}>Cheat Sheet</button>
+            )}
+            <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
+              {theme === "dark" ? "☀" : "☾"}
+            </button>
+            <button className="btn btn-sm btn-danger" onClick={endExam}>End &amp; Grade</button>
+          </div>
+        </header>
+
+        {session.examType === "hands-on" ? (
+          <div className="exam-body">
+            <aside className="left-pane" style={{ width: paneWidth }}>
+              <div className="q-strip">
+                {session.questions?.map((q, i) => (
+                  <button
+                    key={q.id}
+                    className={[
+                      "q-btn",
+                      i === activeQ ? "active" : "",
+                      viewed.has(q.id) ? "viewed" : "",
+                      flagged.has(q.id) ? "flagged" : "",
+                      checkMap[q.id] === "correct" ? "ok" : checkMap[q.id] === "failed" ? "bad" : "",
+                    ].join(" ")}
+                    onClick={() => setActiveQ(i)}
+                  >
+                    {i + 1}
+                  </button>
+                ))}
+                <div className="spacer" />
+                {currentMeta && (
+                  <button
+                    className={`btn btn-sm ${flagged.has(currentMeta.id) ? "btn-warn" : ""}`}
+                    onClick={() =>
+                      setFlagged((p) => {
+                        const n = new Set(p);
+                        n.has(currentMeta.id) ? n.delete(currentMeta.id) : n.add(currentMeta.id);
+                        return n;
+                      })
+                    }
+                  >
+                    {flagged.has(currentMeta.id) ? "★" : "☆"}
+                  </button>
+                )}
+              </div>
+
+              {qDetail && (
+                <div className="q-content">
+                  <div className="row">
+                    <span className="pill pill-green">{qDetail.domain}</span>
+                    <span className="pill">{qDetail.weight} pts</span>
+                  </div>
+                  {qDetail.params && Object.keys(qDetail.params).length > 0 && (
+                    <div className="params-bar">
+                      <strong>Seeded:</strong>
+                      {Object.entries(qDetail.params).map(([k, v]) => (
+                        <span key={k}>
+                          {k}=<strong>{v}</strong>
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                  <Markdown content={qDetail.markdown} />
+
+                  {qDetail.docs && qDetail.docs.length > 0 && (
+                    <div className="row">
+                      {qDetail.docs.map((d) => (
+                        <a key={d.url} href={d.url} target="_blank" rel="noreferrer" className="pill pill-cyan" style={{ textDecoration: "none" }}>
+                          {d.label} ↗
+                        </a>
+                      ))}
+                    </div>
+                  )}
+
+                  {session.helpAllowed && (
+                    <div className="row" style={{ paddingTop: "0.4rem" }}>
+                      <button className="btn btn-sm" onClick={() => api.hint(qDetail.id, 1).then((h) => setHint(h.markdown))}>Hint</button>
+                      <button className="btn btn-sm" onClick={() => api.solution(qDetail.id).then((s) => setSolution(s.markdown))}>Solution</button>
+                      <button
+                        className="btn btn-sm btn-primary"
+                        onClick={() =>
+                          api.checkOne(qDetail.id).then((r) => {
+                            setLiveCheck(r);
+                            setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
+                          })
+                        }
+                      >
+                        Check Task
+                      </button>
+                      <button className="btn btn-sm" onClick={runCheckAll}>Check All</button>
+                      <button
+                        className="btn btn-sm"
+                        onClick={() => {
+                          api.resetOne(qDetail.id).then(() => setToast(`Re-seeded ${qDetail.id}`));
+                        }}
+                      >
+                        Reset Task
+                      </button>
+                    </div>
+                  )}
+
+                  {hint && (
+                    <div className="callout callout-warn">
+                      <strong>Hint</strong>
+                      <Markdown content={hint} />
+                    </div>
+                  )}
+                  {solution && (
+                    <div className="callout callout-ok">
+                      <strong>Solution</strong>
+                      <Markdown content={solution} />
+                    </div>
+                  )}
+                  {liveCheck && (
+                    <div className={`callout ${liveCheck.verdict === "correct" ? "callout-ok" : "callout-err"}`}>
+                      <strong>
+                        {liveCheck.verdict.toUpperCase()} — {liveCheck.earned}/{liveCheck.total} pts
+                      </strong>
+                      {liveCheck.checks?.map((c) => (
+                        <div key={c.id} className={`check-line ${c.passed ? "pass" : "fail"}`}>
+                          <span>{c.passed ? "✓" : "✗"}</span>
+                          <span>
+                            <strong>{c.desc}:</strong> {c.message}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </aside>
+
+            <div
+              className="resizer"
+              onMouseDown={() => {
+                dragging.current = true;
+                document.body.style.cursor = "col-resize";
+              }}
+            />
+
+            <section className="right-pane">
+              <div className="right-tabs">
+                <button className={`btn btn-sm ${rightTab === "terminal" ? "btn-primary" : "btn-ghost"}`} onClick={() => setRightTab("terminal")}>
+                  Root Terminal (xterm.js)
+                </button>
+                <button className={`btn btn-sm ${rightTab === "system" ? "btn-primary" : "btn-ghost"}`} onClick={() => setRightTab("system")}>
+                  System Inspector
+                </button>
+                <button className={`btn btn-sm ${rightTab === "ref" ? "btn-primary" : "btn-ghost"}`} onClick={() => setRightTab("ref")}>
+                  Quick Reference
+                </button>
+                <div className="spacer" />
+                <button
+                  className="btn btn-sm btn-ghost"
+                  onClick={() => {
+                    api.systemReset().then(() => setToast("Sandbox reset to clean baseline"));
+                  }}
+                >
+                  Reset Sandbox
+                </button>
+              </div>
+
+              {rightTab === "terminal" && <TerminalPane sessionSeed={session.seed} />}
+
+              {rightTab === "system" && sysOv && (
+                <div className="sys-box">
+                  <div className="row">
+                    <span className="pill pill-green">{sysOv.hostname}</span>
+                    <span className="pill">{sysOv.distro}</span>
+                    <span className="pill">kernel {sysOv.kernel}</span>
+                    <span className="pill pill-cyan">up {sysOv.uptime}</span>
+                    <span className={`pill ${sysOv.ufwEnabled ? "pill-green" : "pill-red"}`}>
+                      UFW: {sysOv.ufwEnabled ? "active" : "inactive"}
+                    </span>
+                  </div>
+
+                  <div>
+                    <h4 style={{ margin: "0.4rem 0" }}>Users ({sysOv.users.length})</h4>
+                    <table className="tbl">
+                      <thead><tr><th>User</th><th>UID</th><th>Home</th><th>Shell</th><th>Status</th></tr></thead>
+                      <tbody>
+                        {sysOv.users.map((u) => (
+                          <tr key={u.name}><td>{u.name}</td><td>{u.uid}</td><td>{u.home}</td><td>{u.shell}</td><td>{u.locked ? "locked" : "active"}</td></tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div>
+                    <h4 style={{ margin: "0.4rem 0" }}>Systemd Units ({sysOv.units.length})</h4>
+                    <table className="tbl">
+                      <thead><tr><th>Unit</th><th>Active</th><th>Enabled</th><th>PID</th></tr></thead>
+                      <tbody>
+                        {sysOv.units.map((u) => (
+                          <tr key={u.name}>
+                            <td>{u.name}</td>
+                            <td style={{ color: u.active === "active" ? "var(--accent-strong)" : "var(--muted)" }}>{u.active}</td>
+                            <td>{u.loadState === "masked" ? "masked" : u.enabled ? "enabled" : "disabled"}</td>
+                            <td>{u.mainPid || "-"}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div>
+                    <h4 style={{ margin: "0.4rem 0" }}>UFW Firewall Rules ({sysOv.ufwRules.length})</h4>
+                    <table className="tbl">
+                      <thead><tr><th>To</th><th>Action</th><th>From</th></tr></thead>
+                      <tbody>
+                        {sysOv.ufwRules.map((r, i) => (
+                          <tr key={i}><td>{r.to}</td><td>{r.action}</td><td>{r.from}</td></tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div>
+                    <h4 style={{ margin: "0.4rem 0" }}>Storage, LVM &amp; Mounts</h4>
+                    <table className="tbl">
+                      <thead><tr><th>Source</th><th>Target</th><th>FS</th><th>Size</th></tr></thead>
+                      <tbody>
+                        {sysOv.mounts.map((m) => (
+                          <tr key={m.target}><td>{m.source}</td><td>{m.target}</td><td>{m.fsType}</td><td>{m.sizeGb}G</td></tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              )}
+
+              {rightTab === "ref" && (
+                <div className="sys-box">
+                  <input className="input" placeholder="Search commands (useradd, chmod, lvm, ufw, nginx...)" value={refQuery} onChange={(e) => setRefQuery(e.target.value)} />
+                  <table className="tbl">
+                    <thead><tr><th>Category</th><th>Command</th><th>Purpose</th></tr></thead>
+                    <tbody>
+                      {filteredRefs.map((r, i) => (
+                        <tr key={i}>
+                          <td><span className="pill">{r.category}</span></td>
+                          <td><code>{r.cmd}</code></td>
+                          <td style={{ fontFamily: "var(--font)", color: "var(--text-2)" }}>{r.desc}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </section>
+          </div>
+        ) : (
+          // MCQ RUNNER
+          <div className="page" style={{ maxWidth: 820 }}>
+            <div className="q-strip" style={{ borderRadius: 10, border: "1px solid var(--border)", marginBottom: "1rem" }}>
+              {session.questions?.map((q, i) => (
+                <button
+                  key={q.id}
+                  className={`q-btn ${i === activeQ ? "active" : session.answers?.[q.id]?.length ? "ok" : ""}`}
+                  onClick={() => setActiveQ(i)}
+                >
+                  {i + 1}
+                </button>
+              ))}
+            </div>
+            {qDetail && (
+              <div className="card">
+                <span className="pill pill-cyan">{qDetail.domain}</span>
+                <Markdown content={qDetail.markdown} />
+                <div style={{ display: "flex", flexDirection: "column", gap: "0.55rem" }}>
+                  {qDetail.options?.map((opt, idx) => {
+                    const sel = (session.answers?.[qDetail.id] || []).includes(idx);
+                    return (
+                      <button key={idx} className={`mcq-opt ${sel ? "sel" : ""}`} onClick={() => toggleOption(idx)}>
+                        <span className="pill">{String.fromCharCode(65 + idx)}</span>
+                        <span>{opt}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+                <div className="row" style={{ marginTop: "0.75rem" }}>
+                  <button className="btn" disabled={activeQ === 0} onClick={() => setActiveQ((x) => x - 1)}>← Previous</button>
+                  <div className="spacer" />
+                  <button className="btn btn-primary" disabled={activeQ >= (session.questions?.length || 1) - 1} onClick={() => setActiveQ((x) => x + 1)}>Next →</button>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
+        {tipsOpen && (
+          <div className="modal-bg" onClick={() => setTipsOpen(false)}>
+            <div className="modal" onClick={(e) => e.stopPropagation()}>
+              <div className="row" style={{ marginBottom: "0.5rem" }}>
+                <strong>Track Cheat Sheet</strong>
+                <div className="spacer" />
+                <button className="btn btn-sm" onClick={() => setTipsOpen(false)}>Close</button>
+              </div>
+              <Markdown content={tipsMd} />
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  // ==================== RESULTS SCREEN ====================
+  if (session.state === "ended" && results) {
+    return (
+      <div className="shell">
+        <header className="topbar">
+          <div className="row"><span className="brand-badge">$_</span><strong>linux-forge Results</strong></div>
+          <div className="row">
+            <button className="btn btn-sm" onClick={() => downloadMarkdownReport(results)}>Export .md Report</button>
+            <button className="btn btn-sm btn-primary" onClick={backToLobby}>Back to Tracks</button>
+          </div>
+        </header>
+        <div className="page">
+          <div className="hero">
+            <div>
+              <span className={`pill ${results.passed ? "pill-green" : "pill-red"}`}>
+                {results.passed ? "PASSED" : "NEEDS PRACTICE"}
+              </span>
+              <h1 style={{ marginTop: "0.4rem" }}>{results.percent}% — {results.certification}</h1>
+              <p>Mode: <strong>{results.mode}</strong> · Seed: <code>{results.seed}</code> · Points: {results.earned}/{results.total} · Threshold: {results.passingScore}%</p>
+            </div>
+            <div className="kpi-strip">
+              <div className="kpi"><div className="kpi-val">{results.questions.filter((q) => q.verdict === "correct").length}/{results.questions.length}</div><div className="kpi-lbl">Passed</div></div>
+            </div>
+          </div>
+
+          <h3>Domain Breakdown</h3>
+          <div className="grid-cards" style={{ marginBottom: "1.5rem" }}>
+            {results.domains.map((d) => {
+              const p = d.total ? Math.round((d.earned * 100) / d.total) : 0;
+              return (
+                <div key={d.domain} className="card">
+                  <div className="row"><strong>{d.domain}</strong><div className="spacer" /><span className="pill">{p}%</span></div>
+                  <div className="bar"><div className="bar-fill" style={{ width: `${p}%` }} /></div>
+                  <small style={{ color: "var(--muted)" }}>{d.earned}/{d.total} pts · {Math.round(d.weightPct)}% weight</small>
+                </div>
+              );
+            })}
+          </div>
+
+          <h3>Task Review</h3>
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
+            {results.questions.map((q) => (
+              <div key={q.id} className="card">
+                <div className="row">
+                  <span className={`pill ${q.verdict === "correct" ? "pill-green" : "pill-red"}`}>{q.verdict}</span>
+                  <strong>{q.id}: {q.title}</strong>
+                  <div className="spacer" />
+                  <span className="pill">{q.earned}/{q.total} pts</span>
+                </div>
+                {q.checks?.map((c) => (
+                  <div key={c.id} className={`check-line ${c.passed ? "pass" : "fail"}`}>
+                    <span>{c.passed ? "✓" : "✗"}</span><span>{c.desc}: {c.message}</span>
+                  </div>
+                ))}
+                {q.solution && <details><summary style={{ cursor: "pointer", fontSize: "0.84rem", color: "var(--accent-strong)" }}>Show Solution</summary><Markdown content={q.solution} /></details>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // ==================== LOBBY / MODE / REFERENCE / PROGRESS ====================
+  return (
+    <div className="shell">
+      <header className="topbar">
+        <div className="row">
+          <button className="brand" onClick={() => setScreen("tracks")}>
+            <span className="brand-badge">$_</span>
+            <span>linux-forge</span>
+          </button>
+          <button className={`nav-tab ${screen === "tracks" || screen === "mode" ? "active" : ""}`} onClick={() => setScreen("tracks")}>Tracks ({info?.totalTracks || 30})</button>
+          <button className={`nav-tab ${screen === "roadmaps" ? "active" : ""}`} onClick={() => setScreen("roadmaps")}>Roadmaps</button>
+          <button className={`nav-tab ${screen === "reference" ? "active" : ""}`} onClick={() => setScreen("reference")}>Quick Reference</button>
+          <button className={`nav-tab ${screen === "progress" ? "active" : ""}`} onClick={() => setScreen("progress")}>Progress</button>
+        </div>
+        <div className="row">
+          <span className="pill pill-green">sandbox: ready (root)</span>
+          <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
+            {theme === "dark" ? "☀ Light" : "☾ Dark"}
+          </button>
+        </div>
+      </header>
+
+      <div className="page">
+        {error && <div className="callout callout-err" style={{ marginBottom: "1rem" }}>{error}</div>}
+
+        {screen === "tracks" && (
+          <>
+            <div className="hero">
+              <div>
+                <span className="pill pill-green">ALL-IN-ONE LINUX ADMINISTRATOR SIMULATOR</span>
+                <h1 style={{ marginTop: "0.5rem" }}>All-in-One Linux, Middleware, DevOps &amp; Cloud Lab</h1>
+                <p>Built from scratch with an isolated root Linux sandbox (zero Docker needed): <strong>Root Admin, Apache, Nginx, Tomcat, HAProxy, App Servers, Troubleshooting, Databases, Ansible, Terraform, AWS/GCP/Azure, Docker, K8s, GitOps &amp; Observability</strong>.</p>
+              </div>
+              <div className="kpi-strip">
+                <div className="kpi"><div className="kpi-val">{info?.totalTasks || 7222}</div><div className="kpi-lbl">Unique Labs</div></div>
+                <div className="kpi"><div className="kpi-val">{info?.totalTracks || 30}</div><div className="kpi-lbl">Tracks</div></div>
+                <div className="kpi"><div className="kpi-val">{analytics?.totalAttempts || 0}</div><div className="kpi-lbl">Runs</div></div>
+              </div>
+            </div>
+
+            <div className="row" style={{ marginBottom: "1rem" }}>
+              {["all", "beginner", "intermediate", "advanced"].map((lv) => (
+                <button key={lv} className={`chip ${levelFilter === lv ? "on" : ""}`} onClick={() => setLevelFilter(lv)}>
+                  {lv.toUpperCase()}
+                </button>
+              ))}
+              <button className="btn btn-sm" onClick={() => setScreen("roadmaps")}>Explore Career Roadmaps →</button>
+              <div className="spacer" />
+              <input className="input" placeholder="Search tracks (apache, tomcat, ansible, terraform, fix...)" value={trackQuery} onChange={(e) => setTrackQuery(e.target.value)} style={{ width: 360 }} />
+            </div>
+
+            <div className="grid-cards">
+              {filteredBanks.map((b) => {
+                const st = bestByBank[b.id];
+                const avCls = b.examType === "mcq" ? "avatar mcq" : b.id === "security-hardening" ? "avatar sec" : "avatar";
+                return (
+                  <div key={b.id} className="card">
+                    <div className="row" style={{ alignItems: "flex-start" }}>
+                      <div className={avCls}>{b.certification}</div>
+                      <div style={{ flex: 1 }}>
+                        <h2 className="card-title">{b.title}</h2>
+                        <div className="row" style={{ marginTop: "0.25rem" }}>
+                          <span className="pill">{b.questionCount} tasks</span>
+                          <span className="pill">{b.duration}</span>
+                          <span className="pill pill-cyan">{b.level || "all"}</span>
+                        </div>
+                      </div>
+                    </div>
+                    <p className="card-desc">{b.description}</p>
+                    <div className="row">
+                      {Object.entries(b.domainWeights).map(([d, w]) => (
+                        <span key={d} className="pill">{d} · {w}%</span>
+                      ))}
+                    </div>
+                    {st && (
+                      <div>
+                        <div className="row" style={{ fontSize: "0.78rem", marginBottom: "0.25rem" }}>
+                          <span>Best: <strong>{st.best}%</strong></span>
+                          <div className="spacer" />
+                          <span>{st.count} attempt{st.count === 1 ? "" : "s"}</span>
+                        </div>
+                        <div className="bar"><div className="bar-fill" style={{ width: `${st.best}%` }} /></div>
+                      </div>
+                    )}
+                    <div className="row" style={{ marginTop: "auto" }}>
+                      <span style={{ fontFamily: "var(--mono)", fontSize: "0.73rem", color: "var(--muted)" }}>pass {b.passingScore}%</span>
+                      <div className="spacer" />
+                      <button
+                        className="btn btn-primary btn-sm"
+                        onClick={() => {
+                          setSelectedBankId(b.id);
+                          setPickedDomains([]);
+                          setSeed("");
+                          setScreen("mode");
+                        }}
+                      >
+                        Launch Track →
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </>
+        )}
+
+        {screen === "roadmaps" && (
+          <>
+            <div className="hero">
+              <div>
+                <span className="pill pill-cyan">STRUCTURED LEARNING PATHS</span>
+                <h1 style={{ marginTop: "0.45rem" }}>Role-Based Career Roadmaps</h1>
+                <p>Follow guided sequences across Linux Root, Apache/Tomcat/Middleware, Troubleshooting, DevOps/Ansible/Terraform, Cloud/Kubernetes, and Security/SRE. Click any stage to jump right in.</p>
+              </div>
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+              {ROADMAPS.map((rm) => (
+                <div key={rm.id} className="card">
+                  <div className="row">
+                    <h2 className="card-title" style={{ fontSize: "1.2rem" }}>{rm.title}</h2>
+                    <span className="pill pill-green">{rm.badge}</span>
+                  </div>
+                  <p className="card-desc">{rm.summary}</p>
+                  <div className="grid-cards" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))" }}>
+                    {rm.steps.map((st, idx) => {
+                      const bank = banks.find((b) => b.id === st.trackId);
+                      const stat = bestByBank[st.trackId];
+                      return (
+                        <button
+                          key={st.trackId}
+                          type="button"
+                          className="card"
+                          style={{ textAlign: "left", cursor: "pointer", background: "var(--surface-2)", boxShadow: "none", padding: "0.9rem" }}
+                          onClick={() => {
+                            if (bank) {
+                              setSelectedBankId(bank.id);
+                              setPickedDomains([]);
+                              setSeed("");
+                              setScreen("mode");
+                            }
+                          }}
+                        >
+                          <div className="row">
+                            <span className="pill pill-cyan">Step {idx + 1}</span>
+                            {stat && <span className={`pill ${stat.passed ? "pill-green" : "pill-amber"}`}>Best {stat.best}%</span>}
+                          </div>
+                          <strong style={{ fontSize: "0.92rem", color: "var(--text)" }}>{bank?.title || st.trackId}</strong>
+                          <span style={{ fontSize: "0.78rem", color: "var(--muted)" }}>{st.note}</span>
+                          {bank && <span style={{ fontFamily: "var(--mono)", fontSize: "0.72rem", color: "var(--accent-strong)" }}>{bank.questionCount} labs →</span>}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </>
+        )}
+
+        {screen === "mode" && selectedBank && (
+          <>
+            <button className="btn btn-sm btn-ghost" onClick={() => setScreen("tracks")} style={{ marginBottom: "0.75rem" }}>← All Tracks</button>
+            <h1 style={{ margin: "0 0 0.35rem" }}>{selectedBank.title}</h1>
+            <p className="card-desc" style={{ marginBottom: "1.25rem" }}>{selectedBank.description}</p>
+
+            <div className="mode-grid">
+              <div className="mode-card rec">
+                <div className="row"><strong>Training Mode</strong><span className="pill pill-green">Recommended</span></div>
+                <div className="mode-time">Untimed</div>
+                <p className="card-desc">Hints, reference solutions, Check Task, Check All, and Reset Task unlocked.</p>
+                <button className="btn btn-primary" disabled={starting} onClick={() => startSession("training")}>
+                  {starting ? "Starting..." : "Start Training"}
+                </button>
+              </div>
+              <div className="mode-card">
+                <strong>Mastery Mode</strong>
+                <div className="mode-time">{Math.round(selectedBank.masterySec / 60)} min</div>
+                <p className="card-desc">Half-time speed drill with hints/solutions locked for muscle memory.</p>
+                <button className="btn" disabled={starting} onClick={() => startSession("mastery")}>Start Mastery</button>
+              </div>
+              <div className="mode-card">
+                <strong>Exam Simulation</strong>
+                <div className="mode-time">{Math.round(selectedBank.durationSec / 60)} min</div>
+                <p className="card-desc">Full realistic exam clock, 5-min warning, auto-grade on submit.</p>
+                <button className="btn" disabled={starting} onClick={() => startSession("exam")}>Start Exam</button>
+              </div>
+            </div>
+
+            <div className="card" style={{ marginTop: "1.25rem" }}>
+              <strong>Customize Draw (Optional)</strong>
+              <div className="row">
+                {Object.keys(selectedBank.domainWeights).map((d) => {
+                  const on = pickedDomains.includes(d);
+                  return (
+                    <button key={d} className={`chip ${on ? "on" : ""}`} onClick={() => setPickedDomains((p) => (on ? p.filter((x) => x !== d) : [...p, d]))}>
+                      {d}
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="row">
+                <label style={{ fontSize: "0.84rem" }}>Seed: <input className="input" placeholder="auto (6 hex)" value={seed} onChange={(e) => setSeed(e.target.value)} style={{ width: 150 }} /></label>
+                <label style={{ fontSize: "0.84rem", display: "flex", alignItems: "center", gap: "0.35rem" }}>
+                  <input type="checkbox" checked={adaptive} onChange={(e) => setAdaptive(e.target.checked)} /> Adaptive weak-domain boost
+                </label>
+              </div>
+            </div>
+          </>
+        )}
+
+        {screen === "reference" && (
+          <>
+            <div className="row" style={{ marginBottom: "1rem" }}>
+              <h1 style={{ margin: 0 }}>Linux Quick Reference</h1>
+              <div className="spacer" />
+              <input className="input" placeholder="Filter commands..." value={refQuery} onChange={(e) => setRefQuery(e.target.value)} style={{ width: 280 }} />
+            </div>
+            <div className="card">
+              <table className="tbl">
+                <thead><tr><th>Category</th><th>Command</th><th>Description</th></tr></thead>
+                <tbody>
+                  {filteredRefs.map((r, i) => (
+                    <tr key={i}>
+                      <td><span className="pill">{r.category}</span></td>
+                      <td><code>{r.cmd}</code></td>
+                      <td style={{ fontFamily: "var(--font)", color: "var(--text-2)" }}>{r.desc}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
+        )}
+
+        {screen === "progress" && (
+          <>
+            <div className="row" style={{ marginBottom: "1rem" }}>
+              <h1 style={{ margin: 0 }}>Progress &amp; Readiness</h1>
+              <div className="spacer" />
+              <a className="btn btn-sm" href="/api/history/export">Export JSON</a>
+              <button className="btn btn-sm" onClick={() => fileRef.current?.click()}>Import JSON</button>
+              <input ref={fileRef} type="file" accept=".json" hidden onChange={async (e) => {
+                const f = e.target.files?.[0];
+                if (!f) return;
+                const data = JSON.parse(await f.text());
+                await api.importHistory(data);
+                refresh();
+              }} />
+            </div>
+            <div className="grid-cards" style={{ marginBottom: "1.25rem" }}>
+              <div className="card"><div className="kpi-lbl">Attempts</div><div className="kpi-val">{analytics?.totalAttempts || 0}</div></div>
+              <div className="card"><div className="kpi-lbl">Pass Rate</div><div className="kpi-val">{analytics?.passRate || 0}%</div></div>
+              <div className="card"><div className="kpi-lbl">Best Score</div><div className="kpi-val">{analytics?.bestScore || 0}%</div></div>
+              <div className="card"><div className="kpi-lbl">Streak</div><div className="kpi-val">{analytics?.currentStreak || 0}</div></div>
+            </div>
+            <div className="card">
+              <strong>Attempt History</strong>
+              {history.length === 0 ? (
+                <p className="card-desc">No completed runs yet. Launch any track to start tracking mastery!</p>
+              ) : (
+                <table className="tbl">
+                  <thead><tr><th>Track</th><th>Mode</th><th>Seed</th><th>Score</th><th>Result</th></tr></thead>
+                  <tbody>
+                    {history.map((a) => (
+                      <tr key={a.id}>
+                        <td>{a.bankId}</td>
+                        <td>{a.mode}</td>
+                        <td>{a.seed}</td>
+                        <td>{a.percent}%</td>
+                        <td><span className={`pill ${a.passed ? "pill-green" : "pill-red"}`}>{a.passed ? "PASS" : "FAIL"}</span></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              )}
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}

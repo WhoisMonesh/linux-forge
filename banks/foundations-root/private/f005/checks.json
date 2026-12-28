@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group secops exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "secops"
+  },
+  {
+    "id": "u",
+    "desc": "User elena-sec exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "elena-sec"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "elena-sec",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "elena-sec in secops",
+    "kind": "user_group",
+    "points": 2,
+    "user": "elena-sec",
+    "group": "secops"
+  },
+  {
+    "id": "sp",
+    "desc": "elena-sec in sudo",
+    "kind": "user_group",
+    "points": 1,
+    "user": "elena-sec",
+    "group": "sudo"
+  }
+]

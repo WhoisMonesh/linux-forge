@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/mail.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/mail.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: mail_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/mail.yaml",
+    "contains": "name: mail_cluster"
+  }
+]

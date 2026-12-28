@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains sda2",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-lsblk.txt",
+    "contains": "sda2"
+  }
+]

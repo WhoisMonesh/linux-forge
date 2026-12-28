@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/batch.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/batch.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: batch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/batch.md",
+    "contains": "Runbook: batch"
+  }
+]

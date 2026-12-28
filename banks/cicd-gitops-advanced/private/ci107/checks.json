@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/meadow/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/meadow/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-meadow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/meadow/Jenkinsfile",
+    "contains": "Build-meadow"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/blob.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/blob.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains blob.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/blob.cf",
+    "contains": "blob.corp.internal"
+  }
+]

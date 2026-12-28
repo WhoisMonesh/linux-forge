@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/meteor.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/meteor.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: meteor",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/meteor.yaml",
+    "contains": "name: meteor"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/falco/rules.d/ci.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/falco/rules.d/ci.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Detect ci Shell",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/falco/rules.d/ci.yaml",
+    "contains": "Detect ci Shell"
+  }
+]

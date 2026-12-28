@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/backup/crown.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/backup/crown.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tar -czf /var/backups/crown.tar.gz /etc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/backup/crown.sh",
+    "contains": "tar -czf /var/backups/crown.tar.gz /etc"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/backup/crown.sh"
+  }
+]

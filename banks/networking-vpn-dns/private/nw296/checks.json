@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/onyx.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/onyx.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet onyx_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/onyx.nft",
+    "contains": "table inet onyx_filter"
+  }
+]

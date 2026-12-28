@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/boot.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/boot.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: boot-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/boot.yaml",
+    "contains": "name: boot-scale"
+  }
+]

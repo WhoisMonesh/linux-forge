@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/oxide.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/oxide.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet oxide_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/oxide.nft",
+    "contains": "table inet oxide_filter"
+  }
+]

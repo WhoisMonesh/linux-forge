@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/auto.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/auto.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: auto-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/auto.yaml",
+    "contains": "id: auto-up"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/conf-available/rewrite-flags.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/rewrite-flags.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains https://flags.corp.internal/",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/conf-available/rewrite-flags.conf",
+    "contains": "https://flags.corp.internal/"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-flag.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-flag.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: flag-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-flag.yaml",
+    "contains": "name: flag-strict"
+  }
+]

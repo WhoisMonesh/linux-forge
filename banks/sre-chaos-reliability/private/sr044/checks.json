@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/gql.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/gql.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/gql.yaml",
+    "contains": "name: kill-gql"
+  }
+]

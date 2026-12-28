@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/batch.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/batch.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-batch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/batch.yaml",
+    "contains": "name: pool-batch"
+  }
+]

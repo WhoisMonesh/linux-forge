@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/falco/rules.d/evt.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/falco/rules.d/evt.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Detect evt Shell",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/falco/rules.d/evt.yaml",
+    "contains": "Detect evt Shell"
+  }
+]

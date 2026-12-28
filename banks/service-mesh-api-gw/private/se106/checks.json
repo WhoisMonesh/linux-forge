@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-gql.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-gql.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: gql-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-gql.yaml",
+    "contains": "name: gql-strict"
+  }
+]

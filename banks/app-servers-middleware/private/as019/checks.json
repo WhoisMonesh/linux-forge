@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/dashboard.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/dashboard.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8519",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/dashboard.cfg",
+    "contains": "8519"
+  }
+]

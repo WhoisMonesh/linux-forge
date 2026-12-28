@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/helix.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/helix.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:helix')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/helix.py",
+    "contains": "import sys; print('ok:helix')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/helix.py"
+  }
+]

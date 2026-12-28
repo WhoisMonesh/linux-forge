@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/form.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/form.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=form,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/form.ldif",
+    "contains": "uid=form,ou=users"
+  }
+]

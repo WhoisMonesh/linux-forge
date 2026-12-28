@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/alpha.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/alpha.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet alpha_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/alpha.nft",
+    "contains": "table inet alpha_filter"
+  }
+]

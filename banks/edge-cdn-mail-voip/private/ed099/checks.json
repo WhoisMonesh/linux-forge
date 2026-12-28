@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/dovecot/conf.d/90-fin.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/dovecot/conf.d/90-fin.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains namespace fin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/dovecot/conf.d/90-fin.conf",
+    "contains": "namespace fin"
+  }
+]

@@ -1,0 +1,4507 @@
+{
+  "id": "web-troubleshooting",
+  "title": "Web Server & Middleware Troubleshooting",
+  "certification": "WEB-FIX",
+  "track": "Troubleshooting",
+  "level": "advanced",
+  "description": "320 unique break/fix incident labs: pre-seeded broken Nginx, Apache, TLS, and Tomcat configs covering 502/504 errors, syntax failures, weak TLS, and JVM OOM.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "502 & Upstream Errors": 25,
+    "Syntax & Config Outages": 25,
+    "TLS & Security Break/Fix": 25,
+    "Tomcat & App Break/Fix": 25
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "fix-web-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "wt001",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (accounts)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt002",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (admin)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt003",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (analytics)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt004",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (api)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt005",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (assets)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt006",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (audit)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt007",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (auth)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt008",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (billing)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt009",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (blog)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt010",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (booking)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt011",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (cart)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt012",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (catalog)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt013",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (cdn)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt014",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (chat)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt015",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (checkout)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt016",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (cms)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt017",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (config)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt018",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (crm)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt019",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (dashboard)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt020",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (data)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt021",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (docs)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt022",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (downloads)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt023",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (email)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt024",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (erp)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt025",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (events)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt026",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (export)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt027",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (feed)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt028",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (files)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt029",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (finance)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt030",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (flags)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt031",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (forms)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt032",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (forum)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt033",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (fraud)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt034",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (gateway)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt035",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (geo)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt036",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (graphql)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt037",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (grpc)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt038",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (helpdesk)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt039",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (hr)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt040",
+      "title": "Fix Nginx 502 Bad Gateway Upstream (identity)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt041",
+      "title": "Fix Nginx 504 Gateway Timeout (accounts)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt042",
+      "title": "Fix Nginx 504 Gateway Timeout (admin)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt043",
+      "title": "Fix Nginx 504 Gateway Timeout (analytics)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt044",
+      "title": "Fix Nginx 504 Gateway Timeout (api)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt045",
+      "title": "Fix Nginx 504 Gateway Timeout (assets)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt046",
+      "title": "Fix Nginx 504 Gateway Timeout (audit)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt047",
+      "title": "Fix Nginx 504 Gateway Timeout (auth)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt048",
+      "title": "Fix Nginx 504 Gateway Timeout (billing)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt049",
+      "title": "Fix Nginx 504 Gateway Timeout (blog)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt050",
+      "title": "Fix Nginx 504 Gateway Timeout (booking)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt051",
+      "title": "Fix Nginx 504 Gateway Timeout (cart)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt052",
+      "title": "Fix Nginx 504 Gateway Timeout (catalog)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt053",
+      "title": "Fix Nginx 504 Gateway Timeout (cdn)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt054",
+      "title": "Fix Nginx 504 Gateway Timeout (chat)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt055",
+      "title": "Fix Nginx 504 Gateway Timeout (checkout)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt056",
+      "title": "Fix Nginx 504 Gateway Timeout (cms)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt057",
+      "title": "Fix Nginx 504 Gateway Timeout (config)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt058",
+      "title": "Fix Nginx 504 Gateway Timeout (crm)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt059",
+      "title": "Fix Nginx 504 Gateway Timeout (dashboard)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt060",
+      "title": "Fix Nginx 504 Gateway Timeout (data)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt061",
+      "title": "Fix Nginx 504 Gateway Timeout (docs)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt062",
+      "title": "Fix Nginx 504 Gateway Timeout (downloads)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt063",
+      "title": "Fix Nginx 504 Gateway Timeout (email)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt064",
+      "title": "Fix Nginx 504 Gateway Timeout (erp)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt065",
+      "title": "Fix Nginx 504 Gateway Timeout (events)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt066",
+      "title": "Fix Nginx 504 Gateway Timeout (export)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt067",
+      "title": "Fix Nginx 504 Gateway Timeout (feed)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt068",
+      "title": "Fix Nginx 504 Gateway Timeout (files)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt069",
+      "title": "Fix Nginx 504 Gateway Timeout (finance)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt070",
+      "title": "Fix Nginx 504 Gateway Timeout (flags)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt071",
+      "title": "Fix Nginx 504 Gateway Timeout (forms)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt072",
+      "title": "Fix Nginx 504 Gateway Timeout (forum)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt073",
+      "title": "Fix Nginx 504 Gateway Timeout (fraud)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt074",
+      "title": "Fix Nginx 504 Gateway Timeout (gateway)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt075",
+      "title": "Fix Nginx 504 Gateway Timeout (geo)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt076",
+      "title": "Fix Nginx 504 Gateway Timeout (graphql)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt077",
+      "title": "Fix Nginx 504 Gateway Timeout (grpc)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt078",
+      "title": "Fix Nginx 504 Gateway Timeout (helpdesk)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt079",
+      "title": "Fix Nginx 504 Gateway Timeout (hr)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt080",
+      "title": "Fix Nginx 504 Gateway Timeout (identity)",
+      "domain": "502 & Upstream Errors",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt081",
+      "title": "Fix Apache Invalid Directive Syntax (accounts)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt082",
+      "title": "Fix Apache Invalid Directive Syntax (admin)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt083",
+      "title": "Fix Apache Invalid Directive Syntax (analytics)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt084",
+      "title": "Fix Apache Invalid Directive Syntax (api)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt085",
+      "title": "Fix Apache Invalid Directive Syntax (assets)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt086",
+      "title": "Fix Apache Invalid Directive Syntax (audit)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt087",
+      "title": "Fix Apache Invalid Directive Syntax (auth)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt088",
+      "title": "Fix Apache Invalid Directive Syntax (billing)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt089",
+      "title": "Fix Apache Invalid Directive Syntax (blog)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt090",
+      "title": "Fix Apache Invalid Directive Syntax (booking)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt091",
+      "title": "Fix Apache Invalid Directive Syntax (cart)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt092",
+      "title": "Fix Apache Invalid Directive Syntax (catalog)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt093",
+      "title": "Fix Apache Invalid Directive Syntax (cdn)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt094",
+      "title": "Fix Apache Invalid Directive Syntax (chat)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt095",
+      "title": "Fix Apache Invalid Directive Syntax (checkout)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt096",
+      "title": "Fix Apache Invalid Directive Syntax (cms)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt097",
+      "title": "Fix Apache Invalid Directive Syntax (config)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt098",
+      "title": "Fix Apache Invalid Directive Syntax (crm)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt099",
+      "title": "Fix Apache Invalid Directive Syntax (dashboard)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt100",
+      "title": "Fix Apache Invalid Directive Syntax (data)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt101",
+      "title": "Fix Apache Invalid Directive Syntax (docs)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt102",
+      "title": "Fix Apache Invalid Directive Syntax (downloads)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt103",
+      "title": "Fix Apache Invalid Directive Syntax (email)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt104",
+      "title": "Fix Apache Invalid Directive Syntax (erp)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt105",
+      "title": "Fix Apache Invalid Directive Syntax (events)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt106",
+      "title": "Fix Apache Invalid Directive Syntax (export)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt107",
+      "title": "Fix Apache Invalid Directive Syntax (feed)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt108",
+      "title": "Fix Apache Invalid Directive Syntax (files)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt109",
+      "title": "Fix Apache Invalid Directive Syntax (finance)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt110",
+      "title": "Fix Apache Invalid Directive Syntax (flags)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt111",
+      "title": "Fix Apache Invalid Directive Syntax (forms)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt112",
+      "title": "Fix Apache Invalid Directive Syntax (forum)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt113",
+      "title": "Fix Apache Invalid Directive Syntax (fraud)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt114",
+      "title": "Fix Apache Invalid Directive Syntax (gateway)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt115",
+      "title": "Fix Apache Invalid Directive Syntax (geo)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt116",
+      "title": "Fix Apache Invalid Directive Syntax (graphql)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt117",
+      "title": "Fix Apache Invalid Directive Syntax (grpc)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt118",
+      "title": "Fix Apache Invalid Directive Syntax (helpdesk)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt119",
+      "title": "Fix Apache Invalid Directive Syntax (hr)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt120",
+      "title": "Fix Apache Invalid Directive Syntax (identity)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt121",
+      "title": "Fix Nginx Broken Brace/Directive (accounts)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt122",
+      "title": "Fix Nginx Broken Brace/Directive (admin)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt123",
+      "title": "Fix Nginx Broken Brace/Directive (analytics)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt124",
+      "title": "Fix Nginx Broken Brace/Directive (api)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt125",
+      "title": "Fix Nginx Broken Brace/Directive (assets)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt126",
+      "title": "Fix Nginx Broken Brace/Directive (audit)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt127",
+      "title": "Fix Nginx Broken Brace/Directive (auth)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt128",
+      "title": "Fix Nginx Broken Brace/Directive (billing)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt129",
+      "title": "Fix Nginx Broken Brace/Directive (blog)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt130",
+      "title": "Fix Nginx Broken Brace/Directive (booking)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt131",
+      "title": "Fix Nginx Broken Brace/Directive (cart)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt132",
+      "title": "Fix Nginx Broken Brace/Directive (catalog)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt133",
+      "title": "Fix Nginx Broken Brace/Directive (cdn)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt134",
+      "title": "Fix Nginx Broken Brace/Directive (chat)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt135",
+      "title": "Fix Nginx Broken Brace/Directive (checkout)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt136",
+      "title": "Fix Nginx Broken Brace/Directive (cms)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt137",
+      "title": "Fix Nginx Broken Brace/Directive (config)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt138",
+      "title": "Fix Nginx Broken Brace/Directive (crm)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt139",
+      "title": "Fix Nginx Broken Brace/Directive (dashboard)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt140",
+      "title": "Fix Nginx Broken Brace/Directive (data)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt141",
+      "title": "Fix Nginx Broken Brace/Directive (docs)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt142",
+      "title": "Fix Nginx Broken Brace/Directive (downloads)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt143",
+      "title": "Fix Nginx Broken Brace/Directive (email)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt144",
+      "title": "Fix Nginx Broken Brace/Directive (erp)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt145",
+      "title": "Fix Nginx Broken Brace/Directive (events)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt146",
+      "title": "Fix Nginx Broken Brace/Directive (export)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt147",
+      "title": "Fix Nginx Broken Brace/Directive (feed)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt148",
+      "title": "Fix Nginx Broken Brace/Directive (files)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt149",
+      "title": "Fix Nginx Broken Brace/Directive (finance)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt150",
+      "title": "Fix Nginx Broken Brace/Directive (flags)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt151",
+      "title": "Fix Nginx Broken Brace/Directive (forms)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt152",
+      "title": "Fix Nginx Broken Brace/Directive (forum)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt153",
+      "title": "Fix Nginx Broken Brace/Directive (fraud)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt154",
+      "title": "Fix Nginx Broken Brace/Directive (gateway)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt155",
+      "title": "Fix Nginx Broken Brace/Directive (geo)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt156",
+      "title": "Fix Nginx Broken Brace/Directive (graphql)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt157",
+      "title": "Fix Nginx Broken Brace/Directive (grpc)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt158",
+      "title": "Fix Nginx Broken Brace/Directive (helpdesk)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt159",
+      "title": "Fix Nginx Broken Brace/Directive (hr)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt160",
+      "title": "Fix Nginx Broken Brace/Directive (identity)",
+      "domain": "Syntax & Config Outages",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt161",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (accounts)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt162",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (admin)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt163",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (analytics)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt164",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (api)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt165",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (assets)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt166",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (audit)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt167",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (auth)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt168",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (billing)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt169",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (blog)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt170",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (booking)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt171",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (cart)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt172",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (catalog)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt173",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (cdn)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt174",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (chat)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt175",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (checkout)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt176",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (cms)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt177",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (config)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt178",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (crm)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt179",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (dashboard)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt180",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (data)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt181",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (docs)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt182",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (downloads)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt183",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (email)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt184",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (erp)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt185",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (events)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt186",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (export)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt187",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (feed)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt188",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (files)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt189",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (finance)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt190",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (flags)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt191",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (forms)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt192",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (forum)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt193",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (fraud)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt194",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (gateway)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt195",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (geo)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt196",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (graphql)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt197",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (grpc)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt198",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (helpdesk)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt199",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (hr)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt200",
+      "title": "Fix Weak TLSv1.0 Protocol Outage (identity)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt201",
+      "title": "Fix Apache SSL Disabled Flag (accounts)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt202",
+      "title": "Fix Apache SSL Disabled Flag (admin)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt203",
+      "title": "Fix Apache SSL Disabled Flag (analytics)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt204",
+      "title": "Fix Apache SSL Disabled Flag (api)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt205",
+      "title": "Fix Apache SSL Disabled Flag (assets)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt206",
+      "title": "Fix Apache SSL Disabled Flag (audit)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt207",
+      "title": "Fix Apache SSL Disabled Flag (auth)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt208",
+      "title": "Fix Apache SSL Disabled Flag (billing)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt209",
+      "title": "Fix Apache SSL Disabled Flag (blog)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt210",
+      "title": "Fix Apache SSL Disabled Flag (booking)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt211",
+      "title": "Fix Apache SSL Disabled Flag (cart)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt212",
+      "title": "Fix Apache SSL Disabled Flag (catalog)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt213",
+      "title": "Fix Apache SSL Disabled Flag (cdn)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt214",
+      "title": "Fix Apache SSL Disabled Flag (chat)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt215",
+      "title": "Fix Apache SSL Disabled Flag (checkout)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt216",
+      "title": "Fix Apache SSL Disabled Flag (cms)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt217",
+      "title": "Fix Apache SSL Disabled Flag (config)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt218",
+      "title": "Fix Apache SSL Disabled Flag (crm)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt219",
+      "title": "Fix Apache SSL Disabled Flag (dashboard)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt220",
+      "title": "Fix Apache SSL Disabled Flag (data)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt221",
+      "title": "Fix Apache SSL Disabled Flag (docs)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt222",
+      "title": "Fix Apache SSL Disabled Flag (downloads)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt223",
+      "title": "Fix Apache SSL Disabled Flag (email)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt224",
+      "title": "Fix Apache SSL Disabled Flag (erp)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt225",
+      "title": "Fix Apache SSL Disabled Flag (events)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt226",
+      "title": "Fix Apache SSL Disabled Flag (export)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt227",
+      "title": "Fix Apache SSL Disabled Flag (feed)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt228",
+      "title": "Fix Apache SSL Disabled Flag (files)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt229",
+      "title": "Fix Apache SSL Disabled Flag (finance)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt230",
+      "title": "Fix Apache SSL Disabled Flag (flags)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt231",
+      "title": "Fix Apache SSL Disabled Flag (forms)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt232",
+      "title": "Fix Apache SSL Disabled Flag (forum)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt233",
+      "title": "Fix Apache SSL Disabled Flag (fraud)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt234",
+      "title": "Fix Apache SSL Disabled Flag (gateway)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt235",
+      "title": "Fix Apache SSL Disabled Flag (geo)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt236",
+      "title": "Fix Apache SSL Disabled Flag (graphql)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt237",
+      "title": "Fix Apache SSL Disabled Flag (grpc)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt238",
+      "title": "Fix Apache SSL Disabled Flag (helpdesk)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt239",
+      "title": "Fix Apache SSL Disabled Flag (hr)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt240",
+      "title": "Fix Apache SSL Disabled Flag (identity)",
+      "domain": "TLS & Security Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt241",
+      "title": "Fix Tomcat Wrong Shutdown Port (accounts)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt242",
+      "title": "Fix Tomcat Wrong Shutdown Port (admin)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt243",
+      "title": "Fix Tomcat Wrong Shutdown Port (analytics)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt244",
+      "title": "Fix Tomcat Wrong Shutdown Port (api)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt245",
+      "title": "Fix Tomcat Wrong Shutdown Port (assets)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt246",
+      "title": "Fix Tomcat Wrong Shutdown Port (audit)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt247",
+      "title": "Fix Tomcat Wrong Shutdown Port (auth)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt248",
+      "title": "Fix Tomcat Wrong Shutdown Port (billing)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt249",
+      "title": "Fix Tomcat Wrong Shutdown Port (blog)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt250",
+      "title": "Fix Tomcat Wrong Shutdown Port (booking)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt251",
+      "title": "Fix Tomcat Wrong Shutdown Port (cart)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt252",
+      "title": "Fix Tomcat Wrong Shutdown Port (catalog)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt253",
+      "title": "Fix Tomcat Wrong Shutdown Port (cdn)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt254",
+      "title": "Fix Tomcat Wrong Shutdown Port (chat)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt255",
+      "title": "Fix Tomcat Wrong Shutdown Port (checkout)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt256",
+      "title": "Fix Tomcat Wrong Shutdown Port (cms)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt257",
+      "title": "Fix Tomcat Wrong Shutdown Port (config)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt258",
+      "title": "Fix Tomcat Wrong Shutdown Port (crm)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt259",
+      "title": "Fix Tomcat Wrong Shutdown Port (dashboard)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt260",
+      "title": "Fix Tomcat Wrong Shutdown Port (data)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt261",
+      "title": "Fix Tomcat Wrong Shutdown Port (docs)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt262",
+      "title": "Fix Tomcat Wrong Shutdown Port (downloads)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt263",
+      "title": "Fix Tomcat Wrong Shutdown Port (email)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt264",
+      "title": "Fix Tomcat Wrong Shutdown Port (erp)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt265",
+      "title": "Fix Tomcat Wrong Shutdown Port (events)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt266",
+      "title": "Fix Tomcat Wrong Shutdown Port (export)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt267",
+      "title": "Fix Tomcat Wrong Shutdown Port (feed)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt268",
+      "title": "Fix Tomcat Wrong Shutdown Port (files)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt269",
+      "title": "Fix Tomcat Wrong Shutdown Port (finance)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt270",
+      "title": "Fix Tomcat Wrong Shutdown Port (flags)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt271",
+      "title": "Fix Tomcat Wrong Shutdown Port (forms)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt272",
+      "title": "Fix Tomcat Wrong Shutdown Port (forum)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt273",
+      "title": "Fix Tomcat Wrong Shutdown Port (fraud)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt274",
+      "title": "Fix Tomcat Wrong Shutdown Port (gateway)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt275",
+      "title": "Fix Tomcat Wrong Shutdown Port (geo)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt276",
+      "title": "Fix Tomcat Wrong Shutdown Port (graphql)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt277",
+      "title": "Fix Tomcat Wrong Shutdown Port (grpc)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt278",
+      "title": "Fix Tomcat Wrong Shutdown Port (helpdesk)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt279",
+      "title": "Fix Tomcat Wrong Shutdown Port (hr)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt280",
+      "title": "Fix Tomcat Wrong Shutdown Port (identity)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt281",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (accounts)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt282",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (admin)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt283",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (analytics)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt284",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (api)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt285",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (assets)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt286",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (audit)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt287",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (auth)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt288",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (billing)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt289",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (blog)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt290",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (booking)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt291",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (cart)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt292",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (catalog)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt293",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (cdn)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt294",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (chat)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt295",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (checkout)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt296",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (cms)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt297",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (config)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt298",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (crm)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt299",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (dashboard)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt300",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (data)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt301",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (docs)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt302",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (downloads)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt303",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (email)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt304",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (erp)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt305",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (events)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt306",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (export)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt307",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (feed)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt308",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (files)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt309",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (finance)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt310",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (flags)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt311",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (forms)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt312",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (forum)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt313",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (fraud)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt314",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (gateway)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt315",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (geo)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt316",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (graphql)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt317",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (grpc)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt318",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (helpdesk)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt319",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (hr)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "wt320",
+      "title": "Fix Tomcat Insufficient 64m Heap OOM (identity)",
+      "domain": "Tomcat & App Break/Fix",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Web Troubleshooting Guide",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    }
+  ]
+}

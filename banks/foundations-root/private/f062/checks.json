@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/auth-svc -> /srv/releases/auth-svc/v2.4.1",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/auth-svc",
+    "target": "/srv/releases/auth-svc/v2.4.1"
+  }
+]

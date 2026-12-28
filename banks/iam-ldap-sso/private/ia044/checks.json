@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/gql.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/gql.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=gql,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/gql.ldif",
+    "contains": "uid=gql,ou=users"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mysql/mysql.conf.d/downloads.cnf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/downloads.cnf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains # downloads",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mysql/mysql.conf.d/downloads.cnf",
+    "contains": "# downloads"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/tls_certbot.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/tls_certbot.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: tls_certbot",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/tls_certbot.yml",
+    "contains": "role_name: tls_certbot"
+  }
+]

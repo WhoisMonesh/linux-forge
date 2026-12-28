@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/crm.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/crm.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_crm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/crm.conf",
+    "contains": "allow_crm"
+  }
+]

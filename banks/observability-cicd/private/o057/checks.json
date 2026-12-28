@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/k8s-deploy.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/k8s-deploy.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: k8s-deploy",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/k8s-deploy.yml",
+    "contains": "name: k8s-deploy"
+  }
+]

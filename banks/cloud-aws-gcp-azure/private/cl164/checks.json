@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/lens.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/lens.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:lens@prod-proj.iam.gservice",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/lens.yaml",
+    "contains": "serviceAccount:lens@prod-proj.iam.gserviceaccount.com"
+  }
+]

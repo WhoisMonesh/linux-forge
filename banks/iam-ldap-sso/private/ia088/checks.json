@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/cron.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/cron.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains CRON.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/cron.conf",
+    "contains": "CRON.INTERNAL"
+  }
+]

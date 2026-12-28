@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/nova.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/nova.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet nova_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/nova.nft",
+    "contains": "table inet nova_filter"
+  }
+]

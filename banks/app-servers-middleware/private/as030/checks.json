@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/flags.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/flags.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8530",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/flags.cfg",
+    "contains": "8530"
+  }
+]

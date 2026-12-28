@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/svc-watch.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/svc-watch.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains systemctl is-active",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/svc-watch.sh",
+    "contains": "systemctl is-active"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/svc-watch.sh"
+  }
+]

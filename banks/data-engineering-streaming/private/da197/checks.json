@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/bill.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/bill.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains bill_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/bill.sql",
+    "contains": "bill_logs"
+  }
+]

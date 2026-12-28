@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/theta.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/theta.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:theta@prod-proj.iam.gservic",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/theta.yaml",
+    "contains": "serviceAccount:theta@prod-proj.iam.gserviceaccount.com"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-hr exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-hr"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: hr",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-hr",
+    "contains": "service: hr"
+  }
+]

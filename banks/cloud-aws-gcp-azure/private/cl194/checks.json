@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/cedar.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/cedar.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgcedarlf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/cedar.bicep",
+    "contains": "stgcedarlf"
+  }
+]

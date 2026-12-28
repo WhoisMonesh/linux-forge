@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-analytics/conf/tomcat-users.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-analytics/conf/tomcat-users.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains username=\"deploy-analytics\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-analytics/conf/tomcat-users.xml",
+    "contains": "username=\"deploy-analytics\""
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/opt/tomcat-analytics/conf/tomcat-users.xml",
+    "mode": "0600"
+  }
+]

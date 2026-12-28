@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/iam.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/iam.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains iam_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/iam.sql",
+    "contains": "iam_logs"
+  }
+]

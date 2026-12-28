@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/auth.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/auth.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: auth",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/auth.yaml",
+    "contains": "service: auth"
+  }
+]

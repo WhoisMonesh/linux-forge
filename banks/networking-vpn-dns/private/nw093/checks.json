@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/harbor.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/harbor.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains harbor.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/harbor.corefile",
+    "contains": "harbor.local:53"
+  }
+]

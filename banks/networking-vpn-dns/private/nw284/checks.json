@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/lens.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/lens.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet lens_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/lens.nft",
+    "contains": "table inet lens_filter"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/fin.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/fin.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: fin-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/fin.yaml",
+    "contains": "name: fin-svc"
+  }
+]

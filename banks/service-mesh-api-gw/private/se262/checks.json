@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/bus.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/bus.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: bus-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/bus.yaml",
+    "contains": "id: bus-up"
+  }
+]

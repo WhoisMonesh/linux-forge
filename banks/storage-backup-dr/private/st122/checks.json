@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mdadm/conf.d/map.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mdadm/conf.d/map.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /dev/md/map",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mdadm/conf.d/map.conf",
+    "contains": "/dev/md/map"
+  }
+]

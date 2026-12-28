@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/etl.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/etl.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: etl-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/etl.yaml",
+    "contains": "name: etl-svc"
+  }
+]

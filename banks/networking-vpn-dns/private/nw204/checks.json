@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keepalived/conf.d/ember.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keepalived/conf.d/ember.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 10.60.24.254",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keepalived/conf.d/ember.conf",
+    "contains": "10.60.24.254"
+  }
+]

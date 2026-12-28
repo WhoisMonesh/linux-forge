@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/varnish/vcl.d/erp.vcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/varnish/vcl.d/erp.vcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8804",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/varnish/vcl.d/erp.vcl",
+    "contains": "8804"
+  }
+]

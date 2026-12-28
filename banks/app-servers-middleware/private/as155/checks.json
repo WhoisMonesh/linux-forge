@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/geo.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/geo.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8655",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/geo.py",
+    "contains": "8655"
+  }
+]

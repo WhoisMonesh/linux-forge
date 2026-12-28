@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/srv/research exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/srv/research"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:res-team",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/srv/research",
+    "owner": "root:res-team"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 2770",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/srv/research",
+    "mode": "2770"
+  }
+]

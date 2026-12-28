@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/var/tmp/uploads exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/var/tmp/uploads"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:www-data",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/var/tmp/uploads",
+    "owner": "root:www-data"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 1777",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/var/tmp/uploads",
+    "mode": "1777"
+  }
+]

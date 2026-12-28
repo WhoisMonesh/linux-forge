@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_elk created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_elk"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_indices created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_indices"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/lib/elastic",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/lib/elastic"
+  }
+]

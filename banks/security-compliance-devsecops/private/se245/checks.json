@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/mail exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/mail"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/mail",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/mail",
+    "contains": "/usr/local/bin/mail"
+  }
+]

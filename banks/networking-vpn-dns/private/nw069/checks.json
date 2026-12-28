@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/apex.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/apex.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains apex.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/apex.corefile",
+    "contains": "apex.local:53"
+  }
+]

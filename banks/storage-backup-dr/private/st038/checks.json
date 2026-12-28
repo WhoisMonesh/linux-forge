@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/flag.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/flag.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/flag",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/flag.conf",
+    "contains": "tank/flag"
+  }
+]

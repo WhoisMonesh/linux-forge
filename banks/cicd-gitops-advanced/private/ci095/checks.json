@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/horizon/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/horizon/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-horizon",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/horizon/Jenkinsfile",
+    "contains": "Build-horizon"
+  }
+]

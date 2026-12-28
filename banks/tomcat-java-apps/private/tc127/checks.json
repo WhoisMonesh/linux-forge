@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-auth/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-auth/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/authDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-auth/conf/context.xml",
+    "contains": "name=\"jdbc/authDS\""
+  }
+]

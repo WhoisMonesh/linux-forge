@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/hr.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/hr.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-hr",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/hr.json",
+    "contains": "cdc-hr"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/chat.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/chat.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/chat.js",
+    "contains": "http://localhost/chat"
+  }
+]

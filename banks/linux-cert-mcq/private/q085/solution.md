@@ -1,0 +1,1 @@
+**Explanation:** Idempotent text management.

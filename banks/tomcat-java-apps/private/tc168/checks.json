@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-legal/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-legal/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/legalDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-legal/conf/context.xml",
+    "contains": "name=\"jdbc/legalDS\""
+  }
+]

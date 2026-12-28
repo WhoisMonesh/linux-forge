@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-form.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-form.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9439",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-form.socket",
+    "contains": "ListenStream=9439"
+  }
+]

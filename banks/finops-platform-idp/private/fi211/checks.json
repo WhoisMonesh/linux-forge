@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/crm.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/crm.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-crm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/crm.yaml",
+    "contains": "name: pool-crm"
+  }
+]

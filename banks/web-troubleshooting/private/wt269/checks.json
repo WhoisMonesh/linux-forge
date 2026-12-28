@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed port=\"0\"",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/opt/tomcat-fix-finance/conf/server.xml",
+    "contains": "port=\"0\"",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Contains Connector port=\"8080\"",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/opt/tomcat-fix-finance/conf/server.xml",
+    "contains": "Connector port=\"8080\""
+  }
+]

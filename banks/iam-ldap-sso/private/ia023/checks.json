@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/cms.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/cms.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=cms,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/cms.ldif",
+    "contains": "uid=cms,ou=users"
+  }
+]

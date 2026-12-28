@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/hook.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/hook.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=hook,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/hook.ldif",
+    "contains": "uid=hook,ou=users"
+  }
+]

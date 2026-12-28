@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/loki-promtail/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/loki-promtail/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains loki-promtail:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/loki-promtail/docker-compose.yml",
+    "contains": "loki-promtail:"
+  }
+]

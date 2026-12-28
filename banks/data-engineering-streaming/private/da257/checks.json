@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/bak.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/bak.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-bak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/bak.json",
+    "contains": "cdc-bak"
+  }
+]

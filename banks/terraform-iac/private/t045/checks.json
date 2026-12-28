@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/eks_version.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/eks_version.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"eks_version\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/eks_version.tf",
+    "contains": "variable \"eks_version\""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/app.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/app.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/app.conf",
+    "contains": "allow_app"
+  }
+]

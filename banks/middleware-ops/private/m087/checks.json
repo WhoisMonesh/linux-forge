@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/disk-watch exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/disk-watch"
+  },
+  {
+    "id": "body",
+    "desc": "Contains */10 * * * * root /usr/local/bin/disk-wa",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/disk-watch",
+    "contains": "*/10 * * * * root /usr/local/bin/disk-watch.sh"
+  }
+]

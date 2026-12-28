@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_art created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_art"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_builds created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_builds"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /srv/artifacts",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/srv/artifacts"
+  }
+]

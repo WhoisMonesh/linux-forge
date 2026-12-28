@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/ha.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/ha.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/ha",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/ha.js",
+    "contains": "http://localhost/ha"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/kernel.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/kernel.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet kernel_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/kernel.nft",
+    "contains": "table inet kernel_filter"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/db exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/db"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/db",
+    "contains": "/usr/local/bin/db"
+  }
+]

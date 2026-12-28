@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/beta.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/beta.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet beta_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/beta.nft",
+    "contains": "table inet beta_filter"
+  }
+]

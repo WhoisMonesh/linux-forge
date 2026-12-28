@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/img.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/img.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_img",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/img.conf",
+    "contains": "allow_img"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "i",
+    "desc": "Immutable bit +i set",
+    "kind": "file_attr",
+    "points": 6,
+    "path": "/etc/cluster-id.txt",
+    "contains": "i"
+  }
+]

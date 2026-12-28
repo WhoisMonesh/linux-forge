@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/jade.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/jade.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgjadelf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/jade.bicep",
+    "contains": "stgjadelf"
+  }
+]

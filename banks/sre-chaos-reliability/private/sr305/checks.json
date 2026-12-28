@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/kiosk.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/kiosk.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: kiosk",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/kiosk.md",
+    "contains": "Game Day: kiosk"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/dns.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/dns.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: dns-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/dns.yaml",
+    "contains": "id: dns-up"
+  }
+]

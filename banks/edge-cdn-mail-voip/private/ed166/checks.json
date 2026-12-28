@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/geo.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/geo.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_geo",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/geo.conf",
+    "contains": "allow_geo"
+  }
+]

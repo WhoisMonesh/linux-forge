@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/api.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/api.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: api-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/api.yaml",
+    "contains": "name: api-db"
+  }
+]

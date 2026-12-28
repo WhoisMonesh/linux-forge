@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-auth.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-auth.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice auth",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-auth.slice",
+    "contains": "Description=Slice auth"
+  }
+]

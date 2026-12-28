@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-adm.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-adm.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice adm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-adm.slice",
+    "contains": "Description=Slice adm"
+  }
+]

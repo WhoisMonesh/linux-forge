@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_etl created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_etl"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_stage created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_stage"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /srv/etl-stage",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/srv/etl-stage"
+  }
+]

@@ -1,0 +1,4227 @@
+{
+  "id": "cicd-gitops-advanced",
+  "title": "CI/CD Pipelines, Argo CD & GitOps",
+  "certification": "GITOPS",
+  "track": "CI/CD & GitOps",
+  "level": "advanced",
+  "description": "300 unique practical labs across GitLab CI, declarative Jenkinsfiles, Argo CD Applications, Flux Kustomizations, and Trivy supply-chain security gates.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "GitLab CI/CD": 20,
+    "Jenkins Pipelines": 20,
+    "Argo CD & Flux GitOps": 40,
+    "Supply Chain & Security": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "gitops-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "ci001",
+      "title": "GitLab CI Pipeline for alpha",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci002",
+      "title": "GitLab CI Pipeline for beta",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci003",
+      "title": "GitLab CI Pipeline for gamma",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci004",
+      "title": "GitLab CI Pipeline for delta",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci005",
+      "title": "GitLab CI Pipeline for epsilon",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci006",
+      "title": "GitLab CI Pipeline for zeta",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci007",
+      "title": "GitLab CI Pipeline for theta",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci008",
+      "title": "GitLab CI Pipeline for omega",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci009",
+      "title": "GitLab CI Pipeline for apex",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci010",
+      "title": "GitLab CI Pipeline for atlas",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci011",
+      "title": "GitLab CI Pipeline for beacon",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci012",
+      "title": "GitLab CI Pipeline for bridge",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci013",
+      "title": "GitLab CI Pipeline for carbon",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci014",
+      "title": "GitLab CI Pipeline for cedar",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci015",
+      "title": "GitLab CI Pipeline for cipher",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci016",
+      "title": "GitLab CI Pipeline for cloud",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci017",
+      "title": "GitLab CI Pipeline for cobalt",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci018",
+      "title": "GitLab CI Pipeline for comet",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci019",
+      "title": "GitLab CI Pipeline for core",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci020",
+      "title": "GitLab CI Pipeline for crown",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci021",
+      "title": "GitLab CI Pipeline for drift",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci022",
+      "title": "GitLab CI Pipeline for echo",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci023",
+      "title": "GitLab CI Pipeline for edge",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci024",
+      "title": "GitLab CI Pipeline for ember",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci025",
+      "title": "GitLab CI Pipeline for falcon",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci026",
+      "title": "GitLab CI Pipeline for fiber",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci027",
+      "title": "GitLab CI Pipeline for flare",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci028",
+      "title": "GitLab CI Pipeline for forge",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci029",
+      "title": "GitLab CI Pipeline for frost",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci030",
+      "title": "GitLab CI Pipeline for fusion",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci031",
+      "title": "GitLab CI Pipeline for glide",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci032",
+      "title": "GitLab CI Pipeline for granite",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci033",
+      "title": "GitLab CI Pipeline for harbor",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci034",
+      "title": "GitLab CI Pipeline for helix",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci035",
+      "title": "GitLab CI Pipeline for horizon",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci036",
+      "title": "GitLab CI Pipeline for iron",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci037",
+      "title": "GitLab CI Pipeline for jade",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci038",
+      "title": "GitLab CI Pipeline for jet",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci039",
+      "title": "GitLab CI Pipeline for kernel",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci040",
+      "title": "GitLab CI Pipeline for kite",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci041",
+      "title": "GitLab CI Pipeline for lantern",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci042",
+      "title": "GitLab CI Pipeline for lattice",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci043",
+      "title": "GitLab CI Pipeline for legacy",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci044",
+      "title": "GitLab CI Pipeline for lens",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci045",
+      "title": "GitLab CI Pipeline for lunar",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci046",
+      "title": "GitLab CI Pipeline for matrix",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci047",
+      "title": "GitLab CI Pipeline for meadow",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci048",
+      "title": "GitLab CI Pipeline for mercury",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci049",
+      "title": "GitLab CI Pipeline for mesh",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci050",
+      "title": "GitLab CI Pipeline for meteor",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci051",
+      "title": "GitLab CI Pipeline for nexus",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci052",
+      "title": "GitLab CI Pipeline for nimbus",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci053",
+      "title": "GitLab CI Pipeline for node",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci054",
+      "title": "GitLab CI Pipeline for nova",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci055",
+      "title": "GitLab CI Pipeline for oasis",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci056",
+      "title": "GitLab CI Pipeline for onyx",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci057",
+      "title": "GitLab CI Pipeline for orbit",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci058",
+      "title": "GitLab CI Pipeline for origin",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci059",
+      "title": "GitLab CI Pipeline for oxide",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci060",
+      "title": "GitLab CI Pipeline for peak",
+      "domain": "GitLab CI/CD",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci061",
+      "title": "Jenkinsfile Pipeline for alpha",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci062",
+      "title": "Jenkinsfile Pipeline for beta",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci063",
+      "title": "Jenkinsfile Pipeline for gamma",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci064",
+      "title": "Jenkinsfile Pipeline for delta",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci065",
+      "title": "Jenkinsfile Pipeline for epsilon",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci066",
+      "title": "Jenkinsfile Pipeline for zeta",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci067",
+      "title": "Jenkinsfile Pipeline for theta",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci068",
+      "title": "Jenkinsfile Pipeline for omega",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci069",
+      "title": "Jenkinsfile Pipeline for apex",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci070",
+      "title": "Jenkinsfile Pipeline for atlas",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci071",
+      "title": "Jenkinsfile Pipeline for beacon",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci072",
+      "title": "Jenkinsfile Pipeline for bridge",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci073",
+      "title": "Jenkinsfile Pipeline for carbon",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci074",
+      "title": "Jenkinsfile Pipeline for cedar",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci075",
+      "title": "Jenkinsfile Pipeline for cipher",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci076",
+      "title": "Jenkinsfile Pipeline for cloud",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci077",
+      "title": "Jenkinsfile Pipeline for cobalt",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci078",
+      "title": "Jenkinsfile Pipeline for comet",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci079",
+      "title": "Jenkinsfile Pipeline for core",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci080",
+      "title": "Jenkinsfile Pipeline for crown",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci081",
+      "title": "Jenkinsfile Pipeline for drift",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci082",
+      "title": "Jenkinsfile Pipeline for echo",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci083",
+      "title": "Jenkinsfile Pipeline for edge",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci084",
+      "title": "Jenkinsfile Pipeline for ember",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci085",
+      "title": "Jenkinsfile Pipeline for falcon",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci086",
+      "title": "Jenkinsfile Pipeline for fiber",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci087",
+      "title": "Jenkinsfile Pipeline for flare",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci088",
+      "title": "Jenkinsfile Pipeline for forge",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci089",
+      "title": "Jenkinsfile Pipeline for frost",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci090",
+      "title": "Jenkinsfile Pipeline for fusion",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci091",
+      "title": "Jenkinsfile Pipeline for glide",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci092",
+      "title": "Jenkinsfile Pipeline for granite",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci093",
+      "title": "Jenkinsfile Pipeline for harbor",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci094",
+      "title": "Jenkinsfile Pipeline for helix",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci095",
+      "title": "Jenkinsfile Pipeline for horizon",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci096",
+      "title": "Jenkinsfile Pipeline for iron",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci097",
+      "title": "Jenkinsfile Pipeline for jade",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci098",
+      "title": "Jenkinsfile Pipeline for jet",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci099",
+      "title": "Jenkinsfile Pipeline for kernel",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci100",
+      "title": "Jenkinsfile Pipeline for kite",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci101",
+      "title": "Jenkinsfile Pipeline for lantern",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci102",
+      "title": "Jenkinsfile Pipeline for lattice",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci103",
+      "title": "Jenkinsfile Pipeline for legacy",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci104",
+      "title": "Jenkinsfile Pipeline for lens",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci105",
+      "title": "Jenkinsfile Pipeline for lunar",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci106",
+      "title": "Jenkinsfile Pipeline for matrix",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci107",
+      "title": "Jenkinsfile Pipeline for meadow",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci108",
+      "title": "Jenkinsfile Pipeline for mercury",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci109",
+      "title": "Jenkinsfile Pipeline for mesh",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci110",
+      "title": "Jenkinsfile Pipeline for meteor",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci111",
+      "title": "Jenkinsfile Pipeline for nexus",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci112",
+      "title": "Jenkinsfile Pipeline for nimbus",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci113",
+      "title": "Jenkinsfile Pipeline for node",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci114",
+      "title": "Jenkinsfile Pipeline for nova",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci115",
+      "title": "Jenkinsfile Pipeline for oasis",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci116",
+      "title": "Jenkinsfile Pipeline for onyx",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci117",
+      "title": "Jenkinsfile Pipeline for orbit",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci118",
+      "title": "Jenkinsfile Pipeline for origin",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci119",
+      "title": "Jenkinsfile Pipeline for oxide",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci120",
+      "title": "Jenkinsfile Pipeline for peak",
+      "domain": "Jenkins Pipelines",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci121",
+      "title": "Argo CD Application CR for alpha",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci122",
+      "title": "Argo CD Application CR for beta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci123",
+      "title": "Argo CD Application CR for gamma",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci124",
+      "title": "Argo CD Application CR for delta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci125",
+      "title": "Argo CD Application CR for epsilon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci126",
+      "title": "Argo CD Application CR for zeta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci127",
+      "title": "Argo CD Application CR for theta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci128",
+      "title": "Argo CD Application CR for omega",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci129",
+      "title": "Argo CD Application CR for apex",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci130",
+      "title": "Argo CD Application CR for atlas",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci131",
+      "title": "Argo CD Application CR for beacon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci132",
+      "title": "Argo CD Application CR for bridge",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci133",
+      "title": "Argo CD Application CR for carbon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci134",
+      "title": "Argo CD Application CR for cedar",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci135",
+      "title": "Argo CD Application CR for cipher",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci136",
+      "title": "Argo CD Application CR for cloud",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci137",
+      "title": "Argo CD Application CR for cobalt",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci138",
+      "title": "Argo CD Application CR for comet",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci139",
+      "title": "Argo CD Application CR for core",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci140",
+      "title": "Argo CD Application CR for crown",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci141",
+      "title": "Argo CD Application CR for drift",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci142",
+      "title": "Argo CD Application CR for echo",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci143",
+      "title": "Argo CD Application CR for edge",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci144",
+      "title": "Argo CD Application CR for ember",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci145",
+      "title": "Argo CD Application CR for falcon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci146",
+      "title": "Argo CD Application CR for fiber",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci147",
+      "title": "Argo CD Application CR for flare",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci148",
+      "title": "Argo CD Application CR for forge",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci149",
+      "title": "Argo CD Application CR for frost",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci150",
+      "title": "Argo CD Application CR for fusion",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci151",
+      "title": "Argo CD Application CR for glide",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci152",
+      "title": "Argo CD Application CR for granite",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci153",
+      "title": "Argo CD Application CR for harbor",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci154",
+      "title": "Argo CD Application CR for helix",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci155",
+      "title": "Argo CD Application CR for horizon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci156",
+      "title": "Argo CD Application CR for iron",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci157",
+      "title": "Argo CD Application CR for jade",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci158",
+      "title": "Argo CD Application CR for jet",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci159",
+      "title": "Argo CD Application CR for kernel",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci160",
+      "title": "Argo CD Application CR for kite",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci161",
+      "title": "Argo CD Application CR for lantern",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci162",
+      "title": "Argo CD Application CR for lattice",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci163",
+      "title": "Argo CD Application CR for legacy",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci164",
+      "title": "Argo CD Application CR for lens",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci165",
+      "title": "Argo CD Application CR for lunar",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci166",
+      "title": "Argo CD Application CR for matrix",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci167",
+      "title": "Argo CD Application CR for meadow",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci168",
+      "title": "Argo CD Application CR for mercury",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci169",
+      "title": "Argo CD Application CR for mesh",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci170",
+      "title": "Argo CD Application CR for meteor",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci171",
+      "title": "Argo CD Application CR for nexus",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci172",
+      "title": "Argo CD Application CR for nimbus",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci173",
+      "title": "Argo CD Application CR for node",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci174",
+      "title": "Argo CD Application CR for nova",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci175",
+      "title": "Argo CD Application CR for oasis",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci176",
+      "title": "Argo CD Application CR for onyx",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci177",
+      "title": "Argo CD Application CR for orbit",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci178",
+      "title": "Argo CD Application CR for origin",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci179",
+      "title": "Argo CD Application CR for oxide",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci180",
+      "title": "Argo CD Application CR for peak",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci181",
+      "title": "Flux Kustomization CR for alpha",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci182",
+      "title": "Flux Kustomization CR for beta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci183",
+      "title": "Flux Kustomization CR for gamma",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci184",
+      "title": "Flux Kustomization CR for delta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci185",
+      "title": "Flux Kustomization CR for epsilon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci186",
+      "title": "Flux Kustomization CR for zeta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci187",
+      "title": "Flux Kustomization CR for theta",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci188",
+      "title": "Flux Kustomization CR for omega",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci189",
+      "title": "Flux Kustomization CR for apex",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci190",
+      "title": "Flux Kustomization CR for atlas",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci191",
+      "title": "Flux Kustomization CR for beacon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci192",
+      "title": "Flux Kustomization CR for bridge",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci193",
+      "title": "Flux Kustomization CR for carbon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci194",
+      "title": "Flux Kustomization CR for cedar",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci195",
+      "title": "Flux Kustomization CR for cipher",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci196",
+      "title": "Flux Kustomization CR for cloud",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci197",
+      "title": "Flux Kustomization CR for cobalt",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci198",
+      "title": "Flux Kustomization CR for comet",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci199",
+      "title": "Flux Kustomization CR for core",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci200",
+      "title": "Flux Kustomization CR for crown",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci201",
+      "title": "Flux Kustomization CR for drift",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci202",
+      "title": "Flux Kustomization CR for echo",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci203",
+      "title": "Flux Kustomization CR for edge",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci204",
+      "title": "Flux Kustomization CR for ember",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci205",
+      "title": "Flux Kustomization CR for falcon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci206",
+      "title": "Flux Kustomization CR for fiber",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci207",
+      "title": "Flux Kustomization CR for flare",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci208",
+      "title": "Flux Kustomization CR for forge",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci209",
+      "title": "Flux Kustomization CR for frost",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci210",
+      "title": "Flux Kustomization CR for fusion",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci211",
+      "title": "Flux Kustomization CR for glide",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci212",
+      "title": "Flux Kustomization CR for granite",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci213",
+      "title": "Flux Kustomization CR for harbor",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci214",
+      "title": "Flux Kustomization CR for helix",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci215",
+      "title": "Flux Kustomization CR for horizon",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci216",
+      "title": "Flux Kustomization CR for iron",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci217",
+      "title": "Flux Kustomization CR for jade",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci218",
+      "title": "Flux Kustomization CR for jet",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci219",
+      "title": "Flux Kustomization CR for kernel",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci220",
+      "title": "Flux Kustomization CR for kite",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci221",
+      "title": "Flux Kustomization CR for lantern",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci222",
+      "title": "Flux Kustomization CR for lattice",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci223",
+      "title": "Flux Kustomization CR for legacy",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci224",
+      "title": "Flux Kustomization CR for lens",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci225",
+      "title": "Flux Kustomization CR for lunar",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci226",
+      "title": "Flux Kustomization CR for matrix",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci227",
+      "title": "Flux Kustomization CR for meadow",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci228",
+      "title": "Flux Kustomization CR for mercury",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci229",
+      "title": "Flux Kustomization CR for mesh",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci230",
+      "title": "Flux Kustomization CR for meteor",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci231",
+      "title": "Flux Kustomization CR for nexus",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci232",
+      "title": "Flux Kustomization CR for nimbus",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci233",
+      "title": "Flux Kustomization CR for node",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci234",
+      "title": "Flux Kustomization CR for nova",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci235",
+      "title": "Flux Kustomization CR for oasis",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci236",
+      "title": "Flux Kustomization CR for onyx",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci237",
+      "title": "Flux Kustomization CR for orbit",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci238",
+      "title": "Flux Kustomization CR for origin",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci239",
+      "title": "Flux Kustomization CR for oxide",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci240",
+      "title": "Flux Kustomization CR for peak",
+      "domain": "Argo CD & Flux GitOps",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci241",
+      "title": "Trivy Security Gate Config for alpha",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci242",
+      "title": "Trivy Security Gate Config for beta",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci243",
+      "title": "Trivy Security Gate Config for gamma",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci244",
+      "title": "Trivy Security Gate Config for delta",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci245",
+      "title": "Trivy Security Gate Config for epsilon",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci246",
+      "title": "Trivy Security Gate Config for zeta",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci247",
+      "title": "Trivy Security Gate Config for theta",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci248",
+      "title": "Trivy Security Gate Config for omega",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci249",
+      "title": "Trivy Security Gate Config for apex",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci250",
+      "title": "Trivy Security Gate Config for atlas",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci251",
+      "title": "Trivy Security Gate Config for beacon",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci252",
+      "title": "Trivy Security Gate Config for bridge",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci253",
+      "title": "Trivy Security Gate Config for carbon",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci254",
+      "title": "Trivy Security Gate Config for cedar",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci255",
+      "title": "Trivy Security Gate Config for cipher",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci256",
+      "title": "Trivy Security Gate Config for cloud",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci257",
+      "title": "Trivy Security Gate Config for cobalt",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci258",
+      "title": "Trivy Security Gate Config for comet",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci259",
+      "title": "Trivy Security Gate Config for core",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci260",
+      "title": "Trivy Security Gate Config for crown",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci261",
+      "title": "Trivy Security Gate Config for drift",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci262",
+      "title": "Trivy Security Gate Config for echo",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci263",
+      "title": "Trivy Security Gate Config for edge",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci264",
+      "title": "Trivy Security Gate Config for ember",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci265",
+      "title": "Trivy Security Gate Config for falcon",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci266",
+      "title": "Trivy Security Gate Config for fiber",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci267",
+      "title": "Trivy Security Gate Config for flare",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci268",
+      "title": "Trivy Security Gate Config for forge",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci269",
+      "title": "Trivy Security Gate Config for frost",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci270",
+      "title": "Trivy Security Gate Config for fusion",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci271",
+      "title": "Trivy Security Gate Config for glide",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci272",
+      "title": "Trivy Security Gate Config for granite",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci273",
+      "title": "Trivy Security Gate Config for harbor",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci274",
+      "title": "Trivy Security Gate Config for helix",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci275",
+      "title": "Trivy Security Gate Config for horizon",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci276",
+      "title": "Trivy Security Gate Config for iron",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci277",
+      "title": "Trivy Security Gate Config for jade",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci278",
+      "title": "Trivy Security Gate Config for jet",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci279",
+      "title": "Trivy Security Gate Config for kernel",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci280",
+      "title": "Trivy Security Gate Config for kite",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci281",
+      "title": "Trivy Security Gate Config for lantern",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci282",
+      "title": "Trivy Security Gate Config for lattice",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci283",
+      "title": "Trivy Security Gate Config for legacy",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci284",
+      "title": "Trivy Security Gate Config for lens",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci285",
+      "title": "Trivy Security Gate Config for lunar",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci286",
+      "title": "Trivy Security Gate Config for matrix",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci287",
+      "title": "Trivy Security Gate Config for meadow",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci288",
+      "title": "Trivy Security Gate Config for mercury",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci289",
+      "title": "Trivy Security Gate Config for mesh",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci290",
+      "title": "Trivy Security Gate Config for meteor",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci291",
+      "title": "Trivy Security Gate Config for nexus",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci292",
+      "title": "Trivy Security Gate Config for nimbus",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci293",
+      "title": "Trivy Security Gate Config for node",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci294",
+      "title": "Trivy Security Gate Config for nova",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci295",
+      "title": "Trivy Security Gate Config for oasis",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci296",
+      "title": "Trivy Security Gate Config for onyx",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci297",
+      "title": "Trivy Security Gate Config for orbit",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci298",
+      "title": "Trivy Security Gate Config for origin",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci299",
+      "title": "Trivy Security Gate Config for oxide",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "ci300",
+      "title": "Trivy Security Gate Config for peak",
+      "domain": "Supply Chain & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitOps & CI/CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    }
+  ]
+}

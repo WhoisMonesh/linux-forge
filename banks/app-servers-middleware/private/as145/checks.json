@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/events.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/events.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8645",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/events.py",
+    "contains": "8645"
+  }
+]

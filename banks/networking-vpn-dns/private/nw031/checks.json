@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/bind/zones/db.glide.internal exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/bind/zones/db.glide.internal"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 10.50.31.10",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/bind/zones/db.glide.internal",
+    "contains": "10.50.31.10"
+  }
+]

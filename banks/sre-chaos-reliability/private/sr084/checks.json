@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/cli.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/cli.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/cli",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/cli.js",
+    "contains": "http://localhost/cli"
+  }
+]

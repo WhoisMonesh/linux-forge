@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/dns_ttl.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/dns_ttl.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"dns_ttl\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/dns_ttl.tf",
+    "contains": "variable \"dns_ttl\""
+  }
+]

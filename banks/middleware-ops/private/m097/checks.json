@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/audit-export exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/audit-export"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 30 2 * * * root /usr/local/bin/audit-exp",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/audit-export",
+    "contains": "30 2 * * * root /usr/local/bin/audit-export.sh"
+  }
+]

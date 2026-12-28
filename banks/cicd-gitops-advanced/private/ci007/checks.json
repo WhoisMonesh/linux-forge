@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/gitlab/theta/.gitlab-ci.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/gitlab/theta/.gitlab-ci.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains test_theta:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/gitlab/theta/.gitlab-ci.yml",
+    "contains": "test_theta:"
+  }
+]

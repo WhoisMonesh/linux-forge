@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/ruby-worker/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/ruby-worker/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM ruby:3.3-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/ruby-worker/Dockerfile",
+    "contains": "FROM ruby:3.3-alpine"
+  }
+]

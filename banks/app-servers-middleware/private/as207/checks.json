@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pm2/auth.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pm2/auth.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8707",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pm2/auth.json",
+    "contains": "8707"
+  }
+]

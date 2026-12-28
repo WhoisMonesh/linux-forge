@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/auth.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/auth.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: auth-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/auth.yaml",
+    "contains": "name: auth-svc"
+  }
+]

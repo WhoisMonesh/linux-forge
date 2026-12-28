@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-fed.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-fed.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice fed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-fed.slice",
+    "contains": "Description=Slice fed"
+  }
+]

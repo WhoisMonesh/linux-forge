@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/meadow.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/meadow.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:meadow@prod-proj.iam.gservi",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/meadow.yaml",
+    "contains": "serviceAccount:meadow@prod-proj.iam.gserviceaccount.com"
+  }
+]

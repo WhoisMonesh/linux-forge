@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/fiber-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/fiber-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-fiber",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/fiber-lifecycle.json",
+    "contains": "expire-fiber"
+  }
+]

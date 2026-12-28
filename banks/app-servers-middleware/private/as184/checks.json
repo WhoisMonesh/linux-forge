@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/uwsgi/apps-available/erp.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/uwsgi/apps-available/erp.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8684",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/uwsgi/apps-available/erp.ini",
+    "contains": "8684"
+  }
+]

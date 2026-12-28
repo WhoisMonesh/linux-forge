@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/mail.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/mail.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-mail",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/mail.yaml",
+    "contains": "name: pool-mail"
+  }
+]

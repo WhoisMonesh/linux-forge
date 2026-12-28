@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/db.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/db.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=db,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/db.ldif",
+    "contains": "uid=db,ou=users"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/exp.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/exp.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: exp-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/exp.yaml",
+    "contains": "name: exp-db"
+  }
+]

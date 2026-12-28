@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/comet.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/comet.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: comet",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/comet.yaml",
+    "contains": "scan target: comet"
+  }
+]

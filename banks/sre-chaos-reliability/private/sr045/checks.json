@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/grpc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/grpc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/grpc.yaml",
+    "contains": "name: kill-grpc"
+  }
+]

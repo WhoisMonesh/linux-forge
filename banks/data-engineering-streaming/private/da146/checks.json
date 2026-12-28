@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/cli.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/cli.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.cli_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/cli.sql",
+    "contains": "raw.cli_events"
+  }
+]

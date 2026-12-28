@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/sites-available/media.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/sites-available/media.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ServerName media.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/media.conf",
+    "contains": "ServerName media.corp.internal"
+  }
+]

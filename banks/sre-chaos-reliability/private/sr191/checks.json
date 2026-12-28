@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/app.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/app.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/app.md",
+    "contains": "Runbook: app"
+  }
+]

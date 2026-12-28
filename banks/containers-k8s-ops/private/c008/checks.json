@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/php-fpm/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/php-fpm/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM php:8.3-fpm-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/php-fpm/Dockerfile",
+    "contains": "FROM php:8.3-fpm-alpine"
+  }
+]

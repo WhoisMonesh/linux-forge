@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/s3_bucket/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/s3_bucket/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"s3_bucket\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/s3_bucket/main.tf",
+    "contains": "module \"s3_bucket\""
+  }
+]

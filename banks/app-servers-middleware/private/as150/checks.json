@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/flags.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/flags.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8650",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/flags.py",
+    "contains": "8650"
+  }
+]

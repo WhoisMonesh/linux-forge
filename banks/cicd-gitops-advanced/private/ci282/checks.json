@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/lattice.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/lattice.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: lattice",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/lattice.yaml",
+    "contains": "scan target: lattice"
+  }
+]

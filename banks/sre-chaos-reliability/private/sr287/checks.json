@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/flow.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/flow.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: flow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/flow.md",
+    "contains": "Game Day: flow"
+  }
+]

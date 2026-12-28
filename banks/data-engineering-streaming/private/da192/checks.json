@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/arch.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/arch.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains arch_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/arch.sql",
+    "contains": "arch_logs"
+  }
+]

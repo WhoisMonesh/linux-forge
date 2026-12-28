@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/helpdesk.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/helpdesk.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8538",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/helpdesk.cfg",
+    "contains": "8538"
+  }
+]

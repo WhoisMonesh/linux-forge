@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/falco/rules.d/calc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/falco/rules.d/calc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Detect calc Shell",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/falco/rules.d/calc.yaml",
+    "contains": "Detect calc Shell"
+  }
+]

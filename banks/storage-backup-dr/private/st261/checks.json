@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/restic-boot.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/restic-boot.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restic backup /srv/boot",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/restic-boot.sh",
+    "contains": "restic backup /srv/boot"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/restic-boot.sh"
+  }
+]

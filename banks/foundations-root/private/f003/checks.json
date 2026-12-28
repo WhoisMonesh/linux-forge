@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group dba exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "dba"
+  },
+  {
+    "id": "u",
+    "desc": "User chloe-dba exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "chloe-dba"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "chloe-dba",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "chloe-dba in dba",
+    "kind": "user_group",
+    "points": 2,
+    "user": "chloe-dba",
+    "group": "dba"
+  },
+  {
+    "id": "sp",
+    "desc": "chloe-dba in sudo",
+    "kind": "user_group",
+    "points": 1,
+    "user": "chloe-dba",
+    "group": "sudo"
+  }
+]

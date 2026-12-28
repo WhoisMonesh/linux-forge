@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/evt.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/evt.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/evt/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/evt.hcl",
+    "contains": "secret/data/evt/*"
+  }
+]

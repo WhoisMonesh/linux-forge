@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/alert.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/alert.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/alert.json",
+    "contains": "alert-app"
+  }
+]

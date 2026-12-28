@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains 198.51.100.77",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-ssh-ip2.log",
+    "contains": "198.51.100.77"
+  }
+]

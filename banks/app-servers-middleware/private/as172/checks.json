@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/uwsgi/apps-available/catalog.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/uwsgi/apps-available/catalog.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8672",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/uwsgi/apps-available/catalog.ini",
+    "contains": "8672"
+  }
+]

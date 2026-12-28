@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/db-migration.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/db-migration.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: db-migration",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/db-migration.yml",
+    "contains": "name: db-migration"
+  }
+]

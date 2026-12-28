@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/rust-gw/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/rust-gw/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM rust:1.82-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/rust-gw/Dockerfile",
+    "contains": "FROM rust:1.82-alpine"
+  }
+]

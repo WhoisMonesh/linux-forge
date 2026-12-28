@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/cms.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/cms.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/cms",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/cms.exports",
+    "contains": "/srv/nfs/cms"
+  }
+]

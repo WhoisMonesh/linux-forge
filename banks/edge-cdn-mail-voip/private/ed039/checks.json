@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/flow.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/flow.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains flow.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/flow.cf",
+    "contains": "flow.corp.internal"
+  }
+]

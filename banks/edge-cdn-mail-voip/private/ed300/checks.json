@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/img.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/img.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe img",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/img.rules",
+    "contains": "Probe img"
+  }
+]

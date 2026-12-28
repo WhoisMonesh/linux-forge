@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed 16Mi",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/opt/k8s-fix/oom-dns.yaml",
+    "contains": "16Mi",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Fixed to memory: \"512Mi\"",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/opt/k8s-fix/oom-dns.yaml",
+    "contains": "memory: \"512Mi\""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/grpc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/grpc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/grpc.yaml",
+    "contains": "name: enforce-grpc"
+  }
+]

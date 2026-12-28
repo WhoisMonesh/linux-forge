@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/hr.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/hr.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=hr,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/hr.ldif",
+    "contains": "uid=hr,ou=users"
+  }
+]

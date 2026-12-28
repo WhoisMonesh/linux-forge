@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/kite-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/kite-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-kite",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/kite-lifecycle.json",
+    "contains": "expire-kite"
+  }
+]

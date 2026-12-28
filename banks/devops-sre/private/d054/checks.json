@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains DNS Servers",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-resolv.txt",
+    "contains": "DNS Servers"
+  }
+]

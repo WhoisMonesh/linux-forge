@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/fiber.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/fiber.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: fiber-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/fiber.yaml",
+    "contains": "hostname: fiber-node"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/iron.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/iron.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: iron-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/iron.yaml",
+    "contains": "hostname: iron-node"
+  }
+]

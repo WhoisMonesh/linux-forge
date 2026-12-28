@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/sites-available/orders-api.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/sites-available/orders-api.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 127.0.0.1:8101",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/sites-available/orders-api.conf",
+    "contains": "127.0.0.1:8101"
+  }
+]

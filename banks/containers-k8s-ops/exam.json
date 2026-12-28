@@ -1,0 +1,1427 @@
+{
+  "id": "containers-k8s-ops",
+  "title": "Docker, Compose & Kubernetes Ops",
+  "certification": "K8S-OPS",
+  "track": "Containers & K8s",
+  "level": "intermediate",
+  "description": "100 unique hands-on labs for hardened Dockerfiles, Docker Compose stacks, Kubernetes YAML manifests, RBAC, NetworkPolicies, and Helm v2 charts.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Dockerfiles & Runtime": 25,
+    "Docker Compose Stacks": 25,
+    "Kubernetes Manifests & Ops": 30,
+    "Helm & Registry Ops": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "k8s-ops-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "c001",
+      "title": "Non-Root Dockerfile for go-api",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c002",
+      "title": "Non-Root Dockerfile for node-web",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c003",
+      "title": "Non-Root Dockerfile for python-api",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c004",
+      "title": "Non-Root Dockerfile for rust-gw",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c005",
+      "title": "Non-Root Dockerfile for java-svc",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c006",
+      "title": "Non-Root Dockerfile for nginx-static",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c007",
+      "title": "Non-Root Dockerfile for ruby-worker",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c008",
+      "title": "Non-Root Dockerfile for php-fpm",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c009",
+      "title": "Non-Root Dockerfile for dotnet-api",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c010",
+      "title": "Non-Root Dockerfile for fluentbit",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c011",
+      "title": "Non-Root Dockerfile for prom-custom",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c012",
+      "title": "Non-Root Dockerfile for grafana-custom",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c013",
+      "title": "Non-Root Dockerfile for redis-custom",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c014",
+      "title": "Non-Root Dockerfile for postgres-ext",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c015",
+      "title": "Non-Root Dockerfile for caddy-edge",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c016",
+      "title": "Non-Root Dockerfile for traefik-gw",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c017",
+      "title": "Non-Root Dockerfile for haproxy-lb",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c018",
+      "title": "Non-Root Dockerfile for envoy-proxy",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c019",
+      "title": "Non-Root Dockerfile for alpine-tools",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c020",
+      "title": "Non-Root Dockerfile for ubuntu-ci",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c021",
+      "title": "Non-Root Dockerfile for busybox-init",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c022",
+      "title": "Non-Root Dockerfile for vector-log",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c023",
+      "title": "Non-Root Dockerfile for nats-broker",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c024",
+      "title": "Non-Root Dockerfile for minio-obj",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c025",
+      "title": "Non-Root Dockerfile for memcached",
+      "domain": "Dockerfiles & Runtime",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "c026",
+      "title": "Compose Stack Definition: api-redis",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c027",
+      "title": "Compose Stack Definition: web-nginx",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c028",
+      "title": "Compose Stack Definition: pg-pgadmin",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c029",
+      "title": "Compose Stack Definition: prom-grafana",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c030",
+      "title": "Compose Stack Definition: loki-promtail",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c031",
+      "title": "Compose Stack Definition: kafka-zk",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c032",
+      "title": "Compose Stack Definition: elastic-kibana",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c033",
+      "title": "Compose Stack Definition: vault-consul",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c034",
+      "title": "Compose Stack Definition: minio-mc",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c035",
+      "title": "Compose Stack Definition: gitlab-runner",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c036",
+      "title": "Compose Stack Definition: harbor-proxy",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c037",
+      "title": "Compose Stack Definition: jenkins-agent",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c038",
+      "title": "Compose Stack Definition: sonar-db",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c039",
+      "title": "Compose Stack Definition: sentry-redis",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c040",
+      "title": "Compose Stack Definition: keycloak-pg",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c041",
+      "title": "Compose Stack Definition: traefik-whoami",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c042",
+      "title": "Compose Stack Definition: tempo-otel",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c043",
+      "title": "Compose Stack Definition: jaeger-all",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c044",
+      "title": "Compose Stack Definition: nats-box",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c045",
+      "title": "Compose Stack Definition: rabbit-mgmt",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c046",
+      "title": "Compose Stack Definition: mongo-express",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c047",
+      "title": "Compose Stack Definition: mysql-adminer",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c048",
+      "title": "Compose Stack Definition: wordpress-mariadb",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c049",
+      "title": "Compose Stack Definition: caddy-api",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c050",
+      "title": "Compose Stack Definition: next-fastapi",
+      "domain": "Docker Compose Stacks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Docker Compose",
+          "url": "https://docs.docker.com/compose/"
+        }
+      ]
+    },
+    {
+      "id": "c051",
+      "title": "K8s Deployment: payments",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c052",
+      "title": "K8s Deployment: orders",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c053",
+      "title": "K8s Deployment: catalog",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c054",
+      "title": "K8s Deployment: auth",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c055",
+      "title": "K8s Deployment: search",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c056",
+      "title": "K8s Deployment: gateway",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c057",
+      "title": "K8s Service: payments-svc",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c058",
+      "title": "K8s Service: orders-svc",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c059",
+      "title": "K8s Service: catalog-svc",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c060",
+      "title": "K8s ConfigMap: app-cfg",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c061",
+      "title": "K8s ConfigMap: nginx-cfg",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c062",
+      "title": "K8s ConfigMap: env-cfg",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c063",
+      "title": "K8s Secret: db-creds",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c064",
+      "title": "K8s Secret: api-keys",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c065",
+      "title": "K8s Secret: tls-cert",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c066",
+      "title": "K8s StatefulSet: postgres-ss",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c067",
+      "title": "K8s StatefulSet: redis-ss",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c068",
+      "title": "K8s StatefulSet: kafka-ss",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c069",
+      "title": "K8s DaemonSet: fluentbit-ds",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c070",
+      "title": "K8s DaemonSet: node-exp-ds",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c071",
+      "title": "K8s Job: db-migrate",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c072",
+      "title": "K8s CronJob: nightly-bkp",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c073",
+      "title": "K8s NetworkPolicy: deny-all",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c074",
+      "title": "K8s NetworkPolicy: allow-web",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c075",
+      "title": "K8s ServiceAccount: ci-bot",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c076",
+      "title": "K8s Role: pod-reader",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c077",
+      "title": "K8s RoleBinding: bind-reader",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c078",
+      "title": "K8s HorizontalPodAutoscaler: api-hpa",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c079",
+      "title": "K8s PodDisruptionBudget: api-pdb",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c080",
+      "title": "K8s PersistentVolumeClaim: data-pvc",
+      "domain": "Kubernetes Manifests & Ops",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Kubernetes Docs",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ]
+    },
+    {
+      "id": "c081",
+      "title": "Helm Chart Metadata: api-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c082",
+      "title": "Helm Chart Metadata: web-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c083",
+      "title": "Helm Chart Metadata: worker-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c084",
+      "title": "Helm Chart Metadata: cron-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c085",
+      "title": "Helm Chart Metadata: ingress-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c086",
+      "title": "Helm Chart Metadata: monitoring-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c087",
+      "title": "Helm Chart Metadata: logging-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c088",
+      "title": "Helm Chart Metadata: tracing-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c089",
+      "title": "Helm Chart Metadata: vault-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c090",
+      "title": "Helm Chart Metadata: cert-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c091",
+      "title": "Helm Chart Metadata: redis-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c092",
+      "title": "Helm Chart Metadata: postgres-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c093",
+      "title": "Helm Chart Metadata: kafka-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c094",
+      "title": "Helm Chart Metadata: minio-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c095",
+      "title": "Helm Chart Metadata: keycloak-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c096",
+      "title": "Helm Chart Metadata: argocd-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c097",
+      "title": "Helm Chart Metadata: harbor-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c098",
+      "title": "Helm Chart Metadata: runner-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c099",
+      "title": "Helm Chart Metadata: canary-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    },
+    {
+      "id": "c100",
+      "title": "Helm Chart Metadata: gateway-chart",
+      "domain": "Helm & Registry Ops",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Helm Docs",
+          "url": "https://helm.sh/docs/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group release exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "release"
+  },
+  {
+    "id": "u",
+    "desc": "User kavya-rel exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "kavya-rel"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "kavya-rel",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "kavya-rel in release",
+    "kind": "user_group",
+    "points": 2,
+    "user": "kavya-rel",
+    "group": "release"
+  },
+  {
+    "id": "sp",
+    "desc": "kavya-rel in sudo",
+    "kind": "user_group",
+    "points": 1,
+    "user": "kavya-rel",
+    "group": "sudo"
+  }
+]

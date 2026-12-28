@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mysql/mysql.conf.d/dashboard.cnf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/dashboard.cnf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains # dashboard",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mysql/mysql.conf.d/dashboard.cnf",
+    "contains": "# dashboard"
+  }
+]

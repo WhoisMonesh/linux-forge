@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/istio/vs-auth.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/istio/vs-auth.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains auth.svc.cluster.local",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/istio/vs-auth.yaml",
+    "contains": "auth.svc.cluster.local"
+  }
+]

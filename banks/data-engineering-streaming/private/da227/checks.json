@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/fw.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/fw.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains fw_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/fw.sql",
+    "contains": "fw_logs"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-boot.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-boot.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: boot-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-boot.yaml",
+    "contains": "name: boot-strict"
+  }
+]

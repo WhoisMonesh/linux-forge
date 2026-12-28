@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/k3s_server.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/k3s_server.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: k3s_server",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/k3s_server.yml",
+    "contains": "role_name: k3s_server"
+  }
+]

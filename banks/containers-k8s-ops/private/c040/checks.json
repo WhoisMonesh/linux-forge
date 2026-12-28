@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/keycloak-pg/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/keycloak-pg/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains keycloak-pg:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/keycloak-pg/docker-compose.yml",
+    "contains": "keycloak-pg:"
+  }
+]

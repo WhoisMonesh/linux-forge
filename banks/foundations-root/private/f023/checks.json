@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group messaging exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "messaging"
+  },
+  {
+    "id": "u",
+    "desc": "User wendy-msg exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "wendy-msg"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /usr/sbin/nologin",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "wendy-msg",
+    "shell": "/usr/sbin/nologin"
+  },
+  {
+    "id": "m",
+    "desc": "wendy-msg in messaging",
+    "kind": "user_group",
+    "points": 2,
+    "user": "wendy-msg",
+    "group": "messaging"
+  }
+]

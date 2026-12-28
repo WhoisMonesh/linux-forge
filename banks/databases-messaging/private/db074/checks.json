@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mysql/mysql.conf.d/erp.cnf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/erp.cnf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains # erp",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mysql/mysql.conf.d/erp.cnf",
+    "contains": "# erp"
+  }
+]

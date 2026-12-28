@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/uwsgi/apps-available/cms.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/uwsgi/apps-available/cms.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8676",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/uwsgi/apps-available/cms.ini",
+    "contains": "8676"
+  }
+]

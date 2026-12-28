@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/calc.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/calc.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/calc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/calc.conf",
+    "contains": "/run/calc"
+  }
+]

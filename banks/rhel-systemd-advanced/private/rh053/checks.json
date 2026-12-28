@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-ing.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-ing.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9452",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-ing.socket",
+    "contains": "ListenStream=9452"
+  }
+]

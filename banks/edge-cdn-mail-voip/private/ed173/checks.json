@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/hr.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/hr.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_hr",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/hr.conf",
+    "contains": "allow_hr"
+  }
+]

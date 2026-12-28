@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/git_deploy.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/git_deploy.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: git_deploy",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/git_deploy.yml",
+    "contains": "role_name: git_deploy"
+  }
+]

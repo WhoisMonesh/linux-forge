@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/gw.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/gw.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-gw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/gw.yaml",
+    "contains": "name: kill-gw"
+  }
+]

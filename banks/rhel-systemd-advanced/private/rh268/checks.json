@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-chat.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-chat.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"chat\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-chat.rules",
+    "contains": "ID_SERIAL}==\"chat\""
+  }
+]

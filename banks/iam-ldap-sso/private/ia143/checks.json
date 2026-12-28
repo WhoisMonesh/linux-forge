@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sssd/conf.d/cert.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sssd/conf.d/cert.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains [domain/cert.internal]",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sssd/conf.d/cert.conf",
+    "contains": "[domain/cert.internal]"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sssd/conf.d/cert.conf",
+    "mode": "0600"
+  }
+]

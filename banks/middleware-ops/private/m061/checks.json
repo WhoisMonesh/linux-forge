@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/workers.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/workers.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains worker_processes auto;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/workers.conf",
+    "contains": "worker_processes auto;"
+  }
+]

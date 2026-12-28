@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-acct.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-acct.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"acct\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-acct.rules",
+    "contains": "ID_SERIAL}==\"acct\""
+  }
+]

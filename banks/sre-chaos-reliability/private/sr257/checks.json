@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/bak.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/bak.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: bak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/bak.md",
+    "contains": "Game Day: bak"
+  }
+]

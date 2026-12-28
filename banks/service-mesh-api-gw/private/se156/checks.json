@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/etl.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/etl.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: etl_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/etl.yaml",
+    "contains": "name: etl_cluster"
+  }
+]

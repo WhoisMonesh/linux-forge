@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/cloud.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/cloud.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgcloudlf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/cloud.bicep",
+    "contains": "stgcloudlf"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/batch.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/batch.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: batch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/batch.md",
+    "contains": "Game Day: batch"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/traefik/dynamic/email.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/traefik/dynamic/email.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8563",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/traefik/dynamic/email.yml",
+    "contains": "8563"
+  }
+]

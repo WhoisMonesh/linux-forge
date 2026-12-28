@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sudoers.d/deploy-bot exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sudoers.d/deploy-bot"
+  },
+  {
+    "id": "body",
+    "desc": "Contains deploy-bot ALL=(ALL) NOPASSWD:/usr/bin/s",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sudoers.d/deploy-bot",
+    "contains": "deploy-bot ALL=(ALL) NOPASSWD:/usr/bin/systemctl restart nginx"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0440",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sudoers.d/deploy-bot",
+    "mode": "0440"
+  }
+]

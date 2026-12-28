@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/php/8.3/fpm/pool.d/flags.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/php/8.3/fpm/pool.d/flags.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8770",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/php/8.3/fpm/pool.d/flags.conf",
+    "contains": "8770"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/vector-log/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/vector-log/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM timberio/vector:0.41",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/vector-log/Dockerfile",
+    "contains": "FROM timberio/vector:0.41"
+  }
+]

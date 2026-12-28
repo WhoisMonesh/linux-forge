@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/exp.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/exp.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-exp",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/exp.yaml",
+    "contains": "name: kill-exp"
+  }
+]

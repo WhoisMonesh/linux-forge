@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/boot_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/boot_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains boot_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/boot_dag.py",
+    "contains": "boot_pipeline"
+  }
+]

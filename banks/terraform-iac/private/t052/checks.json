@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/replica_count.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/replica_count.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"replica_count\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/replica_count.tf",
+    "contains": "variable \"replica_count\""
+  }
+]

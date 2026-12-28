@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/cms.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/cms.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-cms",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/cms.json",
+    "contains": "cdc-cms"
+  }
+]

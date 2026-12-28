@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/dns.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/dns.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-dns",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/dns.yaml",
+    "contains": "name: enforce-dns"
+  }
+]

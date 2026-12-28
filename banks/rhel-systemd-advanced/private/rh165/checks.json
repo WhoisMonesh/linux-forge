@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-fw.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-fw.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-fw.slice",
+    "contains": "Description=Slice fw"
+  }
+]

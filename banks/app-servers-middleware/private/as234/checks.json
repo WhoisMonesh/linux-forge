@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pm2/gateway.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pm2/gateway.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8734",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pm2/gateway.json",
+    "contains": "8734"
+  }
+]

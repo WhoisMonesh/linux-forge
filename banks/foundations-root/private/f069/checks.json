@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/shipping-svc -> /srv/releases/shipping-svc/v2.0.4",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/shipping-svc",
+    "target": "/srv/releases/shipping-svc/v2.0.4"
+  }
+]

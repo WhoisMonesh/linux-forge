@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/batch_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/batch_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains batch_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/batch_dag.py",
+    "contains": "batch_pipeline"
+  }
+]

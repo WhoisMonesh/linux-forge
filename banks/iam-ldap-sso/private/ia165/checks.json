@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sssd/conf.d/fw.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sssd/conf.d/fw.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains [domain/fw.internal]",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sssd/conf.d/fw.conf",
+    "contains": "[domain/fw.internal]"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sssd/conf.d/fw.conf",
+    "mode": "0600"
+  }
+]

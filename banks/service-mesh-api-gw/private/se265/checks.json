@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/cart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/cart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: cart-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/cart.yaml",
+    "contains": "id: cart-up"
+  }
+]

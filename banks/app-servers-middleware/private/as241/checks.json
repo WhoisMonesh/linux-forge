@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/php/8.3/fpm/pool.d/accounts.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/php/8.3/fpm/pool.d/accounts.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8741",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/php/8.3/fpm/pool.d/accounts.conf",
+    "contains": "8741"
+  }
+]

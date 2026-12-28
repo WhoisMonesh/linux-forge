@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/spark/run-fin.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/spark/run-fin.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains --name fin-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/spark/run-fin.sh",
+    "contains": "--name fin-job"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/data/spark/run-fin.sh"
+  }
+]

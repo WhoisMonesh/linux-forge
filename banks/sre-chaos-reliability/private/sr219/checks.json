@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/evt.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/evt.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: evt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/evt.md",
+    "contains": "Runbook: evt"
+  }
+]

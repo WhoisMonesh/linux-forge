@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/kite.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/kite.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kite",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/kite.yaml",
+    "contains": "name: kite"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group gitops exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "gitops"
+  },
+  {
+    "id": "u",
+    "desc": "User vikas-git exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "vikas-git"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "vikas-git",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "vikas-git in gitops",
+    "kind": "user_group",
+    "points": 2,
+    "user": "vikas-git",
+    "group": "gitops"
+  },
+  {
+    "id": "sp",
+    "desc": "vikas-git in docker",
+    "kind": "user_group",
+    "points": 1,
+    "user": "vikas-git",
+    "group": "docker"
+  }
+]

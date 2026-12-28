@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/hr.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/hr.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/hr",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/hr.conf",
+    "contains": "tank/hr"
+  }
+]

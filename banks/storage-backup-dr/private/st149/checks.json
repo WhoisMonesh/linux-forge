@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/crm.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/crm.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/crm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/crm.exports",
+    "contains": "/srv/nfs/crm"
+  }
+]

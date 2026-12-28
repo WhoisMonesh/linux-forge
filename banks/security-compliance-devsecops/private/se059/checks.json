@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/mail.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/mail.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package mail.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/mail.rego",
+    "contains": "package mail.authz"
+  }
+]

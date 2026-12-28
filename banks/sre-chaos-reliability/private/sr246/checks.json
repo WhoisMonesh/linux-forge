@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/map.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/map.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: map",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/map.md",
+    "contains": "Runbook: map"
+  }
+]

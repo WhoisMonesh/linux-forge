@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/finops/evt.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/finops/evt.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains team: evt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/finops/evt.yaml",
+    "contains": "team: evt"
+  }
+]

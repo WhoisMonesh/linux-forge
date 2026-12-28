@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/apex.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/apex.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet apex_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/apex.nft",
+    "contains": "table inet apex_filter"
+  }
+]

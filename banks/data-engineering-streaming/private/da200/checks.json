@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/bus.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/bus.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains bus_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/bus.sql",
+    "contains": "bus_logs"
+  }
+]

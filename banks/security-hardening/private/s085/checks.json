@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/audit/rules.d/pam.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/audit/rules.d/pam.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -w /etc/pam.d/ -p wa -k pam",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/audit/rules.d/pam.rules",
+    "contains": "-w /etc/pam.d/ -p wa -k pam"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/mesh.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/mesh.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: mesh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/mesh.yaml",
+    "contains": "name: mesh"
+  }
+]

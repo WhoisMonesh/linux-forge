@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/bus.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/bus.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package bus.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/bus.rego",
+    "contains": "package bus.authz"
+  }
+]

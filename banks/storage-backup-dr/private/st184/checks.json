@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/map.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/map.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/map",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/map.exports",
+    "contains": "/srv/nfs/map"
+  }
+]

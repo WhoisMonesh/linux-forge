@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/bak.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/bak.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bak_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/bak.yaml",
+    "contains": "name: bak_cluster"
+  }
+]

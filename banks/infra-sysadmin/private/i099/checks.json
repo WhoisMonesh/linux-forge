@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "vm.max_map_count=262144",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "vm.max_map_count",
+    "equals": "262144"
+  }
+]

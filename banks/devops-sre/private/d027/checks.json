@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/env-guard.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/env-guard.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains set -euo pipefail",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/env-guard.sh",
+    "contains": "set -euo pipefail"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/env-guard.sh"
+  }
+]

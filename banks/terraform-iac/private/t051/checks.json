@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/app_port.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/app_port.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"app_port\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/app_port.tf",
+    "contains": "variable \"app_port\""
+  }
+]

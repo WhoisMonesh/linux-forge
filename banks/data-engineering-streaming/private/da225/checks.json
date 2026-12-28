@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/flow.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/flow.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains flow_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/flow.sql",
+    "contains": "flow_logs"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group sre exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "sre"
+  },
+  {
+    "id": "u",
+    "desc": "User bruno-sre exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "bruno-sre"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "bruno-sre",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "bruno-sre in sre",
+    "kind": "user_group",
+    "points": 2,
+    "user": "bruno-sre",
+    "group": "sre"
+  },
+  {
+    "id": "sp",
+    "desc": "bruno-sre in sudo",
+    "kind": "user_group",
+    "points": 1,
+    "user": "bruno-sre",
+    "group": "sudo"
+  }
+]

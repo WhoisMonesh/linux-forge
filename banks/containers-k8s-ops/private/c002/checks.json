@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/node-web/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/node-web/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM node:22-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/node-web/Dockerfile",
+    "contains": "FROM node:22-alpine"
+  }
+]

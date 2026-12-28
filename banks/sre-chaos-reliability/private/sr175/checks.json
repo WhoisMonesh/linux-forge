@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/idx.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/idx.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: idx",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/idx.yaml",
+    "contains": "service: idx"
+  }
+]

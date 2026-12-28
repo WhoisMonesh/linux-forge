@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/ing.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/ing.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-ing",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/ing.yaml",
+    "contains": "name: enforce-ing"
+  }
+]

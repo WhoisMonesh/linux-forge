@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/gw exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/gw"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/gw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/gw",
+    "contains": "/usr/local/bin/gw"
+  }
+]

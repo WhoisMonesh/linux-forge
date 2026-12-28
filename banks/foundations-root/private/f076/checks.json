@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f",
+    "desc": "Archive exists",
+    "kind": "file_exists",
+    "points": 3,
+    "path": "/var/backups/webroot.tar.gz"
+  },
+  {
+    "id": "c",
+    "desc": "Contains index.html",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/var/backups/webroot.tar.gz",
+    "contains": "index.html"
+  }
+]

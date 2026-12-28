@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/frost.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/frost.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains frost.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/frost.corefile",
+    "contains": "frost.local:53"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/HighHTTP5xxRate.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/HighHTTP5xxRate.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: HighHTTP5xxRate",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/HighHTTP5xxRate.yml",
+    "contains": "alert: HighHTTP5xxRate"
+  }
+]

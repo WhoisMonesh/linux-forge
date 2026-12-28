@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/cart-svc -> /srv/releases/cart-svc/v3.1.2",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/cart-svc",
+    "target": "/srv/releases/cart-svc/v3.1.2"
+  }
+]

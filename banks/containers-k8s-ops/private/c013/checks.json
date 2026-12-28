@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/redis-custom/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/redis-custom/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM redis:7-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/redis-custom/Dockerfile",
+    "contains": "FROM redis:7-alpine"
+  }
+]

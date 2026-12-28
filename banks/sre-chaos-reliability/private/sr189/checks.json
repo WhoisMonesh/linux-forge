@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/alert.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/alert.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: alert",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/alert.md",
+    "contains": "Runbook: alert"
+  }
+]

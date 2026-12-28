@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sudoers.d/fw-operator exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sudoers.d/fw-operator"
+  },
+  {
+    "id": "body",
+    "desc": "Contains fw-operator ALL=(ALL) NOPASSWD:/usr/sbin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sudoers.d/fw-operator",
+    "contains": "fw-operator ALL=(ALL) NOPASSWD:/usr/sbin/ufw"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0440",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sudoers.d/fw-operator",
+    "mode": "0440"
+  }
+]

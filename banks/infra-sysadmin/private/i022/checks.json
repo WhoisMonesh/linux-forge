@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/fstab.d/mount-02.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/fstab.d/mount-02.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /mnt/store-02",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/fstab.d/mount-02.conf",
+    "contains": "/mnt/store-02"
+  }
+]

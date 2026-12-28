@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/gql.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/gql.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/gql.conf",
+    "contains": "/run/gql"
+  }
+]

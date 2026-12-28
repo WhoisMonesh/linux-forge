@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/minio-obj/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/minio-obj/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM minio/minio:latest",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/minio-obj/Dockerfile",
+    "contains": "FROM minio/minio:latest"
+  }
+]

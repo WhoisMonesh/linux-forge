@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/blob.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/blob.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains blob_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/blob.sql",
+    "contains": "blob_logs"
+  }
+]

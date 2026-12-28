@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/matrix.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/matrix.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:matrix@prod-proj.iam.gservi",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/matrix.yaml",
+    "contains": "serviceAccount:matrix@prod-proj.iam.gserviceaccount.com"
+  }
+]

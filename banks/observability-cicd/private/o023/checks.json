@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/DNSResolutionSlow.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/DNSResolutionSlow.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: DNSResolutionSlow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/DNSResolutionSlow.yml",
+    "contains": "alert: DNSResolutionSlow"
+  }
+]

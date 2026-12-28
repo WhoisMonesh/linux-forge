@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/xframe.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/xframe.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains X-Frame-Options DENY",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/xframe.conf",
+    "contains": "X-Frame-Options DENY"
+  }
+]

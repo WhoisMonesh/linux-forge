@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/opensearch/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/opensearch/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"opensearch\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/opensearch/main.tf",
+    "contains": "module \"opensearch\""
+  }
+]

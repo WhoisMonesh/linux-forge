@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/install-ufw.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/install-ufw.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ufw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/install-ufw.yml",
+    "contains": "ufw"
+  }
+]

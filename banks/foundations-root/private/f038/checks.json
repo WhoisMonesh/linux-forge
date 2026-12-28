@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/srv/analytics exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/srv/analytics"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:bi-team",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/srv/analytics",
+    "owner": "root:bi-team"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 2770",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/srv/analytics",
+    "mode": "2770"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-meta.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-meta.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9461",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-meta.socket",
+    "contains": "ListenStream=9461"
+  }
+]

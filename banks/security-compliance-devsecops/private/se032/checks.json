@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/etl.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/etl.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package etl.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/etl.rego",
+    "contains": "package etl.authz"
+  }
+]

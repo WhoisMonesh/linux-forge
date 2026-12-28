@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-acct.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-acct.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9400",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-acct.socket",
+    "contains": "ListenStream=9400"
+  }
+]

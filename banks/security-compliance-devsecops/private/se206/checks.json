@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/chat exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/chat"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/chat",
+    "contains": "/usr/local/bin/chat"
+  }
+]

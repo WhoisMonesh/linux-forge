@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/billing.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/billing.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8508",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/billing.cfg",
+    "contains": "8508"
+  }
+]

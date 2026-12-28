@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/git.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/git.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/git.conf",
+    "contains": "/run/git"
+  }
+]

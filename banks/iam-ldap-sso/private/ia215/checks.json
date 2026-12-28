@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/dns.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/dns.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains dns-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/dns.json",
+    "contains": "dns-app"
+  }
+]

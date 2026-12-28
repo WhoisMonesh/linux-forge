@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/inv.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/inv.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: inv-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/inv.yaml",
+    "contains": "name: inv-svc"
+  }
+]

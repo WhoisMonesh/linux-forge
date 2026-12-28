@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/git.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/git.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/git.js",
+    "contains": "http://localhost/git"
+  }
+]

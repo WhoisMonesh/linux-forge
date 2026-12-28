@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/adm.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/adm.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: adm_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/adm.yaml",
+    "contains": "name: adm_cluster"
+  }
+]

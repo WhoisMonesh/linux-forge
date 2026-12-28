@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/disk-alert.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/disk-alert.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains df -h",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/disk-alert.sh",
+    "contains": "df -h"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/disk-alert.sh"
+  }
+]

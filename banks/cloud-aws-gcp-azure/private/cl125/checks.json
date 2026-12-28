@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/epsilon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/epsilon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:epsilon@prod-proj.iam.gserv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/epsilon.yaml",
+    "contains": "serviceAccount:epsilon@prod-proj.iam.gserviceaccount.com"
+  }
+]

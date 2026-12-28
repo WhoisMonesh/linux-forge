@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/helm/api-chart/Chart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/helm/api-chart/Chart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: api-chart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/helm/api-chart/Chart.yaml",
+    "contains": "name: api-chart"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:dev-acl:rwx",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/pipeline.yml",
+    "contains": "u:dev-acl:rwx"
+  }
+]

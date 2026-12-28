@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/swap_setup.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/swap_setup.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: swap_setup",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/swap_setup.yml",
+    "contains": "role_name: swap_setup"
+  }
+]

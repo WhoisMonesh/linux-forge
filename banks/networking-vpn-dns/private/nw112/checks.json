@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/nimbus.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/nimbus.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains nimbus.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/nimbus.corefile",
+    "contains": "nimbus.local:53"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/bridge.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/bridge.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:bridge@prod-proj.iam.gservi",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/bridge.yaml",
+    "contains": "serviceAccount:bridge@prod-proj.iam.gserviceaccount.com"
+  }
+]

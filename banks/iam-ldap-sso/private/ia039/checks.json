@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/flow.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/flow.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=flow,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/flow.ldif",
+    "contains": "uid=flow,ou=users"
+  }
+]

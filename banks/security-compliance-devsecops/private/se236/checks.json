@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/iam exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/iam"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/iam",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/iam",
+    "contains": "/usr/local/bin/iam"
+  }
+]

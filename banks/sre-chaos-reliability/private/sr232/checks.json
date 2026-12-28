@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/gw.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/gw.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: gw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/gw.md",
+    "contains": "Runbook: gw"
+  }
+]

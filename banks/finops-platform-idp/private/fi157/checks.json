@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/evt.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/evt.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: evt-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/evt.yaml",
+    "contains": "name: evt-scale"
+  }
+]

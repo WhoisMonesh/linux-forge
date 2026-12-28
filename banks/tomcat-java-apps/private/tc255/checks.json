@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/tomcat-checkout.service exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-checkout.service"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Apache Tomcat for checkout",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-checkout.service",
+    "contains": "Description=Apache Tomcat for checkout"
+  }
+]

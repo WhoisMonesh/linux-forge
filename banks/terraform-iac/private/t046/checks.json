@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/log_retention_days.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/log_retention_days.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"log_retention_days\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/log_retention_days.tf",
+    "contains": "variable \"log_retention_days\""
+  }
+]

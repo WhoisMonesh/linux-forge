@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/redis-bgsave exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/redis-bgsave"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 2 * * * root /usr/local/bin/redis-bgsa",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/redis-bgsave",
+    "contains": "0 2 * * * root /usr/local/bin/redis-bgsave.sh"
+  }
+]

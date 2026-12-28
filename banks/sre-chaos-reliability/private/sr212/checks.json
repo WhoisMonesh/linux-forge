@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/cron.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/cron.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: cron",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/cron.md",
+    "contains": "Runbook: cron"
+  }
+]

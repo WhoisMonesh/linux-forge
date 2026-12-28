@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/git.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/git.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/git.json",
+    "contains": "cdc-git"
+  }
+]

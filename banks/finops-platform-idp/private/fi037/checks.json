@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/backstage/fin.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/backstage/fin.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains owner: team-fin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/backstage/fin.yaml",
+    "contains": "owner: team-fin"
+  }
+]

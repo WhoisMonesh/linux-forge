@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/staging-start exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/staging-start"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 7 * * 1-5 root /usr/local/bin/staging-",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/staging-start",
+    "contains": "0 7 * * 1-5 root /usr/local/bin/staging-start.sh"
+  }
+]

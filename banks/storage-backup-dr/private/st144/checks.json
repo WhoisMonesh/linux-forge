@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/chat.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/chat.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/chat.exports",
+    "contains": "/srv/nfs/chat"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mysql/mysql.conf.d/grpc.cnf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/grpc.cnf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains # grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mysql/mysql.conf.d/grpc.cnf",
+    "contains": "# grpc"
+  }
+]

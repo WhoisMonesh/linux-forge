@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/gateway.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/gateway.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8654",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/gateway.py",
+    "contains": "8654"
+  }
+]

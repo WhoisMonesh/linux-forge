@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/gateway-svc -> /srv/releases/gateway-svc/v7.3.1",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/gateway-svc",
+    "target": "/srv/releases/gateway-svc/v7.3.1"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/mesh.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/mesh.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: mesh_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/mesh.yaml",
+    "contains": "name: mesh_cluster"
+  }
+]

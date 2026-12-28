@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pm2/chat.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pm2/chat.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8714",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pm2/chat.json",
+    "contains": "8714"
+  }
+]

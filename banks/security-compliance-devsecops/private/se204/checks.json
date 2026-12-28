@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/cdn exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/cdn"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/cdn",
+    "contains": "/usr/local/bin/cdn"
+  }
+]

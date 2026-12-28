@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/cedar.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/cedar.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:cedar')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/cedar.py",
+    "contains": "import sys; print('ok:cedar')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/cedar.py"
+  }
+]

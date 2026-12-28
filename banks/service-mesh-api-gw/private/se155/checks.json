@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/edge.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/edge.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: edge_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/edge.yaml",
+    "contains": "name: edge_cluster"
+  }
+]

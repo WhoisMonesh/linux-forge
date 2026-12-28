@@ -1,0 +1,1567 @@
+{
+  "id": "infra-sysadmin",
+  "title": "Infrastructure & SysAdmin (RHCSA/LFCS)",
+  "certification": "INFRA",
+  "track": "Infrastructure",
+  "level": "intermediate",
+  "description": "110 unique hands-on labs for LVM storage, ext4/xfs fstab mounts, static DNS/hosts, UFW firewalling, and Linux kernel sysctl tuning.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Storage, LVM & Mounts": 30,
+    "Networking & DNS": 25,
+    "Firewall & SSH Hardening": 25,
+    "Kernel, Packages & System": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "infra-core-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "i001",
+      "title": "Provision LVM vg_app/lv_data (5G) at /srv/app-data",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i002",
+      "title": "Provision LVM vg_pg/lv_wal (8G) at /var/lib/pg-wal",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i003",
+      "title": "Provision LVM vg_pgdata/lv_tables (12G) at /var/lib/pg-tables",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i004",
+      "title": "Provision LVM vg_logs/lv_audit (6G) at /var/log/audit-vol",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i005",
+      "title": "Provision LVM vg_web/lv_assets (10G) at /var/www/assets",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i006",
+      "title": "Provision LVM vg_ci/lv_cache (8G) at /var/cache/ci",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i007",
+      "title": "Provision LVM vg_bkp/lv_snaps (15G) at /mnt/snapshots",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i008",
+      "title": "Provision LVM vg_elk/lv_indices (14G) at /var/lib/elastic",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i009",
+      "title": "Provision LVM vg_prom/lv_tsdb (10G) at /var/lib/prom-tsdb",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i010",
+      "title": "Provision LVM vg_minio/lv_bucket (16G) at /srv/minio-data",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i011",
+      "title": "Provision LVM vg_redis/lv_aof (4G) at /var/lib/redis-aof",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i012",
+      "title": "Provision LVM vg_kafka/lv_topics (12G) at /var/lib/kafka",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i013",
+      "title": "Provision LVM vg_rabbit/lv_mnesia (6G) at /var/lib/rabbit",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i014",
+      "title": "Provision LVM vg_docker/lv_overlay (15G) at /var/lib/docker-vol",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i015",
+      "title": "Provision LVM vg_git/lv_repos (10G) at /srv/git-repos",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i016",
+      "title": "Provision LVM vg_art/lv_builds (12G) at /srv/artifacts",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i017",
+      "title": "Provision LVM vg_ml/lv_models (14G) at /srv/models",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i018",
+      "title": "Provision LVM vg_etl/lv_stage (10G) at /srv/etl-stage",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i019",
+      "title": "Provision LVM vg_tls/lv_vault (2G) at /srv/pki-vault",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i020",
+      "title": "Provision LVM vg_tmp/lv_scratch (6G) at /mnt/scratch",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "deep",
+      "weight": 10,
+      "targetSeconds": 240,
+      "docs": [
+        {
+          "label": "LVM Admin Guide",
+          "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i021",
+      "title": "Add fstab EXT4 Mount Entry #01",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i022",
+      "title": "Add fstab XFS Mount Entry #02",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i023",
+      "title": "Add fstab EXT4 Mount Entry #03",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i024",
+      "title": "Add fstab XFS Mount Entry #04",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i025",
+      "title": "Add fstab EXT4 Mount Entry #05",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i026",
+      "title": "Add fstab XFS Mount Entry #06",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i027",
+      "title": "Add fstab EXT4 Mount Entry #07",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i028",
+      "title": "Add fstab XFS Mount Entry #08",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i029",
+      "title": "Add fstab EXT4 Mount Entry #09",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i030",
+      "title": "Add fstab XFS Mount Entry #10",
+      "domain": "Storage, LVM & Mounts",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "fstab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/fstab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "i031",
+      "title": "Register Static Host auth.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i032",
+      "title": "Register Static Host vault.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i033",
+      "title": "Register Static Host consul.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i034",
+      "title": "Register Static Host nomad.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i035",
+      "title": "Register Static Host prom.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i036",
+      "title": "Register Static Host grafana.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i037",
+      "title": "Register Static Host loki.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i038",
+      "title": "Register Static Host tempo.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i039",
+      "title": "Register Static Host jaeger.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i040",
+      "title": "Register Static Host gitlab.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i041",
+      "title": "Register Static Host jenkins.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i042",
+      "title": "Register Static Host argocd.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i043",
+      "title": "Register Static Host harbor.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i044",
+      "title": "Register Static Host nexus.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i045",
+      "title": "Register Static Host sonar.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i046",
+      "title": "Register Static Host kafka1.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i047",
+      "title": "Register Static Host kafka2.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i048",
+      "title": "Register Static Host kafka3.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i049",
+      "title": "Register Static Host pg-primary.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i050",
+      "title": "Register Static Host pg-replica.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i051",
+      "title": "Register Static Host redis1.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i052",
+      "title": "Register Static Host redis2.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i053",
+      "title": "Register Static Host minio.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i054",
+      "title": "Register Static Host elastic.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i055",
+      "title": "Register Static Host kibana.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i056",
+      "title": "Register Static Host sentry.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i057",
+      "title": "Register Static Host keycloak.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i058",
+      "title": "Register Static Host kong.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i059",
+      "title": "Register Static Host traefik.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i060",
+      "title": "Register Static Host bastion.internal",
+      "domain": "Networking & DNS",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "ip(8)",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i061",
+      "title": "Allow HTTP Web (80/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i062",
+      "title": "Allow HTTPS TLS (443/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i063",
+      "title": "Allow DNS UDP (53/udp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i064",
+      "title": "Allow NTP Time (123/udp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i065",
+      "title": "Allow PostgreSQL (5432/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i066",
+      "title": "Allow MySQL (3306/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i067",
+      "title": "Allow Redis (6379/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i068",
+      "title": "Allow MongoDB (27017/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i069",
+      "title": "Allow Prometheus (9090/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i070",
+      "title": "Allow Grafana (3000/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i071",
+      "title": "Allow Loki Logs (3100/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i072",
+      "title": "Allow Node Exporter (9100/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i073",
+      "title": "Allow Elasticsearch (9200/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i074",
+      "title": "Allow Kibana (5601/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i075",
+      "title": "Allow Kafka Broker (9092/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i076",
+      "title": "Allow RabbitMQ (5672/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i077",
+      "title": "Allow HashiCorp Vault (8200/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i078",
+      "title": "Allow Consul HTTP (8500/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i079",
+      "title": "Allow Kubernetes API (6443/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i080",
+      "title": "Allow Kubelet Metrics (10250/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i081",
+      "title": "Allow etcd Client (2379/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i082",
+      "title": "Allow etcd Peer (2380/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i083",
+      "title": "Allow App Gateway (8080/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i084",
+      "title": "Allow Alt HTTPS (8443/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i085",
+      "title": "Allow Custom SSH Bastion (2222/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i086",
+      "title": "Allow Container Registry (5000/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i087",
+      "title": "Allow MinIO S3 API (9000/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i088",
+      "title": "Allow MinIO Console (9001/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i089",
+      "title": "Allow SMTP Relay (25/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i090",
+      "title": "Allow SMTP Submission (587/tcp) in UFW",
+      "domain": "Firewall & SSH Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "i091",
+      "title": "Enable IPv4 Packet Forwarding",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i092",
+      "title": "Raise Socket Listen Backlog",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i093",
+      "title": "Lower Swappiness for DB Workloads",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i094",
+      "title": "Raise Global Open File Limit",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i095",
+      "title": "Hide Kernel Pointers from All Users",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i096",
+      "title": "Ignore All ICMP Echo Requests",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i097",
+      "title": "Ensure TCP SYN Cookies Enabled",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i098",
+      "title": "Enforce Reverse Path Filtering",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i099",
+      "title": "Raise vm.max_map_count for Elasticsearch",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i100",
+      "title": "Increase TCP Max Receive Buffer",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i101",
+      "title": "Increase TCP Max Send Buffer",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i102",
+      "title": "Shorten TCP FIN Timeout",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i103",
+      "title": "Allow Reuse of TIME_WAIT Sockets",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i104",
+      "title": "Allow Overcommit Memory for Redis",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i105",
+      "title": "Increase Inotify Watch Limit",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i106",
+      "title": "Restrict dmesg Access to Root",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i107",
+      "title": "Disable ICMP Redirect Acceptance",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i108",
+      "title": "Disable Sending ICMP Redirects",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i109",
+      "title": "Disable IPv6 Across All Interfaces",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    },
+    {
+      "id": "i110",
+      "title": "Enforce Full ASLR Memory Randomization",
+      "domain": "Kernel, Packages & System",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "sysctl(8)",
+          "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
+        }
+      ]
+    }
+  ]
+}

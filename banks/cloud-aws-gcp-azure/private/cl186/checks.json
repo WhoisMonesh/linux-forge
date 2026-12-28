@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/zeta.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/zeta.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgzetalf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/zeta.bicep",
+    "contains": "stgzetalf"
+  }
+]

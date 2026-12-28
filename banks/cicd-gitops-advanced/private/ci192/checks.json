@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/bridge.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/bridge.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bridge",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/bridge.yaml",
+    "contains": "name: bridge"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "net.ipv4.icmp_echo_ignore_all=1",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "net.ipv4.icmp_echo_ignore_all",
+    "equals": "1"
+  }
+]

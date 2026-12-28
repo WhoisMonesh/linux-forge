@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/alert.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/alert.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/alert.sql",
+    "contains": "alert_logs"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/downloads.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/downloads.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8522",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/downloads.cfg",
+    "contains": "8522"
+  }
+]

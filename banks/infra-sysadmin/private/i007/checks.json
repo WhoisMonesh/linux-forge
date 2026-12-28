@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_bkp created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_bkp"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_snaps created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_snaps"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /mnt/snapshots",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/mnt/snapshots"
+  }
+]

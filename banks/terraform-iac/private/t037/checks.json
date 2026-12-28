@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/instance_type.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/instance_type.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"instance_type\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/instance_type.tf",
+    "contains": "variable \"instance_type\""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/ssh_cidr.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/ssh_cidr.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"ssh_cidr\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/ssh_cidr.tf",
+    "contains": "variable \"ssh_cidr\""
+  }
+]

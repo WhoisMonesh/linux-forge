@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/ansible-runs.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/ansible-runs.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ansible-runs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/ansible-runs.yml",
+    "contains": "name: ansible-runs"
+  }
+]

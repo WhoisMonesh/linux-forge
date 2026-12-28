@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/inventories/perf/hosts.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/inventories/perf/hosts.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains [perf_web]",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/inventories/perf/hosts.ini",
+    "contains": "[perf_web]"
+  }
+]

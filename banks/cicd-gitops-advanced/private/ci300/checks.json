@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/peak.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/peak.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: peak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/peak.yaml",
+    "contains": "scan target: peak"
+  }
+]

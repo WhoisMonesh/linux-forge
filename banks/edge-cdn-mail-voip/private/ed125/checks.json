@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/acct.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/acct.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_acct",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/acct.conf",
+    "contains": "allow_acct"
+  }
+]

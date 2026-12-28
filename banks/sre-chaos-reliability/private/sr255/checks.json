@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/auth.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/auth.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: auth",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/auth.md",
+    "contains": "Game Day: auth"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container exporter-01 running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "exporter-01"
+  }
+]

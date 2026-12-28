@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/ha.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/ha.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ha_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/ha.sql",
+    "contains": "ha_logs"
+  }
+]

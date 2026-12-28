@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/bus.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/bus.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bus-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/bus.yaml",
+    "contains": "name: bus-db"
+  }
+]

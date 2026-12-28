@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/cron.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/cron.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cron-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/cron.yaml",
+    "contains": "name: cron-svc"
+  }
+]

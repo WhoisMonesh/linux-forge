@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/calc.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/calc.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: calc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/calc.md",
+    "contains": "Game Day: calc"
+  }
+]

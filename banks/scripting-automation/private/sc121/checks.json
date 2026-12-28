@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/logscan/alpha.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/logscan/alpha.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains grep -i error /var/log/syslog",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/logscan/alpha.sh",
+    "contains": "grep -i error /var/log/syslog"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/logscan/alpha.sh"
+  }
+]

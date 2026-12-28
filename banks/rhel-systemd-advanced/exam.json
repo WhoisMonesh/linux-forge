@@ -1,0 +1,4368 @@
+{
+  "id": "rhel-systemd-advanced",
+  "title": "Advanced Systemd, udev, tmpfiles & Tuning",
+  "certification": "SYSD-ADV",
+  "track": "Linux Internals",
+  "level": "advanced",
+  "description": "310 unique practical labs covering systemd .socket/.timer/.path/.slice units, tmpfiles.d, udev rules, and tuned profiles.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Socket Activation": 20,
+    "Path Watchers": 20,
+    "Resource Slices": 20,
+    "tmpfiles.d": 20,
+    "udev Rules": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "rhel-s-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "rh001",
+      "title": "Systemd .socket Unit: acct (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh002",
+      "title": "Systemd .socket Unit: adm (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh003",
+      "title": "Systemd .socket Unit: alert (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh004",
+      "title": "Systemd .socket Unit: api (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh005",
+      "title": "Systemd .socket Unit: app (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh006",
+      "title": "Systemd .socket Unit: arch (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh007",
+      "title": "Systemd .socket Unit: auth (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh008",
+      "title": "Systemd .socket Unit: auto (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh009",
+      "title": "Systemd .socket Unit: bak (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh010",
+      "title": "Systemd .socket Unit: batch (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh011",
+      "title": "Systemd .socket Unit: bill (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh012",
+      "title": "Systemd .socket Unit: blob (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh013",
+      "title": "Systemd .socket Unit: boot (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh014",
+      "title": "Systemd .socket Unit: bus (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh015",
+      "title": "Systemd .socket Unit: cache (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh016",
+      "title": "Systemd .socket Unit: calc (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh017",
+      "title": "Systemd .socket Unit: cart (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh018",
+      "title": "Systemd .socket Unit: cdn (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh019",
+      "title": "Systemd .socket Unit: cert (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh020",
+      "title": "Systemd .socket Unit: chat (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh021",
+      "title": "Systemd .socket Unit: ci (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh022",
+      "title": "Systemd .socket Unit: cli (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh023",
+      "title": "Systemd .socket Unit: cms (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh024",
+      "title": "Systemd .socket Unit: core (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh025",
+      "title": "Systemd .socket Unit: crm (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh026",
+      "title": "Systemd .socket Unit: cron (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh027",
+      "title": "Systemd .socket Unit: data (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh028",
+      "title": "Systemd .socket Unit: db (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh029",
+      "title": "Systemd .socket Unit: dns (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh030",
+      "title": "Systemd .socket Unit: docs (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh031",
+      "title": "Systemd .socket Unit: edge (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh032",
+      "title": "Systemd .socket Unit: etl (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh033",
+      "title": "Systemd .socket Unit: evt (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh034",
+      "title": "Systemd .socket Unit: exp (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh035",
+      "title": "Systemd .socket Unit: fed (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh036",
+      "title": "Systemd .socket Unit: file (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh037",
+      "title": "Systemd .socket Unit: fin (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh038",
+      "title": "Systemd .socket Unit: flag (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh039",
+      "title": "Systemd .socket Unit: flow (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh040",
+      "title": "Systemd .socket Unit: form (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh041",
+      "title": "Systemd .socket Unit: fw (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh042",
+      "title": "Systemd .socket Unit: geo (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh043",
+      "title": "Systemd .socket Unit: git (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh044",
+      "title": "Systemd .socket Unit: gql (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh045",
+      "title": "Systemd .socket Unit: grpc (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh046",
+      "title": "Systemd .socket Unit: gw (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh047",
+      "title": "Systemd .socket Unit: ha (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh048",
+      "title": "Systemd .socket Unit: hook (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh049",
+      "title": "Systemd .socket Unit: hr (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh050",
+      "title": "Systemd .socket Unit: iam (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh051",
+      "title": "Systemd .socket Unit: idx (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh052",
+      "title": "Systemd .socket Unit: img (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh053",
+      "title": "Systemd .socket Unit: ing (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh054",
+      "title": "Systemd .socket Unit: inv (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh055",
+      "title": "Systemd .socket Unit: job (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh056",
+      "title": "Systemd .socket Unit: key (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh057",
+      "title": "Systemd .socket Unit: kiosk (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh058",
+      "title": "Systemd .socket Unit: log (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh059",
+      "title": "Systemd .socket Unit: mail (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh060",
+      "title": "Systemd .socket Unit: map (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh061",
+      "title": "Systemd .socket Unit: mesh (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh062",
+      "title": "Systemd .socket Unit: meta (socket)",
+      "domain": "Socket Activation",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh063",
+      "title": "Systemd .path Unit: acct (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh064",
+      "title": "Systemd .path Unit: adm (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh065",
+      "title": "Systemd .path Unit: alert (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh066",
+      "title": "Systemd .path Unit: api (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh067",
+      "title": "Systemd .path Unit: app (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh068",
+      "title": "Systemd .path Unit: arch (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh069",
+      "title": "Systemd .path Unit: auth (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh070",
+      "title": "Systemd .path Unit: auto (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh071",
+      "title": "Systemd .path Unit: bak (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh072",
+      "title": "Systemd .path Unit: batch (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh073",
+      "title": "Systemd .path Unit: bill (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh074",
+      "title": "Systemd .path Unit: blob (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh075",
+      "title": "Systemd .path Unit: boot (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh076",
+      "title": "Systemd .path Unit: bus (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh077",
+      "title": "Systemd .path Unit: cache (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh078",
+      "title": "Systemd .path Unit: calc (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh079",
+      "title": "Systemd .path Unit: cart (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh080",
+      "title": "Systemd .path Unit: cdn (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh081",
+      "title": "Systemd .path Unit: cert (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh082",
+      "title": "Systemd .path Unit: chat (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh083",
+      "title": "Systemd .path Unit: ci (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh084",
+      "title": "Systemd .path Unit: cli (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh085",
+      "title": "Systemd .path Unit: cms (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh086",
+      "title": "Systemd .path Unit: core (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh087",
+      "title": "Systemd .path Unit: crm (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh088",
+      "title": "Systemd .path Unit: cron (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh089",
+      "title": "Systemd .path Unit: data (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh090",
+      "title": "Systemd .path Unit: db (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh091",
+      "title": "Systemd .path Unit: dns (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh092",
+      "title": "Systemd .path Unit: docs (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh093",
+      "title": "Systemd .path Unit: edge (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh094",
+      "title": "Systemd .path Unit: etl (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh095",
+      "title": "Systemd .path Unit: evt (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh096",
+      "title": "Systemd .path Unit: exp (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh097",
+      "title": "Systemd .path Unit: fed (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh098",
+      "title": "Systemd .path Unit: file (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh099",
+      "title": "Systemd .path Unit: fin (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh100",
+      "title": "Systemd .path Unit: flag (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh101",
+      "title": "Systemd .path Unit: flow (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh102",
+      "title": "Systemd .path Unit: form (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh103",
+      "title": "Systemd .path Unit: fw (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh104",
+      "title": "Systemd .path Unit: geo (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh105",
+      "title": "Systemd .path Unit: git (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh106",
+      "title": "Systemd .path Unit: gql (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh107",
+      "title": "Systemd .path Unit: grpc (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh108",
+      "title": "Systemd .path Unit: gw (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh109",
+      "title": "Systemd .path Unit: ha (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh110",
+      "title": "Systemd .path Unit: hook (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh111",
+      "title": "Systemd .path Unit: hr (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh112",
+      "title": "Systemd .path Unit: iam (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh113",
+      "title": "Systemd .path Unit: idx (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh114",
+      "title": "Systemd .path Unit: img (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh115",
+      "title": "Systemd .path Unit: ing (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh116",
+      "title": "Systemd .path Unit: inv (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh117",
+      "title": "Systemd .path Unit: job (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh118",
+      "title": "Systemd .path Unit: key (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh119",
+      "title": "Systemd .path Unit: kiosk (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh120",
+      "title": "Systemd .path Unit: log (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh121",
+      "title": "Systemd .path Unit: mail (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh122",
+      "title": "Systemd .path Unit: map (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh123",
+      "title": "Systemd .path Unit: mesh (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh124",
+      "title": "Systemd .path Unit: meta (path)",
+      "domain": "Path Watchers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh125",
+      "title": "Systemd .slice Cgroup: acct (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh126",
+      "title": "Systemd .slice Cgroup: adm (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh127",
+      "title": "Systemd .slice Cgroup: alert (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh128",
+      "title": "Systemd .slice Cgroup: api (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh129",
+      "title": "Systemd .slice Cgroup: app (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh130",
+      "title": "Systemd .slice Cgroup: arch (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh131",
+      "title": "Systemd .slice Cgroup: auth (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh132",
+      "title": "Systemd .slice Cgroup: auto (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh133",
+      "title": "Systemd .slice Cgroup: bak (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh134",
+      "title": "Systemd .slice Cgroup: batch (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh135",
+      "title": "Systemd .slice Cgroup: bill (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh136",
+      "title": "Systemd .slice Cgroup: blob (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh137",
+      "title": "Systemd .slice Cgroup: boot (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh138",
+      "title": "Systemd .slice Cgroup: bus (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh139",
+      "title": "Systemd .slice Cgroup: cache (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh140",
+      "title": "Systemd .slice Cgroup: calc (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh141",
+      "title": "Systemd .slice Cgroup: cart (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh142",
+      "title": "Systemd .slice Cgroup: cdn (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh143",
+      "title": "Systemd .slice Cgroup: cert (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh144",
+      "title": "Systemd .slice Cgroup: chat (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh145",
+      "title": "Systemd .slice Cgroup: ci (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh146",
+      "title": "Systemd .slice Cgroup: cli (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh147",
+      "title": "Systemd .slice Cgroup: cms (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh148",
+      "title": "Systemd .slice Cgroup: core (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh149",
+      "title": "Systemd .slice Cgroup: crm (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh150",
+      "title": "Systemd .slice Cgroup: cron (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh151",
+      "title": "Systemd .slice Cgroup: data (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh152",
+      "title": "Systemd .slice Cgroup: db (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh153",
+      "title": "Systemd .slice Cgroup: dns (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh154",
+      "title": "Systemd .slice Cgroup: docs (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh155",
+      "title": "Systemd .slice Cgroup: edge (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh156",
+      "title": "Systemd .slice Cgroup: etl (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh157",
+      "title": "Systemd .slice Cgroup: evt (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh158",
+      "title": "Systemd .slice Cgroup: exp (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh159",
+      "title": "Systemd .slice Cgroup: fed (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh160",
+      "title": "Systemd .slice Cgroup: file (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh161",
+      "title": "Systemd .slice Cgroup: fin (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh162",
+      "title": "Systemd .slice Cgroup: flag (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh163",
+      "title": "Systemd .slice Cgroup: flow (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh164",
+      "title": "Systemd .slice Cgroup: form (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh165",
+      "title": "Systemd .slice Cgroup: fw (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh166",
+      "title": "Systemd .slice Cgroup: geo (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh167",
+      "title": "Systemd .slice Cgroup: git (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh168",
+      "title": "Systemd .slice Cgroup: gql (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh169",
+      "title": "Systemd .slice Cgroup: grpc (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh170",
+      "title": "Systemd .slice Cgroup: gw (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh171",
+      "title": "Systemd .slice Cgroup: ha (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh172",
+      "title": "Systemd .slice Cgroup: hook (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh173",
+      "title": "Systemd .slice Cgroup: hr (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh174",
+      "title": "Systemd .slice Cgroup: iam (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh175",
+      "title": "Systemd .slice Cgroup: idx (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh176",
+      "title": "Systemd .slice Cgroup: img (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh177",
+      "title": "Systemd .slice Cgroup: ing (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh178",
+      "title": "Systemd .slice Cgroup: inv (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh179",
+      "title": "Systemd .slice Cgroup: job (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh180",
+      "title": "Systemd .slice Cgroup: key (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh181",
+      "title": "Systemd .slice Cgroup: kiosk (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh182",
+      "title": "Systemd .slice Cgroup: log (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh183",
+      "title": "Systemd .slice Cgroup: mail (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh184",
+      "title": "Systemd .slice Cgroup: map (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh185",
+      "title": "Systemd .slice Cgroup: mesh (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh186",
+      "title": "Systemd .slice Cgroup: meta (slice)",
+      "domain": "Resource Slices",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh187",
+      "title": "tmpfiles.d Cleanup Spec: acct (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh188",
+      "title": "tmpfiles.d Cleanup Spec: adm (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh189",
+      "title": "tmpfiles.d Cleanup Spec: alert (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh190",
+      "title": "tmpfiles.d Cleanup Spec: api (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh191",
+      "title": "tmpfiles.d Cleanup Spec: app (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh192",
+      "title": "tmpfiles.d Cleanup Spec: arch (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh193",
+      "title": "tmpfiles.d Cleanup Spec: auth (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh194",
+      "title": "tmpfiles.d Cleanup Spec: auto (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh195",
+      "title": "tmpfiles.d Cleanup Spec: bak (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh196",
+      "title": "tmpfiles.d Cleanup Spec: batch (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh197",
+      "title": "tmpfiles.d Cleanup Spec: bill (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh198",
+      "title": "tmpfiles.d Cleanup Spec: blob (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh199",
+      "title": "tmpfiles.d Cleanup Spec: boot (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh200",
+      "title": "tmpfiles.d Cleanup Spec: bus (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh201",
+      "title": "tmpfiles.d Cleanup Spec: cache (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh202",
+      "title": "tmpfiles.d Cleanup Spec: calc (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh203",
+      "title": "tmpfiles.d Cleanup Spec: cart (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh204",
+      "title": "tmpfiles.d Cleanup Spec: cdn (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh205",
+      "title": "tmpfiles.d Cleanup Spec: cert (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh206",
+      "title": "tmpfiles.d Cleanup Spec: chat (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh207",
+      "title": "tmpfiles.d Cleanup Spec: ci (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh208",
+      "title": "tmpfiles.d Cleanup Spec: cli (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh209",
+      "title": "tmpfiles.d Cleanup Spec: cms (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh210",
+      "title": "tmpfiles.d Cleanup Spec: core (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh211",
+      "title": "tmpfiles.d Cleanup Spec: crm (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh212",
+      "title": "tmpfiles.d Cleanup Spec: cron (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh213",
+      "title": "tmpfiles.d Cleanup Spec: data (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh214",
+      "title": "tmpfiles.d Cleanup Spec: db (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh215",
+      "title": "tmpfiles.d Cleanup Spec: dns (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh216",
+      "title": "tmpfiles.d Cleanup Spec: docs (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh217",
+      "title": "tmpfiles.d Cleanup Spec: edge (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh218",
+      "title": "tmpfiles.d Cleanup Spec: etl (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh219",
+      "title": "tmpfiles.d Cleanup Spec: evt (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh220",
+      "title": "tmpfiles.d Cleanup Spec: exp (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh221",
+      "title": "tmpfiles.d Cleanup Spec: fed (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh222",
+      "title": "tmpfiles.d Cleanup Spec: file (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh223",
+      "title": "tmpfiles.d Cleanup Spec: fin (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh224",
+      "title": "tmpfiles.d Cleanup Spec: flag (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh225",
+      "title": "tmpfiles.d Cleanup Spec: flow (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh226",
+      "title": "tmpfiles.d Cleanup Spec: form (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh227",
+      "title": "tmpfiles.d Cleanup Spec: fw (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh228",
+      "title": "tmpfiles.d Cleanup Spec: geo (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh229",
+      "title": "tmpfiles.d Cleanup Spec: git (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh230",
+      "title": "tmpfiles.d Cleanup Spec: gql (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh231",
+      "title": "tmpfiles.d Cleanup Spec: grpc (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh232",
+      "title": "tmpfiles.d Cleanup Spec: gw (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh233",
+      "title": "tmpfiles.d Cleanup Spec: ha (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh234",
+      "title": "tmpfiles.d Cleanup Spec: hook (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh235",
+      "title": "tmpfiles.d Cleanup Spec: hr (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh236",
+      "title": "tmpfiles.d Cleanup Spec: iam (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh237",
+      "title": "tmpfiles.d Cleanup Spec: idx (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh238",
+      "title": "tmpfiles.d Cleanup Spec: img (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh239",
+      "title": "tmpfiles.d Cleanup Spec: ing (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh240",
+      "title": "tmpfiles.d Cleanup Spec: inv (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh241",
+      "title": "tmpfiles.d Cleanup Spec: job (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh242",
+      "title": "tmpfiles.d Cleanup Spec: key (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh243",
+      "title": "tmpfiles.d Cleanup Spec: kiosk (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh244",
+      "title": "tmpfiles.d Cleanup Spec: log (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh245",
+      "title": "tmpfiles.d Cleanup Spec: mail (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh246",
+      "title": "tmpfiles.d Cleanup Spec: map (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh247",
+      "title": "tmpfiles.d Cleanup Spec: mesh (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh248",
+      "title": "tmpfiles.d Cleanup Spec: meta (tmpfiles)",
+      "domain": "tmpfiles.d",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh249",
+      "title": "udev Device Rule: acct (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh250",
+      "title": "udev Device Rule: adm (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh251",
+      "title": "udev Device Rule: alert (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh252",
+      "title": "udev Device Rule: api (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh253",
+      "title": "udev Device Rule: app (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh254",
+      "title": "udev Device Rule: arch (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh255",
+      "title": "udev Device Rule: auth (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh256",
+      "title": "udev Device Rule: auto (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh257",
+      "title": "udev Device Rule: bak (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh258",
+      "title": "udev Device Rule: batch (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh259",
+      "title": "udev Device Rule: bill (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh260",
+      "title": "udev Device Rule: blob (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh261",
+      "title": "udev Device Rule: boot (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh262",
+      "title": "udev Device Rule: bus (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh263",
+      "title": "udev Device Rule: cache (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh264",
+      "title": "udev Device Rule: calc (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh265",
+      "title": "udev Device Rule: cart (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh266",
+      "title": "udev Device Rule: cdn (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh267",
+      "title": "udev Device Rule: cert (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh268",
+      "title": "udev Device Rule: chat (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh269",
+      "title": "udev Device Rule: ci (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh270",
+      "title": "udev Device Rule: cli (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh271",
+      "title": "udev Device Rule: cms (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh272",
+      "title": "udev Device Rule: core (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh273",
+      "title": "udev Device Rule: crm (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh274",
+      "title": "udev Device Rule: cron (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh275",
+      "title": "udev Device Rule: data (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh276",
+      "title": "udev Device Rule: db (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh277",
+      "title": "udev Device Rule: dns (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh278",
+      "title": "udev Device Rule: docs (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh279",
+      "title": "udev Device Rule: edge (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh280",
+      "title": "udev Device Rule: etl (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh281",
+      "title": "udev Device Rule: evt (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh282",
+      "title": "udev Device Rule: exp (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh283",
+      "title": "udev Device Rule: fed (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh284",
+      "title": "udev Device Rule: file (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh285",
+      "title": "udev Device Rule: fin (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh286",
+      "title": "udev Device Rule: flag (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh287",
+      "title": "udev Device Rule: flow (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh288",
+      "title": "udev Device Rule: form (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh289",
+      "title": "udev Device Rule: fw (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh290",
+      "title": "udev Device Rule: geo (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh291",
+      "title": "udev Device Rule: git (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh292",
+      "title": "udev Device Rule: gql (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh293",
+      "title": "udev Device Rule: grpc (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh294",
+      "title": "udev Device Rule: gw (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh295",
+      "title": "udev Device Rule: ha (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh296",
+      "title": "udev Device Rule: hook (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh297",
+      "title": "udev Device Rule: hr (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh298",
+      "title": "udev Device Rule: iam (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh299",
+      "title": "udev Device Rule: idx (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh300",
+      "title": "udev Device Rule: img (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh301",
+      "title": "udev Device Rule: ing (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh302",
+      "title": "udev Device Rule: inv (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh303",
+      "title": "udev Device Rule: job (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh304",
+      "title": "udev Device Rule: key (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh305",
+      "title": "udev Device Rule: kiosk (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh306",
+      "title": "udev Device Rule: log (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh307",
+      "title": "udev Device Rule: mail (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh308",
+      "title": "udev Device Rule: map (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh309",
+      "title": "udev Device Rule: mesh (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    },
+    {
+      "id": "rh310",
+      "title": "udev Device Rule: meta (udev)",
+      "domain": "udev Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "systemd.unit(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.unit.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-crm/conf/server.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-crm/conf/server.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains port=\"8417\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-crm/conf/server.xml",
+    "contains": "port=\"8417\""
+  }
+]

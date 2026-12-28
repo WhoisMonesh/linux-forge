@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-map.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-map.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/map",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-map.path",
+    "contains": "PathChanged=/opt/watch/map"
+  }
+]

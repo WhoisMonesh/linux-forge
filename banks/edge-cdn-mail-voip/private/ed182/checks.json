@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/log.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/log.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_log",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/log.conf",
+    "contains": "allow_log"
+  }
+]

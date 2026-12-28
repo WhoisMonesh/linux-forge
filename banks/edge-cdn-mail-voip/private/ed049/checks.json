@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/hr.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/hr.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hr.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/hr.cf",
+    "contains": "hr.corp.internal"
+  }
+]

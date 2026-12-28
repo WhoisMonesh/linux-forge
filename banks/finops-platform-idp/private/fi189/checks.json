@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/alert.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/alert.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-alert",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/alert.yaml",
+    "contains": "name: pool-alert"
+  }
+]

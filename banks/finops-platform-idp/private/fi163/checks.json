@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/flow.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/flow.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: flow-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/flow.yaml",
+    "contains": "name: flow-scale"
+  }
+]

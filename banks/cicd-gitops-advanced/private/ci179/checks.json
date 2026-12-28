@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/oxide.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/oxide.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: oxide",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/oxide.yaml",
+    "contains": "name: oxide"
+  }
+]

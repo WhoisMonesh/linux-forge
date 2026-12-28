@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/lens.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/lens.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: lens-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/lens.yaml",
+    "contains": "hostname: lens-node"
+  }
+]

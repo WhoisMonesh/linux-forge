@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/flow.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/flow.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.flow_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/flow.sql",
+    "contains": "raw.flow_events"
+  }
+]

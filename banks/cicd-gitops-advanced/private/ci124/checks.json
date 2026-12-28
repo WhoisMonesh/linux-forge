@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/delta.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/delta.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: delta",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/delta.yaml",
+    "contains": "name: delta"
+  }
+]

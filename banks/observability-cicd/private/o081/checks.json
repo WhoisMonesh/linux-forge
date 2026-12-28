@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/etl-freshness.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/etl-freshness.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 15m",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/etl-freshness.md",
+    "contains": "15m"
+  }
+]

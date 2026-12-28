@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains net.ipv4.ip_forward",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/t_ipv4_sysctl.txt",
+    "contains": "net.ipv4.ip_forward"
+  }
+]

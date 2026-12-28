@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/ing.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/ing.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ing-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/ing.yaml",
+    "contains": "name: ing-scale"
+  }
+]

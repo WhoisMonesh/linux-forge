@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/cert.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/cert.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: cert",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/cert.md",
+    "contains": "Game Day: cert"
+  }
+]

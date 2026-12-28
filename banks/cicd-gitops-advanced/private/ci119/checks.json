@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/oxide/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/oxide/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-oxide",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/oxide/Jenkinsfile",
+    "contains": "Build-oxide"
+  }
+]

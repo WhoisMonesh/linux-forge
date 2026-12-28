@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-boot.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-boot.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice boot",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-boot.slice",
+    "contains": "Description=Slice boot"
+  }
+]

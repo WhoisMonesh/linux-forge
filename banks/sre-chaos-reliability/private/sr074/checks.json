@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/blob.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/blob.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/blob",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/blob.js",
+    "contains": "http://localhost/blob"
+  }
+]

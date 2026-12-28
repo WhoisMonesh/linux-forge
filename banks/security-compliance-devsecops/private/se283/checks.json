@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/fed.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/fed.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/fed/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/fed.hcl",
+    "contains": "secret/data/fed/*"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/chat_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/chat_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains chat_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/chat_dag.py",
+    "contains": "chat_pipeline"
+  }
+]

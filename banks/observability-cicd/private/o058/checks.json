@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/sast-semgrep.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/sast-semgrep.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: sast-semgrep",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/sast-semgrep.yml",
+    "contains": "name: sast-semgrep"
+  }
+]

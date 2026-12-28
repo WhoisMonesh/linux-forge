@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mdadm/conf.d/gql.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mdadm/conf.d/gql.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /dev/md/gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mdadm/conf.d/gql.conf",
+    "contains": "/dev/md/gql"
+  }
+]

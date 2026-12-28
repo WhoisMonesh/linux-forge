@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/key.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/key.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/key",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/key.conf",
+    "contains": "/run/key"
+  }
+]

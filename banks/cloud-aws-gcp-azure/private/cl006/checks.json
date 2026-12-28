@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/iam/zeta.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/iam/zeta.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains arn:aws:s3:::zeta-bucket/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/iam/zeta.json",
+    "contains": "arn:aws:s3:::zeta-bucket/*"
+  }
+]

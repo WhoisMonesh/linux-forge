@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/fw.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/fw.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains fw.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/fw.cf",
+    "contains": "fw.corp.internal"
+  }
+]

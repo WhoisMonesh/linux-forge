@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/cedar.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/cedar.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cedar.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/cedar.corefile",
+    "contains": "cedar.local:53"
+  }
+]

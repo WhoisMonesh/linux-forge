@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-form exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-form"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: form",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-form",
+    "contains": "service: form"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group cicd exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "cicd"
+  },
+  {
+    "id": "u",
+    "desc": "User hiro-ci exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "hiro-ci"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /usr/sbin/nologin",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "hiro-ci",
+    "shell": "/usr/sbin/nologin"
+  },
+  {
+    "id": "m",
+    "desc": "hiro-ci in cicd",
+    "kind": "user_group",
+    "points": 2,
+    "user": "hiro-ci",
+    "group": "cicd"
+  }
+]

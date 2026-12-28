@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/theta.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/theta.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: theta",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/theta.yaml",
+    "contains": "scan target: theta"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-kiosk.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-kiosk.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kiosk-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-kiosk.yaml",
+    "contains": "name: kiosk-strict"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/meadow.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/meadow.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet meadow_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/meadow.nft",
+    "contains": "table inet meadow_filter"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/security/limits.d/pg.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/security/limits.d/pg.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains postgres soft nofile 65536",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/security/limits.d/pg.conf",
+    "contains": "postgres soft nofile 65536"
+  }
+]

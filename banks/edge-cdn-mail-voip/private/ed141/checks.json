@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/cart.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/cart.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_cart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/cart.conf",
+    "contains": "allow_cart"
+  }
+]

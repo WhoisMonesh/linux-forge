@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/grpc.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/grpc.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.grpc_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/grpc.sql",
+    "contains": "raw.grpc_events"
+  }
+]

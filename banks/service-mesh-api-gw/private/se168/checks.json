@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/gql.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/gql.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: gql_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/gql.yaml",
+    "contains": "name: gql_cluster"
+  }
+]

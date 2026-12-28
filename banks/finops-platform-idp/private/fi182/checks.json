@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/log.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/log.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: log-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/log.yaml",
+    "contains": "name: log-scale"
+  }
+]

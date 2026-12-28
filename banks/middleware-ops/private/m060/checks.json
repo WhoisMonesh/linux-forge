@@ -1,0 +1,23 @@
+[
+  {
+    "id": "f",
+    "desc": "Unit file exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/svc-stream.service"
+  },
+  {
+    "id": "a",
+    "desc": "Service active",
+    "kind": "service_active",
+    "points": 3,
+    "target": "svc-stream.service"
+  },
+  {
+    "id": "e",
+    "desc": "Service enabled",
+    "kind": "service_enabled",
+    "points": 3,
+    "target": "svc-stream.service"
+  }
+]

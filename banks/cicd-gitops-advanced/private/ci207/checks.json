@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/flare.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/flare.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: flare",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/flare.yaml",
+    "contains": "name: flare"
+  }
+]

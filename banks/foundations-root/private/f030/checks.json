@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sudoers.d/storage-op exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sudoers.d/storage-op"
+  },
+  {
+    "id": "body",
+    "desc": "Contains storage-op ALL=(ALL) NOPASSWD:/usr/sbin/",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sudoers.d/storage-op",
+    "contains": "storage-op ALL=(ALL) NOPASSWD:/usr/sbin/lvextend"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0440",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sudoers.d/storage-op",
+    "mode": "0440"
+  }
+]

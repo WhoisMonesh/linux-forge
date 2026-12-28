@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/map.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/map.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/map/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/map.hcl",
+    "contains": "secret/data/map/*"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/dns.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/dns.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: dns",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/dns.md",
+    "contains": "Game Day: dns"
+  }
+]

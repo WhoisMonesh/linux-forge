@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/go-test-build.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/go-test-build.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: go-test-build",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/go-test-build.yml",
+    "contains": "name: go-test-build"
+  }
+]

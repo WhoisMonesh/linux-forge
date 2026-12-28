@@ -1,0 +1,4368 @@
+{
+  "id": "security-compliance-devsecops",
+  "title": "DevSecOps: OPA, Kyverno, Falco & AppArmor",
+  "certification": "DEVSEC",
+  "track": "DevSecOps",
+  "level": "advanced",
+  "description": "310 unique practical labs covering OPA Rego policies, Kyverno admission policies, Falco runtime rules, AppArmor profiles, and HashiCorp Vault HCL.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "OPA Rego": 20,
+    "Kyverno": 20,
+    "Falco Rules": 20,
+    "AppArmor": 20,
+    "Vault Policy": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "securi-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "se001",
+      "title": "OPA Admission Policy: acct (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se002",
+      "title": "OPA Admission Policy: adm (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se003",
+      "title": "OPA Admission Policy: alert (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se004",
+      "title": "OPA Admission Policy: api (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se005",
+      "title": "OPA Admission Policy: app (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se006",
+      "title": "OPA Admission Policy: arch (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se007",
+      "title": "OPA Admission Policy: auth (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se008",
+      "title": "OPA Admission Policy: auto (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se009",
+      "title": "OPA Admission Policy: bak (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se010",
+      "title": "OPA Admission Policy: batch (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se011",
+      "title": "OPA Admission Policy: bill (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se012",
+      "title": "OPA Admission Policy: blob (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se013",
+      "title": "OPA Admission Policy: boot (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se014",
+      "title": "OPA Admission Policy: bus (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se015",
+      "title": "OPA Admission Policy: cache (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se016",
+      "title": "OPA Admission Policy: calc (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se017",
+      "title": "OPA Admission Policy: cart (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se018",
+      "title": "OPA Admission Policy: cdn (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se019",
+      "title": "OPA Admission Policy: cert (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se020",
+      "title": "OPA Admission Policy: chat (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se021",
+      "title": "OPA Admission Policy: ci (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se022",
+      "title": "OPA Admission Policy: cli (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se023",
+      "title": "OPA Admission Policy: cms (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se024",
+      "title": "OPA Admission Policy: core (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se025",
+      "title": "OPA Admission Policy: crm (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se026",
+      "title": "OPA Admission Policy: cron (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se027",
+      "title": "OPA Admission Policy: data (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se028",
+      "title": "OPA Admission Policy: db (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se029",
+      "title": "OPA Admission Policy: dns (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se030",
+      "title": "OPA Admission Policy: docs (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se031",
+      "title": "OPA Admission Policy: edge (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se032",
+      "title": "OPA Admission Policy: etl (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se033",
+      "title": "OPA Admission Policy: evt (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se034",
+      "title": "OPA Admission Policy: exp (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se035",
+      "title": "OPA Admission Policy: fed (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se036",
+      "title": "OPA Admission Policy: file (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se037",
+      "title": "OPA Admission Policy: fin (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se038",
+      "title": "OPA Admission Policy: flag (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se039",
+      "title": "OPA Admission Policy: flow (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se040",
+      "title": "OPA Admission Policy: form (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se041",
+      "title": "OPA Admission Policy: fw (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se042",
+      "title": "OPA Admission Policy: geo (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se043",
+      "title": "OPA Admission Policy: git (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se044",
+      "title": "OPA Admission Policy: gql (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se045",
+      "title": "OPA Admission Policy: grpc (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se046",
+      "title": "OPA Admission Policy: gw (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se047",
+      "title": "OPA Admission Policy: ha (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se048",
+      "title": "OPA Admission Policy: hook (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se049",
+      "title": "OPA Admission Policy: hr (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se050",
+      "title": "OPA Admission Policy: iam (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se051",
+      "title": "OPA Admission Policy: idx (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se052",
+      "title": "OPA Admission Policy: img (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se053",
+      "title": "OPA Admission Policy: ing (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se054",
+      "title": "OPA Admission Policy: inv (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se055",
+      "title": "OPA Admission Policy: job (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se056",
+      "title": "OPA Admission Policy: key (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se057",
+      "title": "OPA Admission Policy: kiosk (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se058",
+      "title": "OPA Admission Policy: log (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se059",
+      "title": "OPA Admission Policy: mail (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se060",
+      "title": "OPA Admission Policy: map (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se061",
+      "title": "OPA Admission Policy: mesh (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se062",
+      "title": "OPA Admission Policy: meta (opa)",
+      "domain": "OPA Rego",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se063",
+      "title": "Kyverno ClusterPolicy: acct (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se064",
+      "title": "Kyverno ClusterPolicy: adm (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se065",
+      "title": "Kyverno ClusterPolicy: alert (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se066",
+      "title": "Kyverno ClusterPolicy: api (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se067",
+      "title": "Kyverno ClusterPolicy: app (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se068",
+      "title": "Kyverno ClusterPolicy: arch (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se069",
+      "title": "Kyverno ClusterPolicy: auth (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se070",
+      "title": "Kyverno ClusterPolicy: auto (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se071",
+      "title": "Kyverno ClusterPolicy: bak (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se072",
+      "title": "Kyverno ClusterPolicy: batch (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se073",
+      "title": "Kyverno ClusterPolicy: bill (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se074",
+      "title": "Kyverno ClusterPolicy: blob (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se075",
+      "title": "Kyverno ClusterPolicy: boot (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se076",
+      "title": "Kyverno ClusterPolicy: bus (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se077",
+      "title": "Kyverno ClusterPolicy: cache (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se078",
+      "title": "Kyverno ClusterPolicy: calc (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se079",
+      "title": "Kyverno ClusterPolicy: cart (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se080",
+      "title": "Kyverno ClusterPolicy: cdn (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se081",
+      "title": "Kyverno ClusterPolicy: cert (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se082",
+      "title": "Kyverno ClusterPolicy: chat (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se083",
+      "title": "Kyverno ClusterPolicy: ci (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se084",
+      "title": "Kyverno ClusterPolicy: cli (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se085",
+      "title": "Kyverno ClusterPolicy: cms (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se086",
+      "title": "Kyverno ClusterPolicy: core (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se087",
+      "title": "Kyverno ClusterPolicy: crm (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se088",
+      "title": "Kyverno ClusterPolicy: cron (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se089",
+      "title": "Kyverno ClusterPolicy: data (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se090",
+      "title": "Kyverno ClusterPolicy: db (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se091",
+      "title": "Kyverno ClusterPolicy: dns (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se092",
+      "title": "Kyverno ClusterPolicy: docs (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se093",
+      "title": "Kyverno ClusterPolicy: edge (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se094",
+      "title": "Kyverno ClusterPolicy: etl (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se095",
+      "title": "Kyverno ClusterPolicy: evt (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se096",
+      "title": "Kyverno ClusterPolicy: exp (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se097",
+      "title": "Kyverno ClusterPolicy: fed (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se098",
+      "title": "Kyverno ClusterPolicy: file (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se099",
+      "title": "Kyverno ClusterPolicy: fin (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se100",
+      "title": "Kyverno ClusterPolicy: flag (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se101",
+      "title": "Kyverno ClusterPolicy: flow (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se102",
+      "title": "Kyverno ClusterPolicy: form (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se103",
+      "title": "Kyverno ClusterPolicy: fw (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se104",
+      "title": "Kyverno ClusterPolicy: geo (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se105",
+      "title": "Kyverno ClusterPolicy: git (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se106",
+      "title": "Kyverno ClusterPolicy: gql (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se107",
+      "title": "Kyverno ClusterPolicy: grpc (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se108",
+      "title": "Kyverno ClusterPolicy: gw (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se109",
+      "title": "Kyverno ClusterPolicy: ha (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se110",
+      "title": "Kyverno ClusterPolicy: hook (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se111",
+      "title": "Kyverno ClusterPolicy: hr (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se112",
+      "title": "Kyverno ClusterPolicy: iam (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se113",
+      "title": "Kyverno ClusterPolicy: idx (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se114",
+      "title": "Kyverno ClusterPolicy: img (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se115",
+      "title": "Kyverno ClusterPolicy: ing (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se116",
+      "title": "Kyverno ClusterPolicy: inv (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se117",
+      "title": "Kyverno ClusterPolicy: job (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se118",
+      "title": "Kyverno ClusterPolicy: key (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se119",
+      "title": "Kyverno ClusterPolicy: kiosk (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se120",
+      "title": "Kyverno ClusterPolicy: log (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se121",
+      "title": "Kyverno ClusterPolicy: mail (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se122",
+      "title": "Kyverno ClusterPolicy: map (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se123",
+      "title": "Kyverno ClusterPolicy: mesh (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se124",
+      "title": "Kyverno ClusterPolicy: meta (kyverno)",
+      "domain": "Kyverno",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se125",
+      "title": "Falco Runtime Rule: acct (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se126",
+      "title": "Falco Runtime Rule: adm (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se127",
+      "title": "Falco Runtime Rule: alert (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se128",
+      "title": "Falco Runtime Rule: api (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se129",
+      "title": "Falco Runtime Rule: app (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se130",
+      "title": "Falco Runtime Rule: arch (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se131",
+      "title": "Falco Runtime Rule: auth (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se132",
+      "title": "Falco Runtime Rule: auto (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se133",
+      "title": "Falco Runtime Rule: bak (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se134",
+      "title": "Falco Runtime Rule: batch (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se135",
+      "title": "Falco Runtime Rule: bill (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se136",
+      "title": "Falco Runtime Rule: blob (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se137",
+      "title": "Falco Runtime Rule: boot (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se138",
+      "title": "Falco Runtime Rule: bus (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se139",
+      "title": "Falco Runtime Rule: cache (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se140",
+      "title": "Falco Runtime Rule: calc (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se141",
+      "title": "Falco Runtime Rule: cart (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se142",
+      "title": "Falco Runtime Rule: cdn (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se143",
+      "title": "Falco Runtime Rule: cert (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se144",
+      "title": "Falco Runtime Rule: chat (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se145",
+      "title": "Falco Runtime Rule: ci (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se146",
+      "title": "Falco Runtime Rule: cli (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se147",
+      "title": "Falco Runtime Rule: cms (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se148",
+      "title": "Falco Runtime Rule: core (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se149",
+      "title": "Falco Runtime Rule: crm (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se150",
+      "title": "Falco Runtime Rule: cron (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se151",
+      "title": "Falco Runtime Rule: data (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se152",
+      "title": "Falco Runtime Rule: db (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se153",
+      "title": "Falco Runtime Rule: dns (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se154",
+      "title": "Falco Runtime Rule: docs (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se155",
+      "title": "Falco Runtime Rule: edge (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se156",
+      "title": "Falco Runtime Rule: etl (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se157",
+      "title": "Falco Runtime Rule: evt (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se158",
+      "title": "Falco Runtime Rule: exp (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se159",
+      "title": "Falco Runtime Rule: fed (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se160",
+      "title": "Falco Runtime Rule: file (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se161",
+      "title": "Falco Runtime Rule: fin (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se162",
+      "title": "Falco Runtime Rule: flag (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se163",
+      "title": "Falco Runtime Rule: flow (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se164",
+      "title": "Falco Runtime Rule: form (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se165",
+      "title": "Falco Runtime Rule: fw (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se166",
+      "title": "Falco Runtime Rule: geo (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se167",
+      "title": "Falco Runtime Rule: git (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se168",
+      "title": "Falco Runtime Rule: gql (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se169",
+      "title": "Falco Runtime Rule: grpc (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se170",
+      "title": "Falco Runtime Rule: gw (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se171",
+      "title": "Falco Runtime Rule: ha (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se172",
+      "title": "Falco Runtime Rule: hook (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se173",
+      "title": "Falco Runtime Rule: hr (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se174",
+      "title": "Falco Runtime Rule: iam (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se175",
+      "title": "Falco Runtime Rule: idx (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se176",
+      "title": "Falco Runtime Rule: img (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se177",
+      "title": "Falco Runtime Rule: ing (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se178",
+      "title": "Falco Runtime Rule: inv (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se179",
+      "title": "Falco Runtime Rule: job (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se180",
+      "title": "Falco Runtime Rule: key (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se181",
+      "title": "Falco Runtime Rule: kiosk (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se182",
+      "title": "Falco Runtime Rule: log (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se183",
+      "title": "Falco Runtime Rule: mail (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se184",
+      "title": "Falco Runtime Rule: map (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se185",
+      "title": "Falco Runtime Rule: mesh (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se186",
+      "title": "Falco Runtime Rule: meta (falco)",
+      "domain": "Falco Rules",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se187",
+      "title": "AppArmor Enforce Profile: acct (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se188",
+      "title": "AppArmor Enforce Profile: adm (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se189",
+      "title": "AppArmor Enforce Profile: alert (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se190",
+      "title": "AppArmor Enforce Profile: api (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se191",
+      "title": "AppArmor Enforce Profile: app (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se192",
+      "title": "AppArmor Enforce Profile: arch (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se193",
+      "title": "AppArmor Enforce Profile: auth (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se194",
+      "title": "AppArmor Enforce Profile: auto (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se195",
+      "title": "AppArmor Enforce Profile: bak (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se196",
+      "title": "AppArmor Enforce Profile: batch (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se197",
+      "title": "AppArmor Enforce Profile: bill (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se198",
+      "title": "AppArmor Enforce Profile: blob (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se199",
+      "title": "AppArmor Enforce Profile: boot (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se200",
+      "title": "AppArmor Enforce Profile: bus (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se201",
+      "title": "AppArmor Enforce Profile: cache (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se202",
+      "title": "AppArmor Enforce Profile: calc (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se203",
+      "title": "AppArmor Enforce Profile: cart (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se204",
+      "title": "AppArmor Enforce Profile: cdn (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se205",
+      "title": "AppArmor Enforce Profile: cert (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se206",
+      "title": "AppArmor Enforce Profile: chat (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se207",
+      "title": "AppArmor Enforce Profile: ci (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se208",
+      "title": "AppArmor Enforce Profile: cli (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se209",
+      "title": "AppArmor Enforce Profile: cms (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se210",
+      "title": "AppArmor Enforce Profile: core (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se211",
+      "title": "AppArmor Enforce Profile: crm (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se212",
+      "title": "AppArmor Enforce Profile: cron (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se213",
+      "title": "AppArmor Enforce Profile: data (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se214",
+      "title": "AppArmor Enforce Profile: db (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se215",
+      "title": "AppArmor Enforce Profile: dns (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se216",
+      "title": "AppArmor Enforce Profile: docs (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se217",
+      "title": "AppArmor Enforce Profile: edge (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se218",
+      "title": "AppArmor Enforce Profile: etl (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se219",
+      "title": "AppArmor Enforce Profile: evt (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se220",
+      "title": "AppArmor Enforce Profile: exp (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se221",
+      "title": "AppArmor Enforce Profile: fed (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se222",
+      "title": "AppArmor Enforce Profile: file (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se223",
+      "title": "AppArmor Enforce Profile: fin (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se224",
+      "title": "AppArmor Enforce Profile: flag (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se225",
+      "title": "AppArmor Enforce Profile: flow (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se226",
+      "title": "AppArmor Enforce Profile: form (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se227",
+      "title": "AppArmor Enforce Profile: fw (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se228",
+      "title": "AppArmor Enforce Profile: geo (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se229",
+      "title": "AppArmor Enforce Profile: git (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se230",
+      "title": "AppArmor Enforce Profile: gql (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se231",
+      "title": "AppArmor Enforce Profile: grpc (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se232",
+      "title": "AppArmor Enforce Profile: gw (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se233",
+      "title": "AppArmor Enforce Profile: ha (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se234",
+      "title": "AppArmor Enforce Profile: hook (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se235",
+      "title": "AppArmor Enforce Profile: hr (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se236",
+      "title": "AppArmor Enforce Profile: iam (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se237",
+      "title": "AppArmor Enforce Profile: idx (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se238",
+      "title": "AppArmor Enforce Profile: img (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se239",
+      "title": "AppArmor Enforce Profile: ing (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se240",
+      "title": "AppArmor Enforce Profile: inv (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se241",
+      "title": "AppArmor Enforce Profile: job (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se242",
+      "title": "AppArmor Enforce Profile: key (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se243",
+      "title": "AppArmor Enforce Profile: kiosk (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se244",
+      "title": "AppArmor Enforce Profile: log (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se245",
+      "title": "AppArmor Enforce Profile: mail (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se246",
+      "title": "AppArmor Enforce Profile: map (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se247",
+      "title": "AppArmor Enforce Profile: mesh (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se248",
+      "title": "AppArmor Enforce Profile: meta (apparmor)",
+      "domain": "AppArmor",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se249",
+      "title": "HashiCorp Vault HCL: acct (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se250",
+      "title": "HashiCorp Vault HCL: adm (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se251",
+      "title": "HashiCorp Vault HCL: alert (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se252",
+      "title": "HashiCorp Vault HCL: api (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se253",
+      "title": "HashiCorp Vault HCL: app (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se254",
+      "title": "HashiCorp Vault HCL: arch (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se255",
+      "title": "HashiCorp Vault HCL: auth (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se256",
+      "title": "HashiCorp Vault HCL: auto (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se257",
+      "title": "HashiCorp Vault HCL: bak (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se258",
+      "title": "HashiCorp Vault HCL: batch (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se259",
+      "title": "HashiCorp Vault HCL: bill (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se260",
+      "title": "HashiCorp Vault HCL: blob (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se261",
+      "title": "HashiCorp Vault HCL: boot (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se262",
+      "title": "HashiCorp Vault HCL: bus (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se263",
+      "title": "HashiCorp Vault HCL: cache (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se264",
+      "title": "HashiCorp Vault HCL: calc (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se265",
+      "title": "HashiCorp Vault HCL: cart (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se266",
+      "title": "HashiCorp Vault HCL: cdn (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se267",
+      "title": "HashiCorp Vault HCL: cert (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se268",
+      "title": "HashiCorp Vault HCL: chat (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se269",
+      "title": "HashiCorp Vault HCL: ci (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se270",
+      "title": "HashiCorp Vault HCL: cli (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se271",
+      "title": "HashiCorp Vault HCL: cms (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se272",
+      "title": "HashiCorp Vault HCL: core (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se273",
+      "title": "HashiCorp Vault HCL: crm (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se274",
+      "title": "HashiCorp Vault HCL: cron (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se275",
+      "title": "HashiCorp Vault HCL: data (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se276",
+      "title": "HashiCorp Vault HCL: db (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se277",
+      "title": "HashiCorp Vault HCL: dns (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se278",
+      "title": "HashiCorp Vault HCL: docs (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se279",
+      "title": "HashiCorp Vault HCL: edge (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se280",
+      "title": "HashiCorp Vault HCL: etl (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se281",
+      "title": "HashiCorp Vault HCL: evt (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se282",
+      "title": "HashiCorp Vault HCL: exp (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se283",
+      "title": "HashiCorp Vault HCL: fed (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se284",
+      "title": "HashiCorp Vault HCL: file (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se285",
+      "title": "HashiCorp Vault HCL: fin (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se286",
+      "title": "HashiCorp Vault HCL: flag (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se287",
+      "title": "HashiCorp Vault HCL: flow (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se288",
+      "title": "HashiCorp Vault HCL: form (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se289",
+      "title": "HashiCorp Vault HCL: fw (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se290",
+      "title": "HashiCorp Vault HCL: geo (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se291",
+      "title": "HashiCorp Vault HCL: git (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se292",
+      "title": "HashiCorp Vault HCL: gql (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se293",
+      "title": "HashiCorp Vault HCL: grpc (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se294",
+      "title": "HashiCorp Vault HCL: gw (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se295",
+      "title": "HashiCorp Vault HCL: ha (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se296",
+      "title": "HashiCorp Vault HCL: hook (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se297",
+      "title": "HashiCorp Vault HCL: hr (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se298",
+      "title": "HashiCorp Vault HCL: iam (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se299",
+      "title": "HashiCorp Vault HCL: idx (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se300",
+      "title": "HashiCorp Vault HCL: img (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se301",
+      "title": "HashiCorp Vault HCL: ing (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se302",
+      "title": "HashiCorp Vault HCL: inv (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se303",
+      "title": "HashiCorp Vault HCL: job (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se304",
+      "title": "HashiCorp Vault HCL: key (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se305",
+      "title": "HashiCorp Vault HCL: kiosk (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se306",
+      "title": "HashiCorp Vault HCL: log (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se307",
+      "title": "HashiCorp Vault HCL: mail (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se308",
+      "title": "HashiCorp Vault HCL: map (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se309",
+      "title": "HashiCorp Vault HCL: mesh (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se310",
+      "title": "HashiCorp Vault HCL: meta (vault)",
+      "domain": "Vault Policy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OPA & Falco Docs",
+          "url": "https://falco.org/docs/"
+        }
+      ]
+    }
+  ]
+}

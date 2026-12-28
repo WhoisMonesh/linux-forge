@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/fusion.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/fusion.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:fusion@prod-proj.iam.gservi",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/fusion.yaml",
+    "contains": "serviceAccount:fusion@prod-proj.iam.gserviceaccount.com"
+  }
+]

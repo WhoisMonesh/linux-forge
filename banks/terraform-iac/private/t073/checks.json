@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/route53_zone/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/route53_zone/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"route53_zone\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/route53_zone/main.tf",
+    "contains": "module \"route53_zone\""
+  }
+]

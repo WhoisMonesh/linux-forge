@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "net.core.somaxconn=4096",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "net.core.somaxconn",
+    "equals": "4096"
+  }
+]

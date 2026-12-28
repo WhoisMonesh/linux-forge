@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/cert.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/cert.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cert_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/cert.yaml",
+    "contains": "name: cert_cluster"
+  }
+]

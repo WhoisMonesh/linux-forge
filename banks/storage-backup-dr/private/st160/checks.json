@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/file.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/file.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/file",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/file.exports",
+    "contains": "/srv/nfs/file"
+  }
+]

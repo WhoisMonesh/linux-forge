@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-auth/conf/server.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-auth/conf/server.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains port=\"8406\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-auth/conf/server.xml",
+    "contains": "port=\"8406\""
+  }
+]

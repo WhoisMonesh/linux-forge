@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/fusion-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/fusion-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-fusion",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/fusion-lifecycle.json",
+    "contains": "expire-fusion"
+  }
+]

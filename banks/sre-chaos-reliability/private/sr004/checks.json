@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/api.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/api.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-api",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/api.yaml",
+    "contains": "name: kill-api"
+  }
+]

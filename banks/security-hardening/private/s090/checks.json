@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/audit/rules.d/modules.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/audit/rules.d/modules.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -w /sbin/insmod -p x -k modules",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/audit/rules.d/modules.rules",
+    "contains": "-w /sbin/insmod -p x -k modules"
+  }
+]

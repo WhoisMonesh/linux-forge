@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/cdn.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/cdn.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/cdn.exports",
+    "contains": "/srv/nfs/cdn"
+  }
+]

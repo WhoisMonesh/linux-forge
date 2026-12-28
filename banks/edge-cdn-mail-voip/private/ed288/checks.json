@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/form.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/form.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe form",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/form.rules",
+    "contains": "Probe form"
+  }
+]

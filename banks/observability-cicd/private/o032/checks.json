@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/k8s-audit.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/k8s-audit.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: k8s-audit",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/k8s-audit.yml",
+    "contains": "name: k8s-audit"
+  }
+]

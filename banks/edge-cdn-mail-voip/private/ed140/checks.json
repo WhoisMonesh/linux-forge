@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/calc.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/calc.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_calc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/calc.conf",
+    "contains": "allow_calc"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/mercury.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/mercury.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:mercury@prod-proj.iam.gserv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/mercury.yaml",
+    "contains": "serviceAccount:mercury@prod-proj.iam.gserviceaccount.com"
+  }
+]

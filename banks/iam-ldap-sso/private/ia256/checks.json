@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-auto exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-auto"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: auto",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-auto",
+    "contains": "service: auto"
+  }
+]

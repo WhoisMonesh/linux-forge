@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/sysctl_tuning.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/sysctl_tuning.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: sysctl_tuning",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/sysctl_tuning.yml",
+    "contains": "role_name: sysctl_tuning"
+  }
+]

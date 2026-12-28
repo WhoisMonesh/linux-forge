@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/zeta-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/zeta-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-zeta",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/zeta-lifecycle.json",
+    "contains": "expire-zeta"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/mesh.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/mesh.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains mesh_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/mesh.sql",
+    "contains": "mesh_logs"
+  }
+]

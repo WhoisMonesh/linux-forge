@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/crm.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/crm.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: crm-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/crm.yaml",
+    "contains": "name: crm-db"
+  }
+]

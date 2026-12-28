@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/finops/git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/finops/git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains team: git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/finops/git.yaml",
+    "contains": "team: git"
+  }
+]

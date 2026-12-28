@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/echo/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/echo/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-echo",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/echo/Jenkinsfile",
+    "contains": "Build-echo"
+  }
+]

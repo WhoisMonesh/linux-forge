@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/nginx-rotate exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/nginx-rotate"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 3 * * * root /usr/local/bin/nginx-rota",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/nginx-rotate",
+    "contains": "0 3 * * * root /usr/local/bin/nginx-rotate.sh"
+  }
+]

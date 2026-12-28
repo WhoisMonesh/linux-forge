@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/meadow.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/meadow.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: meadow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/meadow.yaml",
+    "contains": "name: meadow"
+  }
+]

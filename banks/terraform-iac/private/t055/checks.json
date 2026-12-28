@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/kms_rotation.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/kms_rotation.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"kms_rotation\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/kms_rotation.tf",
+    "contains": "variable \"kms_rotation\""
+  }
+]

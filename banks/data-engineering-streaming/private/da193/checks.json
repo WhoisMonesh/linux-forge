@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/auth.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/auth.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains auth_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/auth.sql",
+    "contains": "auth_logs"
+  }
+]

@@ -1,0 +1,4227 @@
+{
+  "id": "networking-vpn-dns",
+  "title": "DNS, WireGuard VPN, VRRP & nftables",
+  "certification": "NET-PRO",
+  "track": "Networking",
+  "level": "advanced",
+  "description": "300 unique advanced networking labs covering BIND9 zones, CoreDNS forwarding, WireGuard VPN configs, Keepalived VRRP VIPs, and nftables.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "DNS (BIND9 & CoreDNS)": 40,
+    "VPN (WireGuard & OpenVPN)": 20,
+    "High Availability & VRRP": 20,
+    "nftables & Edge Routing": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "net-gw-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "nw001",
+      "title": "BIND9 DNS Zone File for alpha.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw002",
+      "title": "BIND9 DNS Zone File for beta.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw003",
+      "title": "BIND9 DNS Zone File for gamma.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw004",
+      "title": "BIND9 DNS Zone File for delta.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw005",
+      "title": "BIND9 DNS Zone File for epsilon.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw006",
+      "title": "BIND9 DNS Zone File for zeta.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw007",
+      "title": "BIND9 DNS Zone File for theta.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw008",
+      "title": "BIND9 DNS Zone File for omega.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw009",
+      "title": "BIND9 DNS Zone File for apex.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw010",
+      "title": "BIND9 DNS Zone File for atlas.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw011",
+      "title": "BIND9 DNS Zone File for beacon.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw012",
+      "title": "BIND9 DNS Zone File for bridge.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw013",
+      "title": "BIND9 DNS Zone File for carbon.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw014",
+      "title": "BIND9 DNS Zone File for cedar.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw015",
+      "title": "BIND9 DNS Zone File for cipher.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw016",
+      "title": "BIND9 DNS Zone File for cloud.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw017",
+      "title": "BIND9 DNS Zone File for cobalt.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw018",
+      "title": "BIND9 DNS Zone File for comet.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw019",
+      "title": "BIND9 DNS Zone File for core.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw020",
+      "title": "BIND9 DNS Zone File for crown.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw021",
+      "title": "BIND9 DNS Zone File for drift.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw022",
+      "title": "BIND9 DNS Zone File for echo.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw023",
+      "title": "BIND9 DNS Zone File for edge.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw024",
+      "title": "BIND9 DNS Zone File for ember.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw025",
+      "title": "BIND9 DNS Zone File for falcon.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw026",
+      "title": "BIND9 DNS Zone File for fiber.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw027",
+      "title": "BIND9 DNS Zone File for flare.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw028",
+      "title": "BIND9 DNS Zone File for forge.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw029",
+      "title": "BIND9 DNS Zone File for frost.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw030",
+      "title": "BIND9 DNS Zone File for fusion.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw031",
+      "title": "BIND9 DNS Zone File for glide.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw032",
+      "title": "BIND9 DNS Zone File for granite.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw033",
+      "title": "BIND9 DNS Zone File for harbor.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw034",
+      "title": "BIND9 DNS Zone File for helix.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw035",
+      "title": "BIND9 DNS Zone File for horizon.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw036",
+      "title": "BIND9 DNS Zone File for iron.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw037",
+      "title": "BIND9 DNS Zone File for jade.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw038",
+      "title": "BIND9 DNS Zone File for jet.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw039",
+      "title": "BIND9 DNS Zone File for kernel.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw040",
+      "title": "BIND9 DNS Zone File for kite.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw041",
+      "title": "BIND9 DNS Zone File for lantern.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw042",
+      "title": "BIND9 DNS Zone File for lattice.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw043",
+      "title": "BIND9 DNS Zone File for legacy.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw044",
+      "title": "BIND9 DNS Zone File for lens.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw045",
+      "title": "BIND9 DNS Zone File for lunar.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw046",
+      "title": "BIND9 DNS Zone File for matrix.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw047",
+      "title": "BIND9 DNS Zone File for meadow.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw048",
+      "title": "BIND9 DNS Zone File for mercury.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw049",
+      "title": "BIND9 DNS Zone File for mesh.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw050",
+      "title": "BIND9 DNS Zone File for meteor.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw051",
+      "title": "BIND9 DNS Zone File for nexus.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw052",
+      "title": "BIND9 DNS Zone File for nimbus.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw053",
+      "title": "BIND9 DNS Zone File for node.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw054",
+      "title": "BIND9 DNS Zone File for nova.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw055",
+      "title": "BIND9 DNS Zone File for oasis.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw056",
+      "title": "BIND9 DNS Zone File for onyx.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw057",
+      "title": "BIND9 DNS Zone File for orbit.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw058",
+      "title": "BIND9 DNS Zone File for origin.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw059",
+      "title": "BIND9 DNS Zone File for oxide.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw060",
+      "title": "BIND9 DNS Zone File for peak.internal",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw061",
+      "title": "CoreDNS Corefile Block for alpha.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw062",
+      "title": "CoreDNS Corefile Block for beta.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw063",
+      "title": "CoreDNS Corefile Block for gamma.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw064",
+      "title": "CoreDNS Corefile Block for delta.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw065",
+      "title": "CoreDNS Corefile Block for epsilon.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw066",
+      "title": "CoreDNS Corefile Block for zeta.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw067",
+      "title": "CoreDNS Corefile Block for theta.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw068",
+      "title": "CoreDNS Corefile Block for omega.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw069",
+      "title": "CoreDNS Corefile Block for apex.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw070",
+      "title": "CoreDNS Corefile Block for atlas.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw071",
+      "title": "CoreDNS Corefile Block for beacon.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw072",
+      "title": "CoreDNS Corefile Block for bridge.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw073",
+      "title": "CoreDNS Corefile Block for carbon.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw074",
+      "title": "CoreDNS Corefile Block for cedar.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw075",
+      "title": "CoreDNS Corefile Block for cipher.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw076",
+      "title": "CoreDNS Corefile Block for cloud.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw077",
+      "title": "CoreDNS Corefile Block for cobalt.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw078",
+      "title": "CoreDNS Corefile Block for comet.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw079",
+      "title": "CoreDNS Corefile Block for core.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw080",
+      "title": "CoreDNS Corefile Block for crown.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw081",
+      "title": "CoreDNS Corefile Block for drift.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw082",
+      "title": "CoreDNS Corefile Block for echo.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw083",
+      "title": "CoreDNS Corefile Block for edge.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw084",
+      "title": "CoreDNS Corefile Block for ember.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw085",
+      "title": "CoreDNS Corefile Block for falcon.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw086",
+      "title": "CoreDNS Corefile Block for fiber.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw087",
+      "title": "CoreDNS Corefile Block for flare.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw088",
+      "title": "CoreDNS Corefile Block for forge.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw089",
+      "title": "CoreDNS Corefile Block for frost.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw090",
+      "title": "CoreDNS Corefile Block for fusion.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw091",
+      "title": "CoreDNS Corefile Block for glide.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw092",
+      "title": "CoreDNS Corefile Block for granite.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw093",
+      "title": "CoreDNS Corefile Block for harbor.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw094",
+      "title": "CoreDNS Corefile Block for helix.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw095",
+      "title": "CoreDNS Corefile Block for horizon.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw096",
+      "title": "CoreDNS Corefile Block for iron.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw097",
+      "title": "CoreDNS Corefile Block for jade.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw098",
+      "title": "CoreDNS Corefile Block for jet.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw099",
+      "title": "CoreDNS Corefile Block for kernel.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw100",
+      "title": "CoreDNS Corefile Block for kite.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw101",
+      "title": "CoreDNS Corefile Block for lantern.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw102",
+      "title": "CoreDNS Corefile Block for lattice.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw103",
+      "title": "CoreDNS Corefile Block for legacy.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw104",
+      "title": "CoreDNS Corefile Block for lens.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw105",
+      "title": "CoreDNS Corefile Block for lunar.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw106",
+      "title": "CoreDNS Corefile Block for matrix.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw107",
+      "title": "CoreDNS Corefile Block for meadow.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw108",
+      "title": "CoreDNS Corefile Block for mercury.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw109",
+      "title": "CoreDNS Corefile Block for mesh.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw110",
+      "title": "CoreDNS Corefile Block for meteor.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw111",
+      "title": "CoreDNS Corefile Block for nexus.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw112",
+      "title": "CoreDNS Corefile Block for nimbus.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw113",
+      "title": "CoreDNS Corefile Block for node.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw114",
+      "title": "CoreDNS Corefile Block for nova.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw115",
+      "title": "CoreDNS Corefile Block for oasis.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw116",
+      "title": "CoreDNS Corefile Block for onyx.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw117",
+      "title": "CoreDNS Corefile Block for orbit.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw118",
+      "title": "CoreDNS Corefile Block for origin.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw119",
+      "title": "CoreDNS Corefile Block for oxide.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw120",
+      "title": "CoreDNS Corefile Block for peak.local",
+      "domain": "DNS (BIND9 & CoreDNS)",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw121",
+      "title": "WireGuard VPN Tunnel Config for alpha",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw122",
+      "title": "WireGuard VPN Tunnel Config for beta",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw123",
+      "title": "WireGuard VPN Tunnel Config for gamma",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw124",
+      "title": "WireGuard VPN Tunnel Config for delta",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw125",
+      "title": "WireGuard VPN Tunnel Config for epsilon",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw126",
+      "title": "WireGuard VPN Tunnel Config for zeta",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw127",
+      "title": "WireGuard VPN Tunnel Config for theta",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw128",
+      "title": "WireGuard VPN Tunnel Config for omega",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw129",
+      "title": "WireGuard VPN Tunnel Config for apex",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw130",
+      "title": "WireGuard VPN Tunnel Config for atlas",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw131",
+      "title": "WireGuard VPN Tunnel Config for beacon",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw132",
+      "title": "WireGuard VPN Tunnel Config for bridge",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw133",
+      "title": "WireGuard VPN Tunnel Config for carbon",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw134",
+      "title": "WireGuard VPN Tunnel Config for cedar",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw135",
+      "title": "WireGuard VPN Tunnel Config for cipher",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw136",
+      "title": "WireGuard VPN Tunnel Config for cloud",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw137",
+      "title": "WireGuard VPN Tunnel Config for cobalt",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw138",
+      "title": "WireGuard VPN Tunnel Config for comet",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw139",
+      "title": "WireGuard VPN Tunnel Config for core",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw140",
+      "title": "WireGuard VPN Tunnel Config for crown",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw141",
+      "title": "WireGuard VPN Tunnel Config for drift",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw142",
+      "title": "WireGuard VPN Tunnel Config for echo",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw143",
+      "title": "WireGuard VPN Tunnel Config for edge",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw144",
+      "title": "WireGuard VPN Tunnel Config for ember",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw145",
+      "title": "WireGuard VPN Tunnel Config for falcon",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw146",
+      "title": "WireGuard VPN Tunnel Config for fiber",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw147",
+      "title": "WireGuard VPN Tunnel Config for flare",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw148",
+      "title": "WireGuard VPN Tunnel Config for forge",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw149",
+      "title": "WireGuard VPN Tunnel Config for frost",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw150",
+      "title": "WireGuard VPN Tunnel Config for fusion",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw151",
+      "title": "WireGuard VPN Tunnel Config for glide",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw152",
+      "title": "WireGuard VPN Tunnel Config for granite",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw153",
+      "title": "WireGuard VPN Tunnel Config for harbor",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw154",
+      "title": "WireGuard VPN Tunnel Config for helix",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw155",
+      "title": "WireGuard VPN Tunnel Config for horizon",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw156",
+      "title": "WireGuard VPN Tunnel Config for iron",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw157",
+      "title": "WireGuard VPN Tunnel Config for jade",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw158",
+      "title": "WireGuard VPN Tunnel Config for jet",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw159",
+      "title": "WireGuard VPN Tunnel Config for kernel",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw160",
+      "title": "WireGuard VPN Tunnel Config for kite",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw161",
+      "title": "WireGuard VPN Tunnel Config for lantern",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw162",
+      "title": "WireGuard VPN Tunnel Config for lattice",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw163",
+      "title": "WireGuard VPN Tunnel Config for legacy",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw164",
+      "title": "WireGuard VPN Tunnel Config for lens",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw165",
+      "title": "WireGuard VPN Tunnel Config for lunar",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw166",
+      "title": "WireGuard VPN Tunnel Config for matrix",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw167",
+      "title": "WireGuard VPN Tunnel Config for meadow",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw168",
+      "title": "WireGuard VPN Tunnel Config for mercury",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw169",
+      "title": "WireGuard VPN Tunnel Config for mesh",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw170",
+      "title": "WireGuard VPN Tunnel Config for meteor",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw171",
+      "title": "WireGuard VPN Tunnel Config for nexus",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw172",
+      "title": "WireGuard VPN Tunnel Config for nimbus",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw173",
+      "title": "WireGuard VPN Tunnel Config for node",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw174",
+      "title": "WireGuard VPN Tunnel Config for nova",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw175",
+      "title": "WireGuard VPN Tunnel Config for oasis",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw176",
+      "title": "WireGuard VPN Tunnel Config for onyx",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw177",
+      "title": "WireGuard VPN Tunnel Config for orbit",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw178",
+      "title": "WireGuard VPN Tunnel Config for origin",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw179",
+      "title": "WireGuard VPN Tunnel Config for oxide",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw180",
+      "title": "WireGuard VPN Tunnel Config for peak",
+      "domain": "VPN (WireGuard & OpenVPN)",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw181",
+      "title": "Keepalived VRRP HA Block for alpha",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw182",
+      "title": "Keepalived VRRP HA Block for beta",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw183",
+      "title": "Keepalived VRRP HA Block for gamma",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw184",
+      "title": "Keepalived VRRP HA Block for delta",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw185",
+      "title": "Keepalived VRRP HA Block for epsilon",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw186",
+      "title": "Keepalived VRRP HA Block for zeta",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw187",
+      "title": "Keepalived VRRP HA Block for theta",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw188",
+      "title": "Keepalived VRRP HA Block for omega",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw189",
+      "title": "Keepalived VRRP HA Block for apex",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw190",
+      "title": "Keepalived VRRP HA Block for atlas",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw191",
+      "title": "Keepalived VRRP HA Block for beacon",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw192",
+      "title": "Keepalived VRRP HA Block for bridge",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw193",
+      "title": "Keepalived VRRP HA Block for carbon",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw194",
+      "title": "Keepalived VRRP HA Block for cedar",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw195",
+      "title": "Keepalived VRRP HA Block for cipher",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw196",
+      "title": "Keepalived VRRP HA Block for cloud",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw197",
+      "title": "Keepalived VRRP HA Block for cobalt",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw198",
+      "title": "Keepalived VRRP HA Block for comet",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw199",
+      "title": "Keepalived VRRP HA Block for core",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw200",
+      "title": "Keepalived VRRP HA Block for crown",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw201",
+      "title": "Keepalived VRRP HA Block for drift",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw202",
+      "title": "Keepalived VRRP HA Block for echo",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw203",
+      "title": "Keepalived VRRP HA Block for edge",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw204",
+      "title": "Keepalived VRRP HA Block for ember",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw205",
+      "title": "Keepalived VRRP HA Block for falcon",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw206",
+      "title": "Keepalived VRRP HA Block for fiber",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw207",
+      "title": "Keepalived VRRP HA Block for flare",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw208",
+      "title": "Keepalived VRRP HA Block for forge",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw209",
+      "title": "Keepalived VRRP HA Block for frost",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw210",
+      "title": "Keepalived VRRP HA Block for fusion",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw211",
+      "title": "Keepalived VRRP HA Block for glide",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw212",
+      "title": "Keepalived VRRP HA Block for granite",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw213",
+      "title": "Keepalived VRRP HA Block for harbor",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw214",
+      "title": "Keepalived VRRP HA Block for helix",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw215",
+      "title": "Keepalived VRRP HA Block for horizon",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw216",
+      "title": "Keepalived VRRP HA Block for iron",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw217",
+      "title": "Keepalived VRRP HA Block for jade",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw218",
+      "title": "Keepalived VRRP HA Block for jet",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw219",
+      "title": "Keepalived VRRP HA Block for kernel",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw220",
+      "title": "Keepalived VRRP HA Block for kite",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw221",
+      "title": "Keepalived VRRP HA Block for lantern",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw222",
+      "title": "Keepalived VRRP HA Block for lattice",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw223",
+      "title": "Keepalived VRRP HA Block for legacy",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw224",
+      "title": "Keepalived VRRP HA Block for lens",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw225",
+      "title": "Keepalived VRRP HA Block for lunar",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw226",
+      "title": "Keepalived VRRP HA Block for matrix",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw227",
+      "title": "Keepalived VRRP HA Block for meadow",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw228",
+      "title": "Keepalived VRRP HA Block for mercury",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw229",
+      "title": "Keepalived VRRP HA Block for mesh",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw230",
+      "title": "Keepalived VRRP HA Block for meteor",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw231",
+      "title": "Keepalived VRRP HA Block for nexus",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw232",
+      "title": "Keepalived VRRP HA Block for nimbus",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw233",
+      "title": "Keepalived VRRP HA Block for node",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw234",
+      "title": "Keepalived VRRP HA Block for nova",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw235",
+      "title": "Keepalived VRRP HA Block for oasis",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw236",
+      "title": "Keepalived VRRP HA Block for onyx",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw237",
+      "title": "Keepalived VRRP HA Block for orbit",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw238",
+      "title": "Keepalived VRRP HA Block for origin",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw239",
+      "title": "Keepalived VRRP HA Block for oxide",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw240",
+      "title": "Keepalived VRRP HA Block for peak",
+      "domain": "High Availability & VRRP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw241",
+      "title": "nftables Firewall Table for alpha",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw242",
+      "title": "nftables Firewall Table for beta",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw243",
+      "title": "nftables Firewall Table for gamma",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw244",
+      "title": "nftables Firewall Table for delta",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw245",
+      "title": "nftables Firewall Table for epsilon",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw246",
+      "title": "nftables Firewall Table for zeta",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw247",
+      "title": "nftables Firewall Table for theta",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw248",
+      "title": "nftables Firewall Table for omega",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw249",
+      "title": "nftables Firewall Table for apex",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw250",
+      "title": "nftables Firewall Table for atlas",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw251",
+      "title": "nftables Firewall Table for beacon",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw252",
+      "title": "nftables Firewall Table for bridge",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw253",
+      "title": "nftables Firewall Table for carbon",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw254",
+      "title": "nftables Firewall Table for cedar",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw255",
+      "title": "nftables Firewall Table for cipher",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw256",
+      "title": "nftables Firewall Table for cloud",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw257",
+      "title": "nftables Firewall Table for cobalt",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw258",
+      "title": "nftables Firewall Table for comet",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw259",
+      "title": "nftables Firewall Table for core",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw260",
+      "title": "nftables Firewall Table for crown",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw261",
+      "title": "nftables Firewall Table for drift",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw262",
+      "title": "nftables Firewall Table for echo",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw263",
+      "title": "nftables Firewall Table for edge",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw264",
+      "title": "nftables Firewall Table for ember",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw265",
+      "title": "nftables Firewall Table for falcon",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw266",
+      "title": "nftables Firewall Table for fiber",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw267",
+      "title": "nftables Firewall Table for flare",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw268",
+      "title": "nftables Firewall Table for forge",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw269",
+      "title": "nftables Firewall Table for frost",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw270",
+      "title": "nftables Firewall Table for fusion",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw271",
+      "title": "nftables Firewall Table for glide",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw272",
+      "title": "nftables Firewall Table for granite",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw273",
+      "title": "nftables Firewall Table for harbor",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw274",
+      "title": "nftables Firewall Table for helix",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw275",
+      "title": "nftables Firewall Table for horizon",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw276",
+      "title": "nftables Firewall Table for iron",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw277",
+      "title": "nftables Firewall Table for jade",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw278",
+      "title": "nftables Firewall Table for jet",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw279",
+      "title": "nftables Firewall Table for kernel",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw280",
+      "title": "nftables Firewall Table for kite",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw281",
+      "title": "nftables Firewall Table for lantern",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw282",
+      "title": "nftables Firewall Table for lattice",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw283",
+      "title": "nftables Firewall Table for legacy",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw284",
+      "title": "nftables Firewall Table for lens",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw285",
+      "title": "nftables Firewall Table for lunar",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw286",
+      "title": "nftables Firewall Table for matrix",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw287",
+      "title": "nftables Firewall Table for meadow",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw288",
+      "title": "nftables Firewall Table for mercury",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw289",
+      "title": "nftables Firewall Table for mesh",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw290",
+      "title": "nftables Firewall Table for meteor",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw291",
+      "title": "nftables Firewall Table for nexus",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw292",
+      "title": "nftables Firewall Table for nimbus",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw293",
+      "title": "nftables Firewall Table for node",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw294",
+      "title": "nftables Firewall Table for nova",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw295",
+      "title": "nftables Firewall Table for oasis",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw296",
+      "title": "nftables Firewall Table for onyx",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw297",
+      "title": "nftables Firewall Table for orbit",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw298",
+      "title": "nftables Firewall Table for origin",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw299",
+      "title": "nftables Firewall Table for oxide",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    },
+    {
+      "id": "nw300",
+      "title": "nftables Firewall Table for peak",
+      "domain": "nftables & Edge Routing",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Linux Networking & VPN",
+          "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
+        }
+      ]
+    }
+  ]
+}

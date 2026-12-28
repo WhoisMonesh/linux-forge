@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/img.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/img.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains img-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/img.json",
+    "contains": "img-app"
+  }
+]

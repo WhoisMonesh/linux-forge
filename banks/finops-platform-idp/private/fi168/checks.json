@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/gql.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/gql.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: gql-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/gql.yaml",
+    "contains": "name: gql-scale"
+  }
+]

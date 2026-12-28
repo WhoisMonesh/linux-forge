@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed SECRET_BAD=1",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/opt/fix-perm/node.env",
+    "contains": "SECRET_BAD=1",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Fixed to SECRET_SAFE=1",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/opt/fix-perm/node.env",
+    "contains": "SECRET_SAFE=1"
+  }
+]

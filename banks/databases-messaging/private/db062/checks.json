@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mysql/mysql.conf.d/catalog.cnf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/catalog.cnf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains # catalog",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mysql/mysql.conf.d/catalog.cnf",
+    "contains": "# catalog"
+  }
+]

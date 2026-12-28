@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/geo.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/geo.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-geo",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/geo.yaml",
+    "contains": "name: pool-geo"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/varnish/vcl.d/gateway.vcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/varnish/vcl.d/gateway.vcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8814",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/varnish/vcl.d/gateway.vcl",
+    "contains": "8814"
+  }
+]

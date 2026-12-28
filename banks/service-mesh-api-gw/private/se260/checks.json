@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/blob.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/blob.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: blob-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/blob.yaml",
+    "contains": "id: blob-up"
+  }
+]

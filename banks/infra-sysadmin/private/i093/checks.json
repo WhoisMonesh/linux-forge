@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "vm.swappiness=10",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "vm.swappiness",
+    "equals": "10"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/calc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/calc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: calc-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/calc.yaml",
+    "contains": "id: calc-up"
+  }
+]

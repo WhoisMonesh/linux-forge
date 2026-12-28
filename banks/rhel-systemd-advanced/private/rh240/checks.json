@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/inv.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/inv.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/inv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/inv.conf",
+    "contains": "/run/inv"
+  }
+]

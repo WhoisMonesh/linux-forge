@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-bus.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-bus.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/bus",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-bus.path",
+    "contains": "PathChanged=/opt/watch/bus"
+  }
+]

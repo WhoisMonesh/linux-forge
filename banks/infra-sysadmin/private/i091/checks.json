@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "net.ipv4.ip_forward=1",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "net.ipv4.ip_forward",
+    "equals": "1"
+  }
+]

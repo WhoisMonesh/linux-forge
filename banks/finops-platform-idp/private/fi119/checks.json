@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/kiosk.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/kiosk.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kiosk-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/kiosk.yaml",
+    "contains": "name: kiosk-db"
+  }
+]

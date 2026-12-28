@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/kernel-dmesg.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/kernel-dmesg.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kernel-dmesg",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/kernel-dmesg.yml",
+    "contains": "name: kernel-dmesg"
+  }
+]

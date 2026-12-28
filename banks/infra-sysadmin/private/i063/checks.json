@@ -1,0 +1,10 @@
+[
+  {
+    "id": "fw",
+    "desc": "UFW allows 53/udp",
+    "kind": "ufw_rule",
+    "points": 6,
+    "target": "53",
+    "action": "ALLOW"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/chat.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/chat.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/chat.yaml",
+    "contains": "name: enforce-chat"
+  }
+]

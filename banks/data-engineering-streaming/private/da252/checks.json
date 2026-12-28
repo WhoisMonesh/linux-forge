@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/api.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/api.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-api",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/api.json",
+    "contains": "cdc-api"
+  }
+]

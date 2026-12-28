@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/apt-report exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/apt-report"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 3 * * 1 root /usr/local/bin/apt-report",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/apt-report",
+    "contains": "0 3 * * 1 root /usr/local/bin/apt-report.sh"
+  }
+]

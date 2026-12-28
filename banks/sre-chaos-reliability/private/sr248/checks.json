@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/meta.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/meta.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: meta",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/meta.md",
+    "contains": "Runbook: meta"
+  }
+]

@@ -1,0 +1,4368 @@
+{
+  "id": "finops-platform-idp",
+  "title": "Platform Eng: Backstage, Crossplane & FinOps",
+  "certification": "IDP-FIN",
+  "track": "Platform & FinOps",
+  "level": "advanced",
+  "description": "310 unique practical labs covering Backstage software catalog entities, Crossplane compositions, KEDA ScaledObjects, Karpenter NodePools, and OpenCost.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Backstage IDP": 20,
+    "Crossplane": 20,
+    "KEDA Autoscaling": 20,
+    "Karpenter": 20,
+    "FinOps Cost": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "finops-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "fi001",
+      "title": "Backstage Component YAML: acct (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi002",
+      "title": "Backstage Component YAML: adm (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi003",
+      "title": "Backstage Component YAML: alert (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi004",
+      "title": "Backstage Component YAML: api (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi005",
+      "title": "Backstage Component YAML: app (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi006",
+      "title": "Backstage Component YAML: arch (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi007",
+      "title": "Backstage Component YAML: auth (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi008",
+      "title": "Backstage Component YAML: auto (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi009",
+      "title": "Backstage Component YAML: bak (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi010",
+      "title": "Backstage Component YAML: batch (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi011",
+      "title": "Backstage Component YAML: bill (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi012",
+      "title": "Backstage Component YAML: blob (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi013",
+      "title": "Backstage Component YAML: boot (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi014",
+      "title": "Backstage Component YAML: bus (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi015",
+      "title": "Backstage Component YAML: cache (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi016",
+      "title": "Backstage Component YAML: calc (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi017",
+      "title": "Backstage Component YAML: cart (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi018",
+      "title": "Backstage Component YAML: cdn (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi019",
+      "title": "Backstage Component YAML: cert (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi020",
+      "title": "Backstage Component YAML: chat (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi021",
+      "title": "Backstage Component YAML: ci (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi022",
+      "title": "Backstage Component YAML: cli (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi023",
+      "title": "Backstage Component YAML: cms (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi024",
+      "title": "Backstage Component YAML: core (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi025",
+      "title": "Backstage Component YAML: crm (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi026",
+      "title": "Backstage Component YAML: cron (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi027",
+      "title": "Backstage Component YAML: data (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi028",
+      "title": "Backstage Component YAML: db (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi029",
+      "title": "Backstage Component YAML: dns (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi030",
+      "title": "Backstage Component YAML: docs (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi031",
+      "title": "Backstage Component YAML: edge (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi032",
+      "title": "Backstage Component YAML: etl (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi033",
+      "title": "Backstage Component YAML: evt (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi034",
+      "title": "Backstage Component YAML: exp (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi035",
+      "title": "Backstage Component YAML: fed (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi036",
+      "title": "Backstage Component YAML: file (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi037",
+      "title": "Backstage Component YAML: fin (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi038",
+      "title": "Backstage Component YAML: flag (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi039",
+      "title": "Backstage Component YAML: flow (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi040",
+      "title": "Backstage Component YAML: form (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi041",
+      "title": "Backstage Component YAML: fw (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi042",
+      "title": "Backstage Component YAML: geo (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi043",
+      "title": "Backstage Component YAML: git (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi044",
+      "title": "Backstage Component YAML: gql (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi045",
+      "title": "Backstage Component YAML: grpc (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi046",
+      "title": "Backstage Component YAML: gw (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi047",
+      "title": "Backstage Component YAML: ha (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi048",
+      "title": "Backstage Component YAML: hook (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi049",
+      "title": "Backstage Component YAML: hr (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi050",
+      "title": "Backstage Component YAML: iam (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi051",
+      "title": "Backstage Component YAML: idx (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi052",
+      "title": "Backstage Component YAML: img (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi053",
+      "title": "Backstage Component YAML: ing (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi054",
+      "title": "Backstage Component YAML: inv (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi055",
+      "title": "Backstage Component YAML: job (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi056",
+      "title": "Backstage Component YAML: key (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi057",
+      "title": "Backstage Component YAML: kiosk (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi058",
+      "title": "Backstage Component YAML: log (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi059",
+      "title": "Backstage Component YAML: mail (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi060",
+      "title": "Backstage Component YAML: map (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi061",
+      "title": "Backstage Component YAML: mesh (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi062",
+      "title": "Backstage Component YAML: meta (backstage)",
+      "domain": "Backstage IDP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi063",
+      "title": "Crossplane Resource Claim: acct (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi064",
+      "title": "Crossplane Resource Claim: adm (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi065",
+      "title": "Crossplane Resource Claim: alert (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi066",
+      "title": "Crossplane Resource Claim: api (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi067",
+      "title": "Crossplane Resource Claim: app (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi068",
+      "title": "Crossplane Resource Claim: arch (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi069",
+      "title": "Crossplane Resource Claim: auth (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi070",
+      "title": "Crossplane Resource Claim: auto (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi071",
+      "title": "Crossplane Resource Claim: bak (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi072",
+      "title": "Crossplane Resource Claim: batch (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi073",
+      "title": "Crossplane Resource Claim: bill (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi074",
+      "title": "Crossplane Resource Claim: blob (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi075",
+      "title": "Crossplane Resource Claim: boot (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi076",
+      "title": "Crossplane Resource Claim: bus (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi077",
+      "title": "Crossplane Resource Claim: cache (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi078",
+      "title": "Crossplane Resource Claim: calc (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi079",
+      "title": "Crossplane Resource Claim: cart (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi080",
+      "title": "Crossplane Resource Claim: cdn (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi081",
+      "title": "Crossplane Resource Claim: cert (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi082",
+      "title": "Crossplane Resource Claim: chat (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi083",
+      "title": "Crossplane Resource Claim: ci (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi084",
+      "title": "Crossplane Resource Claim: cli (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi085",
+      "title": "Crossplane Resource Claim: cms (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi086",
+      "title": "Crossplane Resource Claim: core (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi087",
+      "title": "Crossplane Resource Claim: crm (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi088",
+      "title": "Crossplane Resource Claim: cron (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi089",
+      "title": "Crossplane Resource Claim: data (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi090",
+      "title": "Crossplane Resource Claim: db (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi091",
+      "title": "Crossplane Resource Claim: dns (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi092",
+      "title": "Crossplane Resource Claim: docs (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi093",
+      "title": "Crossplane Resource Claim: edge (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi094",
+      "title": "Crossplane Resource Claim: etl (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi095",
+      "title": "Crossplane Resource Claim: evt (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi096",
+      "title": "Crossplane Resource Claim: exp (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi097",
+      "title": "Crossplane Resource Claim: fed (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi098",
+      "title": "Crossplane Resource Claim: file (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi099",
+      "title": "Crossplane Resource Claim: fin (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi100",
+      "title": "Crossplane Resource Claim: flag (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi101",
+      "title": "Crossplane Resource Claim: flow (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi102",
+      "title": "Crossplane Resource Claim: form (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi103",
+      "title": "Crossplane Resource Claim: fw (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi104",
+      "title": "Crossplane Resource Claim: geo (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi105",
+      "title": "Crossplane Resource Claim: git (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi106",
+      "title": "Crossplane Resource Claim: gql (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi107",
+      "title": "Crossplane Resource Claim: grpc (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi108",
+      "title": "Crossplane Resource Claim: gw (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi109",
+      "title": "Crossplane Resource Claim: ha (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi110",
+      "title": "Crossplane Resource Claim: hook (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi111",
+      "title": "Crossplane Resource Claim: hr (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi112",
+      "title": "Crossplane Resource Claim: iam (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi113",
+      "title": "Crossplane Resource Claim: idx (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi114",
+      "title": "Crossplane Resource Claim: img (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi115",
+      "title": "Crossplane Resource Claim: ing (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi116",
+      "title": "Crossplane Resource Claim: inv (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi117",
+      "title": "Crossplane Resource Claim: job (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi118",
+      "title": "Crossplane Resource Claim: key (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi119",
+      "title": "Crossplane Resource Claim: kiosk (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi120",
+      "title": "Crossplane Resource Claim: log (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi121",
+      "title": "Crossplane Resource Claim: mail (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi122",
+      "title": "Crossplane Resource Claim: map (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi123",
+      "title": "Crossplane Resource Claim: mesh (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi124",
+      "title": "Crossplane Resource Claim: meta (xplane)",
+      "domain": "Crossplane",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi125",
+      "title": "KEDA ScaledObject: acct (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi126",
+      "title": "KEDA ScaledObject: adm (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi127",
+      "title": "KEDA ScaledObject: alert (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi128",
+      "title": "KEDA ScaledObject: api (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi129",
+      "title": "KEDA ScaledObject: app (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi130",
+      "title": "KEDA ScaledObject: arch (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi131",
+      "title": "KEDA ScaledObject: auth (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi132",
+      "title": "KEDA ScaledObject: auto (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi133",
+      "title": "KEDA ScaledObject: bak (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi134",
+      "title": "KEDA ScaledObject: batch (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi135",
+      "title": "KEDA ScaledObject: bill (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi136",
+      "title": "KEDA ScaledObject: blob (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi137",
+      "title": "KEDA ScaledObject: boot (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi138",
+      "title": "KEDA ScaledObject: bus (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi139",
+      "title": "KEDA ScaledObject: cache (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi140",
+      "title": "KEDA ScaledObject: calc (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi141",
+      "title": "KEDA ScaledObject: cart (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi142",
+      "title": "KEDA ScaledObject: cdn (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi143",
+      "title": "KEDA ScaledObject: cert (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi144",
+      "title": "KEDA ScaledObject: chat (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi145",
+      "title": "KEDA ScaledObject: ci (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi146",
+      "title": "KEDA ScaledObject: cli (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi147",
+      "title": "KEDA ScaledObject: cms (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi148",
+      "title": "KEDA ScaledObject: core (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi149",
+      "title": "KEDA ScaledObject: crm (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi150",
+      "title": "KEDA ScaledObject: cron (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi151",
+      "title": "KEDA ScaledObject: data (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi152",
+      "title": "KEDA ScaledObject: db (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi153",
+      "title": "KEDA ScaledObject: dns (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi154",
+      "title": "KEDA ScaledObject: docs (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi155",
+      "title": "KEDA ScaledObject: edge (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi156",
+      "title": "KEDA ScaledObject: etl (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi157",
+      "title": "KEDA ScaledObject: evt (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi158",
+      "title": "KEDA ScaledObject: exp (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi159",
+      "title": "KEDA ScaledObject: fed (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi160",
+      "title": "KEDA ScaledObject: file (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi161",
+      "title": "KEDA ScaledObject: fin (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi162",
+      "title": "KEDA ScaledObject: flag (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi163",
+      "title": "KEDA ScaledObject: flow (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi164",
+      "title": "KEDA ScaledObject: form (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi165",
+      "title": "KEDA ScaledObject: fw (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi166",
+      "title": "KEDA ScaledObject: geo (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi167",
+      "title": "KEDA ScaledObject: git (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi168",
+      "title": "KEDA ScaledObject: gql (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi169",
+      "title": "KEDA ScaledObject: grpc (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi170",
+      "title": "KEDA ScaledObject: gw (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi171",
+      "title": "KEDA ScaledObject: ha (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi172",
+      "title": "KEDA ScaledObject: hook (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi173",
+      "title": "KEDA ScaledObject: hr (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi174",
+      "title": "KEDA ScaledObject: iam (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi175",
+      "title": "KEDA ScaledObject: idx (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi176",
+      "title": "KEDA ScaledObject: img (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi177",
+      "title": "KEDA ScaledObject: ing (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi178",
+      "title": "KEDA ScaledObject: inv (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi179",
+      "title": "KEDA ScaledObject: job (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi180",
+      "title": "KEDA ScaledObject: key (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi181",
+      "title": "KEDA ScaledObject: kiosk (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi182",
+      "title": "KEDA ScaledObject: log (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi183",
+      "title": "KEDA ScaledObject: mail (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi184",
+      "title": "KEDA ScaledObject: map (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi185",
+      "title": "KEDA ScaledObject: mesh (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi186",
+      "title": "KEDA ScaledObject: meta (keda)",
+      "domain": "KEDA Autoscaling",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi187",
+      "title": "Karpenter NodePool: acct (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi188",
+      "title": "Karpenter NodePool: adm (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi189",
+      "title": "Karpenter NodePool: alert (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi190",
+      "title": "Karpenter NodePool: api (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi191",
+      "title": "Karpenter NodePool: app (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi192",
+      "title": "Karpenter NodePool: arch (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi193",
+      "title": "Karpenter NodePool: auth (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi194",
+      "title": "Karpenter NodePool: auto (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi195",
+      "title": "Karpenter NodePool: bak (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi196",
+      "title": "Karpenter NodePool: batch (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi197",
+      "title": "Karpenter NodePool: bill (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi198",
+      "title": "Karpenter NodePool: blob (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi199",
+      "title": "Karpenter NodePool: boot (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi200",
+      "title": "Karpenter NodePool: bus (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi201",
+      "title": "Karpenter NodePool: cache (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi202",
+      "title": "Karpenter NodePool: calc (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi203",
+      "title": "Karpenter NodePool: cart (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi204",
+      "title": "Karpenter NodePool: cdn (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi205",
+      "title": "Karpenter NodePool: cert (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi206",
+      "title": "Karpenter NodePool: chat (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi207",
+      "title": "Karpenter NodePool: ci (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi208",
+      "title": "Karpenter NodePool: cli (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi209",
+      "title": "Karpenter NodePool: cms (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi210",
+      "title": "Karpenter NodePool: core (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi211",
+      "title": "Karpenter NodePool: crm (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi212",
+      "title": "Karpenter NodePool: cron (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi213",
+      "title": "Karpenter NodePool: data (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi214",
+      "title": "Karpenter NodePool: db (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi215",
+      "title": "Karpenter NodePool: dns (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi216",
+      "title": "Karpenter NodePool: docs (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi217",
+      "title": "Karpenter NodePool: edge (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi218",
+      "title": "Karpenter NodePool: etl (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi219",
+      "title": "Karpenter NodePool: evt (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi220",
+      "title": "Karpenter NodePool: exp (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi221",
+      "title": "Karpenter NodePool: fed (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi222",
+      "title": "Karpenter NodePool: file (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi223",
+      "title": "Karpenter NodePool: fin (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi224",
+      "title": "Karpenter NodePool: flag (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi225",
+      "title": "Karpenter NodePool: flow (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi226",
+      "title": "Karpenter NodePool: form (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi227",
+      "title": "Karpenter NodePool: fw (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi228",
+      "title": "Karpenter NodePool: geo (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi229",
+      "title": "Karpenter NodePool: git (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi230",
+      "title": "Karpenter NodePool: gql (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi231",
+      "title": "Karpenter NodePool: grpc (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi232",
+      "title": "Karpenter NodePool: gw (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi233",
+      "title": "Karpenter NodePool: ha (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi234",
+      "title": "Karpenter NodePool: hook (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi235",
+      "title": "Karpenter NodePool: hr (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi236",
+      "title": "Karpenter NodePool: iam (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi237",
+      "title": "Karpenter NodePool: idx (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi238",
+      "title": "Karpenter NodePool: img (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi239",
+      "title": "Karpenter NodePool: ing (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi240",
+      "title": "Karpenter NodePool: inv (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi241",
+      "title": "Karpenter NodePool: job (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi242",
+      "title": "Karpenter NodePool: key (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi243",
+      "title": "Karpenter NodePool: kiosk (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi244",
+      "title": "Karpenter NodePool: log (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi245",
+      "title": "Karpenter NodePool: mail (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi246",
+      "title": "Karpenter NodePool: map (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi247",
+      "title": "Karpenter NodePool: mesh (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi248",
+      "title": "Karpenter NodePool: meta (karpenter)",
+      "domain": "Karpenter",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi249",
+      "title": "FinOps Budget Policy: acct (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi250",
+      "title": "FinOps Budget Policy: adm (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi251",
+      "title": "FinOps Budget Policy: alert (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi252",
+      "title": "FinOps Budget Policy: api (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi253",
+      "title": "FinOps Budget Policy: app (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi254",
+      "title": "FinOps Budget Policy: arch (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi255",
+      "title": "FinOps Budget Policy: auth (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi256",
+      "title": "FinOps Budget Policy: auto (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi257",
+      "title": "FinOps Budget Policy: bak (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi258",
+      "title": "FinOps Budget Policy: batch (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi259",
+      "title": "FinOps Budget Policy: bill (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi260",
+      "title": "FinOps Budget Policy: blob (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi261",
+      "title": "FinOps Budget Policy: boot (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi262",
+      "title": "FinOps Budget Policy: bus (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi263",
+      "title": "FinOps Budget Policy: cache (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi264",
+      "title": "FinOps Budget Policy: calc (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi265",
+      "title": "FinOps Budget Policy: cart (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi266",
+      "title": "FinOps Budget Policy: cdn (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi267",
+      "title": "FinOps Budget Policy: cert (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi268",
+      "title": "FinOps Budget Policy: chat (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi269",
+      "title": "FinOps Budget Policy: ci (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi270",
+      "title": "FinOps Budget Policy: cli (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi271",
+      "title": "FinOps Budget Policy: cms (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi272",
+      "title": "FinOps Budget Policy: core (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi273",
+      "title": "FinOps Budget Policy: crm (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi274",
+      "title": "FinOps Budget Policy: cron (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi275",
+      "title": "FinOps Budget Policy: data (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi276",
+      "title": "FinOps Budget Policy: db (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi277",
+      "title": "FinOps Budget Policy: dns (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi278",
+      "title": "FinOps Budget Policy: docs (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi279",
+      "title": "FinOps Budget Policy: edge (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi280",
+      "title": "FinOps Budget Policy: etl (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi281",
+      "title": "FinOps Budget Policy: evt (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi282",
+      "title": "FinOps Budget Policy: exp (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi283",
+      "title": "FinOps Budget Policy: fed (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi284",
+      "title": "FinOps Budget Policy: file (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi285",
+      "title": "FinOps Budget Policy: fin (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi286",
+      "title": "FinOps Budget Policy: flag (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi287",
+      "title": "FinOps Budget Policy: flow (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi288",
+      "title": "FinOps Budget Policy: form (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi289",
+      "title": "FinOps Budget Policy: fw (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi290",
+      "title": "FinOps Budget Policy: geo (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi291",
+      "title": "FinOps Budget Policy: git (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi292",
+      "title": "FinOps Budget Policy: gql (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi293",
+      "title": "FinOps Budget Policy: grpc (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi294",
+      "title": "FinOps Budget Policy: gw (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi295",
+      "title": "FinOps Budget Policy: ha (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi296",
+      "title": "FinOps Budget Policy: hook (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi297",
+      "title": "FinOps Budget Policy: hr (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi298",
+      "title": "FinOps Budget Policy: iam (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi299",
+      "title": "FinOps Budget Policy: idx (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi300",
+      "title": "FinOps Budget Policy: img (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi301",
+      "title": "FinOps Budget Policy: ing (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi302",
+      "title": "FinOps Budget Policy: inv (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi303",
+      "title": "FinOps Budget Policy: job (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi304",
+      "title": "FinOps Budget Policy: key (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi305",
+      "title": "FinOps Budget Policy: kiosk (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi306",
+      "title": "FinOps Budget Policy: log (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi307",
+      "title": "FinOps Budget Policy: mail (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi308",
+      "title": "FinOps Budget Policy: map (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi309",
+      "title": "FinOps Budget Policy: mesh (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    },
+    {
+      "id": "fi310",
+      "title": "FinOps Budget Policy: meta (finops)",
+      "domain": "FinOps Cost",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Backstage & KEDA Docs",
+          "url": "https://backstage.io/docs/"
+        }
+      ]
+    }
+  ]
+}

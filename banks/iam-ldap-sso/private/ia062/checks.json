@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/meta.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/meta.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=meta,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/meta.ldif",
+    "contains": "uid=meta,ou=users"
+  }
+]

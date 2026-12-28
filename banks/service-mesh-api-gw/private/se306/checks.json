@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/log.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/log.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: log-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/log.yaml",
+    "contains": "id: log-up"
+  }
+]

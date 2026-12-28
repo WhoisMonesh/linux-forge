@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/docs-publish.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/docs-publish.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: docs-publish",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/docs-publish.yml",
+    "contains": "name: docs-publish"
+  }
+]

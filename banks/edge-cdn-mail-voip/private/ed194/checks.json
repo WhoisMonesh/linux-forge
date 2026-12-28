@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cloudflared/conf.d/auto.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cloudflared/conf.d/auto.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains auto.edge.example.com",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cloudflared/conf.d/auto.yml",
+    "contains": "auto.edge.example.com"
+  }
+]

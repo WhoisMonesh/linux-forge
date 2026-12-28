@@ -1,0 +1,10 @@
+[
+  {
+    "id": "d",
+    "desc": "UFW blocks 69/udp",
+    "kind": "ufw_rule",
+    "points": 6,
+    "target": "69",
+    "action": "DENY"
+  }
+]

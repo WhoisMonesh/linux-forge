@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/lantern/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/lantern/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-lantern",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/lantern/Jenkinsfile",
+    "contains": "Build-lantern"
+  }
+]

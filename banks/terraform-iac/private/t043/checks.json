@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/db_allocated_gb.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/db_allocated_gb.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"db_allocated_gb\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/db_allocated_gb.tf",
+    "contains": "variable \"db_allocated_gb\""
+  }
+]

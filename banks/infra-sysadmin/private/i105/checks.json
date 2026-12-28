@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "fs.inotify.max_user_watches=524288",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "fs.inotify.max_user_watches",
+    "equals": "524288"
+  }
+]

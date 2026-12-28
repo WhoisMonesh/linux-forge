@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/redis_cluster.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/redis_cluster.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: redis_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/redis_cluster.yml",
+    "contains": "role_name: redis_cluster"
+  }
+]

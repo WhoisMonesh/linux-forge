@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/dotnet-api/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/dotnet-api/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM mcr.microsoft.com/dotnet/aspnet:8.0",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/dotnet-api/Dockerfile",
+    "contains": "FROM mcr.microsoft.com/dotnet/aspnet:8.0"
+  }
+]

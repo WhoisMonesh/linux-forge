@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/secrets_mgr/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/secrets_mgr/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"secrets_mgr\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/secrets_mgr/main.tf",
+    "contains": "module \"secrets_mgr\""
+  }
+]

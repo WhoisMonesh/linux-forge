@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-meteor.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-meteor.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51869",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-meteor.conf",
+    "contains": "ListenPort = 51869"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-meteor.conf",
+    "mode": "0600"
+  }
+]

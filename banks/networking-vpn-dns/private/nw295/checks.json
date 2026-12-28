@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/oasis.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/oasis.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet oasis_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/oasis.nft",
+    "contains": "table inet oasis_filter"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/carbon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/carbon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: carbon",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/carbon.yaml",
+    "contains": "name: carbon"
+  }
+]

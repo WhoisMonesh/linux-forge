@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-admin/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-admin/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/adminDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-admin/conf/context.xml",
+    "contains": "name=\"jdbc/adminDS\""
+  }
+]

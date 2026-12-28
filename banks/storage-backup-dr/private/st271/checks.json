@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/restic-cms.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/restic-cms.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restic backup /srv/cms",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/restic-cms.sh",
+    "contains": "restic backup /srv/cms"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/restic-cms.sh"
+  }
+]

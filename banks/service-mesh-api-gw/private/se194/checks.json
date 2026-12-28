@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/auto.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/auto.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: auto-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/auto.yaml",
+    "contains": "name: auto-svc"
+  }
+]

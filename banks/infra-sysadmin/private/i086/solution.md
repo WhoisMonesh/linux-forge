@@ -1,0 +1,3 @@
+```bash
+ufw allow 5000/tcp
+```

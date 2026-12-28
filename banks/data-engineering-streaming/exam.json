@@ -1,0 +1,4368 @@
+{
+  "id": "data-engineering-streaming",
+  "title": "Data Ops: Airflow, Spark, dbt & ClickHouse",
+  "certification": "DATA-OPS",
+  "track": "Data Engineering",
+  "level": "advanced",
+  "description": "310 unique practical labs covering Apache Airflow DAGs, Spark submit jobs, dbt SQL models, ClickHouse configs, and Debezium CDC connectors.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Airflow DAGs": 20,
+    "Apache Spark": 20,
+    "dbt Models": 20,
+    "ClickHouse": 20,
+    "Debezium CDC": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "data-e-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "da001",
+      "title": "Airflow DAG Python: acct (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da002",
+      "title": "Airflow DAG Python: adm (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da003",
+      "title": "Airflow DAG Python: alert (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da004",
+      "title": "Airflow DAG Python: api (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da005",
+      "title": "Airflow DAG Python: app (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da006",
+      "title": "Airflow DAG Python: arch (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da007",
+      "title": "Airflow DAG Python: auth (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da008",
+      "title": "Airflow DAG Python: auto (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da009",
+      "title": "Airflow DAG Python: bak (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da010",
+      "title": "Airflow DAG Python: batch (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da011",
+      "title": "Airflow DAG Python: bill (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da012",
+      "title": "Airflow DAG Python: blob (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da013",
+      "title": "Airflow DAG Python: boot (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da014",
+      "title": "Airflow DAG Python: bus (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da015",
+      "title": "Airflow DAG Python: cache (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da016",
+      "title": "Airflow DAG Python: calc (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da017",
+      "title": "Airflow DAG Python: cart (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da018",
+      "title": "Airflow DAG Python: cdn (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da019",
+      "title": "Airflow DAG Python: cert (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da020",
+      "title": "Airflow DAG Python: chat (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da021",
+      "title": "Airflow DAG Python: ci (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da022",
+      "title": "Airflow DAG Python: cli (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da023",
+      "title": "Airflow DAG Python: cms (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da024",
+      "title": "Airflow DAG Python: core (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da025",
+      "title": "Airflow DAG Python: crm (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da026",
+      "title": "Airflow DAG Python: cron (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da027",
+      "title": "Airflow DAG Python: data (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da028",
+      "title": "Airflow DAG Python: db (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da029",
+      "title": "Airflow DAG Python: dns (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da030",
+      "title": "Airflow DAG Python: docs (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da031",
+      "title": "Airflow DAG Python: edge (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da032",
+      "title": "Airflow DAG Python: etl (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da033",
+      "title": "Airflow DAG Python: evt (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da034",
+      "title": "Airflow DAG Python: exp (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da035",
+      "title": "Airflow DAG Python: fed (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da036",
+      "title": "Airflow DAG Python: file (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da037",
+      "title": "Airflow DAG Python: fin (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da038",
+      "title": "Airflow DAG Python: flag (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da039",
+      "title": "Airflow DAG Python: flow (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da040",
+      "title": "Airflow DAG Python: form (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da041",
+      "title": "Airflow DAG Python: fw (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da042",
+      "title": "Airflow DAG Python: geo (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da043",
+      "title": "Airflow DAG Python: git (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da044",
+      "title": "Airflow DAG Python: gql (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da045",
+      "title": "Airflow DAG Python: grpc (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da046",
+      "title": "Airflow DAG Python: gw (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da047",
+      "title": "Airflow DAG Python: ha (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da048",
+      "title": "Airflow DAG Python: hook (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da049",
+      "title": "Airflow DAG Python: hr (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da050",
+      "title": "Airflow DAG Python: iam (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da051",
+      "title": "Airflow DAG Python: idx (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da052",
+      "title": "Airflow DAG Python: img (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da053",
+      "title": "Airflow DAG Python: ing (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da054",
+      "title": "Airflow DAG Python: inv (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da055",
+      "title": "Airflow DAG Python: job (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da056",
+      "title": "Airflow DAG Python: key (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da057",
+      "title": "Airflow DAG Python: kiosk (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da058",
+      "title": "Airflow DAG Python: log (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da059",
+      "title": "Airflow DAG Python: mail (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da060",
+      "title": "Airflow DAG Python: map (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da061",
+      "title": "Airflow DAG Python: mesh (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da062",
+      "title": "Airflow DAG Python: meta (airflow)",
+      "domain": "Airflow DAGs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da063",
+      "title": "Spark Submit Wrapper: acct (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da064",
+      "title": "Spark Submit Wrapper: adm (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da065",
+      "title": "Spark Submit Wrapper: alert (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da066",
+      "title": "Spark Submit Wrapper: api (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da067",
+      "title": "Spark Submit Wrapper: app (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da068",
+      "title": "Spark Submit Wrapper: arch (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da069",
+      "title": "Spark Submit Wrapper: auth (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da070",
+      "title": "Spark Submit Wrapper: auto (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da071",
+      "title": "Spark Submit Wrapper: bak (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da072",
+      "title": "Spark Submit Wrapper: batch (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da073",
+      "title": "Spark Submit Wrapper: bill (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da074",
+      "title": "Spark Submit Wrapper: blob (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da075",
+      "title": "Spark Submit Wrapper: boot (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da076",
+      "title": "Spark Submit Wrapper: bus (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da077",
+      "title": "Spark Submit Wrapper: cache (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da078",
+      "title": "Spark Submit Wrapper: calc (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da079",
+      "title": "Spark Submit Wrapper: cart (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da080",
+      "title": "Spark Submit Wrapper: cdn (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da081",
+      "title": "Spark Submit Wrapper: cert (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da082",
+      "title": "Spark Submit Wrapper: chat (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da083",
+      "title": "Spark Submit Wrapper: ci (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da084",
+      "title": "Spark Submit Wrapper: cli (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da085",
+      "title": "Spark Submit Wrapper: cms (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da086",
+      "title": "Spark Submit Wrapper: core (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da087",
+      "title": "Spark Submit Wrapper: crm (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da088",
+      "title": "Spark Submit Wrapper: cron (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da089",
+      "title": "Spark Submit Wrapper: data (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da090",
+      "title": "Spark Submit Wrapper: db (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da091",
+      "title": "Spark Submit Wrapper: dns (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da092",
+      "title": "Spark Submit Wrapper: docs (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da093",
+      "title": "Spark Submit Wrapper: edge (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da094",
+      "title": "Spark Submit Wrapper: etl (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da095",
+      "title": "Spark Submit Wrapper: evt (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da096",
+      "title": "Spark Submit Wrapper: exp (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da097",
+      "title": "Spark Submit Wrapper: fed (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da098",
+      "title": "Spark Submit Wrapper: file (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da099",
+      "title": "Spark Submit Wrapper: fin (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da100",
+      "title": "Spark Submit Wrapper: flag (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da101",
+      "title": "Spark Submit Wrapper: flow (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da102",
+      "title": "Spark Submit Wrapper: form (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da103",
+      "title": "Spark Submit Wrapper: fw (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da104",
+      "title": "Spark Submit Wrapper: geo (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da105",
+      "title": "Spark Submit Wrapper: git (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da106",
+      "title": "Spark Submit Wrapper: gql (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da107",
+      "title": "Spark Submit Wrapper: grpc (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da108",
+      "title": "Spark Submit Wrapper: gw (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da109",
+      "title": "Spark Submit Wrapper: ha (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da110",
+      "title": "Spark Submit Wrapper: hook (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da111",
+      "title": "Spark Submit Wrapper: hr (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da112",
+      "title": "Spark Submit Wrapper: iam (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da113",
+      "title": "Spark Submit Wrapper: idx (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da114",
+      "title": "Spark Submit Wrapper: img (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da115",
+      "title": "Spark Submit Wrapper: ing (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da116",
+      "title": "Spark Submit Wrapper: inv (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da117",
+      "title": "Spark Submit Wrapper: job (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da118",
+      "title": "Spark Submit Wrapper: key (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da119",
+      "title": "Spark Submit Wrapper: kiosk (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da120",
+      "title": "Spark Submit Wrapper: log (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da121",
+      "title": "Spark Submit Wrapper: mail (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da122",
+      "title": "Spark Submit Wrapper: map (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da123",
+      "title": "Spark Submit Wrapper: mesh (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da124",
+      "title": "Spark Submit Wrapper: meta (spark)",
+      "domain": "Apache Spark",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da125",
+      "title": "dbt Analytics SQL Model: acct (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da126",
+      "title": "dbt Analytics SQL Model: adm (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da127",
+      "title": "dbt Analytics SQL Model: alert (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da128",
+      "title": "dbt Analytics SQL Model: api (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da129",
+      "title": "dbt Analytics SQL Model: app (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da130",
+      "title": "dbt Analytics SQL Model: arch (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da131",
+      "title": "dbt Analytics SQL Model: auth (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da132",
+      "title": "dbt Analytics SQL Model: auto (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da133",
+      "title": "dbt Analytics SQL Model: bak (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da134",
+      "title": "dbt Analytics SQL Model: batch (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da135",
+      "title": "dbt Analytics SQL Model: bill (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da136",
+      "title": "dbt Analytics SQL Model: blob (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da137",
+      "title": "dbt Analytics SQL Model: boot (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da138",
+      "title": "dbt Analytics SQL Model: bus (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da139",
+      "title": "dbt Analytics SQL Model: cache (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da140",
+      "title": "dbt Analytics SQL Model: calc (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da141",
+      "title": "dbt Analytics SQL Model: cart (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da142",
+      "title": "dbt Analytics SQL Model: cdn (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da143",
+      "title": "dbt Analytics SQL Model: cert (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da144",
+      "title": "dbt Analytics SQL Model: chat (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da145",
+      "title": "dbt Analytics SQL Model: ci (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da146",
+      "title": "dbt Analytics SQL Model: cli (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da147",
+      "title": "dbt Analytics SQL Model: cms (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da148",
+      "title": "dbt Analytics SQL Model: core (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da149",
+      "title": "dbt Analytics SQL Model: crm (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da150",
+      "title": "dbt Analytics SQL Model: cron (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da151",
+      "title": "dbt Analytics SQL Model: data (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da152",
+      "title": "dbt Analytics SQL Model: db (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da153",
+      "title": "dbt Analytics SQL Model: dns (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da154",
+      "title": "dbt Analytics SQL Model: docs (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da155",
+      "title": "dbt Analytics SQL Model: edge (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da156",
+      "title": "dbt Analytics SQL Model: etl (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da157",
+      "title": "dbt Analytics SQL Model: evt (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da158",
+      "title": "dbt Analytics SQL Model: exp (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da159",
+      "title": "dbt Analytics SQL Model: fed (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da160",
+      "title": "dbt Analytics SQL Model: file (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da161",
+      "title": "dbt Analytics SQL Model: fin (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da162",
+      "title": "dbt Analytics SQL Model: flag (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da163",
+      "title": "dbt Analytics SQL Model: flow (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da164",
+      "title": "dbt Analytics SQL Model: form (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da165",
+      "title": "dbt Analytics SQL Model: fw (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da166",
+      "title": "dbt Analytics SQL Model: geo (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da167",
+      "title": "dbt Analytics SQL Model: git (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da168",
+      "title": "dbt Analytics SQL Model: gql (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da169",
+      "title": "dbt Analytics SQL Model: grpc (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da170",
+      "title": "dbt Analytics SQL Model: gw (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da171",
+      "title": "dbt Analytics SQL Model: ha (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da172",
+      "title": "dbt Analytics SQL Model: hook (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da173",
+      "title": "dbt Analytics SQL Model: hr (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da174",
+      "title": "dbt Analytics SQL Model: iam (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da175",
+      "title": "dbt Analytics SQL Model: idx (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da176",
+      "title": "dbt Analytics SQL Model: img (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da177",
+      "title": "dbt Analytics SQL Model: ing (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da178",
+      "title": "dbt Analytics SQL Model: inv (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da179",
+      "title": "dbt Analytics SQL Model: job (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da180",
+      "title": "dbt Analytics SQL Model: key (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da181",
+      "title": "dbt Analytics SQL Model: kiosk (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da182",
+      "title": "dbt Analytics SQL Model: log (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da183",
+      "title": "dbt Analytics SQL Model: mail (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da184",
+      "title": "dbt Analytics SQL Model: map (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da185",
+      "title": "dbt Analytics SQL Model: mesh (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da186",
+      "title": "dbt Analytics SQL Model: meta (dbt)",
+      "domain": "dbt Models",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da187",
+      "title": "ClickHouse Table DDL: acct (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da188",
+      "title": "ClickHouse Table DDL: adm (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da189",
+      "title": "ClickHouse Table DDL: alert (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da190",
+      "title": "ClickHouse Table DDL: api (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da191",
+      "title": "ClickHouse Table DDL: app (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da192",
+      "title": "ClickHouse Table DDL: arch (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da193",
+      "title": "ClickHouse Table DDL: auth (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da194",
+      "title": "ClickHouse Table DDL: auto (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da195",
+      "title": "ClickHouse Table DDL: bak (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da196",
+      "title": "ClickHouse Table DDL: batch (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da197",
+      "title": "ClickHouse Table DDL: bill (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da198",
+      "title": "ClickHouse Table DDL: blob (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da199",
+      "title": "ClickHouse Table DDL: boot (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da200",
+      "title": "ClickHouse Table DDL: bus (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da201",
+      "title": "ClickHouse Table DDL: cache (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da202",
+      "title": "ClickHouse Table DDL: calc (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da203",
+      "title": "ClickHouse Table DDL: cart (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da204",
+      "title": "ClickHouse Table DDL: cdn (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da205",
+      "title": "ClickHouse Table DDL: cert (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da206",
+      "title": "ClickHouse Table DDL: chat (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da207",
+      "title": "ClickHouse Table DDL: ci (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da208",
+      "title": "ClickHouse Table DDL: cli (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da209",
+      "title": "ClickHouse Table DDL: cms (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da210",
+      "title": "ClickHouse Table DDL: core (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da211",
+      "title": "ClickHouse Table DDL: crm (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da212",
+      "title": "ClickHouse Table DDL: cron (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da213",
+      "title": "ClickHouse Table DDL: data (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da214",
+      "title": "ClickHouse Table DDL: db (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da215",
+      "title": "ClickHouse Table DDL: dns (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da216",
+      "title": "ClickHouse Table DDL: docs (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da217",
+      "title": "ClickHouse Table DDL: edge (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da218",
+      "title": "ClickHouse Table DDL: etl (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da219",
+      "title": "ClickHouse Table DDL: evt (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da220",
+      "title": "ClickHouse Table DDL: exp (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da221",
+      "title": "ClickHouse Table DDL: fed (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da222",
+      "title": "ClickHouse Table DDL: file (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da223",
+      "title": "ClickHouse Table DDL: fin (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da224",
+      "title": "ClickHouse Table DDL: flag (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da225",
+      "title": "ClickHouse Table DDL: flow (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da226",
+      "title": "ClickHouse Table DDL: form (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da227",
+      "title": "ClickHouse Table DDL: fw (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da228",
+      "title": "ClickHouse Table DDL: geo (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da229",
+      "title": "ClickHouse Table DDL: git (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da230",
+      "title": "ClickHouse Table DDL: gql (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da231",
+      "title": "ClickHouse Table DDL: grpc (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da232",
+      "title": "ClickHouse Table DDL: gw (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da233",
+      "title": "ClickHouse Table DDL: ha (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da234",
+      "title": "ClickHouse Table DDL: hook (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da235",
+      "title": "ClickHouse Table DDL: hr (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da236",
+      "title": "ClickHouse Table DDL: iam (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da237",
+      "title": "ClickHouse Table DDL: idx (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da238",
+      "title": "ClickHouse Table DDL: img (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da239",
+      "title": "ClickHouse Table DDL: ing (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da240",
+      "title": "ClickHouse Table DDL: inv (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da241",
+      "title": "ClickHouse Table DDL: job (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da242",
+      "title": "ClickHouse Table DDL: key (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da243",
+      "title": "ClickHouse Table DDL: kiosk (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da244",
+      "title": "ClickHouse Table DDL: log (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da245",
+      "title": "ClickHouse Table DDL: mail (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da246",
+      "title": "ClickHouse Table DDL: map (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da247",
+      "title": "ClickHouse Table DDL: mesh (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da248",
+      "title": "ClickHouse Table DDL: meta (ch)",
+      "domain": "ClickHouse",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da249",
+      "title": "Debezium Connector JSON: acct (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da250",
+      "title": "Debezium Connector JSON: adm (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da251",
+      "title": "Debezium Connector JSON: alert (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da252",
+      "title": "Debezium Connector JSON: api (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da253",
+      "title": "Debezium Connector JSON: app (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da254",
+      "title": "Debezium Connector JSON: arch (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da255",
+      "title": "Debezium Connector JSON: auth (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da256",
+      "title": "Debezium Connector JSON: auto (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da257",
+      "title": "Debezium Connector JSON: bak (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da258",
+      "title": "Debezium Connector JSON: batch (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da259",
+      "title": "Debezium Connector JSON: bill (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da260",
+      "title": "Debezium Connector JSON: blob (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da261",
+      "title": "Debezium Connector JSON: boot (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da262",
+      "title": "Debezium Connector JSON: bus (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da263",
+      "title": "Debezium Connector JSON: cache (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da264",
+      "title": "Debezium Connector JSON: calc (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da265",
+      "title": "Debezium Connector JSON: cart (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da266",
+      "title": "Debezium Connector JSON: cdn (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da267",
+      "title": "Debezium Connector JSON: cert (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da268",
+      "title": "Debezium Connector JSON: chat (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da269",
+      "title": "Debezium Connector JSON: ci (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da270",
+      "title": "Debezium Connector JSON: cli (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da271",
+      "title": "Debezium Connector JSON: cms (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da272",
+      "title": "Debezium Connector JSON: core (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da273",
+      "title": "Debezium Connector JSON: crm (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da274",
+      "title": "Debezium Connector JSON: cron (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da275",
+      "title": "Debezium Connector JSON: data (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da276",
+      "title": "Debezium Connector JSON: db (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da277",
+      "title": "Debezium Connector JSON: dns (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da278",
+      "title": "Debezium Connector JSON: docs (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da279",
+      "title": "Debezium Connector JSON: edge (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da280",
+      "title": "Debezium Connector JSON: etl (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da281",
+      "title": "Debezium Connector JSON: evt (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da282",
+      "title": "Debezium Connector JSON: exp (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da283",
+      "title": "Debezium Connector JSON: fed (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da284",
+      "title": "Debezium Connector JSON: file (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da285",
+      "title": "Debezium Connector JSON: fin (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da286",
+      "title": "Debezium Connector JSON: flag (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da287",
+      "title": "Debezium Connector JSON: flow (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da288",
+      "title": "Debezium Connector JSON: form (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da289",
+      "title": "Debezium Connector JSON: fw (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da290",
+      "title": "Debezium Connector JSON: geo (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da291",
+      "title": "Debezium Connector JSON: git (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da292",
+      "title": "Debezium Connector JSON: gql (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da293",
+      "title": "Debezium Connector JSON: grpc (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da294",
+      "title": "Debezium Connector JSON: gw (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da295",
+      "title": "Debezium Connector JSON: ha (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da296",
+      "title": "Debezium Connector JSON: hook (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da297",
+      "title": "Debezium Connector JSON: hr (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da298",
+      "title": "Debezium Connector JSON: iam (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da299",
+      "title": "Debezium Connector JSON: idx (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da300",
+      "title": "Debezium Connector JSON: img (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da301",
+      "title": "Debezium Connector JSON: ing (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da302",
+      "title": "Debezium Connector JSON: inv (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da303",
+      "title": "Debezium Connector JSON: job (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da304",
+      "title": "Debezium Connector JSON: key (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da305",
+      "title": "Debezium Connector JSON: kiosk (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da306",
+      "title": "Debezium Connector JSON: log (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da307",
+      "title": "Debezium Connector JSON: mail (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da308",
+      "title": "Debezium Connector JSON: map (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da309",
+      "title": "Debezium Connector JSON: mesh (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "da310",
+      "title": "Debezium Connector JSON: meta (cdc)",
+      "domain": "Debezium CDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Airflow & dbt Docs",
+          "url": "https://airflow.apache.org/docs/"
+        }
+      ]
+    }
+  ]
+}

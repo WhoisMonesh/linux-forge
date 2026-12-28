@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/fin.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/fin.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: fin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/fin.md",
+    "contains": "Game Day: fin"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/sec-scan exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/sec-scan"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 2 * * 0 root /usr/local/bin/sec-scan.s",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/sec-scan",
+    "contains": "0 2 * * 0 root /usr/local/bin/sec-scan.sh"
+  }
+]

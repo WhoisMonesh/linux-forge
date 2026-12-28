@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/key.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/key.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains KEY.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/key.conf",
+    "contains": "KEY.INTERNAL"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/srv/ci-artifacts exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/srv/ci-artifacts"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:docker",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/srv/ci-artifacts",
+    "owner": "root:docker"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 1777",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/srv/ci-artifacts",
+    "mode": "1777"
+  }
+]

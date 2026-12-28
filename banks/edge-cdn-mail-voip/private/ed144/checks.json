@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/chat.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/chat.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/chat.conf",
+    "contains": "allow_chat"
+  }
+]

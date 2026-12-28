@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/zeta.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/zeta.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet zeta_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/zeta.nft",
+    "contains": "table inet zeta_filter"
+  }
+]

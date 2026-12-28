@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/acct.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/acct.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: acct-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/acct.yaml",
+    "contains": "name: acct-svc"
+  }
+]

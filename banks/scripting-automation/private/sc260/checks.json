@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/crown.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/crown.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:crown')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/crown.py",
+    "contains": "import sys; print('ok:crown')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/crown.py"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/cache.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/cache.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: cache",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/cache.yaml",
+    "contains": "service: cache"
+  }
+]

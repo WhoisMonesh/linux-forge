@@ -1,0 +1,16 @@
+```bash
+mkdir -p /etc/systemd/system
+cat <<'EOF' > /etc/systemd/system/tomcat-legal.service
+[Unit]
+Description=Apache Tomcat for legal
+After=network.target
+[Service]
+Type=forking
+User=tomcat
+ExecStart=/opt/tomcat-legal/bin/startup.sh
+ExecStop=/opt/tomcat-legal/bin/shutdown.sh
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target
+EOF
+```

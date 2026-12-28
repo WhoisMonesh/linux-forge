@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/form.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/form.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: form-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/form.yaml",
+    "contains": "name: form-db"
+  }
+]

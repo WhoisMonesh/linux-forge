@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sudoers.d/backup-mgr exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sudoers.d/backup-mgr"
+  },
+  {
+    "id": "body",
+    "desc": "Contains backup-mgr ALL=(ALL) NOPASSWD:/usr/bin/t",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sudoers.d/backup-mgr",
+    "contains": "backup-mgr ALL=(ALL) NOPASSWD:/usr/bin/tar"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0440",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sudoers.d/backup-mgr",
+    "mode": "0440"
+  }
+]

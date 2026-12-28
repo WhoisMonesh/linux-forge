@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_ci created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_ci"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_cache created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_cache"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/cache/ci",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/cache/ci"
+  }
+]

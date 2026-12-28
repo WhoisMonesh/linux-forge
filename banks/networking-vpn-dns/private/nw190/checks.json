@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keepalived/conf.d/atlas.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keepalived/conf.d/atlas.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 10.60.10.254",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keepalived/conf.d/atlas.conf",
+    "contains": "10.60.10.254"
+  }
+]

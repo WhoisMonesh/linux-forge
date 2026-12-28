@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/cart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/cart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cart-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/cart.yaml",
+    "contains": "name: cart-svc"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/helm/redis-chart/Chart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/helm/redis-chart/Chart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: redis-chart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/helm/redis-chart/Chart.yaml",
+    "contains": "name: redis-chart"
+  }
+]

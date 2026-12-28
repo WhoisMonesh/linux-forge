@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/cdn.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/cdn.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/cdn.conf",
+    "contains": "tank/cdn"
+  }
+]

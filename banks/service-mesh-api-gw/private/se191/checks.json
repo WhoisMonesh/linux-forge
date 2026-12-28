@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/app.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/app.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: app-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/app.yaml",
+    "contains": "name: app-svc"
+  }
+]

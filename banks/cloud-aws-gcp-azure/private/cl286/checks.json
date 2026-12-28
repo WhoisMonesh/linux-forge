@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/matrix.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/matrix.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: matrix-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/matrix.yaml",
+    "contains": "hostname: matrix-node"
+  }
+]

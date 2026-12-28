@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cloudflared/conf.d/cache.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cloudflared/conf.d/cache.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cache.edge.example.com",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cloudflared/conf.d/cache.yml",
+    "contains": "cache.edge.example.com"
+  }
+]

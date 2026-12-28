@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/log.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/log.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.log_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/log.sql",
+    "contains": "raw.log_events"
+  }
+]

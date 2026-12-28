@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/form.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/form.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_form",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/form.conf",
+    "contains": "allow_form"
+  }
+]

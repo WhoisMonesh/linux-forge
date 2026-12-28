@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/cipher.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/cipher.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:cipher@prod-proj.iam.gservi",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/cipher.yaml",
+    "contains": "serviceAccount:cipher@prod-proj.iam.gserviceaccount.com"
+  }
+]

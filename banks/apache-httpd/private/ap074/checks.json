@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/conf-available/proxy-chat.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/proxy-chat.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 127.0.0.1:9213/chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/conf-available/proxy-chat.conf",
+    "contains": "127.0.0.1:9213/chat"
+  }
+]

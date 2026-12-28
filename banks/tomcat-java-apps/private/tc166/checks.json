@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-kiosk/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-kiosk/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/kioskDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-kiosk/conf/context.xml",
+    "contains": "name=\"jdbc/kioskDS\""
+  }
+]

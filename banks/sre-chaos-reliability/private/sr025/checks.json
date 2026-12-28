@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/crm.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/crm.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-crm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/crm.yaml",
+    "contains": "name: kill-crm"
+  }
+]

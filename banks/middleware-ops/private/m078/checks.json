@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/security/limits.d/redis.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/security/limits.d/redis.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains redis soft nofile 32768",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/security/limits.d/redis.conf",
+    "contains": "redis soft nofile 32768"
+  }
+]

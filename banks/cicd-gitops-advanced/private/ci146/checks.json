@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/fiber.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/fiber.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: fiber",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/fiber.yaml",
+    "contains": "name: fiber"
+  }
+]

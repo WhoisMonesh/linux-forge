@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains filename",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/group.sha256",
+    "contains": "/etc/group"
+  }
+]

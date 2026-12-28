@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/flow.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/flow.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: flow_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/flow.yaml",
+    "contains": "name: flow_cluster"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/cron.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/cron.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cron_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/cron.yaml",
+    "contains": "name: cron_cluster"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/origin.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/origin.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:origin')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/origin.py",
+    "contains": "import sys; print('ok:origin')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/origin.py"
+  }
+]

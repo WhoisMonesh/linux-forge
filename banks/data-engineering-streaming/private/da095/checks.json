@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/spark/run-evt.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/spark/run-evt.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains --name evt-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/spark/run-evt.sh",
+    "contains": "--name evt-job"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/data/spark/run-evt.sh"
+  }
+]

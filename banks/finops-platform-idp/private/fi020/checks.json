@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/backstage/chat.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/backstage/chat.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains owner: team-chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/backstage/chat.yaml",
+    "contains": "owner: team-chat"
+  }
+]

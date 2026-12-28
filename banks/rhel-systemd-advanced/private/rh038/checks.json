@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-flag.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-flag.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9437",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-flag.socket",
+    "contains": "ListenStream=9437"
+  }
+]

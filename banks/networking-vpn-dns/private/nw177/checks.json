@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-orbit.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-orbit.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51876",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-orbit.conf",
+    "contains": "ListenPort = 51876"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-orbit.conf",
+    "mode": "0600"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-acct.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-acct.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice acct",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-acct.slice",
+    "contains": "Description=Slice acct"
+  }
+]

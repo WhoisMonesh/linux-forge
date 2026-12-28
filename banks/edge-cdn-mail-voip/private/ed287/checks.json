@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/flow.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/flow.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe flow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/flow.rules",
+    "contains": "Probe flow"
+  }
+]

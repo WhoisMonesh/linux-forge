@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/cron.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/cron.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: cron",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/cron.md",
+    "contains": "Game Day: cron"
+  }
+]

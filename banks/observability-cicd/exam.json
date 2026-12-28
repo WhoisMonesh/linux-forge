@@ -1,0 +1,1287 @@
+{
+  "id": "observability-cicd",
+  "title": "Observability, Logging & CI/CD",
+  "certification": "OBS-CI",
+  "track": "Observability & CI/CD",
+  "level": "advanced",
+  "description": "90 unique hands-on labs covering Prometheus alert rules, promtool validation, Loki log pipelines, GitHub Actions workflows, and SRE SLO runbooks.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Prometheus & Alerting": 25,
+    "Grafana, Logs & ELK/Loki": 25,
+    "GitHub Actions / GitLab CI": 30,
+    "SRE SLOs & Runbooks": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "obs-ci-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "o001",
+      "title": "Prometheus Alert Rule: HighCPUUsage",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o002",
+      "title": "Prometheus Alert Rule: HighMemoryUsage",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o003",
+      "title": "Prometheus Alert Rule: DiskSpaceLow",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o004",
+      "title": "Prometheus Alert Rule: InodeExhaustion",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o005",
+      "title": "Prometheus Alert Rule: InstanceDown",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o006",
+      "title": "Prometheus Alert Rule: SSLCertExpiringSoon",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o007",
+      "title": "Prometheus Alert Rule: HighHTTP5xxRate",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o008",
+      "title": "Prometheus Alert Rule: HighLatencyP99",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o009",
+      "title": "Prometheus Alert Rule: PostgresDown",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o010",
+      "title": "Prometheus Alert Rule: PostgresConnectionsHigh",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o011",
+      "title": "Prometheus Alert Rule: RedisMemoryFull",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o012",
+      "title": "Prometheus Alert Rule: RedisDown",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o013",
+      "title": "Prometheus Alert Rule: NginxDown",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o014",
+      "title": "Prometheus Alert Rule: NginxReloadFailed",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o015",
+      "title": "Prometheus Alert Rule: KafkaConsumerLag",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o016",
+      "title": "Prometheus Alert Rule: RabbitMQQueueBacklog",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o017",
+      "title": "Prometheus Alert Rule: SystemdUnitFailed",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o018",
+      "title": "Prometheus Alert Rule: NodeLoadTooHigh",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o019",
+      "title": "Prometheus Alert Rule: OOMKillDetected",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o020",
+      "title": "Prometheus Alert Rule: PodCrashLooping",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o021",
+      "title": "Prometheus Alert Rule: CronJobMissed",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o022",
+      "title": "Prometheus Alert Rule: BackupFailed",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o023",
+      "title": "Prometheus Alert Rule: DNSResolutionSlow",
+      "domain": "Prometheus & Alerting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o024",
+      "title": "Loki Log Shipper Pipeline: nginx-access",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o025",
+      "title": "Loki Log Shipper Pipeline: nginx-error",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o026",
+      "title": "Loki Log Shipper Pipeline: sshd-auth",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o027",
+      "title": "Loki Log Shipper Pipeline: systemd-journal",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o028",
+      "title": "Loki Log Shipper Pipeline: kernel-dmesg",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o029",
+      "title": "Loki Log Shipper Pipeline: postgres-slow",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o030",
+      "title": "Loki Log Shipper Pipeline: redis-aof",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o031",
+      "title": "Loki Log Shipper Pipeline: docker-stdout",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o032",
+      "title": "Loki Log Shipper Pipeline: k8s-audit",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o033",
+      "title": "Loki Log Shipper Pipeline: app-json",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o034",
+      "title": "Loki Log Shipper Pipeline: billing-trace",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o035",
+      "title": "Loki Log Shipper Pipeline: checkout-trace",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o036",
+      "title": "Loki Log Shipper Pipeline: auth-events",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o037",
+      "title": "Loki Log Shipper Pipeline: waf-blocks",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o038",
+      "title": "Loki Log Shipper Pipeline: cdn-edge",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o039",
+      "title": "Loki Log Shipper Pipeline: api-gateway",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o040",
+      "title": "Loki Log Shipper Pipeline: grpc-access",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o041",
+      "title": "Loki Log Shipper Pipeline: worker-jobs",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o042",
+      "title": "Loki Log Shipper Pipeline: cron-runs",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o043",
+      "title": "Loki Log Shipper Pipeline: backup-logs",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o044",
+      "title": "Loki Log Shipper Pipeline: falco-alerts",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o045",
+      "title": "Loki Log Shipper Pipeline: ansible-runs",
+      "domain": "Grafana, Logs & ELK/Loki",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Grafana Loki",
+          "url": "https://grafana.com/docs/loki/latest/"
+        }
+      ]
+    },
+    {
+      "id": "o046",
+      "title": "GitHub Actions Workflow: go-test-build",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o047",
+      "title": "GitHub Actions Workflow: node-lint-build",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o048",
+      "title": "GitHub Actions Workflow: python-pytest",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o049",
+      "title": "GitHub Actions Workflow: rust-cargo-ci",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o050",
+      "title": "GitHub Actions Workflow: java-maven-ci",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o051",
+      "title": "GitHub Actions Workflow: docker-buildx",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o052",
+      "title": "GitHub Actions Workflow: trivy-scan",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o053",
+      "title": "GitHub Actions Workflow: terraform-plan",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o054",
+      "title": "GitHub Actions Workflow: terraform-apply",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o055",
+      "title": "GitHub Actions Workflow: ansible-lint",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o056",
+      "title": "GitHub Actions Workflow: helm-release",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o057",
+      "title": "GitHub Actions Workflow: k8s-deploy",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o058",
+      "title": "GitHub Actions Workflow: sast-semgrep",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o059",
+      "title": "GitHub Actions Workflow: secret-gitleaks",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o060",
+      "title": "GitHub Actions Workflow: sbom-syft",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o061",
+      "title": "GitHub Actions Workflow: nightly-e2e",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o062",
+      "title": "GitHub Actions Workflow: perf-k6",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o063",
+      "title": "GitHub Actions Workflow: canary-rollout",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o064",
+      "title": "GitHub Actions Workflow: blue-green-cutover",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o065",
+      "title": "GitHub Actions Workflow: db-migration",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o066",
+      "title": "GitHub Actions Workflow: tag-semver",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o067",
+      "title": "GitHub Actions Workflow: changelog-gen",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o068",
+      "title": "GitHub Actions Workflow: backup-verify",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o069",
+      "title": "GitHub Actions Workflow: dr-drill",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o070",
+      "title": "GitHub Actions Workflow: pr-preview",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o071",
+      "title": "GitHub Actions Workflow: docs-publish",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o072",
+      "title": "GitHub Actions Workflow: image-sign",
+      "domain": "GitHub Actions / GitLab CI",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "GitHub Actions",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "id": "o073",
+      "title": "Define SRE SLO Document: api-availability",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o074",
+      "title": "Define SRE SLO Document: checkout-availability",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o075",
+      "title": "Define SRE SLO Document: auth-latency-p95",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o076",
+      "title": "Define SRE SLO Document: search-latency-p99",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o077",
+      "title": "Define SRE SLO Document: db-write-durability",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o078",
+      "title": "Define SRE SLO Document: webhook-delivery",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o079",
+      "title": "Define SRE SLO Document: email-dispatch",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o080",
+      "title": "Define SRE SLO Document: pdf-render-slo",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o081",
+      "title": "Define SRE SLO Document: etl-freshness",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o082",
+      "title": "Define SRE SLO Document: backup-rpo",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o083",
+      "title": "Define SRE SLO Document: backup-rto",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o084",
+      "title": "Define SRE SLO Document: dns-availability",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o085",
+      "title": "Define SRE SLO Document: cdn-cache-hit",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o086",
+      "title": "Define SRE SLO Document: tls-renewal-lead",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o087",
+      "title": "Define SRE SLO Document: incident-mtta",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o088",
+      "title": "Define SRE SLO Document: incident-mttr",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o089",
+      "title": "Define SRE SLO Document: deploy-lead-time",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "o090",
+      "title": "Define SRE SLO Document: change-fail-rate",
+      "domain": "SRE SLOs & Runbooks",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    }
+  ]
+}

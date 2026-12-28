@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/db.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/db.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/db.yaml",
+    "contains": "service: db"
+  }
+]

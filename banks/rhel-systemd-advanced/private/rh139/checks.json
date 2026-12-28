@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-cache.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-cache.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice cache",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-cache.slice",
+    "contains": "Description=Slice cache"
+  }
+]

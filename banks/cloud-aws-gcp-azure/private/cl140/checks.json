@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/crown.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/crown.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:crown@prod-proj.iam.gservic",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/crown.yaml",
+    "contains": "serviceAccount:crown@prod-proj.iam.gserviceaccount.com"
+  }
+]

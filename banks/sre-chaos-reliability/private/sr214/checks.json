@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/db.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/db.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/db.md",
+    "contains": "Runbook: db"
+  }
+]

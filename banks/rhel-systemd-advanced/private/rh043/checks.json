@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-git.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-git.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9442",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-git.socket",
+    "contains": "ListenStream=9442"
+  }
+]

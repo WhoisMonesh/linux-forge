@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/uwsgi/apps-available/billing.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/uwsgi/apps-available/billing.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8668",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/uwsgi/apps-available/billing.ini",
+    "contains": "8668"
+  }
+]

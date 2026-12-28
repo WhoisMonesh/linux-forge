@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/carbon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/carbon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: carbon",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/carbon.yaml",
+    "contains": "scan target: carbon"
+  }
+]

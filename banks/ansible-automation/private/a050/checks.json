@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/configure-sudoers.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/configure-sudoers.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains sudoers.d",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/configure-sudoers.yml",
+    "contains": "sudoers.d"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group netops exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "netops"
+  },
+  {
+    "id": "u",
+    "desc": "User dinesh-ops exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "dinesh-ops"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "dinesh-ops",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "dinesh-ops in netops",
+    "kind": "user_group",
+    "points": 2,
+    "user": "dinesh-ops",
+    "group": "netops"
+  },
+  {
+    "id": "sp",
+    "desc": "dinesh-ops in docker",
+    "kind": "user_group",
+    "points": 1,
+    "user": "dinesh-ops",
+    "group": "docker"
+  }
+]

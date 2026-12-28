@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_tls created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_tls"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_vault created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_vault"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /srv/pki-vault",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/srv/pki-vault"
+  }
+]

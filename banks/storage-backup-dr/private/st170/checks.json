@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/gw.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/gw.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/gw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/gw.exports",
+    "contains": "/srv/nfs/gw"
+  }
+]

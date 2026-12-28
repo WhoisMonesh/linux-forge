@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/pdf-render-slo.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/pdf-render-slo.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 99.0%",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/pdf-render-slo.md",
+    "contains": "99.0%"
+  }
+]

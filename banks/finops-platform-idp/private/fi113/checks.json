@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/idx.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/idx.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: idx-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/idx.yaml",
+    "contains": "name: idx-db"
+  }
+]

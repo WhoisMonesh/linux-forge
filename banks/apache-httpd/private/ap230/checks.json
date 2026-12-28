@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/conf-available/rewrite-loyalty.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/rewrite-loyalty.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains https://loyalty.corp.internal/",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/conf-available/rewrite-loyalty.conf",
+    "contains": "https://loyalty.corp.internal/"
+  }
+]

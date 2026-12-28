@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/key.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/key.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: key-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/key.yaml",
+    "contains": "name: key-db"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cloudflared/conf.d/ha.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cloudflared/conf.d/ha.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ha.edge.example.com",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cloudflared/conf.d/ha.yml",
+    "contains": "ha.edge.example.com"
+  }
+]

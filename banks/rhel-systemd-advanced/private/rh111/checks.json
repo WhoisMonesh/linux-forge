@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-hr.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-hr.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/hr",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-hr.path",
+    "contains": "PathChanged=/opt/watch/hr"
+  }
+]

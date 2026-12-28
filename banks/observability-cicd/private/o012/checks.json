@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/RedisDown.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/RedisDown.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: RedisDown",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/RedisDown.yml",
+    "contains": "alert: RedisDown"
+  }
+]

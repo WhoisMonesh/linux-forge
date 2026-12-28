@@ -1,0 +1,1427 @@
+{
+  "id": "middleware-ops",
+  "title": "Middleware & Application Ops",
+  "certification": "MW-OPS",
+  "track": "Middleware",
+  "level": "intermediate",
+  "description": "100 unique hands-on labs for Nginx reverse proxies, TLS/security headers, custom systemd units, journald limits, process tuning, and production cron schedules.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Nginx & Reverse Proxy": 30,
+    "Systemd & Services": 30,
+    "Processes & Troubleshooting": 20,
+    "Cron & Automation": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "app-mw-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "m001",
+      "title": "Nginx Reverse Proxy for payments-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m002",
+      "title": "Nginx Reverse Proxy for orders-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m003",
+      "title": "Nginx Reverse Proxy for inventory-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m004",
+      "title": "Nginx Reverse Proxy for auth-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m005",
+      "title": "Nginx Reverse Proxy for search-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m006",
+      "title": "Nginx Reverse Proxy for shipping-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m007",
+      "title": "Nginx Reverse Proxy for catalog-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m008",
+      "title": "Nginx Reverse Proxy for notifications-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m009",
+      "title": "Nginx Reverse Proxy for billing-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m010",
+      "title": "Nginx Reverse Proxy for analytics-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m011",
+      "title": "Nginx Reverse Proxy for webhook-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m012",
+      "title": "Nginx Reverse Proxy for profile-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m013",
+      "title": "Nginx Reverse Proxy for pricing-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m014",
+      "title": "Nginx Reverse Proxy for loyalty-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m015",
+      "title": "Nginx Reverse Proxy for reports-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m016",
+      "title": "Nginx Reverse Proxy for media-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m017",
+      "title": "Nginx Reverse Proxy for chat-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m018",
+      "title": "Nginx Reverse Proxy for audit-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m019",
+      "title": "Nginx Reverse Proxy for scheduler-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m020",
+      "title": "Nginx Reverse Proxy for ingestion-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m021",
+      "title": "Nginx Reverse Proxy for metrics-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m022",
+      "title": "Nginx Reverse Proxy for flags-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m023",
+      "title": "Nginx Reverse Proxy for config-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m024",
+      "title": "Nginx Reverse Proxy for sessions-api",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m025",
+      "title": "Nginx Reverse Proxy for graphql-gw",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m026",
+      "title": "Nginx Reverse Proxy for grpc-edge",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m027",
+      "title": "Nginx Reverse Proxy for oauth-proxy",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m028",
+      "title": "Nginx Reverse Proxy for cdn-origin",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m029",
+      "title": "Nginx Reverse Proxy for pdf-worker",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m030",
+      "title": "Nginx Reverse Proxy for email-worker",
+      "domain": "Nginx & Reverse Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m031",
+      "title": "Author & Enable Systemd Unit worker-orders",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m032",
+      "title": "Author & Enable Systemd Unit worker-mail",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m033",
+      "title": "Author & Enable Systemd Unit worker-pdf",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m034",
+      "title": "Author & Enable Systemd Unit worker-sync",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m035",
+      "title": "Author & Enable Systemd Unit worker-resize",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m036",
+      "title": "Author & Enable Systemd Unit worker-etl",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m037",
+      "title": "Author & Enable Systemd Unit worker-export",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m038",
+      "title": "Author & Enable Systemd Unit worker-index",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m039",
+      "title": "Author & Enable Systemd Unit worker-notify",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m040",
+      "title": "Author & Enable Systemd Unit worker-cleanup",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m041",
+      "title": "Author & Enable Systemd Unit agent-metrics",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m042",
+      "title": "Author & Enable Systemd Unit agent-logs",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m043",
+      "title": "Author & Enable Systemd Unit agent-trace",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m044",
+      "title": "Author & Enable Systemd Unit agent-backup",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m045",
+      "title": "Author & Enable Systemd Unit agent-cert",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m046",
+      "title": "Author & Enable Systemd Unit daemon-cache",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m047",
+      "title": "Author & Enable Systemd Unit daemon-queue",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m048",
+      "title": "Author & Enable Systemd Unit daemon-webhook",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m049",
+      "title": "Author & Enable Systemd Unit daemon-token",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m050",
+      "title": "Author & Enable Systemd Unit daemon-search",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m051",
+      "title": "Author & Enable Systemd Unit svc-checkout",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m052",
+      "title": "Author & Enable Systemd Unit svc-invoice",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m053",
+      "title": "Author & Enable Systemd Unit svc-ledger",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m054",
+      "title": "Author & Enable Systemd Unit svc-gateway",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m055",
+      "title": "Author & Enable Systemd Unit svc-scheduler",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m056",
+      "title": "Author & Enable Systemd Unit svc-audit",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m057",
+      "title": "Author & Enable Systemd Unit svc-fraud",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m058",
+      "title": "Author & Enable Systemd Unit svc-geoip",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m059",
+      "title": "Author & Enable Systemd Unit svc-mailer",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m060",
+      "title": "Author & Enable Systemd Unit svc-stream",
+      "domain": "Systemd & Services",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "systemd.service(5)",
+          "url": "https://www.freedesktop.org/software/systemd/man/systemd.service.html"
+        }
+      ]
+    },
+    {
+      "id": "m061",
+      "title": "Tune Nginx Worker Auto-Scaling",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m062",
+      "title": "Enable Nginx Gzip Compression",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m063",
+      "title": "Set Nginx Keepalive Timeout",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m064",
+      "title": "Raise Nginx Max Upload Size",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m065",
+      "title": "Hide Nginx Server Version Token",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m066",
+      "title": "Add HSTS Security Header in Nginx",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m067",
+      "title": "Add X-Frame-Options Header in Nginx",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m068",
+      "title": "Add Nosniff Header in Nginx",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m069",
+      "title": "Increase Nginx Proxy Buffers",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m070",
+      "title": "Configure Nginx Real-IP Header",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m071",
+      "title": "Restrict Nginx to TLS 1.2/1.3",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m072",
+      "title": "Configure Nginx Rate Limit Zone",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m073",
+      "title": "Configure Nginx Connection Limit Zone",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m074",
+      "title": "Configure Nginx Proxy Cache Path",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m075",
+      "title": "Enable Nginx Stub Status Endpoint",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m076",
+      "title": "Raise Open File Limits for www-data",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m077",
+      "title": "Raise Open File Limits for postgres",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m078",
+      "title": "Raise Open File Limits for redis",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m079",
+      "title": "Cap Systemd Journal Disk Usage",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m080",
+      "title": "Set 14-Day Journald Retention",
+      "domain": "Processes & Troubleshooting",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "m081",
+      "title": "Nightly PostgreSQL Dump Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m082",
+      "title": "Nightly Redis Snapshot Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m083",
+      "title": "Nightly Nginx Log Rotation Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m084",
+      "title": "Daily TLS Expiry Check Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m085",
+      "title": "Daily S3 Backup Sync Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m086",
+      "title": "5-Minute API Health Probe Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m087",
+      "title": "10-Minute Disk Threshold Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m088",
+      "title": "15-Minute Queue Depth Check Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m089",
+      "title": "30-Minute Cache Warmup Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m090",
+      "title": "Hourly Metrics Flush Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m091",
+      "title": "Weekly /tmp Cleanup Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m092",
+      "title": "Weekly Security Baseline Scan Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m093",
+      "title": "Weekly Patch Report Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m094",
+      "title": "Monthly Cold Log Archive Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m095",
+      "title": "Weekday Ops Digest Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m096",
+      "title": "Nightly LDAP Directory Sync Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m097",
+      "title": "Nightly Audit Export Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m098",
+      "title": "Daily GeoIP DB Update Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m099",
+      "title": "Nightly Staging Shutdown Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    },
+    {
+      "id": "m100",
+      "title": "Weekday Staging Startup Cron",
+      "domain": "Cron & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "crontab(5)",
+          "url": "https://man7.org/linux/man-pages/man5/crontab.5.html"
+        }
+      ]
+    }
+  ]
+}

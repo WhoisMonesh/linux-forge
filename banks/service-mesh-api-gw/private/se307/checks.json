@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/mail.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/mail.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: mail-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/mail.yaml",
+    "contains": "id: mail-up"
+  }
+]

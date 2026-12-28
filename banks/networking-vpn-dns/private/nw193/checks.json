@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keepalived/conf.d/carbon.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keepalived/conf.d/carbon.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 10.60.13.254",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keepalived/conf.d/carbon.conf",
+    "contains": "10.60.13.254"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container canary-web running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "canary-web"
+  }
+]

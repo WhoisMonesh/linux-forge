@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/iam/beta.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/iam/beta.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains arn:aws:s3:::beta-bucket/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/iam/beta.json",
+    "contains": "arn:aws:s3:::beta-bucket/*"
+  }
+]

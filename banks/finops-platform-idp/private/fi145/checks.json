@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/ci.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/ci.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ci-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/ci.yaml",
+    "contains": "name: ci-scale"
+  }
+]

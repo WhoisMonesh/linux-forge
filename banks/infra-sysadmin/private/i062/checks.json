@@ -1,0 +1,10 @@
+[
+  {
+    "id": "fw",
+    "desc": "UFW allows 443/tcp",
+    "kind": "ufw_rule",
+    "points": 6,
+    "target": "443",
+    "action": "ALLOW"
+  }
+]

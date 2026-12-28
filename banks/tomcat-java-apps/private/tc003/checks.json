@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-analytics/conf/server.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-analytics/conf/server.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains port=\"8402\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-analytics/conf/server.xml",
+    "contains": "port=\"8402\""
+  }
+]

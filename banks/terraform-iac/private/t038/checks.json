@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/min_nodes.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/min_nodes.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"min_nodes\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/min_nodes.tf",
+    "contains": "variable \"min_nodes\""
+  }
+]

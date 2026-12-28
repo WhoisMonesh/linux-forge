@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/cron.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/cron.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-cron",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/cron.yaml",
+    "contains": "name: kill-cron"
+  }
+]

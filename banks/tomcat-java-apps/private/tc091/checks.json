@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-forms/bin/setenv.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-forms/bin/setenv.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -Xmx2048m",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-forms/bin/setenv.sh",
+    "contains": "-Xmx2048m"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/tomcat-forms/bin/setenv.sh"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/fw.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/fw.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/fw.conf",
+    "contains": "tank/fw"
+  }
+]

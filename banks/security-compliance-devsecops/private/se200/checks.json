@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/bus exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/bus"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/bus",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/bus",
+    "contains": "/usr/local/bin/bus"
+  }
+]

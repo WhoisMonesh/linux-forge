@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/log.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/log.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-log",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/log.json",
+    "contains": "cdc-log"
+  }
+]

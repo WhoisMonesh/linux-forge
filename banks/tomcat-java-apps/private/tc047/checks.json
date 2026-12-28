@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-ledger/conf/server.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-ledger/conf/server.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains port=\"8446\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-ledger/conf/server.xml",
+    "contains": "port=\"8446\""
+  }
+]

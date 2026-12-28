@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/cdn_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/cdn_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdn_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/cdn_dag.py",
+    "contains": "cdn_pipeline"
+  }
+]

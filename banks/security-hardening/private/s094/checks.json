@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/security/pwquality.d/cis.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/security/pwquality.d/cis.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains minlen = 14",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/security/pwquality.d/cis.conf",
+    "contains": "minlen = 14"
+  }
+]

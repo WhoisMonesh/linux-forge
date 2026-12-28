@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/varnish/vcl.d/chat.vcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/varnish/vcl.d/chat.vcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8794",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/varnish/vcl.d/chat.vcl",
+    "contains": "8794"
+  }
+]

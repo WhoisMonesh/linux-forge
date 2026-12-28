@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/jenkins-agent/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/jenkins-agent/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains jenkins-agent:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/jenkins-agent/docker-compose.yml",
+    "contains": "jenkins-agent:"
+  }
+]

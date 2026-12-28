@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/fin.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/fin.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package fin.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/fin.rego",
+    "contains": "package fin.authz"
+  }
+]

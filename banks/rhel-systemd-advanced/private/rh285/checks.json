@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-fin.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-fin.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"fin\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-fin.rules",
+    "contains": "ID_SERIAL}==\"fin\""
+  }
+]

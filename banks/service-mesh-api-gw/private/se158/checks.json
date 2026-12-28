@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/exp.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/exp.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: exp_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/exp.yaml",
+    "contains": "name: exp_cluster"
+  }
+]

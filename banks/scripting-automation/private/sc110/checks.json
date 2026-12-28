@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/backup/meteor.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/backup/meteor.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tar -czf /var/backups/meteor.tar.gz /etc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/backup/meteor.sh",
+    "contains": "tar -czf /var/backups/meteor.tar.gz /etc"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/backup/meteor.sh"
+  }
+]

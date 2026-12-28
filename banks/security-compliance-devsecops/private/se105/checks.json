@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/git.yaml",
+    "contains": "name: enforce-git"
+  }
+]

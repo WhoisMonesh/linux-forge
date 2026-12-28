@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed SSLEngine off",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/etc/apache2/sites-enabled/fixssl-grpc.conf",
+    "contains": "SSLEngine off",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Contains SSLEngine on",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/etc/apache2/sites-enabled/fixssl-grpc.conf",
+    "contains": "SSLEngine on"
+  }
+]

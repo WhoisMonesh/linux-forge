@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/img.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/img.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: img",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/img.md",
+    "contains": "Runbook: img"
+  }
+]

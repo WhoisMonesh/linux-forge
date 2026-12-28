@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/dovecot/conf.d/90-grpc.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/dovecot/conf.d/90-grpc.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains namespace grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/dovecot/conf.d/90-grpc.conf",
+    "contains": "namespace grpc"
+  }
+]

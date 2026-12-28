@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/bill.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/bill.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains bill-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/bill.json",
+    "contains": "bill-app"
+  }
+]

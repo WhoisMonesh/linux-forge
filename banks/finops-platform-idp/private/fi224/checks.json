@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/flag.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/flag.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-flag",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/flag.yaml",
+    "contains": "name: pool-flag"
+  }
+]

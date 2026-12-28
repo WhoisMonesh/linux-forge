@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/ing.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/ing.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ING.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/ing.conf",
+    "contains": "ING.INTERNAL"
+  }
+]

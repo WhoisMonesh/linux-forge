@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-ledger/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-ledger/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/ledgerDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-ledger/conf/context.xml",
+    "contains": "name=\"jdbc/ledgerDS\""
+  }
+]

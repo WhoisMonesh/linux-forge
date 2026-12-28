@@ -1,0 +1,10 @@
+```bash
+mkdir -p /opt/sre/runbooks
+cat <<'EOF' > /opt/sre/runbooks/cart.md
+# Runbook: cart
+
+1. Check `systemctl status cart`
+2. Inspect `journalctl -u cart -n 50`
+3. Escalate if unrecovered in 15m.
+EOF
+```

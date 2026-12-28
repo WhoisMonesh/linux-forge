@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/pkg-audit.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/pkg-audit.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains apt list",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/pkg-audit.sh",
+    "contains": "apt list"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/pkg-audit.sh"
+  }
+]

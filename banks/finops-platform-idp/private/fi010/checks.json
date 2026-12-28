@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/backstage/batch.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/backstage/batch.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains owner: team-batch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/backstage/batch.yaml",
+    "contains": "owner: team-batch"
+  }
+]

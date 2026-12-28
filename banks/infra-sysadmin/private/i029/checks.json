@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/fstab.d/mount-09.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/fstab.d/mount-09.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /mnt/store-09",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/fstab.d/mount-09.conf",
+    "contains": "/mnt/store-09"
+  }
+]

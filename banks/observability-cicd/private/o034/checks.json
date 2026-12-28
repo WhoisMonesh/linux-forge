@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/billing-trace.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/billing-trace.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: billing-trace",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/billing-trace.yml",
+    "contains": "name: billing-trace"
+  }
+]

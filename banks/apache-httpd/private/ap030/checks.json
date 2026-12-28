@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/sites-available/flags.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/sites-available/flags.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ServerName flags.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/flags.conf",
+    "contains": "ServerName flags.corp.internal"
+  }
+]

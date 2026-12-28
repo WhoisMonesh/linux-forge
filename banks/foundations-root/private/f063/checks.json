@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/billing-svc -> /srv/releases/billing-svc/v1.9.0",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/billing-svc",
+    "target": "/srv/releases/billing-svc/v1.9.0"
+  }
+]

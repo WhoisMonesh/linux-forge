@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/zeta.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/zeta.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: zeta-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/zeta.yaml",
+    "contains": "hostname: zeta-node"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/configure-auditd.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/configure-auditd.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains auditd",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/configure-auditd.yml",
+    "contains": "auditd"
+  }
+]

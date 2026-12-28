@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/fusion.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/fusion.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains fusion.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/fusion.corefile",
+    "contains": "fusion.local:53"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/alb_idle_timeout.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/alb_idle_timeout.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"alb_idle_timeout\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/alb_idle_timeout.tf",
+    "contains": "variable \"alb_idle_timeout\""
+  }
+]

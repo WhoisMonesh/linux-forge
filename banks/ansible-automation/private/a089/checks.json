@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/handlers/reload_nginx.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/handlers/reload_nginx.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains reload nginx",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/handlers/reload_nginx.yml",
+    "contains": "reload nginx"
+  }
+]

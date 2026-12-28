@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/kiosk.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/kiosk.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/kiosk",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/kiosk.exports",
+    "contains": "/srv/nfs/kiosk"
+  }
+]

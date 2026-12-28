@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cloudflared/conf.d/cdn.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cloudflared/conf.d/cdn.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdn.edge.example.com",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cloudflared/conf.d/cdn.yml",
+    "contains": "cdn.edge.example.com"
+  }
+]

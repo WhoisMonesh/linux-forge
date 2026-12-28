@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cloudflared/conf.d/mesh.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cloudflared/conf.d/mesh.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains mesh.edge.example.com",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cloudflared/conf.d/mesh.yml",
+    "contains": "mesh.edge.example.com"
+  }
+]

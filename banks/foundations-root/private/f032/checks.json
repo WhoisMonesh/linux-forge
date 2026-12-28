@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sudoers.d/dns-mgr exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sudoers.d/dns-mgr"
+  },
+  {
+    "id": "body",
+    "desc": "Contains dns-mgr ALL=(ALL) NOPASSWD:/usr/bin/dig",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sudoers.d/dns-mgr",
+    "contains": "dns-mgr ALL=(ALL) NOPASSWD:/usr/bin/dig"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0440",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sudoers.d/dns-mgr",
+    "mode": "0440"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/fw.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/fw.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/fw.conf",
+    "contains": "/run/fw"
+  }
+]

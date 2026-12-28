@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/geo.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/geo.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains geo-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/geo.json",
+    "contains": "geo-app"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/ssh-audit.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/ssh-audit.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Failed password",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/ssh-audit.sh",
+    "contains": "Failed password"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/ssh-audit.sh"
+  }
+]

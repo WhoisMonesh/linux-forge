@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/git exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/git"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/git",
+    "contains": "/usr/local/bin/git"
+  }
+]

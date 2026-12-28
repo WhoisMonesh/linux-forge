@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/cert.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/cert.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-cert",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/cert.yaml",
+    "contains": "name: enforce-cert"
+  }
+]

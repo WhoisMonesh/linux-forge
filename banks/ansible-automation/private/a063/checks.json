@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/postgres_ha.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/postgres_ha.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: postgres_ha",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/postgres_ha.yml",
+    "contains": "role_name: postgres_ha"
+  }
+]

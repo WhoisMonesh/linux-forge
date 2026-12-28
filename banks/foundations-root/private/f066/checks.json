@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/checkout-svc -> /srv/releases/checkout-svc/v4.2.3",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/checkout-svc",
+    "target": "/srv/releases/checkout-svc/v4.2.3"
+  }
+]

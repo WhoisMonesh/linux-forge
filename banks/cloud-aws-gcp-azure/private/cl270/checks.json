@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/fusion.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/fusion.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: fusion-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/fusion.yaml",
+    "contains": "hostname: fusion-node"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-edge exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-edge"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: edge",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-edge",
+    "contains": "service: edge"
+  }
+]

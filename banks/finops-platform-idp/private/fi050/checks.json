@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/backstage/iam.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/backstage/iam.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains owner: team-iam",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/backstage/iam.yaml",
+    "contains": "owner: team-iam"
+  }
+]

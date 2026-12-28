@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/db-write-durability.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/db-write-durability.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 99.999%",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/db-write-durability.md",
+    "contains": "99.999%"
+  }
+]

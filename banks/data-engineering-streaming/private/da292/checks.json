@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/gql.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/gql.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/gql.json",
+    "contains": "cdc-gql"
+  }
+]

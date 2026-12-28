@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/falco/rules.d/idx.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/falco/rules.d/idx.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Detect idx Shell",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/falco/rules.d/idx.yaml",
+    "contains": "Detect idx Shell"
+  }
+]

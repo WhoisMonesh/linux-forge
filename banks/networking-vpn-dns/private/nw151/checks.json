@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-glide.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-glide.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51850",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-glide.conf",
+    "contains": "ListenPort = 51850"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-glide.conf",
+    "mode": "0600"
+  }
+]

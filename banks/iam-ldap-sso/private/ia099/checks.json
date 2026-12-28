@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/fin.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/fin.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FIN.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/fin.conf",
+    "contains": "FIN.INTERNAL"
+  }
+]

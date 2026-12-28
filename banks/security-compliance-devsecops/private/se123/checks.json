@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/mesh.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/mesh.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-mesh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/mesh.yaml",
+    "contains": "name: enforce-mesh"
+  }
+]

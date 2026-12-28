@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/drift-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/drift-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-drift",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/drift-lifecycle.json",
+    "contains": "expire-drift"
+  }
+]

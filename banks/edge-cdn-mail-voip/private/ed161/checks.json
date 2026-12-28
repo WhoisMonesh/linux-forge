@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/fin.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/fin.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_fin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/fin.conf",
+    "contains": "allow_fin"
+  }
+]

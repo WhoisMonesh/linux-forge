@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/helm/runner-chart/Chart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/helm/runner-chart/Chart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: runner-chart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/helm/runner-chart/Chart.yaml",
+    "contains": "name: runner-chart"
+  }
+]

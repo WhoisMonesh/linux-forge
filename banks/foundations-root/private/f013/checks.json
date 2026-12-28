@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group monitoring exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "monitoring"
+  },
+  {
+    "id": "u",
+    "desc": "User meera-mon exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "meera-mon"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /usr/sbin/nologin",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "meera-mon",
+    "shell": "/usr/sbin/nologin"
+  },
+  {
+    "id": "m",
+    "desc": "meera-mon in monitoring",
+    "kind": "user_group",
+    "points": 2,
+    "user": "meera-mon",
+    "group": "monitoring"
+  }
+]

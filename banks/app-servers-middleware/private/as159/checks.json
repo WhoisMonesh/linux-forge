@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/hr.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/hr.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8659",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/hr.py",
+    "contains": "8659"
+  }
+]

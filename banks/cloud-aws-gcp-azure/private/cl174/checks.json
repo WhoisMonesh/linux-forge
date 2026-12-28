@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/nova.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/nova.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:nova@prod-proj.iam.gservice",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/nova.yaml",
+    "contains": "serviceAccount:nova@prod-proj.iam.gserviceaccount.com"
+  }
+]

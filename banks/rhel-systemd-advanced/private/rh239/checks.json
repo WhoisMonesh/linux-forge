@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/ing.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/ing.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/ing",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/ing.conf",
+    "contains": "/run/ing"
+  }
+]

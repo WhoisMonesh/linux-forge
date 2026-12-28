@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/cms.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/cms.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: cms-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/cms.yaml",
+    "contains": "id: cms-up"
+  }
+]

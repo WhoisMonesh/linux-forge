@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/fin.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/fin.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: fin-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/fin.yaml",
+    "contains": "name: fin-scale"
+  }
+]

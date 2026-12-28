@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container redis-rate running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "redis-rate"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/crm.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/crm.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/crm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/crm.js",
+    "contains": "http://localhost/crm"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/lunar.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/lunar.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stglunarlf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/lunar.bicep",
+    "contains": "stglunarlf"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/evt.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/evt.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/evt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/evt.conf",
+    "contains": "/run/evt"
+  }
+]

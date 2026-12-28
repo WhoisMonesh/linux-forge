@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/varnish/vcl.d/export.vcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/varnish/vcl.d/export.vcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8806",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/varnish/vcl.d/export.vcl",
+    "contains": "8806"
+  }
+]

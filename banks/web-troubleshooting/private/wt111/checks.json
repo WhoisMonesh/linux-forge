@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed BROKEN_DIRECTIVE on",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/etc/apache2/sites-enabled/fixsyn-forms.conf",
+    "contains": "BROKEN_DIRECTIVE on",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Contains ServerSignature Off",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/etc/apache2/sites-enabled/fixsyn-forms.conf",
+    "contains": "ServerSignature Off"
+  }
+]

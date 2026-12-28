@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/resources/aws_dynamodb_table_locks.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/resources/aws_dynamodb_table_locks.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains resource \"aws_dynamodb_table\" \"locks\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/resources/aws_dynamodb_table_locks.tf",
+    "contains": "resource \"aws_dynamodb_table\" \"locks\""
+  }
+]

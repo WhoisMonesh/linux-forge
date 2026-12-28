@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/jade.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/jade.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: jade-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/jade.yaml",
+    "contains": "hostname: jade-node"
+  }
+]

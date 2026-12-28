@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-edge.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-edge.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: edge-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-edge.yaml",
+    "contains": "name: edge-strict"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/lantern-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/lantern-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-lantern",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/lantern-lifecycle.json",
+    "contains": "expire-lantern"
+  }
+]

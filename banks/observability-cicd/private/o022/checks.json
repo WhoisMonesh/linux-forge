@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/BackupFailed.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/BackupFailed.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: BackupFailed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/BackupFailed.yml",
+    "contains": "alert: BackupFailed"
+  }
+]

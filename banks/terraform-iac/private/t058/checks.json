@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/waf_enabled.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/waf_enabled.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"waf_enabled\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/waf_enabled.tf",
+    "contains": "variable \"waf_enabled\""
+  }
+]

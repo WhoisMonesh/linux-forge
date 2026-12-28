@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/grpc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/grpc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: grpc_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/grpc.yaml",
+    "contains": "name: grpc_cluster"
+  }
+]

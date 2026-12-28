@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/helix.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/helix.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet helix_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/helix.nft",
+    "contains": "table inet helix_filter"
+  }
+]

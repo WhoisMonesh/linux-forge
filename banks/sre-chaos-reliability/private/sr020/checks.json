@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/chat.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/chat.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/chat.yaml",
+    "contains": "name: kill-chat"
+  }
+]

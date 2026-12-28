@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-images/conf/server.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-images/conf/server.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains port=\"8440\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-images/conf/server.xml",
+    "contains": "port=\"8440\""
+  }
+]

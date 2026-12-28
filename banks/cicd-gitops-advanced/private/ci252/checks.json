@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/bridge.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/bridge.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: bridge",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/bridge.yaml",
+    "contains": "scan target: bridge"
+  }
+]

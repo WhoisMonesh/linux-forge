@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains eth0",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-nmcli.txt",
+    "contains": "eth0"
+  }
+]

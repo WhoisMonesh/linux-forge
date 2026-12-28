@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/helm/postgres-chart/Chart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/helm/postgres-chart/Chart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: postgres-chart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/helm/postgres-chart/Chart.yaml",
+    "contains": "name: postgres-chart"
+  }
+]

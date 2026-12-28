@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/calc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/calc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: calc-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/calc.yaml",
+    "contains": "name: calc-scale"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/mesh.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/mesh.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: mesh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/mesh.yaml",
+    "contains": "scan target: mesh"
+  }
+]

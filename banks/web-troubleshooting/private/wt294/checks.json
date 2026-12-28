@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed -Xmx64m",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/opt/tomcat-fix-chat/bin/setenv.sh",
+    "contains": "-Xmx64m",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Contains CATALINA_OPTS=\"-Xmx1024m\"",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/opt/tomcat-fix-chat/bin/setenv.sh",
+    "contains": "CATALINA_OPTS=\"-Xmx1024m\""
+  }
+]

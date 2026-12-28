@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/inv.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/inv.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: inv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/inv.yaml",
+    "contains": "service: inv"
+  }
+]

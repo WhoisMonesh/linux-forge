@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/flow.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/flow.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/flow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/flow.exports",
+    "contains": "/srv/nfs/flow"
+  }
+]

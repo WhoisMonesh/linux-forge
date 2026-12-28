@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/tomcat-flags.service exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-flags.service"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Apache Tomcat for flags",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-flags.service",
+    "contains": "Description=Apache Tomcat for flags"
+  }
+]

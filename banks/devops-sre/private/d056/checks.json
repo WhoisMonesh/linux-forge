@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains load average",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-uptime.txt",
+    "contains": "load average"
+  }
+]

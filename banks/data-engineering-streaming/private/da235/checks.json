@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/hr.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/hr.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hr_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/hr.sql",
+    "contains": "hr_logs"
+  }
+]

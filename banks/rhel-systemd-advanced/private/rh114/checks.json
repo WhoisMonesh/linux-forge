@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-img.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-img.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/img",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-img.path",
+    "contains": "PathChanged=/opt/watch/img"
+  }
+]

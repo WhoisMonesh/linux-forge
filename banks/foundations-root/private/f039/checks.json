@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/srv/staging-drop exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/srv/staging-drop"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:ops",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/srv/staging-drop",
+    "owner": "root:ops"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 1777",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/srv/staging-drop",
+    "mode": "1777"
+  }
+]

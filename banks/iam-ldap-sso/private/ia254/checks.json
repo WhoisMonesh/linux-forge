@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-arch exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-arch"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: arch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-arch",
+    "contains": "service: arch"
+  }
+]

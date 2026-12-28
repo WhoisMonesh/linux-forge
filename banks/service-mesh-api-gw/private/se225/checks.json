@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/flow.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/flow.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: flow-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/flow.yaml",
+    "contains": "name: flow-svc"
+  }
+]

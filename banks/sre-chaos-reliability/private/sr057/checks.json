@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/kiosk.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/kiosk.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-kiosk",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/kiosk.yaml",
+    "contains": "name: kill-kiosk"
+  }
+]

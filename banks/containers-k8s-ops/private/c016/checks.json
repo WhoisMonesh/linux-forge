@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/traefik-gw/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/traefik-gw/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM traefik:v3.1",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/traefik-gw/Dockerfile",
+    "contains": "FROM traefik:v3.1"
+  }
+]

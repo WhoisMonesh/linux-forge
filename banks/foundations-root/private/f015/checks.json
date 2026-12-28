@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group iac exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "iac"
+  },
+  {
+    "id": "u",
+    "desc": "User olivia-iac exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "olivia-iac"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "olivia-iac",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "olivia-iac in iac",
+    "kind": "user_group",
+    "points": 2,
+    "user": "olivia-iac",
+    "group": "iac"
+  },
+  {
+    "id": "sp",
+    "desc": "olivia-iac in sudo",
+    "kind": "user_group",
+    "points": 1,
+    "user": "olivia-iac",
+    "group": "sudo"
+  }
+]

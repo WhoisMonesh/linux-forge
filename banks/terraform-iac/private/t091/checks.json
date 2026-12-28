@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/security/sg_ssh_bastion.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/security/sg_ssh_bastion.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains from_port = 22",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/security/sg_ssh_bastion.tf",
+    "contains": "from_port = 22"
+  }
+]

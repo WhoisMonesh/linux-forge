@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/calc.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/calc.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-calc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/calc.json",
+    "contains": "cdc-calc"
+  }
+]

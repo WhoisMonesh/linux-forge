@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f",
+    "desc": "Archive exists",
+    "kind": "file_exists",
+    "points": 3,
+    "path": "/var/backups/sudoers-cfg.tar.gz"
+  },
+  {
+    "id": "c",
+    "desc": "Contains student",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/var/backups/sudoers-cfg.tar.gz",
+    "contains": "student"
+  }
+]

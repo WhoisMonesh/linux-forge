@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/ha.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/ha.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-ha",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/ha.yaml",
+    "contains": "name: pool-ha"
+  }
+]

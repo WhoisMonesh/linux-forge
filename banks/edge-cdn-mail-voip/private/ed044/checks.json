@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/gql.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/gql.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains gql.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/gql.cf",
+    "contains": "gql.corp.internal"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/dovecot/conf.d/90-key.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/dovecot/conf.d/90-key.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains namespace key",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/dovecot/conf.d/90-key.conf",
+    "contains": "namespace key"
+  }
+]

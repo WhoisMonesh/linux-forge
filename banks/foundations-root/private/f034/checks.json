@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/srv/engineering exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/srv/engineering"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:eng-team",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/srv/engineering",
+    "owner": "root:eng-team"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 2770",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/srv/engineering",
+    "mode": "2770"
+  }
+]

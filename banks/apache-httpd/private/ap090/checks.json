@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/conf-available/proxy-flags.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/proxy-flags.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 127.0.0.1:9229/flags",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/conf-available/proxy-flags.conf",
+    "contains": "127.0.0.1:9229/flags"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-data/bin/setenv.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-data/bin/setenv.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -Xmx1280m",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-data/bin/setenv.sh",
+    "contains": "-Xmx1280m"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/tomcat-data/bin/setenv.sh"
+  }
+]

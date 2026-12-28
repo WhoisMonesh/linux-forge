@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains default via",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-routes.txt",
+    "contains": "default via"
+  }
+]

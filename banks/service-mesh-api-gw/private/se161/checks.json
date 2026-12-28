@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/fin.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/fin.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: fin_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/fin.yaml",
+    "contains": "name: fin_cluster"
+  }
+]

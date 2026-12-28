@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-cli exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-cli"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: cli",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-cli",
+    "contains": "service: cli"
+  }
+]

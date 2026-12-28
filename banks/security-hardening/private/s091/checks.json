@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/fail2ban/jail.d/sshd.local exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/fail2ban/jail.d/sshd.local"
+  },
+  {
+    "id": "body",
+    "desc": "Contains maxretry = 3",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/fail2ban/jail.d/sshd.local",
+    "contains": "maxretry = 3"
+  }
+]

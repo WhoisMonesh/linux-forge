@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/fed.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/fed.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-fed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/fed.yaml",
+    "contains": "name: kill-fed"
+  }
+]

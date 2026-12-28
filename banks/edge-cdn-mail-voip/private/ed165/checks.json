@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/fw.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/fw.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/fw.conf",
+    "contains": "allow_fw"
+  }
+]

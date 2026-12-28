@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/grpc-access.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/grpc-access.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: grpc-access",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/grpc-access.yml",
+    "contains": "name: grpc-access"
+  }
+]

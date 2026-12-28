@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/glide.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/glide.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgglidelf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/glide.bicep",
+    "contains": "stgglidelf"
+  }
+]

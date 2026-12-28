@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/checkout-trace.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/checkout-trace.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: checkout-trace",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/checkout-trace.yml",
+    "contains": "name: checkout-trace"
+  }
+]

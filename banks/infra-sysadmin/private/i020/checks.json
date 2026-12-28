@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_tmp created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_tmp"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_scratch created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_scratch"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /mnt/scratch",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/mnt/scratch"
+  }
+]

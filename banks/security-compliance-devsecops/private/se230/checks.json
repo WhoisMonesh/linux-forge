@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/gql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/gql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/gql",
+    "contains": "/usr/local/bin/gql"
+  }
+]

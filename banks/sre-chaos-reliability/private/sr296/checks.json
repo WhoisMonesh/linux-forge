@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/hook.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/hook.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: hook",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/hook.md",
+    "contains": "Game Day: hook"
+  }
+]

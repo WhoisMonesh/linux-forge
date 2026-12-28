@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/meadow.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/meadow.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: meadow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/meadow.yaml",
+    "contains": "scan target: meadow"
+  }
+]

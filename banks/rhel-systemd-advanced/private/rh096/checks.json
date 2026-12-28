@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-exp.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-exp.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/exp",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-exp.path",
+    "contains": "PathChanged=/opt/watch/exp"
+  }
+]

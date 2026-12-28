@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/mesh.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/mesh.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/mesh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/mesh.exports",
+    "contains": "/srv/nfs/mesh"
+  }
+]

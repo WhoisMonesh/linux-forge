@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/ci.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/ci.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ci-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/ci.yaml",
+    "contains": "name: ci-svc"
+  }
+]

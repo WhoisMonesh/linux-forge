@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/kiosk.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/kiosk.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/kiosk",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/kiosk.js",
+    "contains": "http://localhost/kiosk"
+  }
+]

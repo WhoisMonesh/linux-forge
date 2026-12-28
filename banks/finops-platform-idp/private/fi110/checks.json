@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/hook.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/hook.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: hook-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/hook.yaml",
+    "contains": "name: hook-db"
+  }
+]

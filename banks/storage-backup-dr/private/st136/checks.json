@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/blob.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/blob.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/blob",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/blob.exports",
+    "contains": "/srv/nfs/blob"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/deploy-webapp.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/deploy-webapp.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/deploy-webapp.yml",
+    "contains": "git"
+  }
+]

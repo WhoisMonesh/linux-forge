@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/limitconn.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/limitconn.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains limit_conn_zone",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/limitconn.conf",
+    "contains": "limit_conn_zone"
+  }
+]

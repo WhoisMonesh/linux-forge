@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/jet.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/jet.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains jet.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/jet.corefile",
+    "contains": "jet.local:53"
+  }
+]

@@ -1,0 +1,8 @@
+```bash
+mkdir -p /opt/tomcat-forum/bin
+cat <<'EOF' > /opt/tomcat-forum/bin/setenv.sh
+#!/usr/bin/env bash
+export CATALINA_OPTS="-Xms2304m -Xmx2304m -XX:+UseG1GC -XX:+HeapDumpOnOutOfMemoryError"
+EOF
+chmod +x /opt/tomcat-forum/bin/setenv.sh
+```

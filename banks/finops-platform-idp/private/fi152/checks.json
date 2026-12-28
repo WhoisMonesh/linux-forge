@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/db.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/db.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: db-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/db.yaml",
+    "contains": "name: db-scale"
+  }
+]

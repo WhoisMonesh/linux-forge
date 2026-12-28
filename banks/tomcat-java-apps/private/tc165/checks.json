@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-jobs/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-jobs/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/jobsDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-jobs/conf/context.xml",
+    "contains": "name=\"jdbc/jobsDS\""
+  }
+]

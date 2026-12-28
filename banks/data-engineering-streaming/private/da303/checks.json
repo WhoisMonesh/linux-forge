@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/job.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/job.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/job.json",
+    "contains": "cdc-job"
+  }
+]

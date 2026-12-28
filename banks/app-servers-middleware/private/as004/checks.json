@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/api.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/api.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8504",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/api.cfg",
+    "contains": "8504"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pm2/admin.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pm2/admin.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8702",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pm2/admin.json",
+    "contains": "8702"
+  }
+]

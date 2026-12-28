@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/backup_window.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/backup_window.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"backup_window\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/backup_window.tf",
+    "contains": "variable \"backup_window\""
+  }
+]

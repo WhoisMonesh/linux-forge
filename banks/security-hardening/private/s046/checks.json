@@ -1,0 +1,10 @@
+[
+  {
+    "id": "d",
+    "desc": "UFW blocks 9200/tcp",
+    "kind": "ufw_rule",
+    "points": 6,
+    "target": "9200",
+    "action": "DENY"
+  }
+]

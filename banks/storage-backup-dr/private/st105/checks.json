@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/mdadm/conf.d/git.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/mdadm/conf.d/git.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /dev/md/git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/mdadm/conf.d/git.conf",
+    "contains": "/dev/md/git"
+  }
+]

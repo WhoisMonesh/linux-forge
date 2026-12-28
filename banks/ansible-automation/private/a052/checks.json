@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/configure-fstab.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/configure-fstab.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains mount",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/configure-fstab.yml",
+    "contains": "mount"
+  }
+]

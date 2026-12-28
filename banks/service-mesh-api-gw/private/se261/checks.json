@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/boot.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/boot.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: boot-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/boot.yaml",
+    "contains": "id: boot-up"
+  }
+]

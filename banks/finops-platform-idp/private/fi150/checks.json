@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/cron.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/cron.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cron-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/cron.yaml",
+    "contains": "name: cron-scale"
+  }
+]

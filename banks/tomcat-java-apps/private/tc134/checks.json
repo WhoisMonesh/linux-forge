@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-chat/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-chat/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/chatDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-chat/conf/context.xml",
+    "contains": "name=\"jdbc/chatDS\""
+  }
+]

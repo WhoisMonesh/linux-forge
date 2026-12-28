@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/cms.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/cms.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: cms",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/cms.md",
+    "contains": "Game Day: cms"
+  }
+]

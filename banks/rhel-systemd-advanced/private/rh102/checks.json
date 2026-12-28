@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-form.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-form.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/form",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-form.path",
+    "contains": "PathChanged=/opt/watch/form"
+  }
+]

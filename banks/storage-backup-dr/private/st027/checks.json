@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/data.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/data.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/data",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/data.conf",
+    "contains": "tank/data"
+  }
+]

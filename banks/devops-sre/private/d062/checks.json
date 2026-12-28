@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container edge-nginx-2 running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "edge-nginx-2"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/cli.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/cli.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cli_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/cli.yaml",
+    "contains": "name: cli_cluster"
+  }
+]

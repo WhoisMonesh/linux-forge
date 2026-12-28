@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-grpc.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-grpc.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9444",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-grpc.socket",
+    "contains": "ListenStream=9444"
+  }
+]

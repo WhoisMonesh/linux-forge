@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/auto.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/auto.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: auto-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/auto.yaml",
+    "contains": "name: auto-db"
+  }
+]

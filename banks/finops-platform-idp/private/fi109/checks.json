@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/ha.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/ha.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ha-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/ha.yaml",
+    "contains": "name: ha-db"
+  }
+]

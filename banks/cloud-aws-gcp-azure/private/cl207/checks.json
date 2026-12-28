@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/flare.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/flare.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgflarelf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/flare.bicep",
+    "contains": "stgflarelf"
+  }
+]

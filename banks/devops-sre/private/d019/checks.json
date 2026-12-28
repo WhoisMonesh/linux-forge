@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/hash-verify.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/hash-verify.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains sha256sum",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/hash-verify.sh",
+    "contains": "sha256sum"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/hash-verify.sh"
+  }
+]

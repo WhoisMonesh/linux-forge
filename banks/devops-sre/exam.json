@@ -1,0 +1,1567 @@
+{
+  "id": "devops-sre",
+  "title": "DevOps, SRE & Production Labs",
+  "certification": "DEVOPS",
+  "track": "DevOps / SRE",
+  "level": "advanced",
+  "description": "110 unique hands-on labs for Bash automation scripts, incident forensics, Docker containers, TLS/OpenSSL certs, and production troubleshooting.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Bash Scripting & Automation": 25,
+    "Incident Response & Logs": 30,
+    "CI/CD, Git & Containers": 25,
+    "Security, Secrets & TLS": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "sre-prod-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "d001",
+      "title": "Write Disk Space Alert Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d002",
+      "title": "Write Memory Usage Report Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d003",
+      "title": "Write CPU Core Count Check Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d004",
+      "title": "Write Uptime Telemetry Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d005",
+      "title": "Write Systemd Service Watchdog Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d006",
+      "title": "Write Safe Nginx Reload Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d007",
+      "title": "Write SSH Failed Login Auditor",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d008",
+      "title": "Write Open Port Audit Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d009",
+      "title": "Write /etc Tarball Backup Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d010",
+      "title": "Write TLS Expiry Checker Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d011",
+      "title": "Write DNS Resolution Probe Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d012",
+      "title": "Write HTTP Health Endpoint Probe",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d013",
+      "title": "Write Account Enumeration Audit Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d014",
+      "title": "Write Sudoers Policy Audit Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d015",
+      "title": "Write Crontab Inventory Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d016",
+      "title": "Write Installed Package Audit Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d017",
+      "title": "Write Container Status Check Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d018",
+      "title": "Write Git Release Preflight Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d019",
+      "title": "Write Artifact SHA-256 Verifier",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d020",
+      "title": "Write Kernel Sysctl Snapshot Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d021",
+      "title": "Write LVM Volume Health Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d022",
+      "title": "Write Mountpoint Audit Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d023",
+      "title": "Write Network Address Dump Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d024",
+      "title": "Write Routing Table Dump Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d025",
+      "title": "Write Firewall Snapshot Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d026",
+      "title": "Write Journal Error Collector Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d027",
+      "title": "Write Strict Bash Env Guard Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d028",
+      "title": "Write Secret File Permission Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d029",
+      "title": "Write Atomic Symlink Cutover Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d030",
+      "title": "Write Rollback Symlink Reader Script",
+      "domain": "Bash Scripting & Automation",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d031",
+      "title": "Isolate Primary SSH Attacker IP",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d032",
+      "title": "Isolate Secondary SSH Attacker IP",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d033",
+      "title": "Capture All HTTP 502 Outage Lines",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d034",
+      "title": "Capture HTTP 401 Auth Failures",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d035",
+      "title": "Capture Broken Upstream Port 9000",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d036",
+      "title": "Save Process Table During Incident",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d037",
+      "title": "Save Listening Sockets Snapshot",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d038",
+      "title": "Save Open Network File Descriptors",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d039",
+      "title": "Save Disk Usage Snapshot",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d040",
+      "title": "Save Memory Usage Snapshot",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d041",
+      "title": "Save VMStat CPU/IO Snapshot",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d042",
+      "title": "Save IOStat Device Snapshot",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d043",
+      "title": "Save SAR CPU Baseline",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d044",
+      "title": "Save Kernel Ring Buffer",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d045",
+      "title": "Save Recent Systemd Journal",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d046",
+      "title": "Save Container Inventory",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d047",
+      "title": "Capture api-gateway Container Logs",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d048",
+      "title": "Capture metrics-agent Container Logs",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d049",
+      "title": "Save Kernel Routing Table",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d050",
+      "title": "Save Network Interface Dump",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d051",
+      "title": "Verify Internal DB DNS Record",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d052",
+      "title": "Save Traceroute to Database",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d053",
+      "title": "Save Packet Capture Summary",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d054",
+      "title": "Save Resolver Diagnostics",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d055",
+      "title": "Save NetworkManager Status",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d056",
+      "title": "Save Incident Load Average",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d057",
+      "title": "Save Recent Login Audit",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d058",
+      "title": "Save Active TTY Sessions",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d059",
+      "title": "Save Block Device Layout",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d060",
+      "title": "Save Filesystem UUID Map",
+      "domain": "Incident Response & Logs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Bash Manual",
+          "url": "https://www.gnu.org/software/bash/manual/"
+        }
+      ]
+    },
+    {
+      "id": "d061",
+      "title": "Launch Container edge-nginx-1",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d062",
+      "title": "Launch Container edge-nginx-2",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d063",
+      "title": "Launch Container cache-redis-1",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d064",
+      "title": "Launch Container cache-redis-2",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d065",
+      "title": "Launch Container runner-alpine-1",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d066",
+      "title": "Launch Container runner-alpine-2",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d067",
+      "title": "Launch Container exporter-01",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d068",
+      "title": "Launch Container exporter-02",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d069",
+      "title": "Launch Container ubuntu-diag-1",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d070",
+      "title": "Launch Container ubuntu-diag-2",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d071",
+      "title": "Launch Container docs-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d072",
+      "title": "Launch Container status-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d073",
+      "title": "Launch Container portal-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d074",
+      "title": "Launch Container admin-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d075",
+      "title": "Launch Container promo-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d076",
+      "title": "Launch Container redis-session",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d077",
+      "title": "Launch Container redis-rate",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d078",
+      "title": "Launch Container redis-queue",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d079",
+      "title": "Launch Container canary-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d080",
+      "title": "Launch Container blue-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d081",
+      "title": "Launch Container green-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d082",
+      "title": "Launch Container api-mock",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d083",
+      "title": "Launch Container auth-mock",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d084",
+      "title": "Launch Container pay-mock",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d085",
+      "title": "Launch Container blog-web",
+      "domain": "CI/CD, Git & Containers",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "Docker CLI",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/"
+        }
+      ]
+    },
+    {
+      "id": "d086",
+      "title": "Issue Self-Signed TLS Pair for api",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d087",
+      "title": "Issue Self-Signed TLS Pair for auth",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d088",
+      "title": "Issue Self-Signed TLS Pair for billing",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d089",
+      "title": "Issue Self-Signed TLS Pair for checkout",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d090",
+      "title": "Issue Self-Signed TLS Pair for portal",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d091",
+      "title": "Issue Self-Signed TLS Pair for docs",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d092",
+      "title": "Issue Self-Signed TLS Pair for grafana",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d093",
+      "title": "Issue Self-Signed TLS Pair for prometheus",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d094",
+      "title": "Issue Self-Signed TLS Pair for loki",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d095",
+      "title": "Issue Self-Signed TLS Pair for vault",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d096",
+      "title": "Issue Self-Signed TLS Pair for consul",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d097",
+      "title": "Issue Self-Signed TLS Pair for gitlab",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d098",
+      "title": "Issue Self-Signed TLS Pair for jenkins",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d099",
+      "title": "Issue Self-Signed TLS Pair for argocd",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d100",
+      "title": "Issue Self-Signed TLS Pair for harbor",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d101",
+      "title": "Issue Self-Signed TLS Pair for nexus",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d102",
+      "title": "Issue Self-Signed TLS Pair for kafka",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d103",
+      "title": "Issue Self-Signed TLS Pair for postgres",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d104",
+      "title": "Issue Self-Signed TLS Pair for redis",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d105",
+      "title": "Issue Self-Signed TLS Pair for minio",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d106",
+      "title": "Issue Self-Signed TLS Pair for kibana",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d107",
+      "title": "Issue Self-Signed TLS Pair for sentry",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d108",
+      "title": "Issue Self-Signed TLS Pair for keycloak",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d109",
+      "title": "Issue Self-Signed TLS Pair for kong",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "d110",
+      "title": "Issue Self-Signed TLS Pair for traefik",
+      "domain": "Security, Secrets & TLS",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenSSL Docs",
+          "url": "https://www.openssl.org/docs/"
+        }
+      ]
+    }
+  ]
+}

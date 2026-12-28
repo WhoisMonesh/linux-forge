@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains systemd",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-journal.txt",
+    "contains": "systemd"
+  }
+]

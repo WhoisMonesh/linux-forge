@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/arch.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/arch.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: arch-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/arch.yaml",
+    "contains": "id: arch-up"
+  }
+]

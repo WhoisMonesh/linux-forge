@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-img exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-img"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: img",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-img",
+    "contains": "service: img"
+  }
+]

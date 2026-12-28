@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/kiosk.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/kiosk.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-kiosk",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/kiosk.json",
+    "contains": "cdc-kiosk"
+  }
+]

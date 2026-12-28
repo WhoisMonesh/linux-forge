@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/epsilon.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/epsilon.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:epsilon')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/epsilon.py",
+    "contains": "import sys; print('ok:epsilon')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/epsilon.py"
+  }
+]

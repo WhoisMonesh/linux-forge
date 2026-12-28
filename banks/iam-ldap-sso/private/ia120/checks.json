@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/log.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/log.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains LOG.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/log.conf",
+    "contains": "LOG.INTERNAL"
+  }
+]

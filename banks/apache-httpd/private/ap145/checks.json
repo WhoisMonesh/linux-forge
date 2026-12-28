@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/sites-available/events-ssl.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/sites-available/events-ssl.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains SSLProtocol all -SSLv3 -TLSv1 -TLSv1.1",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/events-ssl.conf",
+    "contains": "SSLProtocol all -SSLv3 -TLSv1 -TLSv1.1"
+  }
+]

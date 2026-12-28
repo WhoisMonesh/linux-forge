@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/realip.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/realip.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains real_ip_header X-Forwarded-For;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/realip.conf",
+    "contains": "real_ip_header X-Forwarded-For;"
+  }
+]

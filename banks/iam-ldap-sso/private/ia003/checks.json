@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/alert.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/alert.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=alert,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/alert.ldif",
+    "contains": "uid=alert,ou=users"
+  }
+]

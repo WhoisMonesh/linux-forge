@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/auto.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/auto.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: auto-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/auto.yaml",
+    "contains": "name: auto-scale"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/traefik-whoami/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/traefik-whoami/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains traefik-whoami:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/traefik-whoami/docker-compose.yml",
+    "contains": "traefik-whoami:"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/cobalt.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/cobalt.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cobalt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/cobalt.yaml",
+    "contains": "name: cobalt"
+  }
+]

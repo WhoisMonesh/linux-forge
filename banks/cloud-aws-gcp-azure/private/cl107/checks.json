@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/meadow-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/meadow-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-meadow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/meadow-lifecycle.json",
+    "contains": "expire-meadow"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/geo.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/geo.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: geo-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/geo.yaml",
+    "contains": "name: geo-svc"
+  }
+]

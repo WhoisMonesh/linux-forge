@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-log exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-log"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: log",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-log",
+    "contains": "service: log"
+  }
+]

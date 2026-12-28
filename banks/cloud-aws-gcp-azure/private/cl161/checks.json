@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/lantern.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/lantern.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:lantern@prod-proj.iam.gserv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/lantern.yaml",
+    "contains": "serviceAccount:lantern@prod-proj.iam.gserviceaccount.com"
+  }
+]

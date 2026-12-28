@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/restic-bak.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/restic-bak.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restic backup /srv/bak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/restic-bak.sh",
+    "contains": "restic backup /srv/bak"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/restic-bak.sh"
+  }
+]

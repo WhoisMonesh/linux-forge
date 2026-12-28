@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/node.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/node.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet node_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/node.nft",
+    "contains": "table inet node_filter"
+  }
+]

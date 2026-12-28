@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/mail.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/mail.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: mail",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/mail.yaml",
+    "contains": "service: mail"
+  }
+]

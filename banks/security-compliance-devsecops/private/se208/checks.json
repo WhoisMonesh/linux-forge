@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/cli exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/cli"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/cli",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/cli",
+    "contains": "/usr/local/bin/cli"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/hook.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/hook.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/hook",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/hook.js",
+    "contains": "http://localhost/hook"
+  }
+]

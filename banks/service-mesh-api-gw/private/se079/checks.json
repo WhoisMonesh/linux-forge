@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-cart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-cart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cart-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-cart.yaml",
+    "contains": "name: cart-strict"
+  }
+]

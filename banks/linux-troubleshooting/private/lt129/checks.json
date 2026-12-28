@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed invalid_opt",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/etc/fstab.d/fix-epsilon.conf",
+    "contains": "invalid_opt",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Fixed to defaults,nofail",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/etc/fstab.d/fix-epsilon.conf",
+    "contains": "defaults,nofail"
+  }
+]

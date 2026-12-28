@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/haproxy/conf.d/cart.cfg exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/haproxy/conf.d/cart.cfg"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8511",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/haproxy/conf.d/cart.cfg",
+    "contains": "8511"
+  }
+]

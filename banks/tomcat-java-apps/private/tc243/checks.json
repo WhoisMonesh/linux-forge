@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/tomcat-analytics.service exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-analytics.service"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Apache Tomcat for analytics",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-analytics.service",
+    "contains": "Description=Apache Tomcat for analytics"
+  }
+]

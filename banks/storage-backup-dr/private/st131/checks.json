@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/auth.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/auth.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/auth",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/auth.exports",
+    "contains": "/srv/nfs/auth"
+  }
+]

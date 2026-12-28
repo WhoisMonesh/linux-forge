@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/api.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/api.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/api",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/api.js",
+    "contains": "http://localhost/api"
+  }
+]

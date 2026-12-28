@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/helm/ingress-chart/Chart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/helm/ingress-chart/Chart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ingress-chart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/helm/ingress-chart/Chart.yaml",
+    "contains": "name: ingress-chart"
+  }
+]

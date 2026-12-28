@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/memcached/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/memcached/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM memcached:1.6-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/memcached/Dockerfile",
+    "contains": "FROM memcached:1.6-alpine"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/map.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/map.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-map",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/map.yaml",
+    "contains": "name: enforce-map"
+  }
+]

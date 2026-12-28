@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/sites-available/erp.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/sites-available/erp.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ServerName erp.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/erp.conf",
+    "contains": "ServerName erp.corp.internal"
+  }
+]

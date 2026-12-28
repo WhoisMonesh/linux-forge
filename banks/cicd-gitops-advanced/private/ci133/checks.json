@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/carbon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/carbon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: carbon",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/carbon.yaml",
+    "contains": "name: carbon"
+  }
+]

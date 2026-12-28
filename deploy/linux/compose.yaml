@@ -1,0 +1,10 @@
+services:
+  linux-lab-node:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    hostname: srv-real-01
+    privileged: true
+    tty: true
+    stdin_open: true
+    restart: unless-stopped

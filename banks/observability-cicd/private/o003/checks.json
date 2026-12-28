@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/DiskSpaceLow.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/DiskSpaceLow.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: DiskSpaceLow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/DiskSpaceLow.yml",
+    "contains": "alert: DiskSpaceLow"
+  }
+]

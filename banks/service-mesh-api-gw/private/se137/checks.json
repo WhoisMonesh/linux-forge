@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/boot.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/boot.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: boot_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/boot.yaml",
+    "contains": "name: boot_cluster"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/inv.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/inv.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains inv_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/inv.sql",
+    "contains": "inv_logs"
+  }
+]

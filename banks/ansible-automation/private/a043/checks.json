@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/harden-ssh.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/harden-ssh.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PermitRootLogin no",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/harden-ssh.yml",
+    "contains": "PermitRootLogin no"
+  }
+]

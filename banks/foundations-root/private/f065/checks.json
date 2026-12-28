@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/catalog-svc -> /srv/releases/catalog-svc/v5.0.0",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/catalog-svc",
+    "target": "/srv/releases/catalog-svc/v5.0.0"
+  }
+]

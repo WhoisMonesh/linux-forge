@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/cms.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/cms.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cms-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/cms.yaml",
+    "contains": "name: cms-svc"
+  }
+]

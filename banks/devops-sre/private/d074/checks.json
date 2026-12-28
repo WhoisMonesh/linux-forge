@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container admin-web running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "admin-web"
+  }
+]

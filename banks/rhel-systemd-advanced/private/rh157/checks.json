@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-evt.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-evt.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice evt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-evt.slice",
+    "contains": "Description=Slice evt"
+  }
+]

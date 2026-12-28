@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/gw.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/gw.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package gw.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/gw.rego",
+    "contains": "package gw.authz"
+  }
+]

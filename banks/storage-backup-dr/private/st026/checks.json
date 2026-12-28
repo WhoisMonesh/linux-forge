@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/cron.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/cron.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/cron",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/cron.conf",
+    "contains": "tank/cron"
+  }
+]

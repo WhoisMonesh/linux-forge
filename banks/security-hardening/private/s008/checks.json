@@ -1,0 +1,17 @@
+[
+  {
+    "id": "l",
+    "desc": "Account locked",
+    "kind": "user_locked",
+    "points": 3,
+    "user": "ex-ops-08"
+  },
+  {
+    "id": "s",
+    "desc": "Shell nologin",
+    "kind": "user_shell",
+    "points": 3,
+    "user": "ex-ops-08",
+    "shell": "/usr/sbin/nologin"
+  }
+]

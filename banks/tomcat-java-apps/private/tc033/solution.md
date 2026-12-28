@@ -1,0 +1,6 @@
+```bash
+mkdir -p /opt/tomcat-fraud/conf
+cat <<'EOF' > /opt/tomcat-fraud/conf/server.xml
+<Connector port="8432" protocol="HTTP/1.1" maxThreads="200" connectionTimeout="20000" redirectPort="8443" />
+EOF
+```

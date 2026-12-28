@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/oasis.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/oasis.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: oasis",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/oasis.yaml",
+    "contains": "scan target: oasis"
+  }
+]

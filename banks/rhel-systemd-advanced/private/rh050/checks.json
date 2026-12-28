@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-iam.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-iam.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9449",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-iam.socket",
+    "contains": "ListenStream=9449"
+  }
+]

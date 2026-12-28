@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/sqs_queue/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/sqs_queue/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"sqs_queue\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/sqs_queue/main.tf",
+    "contains": "module \"sqs_queue\""
+  }
+]

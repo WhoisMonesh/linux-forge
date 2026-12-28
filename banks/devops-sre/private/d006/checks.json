@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/nginx-reload.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/nginx-reload.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains nginx -t",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/nginx-reload.sh",
+    "contains": "nginx -t"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/nginx-reload.sh"
+  }
+]

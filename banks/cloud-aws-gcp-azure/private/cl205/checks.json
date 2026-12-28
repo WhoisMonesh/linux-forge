@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/falcon.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/falcon.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgfalconlf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/falcon.bicep",
+    "contains": "stgfalconlf"
+  }
+]

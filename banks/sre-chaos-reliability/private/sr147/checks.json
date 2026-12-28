@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/cms.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/cms.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: cms",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/cms.yaml",
+    "contains": "service: cms"
+  }
+]

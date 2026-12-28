@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/install-htop.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/install-htop.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains htop",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/install-htop.yml",
+    "contains": "htop"
+  }
+]

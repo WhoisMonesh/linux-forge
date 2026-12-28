@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-mesh.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-mesh.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9460",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-mesh.socket",
+    "contains": "ListenStream=9460"
+  }
+]

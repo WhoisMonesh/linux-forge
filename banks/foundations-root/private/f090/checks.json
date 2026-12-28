@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains /bin/bash",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/t_bash_accts.txt",
+    "contains": "/bin/bash"
+  }
+]

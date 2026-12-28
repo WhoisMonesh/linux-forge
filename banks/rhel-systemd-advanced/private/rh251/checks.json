@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-alert.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-alert.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"alert\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-alert.rules",
+    "contains": "ID_SERIAL}==\"alert\""
+  }
+]

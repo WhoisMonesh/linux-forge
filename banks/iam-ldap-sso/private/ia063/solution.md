@@ -1,0 +1,9 @@
+```bash
+mkdir -p /etc/krb5.conf.d
+cat <<'EOF' > /etc/krb5.conf.d/acct.conf
+[realms]
+  ACCT.INTERNAL = {
+    kdc = kdc.acct.internal
+  }
+EOF
+```

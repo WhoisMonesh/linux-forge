@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/acct.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/acct.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: acct",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/acct.md",
+    "contains": "Runbook: acct"
+  }
+]

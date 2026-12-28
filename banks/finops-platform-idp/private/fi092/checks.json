@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/docs.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/docs.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: docs-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/docs.yaml",
+    "contains": "name: docs-db"
+  }
+]

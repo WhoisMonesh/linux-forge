@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_pgdata created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_pgdata"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_tables created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_tables"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/lib/pg-tables",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/lib/pg-tables"
+  }
+]

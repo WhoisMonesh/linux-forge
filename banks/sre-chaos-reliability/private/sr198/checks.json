@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/blob.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/blob.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: blob",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/blob.md",
+    "contains": "Runbook: blob"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_kafka created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_kafka"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_topics created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_topics"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/lib/kafka",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/lib/kafka"
+  }
+]

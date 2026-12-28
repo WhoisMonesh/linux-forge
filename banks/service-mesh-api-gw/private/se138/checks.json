@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/bus.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/bus.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bus_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/bus.yaml",
+    "contains": "name: bus_cluster"
+  }
+]

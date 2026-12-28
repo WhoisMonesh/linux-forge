@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/chat.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/chat.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/chat.conf",
+    "contains": "tank/chat"
+  }
+]

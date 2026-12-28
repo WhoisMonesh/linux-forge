@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/cron-runs.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/cron-runs.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cron-runs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/cron-runs.yml",
+    "contains": "name: cron-runs"
+  }
+]

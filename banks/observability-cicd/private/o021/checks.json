@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/CronJobMissed.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/CronJobMissed.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: CronJobMissed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/CronJobMissed.yml",
+    "contains": "alert: CronJobMissed"
+  }
+]

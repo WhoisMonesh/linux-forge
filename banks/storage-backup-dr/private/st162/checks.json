@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/flag.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/flag.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/flag",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/flag.exports",
+    "contains": "/srv/nfs/flag"
+  }
+]

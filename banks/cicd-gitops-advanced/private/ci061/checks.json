@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/alpha/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/alpha/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-alpha",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/alpha/Jenkinsfile",
+    "contains": "Build-alpha"
+  }
+]

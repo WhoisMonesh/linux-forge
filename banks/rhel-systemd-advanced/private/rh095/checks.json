@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-evt.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-evt.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/evt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-evt.path",
+    "contains": "PathChanged=/opt/watch/evt"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/hook.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/hook.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/hook/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/hook.hcl",
+    "contains": "secret/data/hook/*"
+  }
+]

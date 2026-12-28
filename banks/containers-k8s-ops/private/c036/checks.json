@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/harbor-proxy/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/harbor-proxy/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains harbor-proxy:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/harbor-proxy/docker-compose.yml",
+    "contains": "harbor-proxy:"
+  }
+]

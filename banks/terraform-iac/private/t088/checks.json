@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/argocd_addon/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/argocd_addon/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"argocd_addon\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/argocd_addon/main.tf",
+    "contains": "module \"argocd_addon\""
+  }
+]

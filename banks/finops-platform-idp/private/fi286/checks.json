@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/finops/flag.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/finops/flag.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains team: flag",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/finops/flag.yaml",
+    "contains": "team: flag"
+  }
+]

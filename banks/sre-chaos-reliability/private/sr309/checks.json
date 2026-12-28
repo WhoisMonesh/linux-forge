@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/mesh.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/mesh.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: mesh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/mesh.md",
+    "contains": "Game Day: mesh"
+  }
+]

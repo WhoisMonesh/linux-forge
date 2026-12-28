@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/blob.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/blob.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains blob-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/blob.json",
+    "contains": "blob-app"
+  }
+]

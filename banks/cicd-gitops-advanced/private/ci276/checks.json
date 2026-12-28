@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/iron.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/iron.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: iron",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/iron.yaml",
+    "contains": "scan target: iron"
+  }
+]

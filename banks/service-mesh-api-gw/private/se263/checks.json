@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/cache.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/cache.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: cache-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/cache.yaml",
+    "contains": "id: cache-up"
+  }
+]

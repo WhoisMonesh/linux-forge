@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/falcon.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/falcon.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains falcon.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/falcon.corefile",
+    "contains": "falcon.local:53"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/core_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/core_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains core_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/core_dag.py",
+    "contains": "core_pipeline"
+  }
+]

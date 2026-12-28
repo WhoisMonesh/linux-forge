@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/redis_node_type.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/redis_node_type.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"redis_node_type\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/redis_node_type.tf",
+    "contains": "variable \"redis_node_type\""
+  }
+]

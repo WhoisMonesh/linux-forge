@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/status.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/status.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stub_status on;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/status.conf",
+    "contains": "stub_status on;"
+  }
+]

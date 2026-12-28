@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/mesh.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/mesh.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=mesh,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/mesh.ldif",
+    "contains": "uid=mesh,ou=users"
+  }
+]

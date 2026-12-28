@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/meta.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/meta.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains META.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/meta.conf",
+    "contains": "META.INTERNAL"
+  }
+]

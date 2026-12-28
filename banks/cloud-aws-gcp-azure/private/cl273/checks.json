@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/harbor.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/harbor.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: harbor-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/harbor.yaml",
+    "contains": "hostname: harbor-node"
+  }
+]

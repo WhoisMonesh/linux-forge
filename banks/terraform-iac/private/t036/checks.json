@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/environment.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/environment.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"environment\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/environment.tf",
+    "contains": "variable \"environment\""
+  }
+]

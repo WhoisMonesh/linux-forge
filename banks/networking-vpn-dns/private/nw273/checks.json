@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/harbor.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/harbor.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet harbor_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/harbor.nft",
+    "contains": "table inet harbor_filter"
+  }
+]

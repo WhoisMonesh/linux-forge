@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/helm-release.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/helm-release.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: helm-release",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/helm-release.yml",
+    "contains": "name: helm-release"
+  }
+]

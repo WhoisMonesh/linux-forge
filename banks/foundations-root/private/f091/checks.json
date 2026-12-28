@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains sudo:x:27",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/t_sudo_grp.txt",
+    "contains": "sudo:x:27"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group backend exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "backend"
+  },
+  {
+    "id": "u",
+    "desc": "User farid-dev exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "farid-dev"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "farid-dev",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "farid-dev in backend",
+    "kind": "user_group",
+    "points": 2,
+    "user": "farid-dev",
+    "group": "backend"
+  },
+  {
+    "id": "sp",
+    "desc": "farid-dev in docker",
+    "kind": "user_group",
+    "points": 1,
+    "user": "farid-dev",
+    "group": "docker"
+  }
+]

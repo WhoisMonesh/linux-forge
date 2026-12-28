@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains sda",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-iostat.txt",
+    "contains": "sda"
+  }
+]

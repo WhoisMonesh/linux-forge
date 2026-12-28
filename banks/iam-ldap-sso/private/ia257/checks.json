@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-bak exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-bak"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: bak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-bak",
+    "contains": "service: bak"
+  }
+]

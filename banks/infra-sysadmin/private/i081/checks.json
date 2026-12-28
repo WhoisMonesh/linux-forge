@@ -1,0 +1,10 @@
+[
+  {
+    "id": "fw",
+    "desc": "UFW allows 2379/tcp",
+    "kind": "ufw_rule",
+    "points": 6,
+    "target": "2379",
+    "action": "ALLOW"
+  }
+]

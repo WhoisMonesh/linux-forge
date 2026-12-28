@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/next-fastapi/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/next-fastapi/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains next-fastapi:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/next-fastapi/docker-compose.yml",
+    "contains": "next-fastapi:"
+  }
+]

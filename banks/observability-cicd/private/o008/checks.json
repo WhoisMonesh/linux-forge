@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/HighLatencyP99.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/HighLatencyP99.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: HighLatencyP99",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/HighLatencyP99.yml",
+    "contains": "alert: HighLatencyP99"
+  }
+]

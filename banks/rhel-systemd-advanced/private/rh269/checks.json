@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-ci.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-ci.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"ci\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-ci.rules",
+    "contains": "ID_SERIAL}==\"ci\""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/kiosk.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/kiosk.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe kiosk",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/kiosk.rules",
+    "contains": "Probe kiosk"
+  }
+]

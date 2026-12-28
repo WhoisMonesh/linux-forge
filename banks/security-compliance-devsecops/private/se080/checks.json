@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/cdn.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/cdn.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/cdn.yaml",
+    "contains": "name: enforce-cdn"
+  }
+]

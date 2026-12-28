@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/iam_role/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/iam_role/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"iam_role\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/iam_role/main.tf",
+    "contains": "module \"iam_role\""
+  }
+]

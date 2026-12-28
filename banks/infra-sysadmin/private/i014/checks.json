@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_docker created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_docker"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_overlay created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_overlay"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/lib/docker-vol",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/lib/docker-vol"
+  }
+]

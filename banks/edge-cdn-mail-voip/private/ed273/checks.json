@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/crm.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/crm.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe crm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/crm.rules",
+    "contains": "Probe crm"
+  }
+]

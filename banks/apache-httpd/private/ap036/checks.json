@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/sites-available/graphql.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/sites-available/graphql.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ServerName graphql.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/graphql.conf",
+    "contains": "ServerName graphql.corp.internal"
+  }
+]

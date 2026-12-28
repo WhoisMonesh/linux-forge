@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/trivy/frost.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/trivy/frost.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains scan target: frost",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/trivy/frost.yaml",
+    "contains": "scan target: frost"
+  }
+]

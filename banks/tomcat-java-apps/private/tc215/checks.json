@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-geo/conf/tomcat-users.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-geo/conf/tomcat-users.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains username=\"deploy-geo\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-geo/conf/tomcat-users.xml",
+    "contains": "username=\"deploy-geo\""
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/opt/tomcat-geo/conf/tomcat-users.xml",
+    "mode": "0600"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/install-jq.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/install-jq.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains jq",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/install-jq.yml",
+    "contains": "jq"
+  }
+]

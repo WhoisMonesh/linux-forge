@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/postgres-slow.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/postgres-slow.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: postgres-slow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/postgres-slow.yml",
+    "contains": "name: postgres-slow"
+  }
+]

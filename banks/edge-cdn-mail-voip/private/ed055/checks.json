@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/job.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/job.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains job.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/job.cf",
+    "contains": "job.corp.internal"
+  }
+]

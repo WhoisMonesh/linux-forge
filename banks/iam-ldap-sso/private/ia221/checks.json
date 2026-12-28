@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/fed.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/fed.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains fed-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/fed.json",
+    "contains": "fed-app"
+  }
+]

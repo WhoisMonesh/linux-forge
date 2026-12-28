@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/img.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/img.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: img_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/img.yaml",
+    "contains": "name: img_cluster"
+  }
+]

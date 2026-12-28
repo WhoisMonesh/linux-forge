@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains root:x:0:0",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/t_root_pw.txt",
+    "contains": "root:x:0:0"
+  }
+]

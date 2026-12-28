@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/restic-mail.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/restic-mail.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restic backup /srv/mail",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/restic-mail.sh",
+    "contains": "restic backup /srv/mail"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/restic-mail.sh"
+  }
+]

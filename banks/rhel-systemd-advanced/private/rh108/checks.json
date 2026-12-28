@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-gw.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-gw.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/gw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-gw.path",
+    "contains": "PathChanged=/opt/watch/gw"
+  }
+]

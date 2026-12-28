@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/api.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/api.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: api-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/api.yaml",
+    "contains": "name: api-scale"
+  }
+]

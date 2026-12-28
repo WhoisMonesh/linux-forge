@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/arch.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/arch.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: arch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/arch.md",
+    "contains": "Runbook: arch"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/bridge/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/bridge/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-bridge",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/bridge/Jenkinsfile",
+    "contains": "Build-bridge"
+  }
+]

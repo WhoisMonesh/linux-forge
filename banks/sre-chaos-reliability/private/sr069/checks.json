@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/auth.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/auth.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/auth",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/auth.js",
+    "contains": "http://localhost/auth"
+  }
+]

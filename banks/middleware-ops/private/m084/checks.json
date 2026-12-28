@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/cert-check exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/cert-check"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 4 * * * root /usr/local/bin/cert-check",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/cert-check",
+    "contains": "0 4 * * * root /usr/local/bin/cert-check.sh"
+  }
+]

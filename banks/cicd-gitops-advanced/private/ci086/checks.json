@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/fiber/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/fiber/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-fiber",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/fiber/Jenkinsfile",
+    "contains": "Build-fiber"
+  }
+]

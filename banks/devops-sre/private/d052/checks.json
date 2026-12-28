@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains 10.20.30.1",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-traceroute.txt",
+    "contains": "10.20.30.1"
+  }
+]

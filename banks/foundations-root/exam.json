@@ -1,0 +1,1599 @@
+{
+  "id": "foundations-root",
+  "title": "Linux Foundations & Root Admin",
+  "certification": "ROOT",
+  "track": "Foundations",
+  "level": "beginner",
+  "description": "110 unique hands-on labs covering root access, users, sudoers, permissions, SGID/sticky, POSIX ACLs, immutable bits, links, archives, digests, and text pipelines.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Users, Root & Sudo": 30,
+    "Permissions & ACLs": 25,
+    "Filesystem & Archives": 25,
+    "Text Processing & CLI": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "root-lab-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "f001",
+      "title": "Provision Platform Administrator (alice-adm)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f002",
+      "title": "Provision Site Reliability Engineer (bruno-sre)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f003",
+      "title": "Provision Database Administrator (chloe-dba)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f004",
+      "title": "Provision Network Operator (dinesh-ops)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f005",
+      "title": "Provision Security Analyst (elena-sec)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f006",
+      "title": "Provision Backend Developer (farid-dev)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f007",
+      "title": "Provision MLOps Engineer (grace-ml)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f008",
+      "title": "Provision CI Runner Service Account (hiro-ci)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f009",
+      "title": "Provision Frontend Release Manager (ines-web)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f010",
+      "title": "Provision QA Automation Engineer (jacob-qa)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f011",
+      "title": "Provision Release Captain (kavya-rel)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f012",
+      "title": "Provision Backup Agent Service Account (liam-bkp)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f013",
+      "title": "Provision Prometheus Exporter User (meera-mon)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f014",
+      "title": "Provision Kubernetes Node Operator (noah-k8s)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f015",
+      "title": "Provision Terraform Operator (olivia-iac)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f016",
+      "title": "Provision Compliance Auditor (priya-aud)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f017",
+      "title": "Provision Tier-2 Support Engineer (quinn-sup)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f018",
+      "title": "Provision ETL Pipeline Owner (rohan-etl)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f019",
+      "title": "Provision Certbot Renewal Daemon (sofia-tls)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f020",
+      "title": "Provision Edge Proxy Admin (tariq-edge)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f021",
+      "title": "Provision Log Shipper Account (uma-log)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f022",
+      "title": "Provision GitOps Controller User (vikas-git)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f023",
+      "title": "Provision RabbitMQ Broker User (wendy-msg)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f024",
+      "title": "Provision Redis Cache Service User (xavier-cache)",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "quick",
+      "weight": 7,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "useradd(8)",
+          "url": "https://man7.org/linux/man-pages/man8/useradd.8.html"
+        },
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "f025",
+      "title": "Least-Privilege Nginx Restart Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f026",
+      "title": "Least-Privilege Journalctl Read-Only Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f027",
+      "title": "Least-Privilege Backup Archive Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f028",
+      "title": "Least-Privilege UFW Firewall Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f029",
+      "title": "Least-Privilege Package Patching Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f030",
+      "title": "Least-Privilege LVM Extend Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f031",
+      "title": "Least-Privilege Docker Runtime Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f032",
+      "title": "Least-Privilege DNS Diagnostics Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f033",
+      "title": "Least-Privilege TLS Rotation Sudoer",
+      "domain": "Users, Root & Sudo",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sudoers(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sudoers.5.html"
+        }
+      ]
+    },
+    {
+      "id": "f034",
+      "title": "SGID Engineering Workspace",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f035",
+      "title": "SGID Finance Vault Directory",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f036",
+      "title": "SGID Research Share",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f037",
+      "title": "SGID Design Assets Folder",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f038",
+      "title": "SGID BI Analytics Share",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f039",
+      "title": "Sticky Staging Dropzone",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f040",
+      "title": "Sticky Upload Quarantine",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f041",
+      "title": "Sticky CI Artifact Drop",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f042",
+      "title": "Marketing Webroot Permissions",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f043",
+      "title": "Customer Portal Webroot",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f044",
+      "title": "Docs Static Site Root",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f045",
+      "title": "Status Page Webroot",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        },
+        {
+          "label": "chown(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f046",
+      "title": "Grant Read-Execute ACL on Payroll",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f047",
+      "title": "Grant RWX ACL on CI Pipeline",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f048",
+      "title": "Grant RW ACL on QA Testplan",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f049",
+      "title": "Grant RWX ACL on SRE Runbook",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f050",
+      "title": "Grant Read-Only ACL on Audit Report",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f051",
+      "title": "Grant RW ACL on Ansible Inventory",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f052",
+      "title": "Grant RWX ACL on DB Schema",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f053",
+      "title": "Grant Read-Only ACL on Budget CSV",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "setfacl(1)",
+          "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f054",
+      "title": "Immutable License Key Protection",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f055",
+      "title": "Immutable Compliance Policy File",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f056",
+      "title": "Immutable Cluster ID Marker",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f057",
+      "title": "Immutable PKI Root Fingerprint",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f058",
+      "title": "Immutable Boot Guard Config",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f059",
+      "title": "Immutable Audit Baseline Digest",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f060",
+      "title": "Immutable Tenant Map File",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f061",
+      "title": "Immutable Backup Retention Policy",
+      "domain": "Permissions & ACLs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chattr(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f062",
+      "title": "Activate auth-svc Release v2.4.1 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f063",
+      "title": "Activate billing-svc Release v1.9.0 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f064",
+      "title": "Activate cart-svc Release v3.1.2 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f065",
+      "title": "Activate catalog-svc Release v5.0.0 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f066",
+      "title": "Activate checkout-svc Release v4.2.3 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f067",
+      "title": "Activate notify-svc Release v1.5.8 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f068",
+      "title": "Activate search-svc Release v6.1.0 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f069",
+      "title": "Activate shipping-svc Release v2.0.4 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f070",
+      "title": "Activate gateway-svc Release v7.3.1 via Symlink",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f071",
+      "title": "Backup Nginx Config Archive",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f072",
+      "title": "Backup SSH Config Archive",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f073",
+      "title": "Backup Systemd Units Archive",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f074",
+      "title": "Backup Sudoers Drop-Ins Archive",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f075",
+      "title": "Backup Sysctl Drop-Ins Archive",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f076",
+      "title": "Archive Default Webroot",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f077",
+      "title": "Archive Local Admin Scripts",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f078",
+      "title": "Backup PAM Limits Archive",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "tar(1)",
+          "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f079",
+      "title": "SHA-256 Digest of /etc/passwd",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f080",
+      "title": "SHA-256 Digest of /etc/group",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f081",
+      "title": "SHA-256 Digest of /etc/hosts",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f082",
+      "title": "SHA-256 Digest of /etc/fstab",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f083",
+      "title": "SHA-256 Digest of /etc/os-release",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f084",
+      "title": "SHA-256 Digest of sshd_config",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f085",
+      "title": "SHA-256 Digest of nginx.conf",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f086",
+      "title": "SHA-256 Digest of sysctl.conf",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f087",
+      "title": "SHA-256 Digest of /etc/crontab",
+      "domain": "Filesystem & Archives",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "find(1)",
+          "url": "https://man7.org/linux/man-pages/man1/find.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f088",
+      "title": "Filter Root Entries in /etc/passwd",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f089",
+      "title": "Extract All Nologin Accounts",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f090",
+      "title": "List Interactive Bash Accounts",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f091",
+      "title": "Extract Sudo Group Line",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f092",
+      "title": "Extract Docker Group Line",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f093",
+      "title": "Save Sorted Username List",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f094",
+      "title": "Save Sorted Group Names",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f095",
+      "title": "Extract Failed SSH Admin Attempts",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f096",
+      "title": "Extract Accepted SSH Key Logins",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f097",
+      "title": "Extract All 502 Checkout Errors",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f098",
+      "title": "Extract Unauthorized 401 Hits",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f099",
+      "title": "Count Total Lines in /etc/passwd",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f100",
+      "title": "Extract Internal Hosts Entries",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f101",
+      "title": "Extract Nameservers from resolv.conf",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    },
+    {
+      "id": "f102",
+      "title": "Extract Sysctl IPv4 Parameters",
+      "domain": "Text Processing & CLI",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "grep(1)",
+          "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
+        }
+      ]
+    }
+  ]
+}

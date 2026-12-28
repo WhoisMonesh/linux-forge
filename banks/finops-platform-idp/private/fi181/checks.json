@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/kiosk.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/kiosk.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kiosk-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/kiosk.yaml",
+    "contains": "name: kiosk-scale"
+  }
+]

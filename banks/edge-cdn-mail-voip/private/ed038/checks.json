@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/flag.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/flag.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains flag.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/flag.cf",
+    "contains": "flag.corp.internal"
+  }
+]

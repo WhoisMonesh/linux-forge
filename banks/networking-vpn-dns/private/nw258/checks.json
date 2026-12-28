@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/comet.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/comet.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet comet_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/comet.nft",
+    "contains": "table inet comet_filter"
+  }
+]

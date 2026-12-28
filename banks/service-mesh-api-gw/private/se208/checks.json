@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/cli.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/cli.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cli-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/cli.yaml",
+    "contains": "name: cli-svc"
+  }
+]

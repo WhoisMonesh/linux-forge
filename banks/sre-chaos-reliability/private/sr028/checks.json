@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/db.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/db.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/db.yaml",
+    "contains": "name: kill-db"
+  }
+]

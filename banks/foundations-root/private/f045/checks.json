@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/var/www/status exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/var/www/status"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:www-data",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/var/www/status",
+    "owner": "root:www-data"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 0755",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/var/www/status",
+    "mode": "0755"
+  }
+]

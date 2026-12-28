@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/fw.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/fw.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/fw/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/fw.hcl",
+    "contains": "secret/data/fw/*"
+  }
+]

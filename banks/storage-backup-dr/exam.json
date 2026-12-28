@@ -1,0 +1,4368 @@
+{
+  "id": "storage-backup-dr",
+  "title": "Storage, ZFS, RAID, NFS & Backups",
+  "certification": "STOR-DR",
+  "track": "Storage & DR",
+  "level": "advanced",
+  "description": "310 unique practical labs covering ZFS datasets, Btrfs/mdadm RAID, NFS exports, Samba shares, and Restic/Borg backup scripts.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "ZFS & Btrfs": 20,
+    "RAID & mdadm": 20,
+    "NFS Exports": 20,
+    "Samba Shares": 20,
+    "Backup & DR": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "storag-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "st001",
+      "title": "ZFS Dataset Policy: acct (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st002",
+      "title": "ZFS Dataset Policy: adm (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st003",
+      "title": "ZFS Dataset Policy: alert (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st004",
+      "title": "ZFS Dataset Policy: api (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st005",
+      "title": "ZFS Dataset Policy: app (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st006",
+      "title": "ZFS Dataset Policy: arch (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st007",
+      "title": "ZFS Dataset Policy: auth (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st008",
+      "title": "ZFS Dataset Policy: auto (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st009",
+      "title": "ZFS Dataset Policy: bak (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st010",
+      "title": "ZFS Dataset Policy: batch (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st011",
+      "title": "ZFS Dataset Policy: bill (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st012",
+      "title": "ZFS Dataset Policy: blob (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st013",
+      "title": "ZFS Dataset Policy: boot (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st014",
+      "title": "ZFS Dataset Policy: bus (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st015",
+      "title": "ZFS Dataset Policy: cache (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st016",
+      "title": "ZFS Dataset Policy: calc (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st017",
+      "title": "ZFS Dataset Policy: cart (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st018",
+      "title": "ZFS Dataset Policy: cdn (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st019",
+      "title": "ZFS Dataset Policy: cert (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st020",
+      "title": "ZFS Dataset Policy: chat (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st021",
+      "title": "ZFS Dataset Policy: ci (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st022",
+      "title": "ZFS Dataset Policy: cli (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st023",
+      "title": "ZFS Dataset Policy: cms (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st024",
+      "title": "ZFS Dataset Policy: core (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st025",
+      "title": "ZFS Dataset Policy: crm (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st026",
+      "title": "ZFS Dataset Policy: cron (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st027",
+      "title": "ZFS Dataset Policy: data (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st028",
+      "title": "ZFS Dataset Policy: db (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st029",
+      "title": "ZFS Dataset Policy: dns (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st030",
+      "title": "ZFS Dataset Policy: docs (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st031",
+      "title": "ZFS Dataset Policy: edge (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st032",
+      "title": "ZFS Dataset Policy: etl (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st033",
+      "title": "ZFS Dataset Policy: evt (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st034",
+      "title": "ZFS Dataset Policy: exp (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st035",
+      "title": "ZFS Dataset Policy: fed (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st036",
+      "title": "ZFS Dataset Policy: file (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st037",
+      "title": "ZFS Dataset Policy: fin (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st038",
+      "title": "ZFS Dataset Policy: flag (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st039",
+      "title": "ZFS Dataset Policy: flow (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st040",
+      "title": "ZFS Dataset Policy: form (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st041",
+      "title": "ZFS Dataset Policy: fw (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st042",
+      "title": "ZFS Dataset Policy: geo (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st043",
+      "title": "ZFS Dataset Policy: git (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st044",
+      "title": "ZFS Dataset Policy: gql (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st045",
+      "title": "ZFS Dataset Policy: grpc (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st046",
+      "title": "ZFS Dataset Policy: gw (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st047",
+      "title": "ZFS Dataset Policy: ha (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st048",
+      "title": "ZFS Dataset Policy: hook (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st049",
+      "title": "ZFS Dataset Policy: hr (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st050",
+      "title": "ZFS Dataset Policy: iam (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st051",
+      "title": "ZFS Dataset Policy: idx (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st052",
+      "title": "ZFS Dataset Policy: img (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st053",
+      "title": "ZFS Dataset Policy: ing (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st054",
+      "title": "ZFS Dataset Policy: inv (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st055",
+      "title": "ZFS Dataset Policy: job (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st056",
+      "title": "ZFS Dataset Policy: key (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st057",
+      "title": "ZFS Dataset Policy: kiosk (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st058",
+      "title": "ZFS Dataset Policy: log (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st059",
+      "title": "ZFS Dataset Policy: mail (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st060",
+      "title": "ZFS Dataset Policy: map (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st061",
+      "title": "ZFS Dataset Policy: mesh (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st062",
+      "title": "ZFS Dataset Policy: meta (zfs)",
+      "domain": "ZFS & Btrfs",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st063",
+      "title": "mdadm RAID Array Config: acct (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st064",
+      "title": "mdadm RAID Array Config: adm (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st065",
+      "title": "mdadm RAID Array Config: alert (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st066",
+      "title": "mdadm RAID Array Config: api (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st067",
+      "title": "mdadm RAID Array Config: app (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st068",
+      "title": "mdadm RAID Array Config: arch (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st069",
+      "title": "mdadm RAID Array Config: auth (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st070",
+      "title": "mdadm RAID Array Config: auto (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st071",
+      "title": "mdadm RAID Array Config: bak (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st072",
+      "title": "mdadm RAID Array Config: batch (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st073",
+      "title": "mdadm RAID Array Config: bill (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st074",
+      "title": "mdadm RAID Array Config: blob (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st075",
+      "title": "mdadm RAID Array Config: boot (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st076",
+      "title": "mdadm RAID Array Config: bus (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st077",
+      "title": "mdadm RAID Array Config: cache (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st078",
+      "title": "mdadm RAID Array Config: calc (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st079",
+      "title": "mdadm RAID Array Config: cart (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st080",
+      "title": "mdadm RAID Array Config: cdn (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st081",
+      "title": "mdadm RAID Array Config: cert (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st082",
+      "title": "mdadm RAID Array Config: chat (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st083",
+      "title": "mdadm RAID Array Config: ci (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st084",
+      "title": "mdadm RAID Array Config: cli (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st085",
+      "title": "mdadm RAID Array Config: cms (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st086",
+      "title": "mdadm RAID Array Config: core (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st087",
+      "title": "mdadm RAID Array Config: crm (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st088",
+      "title": "mdadm RAID Array Config: cron (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st089",
+      "title": "mdadm RAID Array Config: data (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st090",
+      "title": "mdadm RAID Array Config: db (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st091",
+      "title": "mdadm RAID Array Config: dns (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st092",
+      "title": "mdadm RAID Array Config: docs (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st093",
+      "title": "mdadm RAID Array Config: edge (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st094",
+      "title": "mdadm RAID Array Config: etl (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st095",
+      "title": "mdadm RAID Array Config: evt (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st096",
+      "title": "mdadm RAID Array Config: exp (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st097",
+      "title": "mdadm RAID Array Config: fed (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st098",
+      "title": "mdadm RAID Array Config: file (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st099",
+      "title": "mdadm RAID Array Config: fin (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st100",
+      "title": "mdadm RAID Array Config: flag (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st101",
+      "title": "mdadm RAID Array Config: flow (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st102",
+      "title": "mdadm RAID Array Config: form (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st103",
+      "title": "mdadm RAID Array Config: fw (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st104",
+      "title": "mdadm RAID Array Config: geo (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st105",
+      "title": "mdadm RAID Array Config: git (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st106",
+      "title": "mdadm RAID Array Config: gql (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st107",
+      "title": "mdadm RAID Array Config: grpc (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st108",
+      "title": "mdadm RAID Array Config: gw (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st109",
+      "title": "mdadm RAID Array Config: ha (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st110",
+      "title": "mdadm RAID Array Config: hook (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st111",
+      "title": "mdadm RAID Array Config: hr (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st112",
+      "title": "mdadm RAID Array Config: iam (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st113",
+      "title": "mdadm RAID Array Config: idx (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st114",
+      "title": "mdadm RAID Array Config: img (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st115",
+      "title": "mdadm RAID Array Config: ing (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st116",
+      "title": "mdadm RAID Array Config: inv (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st117",
+      "title": "mdadm RAID Array Config: job (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st118",
+      "title": "mdadm RAID Array Config: key (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st119",
+      "title": "mdadm RAID Array Config: kiosk (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st120",
+      "title": "mdadm RAID Array Config: log (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st121",
+      "title": "mdadm RAID Array Config: mail (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st122",
+      "title": "mdadm RAID Array Config: map (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st123",
+      "title": "mdadm RAID Array Config: mesh (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st124",
+      "title": "mdadm RAID Array Config: meta (mdadm)",
+      "domain": "RAID & mdadm",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st125",
+      "title": "NFS Export Definition: acct (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st126",
+      "title": "NFS Export Definition: adm (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st127",
+      "title": "NFS Export Definition: alert (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st128",
+      "title": "NFS Export Definition: api (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st129",
+      "title": "NFS Export Definition: app (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st130",
+      "title": "NFS Export Definition: arch (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st131",
+      "title": "NFS Export Definition: auth (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st132",
+      "title": "NFS Export Definition: auto (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st133",
+      "title": "NFS Export Definition: bak (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st134",
+      "title": "NFS Export Definition: batch (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st135",
+      "title": "NFS Export Definition: bill (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st136",
+      "title": "NFS Export Definition: blob (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st137",
+      "title": "NFS Export Definition: boot (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st138",
+      "title": "NFS Export Definition: bus (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st139",
+      "title": "NFS Export Definition: cache (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st140",
+      "title": "NFS Export Definition: calc (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st141",
+      "title": "NFS Export Definition: cart (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st142",
+      "title": "NFS Export Definition: cdn (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st143",
+      "title": "NFS Export Definition: cert (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st144",
+      "title": "NFS Export Definition: chat (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st145",
+      "title": "NFS Export Definition: ci (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st146",
+      "title": "NFS Export Definition: cli (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st147",
+      "title": "NFS Export Definition: cms (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st148",
+      "title": "NFS Export Definition: core (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st149",
+      "title": "NFS Export Definition: crm (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st150",
+      "title": "NFS Export Definition: cron (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st151",
+      "title": "NFS Export Definition: data (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st152",
+      "title": "NFS Export Definition: db (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st153",
+      "title": "NFS Export Definition: dns (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st154",
+      "title": "NFS Export Definition: docs (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st155",
+      "title": "NFS Export Definition: edge (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st156",
+      "title": "NFS Export Definition: etl (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st157",
+      "title": "NFS Export Definition: evt (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st158",
+      "title": "NFS Export Definition: exp (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st159",
+      "title": "NFS Export Definition: fed (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st160",
+      "title": "NFS Export Definition: file (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st161",
+      "title": "NFS Export Definition: fin (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st162",
+      "title": "NFS Export Definition: flag (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st163",
+      "title": "NFS Export Definition: flow (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st164",
+      "title": "NFS Export Definition: form (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st165",
+      "title": "NFS Export Definition: fw (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st166",
+      "title": "NFS Export Definition: geo (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st167",
+      "title": "NFS Export Definition: git (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st168",
+      "title": "NFS Export Definition: gql (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st169",
+      "title": "NFS Export Definition: grpc (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st170",
+      "title": "NFS Export Definition: gw (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st171",
+      "title": "NFS Export Definition: ha (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st172",
+      "title": "NFS Export Definition: hook (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st173",
+      "title": "NFS Export Definition: hr (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st174",
+      "title": "NFS Export Definition: iam (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st175",
+      "title": "NFS Export Definition: idx (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st176",
+      "title": "NFS Export Definition: img (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st177",
+      "title": "NFS Export Definition: ing (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st178",
+      "title": "NFS Export Definition: inv (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st179",
+      "title": "NFS Export Definition: job (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st180",
+      "title": "NFS Export Definition: key (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st181",
+      "title": "NFS Export Definition: kiosk (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st182",
+      "title": "NFS Export Definition: log (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st183",
+      "title": "NFS Export Definition: mail (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st184",
+      "title": "NFS Export Definition: map (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st185",
+      "title": "NFS Export Definition: mesh (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st186",
+      "title": "NFS Export Definition: meta (nfs)",
+      "domain": "NFS Exports",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st187",
+      "title": "Samba Share Block: acct (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st188",
+      "title": "Samba Share Block: adm (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st189",
+      "title": "Samba Share Block: alert (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st190",
+      "title": "Samba Share Block: api (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st191",
+      "title": "Samba Share Block: app (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st192",
+      "title": "Samba Share Block: arch (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st193",
+      "title": "Samba Share Block: auth (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st194",
+      "title": "Samba Share Block: auto (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st195",
+      "title": "Samba Share Block: bak (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st196",
+      "title": "Samba Share Block: batch (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st197",
+      "title": "Samba Share Block: bill (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st198",
+      "title": "Samba Share Block: blob (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st199",
+      "title": "Samba Share Block: boot (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st200",
+      "title": "Samba Share Block: bus (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st201",
+      "title": "Samba Share Block: cache (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st202",
+      "title": "Samba Share Block: calc (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st203",
+      "title": "Samba Share Block: cart (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st204",
+      "title": "Samba Share Block: cdn (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st205",
+      "title": "Samba Share Block: cert (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st206",
+      "title": "Samba Share Block: chat (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st207",
+      "title": "Samba Share Block: ci (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st208",
+      "title": "Samba Share Block: cli (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st209",
+      "title": "Samba Share Block: cms (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st210",
+      "title": "Samba Share Block: core (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st211",
+      "title": "Samba Share Block: crm (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st212",
+      "title": "Samba Share Block: cron (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st213",
+      "title": "Samba Share Block: data (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st214",
+      "title": "Samba Share Block: db (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st215",
+      "title": "Samba Share Block: dns (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st216",
+      "title": "Samba Share Block: docs (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st217",
+      "title": "Samba Share Block: edge (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st218",
+      "title": "Samba Share Block: etl (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st219",
+      "title": "Samba Share Block: evt (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st220",
+      "title": "Samba Share Block: exp (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st221",
+      "title": "Samba Share Block: fed (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st222",
+      "title": "Samba Share Block: file (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st223",
+      "title": "Samba Share Block: fin (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st224",
+      "title": "Samba Share Block: flag (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st225",
+      "title": "Samba Share Block: flow (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st226",
+      "title": "Samba Share Block: form (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st227",
+      "title": "Samba Share Block: fw (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st228",
+      "title": "Samba Share Block: geo (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st229",
+      "title": "Samba Share Block: git (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st230",
+      "title": "Samba Share Block: gql (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st231",
+      "title": "Samba Share Block: grpc (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st232",
+      "title": "Samba Share Block: gw (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st233",
+      "title": "Samba Share Block: ha (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st234",
+      "title": "Samba Share Block: hook (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st235",
+      "title": "Samba Share Block: hr (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st236",
+      "title": "Samba Share Block: iam (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st237",
+      "title": "Samba Share Block: idx (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st238",
+      "title": "Samba Share Block: img (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st239",
+      "title": "Samba Share Block: ing (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st240",
+      "title": "Samba Share Block: inv (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st241",
+      "title": "Samba Share Block: job (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st242",
+      "title": "Samba Share Block: key (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st243",
+      "title": "Samba Share Block: kiosk (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st244",
+      "title": "Samba Share Block: log (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st245",
+      "title": "Samba Share Block: mail (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st246",
+      "title": "Samba Share Block: map (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st247",
+      "title": "Samba Share Block: mesh (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st248",
+      "title": "Samba Share Block: meta (smb)",
+      "domain": "Samba Shares",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st249",
+      "title": "Restic Backup Script: acct (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st250",
+      "title": "Restic Backup Script: adm (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st251",
+      "title": "Restic Backup Script: alert (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st252",
+      "title": "Restic Backup Script: api (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st253",
+      "title": "Restic Backup Script: app (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st254",
+      "title": "Restic Backup Script: arch (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st255",
+      "title": "Restic Backup Script: auth (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st256",
+      "title": "Restic Backup Script: auto (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st257",
+      "title": "Restic Backup Script: bak (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st258",
+      "title": "Restic Backup Script: batch (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st259",
+      "title": "Restic Backup Script: bill (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st260",
+      "title": "Restic Backup Script: blob (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st261",
+      "title": "Restic Backup Script: boot (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st262",
+      "title": "Restic Backup Script: bus (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st263",
+      "title": "Restic Backup Script: cache (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st264",
+      "title": "Restic Backup Script: calc (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st265",
+      "title": "Restic Backup Script: cart (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st266",
+      "title": "Restic Backup Script: cdn (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st267",
+      "title": "Restic Backup Script: cert (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st268",
+      "title": "Restic Backup Script: chat (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st269",
+      "title": "Restic Backup Script: ci (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st270",
+      "title": "Restic Backup Script: cli (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st271",
+      "title": "Restic Backup Script: cms (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st272",
+      "title": "Restic Backup Script: core (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st273",
+      "title": "Restic Backup Script: crm (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st274",
+      "title": "Restic Backup Script: cron (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st275",
+      "title": "Restic Backup Script: data (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st276",
+      "title": "Restic Backup Script: db (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st277",
+      "title": "Restic Backup Script: dns (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st278",
+      "title": "Restic Backup Script: docs (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st279",
+      "title": "Restic Backup Script: edge (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st280",
+      "title": "Restic Backup Script: etl (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st281",
+      "title": "Restic Backup Script: evt (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st282",
+      "title": "Restic Backup Script: exp (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st283",
+      "title": "Restic Backup Script: fed (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st284",
+      "title": "Restic Backup Script: file (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st285",
+      "title": "Restic Backup Script: fin (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st286",
+      "title": "Restic Backup Script: flag (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st287",
+      "title": "Restic Backup Script: flow (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st288",
+      "title": "Restic Backup Script: form (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st289",
+      "title": "Restic Backup Script: fw (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st290",
+      "title": "Restic Backup Script: geo (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st291",
+      "title": "Restic Backup Script: git (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st292",
+      "title": "Restic Backup Script: gql (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st293",
+      "title": "Restic Backup Script: grpc (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st294",
+      "title": "Restic Backup Script: gw (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st295",
+      "title": "Restic Backup Script: ha (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st296",
+      "title": "Restic Backup Script: hook (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st297",
+      "title": "Restic Backup Script: hr (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st298",
+      "title": "Restic Backup Script: iam (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st299",
+      "title": "Restic Backup Script: idx (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st300",
+      "title": "Restic Backup Script: img (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st301",
+      "title": "Restic Backup Script: ing (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st302",
+      "title": "Restic Backup Script: inv (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st303",
+      "title": "Restic Backup Script: job (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st304",
+      "title": "Restic Backup Script: key (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st305",
+      "title": "Restic Backup Script: kiosk (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st306",
+      "title": "Restic Backup Script: log (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st307",
+      "title": "Restic Backup Script: mail (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st308",
+      "title": "Restic Backup Script: map (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st309",
+      "title": "Restic Backup Script: mesh (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    },
+    {
+      "id": "st310",
+      "title": "Restic Backup Script: meta (restic)",
+      "domain": "Backup & DR",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenZFS & NFS Docs",
+          "url": "https://openzfs.github.io/openzfs-docs/"
+        }
+      ]
+    }
+  ]
+}

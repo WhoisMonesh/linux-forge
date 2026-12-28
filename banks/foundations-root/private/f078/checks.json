@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f",
+    "desc": "Archive exists",
+    "kind": "file_exists",
+    "points": 3,
+    "path": "/var/backups/security-cfg.tar.gz"
+  },
+  {
+    "id": "c",
+    "desc": "Contains limits.conf",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/var/backups/security-cfg.tar.gz",
+    "contains": "limits.conf"
+  }
+]

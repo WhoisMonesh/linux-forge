@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/handlers/reload_ufw.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/handlers/reload_ufw.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains reload ufw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/handlers/reload_ufw.yml",
+    "contains": "reload ufw"
+  }
+]

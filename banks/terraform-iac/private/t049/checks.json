@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/cost_center.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/cost_center.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"cost_center\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/cost_center.tf",
+    "contains": "variable \"cost_center\""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/mail.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/mail.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains mail_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/mail.sql",
+    "contains": "mail_logs"
+  }
+]

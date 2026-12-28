@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/edge.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/edge.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_edge",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/edge.conf",
+    "contains": "allow_edge"
+  }
+]

@@ -1,0 +1,1427 @@
+{
+  "id": "security-hardening",
+  "title": "Linux Security & Hardening Lab",
+  "certification": "SEC",
+  "track": "Security",
+  "level": "advanced",
+  "description": "100 unique CIS-aligned security labs covering account lockdown, UFW port blocking, SUID remediation, auditd rules, fail2ban jails, and SSH drop-in hardening.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 75,
+  "examLength": 15,
+  "domainWeights": {
+    "Identity & Least Privilege": 30,
+    "SSH & Network Hardening": 30,
+    "Filesystem & Binary Integrity": 20,
+    "Auditing & Incident Hardening": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "sec-bastion-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "s001",
+      "title": "Lock & Disable Login for guest-01",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s002",
+      "title": "Lock & Disable Login for demo-02",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s003",
+      "title": "Lock & Disable Login for trial-03",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s004",
+      "title": "Lock & Disable Login for intern-04",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s005",
+      "title": "Lock & Disable Login for vendor-05",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s006",
+      "title": "Lock & Disable Login for contractor-06",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s007",
+      "title": "Lock & Disable Login for ex-dev-07",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s008",
+      "title": "Lock & Disable Login for ex-ops-08",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s009",
+      "title": "Lock & Disable Login for ex-dba-09",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s010",
+      "title": "Lock & Disable Login for ex-qa-10",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s011",
+      "title": "Lock & Disable Login for legacy-ftp",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s012",
+      "title": "Lock & Disable Login for old-telnet",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s013",
+      "title": "Lock & Disable Login for old-rsync",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s014",
+      "title": "Lock & Disable Login for temp-mig",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s015",
+      "title": "Lock & Disable Login for temp-audit",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s016",
+      "title": "Lock & Disable Login for test-bot1",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s017",
+      "title": "Lock & Disable Login for test-bot2",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s018",
+      "title": "Lock & Disable Login for test-bot3",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s019",
+      "title": "Lock & Disable Login for shared-ops",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s020",
+      "title": "Lock & Disable Login for shared-admin",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s021",
+      "title": "Lock & Disable Login for anon-pull",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s022",
+      "title": "Lock & Disable Login for stale-ci",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s023",
+      "title": "Lock & Disable Login for stale-rel",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s024",
+      "title": "Lock & Disable Login for stale-mon",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s025",
+      "title": "Lock & Disable Login for old-deploy",
+      "domain": "Identity & Least Privilege",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "usermod(8)",
+          "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
+        }
+      ]
+    },
+    {
+      "id": "s026",
+      "title": "Block Insecure FTP (21/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s027",
+      "title": "Block Insecure Telnet (23/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s028",
+      "title": "Block Insecure TFTP (69/udp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s029",
+      "title": "Block Insecure RPCBind (111/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s030",
+      "title": "Block Insecure MSRPC (135/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s031",
+      "title": "Block Insecure NetBIOS (139/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s032",
+      "title": "Block Insecure SMB (445/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s033",
+      "title": "Block Insecure rexec (512/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s034",
+      "title": "Block Insecure rlogin (513/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s035",
+      "title": "Block Insecure rsh (514/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s036",
+      "title": "Block Insecure MSSQL (1433/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s037",
+      "title": "Block Insecure Oracle (1521/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s038",
+      "title": "Block Insecure NFS (2049/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s039",
+      "title": "Block Insecure Unencrypted Docker API (2375/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s040",
+      "title": "Block Insecure External MySQL (3306/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s041",
+      "title": "Block Insecure RDP (3389/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s042",
+      "title": "Block Insecure Public Postgres (5432/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s043",
+      "title": "Block Insecure VNC (5900/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s044",
+      "title": "Block Insecure WinRM HTTP (5985/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s045",
+      "title": "Block Insecure Unauth Redis (6379/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s046",
+      "title": "Block Insecure Unauth Elastic (9200/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s047",
+      "title": "Block Insecure Public Kubelet (10250/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s048",
+      "title": "Block Insecure Memcached (11211/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s049",
+      "title": "Block Insecure Unauth MongoDB (27017/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s050",
+      "title": "Block Insecure Mongo Web (28017/tcp) via UFW",
+      "domain": "SSH & Network Hardening",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 120,
+      "docs": [
+        {
+          "label": "UFW Manual",
+          "url": "https://help.ubuntu.com/community/UFW"
+        }
+      ]
+    },
+    {
+      "id": "s051",
+      "title": "Strip SUID Bit from old-mount",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s052",
+      "title": "Strip SUID Bit from legacy-ping",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s053",
+      "title": "Strip SUID Bit from debug-dump",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s054",
+      "title": "Strip SUID Bit from suid-helper",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s055",
+      "title": "Strip SUID Bit from net-probe",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s056",
+      "title": "Strip SUID Bit from cap-tool",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s057",
+      "title": "Strip SUID Bit from bak-tool",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s058",
+      "title": "Strip SUID Bit from log-grab",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s059",
+      "title": "Strip SUID Bit from diag-bin",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s060",
+      "title": "Strip SUID Bit from trace-bin",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s061",
+      "title": "Strip SUID Bit from cron-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s062",
+      "title": "Strip SUID Bit from mail-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s063",
+      "title": "Strip SUID Bit from web-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s064",
+      "title": "Strip SUID Bit from db-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s065",
+      "title": "Strip SUID Bit from sync-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s066",
+      "title": "Strip SUID Bit from auth-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s067",
+      "title": "Strip SUID Bit from env-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s068",
+      "title": "Strip SUID Bit from pkg-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s069",
+      "title": "Strip SUID Bit from fs-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s070",
+      "title": "Strip SUID Bit from rpc-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s071",
+      "title": "Strip SUID Bit from ipc-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s072",
+      "title": "Strip SUID Bit from key-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s073",
+      "title": "Strip SUID Bit from adm-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s074",
+      "title": "Strip SUID Bit from sys-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s075",
+      "title": "Strip SUID Bit from mon-wrap",
+      "domain": "Filesystem & Binary Integrity",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 150,
+      "docs": [
+        {
+          "label": "chmod(1)",
+          "url": "https://man7.org/linux/man-pages/man1/chmod.1.html"
+        }
+      ]
+    },
+    {
+      "id": "s076",
+      "title": "Audit Rule: Watch /etc/passwd",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s077",
+      "title": "Audit Rule: Watch /etc/shadow",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s078",
+      "title": "Audit Rule: Watch /etc/group",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s079",
+      "title": "Audit Rule: Watch /etc/sudoers",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s080",
+      "title": "Audit Rule: Watch /etc/sudoers.d",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s081",
+      "title": "Audit Rule: Watch sshd_config",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s082",
+      "title": "Audit Rule: Watch /etc/crontab",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s083",
+      "title": "Audit Rule: Watch /etc/hosts",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s084",
+      "title": "Audit Rule: Watch /etc/sysctl.conf",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s085",
+      "title": "Audit Rule: Watch /etc/pam.d",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s086",
+      "title": "Audit Rule: Watch /etc/selinux",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s087",
+      "title": "Audit Rule: Watch /etc/apparmor.d",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s088",
+      "title": "Audit Rule: Watch /etc/nginx",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s089",
+      "title": "Audit Rule: Watch systemd units",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s090",
+      "title": "Audit Rule: Watch Kernel Module Loads",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s091",
+      "title": "Fail2ban Jail for SSHD",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s092",
+      "title": "Fail2ban Jail for Nginx Auth",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s093",
+      "title": "Fail2ban Recidive Ban Policy",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s094",
+      "title": "CIS Password Complexity Policy",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s095",
+      "title": "SSH Legal Warning Banner Config",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s096",
+      "title": "SSH Idle Session Timeout",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s097",
+      "title": "Disable SSH TCP Forwarding",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s098",
+      "title": "Disable SSH Agent Forwarding",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s099",
+      "title": "Block Empty SSH Passwords",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    },
+    {
+      "id": "s100",
+      "title": "Login Legal Notice Banner",
+      "domain": "Auditing & Incident Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "sshd_config(5)",
+          "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
+        }
+      ]
+    }
+  ]
+}

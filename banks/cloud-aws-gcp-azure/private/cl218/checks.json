@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/jet.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/jet.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgjetlf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/jet.bicep",
+    "contains": "stgjetlf"
+  }
+]

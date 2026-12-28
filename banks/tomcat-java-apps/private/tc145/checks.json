@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-events/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-events/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/eventsDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-events/conf/context.xml",
+    "contains": "name=\"jdbc/eventsDS\""
+  }
+]

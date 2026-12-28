@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/cart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/cart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cart_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/cart.yaml",
+    "contains": "name: cart_cluster"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/calc.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/calc.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains calc-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/calc.json",
+    "contains": "calc-app"
+  }
+]

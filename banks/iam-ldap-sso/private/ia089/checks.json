@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/data.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/data.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains DATA.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/data.conf",
+    "contains": "DATA.INTERNAL"
+  }
+]

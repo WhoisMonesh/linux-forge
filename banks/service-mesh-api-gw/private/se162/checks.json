@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/flag.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/flag.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: flag_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/flag.yaml",
+    "contains": "name: flag_cluster"
+  }
+]

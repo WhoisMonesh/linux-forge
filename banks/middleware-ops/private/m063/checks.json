@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/keepalive.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/keepalive.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains keepalive_timeout 65;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/keepalive.conf",
+    "contains": "keepalive_timeout 65;"
+  }
+]

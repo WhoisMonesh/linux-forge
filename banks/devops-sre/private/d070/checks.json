@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container ubuntu-diag-2 running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "ubuntu-diag-2"
+  }
+]

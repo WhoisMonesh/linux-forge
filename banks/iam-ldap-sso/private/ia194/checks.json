@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/auto.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/auto.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains auto-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/auto.json",
+    "contains": "auto-app"
+  }
+]

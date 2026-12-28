@@ -1,0 +1,2547 @@
+{
+  "id": "linux-cert-mcq",
+  "title": "All-in-One Linux / DevOps / IaC Mastery",
+  "certification": "MCQ",
+  "track": "Certification Quiz",
+  "level": "all",
+  "description": "140 unique scenario-based MCQs covering Linux Root Admin, LVM/Networking/Security, Ansible, Terraform, Docker, Kubernetes, Prometheus, and SRE.",
+  "examType": "mcq",
+  "duration": "60m",
+  "masteryDuration": "30m",
+  "passingScore": 70,
+  "examLength": 30,
+  "domainWeights": {
+    "Linux Core & Root": 25,
+    "Infra, Net & Security": 25,
+    "Ansible & Terraform": 25,
+    "Docker, K8s & DevOps": 25
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Quiz Mode",
+    "hostname": "quiz",
+    "defaultUser": "student"
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "title": "Which command appends user `alice` to group `docker` without...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "usermod -G docker alice",
+        "usermod -aG docker alice",
+        "useradd -G docker alice",
+        "groupmod -a docker alice"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q002",
+      "title": "What is the UID of the `root` superuser on Linux?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "1",
+        "0",
+        "100",
+        "1000"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q003",
+      "title": "Which file stores hashed passwords and aging settings with `...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "/etc/passwd",
+        "/etc/shadow",
+        "/etc/group",
+        "/etc/sudoers"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q004",
+      "title": "Which command safely validates syntax of `/etc/sudoers.d/dep...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "visudo -cf /etc/sudoers.d/deploy",
+        "sudo -t deploy",
+        "chkpriv deploy",
+        "su --check"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q005",
+      "title": "Which login shell blocks interactive SSH login for a service...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "/bin/sh",
+        "/usr/sbin/nologin",
+        "/bin/bash",
+        "/bin/dash"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q006",
+      "title": "What octal mode sets SGID + `rwxrws---` on a shared team dir...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "4770",
+        "2770",
+        "1770",
+        "0770"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q007",
+      "title": "Which special bit stops users from deleting others' files in...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "SUID",
+        "SGID",
+        "Sticky Bit (1000)",
+        "Immutable"
+      ],
+      "correct": [
+        2
+      ],
+      "multi": false
+    },
+    {
+      "id": "q008",
+      "title": "Which command grants user `maya` POSIX ACL `rwx` access?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "chmod u+rwx",
+        "setfacl -m u:maya:rwx",
+        "chown maya",
+        "chgrp maya"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q009",
+      "title": "Which attribute prevents even `root` from deleting a file un...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "chattr +i",
+        "chmod 000",
+        "umask 077",
+        "setenforce 1"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q010",
+      "title": "Which command shows password expiration dates for user `ops`...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "chage -l ops",
+        "id ops",
+        "groups ops",
+        "who ops"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q011",
+      "title": "Which flag with `userdel` removes the user's home directory ...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "-d",
+        "-r",
+        "-f",
+        "-m"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q012",
+      "title": "Which directory supplies default dotfiles when `useradd -m` ...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "/etc/skel",
+        "/etc/profile.d",
+        "/usr/skel",
+        "/var/skel"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q013",
+      "title": "Which `umask` yields default file mode `0640` and dir mode `...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "0022",
+        "0027",
+        "0077",
+        "0002"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q014",
+      "title": "Which command matches files having at least the SUID bit (`4...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "find / -perm -4000",
+        "find / -perm 400",
+        "find / -suid",
+        "ls -S"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q015",
+      "title": "What happens when the target of a symbolic link is removed?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Link stays valid",
+        "Link becomes dangling/broken",
+        "Kernel duplicates file",
+        "Read-only lock"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q016",
+      "title": "Which command checks **inode** exhaustion on filesystems?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "df -h",
+        "df -i",
+        "du -sh",
+        "free -m"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q017",
+      "title": "Which command summarizes disk usage of `/var/log`?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "du -sh /var/log",
+        "df -h /var/log",
+        "stat /var/log",
+        "lsblk"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q018",
+      "title": "Which tar flag extracts into a target directory?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "-z",
+        "-C",
+        "-x",
+        "-f"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q019",
+      "title": "Which command prints the first 20 lines of a log file?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "head -n 20",
+        "tail -n 20",
+        "cut -f20",
+        "wc -l"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q020",
+      "title": "In Bash, what does `$?` contain?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "PID",
+        "Last exit status",
+        "Arg count",
+        "Hostname"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q021",
+      "title": "How do you redirect both stdout and stderr into `app.log`?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "> app.log 2>&1",
+        "2> app.log",
+        "| app.log",
+        "< app.log"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q022",
+      "title": "Which signal requests graceful process shutdown?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "SIGKILL (9)",
+        "SIGTERM (15)",
+        "SIGSTOP (19)",
+        "SIGUSR1"
+      ],
+      "correct": [
+        1
+      ],
+      "multi": false
+    },
+    {
+      "id": "q023",
+      "title": "What does `set -euo pipefail` enforce in Bash scripts?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Strict error, unset-var, and pipeline failures",
+        "Parallel execution",
+        "Root elevation",
+        "Dry-run mode"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q024",
+      "title": "Which command atomically swaps a release symlink pointing to...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ln -sfn /srv/v2 /srv/live",
+        "cp -r /srv/v2 /srv/live",
+        "mv /srv/v2 /srv/live",
+        "touch /srv/live"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q025",
+      "title": "Which file defines `/etc/systemd/system/` unit drop-in behav...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "systemctl daemon-reload",
+        "service refresh",
+        "reboot -f",
+        "initctl list"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q026",
+      "title": "Which command enables a systemd unit AND starts it now?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "systemctl enable --now",
+        "systemctl start --boot",
+        "systemctl boot-enable",
+        "systemctl init"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q027",
+      "title": "What does `systemctl mask foo.service` do?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Symlinks unit to /dev/null",
+        "Deletes binary",
+        "Pauses unit",
+        "Renames unit"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q028",
+      "title": "Which command filters systemd logs for `nginx.service`?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "journalctl -u nginx.service",
+        "dmesg -u nginx",
+        "syslog -f nginx",
+        "cat /proc/nginx"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q029",
+      "title": "Which command tests Nginx syntax before reloading?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "nginx -t",
+        "nginx --dry",
+        "systemctl test nginx",
+        "curl -I localhost"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q030",
+      "title": "Which cron schedule runs every 15 minutes?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "*/15 * * * *",
+        "15 * * * *",
+        "0 15 * * *",
+        "* 15 * * *"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q031",
+      "title": "Which command prints process open network sockets?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "lsof -i",
+        "lsblk",
+        "chage -l",
+        "env"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q032",
+      "title": "Which command edits process scheduling priority on a running...",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "renice",
+        "chmod",
+        "chgrp",
+        "umask"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q033",
+      "title": "Which command displays kernel ring buffer boot messages?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "dmesg",
+        "who",
+        "id",
+        "stat"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q034",
+      "title": "What does `/etc/os-release` identify?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Linux distribution & version",
+        "Active firewall rules",
+        "Kernel modules",
+        "Cron schedule"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q035",
+      "title": "Which command creates a SHA-256 integrity hash?",
+      "domain": "Linux Core & Root",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "sha256sum file",
+        "chmod 256 file",
+        "stat -h file",
+        "file -s"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q036",
+      "title": "What is the exact LVM provisioning order?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "pvcreate -> vgcreate -> lvcreate",
+        "lvcreate -> vgcreate -> pvcreate",
+        "mkfs -> vgcreate -> pvcreate",
+        "mount -> pvcreate -> lvcreate"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q037",
+      "title": "Which `lvextend` flag resizes the filesystem online too?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "-r",
+        "-f",
+        "-l",
+        "-p"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q038",
+      "title": "Why mount by `UUID=` in `/etc/fstab`?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Device names can shift across reboots",
+        "Higher read IOPS",
+        "Compresses blocks",
+        "Required for tmpfs"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q039",
+      "title": "Which command tests mounting every unmounted `/etc/fstab` li...",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "mount -a",
+        "df -a",
+        "lsblk -a",
+        "blkid -a"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q040",
+      "title": "Which command creates swap space on a file/partition?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "mkswap",
+        "mkfs.ext4",
+        "swapon -c",
+        "pvcreate"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q041",
+      "title": "Which command displays block devices with UUIDs and filesyst...",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "lsblk -f",
+        "free -h",
+        "ip route",
+        "ps -ef"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q042",
+      "title": "Which command replaces legacy `netstat -tulpn`?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ss -tulpn",
+        "ping -t",
+        "arp -s",
+        "traceroute"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q043",
+      "title": "Which `sshd_config` option blocks direct root SSH login?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "PermitRootLogin no",
+        "AllowUsers root",
+        "UsePAM no",
+        "X11Forwarding yes"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q044",
+      "title": "Which permission mode is mandatory for SSH private keys?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "0600",
+        "0644",
+        "0755",
+        "0777"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q045",
+      "title": "Which file maps static hostnames to IPs before DNS?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "/etc/hosts",
+        "/etc/resolv.conf",
+        "/etc/hostname",
+        "/etc/fstab"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q046",
+      "title": "Which file configures DNS nameservers on Linux?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "/etc/resolv.conf",
+        "/etc/hosts",
+        "/etc/services",
+        "/etc/passwd"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q047",
+      "title": "Which sysctl key enables IPv4 packet forwarding?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "net.ipv4.ip_forward",
+        "vm.swappiness",
+        "fs.file-max",
+        "kernel.pid_max"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q048",
+      "title": "Which command reloads `/etc/sysctl.conf` immediately?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "sysctl -p",
+        "ip reload",
+        "kernel -r",
+        "uname -r"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q049",
+      "title": "Which `ufw` command shows rule numbers for deletion?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ufw status numbered",
+        "ufw list -i",
+        "ufw show id",
+        "ufw rules"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q050",
+      "title": "Which command performs a short DNS lookup outputting only th...",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "dig +short host",
+        "ping -c1 host",
+        "ss -l host",
+        "curl -I host"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q051",
+      "title": "Which Ubuntu log records SSH login attempts and sudo events?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "/var/log/auth.log",
+        "/var/log/apt/term.log",
+        "/var/log/boot.log",
+        "/var/log/wtmp"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q052",
+      "title": "Which HTTP code indicates Nginx cannot reach an upstream ser...",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "502 Bad Gateway",
+        "401 Unauthorized",
+        "404 Not Found",
+        "301 Redirect"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q053",
+      "title": "Which command fetches HTTP response headers only?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "curl -I url",
+        "curl -X POST url",
+        "wget -r url",
+        "dig url"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q054",
+      "title": "Which kernel subsystem powers both UFW and firewalld?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "netfilter",
+        "udev",
+        "cgroups",
+        "tmpfs"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q055",
+      "title": "Which command shows active routing table entries?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ip route",
+        "ip neigh",
+        "ss -s",
+        "lsblk"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q056",
+      "title": "Which sysctl value hides kernel memory pointers from everyon...",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "kernel.kptr_restrict=2",
+        "vm.swappiness=10",
+        "net.core.somaxconn=4096",
+        "fs.file-max=999"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q057",
+      "title": "Which tool bans SSH brute-force IPs automatically?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "fail2ban",
+        "logrotate",
+        "rsync",
+        "tmux"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q058",
+      "title": "Which command displays SELinux enforcement status?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "getenforce",
+        "ufw status",
+        "aa-status",
+        "last"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q059",
+      "title": "Which command displays AppArmor profiles status?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "aa-status",
+        "sestatus",
+        "auditctl -s",
+        "chage -l"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q060",
+      "title": "Which command queries auditd syscall records?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ausearch",
+        "journalctl",
+        "dmesg",
+        "grep"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q061",
+      "title": "What does `MaxAuthTries 3` in `sshd_config` mitigate?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Brute-force password/key guessing",
+        "DNS spoofing",
+        "Disk exhaustion",
+        "Zombie processes"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q062",
+      "title": "Which command prints server TLS cert subject & expiry?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "openssl x509 -noout -dates",
+        "ssh-keygen -l",
+        "sha256sum",
+        "dig TXT"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q063",
+      "title": "Which sysctl setting lowers aggressive swap usage for databa...",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "vm.swappiness=10",
+        "vm.overcommit_memory=1",
+        "kernel.pid_max=100",
+        "net.ipv4.ip_forward=1"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q064",
+      "title": "Which port is standard for PostgreSQL?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "5432",
+        "3306",
+        "6379",
+        "27017"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q065",
+      "title": "Which port is standard for Redis?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "6379",
+        "5432",
+        "9090",
+        "3000"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q066",
+      "title": "Which port is standard for HTTPS?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "443",
+        "80",
+        "22",
+        "8443"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q067",
+      "title": "Which command displays interface IP addresses?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ip addr",
+        "df -h",
+        "ps aux",
+        "uptime"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q068",
+      "title": "Which `rsync` flag performs archive mode preserving perms/li...",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "-a",
+        "-r",
+        "-d",
+        "-q"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q069",
+      "title": "Which packet capture CLI inspects raw network frames?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "tcpdump",
+        "dig",
+        "ping",
+        "curl"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q070",
+      "title": "Which command checks system timezone & NTP sync?",
+      "domain": "Infra, Net & Security",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "timedatectl",
+        "hostnamectl",
+        "localectl",
+        "sysctl"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q071",
+      "title": "Is Ansible agent-based or agentless over SSH?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Agentless over SSH",
+        "Requires Java daemon",
+        "Requires Kubernetes",
+        "Uses SNMP only"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q072",
+      "title": "Which command checks Ansible playbook syntax without executi...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ansible-playbook --syntax-check",
+        "ansible --dry",
+        "ansible-lint --run",
+        "ansible-vault view"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q073",
+      "title": "What does `become: true` do inside an Ansible playbook?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Escalates privileges via sudo",
+        "Skips SSH",
+        "Enables check mode",
+        "Encrypts vars"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q074",
+      "title": "Which Ansible command runs a dry-run preview?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ansible-playbook --check",
+        "ansible-playbook --force",
+        "ansible-playbook --init",
+        "ansible-playbook --raw"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q075",
+      "title": "Which tool encrypts sensitive YAML files in Ansible?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ansible-vault",
+        "ansible-galaxy",
+        "ansible-doc",
+        "ansible-pull"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q076",
+      "title": "What is the purpose of an Ansible **handler**?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Runs only when notified by a changed task",
+        "Runs before Gathering Facts",
+        "Deletes inventory",
+        "Installs Python"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q077",
+      "title": "Which command scaffolds a standard Ansible role directory la...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ansible-galaxy role init myrole",
+        "ansible-playbook init",
+        "ansible-role new",
+        "mkdir -r myrole"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q078",
+      "title": "What templating engine powers Ansible `.j2` config files?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Jinja2",
+        "Go templates",
+        "ERB",
+        "Mustache"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q079",
+      "title": "What makes a task **idempotent** in Ansible?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Running it twice produces the same state with no extra changes",
+        "Always restarts services",
+        "Runs in parallel",
+        "Ignores errors"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q080",
+      "title": "Which directory holds variables automatically loaded per hos...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "group_vars/",
+        "host_meta/",
+        "play_env/",
+        "facts_dir/"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q081",
+      "title": "Which CLI runs a one-off Ansible ping test?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ansible all -m ping",
+        "ansible-ping all",
+        "ping --ansible",
+        "ssh -m ping"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q082",
+      "title": "Which file configures default Ansible inventory & SSH settin...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ansible.cfg",
+        "inventory.tf",
+        "playbook.lock",
+        "hosts.json"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q083",
+      "title": "What is the purpose of `ansible-playbook --limit web`?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Target only the `web` host group/subset",
+        "Limit CPU cores",
+        "Cap retries",
+        "Encrypt output"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q084",
+      "title": "What is the purpose of `--tags nginx` in Ansible?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Execute only tasks tagged `nginx`",
+        "Rename hosts",
+        "Upload Docker tags",
+        "Print git tags"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q085",
+      "title": "Which Ansible module safely ensures a line exists in a confi...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "ansible.builtin.lineinfile",
+        "ansible.builtin.raw",
+        "ansible.builtin.shell",
+        "ansible.builtin.ping"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q086",
+      "title": "Which command initializes providers & backend in Terraform?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform init",
+        "terraform start",
+        "terraform plan",
+        "terraform sync"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q087",
+      "title": "Which command previews infra changes without modifying cloud...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform plan",
+        "terraform apply",
+        "terraform destroy",
+        "terraform fmt"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q088",
+      "title": "What file tracks real-world resources managed by Terraform?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform.tfstate",
+        "terraform.lock",
+        "variables.tf",
+        "outputs.yaml"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q089",
+      "title": "Why store Terraform state in S3 + DynamoDB (or GCS)?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Shared team access & state locking",
+        "Faster laptop boot",
+        "Avoids writing HCL",
+        "Encrypts Docker images"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q090",
+      "title": "Which command checks HCL syntax & internal consistency offli...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform validate",
+        "terraform ping",
+        "terraform dry",
+        "terraform lint-all"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q091",
+      "title": "Which command reformats `.tf` files to canonical style?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform fmt",
+        "terraform clean",
+        "terraform tidy",
+        "terraform fix"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q092",
+      "title": "Which command creates an isolated state workspace named `sta...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform workspace new staging",
+        "terraform env create",
+        "terraform branch staging",
+        "terraform init -w"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q093",
+      "title": "What file pins exact provider plugin versions in Terraform?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        ".terraform.lock.hcl",
+        "state.lock",
+        "main.tf.lock",
+        "versions.json"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q094",
+      "title": "Which Terraform block exposes computed values after apply?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "output",
+        "variable",
+        "locals",
+        "provider"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q095",
+      "title": "Which Terraform block computes reusable internal expressions...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "locals",
+        "data",
+        "backend",
+        "output"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q096",
+      "title": "Which Terraform block reads existing external infra without ...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "data",
+        "resource",
+        "module",
+        "variable"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q097",
+      "title": "How do you mark a Terraform variable containing a secret?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "sensitive = true",
+        "hidden = true",
+        "vault = true",
+        "encrypt = true"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q098",
+      "title": "Which meta-argument prevents accidental deletion of a prod D...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "prevent_destroy = true",
+        "ignore_changes = all",
+        "depends_on = []",
+        "for_each = {}"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q099",
+      "title": "Which meta-argument creates multiple resource instances from...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "for_each",
+        "provider",
+        "backend",
+        "output"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q100",
+      "title": "Which command lists every resource tracked inside Terraform ...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform state list",
+        "terraform show-all",
+        "terraform resources",
+        "terraform get"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q101",
+      "title": "What does **drift detection** mean in IaC?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Finding manual console changes that diverge from code",
+        "Updating provider plugins",
+        "Deleting old logs",
+        "Scaling autoscalers"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q102",
+      "title": "Which command brings an existing manually-created resource i...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform import",
+        "terraform pull",
+        "terraform adopt",
+        "terraform sync"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q103",
+      "title": "Which Ansible + Terraform combo pattern is standard in produ...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Terraform provisions infra; Ansible configures OS/apps",
+        "Both edit `/etc/shadow`",
+        "Ansible replaces VPC routing",
+        "Terraform replaces systemd"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q104",
+      "title": "What does `terraform apply -auto-approve` skip?",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Interactive yes confirmation prompt",
+        "State locking",
+        "Provider auth",
+        "Syntax validation"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q105",
+      "title": "Which command safely inspects a Terraform variable/output va...",
+      "domain": "Ansible & Terraform",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "terraform output",
+        "terraform echo",
+        "terraform env",
+        "terraform print"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q106",
+      "title": "Why specify `USER 1000` in a Dockerfile?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Follows least privilege (non-root container)",
+        "Makes images 50% smaller",
+        "Enables host networking",
+        "Bypasses TLS"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q107",
+      "title": "What is a multi-stage Docker build used for?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Smaller, safer runtime images without build tools",
+        "Running two OS kernels",
+        "Sharing host `/etc/passwd`",
+        "Auto-scaling replicas"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q108",
+      "title": "Which command displays exited Docker containers too?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "docker ps -a",
+        "docker images -a",
+        "docker top",
+        "docker info"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q109",
+      "title": "Which command validates a `docker-compose.yml` file?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "docker compose config",
+        "docker compose test",
+        "docker check",
+        "compose lint"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q110",
+      "title": "Which Kubernetes object manages stateless replicated Pods?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Deployment",
+        "ConfigMap",
+        "Secret",
+        "Ingress"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q111",
+      "title": "Which Kubernetes object runs one Pod per node (e.g., log col...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "DaemonSet",
+        "StatefulSet",
+        "Job",
+        "ReplicaSet"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q112",
+      "title": "Which Kubernetes object gives stable DNS identity & ordered ...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "StatefulSet",
+        "Deployment",
+        "CronJob",
+        "ServiceAccount"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q113",
+      "title": "Which Kubernetes object restricts Pod-to-Pod network traffic...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "NetworkPolicy",
+        "ConfigMap",
+        "Secret",
+        "HPA"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q114",
+      "title": "Which Kubernetes object ensures voluntary evictions keep quo...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "PodDisruptionBudget",
+        "LimitRange",
+        "ResourceQuota",
+        "Job"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q115",
+      "title": "Which command rolls back a bad Kubernetes Deployment rollout...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "kubectl rollout undo deployment/api",
+        "kubectl reset api",
+        "kubectl revert api",
+        "kubectl delete pod"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q116",
+      "title": "Which CLI validates a Prometheus YAML config file?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "promtool check config",
+        "prometheus --test",
+        "promlint",
+        "curl /metrics"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q117",
+      "title": "Which HTTP metric endpoint format does Prometheus scrape?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Plaintext exposition over HTTP `/metrics`",
+        "Binary gRPC only",
+        "SNMP traps",
+        "SQL SELECT"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q118",
+      "title": "What are the **Four Golden Signals** of SRE observability?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Latency, Traffic, Errors, Saturation",
+        "CPU, RAM, Disk, Swap",
+        "Git, CI, CD, Ops",
+        "Users, Groups, Perms, Logs"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q119",
+      "title": "What does **RPO** measure in disaster recovery?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Maximum tolerable data loss (time)",
+        "Time to restore service",
+        "CPU throttle %",
+        "TLS cert lifetime"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q120",
+      "title": "What does **RTO** measure in disaster recovery?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Maximum tolerable downtime to recover",
+        "Backup compression ratio",
+        "Packet loss %",
+        "Monthly error budget"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q121",
+      "title": "Which Helm command renders templates locally without install...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "helm template",
+        "helm apply",
+        "helm lint --deploy",
+        "helm status"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q122",
+      "title": "What file defines a Helm chart's name and version?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Chart.yaml",
+        "values.yaml",
+        "Helmfile",
+        "manifest.json"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q123",
+      "title": "Which tool scans container images for CVEs in CI?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Trivy",
+        "curl",
+        "rsync",
+        "sed"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q124",
+      "title": "What does **blue/green deployment** reduce?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Cutover downtime & rollback risk",
+        "Disk encryption",
+        "YAML lines",
+        "DNS TTL"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q125",
+      "title": "What is a **canary release**?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Routing a small % of traffic to the new version first",
+        "Deploying only at midnight",
+        "Skipping tests",
+        "Deleting old images"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q126",
+      "title": "What does **GitOps** use as the single source of truth?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "A Git repository with declarative state",
+        "An admin's laptop",
+        "SSH shell history",
+        "Manual tickets"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q127",
+      "title": "What does **MTTA** measure during incidents?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Mean Time To Acknowledge",
+        "Mean Time To Archive",
+        "Max TCP Timeout",
+        "Memory Tier Alloc"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q128",
+      "title": "What does **MTTR** measure during incidents?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Mean Time To Recover/Resolve",
+        "Max Traffic Throughput",
+        "Minimum TTL Rate",
+        "Multi-Tenant Routing"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q129",
+      "title": "What is a **blameless postmortem** focused on?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Systemic fixes & prevention instead of blaming individuals",
+        "Firing the on-call engineer",
+        "Hiding outage logs",
+        "Disabling alerts"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q130",
+      "title": "What is an **error budget**?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "100% minus the SLO availability target",
+        "Annual cloud bill",
+        "Max disk quota",
+        "Failed login count"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q131",
+      "title": "Which log backend pairs natively with Grafana using labels?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Loki",
+        "MySQL",
+        "Redis",
+        "DHCP"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q132",
+      "title": "Which signal tracks a request across microservices?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Distributed trace (OpenTelemetry)",
+        "Cron log",
+        "ARP cache",
+        "fstab UUID"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q133",
+      "title": "Which Kubernetes probe determines if traffic should hit a Po...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "readinessProbe",
+        "startupScript",
+        "nodeSelector",
+        "toleration"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q134",
+      "title": "Which Kubernetes probe restarts a deadlocked container?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "livenessProbe",
+        "readinessProbe",
+        "affinity",
+        "taint"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q135",
+      "title": "What does `COPY` vs `ADD` recommend in Dockerfiles?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Prefer `COPY` for explicit local copies",
+        "Always use `ADD`",
+        "Neither works",
+        "Use `wget` instead"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q136",
+      "title": "Which CI step catches hardcoded API keys before merge?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Secret scanning (e.g. Gitleaks)",
+        "DNS lookup",
+        "ICMP ping",
+        "Swap check"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q137",
+      "title": "What is an **SBOM**?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Software Bill of Materials (dependency inventory)",
+        "System Boot Object Map",
+        "Server Backup Mode",
+        "Socket Buffer Limit"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q138",
+      "title": "Which command creates a detached Docker container with resta...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "docker run -d --restart unless-stopped img",
+        "docker start -r img",
+        "docker build -d img",
+        "docker ps --keep"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q139",
+      "title": "Which Kubernetes command checks pod logs?",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "kubectl logs <pod>",
+        "kubectl read <pod>",
+        "kubectl cat <pod>",
+        "kubectl journal <pod>"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    },
+    {
+      "id": "q140",
+      "title": "Why pin container image tags (e.g. `nginx:1.27-alpine`) inst...",
+      "domain": "Docker, K8s & DevOps",
+      "difficulty": "core",
+      "weight": 2,
+      "targetSeconds": 60,
+      "options": [
+        "Deterministic, reproducible deployments",
+        "Faster network",
+        "Larger cache",
+        "Bypass RBAC"
+      ],
+      "correct": [
+        0
+      ],
+      "multi": false
+    }
+  ]
+}

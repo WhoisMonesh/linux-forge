@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/calc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/calc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-calc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/calc.yaml",
+    "contains": "name: kill-calc"
+  }
+]

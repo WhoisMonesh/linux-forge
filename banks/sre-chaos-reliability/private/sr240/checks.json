@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/inv.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/inv.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: inv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/inv.md",
+    "contains": "Runbook: inv"
+  }
+]

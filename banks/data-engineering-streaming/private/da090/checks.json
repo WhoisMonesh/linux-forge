@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/spark/run-db.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/spark/run-db.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains --name db-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/spark/run-db.sh",
+    "contains": "--name db-job"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/data/spark/run-db.sh"
+  }
+]

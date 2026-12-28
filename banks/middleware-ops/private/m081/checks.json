@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/db-dump exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/db-dump"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 1 * * * root /usr/local/bin/db-dump.sh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/db-dump",
+    "contains": "0 1 * * * root /usr/local/bin/db-dump.sh"
+  }
+]

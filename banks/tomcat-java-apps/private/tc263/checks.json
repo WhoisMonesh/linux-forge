@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/tomcat-email.service exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-email.service"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Apache Tomcat for email",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-email.service",
+    "contains": "Description=Apache Tomcat for email"
+  }
+]

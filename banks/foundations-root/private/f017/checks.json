@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group support exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "support"
+  },
+  {
+    "id": "u",
+    "desc": "User quinn-sup exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "quinn-sup"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "quinn-sup",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "quinn-sup in support",
+    "kind": "user_group",
+    "points": 2,
+    "user": "quinn-sup",
+    "group": "support"
+  }
+]

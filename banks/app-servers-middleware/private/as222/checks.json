@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pm2/downloads.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pm2/downloads.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8722",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pm2/downloads.json",
+    "contains": "8722"
+  }
+]

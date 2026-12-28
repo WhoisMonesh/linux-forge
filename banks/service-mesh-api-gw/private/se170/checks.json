@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/gw.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/gw.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: gw_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/gw.yaml",
+    "contains": "name: gw_cluster"
+  }
+]

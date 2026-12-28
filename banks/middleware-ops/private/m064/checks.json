@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/upload.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/upload.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains client_max_body_size 50m;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/upload.conf",
+    "contains": "client_max_body_size 50m;"
+  }
+]

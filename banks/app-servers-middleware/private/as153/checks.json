@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/fraud.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/fraud.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8653",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/fraud.py",
+    "contains": "8653"
+  }
+]

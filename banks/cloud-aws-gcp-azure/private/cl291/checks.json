@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/nexus.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/nexus.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: nexus-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/nexus.yaml",
+    "contains": "hostname: nexus-node"
+  }
+]

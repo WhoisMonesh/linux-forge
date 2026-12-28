@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/kiosk.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/kiosk.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains kiosk-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/kiosk.json",
+    "contains": "kiosk-app"
+  }
+]

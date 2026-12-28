@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains filename",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/sshd.sha256",
+    "contains": "/etc/ssh/sshd_config"
+  }
+]

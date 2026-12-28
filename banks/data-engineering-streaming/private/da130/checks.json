@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/arch.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/arch.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.arch_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/arch.sql",
+    "contains": "raw.arch_events"
+  }
+]

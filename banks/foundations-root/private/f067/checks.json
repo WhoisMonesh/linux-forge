@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/notify-svc -> /srv/releases/notify-svc/v1.5.8",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/notify-svc",
+    "target": "/srv/releases/notify-svc/v1.5.8"
+  }
+]

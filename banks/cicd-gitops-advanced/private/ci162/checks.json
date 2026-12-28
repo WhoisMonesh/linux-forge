@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/lattice.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/lattice.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: lattice",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/lattice.yaml",
+    "contains": "name: lattice"
+  }
+]

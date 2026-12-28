@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/flow.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/flow.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package flow.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/flow.rego",
+    "contains": "package flow.authz"
+  }
+]

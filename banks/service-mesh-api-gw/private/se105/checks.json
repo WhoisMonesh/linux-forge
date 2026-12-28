@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: git-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-git.yaml",
+    "contains": "name: git-strict"
+  }
+]

@@ -1,0 +1,50 @@
+name: linux-forge CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  validate-labs:
+    name: Validate All Questions, Solutions, Checks & Uniqueness
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Deep Lab Schema, Solution, Hints, Checks & Duplicate Audit
+        run: python3 scripts/validate_all_labs.py
+
+  test-backend-and-solutions:
+    name: Go Unit Tests & E2E Solution Grading (All Hands-On Labs)
+    runs-on: ubuntu-latest
+    needs: validate-labs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.26"
+      - name: Run go vet
+        run: go vet ./...
+      - name: Execute & Grade Every Hands-On Lab Solution End-to-End
+        run: go test -count=1 ./...
+      - name: Build lf-server binary
+        run: go build -o bin/lf-server ./cmd/lf-server
+
+  build-frontend:
+    name: Build React + xterm.js SPA
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install & Build Web UI
+        working-directory: web
+        run: npm ci && npm run build

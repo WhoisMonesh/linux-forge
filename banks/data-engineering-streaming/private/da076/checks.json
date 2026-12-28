@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/spark/run-bus.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/spark/run-bus.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains --name bus-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/spark/run-bus.sh",
+    "contains": "--name bus-job"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/data/spark/run-bus.sh"
+  }
+]

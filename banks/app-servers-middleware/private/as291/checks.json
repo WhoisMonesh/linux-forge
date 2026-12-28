@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/varnish/vcl.d/cart.vcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/varnish/vcl.d/cart.vcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8791",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/varnish/vcl.d/cart.vcl",
+    "contains": "8791"
+  }
+]

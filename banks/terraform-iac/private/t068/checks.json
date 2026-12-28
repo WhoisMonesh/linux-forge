@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/kms_key/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/kms_key/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"kms_key\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/kms_key/main.tf",
+    "contains": "module \"kms_key\""
+  }
+]

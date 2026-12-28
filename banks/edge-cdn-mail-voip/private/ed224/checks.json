@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cloudflared/conf.d/flag.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cloudflared/conf.d/flag.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains flag.edge.example.com",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cloudflared/conf.d/flag.yml",
+    "contains": "flag.edge.example.com"
+  }
+]

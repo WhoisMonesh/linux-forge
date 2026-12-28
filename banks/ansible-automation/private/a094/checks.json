@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/handlers/restart_docker.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/handlers/restart_docker.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restart docker",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/handlers/restart_docker.yml",
+    "contains": "restart docker"
+  }
+]

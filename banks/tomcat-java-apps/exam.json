@@ -1,0 +1,4228 @@
+{
+  "id": "tomcat-java-apps",
+  "title": "Apache Tomcat & Java App Servers",
+  "certification": "TOMCAT",
+  "track": "Middleware",
+  "level": "intermediate",
+  "description": "300 unique practical labs covering Tomcat server.xml connectors, JVM heap/G1GC tuning in setenv.sh, JNDI DataSources, tomcat-users.xml RBAC, and systemd units.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "server.xml & Connectors": 20,
+    "JVM Tuning & setenv.sh": 20,
+    "context.xml & JNDI Pools": 20,
+    "Security & tomcat-users.xml": 20,
+    "Deployment & Systemd": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "tomcat-app-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "tc001",
+      "title": "Tomcat HTTP Connector Port 8400 for accounts",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc002",
+      "title": "Tomcat HTTP Connector Port 8401 for admin",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc003",
+      "title": "Tomcat HTTP Connector Port 8402 for analytics",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc004",
+      "title": "Tomcat HTTP Connector Port 8403 for api",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc005",
+      "title": "Tomcat HTTP Connector Port 8404 for assets",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc006",
+      "title": "Tomcat HTTP Connector Port 8405 for audit",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc007",
+      "title": "Tomcat HTTP Connector Port 8406 for auth",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc008",
+      "title": "Tomcat HTTP Connector Port 8407 for billing",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc009",
+      "title": "Tomcat HTTP Connector Port 8408 for blog",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc010",
+      "title": "Tomcat HTTP Connector Port 8409 for booking",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc011",
+      "title": "Tomcat HTTP Connector Port 8410 for cart",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc012",
+      "title": "Tomcat HTTP Connector Port 8411 for catalog",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc013",
+      "title": "Tomcat HTTP Connector Port 8412 for cdn",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc014",
+      "title": "Tomcat HTTP Connector Port 8413 for chat",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc015",
+      "title": "Tomcat HTTP Connector Port 8414 for checkout",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc016",
+      "title": "Tomcat HTTP Connector Port 8415 for cms",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc017",
+      "title": "Tomcat HTTP Connector Port 8416 for config",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc018",
+      "title": "Tomcat HTTP Connector Port 8417 for crm",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc019",
+      "title": "Tomcat HTTP Connector Port 8418 for dashboard",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc020",
+      "title": "Tomcat HTTP Connector Port 8419 for data",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc021",
+      "title": "Tomcat HTTP Connector Port 8420 for docs",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc022",
+      "title": "Tomcat HTTP Connector Port 8421 for downloads",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc023",
+      "title": "Tomcat HTTP Connector Port 8422 for email",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc024",
+      "title": "Tomcat HTTP Connector Port 8423 for erp",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc025",
+      "title": "Tomcat HTTP Connector Port 8424 for events",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc026",
+      "title": "Tomcat HTTP Connector Port 8425 for export",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc027",
+      "title": "Tomcat HTTP Connector Port 8426 for feed",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc028",
+      "title": "Tomcat HTTP Connector Port 8427 for files",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc029",
+      "title": "Tomcat HTTP Connector Port 8428 for finance",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc030",
+      "title": "Tomcat HTTP Connector Port 8429 for flags",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc031",
+      "title": "Tomcat HTTP Connector Port 8430 for forms",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc032",
+      "title": "Tomcat HTTP Connector Port 8431 for forum",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc033",
+      "title": "Tomcat HTTP Connector Port 8432 for fraud",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc034",
+      "title": "Tomcat HTTP Connector Port 8433 for gateway",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc035",
+      "title": "Tomcat HTTP Connector Port 8434 for geo",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc036",
+      "title": "Tomcat HTTP Connector Port 8435 for graphql",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc037",
+      "title": "Tomcat HTTP Connector Port 8436 for grpc",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc038",
+      "title": "Tomcat HTTP Connector Port 8437 for helpdesk",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc039",
+      "title": "Tomcat HTTP Connector Port 8438 for hr",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc040",
+      "title": "Tomcat HTTP Connector Port 8439 for identity",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc041",
+      "title": "Tomcat HTTP Connector Port 8440 for images",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc042",
+      "title": "Tomcat HTTP Connector Port 8441 for ingest",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc043",
+      "title": "Tomcat HTTP Connector Port 8442 for inventory",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc044",
+      "title": "Tomcat HTTP Connector Port 8443 for invoice",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc045",
+      "title": "Tomcat HTTP Connector Port 8444 for jobs",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc046",
+      "title": "Tomcat HTTP Connector Port 8445 for kiosk",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc047",
+      "title": "Tomcat HTTP Connector Port 8446 for ledger",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc048",
+      "title": "Tomcat HTTP Connector Port 8447 for legal",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc049",
+      "title": "Tomcat HTTP Connector Port 8448 for links",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc050",
+      "title": "Tomcat HTTP Connector Port 8449 for loyalty",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc051",
+      "title": "Tomcat HTTP Connector Port 8450 for mail",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc052",
+      "title": "Tomcat HTTP Connector Port 8451 for maps",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc053",
+      "title": "Tomcat HTTP Connector Port 8452 for media",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc054",
+      "title": "Tomcat HTTP Connector Port 8453 for members",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc055",
+      "title": "Tomcat HTTP Connector Port 8454 for metrics",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc056",
+      "title": "Tomcat HTTP Connector Port 8455 for mobile",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc057",
+      "title": "Tomcat HTTP Connector Port 8456 for notify",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc058",
+      "title": "Tomcat HTTP Connector Port 8457 for oauth",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc059",
+      "title": "Tomcat HTTP Connector Port 8458 for orders",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc060",
+      "title": "Tomcat HTTP Connector Port 8459 for partner",
+      "domain": "server.xml & Connectors",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc061",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for accounts",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc062",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for admin",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc063",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for analytics",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc064",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for api",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc065",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for assets",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc066",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for audit",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc067",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for auth",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc068",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for billing",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc069",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for blog",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc070",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for booking",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc071",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for cart",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc072",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for catalog",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc073",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for cdn",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc074",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for chat",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc075",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for checkout",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc076",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for cms",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc077",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for config",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc078",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for crm",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc079",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for dashboard",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc080",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for data",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc081",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for docs",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc082",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for downloads",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc083",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for email",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc084",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for erp",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc085",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for events",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc086",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for export",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc087",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for feed",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc088",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for files",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc089",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for finance",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc090",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for flags",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc091",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for forms",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc092",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for forum",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc093",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for fraud",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc094",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for gateway",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc095",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for geo",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc096",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for graphql",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc097",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for grpc",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc098",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for helpdesk",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc099",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for hr",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc100",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for identity",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc101",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for images",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc102",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for ingest",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc103",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for inventory",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc104",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for invoice",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc105",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for jobs",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc106",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for kiosk",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc107",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for ledger",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc108",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for legal",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc109",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for links",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc110",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for loyalty",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc111",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for mail",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc112",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for maps",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc113",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for media",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc114",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for members",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc115",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for metrics",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc116",
+      "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for mobile",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc117",
+      "title": "Tomcat JVM Heap & G1GC Tuning (512m) for notify",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc118",
+      "title": "Tomcat JVM Heap & G1GC Tuning (768m) for oauth",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc119",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for orders",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc120",
+      "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for partner",
+      "domain": "JVM Tuning & setenv.sh",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc121",
+      "title": "Tomcat JNDI DataSource for accounts",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc122",
+      "title": "Tomcat JNDI DataSource for admin",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc123",
+      "title": "Tomcat JNDI DataSource for analytics",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc124",
+      "title": "Tomcat JNDI DataSource for api",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc125",
+      "title": "Tomcat JNDI DataSource for assets",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc126",
+      "title": "Tomcat JNDI DataSource for audit",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc127",
+      "title": "Tomcat JNDI DataSource for auth",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc128",
+      "title": "Tomcat JNDI DataSource for billing",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc129",
+      "title": "Tomcat JNDI DataSource for blog",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc130",
+      "title": "Tomcat JNDI DataSource for booking",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc131",
+      "title": "Tomcat JNDI DataSource for cart",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc132",
+      "title": "Tomcat JNDI DataSource for catalog",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc133",
+      "title": "Tomcat JNDI DataSource for cdn",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc134",
+      "title": "Tomcat JNDI DataSource for chat",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc135",
+      "title": "Tomcat JNDI DataSource for checkout",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc136",
+      "title": "Tomcat JNDI DataSource for cms",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc137",
+      "title": "Tomcat JNDI DataSource for config",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc138",
+      "title": "Tomcat JNDI DataSource for crm",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc139",
+      "title": "Tomcat JNDI DataSource for dashboard",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc140",
+      "title": "Tomcat JNDI DataSource for data",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc141",
+      "title": "Tomcat JNDI DataSource for docs",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc142",
+      "title": "Tomcat JNDI DataSource for downloads",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc143",
+      "title": "Tomcat JNDI DataSource for email",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc144",
+      "title": "Tomcat JNDI DataSource for erp",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc145",
+      "title": "Tomcat JNDI DataSource for events",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc146",
+      "title": "Tomcat JNDI DataSource for export",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc147",
+      "title": "Tomcat JNDI DataSource for feed",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc148",
+      "title": "Tomcat JNDI DataSource for files",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc149",
+      "title": "Tomcat JNDI DataSource for finance",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc150",
+      "title": "Tomcat JNDI DataSource for flags",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc151",
+      "title": "Tomcat JNDI DataSource for forms",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc152",
+      "title": "Tomcat JNDI DataSource for forum",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc153",
+      "title": "Tomcat JNDI DataSource for fraud",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc154",
+      "title": "Tomcat JNDI DataSource for gateway",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc155",
+      "title": "Tomcat JNDI DataSource for geo",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc156",
+      "title": "Tomcat JNDI DataSource for graphql",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc157",
+      "title": "Tomcat JNDI DataSource for grpc",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc158",
+      "title": "Tomcat JNDI DataSource for helpdesk",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc159",
+      "title": "Tomcat JNDI DataSource for hr",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc160",
+      "title": "Tomcat JNDI DataSource for identity",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc161",
+      "title": "Tomcat JNDI DataSource for images",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc162",
+      "title": "Tomcat JNDI DataSource for ingest",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc163",
+      "title": "Tomcat JNDI DataSource for inventory",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc164",
+      "title": "Tomcat JNDI DataSource for invoice",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc165",
+      "title": "Tomcat JNDI DataSource for jobs",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc166",
+      "title": "Tomcat JNDI DataSource for kiosk",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc167",
+      "title": "Tomcat JNDI DataSource for ledger",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc168",
+      "title": "Tomcat JNDI DataSource for legal",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc169",
+      "title": "Tomcat JNDI DataSource for links",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc170",
+      "title": "Tomcat JNDI DataSource for loyalty",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc171",
+      "title": "Tomcat JNDI DataSource for mail",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc172",
+      "title": "Tomcat JNDI DataSource for maps",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc173",
+      "title": "Tomcat JNDI DataSource for media",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc174",
+      "title": "Tomcat JNDI DataSource for members",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc175",
+      "title": "Tomcat JNDI DataSource for metrics",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc176",
+      "title": "Tomcat JNDI DataSource for mobile",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc177",
+      "title": "Tomcat JNDI DataSource for notify",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc178",
+      "title": "Tomcat JNDI DataSource for oauth",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc179",
+      "title": "Tomcat JNDI DataSource for orders",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc180",
+      "title": "Tomcat JNDI DataSource for partner",
+      "domain": "context.xml & JNDI Pools",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc181",
+      "title": "Tomcat RBAC Role Config for accounts",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc182",
+      "title": "Tomcat RBAC Role Config for admin",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc183",
+      "title": "Tomcat RBAC Role Config for analytics",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc184",
+      "title": "Tomcat RBAC Role Config for api",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc185",
+      "title": "Tomcat RBAC Role Config for assets",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc186",
+      "title": "Tomcat RBAC Role Config for audit",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc187",
+      "title": "Tomcat RBAC Role Config for auth",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc188",
+      "title": "Tomcat RBAC Role Config for billing",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc189",
+      "title": "Tomcat RBAC Role Config for blog",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc190",
+      "title": "Tomcat RBAC Role Config for booking",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc191",
+      "title": "Tomcat RBAC Role Config for cart",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc192",
+      "title": "Tomcat RBAC Role Config for catalog",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc193",
+      "title": "Tomcat RBAC Role Config for cdn",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc194",
+      "title": "Tomcat RBAC Role Config for chat",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc195",
+      "title": "Tomcat RBAC Role Config for checkout",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc196",
+      "title": "Tomcat RBAC Role Config for cms",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc197",
+      "title": "Tomcat RBAC Role Config for config",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc198",
+      "title": "Tomcat RBAC Role Config for crm",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc199",
+      "title": "Tomcat RBAC Role Config for dashboard",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc200",
+      "title": "Tomcat RBAC Role Config for data",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc201",
+      "title": "Tomcat RBAC Role Config for docs",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc202",
+      "title": "Tomcat RBAC Role Config for downloads",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc203",
+      "title": "Tomcat RBAC Role Config for email",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc204",
+      "title": "Tomcat RBAC Role Config for erp",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc205",
+      "title": "Tomcat RBAC Role Config for events",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc206",
+      "title": "Tomcat RBAC Role Config for export",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc207",
+      "title": "Tomcat RBAC Role Config for feed",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc208",
+      "title": "Tomcat RBAC Role Config for files",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc209",
+      "title": "Tomcat RBAC Role Config for finance",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc210",
+      "title": "Tomcat RBAC Role Config for flags",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc211",
+      "title": "Tomcat RBAC Role Config for forms",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc212",
+      "title": "Tomcat RBAC Role Config for forum",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc213",
+      "title": "Tomcat RBAC Role Config for fraud",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc214",
+      "title": "Tomcat RBAC Role Config for gateway",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc215",
+      "title": "Tomcat RBAC Role Config for geo",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc216",
+      "title": "Tomcat RBAC Role Config for graphql",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc217",
+      "title": "Tomcat RBAC Role Config for grpc",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc218",
+      "title": "Tomcat RBAC Role Config for helpdesk",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc219",
+      "title": "Tomcat RBAC Role Config for hr",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc220",
+      "title": "Tomcat RBAC Role Config for identity",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc221",
+      "title": "Tomcat RBAC Role Config for images",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc222",
+      "title": "Tomcat RBAC Role Config for ingest",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc223",
+      "title": "Tomcat RBAC Role Config for inventory",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc224",
+      "title": "Tomcat RBAC Role Config for invoice",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc225",
+      "title": "Tomcat RBAC Role Config for jobs",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc226",
+      "title": "Tomcat RBAC Role Config for kiosk",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc227",
+      "title": "Tomcat RBAC Role Config for ledger",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc228",
+      "title": "Tomcat RBAC Role Config for legal",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc229",
+      "title": "Tomcat RBAC Role Config for links",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc230",
+      "title": "Tomcat RBAC Role Config for loyalty",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc231",
+      "title": "Tomcat RBAC Role Config for mail",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc232",
+      "title": "Tomcat RBAC Role Config for maps",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc233",
+      "title": "Tomcat RBAC Role Config for media",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc234",
+      "title": "Tomcat RBAC Role Config for members",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc235",
+      "title": "Tomcat RBAC Role Config for metrics",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc236",
+      "title": "Tomcat RBAC Role Config for mobile",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc237",
+      "title": "Tomcat RBAC Role Config for notify",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc238",
+      "title": "Tomcat RBAC Role Config for oauth",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc239",
+      "title": "Tomcat RBAC Role Config for orders",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc240",
+      "title": "Tomcat RBAC Role Config for partner",
+      "domain": "Security & tomcat-users.xml",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc241",
+      "title": "Tomcat Systemd Service Unit for accounts",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc242",
+      "title": "Tomcat Systemd Service Unit for admin",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc243",
+      "title": "Tomcat Systemd Service Unit for analytics",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc244",
+      "title": "Tomcat Systemd Service Unit for api",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc245",
+      "title": "Tomcat Systemd Service Unit for assets",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc246",
+      "title": "Tomcat Systemd Service Unit for audit",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc247",
+      "title": "Tomcat Systemd Service Unit for auth",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc248",
+      "title": "Tomcat Systemd Service Unit for billing",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc249",
+      "title": "Tomcat Systemd Service Unit for blog",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc250",
+      "title": "Tomcat Systemd Service Unit for booking",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc251",
+      "title": "Tomcat Systemd Service Unit for cart",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc252",
+      "title": "Tomcat Systemd Service Unit for catalog",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc253",
+      "title": "Tomcat Systemd Service Unit for cdn",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc254",
+      "title": "Tomcat Systemd Service Unit for chat",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc255",
+      "title": "Tomcat Systemd Service Unit for checkout",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc256",
+      "title": "Tomcat Systemd Service Unit for cms",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc257",
+      "title": "Tomcat Systemd Service Unit for config",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc258",
+      "title": "Tomcat Systemd Service Unit for crm",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc259",
+      "title": "Tomcat Systemd Service Unit for dashboard",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc260",
+      "title": "Tomcat Systemd Service Unit for data",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc261",
+      "title": "Tomcat Systemd Service Unit for docs",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc262",
+      "title": "Tomcat Systemd Service Unit for downloads",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc263",
+      "title": "Tomcat Systemd Service Unit for email",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc264",
+      "title": "Tomcat Systemd Service Unit for erp",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc265",
+      "title": "Tomcat Systemd Service Unit for events",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc266",
+      "title": "Tomcat Systemd Service Unit for export",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc267",
+      "title": "Tomcat Systemd Service Unit for feed",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc268",
+      "title": "Tomcat Systemd Service Unit for files",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc269",
+      "title": "Tomcat Systemd Service Unit for finance",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc270",
+      "title": "Tomcat Systemd Service Unit for flags",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc271",
+      "title": "Tomcat Systemd Service Unit for forms",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc272",
+      "title": "Tomcat Systemd Service Unit for forum",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc273",
+      "title": "Tomcat Systemd Service Unit for fraud",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc274",
+      "title": "Tomcat Systemd Service Unit for gateway",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc275",
+      "title": "Tomcat Systemd Service Unit for geo",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc276",
+      "title": "Tomcat Systemd Service Unit for graphql",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc277",
+      "title": "Tomcat Systemd Service Unit for grpc",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc278",
+      "title": "Tomcat Systemd Service Unit for helpdesk",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc279",
+      "title": "Tomcat Systemd Service Unit for hr",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc280",
+      "title": "Tomcat Systemd Service Unit for identity",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc281",
+      "title": "Tomcat Systemd Service Unit for images",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc282",
+      "title": "Tomcat Systemd Service Unit for ingest",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc283",
+      "title": "Tomcat Systemd Service Unit for inventory",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc284",
+      "title": "Tomcat Systemd Service Unit for invoice",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc285",
+      "title": "Tomcat Systemd Service Unit for jobs",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc286",
+      "title": "Tomcat Systemd Service Unit for kiosk",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc287",
+      "title": "Tomcat Systemd Service Unit for ledger",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc288",
+      "title": "Tomcat Systemd Service Unit for legal",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc289",
+      "title": "Tomcat Systemd Service Unit for links",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc290",
+      "title": "Tomcat Systemd Service Unit for loyalty",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc291",
+      "title": "Tomcat Systemd Service Unit for mail",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc292",
+      "title": "Tomcat Systemd Service Unit for maps",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc293",
+      "title": "Tomcat Systemd Service Unit for media",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc294",
+      "title": "Tomcat Systemd Service Unit for members",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc295",
+      "title": "Tomcat Systemd Service Unit for metrics",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc296",
+      "title": "Tomcat Systemd Service Unit for mobile",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc297",
+      "title": "Tomcat Systemd Service Unit for notify",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc298",
+      "title": "Tomcat Systemd Service Unit for oauth",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc299",
+      "title": "Tomcat Systemd Service Unit for orders",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tc300",
+      "title": "Tomcat Systemd Service Unit for partner",
+      "domain": "Deployment & Systemd",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Apache Tomcat 10 Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
+        }
+      ]
+    }
+  ]
+}

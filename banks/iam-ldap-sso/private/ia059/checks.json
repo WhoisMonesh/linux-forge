@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/mail.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/mail.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=mail,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/mail.ldif",
+    "contains": "uid=mail,ou=users"
+  }
+]

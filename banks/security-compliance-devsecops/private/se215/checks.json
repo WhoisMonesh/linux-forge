@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/dns exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/dns"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/dns",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/dns",
+    "contains": "/usr/local/bin/dns"
+  }
+]

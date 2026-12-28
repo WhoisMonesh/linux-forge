@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/audit/rules.d/identity.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/audit/rules.d/identity.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -w /etc/passwd -p wa -k identity",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/audit/rules.d/identity.rules",
+    "contains": "-w /etc/passwd -p wa -k identity"
+  }
+]

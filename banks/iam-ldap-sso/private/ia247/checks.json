@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/mesh.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/mesh.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains mesh-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/mesh.json",
+    "contains": "mesh-app"
+  }
+]

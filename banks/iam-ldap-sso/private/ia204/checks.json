@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/cdn.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/cdn.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdn-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/cdn.json",
+    "contains": "cdn-app"
+  }
+]

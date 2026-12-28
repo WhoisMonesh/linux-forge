@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+
+cmd="${1:-help}"
+case "$cmd" in
+  doctor)
+    echo "linux-forge preflight"
+    echo "os/arch : $(uname -s)/$(uname -m)"
+    echo "go      : $(go version 2>/dev/null || echo MISSING)"
+    echo "node    : $(node -v 2>/dev/null || echo MISSING)"
+    echo "python3 : $(python3 --version 2>/dev/null || echo optional)"
+    echo "docker  : $(docker --version 2>/dev/null || echo 'optional (built-in root sandbox runs with zero Docker!)')"
+    ;;
+  validate)
+    python3 scripts/validate_all_labs.py
+    ;;
+  test)
+    go test -v ./...
+    ;;
+  build)
+    mkdir -p bin
+    go build -o bin/lf-server ./cmd/lf-server
+    (cd web && npm run build)
+    echo "Built bin/lf-server and web/dist"
+    ;;
+  up|dev)
+    if [ ! -f bin/lf-server ]; then
+      mkdir -p bin
+      go build -o bin/lf-server ./cmd/lf-server
+    fi
+    if [ ! -d web/dist ]; then
+      (cd web && npm install && npm run build)
+    fi
+    echo "Starting linux-forge at http://localhost:8091 ..."
+    exec ./bin/lf-server -addr :8091
+    ;;
+  docker-up)
+    docker compose -f deploy/linux/compose.yaml up -d --build
+    ;;
+  docker-down)
+    docker compose -f deploy/linux/compose.yaml down --remove-orphans
+    ;;
+  reset-state)
+    rm -rf .data
+    echo "Cleared .data sandbox and history state"
+    ;;
+  *)
+    echo "usage: ./lf {doctor|validate|test|build|up|dev|docker-up|docker-down|reset-state}"
+    exit 1
+    ;;
+esac

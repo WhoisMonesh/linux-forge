@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/hook.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/hook.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: hook-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/hook.yaml",
+    "contains": "name: hook-scale"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/ansible-lint.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/ansible-lint.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ansible-lint",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/ansible-lint.yml",
+    "contains": "name: ansible-lint"
+  }
+]

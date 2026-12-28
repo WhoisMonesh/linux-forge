@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/edge.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/edge.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package edge.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/edge.rego",
+    "contains": "package edge.authz"
+  }
+]

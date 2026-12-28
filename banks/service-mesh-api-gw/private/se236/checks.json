@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/iam.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/iam.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: iam-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/iam.yaml",
+    "contains": "name: iam-svc"
+  }
+]

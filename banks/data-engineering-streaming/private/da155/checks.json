@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/edge.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/edge.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.edge_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/edge.sql",
+    "contains": "raw.edge_events"
+  }
+]

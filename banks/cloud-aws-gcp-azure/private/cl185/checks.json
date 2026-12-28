@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/epsilon.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/epsilon.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgepsilonlf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/epsilon.bicep",
+    "contains": "stgepsilonlf"
+  }
+]

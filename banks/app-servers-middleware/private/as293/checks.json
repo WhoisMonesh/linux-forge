@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/varnish/vcl.d/cdn.vcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/varnish/vcl.d/cdn.vcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8793",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/varnish/vcl.d/cdn.vcl",
+    "contains": "8793"
+  }
+]

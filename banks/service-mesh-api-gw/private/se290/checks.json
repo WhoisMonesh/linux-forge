@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/geo.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/geo.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: geo-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/geo.yaml",
+    "contains": "id: geo-up"
+  }
+]

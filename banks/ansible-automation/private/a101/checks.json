@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/handlers/restart_rsyslog.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/handlers/restart_rsyslog.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restart rsyslog",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/handlers/restart_rsyslog.yml",
+    "contains": "restart rsyslog"
+  }
+]

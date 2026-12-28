@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-meta.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-meta.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/meta",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-meta.path",
+    "contains": "PathChanged=/opt/watch/meta"
+  }
+]

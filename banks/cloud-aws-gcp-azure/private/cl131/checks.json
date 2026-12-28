@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/beacon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/beacon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:beacon@prod-proj.iam.gservi",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/beacon.yaml",
+    "contains": "serviceAccount:beacon@prod-proj.iam.gserviceaccount.com"
+  }
+]

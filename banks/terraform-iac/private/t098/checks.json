@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/security/sg_grafana_ui.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/security/sg_grafana_ui.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains from_port = 3000",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/security/sg_grafana_ui.tf",
+    "contains": "from_port = 3000"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/map.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/map.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains map-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/map.json",
+    "contains": "map-app"
+  }
+]

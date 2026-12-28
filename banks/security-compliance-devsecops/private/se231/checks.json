@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/grpc exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/grpc"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/grpc",
+    "contains": "/usr/local/bin/grpc"
+  }
+]

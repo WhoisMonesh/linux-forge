@@ -1,0 +1,4368 @@
+{
+  "id": "sre-chaos-reliability",
+  "title": "SRE Chaos, Load Testing & Runbooks",
+  "certification": "CHAOS",
+  "track": "SRE & Chaos",
+  "level": "advanced",
+  "description": "310 unique practical labs covering Chaos Mesh experiments, k6 load tests, Locust tests, error-budget policies, and incident runbooks.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Chaos Mesh": 20,
+    "k6 Load Test": 20,
+    "Error Budgets": 20,
+    "Runbooks": 20,
+    "Game Days": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "sre-ch-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "sr001",
+      "title": "PodChaos Experiment: acct (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr002",
+      "title": "PodChaos Experiment: adm (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr003",
+      "title": "PodChaos Experiment: alert (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr004",
+      "title": "PodChaos Experiment: api (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr005",
+      "title": "PodChaos Experiment: app (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr006",
+      "title": "PodChaos Experiment: arch (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr007",
+      "title": "PodChaos Experiment: auth (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr008",
+      "title": "PodChaos Experiment: auto (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr009",
+      "title": "PodChaos Experiment: bak (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr010",
+      "title": "PodChaos Experiment: batch (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr011",
+      "title": "PodChaos Experiment: bill (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr012",
+      "title": "PodChaos Experiment: blob (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr013",
+      "title": "PodChaos Experiment: boot (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr014",
+      "title": "PodChaos Experiment: bus (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr015",
+      "title": "PodChaos Experiment: cache (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr016",
+      "title": "PodChaos Experiment: calc (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr017",
+      "title": "PodChaos Experiment: cart (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr018",
+      "title": "PodChaos Experiment: cdn (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr019",
+      "title": "PodChaos Experiment: cert (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr020",
+      "title": "PodChaos Experiment: chat (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr021",
+      "title": "PodChaos Experiment: ci (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr022",
+      "title": "PodChaos Experiment: cli (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr023",
+      "title": "PodChaos Experiment: cms (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr024",
+      "title": "PodChaos Experiment: core (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr025",
+      "title": "PodChaos Experiment: crm (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr026",
+      "title": "PodChaos Experiment: cron (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr027",
+      "title": "PodChaos Experiment: data (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr028",
+      "title": "PodChaos Experiment: db (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr029",
+      "title": "PodChaos Experiment: dns (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr030",
+      "title": "PodChaos Experiment: docs (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr031",
+      "title": "PodChaos Experiment: edge (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr032",
+      "title": "PodChaos Experiment: etl (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr033",
+      "title": "PodChaos Experiment: evt (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr034",
+      "title": "PodChaos Experiment: exp (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr035",
+      "title": "PodChaos Experiment: fed (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr036",
+      "title": "PodChaos Experiment: file (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr037",
+      "title": "PodChaos Experiment: fin (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr038",
+      "title": "PodChaos Experiment: flag (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr039",
+      "title": "PodChaos Experiment: flow (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr040",
+      "title": "PodChaos Experiment: form (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr041",
+      "title": "PodChaos Experiment: fw (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr042",
+      "title": "PodChaos Experiment: geo (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr043",
+      "title": "PodChaos Experiment: git (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr044",
+      "title": "PodChaos Experiment: gql (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr045",
+      "title": "PodChaos Experiment: grpc (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr046",
+      "title": "PodChaos Experiment: gw (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr047",
+      "title": "PodChaos Experiment: ha (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr048",
+      "title": "PodChaos Experiment: hook (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr049",
+      "title": "PodChaos Experiment: hr (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr050",
+      "title": "PodChaos Experiment: iam (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr051",
+      "title": "PodChaos Experiment: idx (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr052",
+      "title": "PodChaos Experiment: img (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr053",
+      "title": "PodChaos Experiment: ing (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr054",
+      "title": "PodChaos Experiment: inv (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr055",
+      "title": "PodChaos Experiment: job (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr056",
+      "title": "PodChaos Experiment: key (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr057",
+      "title": "PodChaos Experiment: kiosk (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr058",
+      "title": "PodChaos Experiment: log (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr059",
+      "title": "PodChaos Experiment: mail (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr060",
+      "title": "PodChaos Experiment: map (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr061",
+      "title": "PodChaos Experiment: mesh (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr062",
+      "title": "PodChaos Experiment: meta (chaos)",
+      "domain": "Chaos Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr063",
+      "title": "k6 Performance Script: acct (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr064",
+      "title": "k6 Performance Script: adm (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr065",
+      "title": "k6 Performance Script: alert (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr066",
+      "title": "k6 Performance Script: api (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr067",
+      "title": "k6 Performance Script: app (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr068",
+      "title": "k6 Performance Script: arch (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr069",
+      "title": "k6 Performance Script: auth (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr070",
+      "title": "k6 Performance Script: auto (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr071",
+      "title": "k6 Performance Script: bak (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr072",
+      "title": "k6 Performance Script: batch (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr073",
+      "title": "k6 Performance Script: bill (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr074",
+      "title": "k6 Performance Script: blob (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr075",
+      "title": "k6 Performance Script: boot (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr076",
+      "title": "k6 Performance Script: bus (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr077",
+      "title": "k6 Performance Script: cache (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr078",
+      "title": "k6 Performance Script: calc (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr079",
+      "title": "k6 Performance Script: cart (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr080",
+      "title": "k6 Performance Script: cdn (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr081",
+      "title": "k6 Performance Script: cert (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr082",
+      "title": "k6 Performance Script: chat (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr083",
+      "title": "k6 Performance Script: ci (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr084",
+      "title": "k6 Performance Script: cli (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr085",
+      "title": "k6 Performance Script: cms (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr086",
+      "title": "k6 Performance Script: core (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr087",
+      "title": "k6 Performance Script: crm (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr088",
+      "title": "k6 Performance Script: cron (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr089",
+      "title": "k6 Performance Script: data (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr090",
+      "title": "k6 Performance Script: db (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr091",
+      "title": "k6 Performance Script: dns (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr092",
+      "title": "k6 Performance Script: docs (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr093",
+      "title": "k6 Performance Script: edge (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr094",
+      "title": "k6 Performance Script: etl (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr095",
+      "title": "k6 Performance Script: evt (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr096",
+      "title": "k6 Performance Script: exp (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr097",
+      "title": "k6 Performance Script: fed (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr098",
+      "title": "k6 Performance Script: file (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr099",
+      "title": "k6 Performance Script: fin (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr100",
+      "title": "k6 Performance Script: flag (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr101",
+      "title": "k6 Performance Script: flow (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr102",
+      "title": "k6 Performance Script: form (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr103",
+      "title": "k6 Performance Script: fw (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr104",
+      "title": "k6 Performance Script: geo (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr105",
+      "title": "k6 Performance Script: git (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr106",
+      "title": "k6 Performance Script: gql (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr107",
+      "title": "k6 Performance Script: grpc (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr108",
+      "title": "k6 Performance Script: gw (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr109",
+      "title": "k6 Performance Script: ha (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr110",
+      "title": "k6 Performance Script: hook (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr111",
+      "title": "k6 Performance Script: hr (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr112",
+      "title": "k6 Performance Script: iam (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr113",
+      "title": "k6 Performance Script: idx (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr114",
+      "title": "k6 Performance Script: img (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr115",
+      "title": "k6 Performance Script: ing (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr116",
+      "title": "k6 Performance Script: inv (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr117",
+      "title": "k6 Performance Script: job (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr118",
+      "title": "k6 Performance Script: key (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr119",
+      "title": "k6 Performance Script: kiosk (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr120",
+      "title": "k6 Performance Script: log (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr121",
+      "title": "k6 Performance Script: mail (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr122",
+      "title": "k6 Performance Script: map (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr123",
+      "title": "k6 Performance Script: mesh (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr124",
+      "title": "k6 Performance Script: meta (k6)",
+      "domain": "k6 Load Test",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr125",
+      "title": "Error Budget Policy: acct (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr126",
+      "title": "Error Budget Policy: adm (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr127",
+      "title": "Error Budget Policy: alert (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr128",
+      "title": "Error Budget Policy: api (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr129",
+      "title": "Error Budget Policy: app (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr130",
+      "title": "Error Budget Policy: arch (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr131",
+      "title": "Error Budget Policy: auth (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr132",
+      "title": "Error Budget Policy: auto (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr133",
+      "title": "Error Budget Policy: bak (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr134",
+      "title": "Error Budget Policy: batch (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr135",
+      "title": "Error Budget Policy: bill (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr136",
+      "title": "Error Budget Policy: blob (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr137",
+      "title": "Error Budget Policy: boot (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr138",
+      "title": "Error Budget Policy: bus (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr139",
+      "title": "Error Budget Policy: cache (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr140",
+      "title": "Error Budget Policy: calc (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr141",
+      "title": "Error Budget Policy: cart (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr142",
+      "title": "Error Budget Policy: cdn (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr143",
+      "title": "Error Budget Policy: cert (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr144",
+      "title": "Error Budget Policy: chat (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr145",
+      "title": "Error Budget Policy: ci (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr146",
+      "title": "Error Budget Policy: cli (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr147",
+      "title": "Error Budget Policy: cms (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr148",
+      "title": "Error Budget Policy: core (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr149",
+      "title": "Error Budget Policy: crm (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr150",
+      "title": "Error Budget Policy: cron (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr151",
+      "title": "Error Budget Policy: data (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr152",
+      "title": "Error Budget Policy: db (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr153",
+      "title": "Error Budget Policy: dns (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr154",
+      "title": "Error Budget Policy: docs (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr155",
+      "title": "Error Budget Policy: edge (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr156",
+      "title": "Error Budget Policy: etl (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr157",
+      "title": "Error Budget Policy: evt (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr158",
+      "title": "Error Budget Policy: exp (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr159",
+      "title": "Error Budget Policy: fed (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr160",
+      "title": "Error Budget Policy: file (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr161",
+      "title": "Error Budget Policy: fin (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr162",
+      "title": "Error Budget Policy: flag (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr163",
+      "title": "Error Budget Policy: flow (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr164",
+      "title": "Error Budget Policy: form (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr165",
+      "title": "Error Budget Policy: fw (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr166",
+      "title": "Error Budget Policy: geo (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr167",
+      "title": "Error Budget Policy: git (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr168",
+      "title": "Error Budget Policy: gql (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr169",
+      "title": "Error Budget Policy: grpc (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr170",
+      "title": "Error Budget Policy: gw (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr171",
+      "title": "Error Budget Policy: ha (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr172",
+      "title": "Error Budget Policy: hook (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr173",
+      "title": "Error Budget Policy: hr (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr174",
+      "title": "Error Budget Policy: iam (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr175",
+      "title": "Error Budget Policy: idx (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr176",
+      "title": "Error Budget Policy: img (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr177",
+      "title": "Error Budget Policy: ing (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr178",
+      "title": "Error Budget Policy: inv (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr179",
+      "title": "Error Budget Policy: job (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr180",
+      "title": "Error Budget Policy: key (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr181",
+      "title": "Error Budget Policy: kiosk (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr182",
+      "title": "Error Budget Policy: log (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr183",
+      "title": "Error Budget Policy: mail (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr184",
+      "title": "Error Budget Policy: map (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr185",
+      "title": "Error Budget Policy: mesh (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr186",
+      "title": "Error Budget Policy: meta (slo)",
+      "domain": "Error Budgets",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr187",
+      "title": "On-Call Incident Runbook: acct (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr188",
+      "title": "On-Call Incident Runbook: adm (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr189",
+      "title": "On-Call Incident Runbook: alert (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr190",
+      "title": "On-Call Incident Runbook: api (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr191",
+      "title": "On-Call Incident Runbook: app (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr192",
+      "title": "On-Call Incident Runbook: arch (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr193",
+      "title": "On-Call Incident Runbook: auth (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr194",
+      "title": "On-Call Incident Runbook: auto (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr195",
+      "title": "On-Call Incident Runbook: bak (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr196",
+      "title": "On-Call Incident Runbook: batch (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr197",
+      "title": "On-Call Incident Runbook: bill (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr198",
+      "title": "On-Call Incident Runbook: blob (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr199",
+      "title": "On-Call Incident Runbook: boot (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr200",
+      "title": "On-Call Incident Runbook: bus (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr201",
+      "title": "On-Call Incident Runbook: cache (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr202",
+      "title": "On-Call Incident Runbook: calc (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr203",
+      "title": "On-Call Incident Runbook: cart (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr204",
+      "title": "On-Call Incident Runbook: cdn (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr205",
+      "title": "On-Call Incident Runbook: cert (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr206",
+      "title": "On-Call Incident Runbook: chat (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr207",
+      "title": "On-Call Incident Runbook: ci (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr208",
+      "title": "On-Call Incident Runbook: cli (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr209",
+      "title": "On-Call Incident Runbook: cms (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr210",
+      "title": "On-Call Incident Runbook: core (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr211",
+      "title": "On-Call Incident Runbook: crm (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr212",
+      "title": "On-Call Incident Runbook: cron (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr213",
+      "title": "On-Call Incident Runbook: data (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr214",
+      "title": "On-Call Incident Runbook: db (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr215",
+      "title": "On-Call Incident Runbook: dns (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr216",
+      "title": "On-Call Incident Runbook: docs (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr217",
+      "title": "On-Call Incident Runbook: edge (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr218",
+      "title": "On-Call Incident Runbook: etl (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr219",
+      "title": "On-Call Incident Runbook: evt (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr220",
+      "title": "On-Call Incident Runbook: exp (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr221",
+      "title": "On-Call Incident Runbook: fed (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr222",
+      "title": "On-Call Incident Runbook: file (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr223",
+      "title": "On-Call Incident Runbook: fin (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr224",
+      "title": "On-Call Incident Runbook: flag (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr225",
+      "title": "On-Call Incident Runbook: flow (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr226",
+      "title": "On-Call Incident Runbook: form (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr227",
+      "title": "On-Call Incident Runbook: fw (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr228",
+      "title": "On-Call Incident Runbook: geo (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr229",
+      "title": "On-Call Incident Runbook: git (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr230",
+      "title": "On-Call Incident Runbook: gql (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr231",
+      "title": "On-Call Incident Runbook: grpc (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr232",
+      "title": "On-Call Incident Runbook: gw (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr233",
+      "title": "On-Call Incident Runbook: ha (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr234",
+      "title": "On-Call Incident Runbook: hook (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr235",
+      "title": "On-Call Incident Runbook: hr (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr236",
+      "title": "On-Call Incident Runbook: iam (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr237",
+      "title": "On-Call Incident Runbook: idx (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr238",
+      "title": "On-Call Incident Runbook: img (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr239",
+      "title": "On-Call Incident Runbook: ing (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr240",
+      "title": "On-Call Incident Runbook: inv (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr241",
+      "title": "On-Call Incident Runbook: job (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr242",
+      "title": "On-Call Incident Runbook: key (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr243",
+      "title": "On-Call Incident Runbook: kiosk (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr244",
+      "title": "On-Call Incident Runbook: log (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr245",
+      "title": "On-Call Incident Runbook: mail (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr246",
+      "title": "On-Call Incident Runbook: map (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr247",
+      "title": "On-Call Incident Runbook: mesh (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr248",
+      "title": "On-Call Incident Runbook: meta (runbook)",
+      "domain": "Runbooks",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr249",
+      "title": "DR Game-Day Checklist: acct (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr250",
+      "title": "DR Game-Day Checklist: adm (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr251",
+      "title": "DR Game-Day Checklist: alert (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr252",
+      "title": "DR Game-Day Checklist: api (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr253",
+      "title": "DR Game-Day Checklist: app (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr254",
+      "title": "DR Game-Day Checklist: arch (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr255",
+      "title": "DR Game-Day Checklist: auth (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr256",
+      "title": "DR Game-Day Checklist: auto (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr257",
+      "title": "DR Game-Day Checklist: bak (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr258",
+      "title": "DR Game-Day Checklist: batch (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr259",
+      "title": "DR Game-Day Checklist: bill (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr260",
+      "title": "DR Game-Day Checklist: blob (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr261",
+      "title": "DR Game-Day Checklist: boot (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr262",
+      "title": "DR Game-Day Checklist: bus (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr263",
+      "title": "DR Game-Day Checklist: cache (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr264",
+      "title": "DR Game-Day Checklist: calc (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr265",
+      "title": "DR Game-Day Checklist: cart (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr266",
+      "title": "DR Game-Day Checklist: cdn (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr267",
+      "title": "DR Game-Day Checklist: cert (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr268",
+      "title": "DR Game-Day Checklist: chat (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr269",
+      "title": "DR Game-Day Checklist: ci (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr270",
+      "title": "DR Game-Day Checklist: cli (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr271",
+      "title": "DR Game-Day Checklist: cms (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr272",
+      "title": "DR Game-Day Checklist: core (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr273",
+      "title": "DR Game-Day Checklist: crm (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr274",
+      "title": "DR Game-Day Checklist: cron (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr275",
+      "title": "DR Game-Day Checklist: data (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr276",
+      "title": "DR Game-Day Checklist: db (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr277",
+      "title": "DR Game-Day Checklist: dns (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr278",
+      "title": "DR Game-Day Checklist: docs (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr279",
+      "title": "DR Game-Day Checklist: edge (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr280",
+      "title": "DR Game-Day Checklist: etl (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr281",
+      "title": "DR Game-Day Checklist: evt (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr282",
+      "title": "DR Game-Day Checklist: exp (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr283",
+      "title": "DR Game-Day Checklist: fed (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr284",
+      "title": "DR Game-Day Checklist: file (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr285",
+      "title": "DR Game-Day Checklist: fin (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr286",
+      "title": "DR Game-Day Checklist: flag (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr287",
+      "title": "DR Game-Day Checklist: flow (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr288",
+      "title": "DR Game-Day Checklist: form (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr289",
+      "title": "DR Game-Day Checklist: fw (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr290",
+      "title": "DR Game-Day Checklist: geo (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr291",
+      "title": "DR Game-Day Checklist: git (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr292",
+      "title": "DR Game-Day Checklist: gql (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr293",
+      "title": "DR Game-Day Checklist: grpc (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr294",
+      "title": "DR Game-Day Checklist: gw (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr295",
+      "title": "DR Game-Day Checklist: ha (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr296",
+      "title": "DR Game-Day Checklist: hook (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr297",
+      "title": "DR Game-Day Checklist: hr (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr298",
+      "title": "DR Game-Day Checklist: iam (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr299",
+      "title": "DR Game-Day Checklist: idx (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr300",
+      "title": "DR Game-Day Checklist: img (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr301",
+      "title": "DR Game-Day Checklist: ing (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr302",
+      "title": "DR Game-Day Checklist: inv (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr303",
+      "title": "DR Game-Day Checklist: job (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr304",
+      "title": "DR Game-Day Checklist: key (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr305",
+      "title": "DR Game-Day Checklist: kiosk (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr306",
+      "title": "DR Game-Day Checklist: log (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr307",
+      "title": "DR Game-Day Checklist: mail (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr308",
+      "title": "DR Game-Day Checklist: map (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr309",
+      "title": "DR Game-Day Checklist: mesh (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    },
+    {
+      "id": "sr310",
+      "title": "DR Game-Day Checklist: meta (gameday)",
+      "domain": "Game Days",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Chaos Mesh & k6 Docs",
+          "url": "https://chaos-mesh.org/docs/"
+        }
+      ]
+    }
+  ]
+}

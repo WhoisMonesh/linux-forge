@@ -1,0 +1,1567 @@
+{
+  "id": "ansible-automation",
+  "title": "Ansible Configuration & Automation",
+  "certification": "ANSIBLE",
+  "track": "Ansible / IaC",
+  "level": "intermediate",
+  "description": "110 unique hands-on labs for Ansible inventories, playbooks, syntax-checking, roles, variables/vault, and idempotent service handlers.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Inventories & Ad-Hoc": 25,
+    "Playbooks & Roles": 30,
+    "Vault, Vars & Templates": 25,
+    "Idempotency & Handlers": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "ansible-ctrl-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "a001",
+      "title": "Build Ansible Inventory for DEV",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a002",
+      "title": "Build Ansible Inventory for QA",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a003",
+      "title": "Build Ansible Inventory for STAGE",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a004",
+      "title": "Build Ansible Inventory for UAT",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a005",
+      "title": "Build Ansible Inventory for PREPROD",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a006",
+      "title": "Build Ansible Inventory for PROD",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a007",
+      "title": "Build Ansible Inventory for DR",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a008",
+      "title": "Build Ansible Inventory for SANDBOX",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a009",
+      "title": "Build Ansible Inventory for PERF",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a010",
+      "title": "Build Ansible Inventory for CANARY",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a011",
+      "title": "Build Ansible Inventory for US-EAST",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a012",
+      "title": "Build Ansible Inventory for US-WEST",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a013",
+      "title": "Build Ansible Inventory for EU-CENTRAL",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a014",
+      "title": "Build Ansible Inventory for EU-WEST",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a015",
+      "title": "Build Ansible Inventory for AP-SOUTH",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a016",
+      "title": "Build Ansible Inventory for AP-EAST",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a017",
+      "title": "Build Ansible Inventory for EDGE-LON",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a018",
+      "title": "Build Ansible Inventory for EDGE-NYC",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a019",
+      "title": "Build Ansible Inventory for EDGE-MUM",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a020",
+      "title": "Build Ansible Inventory for EDGE-FRA",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a021",
+      "title": "Build Ansible Inventory for EDGE-SIN",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a022",
+      "title": "Build Ansible Inventory for EDGE-TOK",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a023",
+      "title": "Build Ansible Inventory for EDGE-SYD",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a024",
+      "title": "Build Ansible Inventory for EDGE-SAO",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a025",
+      "title": "Build Ansible Inventory for EDGE-YYZ",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a026",
+      "title": "Build Ansible Inventory for EDGE-ORD",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a027",
+      "title": "Build Ansible Inventory for EDGE-LAX",
+      "domain": "Inventories & Ad-Hoc",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a028",
+      "title": "Ansible: Install & Start Nginx Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a029",
+      "title": "Ansible: Install Docker Engine Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a030",
+      "title": "Ansible: Deploy PostgreSQL Server Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a031",
+      "title": "Ansible: Deploy Redis Cache Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a032",
+      "title": "Ansible: Deploy Node Exporter Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a033",
+      "title": "Ansible: Deploy Prometheus Server Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a034",
+      "title": "Ansible: Deploy Grafana Dashboard Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a035",
+      "title": "Ansible: Deploy Loki Log Aggregator Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a036",
+      "title": "Ansible: Configure Fail2ban Intrusion Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a037",
+      "title": "Ansible: Configure UFW Firewall Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a038",
+      "title": "Ansible: Automate Certbot TLS Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a039",
+      "title": "Ansible: Install Rsync Sync Tool Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a040",
+      "title": "Ansible: Install Htop Diagnostics Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a041",
+      "title": "Ansible: Install Tmux Multiplexer Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a042",
+      "title": "Ansible: Install JQ JSON CLI Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a043",
+      "title": "Ansible: Harden OpenSSH Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a044",
+      "title": "Ansible: Apply CIS Sysctl Hardening Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a045",
+      "title": "Ansible: Onboard Deploy User Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a046",
+      "title": "Ansible: Configure NTP Time Sync Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a047",
+      "title": "Ansible: Deploy Logrotate Policy Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a048",
+      "title": "Ansible: Deploy Auditd Watch Rules Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a049",
+      "title": "Ansible: Manage Production Crontab Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a050",
+      "title": "Ansible: Manage Drop-in Sudoers Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a051",
+      "title": "Ansible: Sync /etc/hosts Entries Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a052",
+      "title": "Ansible: Format & Mount Data Volume Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a053",
+      "title": "Ansible: Provision LVM Volume Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a054",
+      "title": "Ansible: Zero-Downtime Webapp Deploy Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a055",
+      "title": "Ansible: Deploy TLS Cert & Key Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a056",
+      "title": "Ansible: Automated DB Backup Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a057",
+      "title": "Ansible: Rolling OS Security Patch Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a058",
+      "title": "Ansible: Disable IPv6 Kernel Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a059",
+      "title": "Ansible: Standardize UTC Timezone Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a060",
+      "title": "Ansible: Provision Swapfile Playbook",
+      "domain": "Playbooks & Roles",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a061",
+      "title": "Vault/Vars Config for Role nginx_vhost",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a062",
+      "title": "Vault/Vars Config for Role docker_app",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a063",
+      "title": "Vault/Vars Config for Role postgres_ha",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a064",
+      "title": "Vault/Vars Config for Role redis_cluster",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a065",
+      "title": "Vault/Vars Config for Role kafka_broker",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a066",
+      "title": "Vault/Vars Config for Role elk_shipper",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a067",
+      "title": "Vault/Vars Config for Role prom_scrape",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a068",
+      "title": "Vault/Vars Config for Role grafana_dash",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a069",
+      "title": "Vault/Vars Config for Role loki_agent",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a070",
+      "title": "Vault/Vars Config for Role ssh_hardening",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a071",
+      "title": "Vault/Vars Config for Role ufw_policy",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a072",
+      "title": "Vault/Vars Config for Role auditd_cis",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a073",
+      "title": "Vault/Vars Config for Role sysctl_tuning",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a074",
+      "title": "Vault/Vars Config for Role user_mgmt",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a075",
+      "title": "Vault/Vars Config for Role sudoers_mgmt",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a076",
+      "title": "Vault/Vars Config for Role cron_jobs",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a077",
+      "title": "Vault/Vars Config for Role tls_certbot",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a078",
+      "title": "Vault/Vars Config for Role backup_s3",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a079",
+      "title": "Vault/Vars Config for Role logrotate_app",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a080",
+      "title": "Vault/Vars Config for Role ntp_chrony",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a081",
+      "title": "Vault/Vars Config for Role hosts_sync",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a082",
+      "title": "Vault/Vars Config for Role swap_setup",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a083",
+      "title": "Vault/Vars Config for Role lvm_storage",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a084",
+      "title": "Vault/Vars Config for Role git_deploy",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a085",
+      "title": "Vault/Vars Config for Role blue_green",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a086",
+      "title": "Vault/Vars Config for Role k3s_server",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a087",
+      "title": "Vault/Vars Config for Role k3s_agent",
+      "domain": "Vault, Vars & Templates",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a088",
+      "title": "Idempotent Ansible Handler: restart nginx",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a089",
+      "title": "Idempotent Ansible Handler: reload nginx",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a090",
+      "title": "Idempotent Ansible Handler: restart sshd",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a091",
+      "title": "Idempotent Ansible Handler: reload sshd",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a092",
+      "title": "Idempotent Ansible Handler: restart postgresql",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a093",
+      "title": "Idempotent Ansible Handler: restart redis",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a094",
+      "title": "Idempotent Ansible Handler: restart docker",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a095",
+      "title": "Idempotent Ansible Handler: restart fail2ban",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a096",
+      "title": "Idempotent Ansible Handler: restart prometheus",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a097",
+      "title": "Idempotent Ansible Handler: restart grafana",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a098",
+      "title": "Idempotent Ansible Handler: restart loki",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a099",
+      "title": "Idempotent Ansible Handler: restart auditd",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a100",
+      "title": "Idempotent Ansible Handler: restart cron",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a101",
+      "title": "Idempotent Ansible Handler: restart rsyslog",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a102",
+      "title": "Idempotent Ansible Handler: reload ufw",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a103",
+      "title": "Idempotent Ansible Handler: reload systemd",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a104",
+      "title": "Idempotent Ansible Handler: restart haproxy",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a105",
+      "title": "Idempotent Ansible Handler: restart traefik",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a106",
+      "title": "Idempotent Ansible Handler: restart kafka",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a107",
+      "title": "Idempotent Ansible Handler: restart elasticsearch",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a108",
+      "title": "Idempotent Ansible Handler: restart kibana",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a109",
+      "title": "Idempotent Ansible Handler: restart vault",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "a110",
+      "title": "Idempotent Ansible Handler: restart consul",
+      "domain": "Idempotency & Handlers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    }
+  ]
+}

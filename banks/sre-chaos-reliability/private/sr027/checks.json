@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/data.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/data.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-data",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/data.yaml",
+    "contains": "name: kill-data"
+  }
+]

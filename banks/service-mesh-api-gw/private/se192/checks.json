@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/arch.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/arch.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: arch-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/arch.yaml",
+    "contains": "name: arch-svc"
+  }
+]

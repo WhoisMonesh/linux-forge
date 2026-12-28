@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/fw.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/fw.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/fw.js",
+    "contains": "http://localhost/fw"
+  }
+]

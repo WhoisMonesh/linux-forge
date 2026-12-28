@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed 19999",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/etc/nginx/sites-enabled/fix502-erp.conf",
+    "contains": "19999",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Contains proxy_pass http://127.0.0.1:8080;",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/etc/nginx/sites-enabled/fix502-erp.conf",
+    "contains": "proxy_pass http://127.0.0.1:8080;"
+  }
+]

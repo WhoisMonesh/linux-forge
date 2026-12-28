@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/auth-events.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/auth-events.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: auth-events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/auth-events.yml",
+    "contains": "name: auth-events"
+  }
+]

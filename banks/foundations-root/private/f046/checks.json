@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:maya-acl:rx",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/payroll.csv",
+    "contains": "u:maya-acl:rx"
+  }
+]

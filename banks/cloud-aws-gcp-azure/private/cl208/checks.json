@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/forge.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/forge.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgforgelf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/forge.bicep",
+    "contains": "stgforgelf"
+  }
+]

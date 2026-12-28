@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/api.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/api.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.api_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/api.sql",
+    "contains": "raw.api_events"
+  }
+]

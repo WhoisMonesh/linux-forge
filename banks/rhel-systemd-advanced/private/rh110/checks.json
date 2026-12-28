@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-hook.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-hook.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/hook",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-hook.path",
+    "contains": "PathChanged=/opt/watch/hook"
+  }
+]

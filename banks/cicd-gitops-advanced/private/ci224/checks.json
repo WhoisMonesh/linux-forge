@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/lens.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/lens.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: lens",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/lens.yaml",
+    "contains": "name: lens"
+  }
+]

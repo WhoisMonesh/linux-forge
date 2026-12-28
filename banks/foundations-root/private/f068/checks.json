@@ -1,0 +1,10 @@
+[
+  {
+    "id": "l",
+    "desc": "/srv/live/search-svc -> /srv/releases/search-svc/v6.1.0",
+    "kind": "symlink_target",
+    "points": 6,
+    "path": "/srv/live/search-svc",
+    "target": "/srv/releases/search-svc/v6.1.0"
+  }
+]

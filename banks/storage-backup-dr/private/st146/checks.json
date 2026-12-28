@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/cli.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/cli.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/cli",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/cli.exports",
+    "contains": "/srv/nfs/cli"
+  }
+]

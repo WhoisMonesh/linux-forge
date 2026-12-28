@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d",
+    "desc": "/var/www/marketing exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/var/www/marketing"
+  },
+  {
+    "id": "o",
+    "desc": "Owner root:www-data",
+    "kind": "file_owner",
+    "points": 3,
+    "path": "/var/www/marketing",
+    "owner": "root:www-data"
+  },
+  {
+    "id": "m",
+    "desc": "Mode 0755",
+    "kind": "file_mode",
+    "points": 3,
+    "path": "/var/www/marketing",
+    "mode": "0755"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/OOMKillDetected.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/OOMKillDetected.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: OOMKillDetected",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/OOMKillDetected.yml",
+    "contains": "alert: OOMKillDetected"
+  }
+]

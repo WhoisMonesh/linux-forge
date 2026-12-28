@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/cron.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/cron.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cron_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/cron.sql",
+    "contains": "cron_logs"
+  }
+]

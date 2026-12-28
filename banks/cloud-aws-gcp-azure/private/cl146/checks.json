@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/fiber.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/fiber.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:fiber@prod-proj.iam.gservic",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/fiber.yaml",
+    "contains": "serviceAccount:fiber@prod-proj.iam.gserviceaccount.com"
+  }
+]

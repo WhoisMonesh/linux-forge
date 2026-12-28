@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/fin.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/fin.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains fin_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/fin.sql",
+    "contains": "fin_logs"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/nginx-static/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/nginx-static/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM nginx:1.27-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/nginx-static/Dockerfile",
+    "contains": "FROM nginx:1.27-alpine"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-grpc.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-grpc.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-grpc.slice",
+    "contains": "Description=Slice grpc"
+  }
+]

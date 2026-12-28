@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/resources/aws_subnet_public_a.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/resources/aws_subnet_public_a.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains resource \"aws_subnet\" \"public_a\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/resources/aws_subnet_public_a.tf",
+    "contains": "resource \"aws_subnet\" \"public_a\""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/ufw_policy.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/ufw_policy.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: ufw_policy",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/ufw_policy.yml",
+    "contains": "role_name: ufw_policy"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/docker_app.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/docker_app.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: docker_app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/docker_app.yml",
+    "contains": "role_name: docker_app"
+  }
+]

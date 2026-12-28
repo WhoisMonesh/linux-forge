@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/security/sg_mysql_priv.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/security/sg_mysql_priv.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains from_port = 3306",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/security/sg_mysql_priv.tf",
+    "contains": "from_port = 3306"
+  }
+]

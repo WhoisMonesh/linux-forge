@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/mesh.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/mesh.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet mesh_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/mesh.nft",
+    "contains": "table inet mesh_filter"
+  }
+]

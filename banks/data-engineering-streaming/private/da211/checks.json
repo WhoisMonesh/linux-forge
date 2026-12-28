@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/crm.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/crm.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains crm_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/crm.sql",
+    "contains": "crm_logs"
+  }
+]

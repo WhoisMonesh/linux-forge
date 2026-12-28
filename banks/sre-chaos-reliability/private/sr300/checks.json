@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/img.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/img.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: img",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/img.md",
+    "contains": "Game Day: img"
+  }
+]

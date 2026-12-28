@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/change-fail-rate.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/change-fail-rate.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 5%",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/change-fail-rate.md",
+    "contains": "5%"
+  }
+]

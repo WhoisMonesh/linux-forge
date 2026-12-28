@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/rabbitmq/conf.d/downloads.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/rabbitmq/conf.d/downloads.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains listeners.tcp.default = 5672",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/rabbitmq/conf.d/downloads.conf",
+    "contains": "listeners.tcp.default = 5672"
+  }
+]

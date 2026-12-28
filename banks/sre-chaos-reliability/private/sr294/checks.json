@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/gw.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/gw.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: gw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/gw.md",
+    "contains": "Game Day: gw"
+  }
+]

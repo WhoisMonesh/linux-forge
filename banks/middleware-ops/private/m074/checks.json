@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/cache.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/cache.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains proxy_cache_path /var/cache/nginx",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/cache.conf",
+    "contains": "proxy_cache_path /var/cache/nginx"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/istio/vs-acct.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/istio/vs-acct.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains acct.svc.cluster.local",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/istio/vs-acct.yaml",
+    "contains": "acct.svc.cluster.local"
+  }
+]

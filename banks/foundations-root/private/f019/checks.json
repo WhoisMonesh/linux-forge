@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group pki exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "pki"
+  },
+  {
+    "id": "u",
+    "desc": "User sofia-tls exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "sofia-tls"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /usr/sbin/nologin",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "sofia-tls",
+    "shell": "/usr/sbin/nologin"
+  },
+  {
+    "id": "m",
+    "desc": "sofia-tls in pki",
+    "kind": "user_group",
+    "points": 2,
+    "user": "sofia-tls",
+    "group": "pki"
+  }
+]

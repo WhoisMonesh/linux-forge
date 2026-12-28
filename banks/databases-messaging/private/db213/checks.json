@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kafka/configs/cdn.properties exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kafka/configs/cdn.properties"
+  },
+  {
+    "id": "body",
+    "desc": "Contains log.retention.hours=168",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kafka/configs/cdn.properties",
+    "contains": "log.retention.hours=168"
+  }
+]

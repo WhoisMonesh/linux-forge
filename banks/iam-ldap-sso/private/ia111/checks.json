@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/hr.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/hr.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains HR.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/hr.conf",
+    "contains": "HR.INTERNAL"
+  }
+]

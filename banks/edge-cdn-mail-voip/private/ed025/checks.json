@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/crm.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/crm.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains crm.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/crm.cf",
+    "contains": "crm.corp.internal"
+  }
+]

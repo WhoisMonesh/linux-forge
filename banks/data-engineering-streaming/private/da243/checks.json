@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/kiosk.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/kiosk.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains kiosk_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/kiosk.sql",
+    "contains": "kiosk_logs"
+  }
+]

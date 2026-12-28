@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/zeta.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/zeta.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: zeta",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/zeta.yaml",
+    "contains": "name: zeta"
+  }
+]

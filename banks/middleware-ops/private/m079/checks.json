@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/journald.conf.d/size.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/journald.conf.d/size.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains SystemMaxUse=500M",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/journald.conf.d/size.conf",
+    "contains": "SystemMaxUse=500M"
+  }
+]

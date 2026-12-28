@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/ing.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/ing.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: ing_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/ing.yaml",
+    "contains": "name: ing_cluster"
+  }
+]

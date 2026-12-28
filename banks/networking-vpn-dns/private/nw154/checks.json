@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-helix.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-helix.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51853",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-helix.conf",
+    "contains": "ListenPort = 51853"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-helix.conf",
+    "mode": "0600"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/batch.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/batch.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=batch,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/batch.ldif",
+    "contains": "uid=batch,ou=users"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/handlers/restart_grafana.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/handlers/restart_grafana.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains restart grafana",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/handlers/restart_grafana.yml",
+    "contains": "restart grafana"
+  }
+]

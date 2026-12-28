@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/crown.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/crown.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: crown",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/crown.yaml",
+    "contains": "name: crown"
+  }
+]

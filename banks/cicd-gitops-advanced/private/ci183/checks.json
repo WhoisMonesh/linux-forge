@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/gamma.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/gamma.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: gamma",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/gamma.yaml",
+    "contains": "name: gamma"
+  }
+]

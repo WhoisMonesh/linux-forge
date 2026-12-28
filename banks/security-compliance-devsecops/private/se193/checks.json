@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/auth exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/auth"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/auth",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/auth",
+    "contains": "/usr/local/bin/auth"
+  }
+]

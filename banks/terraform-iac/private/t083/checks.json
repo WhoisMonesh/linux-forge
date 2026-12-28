@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/kafka_msk/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/kafka_msk/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"kafka_msk\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/kafka_msk/main.tf",
+    "contains": "module \"kafka_msk\""
+  }
+]

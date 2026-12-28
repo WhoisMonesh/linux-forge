@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/lvm_storage.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/lvm_storage.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: lvm_storage",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/lvm_storage.yml",
+    "contains": "role_name: lvm_storage"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/iam.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/iam.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains iam.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/iam.cf",
+    "contains": "iam.corp.internal"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/finops/kiosk.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/finops/kiosk.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains team: kiosk",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/finops/kiosk.yaml",
+    "contains": "team: kiosk"
+  }
+]

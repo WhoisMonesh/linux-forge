@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/sites-available/geo.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/sites-available/geo.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ServerName geo.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/geo.conf",
+    "contains": "ServerName geo.corp.internal"
+  }
+]

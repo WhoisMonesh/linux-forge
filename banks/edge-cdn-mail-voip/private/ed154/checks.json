@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/docs.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/docs.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_docs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/docs.conf",
+    "contains": "allow_docs"
+  }
+]

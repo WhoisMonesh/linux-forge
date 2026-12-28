@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/hr.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/hr.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: hr_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/hr.yaml",
+    "contains": "name: hr_cluster"
+  }
+]

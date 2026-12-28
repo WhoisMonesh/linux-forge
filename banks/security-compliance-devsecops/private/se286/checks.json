@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/vault/policies/flag.hcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/vault/policies/flag.hcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains secret/data/flag/*",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/vault/policies/flag.hcl",
+    "contains": "secret/data/flag/*"
+  }
+]

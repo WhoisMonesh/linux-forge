@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-chat.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-chat.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-chat.path",
+    "contains": "PathChanged=/opt/watch/chat"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/iron.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/iron.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:iron')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/iron.py",
+    "contains": "import sys; print('ok:iron')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/iron.py"
+  }
+]

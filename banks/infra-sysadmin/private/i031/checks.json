@@ -1,0 +1,10 @@
+[
+  {
+    "id": "h",
+    "desc": "/etc/hosts maps auth.internal",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/etc/hosts",
+    "contains": "10.20.30.101 auth.internal"
+  }
+]

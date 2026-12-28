@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/core.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/core.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:core@prod-proj.iam.gservice",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/core.yaml",
+    "contains": "serviceAccount:core@prod-proj.iam.gserviceaccount.com"
+  }
+]

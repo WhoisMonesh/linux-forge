@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/bak.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/bak.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: bak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/bak.md",
+    "contains": "Runbook: bak"
+  }
+]

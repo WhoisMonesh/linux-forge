@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/metrics-flush exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/metrics-flush"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 * * * * root /usr/local/bin/metrics-fl",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/metrics-flush",
+    "contains": "0 * * * * root /usr/local/bin/metrics-flush.sh"
+  }
+]

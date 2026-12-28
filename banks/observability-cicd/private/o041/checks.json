@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/worker-jobs.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/worker-jobs.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: worker-jobs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/worker-jobs.yml",
+    "contains": "name: worker-jobs"
+  }
+]

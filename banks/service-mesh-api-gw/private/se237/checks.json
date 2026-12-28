@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/idx.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/idx.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: idx-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/idx.yaml",
+    "contains": "name: idx-svc"
+  }
+]

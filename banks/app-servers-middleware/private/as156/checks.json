@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/graphql.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/graphql.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8656",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/graphql.py",
+    "contains": "8656"
+  }
+]

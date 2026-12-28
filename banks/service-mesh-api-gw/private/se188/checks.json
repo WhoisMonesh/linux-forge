@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/adm.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/adm.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: adm-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/adm.yaml",
+    "contains": "name: adm-svc"
+  }
+]

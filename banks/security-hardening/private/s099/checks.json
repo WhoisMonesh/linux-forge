@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ssh/sshd_config.d/05-empty.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ssh/sshd_config.d/05-empty.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PermitEmptyPasswords no",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ssh/sshd_config.d/05-empty.conf",
+    "contains": "PermitEmptyPasswords no"
+  }
+]

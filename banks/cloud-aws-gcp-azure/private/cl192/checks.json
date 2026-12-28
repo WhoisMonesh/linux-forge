@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/bridge.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/bridge.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgbridgelf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/bridge.bicep",
+    "contains": "stgbridgelf"
+  }
+]

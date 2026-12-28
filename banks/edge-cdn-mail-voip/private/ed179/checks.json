@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/job.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/job.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/job.conf",
+    "contains": "allow_job"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/chat.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/chat.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-chat",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/chat.json",
+    "contains": "cdc-chat"
+  }
+]

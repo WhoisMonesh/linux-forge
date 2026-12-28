@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-notify/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-notify/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/notifyDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-notify/conf/context.xml",
+    "contains": "name=\"jdbc/notifyDS\""
+  }
+]

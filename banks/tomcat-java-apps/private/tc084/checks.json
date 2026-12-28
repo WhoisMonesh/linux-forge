@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-erp/bin/setenv.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-erp/bin/setenv.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -Xmx2304m",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-erp/bin/setenv.sh",
+    "contains": "-Xmx2304m"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/tomcat-erp/bin/setenv.sh"
+  }
+]

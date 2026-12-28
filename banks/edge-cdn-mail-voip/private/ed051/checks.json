@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/idx.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/idx.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains idx.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/idx.cf",
+    "contains": "idx.corp.internal"
+  }
+]

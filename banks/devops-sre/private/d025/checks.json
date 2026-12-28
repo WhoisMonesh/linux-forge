@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/ufw-dump.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/ufw-dump.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ufw status",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/ufw-dump.sh",
+    "contains": "ufw status"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/ufw-dump.sh"
+  }
+]

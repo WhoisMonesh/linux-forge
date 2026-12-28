@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/prom-custom/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/prom-custom/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM prom/prometheus:v2.54.0",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/prom-custom/Dockerfile",
+    "contains": "FROM prom/prometheus:v2.54.0"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/apex.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/apex.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:apex')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/apex.py",
+    "contains": "import sys; print('ok:apex')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/apex.py"
+  }
+]

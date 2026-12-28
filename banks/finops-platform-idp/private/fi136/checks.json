@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/blob.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/blob.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: blob-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/blob.yaml",
+    "contains": "name: blob-scale"
+  }
+]

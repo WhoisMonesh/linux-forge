@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:sec-acl:r",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/findings.json",
+    "contains": "u:sec-acl:r"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/finops/cli.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/finops/cli.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains team: cli",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/finops/cli.yaml",
+    "contains": "team: cli"
+  }
+]

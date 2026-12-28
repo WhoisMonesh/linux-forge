@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/conf-available/rewrite-invoice.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/rewrite-invoice.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains https://invoice.corp.internal/",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/conf-available/rewrite-invoice.conf",
+    "contains": "https://invoice.corp.internal/"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/api-availability.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/api-availability.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 99.95%",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/api-availability.md",
+    "contains": "99.95%"
+  }
+]

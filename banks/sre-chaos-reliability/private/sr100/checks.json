@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/loadtest/k6/flag.js exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/loadtest/k6/flag.js"
+  },
+  {
+    "id": "body",
+    "desc": "Contains http://localhost/flag",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/loadtest/k6/flag.js",
+    "contains": "http://localhost/flag"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/flow.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/flow.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains flow-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/flow.json",
+    "contains": "flow-app"
+  }
+]

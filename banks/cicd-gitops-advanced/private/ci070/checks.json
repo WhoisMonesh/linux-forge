@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/atlas/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/atlas/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-atlas",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/atlas/Jenkinsfile",
+    "contains": "Build-atlas"
+  }
+]

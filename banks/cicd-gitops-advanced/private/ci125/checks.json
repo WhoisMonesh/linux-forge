@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/epsilon.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/epsilon.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: epsilon",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/epsilon.yaml",
+    "contains": "name: epsilon"
+  }
+]

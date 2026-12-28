@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/inv.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/inv.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe inv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/inv.rules",
+    "contains": "Probe inv"
+  }
+]

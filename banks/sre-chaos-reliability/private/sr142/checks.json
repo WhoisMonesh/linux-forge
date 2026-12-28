@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/cdn.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/cdn.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/cdn.yaml",
+    "contains": "service: cdn"
+  }
+]

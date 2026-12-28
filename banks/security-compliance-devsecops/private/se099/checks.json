@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/fin.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/fin.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-fin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/fin.yaml",
+    "contains": "name: enforce-fin"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/fed.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/fed.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: fed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/fed.md",
+    "contains": "Runbook: fed"
+  }
+]

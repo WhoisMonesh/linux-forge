@@ -1,0 +1,4228 @@
+{
+  "id": "cloud-aws-gcp-azure",
+  "title": "Cloud Engineering (AWS, GCP & Azure)",
+  "certification": "CLOUD",
+  "track": "Cloud",
+  "level": "advanced",
+  "description": "300 unique practical labs covering AWS IAM & S3 policies, GCP IAM/service accounts, Azure Bicep storage/AKS, and Cloud-Init VM bootstrap configs.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "AWS IAM & Security": 20,
+    "AWS Storage & Compute": 20,
+    "GCP IAM, GKE & Storage": 20,
+    "Azure RBAC, AKS & Blob": 20,
+    "Cloud-Init & Automation": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "cloud-ops-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "cl001",
+      "title": "AWS IAM Least-Privilege Policy for alpha",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl002",
+      "title": "AWS IAM Least-Privilege Policy for beta",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl003",
+      "title": "AWS IAM Least-Privilege Policy for gamma",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl004",
+      "title": "AWS IAM Least-Privilege Policy for delta",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl005",
+      "title": "AWS IAM Least-Privilege Policy for epsilon",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl006",
+      "title": "AWS IAM Least-Privilege Policy for zeta",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl007",
+      "title": "AWS IAM Least-Privilege Policy for theta",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl008",
+      "title": "AWS IAM Least-Privilege Policy for omega",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl009",
+      "title": "AWS IAM Least-Privilege Policy for apex",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl010",
+      "title": "AWS IAM Least-Privilege Policy for atlas",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl011",
+      "title": "AWS IAM Least-Privilege Policy for beacon",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl012",
+      "title": "AWS IAM Least-Privilege Policy for bridge",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl013",
+      "title": "AWS IAM Least-Privilege Policy for carbon",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl014",
+      "title": "AWS IAM Least-Privilege Policy for cedar",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl015",
+      "title": "AWS IAM Least-Privilege Policy for cipher",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl016",
+      "title": "AWS IAM Least-Privilege Policy for cloud",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl017",
+      "title": "AWS IAM Least-Privilege Policy for cobalt",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl018",
+      "title": "AWS IAM Least-Privilege Policy for comet",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl019",
+      "title": "AWS IAM Least-Privilege Policy for core",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl020",
+      "title": "AWS IAM Least-Privilege Policy for crown",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl021",
+      "title": "AWS IAM Least-Privilege Policy for drift",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl022",
+      "title": "AWS IAM Least-Privilege Policy for echo",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl023",
+      "title": "AWS IAM Least-Privilege Policy for edge",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl024",
+      "title": "AWS IAM Least-Privilege Policy for ember",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl025",
+      "title": "AWS IAM Least-Privilege Policy for falcon",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl026",
+      "title": "AWS IAM Least-Privilege Policy for fiber",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl027",
+      "title": "AWS IAM Least-Privilege Policy for flare",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl028",
+      "title": "AWS IAM Least-Privilege Policy for forge",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl029",
+      "title": "AWS IAM Least-Privilege Policy for frost",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl030",
+      "title": "AWS IAM Least-Privilege Policy for fusion",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl031",
+      "title": "AWS IAM Least-Privilege Policy for glide",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl032",
+      "title": "AWS IAM Least-Privilege Policy for granite",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl033",
+      "title": "AWS IAM Least-Privilege Policy for harbor",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl034",
+      "title": "AWS IAM Least-Privilege Policy for helix",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl035",
+      "title": "AWS IAM Least-Privilege Policy for horizon",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl036",
+      "title": "AWS IAM Least-Privilege Policy for iron",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl037",
+      "title": "AWS IAM Least-Privilege Policy for jade",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl038",
+      "title": "AWS IAM Least-Privilege Policy for jet",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl039",
+      "title": "AWS IAM Least-Privilege Policy for kernel",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl040",
+      "title": "AWS IAM Least-Privilege Policy for kite",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl041",
+      "title": "AWS IAM Least-Privilege Policy for lantern",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl042",
+      "title": "AWS IAM Least-Privilege Policy for lattice",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl043",
+      "title": "AWS IAM Least-Privilege Policy for legacy",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl044",
+      "title": "AWS IAM Least-Privilege Policy for lens",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl045",
+      "title": "AWS IAM Least-Privilege Policy for lunar",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl046",
+      "title": "AWS IAM Least-Privilege Policy for matrix",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl047",
+      "title": "AWS IAM Least-Privilege Policy for meadow",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl048",
+      "title": "AWS IAM Least-Privilege Policy for mercury",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl049",
+      "title": "AWS IAM Least-Privilege Policy for mesh",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl050",
+      "title": "AWS IAM Least-Privilege Policy for meteor",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl051",
+      "title": "AWS IAM Least-Privilege Policy for nexus",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl052",
+      "title": "AWS IAM Least-Privilege Policy for nimbus",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl053",
+      "title": "AWS IAM Least-Privilege Policy for node",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl054",
+      "title": "AWS IAM Least-Privilege Policy for nova",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl055",
+      "title": "AWS IAM Least-Privilege Policy for oasis",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl056",
+      "title": "AWS IAM Least-Privilege Policy for onyx",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl057",
+      "title": "AWS IAM Least-Privilege Policy for orbit",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl058",
+      "title": "AWS IAM Least-Privilege Policy for origin",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl059",
+      "title": "AWS IAM Least-Privilege Policy for oxide",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl060",
+      "title": "AWS IAM Least-Privilege Policy for peak",
+      "domain": "AWS IAM & Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl061",
+      "title": "AWS S3 Lifecycle Policy for alpha-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl062",
+      "title": "AWS S3 Lifecycle Policy for beta-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl063",
+      "title": "AWS S3 Lifecycle Policy for gamma-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl064",
+      "title": "AWS S3 Lifecycle Policy for delta-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl065",
+      "title": "AWS S3 Lifecycle Policy for epsilon-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl066",
+      "title": "AWS S3 Lifecycle Policy for zeta-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl067",
+      "title": "AWS S3 Lifecycle Policy for theta-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl068",
+      "title": "AWS S3 Lifecycle Policy for omega-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl069",
+      "title": "AWS S3 Lifecycle Policy for apex-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl070",
+      "title": "AWS S3 Lifecycle Policy for atlas-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl071",
+      "title": "AWS S3 Lifecycle Policy for beacon-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl072",
+      "title": "AWS S3 Lifecycle Policy for bridge-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl073",
+      "title": "AWS S3 Lifecycle Policy for carbon-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl074",
+      "title": "AWS S3 Lifecycle Policy for cedar-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl075",
+      "title": "AWS S3 Lifecycle Policy for cipher-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl076",
+      "title": "AWS S3 Lifecycle Policy for cloud-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl077",
+      "title": "AWS S3 Lifecycle Policy for cobalt-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl078",
+      "title": "AWS S3 Lifecycle Policy for comet-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl079",
+      "title": "AWS S3 Lifecycle Policy for core-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl080",
+      "title": "AWS S3 Lifecycle Policy for crown-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl081",
+      "title": "AWS S3 Lifecycle Policy for drift-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl082",
+      "title": "AWS S3 Lifecycle Policy for echo-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl083",
+      "title": "AWS S3 Lifecycle Policy for edge-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl084",
+      "title": "AWS S3 Lifecycle Policy for ember-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl085",
+      "title": "AWS S3 Lifecycle Policy for falcon-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl086",
+      "title": "AWS S3 Lifecycle Policy for fiber-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl087",
+      "title": "AWS S3 Lifecycle Policy for flare-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl088",
+      "title": "AWS S3 Lifecycle Policy for forge-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl089",
+      "title": "AWS S3 Lifecycle Policy for frost-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl090",
+      "title": "AWS S3 Lifecycle Policy for fusion-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl091",
+      "title": "AWS S3 Lifecycle Policy for glide-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl092",
+      "title": "AWS S3 Lifecycle Policy for granite-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl093",
+      "title": "AWS S3 Lifecycle Policy for harbor-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl094",
+      "title": "AWS S3 Lifecycle Policy for helix-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl095",
+      "title": "AWS S3 Lifecycle Policy for horizon-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl096",
+      "title": "AWS S3 Lifecycle Policy for iron-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl097",
+      "title": "AWS S3 Lifecycle Policy for jade-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl098",
+      "title": "AWS S3 Lifecycle Policy for jet-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl099",
+      "title": "AWS S3 Lifecycle Policy for kernel-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl100",
+      "title": "AWS S3 Lifecycle Policy for kite-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl101",
+      "title": "AWS S3 Lifecycle Policy for lantern-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl102",
+      "title": "AWS S3 Lifecycle Policy for lattice-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl103",
+      "title": "AWS S3 Lifecycle Policy for legacy-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl104",
+      "title": "AWS S3 Lifecycle Policy for lens-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl105",
+      "title": "AWS S3 Lifecycle Policy for lunar-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl106",
+      "title": "AWS S3 Lifecycle Policy for matrix-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl107",
+      "title": "AWS S3 Lifecycle Policy for meadow-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl108",
+      "title": "AWS S3 Lifecycle Policy for mercury-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl109",
+      "title": "AWS S3 Lifecycle Policy for mesh-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl110",
+      "title": "AWS S3 Lifecycle Policy for meteor-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl111",
+      "title": "AWS S3 Lifecycle Policy for nexus-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl112",
+      "title": "AWS S3 Lifecycle Policy for nimbus-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl113",
+      "title": "AWS S3 Lifecycle Policy for node-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl114",
+      "title": "AWS S3 Lifecycle Policy for nova-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl115",
+      "title": "AWS S3 Lifecycle Policy for oasis-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl116",
+      "title": "AWS S3 Lifecycle Policy for onyx-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl117",
+      "title": "AWS S3 Lifecycle Policy for orbit-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl118",
+      "title": "AWS S3 Lifecycle Policy for origin-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl119",
+      "title": "AWS S3 Lifecycle Policy for oxide-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl120",
+      "title": "AWS S3 Lifecycle Policy for peak-logs",
+      "domain": "AWS Storage & Compute",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl121",
+      "title": "GCP IAM Role Binding Spec for alpha",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl122",
+      "title": "GCP IAM Role Binding Spec for beta",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl123",
+      "title": "GCP IAM Role Binding Spec for gamma",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl124",
+      "title": "GCP IAM Role Binding Spec for delta",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl125",
+      "title": "GCP IAM Role Binding Spec for epsilon",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl126",
+      "title": "GCP IAM Role Binding Spec for zeta",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl127",
+      "title": "GCP IAM Role Binding Spec for theta",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl128",
+      "title": "GCP IAM Role Binding Spec for omega",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl129",
+      "title": "GCP IAM Role Binding Spec for apex",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl130",
+      "title": "GCP IAM Role Binding Spec for atlas",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl131",
+      "title": "GCP IAM Role Binding Spec for beacon",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl132",
+      "title": "GCP IAM Role Binding Spec for bridge",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl133",
+      "title": "GCP IAM Role Binding Spec for carbon",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl134",
+      "title": "GCP IAM Role Binding Spec for cedar",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl135",
+      "title": "GCP IAM Role Binding Spec for cipher",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl136",
+      "title": "GCP IAM Role Binding Spec for cloud",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl137",
+      "title": "GCP IAM Role Binding Spec for cobalt",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl138",
+      "title": "GCP IAM Role Binding Spec for comet",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl139",
+      "title": "GCP IAM Role Binding Spec for core",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl140",
+      "title": "GCP IAM Role Binding Spec for crown",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl141",
+      "title": "GCP IAM Role Binding Spec for drift",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl142",
+      "title": "GCP IAM Role Binding Spec for echo",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl143",
+      "title": "GCP IAM Role Binding Spec for edge",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl144",
+      "title": "GCP IAM Role Binding Spec for ember",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl145",
+      "title": "GCP IAM Role Binding Spec for falcon",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl146",
+      "title": "GCP IAM Role Binding Spec for fiber",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl147",
+      "title": "GCP IAM Role Binding Spec for flare",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl148",
+      "title": "GCP IAM Role Binding Spec for forge",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl149",
+      "title": "GCP IAM Role Binding Spec for frost",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl150",
+      "title": "GCP IAM Role Binding Spec for fusion",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl151",
+      "title": "GCP IAM Role Binding Spec for glide",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl152",
+      "title": "GCP IAM Role Binding Spec for granite",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl153",
+      "title": "GCP IAM Role Binding Spec for harbor",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl154",
+      "title": "GCP IAM Role Binding Spec for helix",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl155",
+      "title": "GCP IAM Role Binding Spec for horizon",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl156",
+      "title": "GCP IAM Role Binding Spec for iron",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl157",
+      "title": "GCP IAM Role Binding Spec for jade",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl158",
+      "title": "GCP IAM Role Binding Spec for jet",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl159",
+      "title": "GCP IAM Role Binding Spec for kernel",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl160",
+      "title": "GCP IAM Role Binding Spec for kite",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl161",
+      "title": "GCP IAM Role Binding Spec for lantern",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl162",
+      "title": "GCP IAM Role Binding Spec for lattice",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl163",
+      "title": "GCP IAM Role Binding Spec for legacy",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl164",
+      "title": "GCP IAM Role Binding Spec for lens",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl165",
+      "title": "GCP IAM Role Binding Spec for lunar",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl166",
+      "title": "GCP IAM Role Binding Spec for matrix",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl167",
+      "title": "GCP IAM Role Binding Spec for meadow",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl168",
+      "title": "GCP IAM Role Binding Spec for mercury",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl169",
+      "title": "GCP IAM Role Binding Spec for mesh",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl170",
+      "title": "GCP IAM Role Binding Spec for meteor",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl171",
+      "title": "GCP IAM Role Binding Spec for nexus",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl172",
+      "title": "GCP IAM Role Binding Spec for nimbus",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl173",
+      "title": "GCP IAM Role Binding Spec for node",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl174",
+      "title": "GCP IAM Role Binding Spec for nova",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl175",
+      "title": "GCP IAM Role Binding Spec for oasis",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl176",
+      "title": "GCP IAM Role Binding Spec for onyx",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl177",
+      "title": "GCP IAM Role Binding Spec for orbit",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl178",
+      "title": "GCP IAM Role Binding Spec for origin",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl179",
+      "title": "GCP IAM Role Binding Spec for oxide",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl180",
+      "title": "GCP IAM Role Binding Spec for peak",
+      "domain": "GCP IAM, GKE & Storage",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl181",
+      "title": "Azure ARM/Bicep Storage Spec for alpha",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl182",
+      "title": "Azure ARM/Bicep Storage Spec for beta",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl183",
+      "title": "Azure ARM/Bicep Storage Spec for gamma",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl184",
+      "title": "Azure ARM/Bicep Storage Spec for delta",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl185",
+      "title": "Azure ARM/Bicep Storage Spec for epsilon",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl186",
+      "title": "Azure ARM/Bicep Storage Spec for zeta",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl187",
+      "title": "Azure ARM/Bicep Storage Spec for theta",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl188",
+      "title": "Azure ARM/Bicep Storage Spec for omega",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl189",
+      "title": "Azure ARM/Bicep Storage Spec for apex",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl190",
+      "title": "Azure ARM/Bicep Storage Spec for atlas",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl191",
+      "title": "Azure ARM/Bicep Storage Spec for beacon",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl192",
+      "title": "Azure ARM/Bicep Storage Spec for bridge",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl193",
+      "title": "Azure ARM/Bicep Storage Spec for carbon",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl194",
+      "title": "Azure ARM/Bicep Storage Spec for cedar",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl195",
+      "title": "Azure ARM/Bicep Storage Spec for cipher",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl196",
+      "title": "Azure ARM/Bicep Storage Spec for cloud",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl197",
+      "title": "Azure ARM/Bicep Storage Spec for cobalt",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl198",
+      "title": "Azure ARM/Bicep Storage Spec for comet",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl199",
+      "title": "Azure ARM/Bicep Storage Spec for core",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl200",
+      "title": "Azure ARM/Bicep Storage Spec for crown",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl201",
+      "title": "Azure ARM/Bicep Storage Spec for drift",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl202",
+      "title": "Azure ARM/Bicep Storage Spec for echo",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl203",
+      "title": "Azure ARM/Bicep Storage Spec for edge",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl204",
+      "title": "Azure ARM/Bicep Storage Spec for ember",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl205",
+      "title": "Azure ARM/Bicep Storage Spec for falcon",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl206",
+      "title": "Azure ARM/Bicep Storage Spec for fiber",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl207",
+      "title": "Azure ARM/Bicep Storage Spec for flare",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl208",
+      "title": "Azure ARM/Bicep Storage Spec for forge",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl209",
+      "title": "Azure ARM/Bicep Storage Spec for frost",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl210",
+      "title": "Azure ARM/Bicep Storage Spec for fusion",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl211",
+      "title": "Azure ARM/Bicep Storage Spec for glide",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl212",
+      "title": "Azure ARM/Bicep Storage Spec for granite",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl213",
+      "title": "Azure ARM/Bicep Storage Spec for harbor",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl214",
+      "title": "Azure ARM/Bicep Storage Spec for helix",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl215",
+      "title": "Azure ARM/Bicep Storage Spec for horizon",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl216",
+      "title": "Azure ARM/Bicep Storage Spec for iron",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl217",
+      "title": "Azure ARM/Bicep Storage Spec for jade",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl218",
+      "title": "Azure ARM/Bicep Storage Spec for jet",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl219",
+      "title": "Azure ARM/Bicep Storage Spec for kernel",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl220",
+      "title": "Azure ARM/Bicep Storage Spec for kite",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl221",
+      "title": "Azure ARM/Bicep Storage Spec for lantern",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl222",
+      "title": "Azure ARM/Bicep Storage Spec for lattice",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl223",
+      "title": "Azure ARM/Bicep Storage Spec for legacy",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl224",
+      "title": "Azure ARM/Bicep Storage Spec for lens",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl225",
+      "title": "Azure ARM/Bicep Storage Spec for lunar",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl226",
+      "title": "Azure ARM/Bicep Storage Spec for matrix",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl227",
+      "title": "Azure ARM/Bicep Storage Spec for meadow",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl228",
+      "title": "Azure ARM/Bicep Storage Spec for mercury",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl229",
+      "title": "Azure ARM/Bicep Storage Spec for mesh",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl230",
+      "title": "Azure ARM/Bicep Storage Spec for meteor",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl231",
+      "title": "Azure ARM/Bicep Storage Spec for nexus",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl232",
+      "title": "Azure ARM/Bicep Storage Spec for nimbus",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl233",
+      "title": "Azure ARM/Bicep Storage Spec for node",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl234",
+      "title": "Azure ARM/Bicep Storage Spec for nova",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl235",
+      "title": "Azure ARM/Bicep Storage Spec for oasis",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl236",
+      "title": "Azure ARM/Bicep Storage Spec for onyx",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl237",
+      "title": "Azure ARM/Bicep Storage Spec for orbit",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl238",
+      "title": "Azure ARM/Bicep Storage Spec for origin",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl239",
+      "title": "Azure ARM/Bicep Storage Spec for oxide",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl240",
+      "title": "Azure ARM/Bicep Storage Spec for peak",
+      "domain": "Azure RBAC, AKS & Blob",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl241",
+      "title": "Cloud-Init Bootstrap User-Data for alpha",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl242",
+      "title": "Cloud-Init Bootstrap User-Data for beta",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl243",
+      "title": "Cloud-Init Bootstrap User-Data for gamma",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl244",
+      "title": "Cloud-Init Bootstrap User-Data for delta",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl245",
+      "title": "Cloud-Init Bootstrap User-Data for epsilon",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl246",
+      "title": "Cloud-Init Bootstrap User-Data for zeta",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl247",
+      "title": "Cloud-Init Bootstrap User-Data for theta",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl248",
+      "title": "Cloud-Init Bootstrap User-Data for omega",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl249",
+      "title": "Cloud-Init Bootstrap User-Data for apex",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl250",
+      "title": "Cloud-Init Bootstrap User-Data for atlas",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl251",
+      "title": "Cloud-Init Bootstrap User-Data for beacon",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl252",
+      "title": "Cloud-Init Bootstrap User-Data for bridge",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl253",
+      "title": "Cloud-Init Bootstrap User-Data for carbon",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl254",
+      "title": "Cloud-Init Bootstrap User-Data for cedar",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl255",
+      "title": "Cloud-Init Bootstrap User-Data for cipher",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl256",
+      "title": "Cloud-Init Bootstrap User-Data for cloud",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl257",
+      "title": "Cloud-Init Bootstrap User-Data for cobalt",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl258",
+      "title": "Cloud-Init Bootstrap User-Data for comet",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl259",
+      "title": "Cloud-Init Bootstrap User-Data for core",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl260",
+      "title": "Cloud-Init Bootstrap User-Data for crown",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl261",
+      "title": "Cloud-Init Bootstrap User-Data for drift",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl262",
+      "title": "Cloud-Init Bootstrap User-Data for echo",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl263",
+      "title": "Cloud-Init Bootstrap User-Data for edge",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl264",
+      "title": "Cloud-Init Bootstrap User-Data for ember",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl265",
+      "title": "Cloud-Init Bootstrap User-Data for falcon",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl266",
+      "title": "Cloud-Init Bootstrap User-Data for fiber",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl267",
+      "title": "Cloud-Init Bootstrap User-Data for flare",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl268",
+      "title": "Cloud-Init Bootstrap User-Data for forge",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl269",
+      "title": "Cloud-Init Bootstrap User-Data for frost",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl270",
+      "title": "Cloud-Init Bootstrap User-Data for fusion",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl271",
+      "title": "Cloud-Init Bootstrap User-Data for glide",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl272",
+      "title": "Cloud-Init Bootstrap User-Data for granite",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl273",
+      "title": "Cloud-Init Bootstrap User-Data for harbor",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl274",
+      "title": "Cloud-Init Bootstrap User-Data for helix",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl275",
+      "title": "Cloud-Init Bootstrap User-Data for horizon",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl276",
+      "title": "Cloud-Init Bootstrap User-Data for iron",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl277",
+      "title": "Cloud-Init Bootstrap User-Data for jade",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl278",
+      "title": "Cloud-Init Bootstrap User-Data for jet",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl279",
+      "title": "Cloud-Init Bootstrap User-Data for kernel",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl280",
+      "title": "Cloud-Init Bootstrap User-Data for kite",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl281",
+      "title": "Cloud-Init Bootstrap User-Data for lantern",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl282",
+      "title": "Cloud-Init Bootstrap User-Data for lattice",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl283",
+      "title": "Cloud-Init Bootstrap User-Data for legacy",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl284",
+      "title": "Cloud-Init Bootstrap User-Data for lens",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl285",
+      "title": "Cloud-Init Bootstrap User-Data for lunar",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl286",
+      "title": "Cloud-Init Bootstrap User-Data for matrix",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl287",
+      "title": "Cloud-Init Bootstrap User-Data for meadow",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl288",
+      "title": "Cloud-Init Bootstrap User-Data for mercury",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl289",
+      "title": "Cloud-Init Bootstrap User-Data for mesh",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl290",
+      "title": "Cloud-Init Bootstrap User-Data for meteor",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl291",
+      "title": "Cloud-Init Bootstrap User-Data for nexus",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl292",
+      "title": "Cloud-Init Bootstrap User-Data for nimbus",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl293",
+      "title": "Cloud-Init Bootstrap User-Data for node",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl294",
+      "title": "Cloud-Init Bootstrap User-Data for nova",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl295",
+      "title": "Cloud-Init Bootstrap User-Data for oasis",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl296",
+      "title": "Cloud-Init Bootstrap User-Data for onyx",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl297",
+      "title": "Cloud-Init Bootstrap User-Data for orbit",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl298",
+      "title": "Cloud-Init Bootstrap User-Data for origin",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl299",
+      "title": "Cloud-Init Bootstrap User-Data for oxide",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "id": "cl300",
+      "title": "Cloud-Init Bootstrap User-Data for peak",
+      "domain": "Cloud-Init & Automation",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "AWS / GCP / Azure Docs",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    }
+  ]
+}

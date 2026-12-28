@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/cms.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/cms.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-cms",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/cms.yaml",
+    "contains": "name: kill-cms"
+  }
+]

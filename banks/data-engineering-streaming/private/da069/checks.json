@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/spark/run-auth.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/spark/run-auth.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains --name auth-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/spark/run-auth.sh",
+    "contains": "--name auth-job"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/data/spark/run-auth.sh"
+  }
+]

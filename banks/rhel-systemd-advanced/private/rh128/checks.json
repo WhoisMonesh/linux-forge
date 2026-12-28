@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-api.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-api.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice api",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-api.slice",
+    "contains": "Description=Slice api"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/hsts.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/hsts.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Strict-Transport-Security",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/hsts.conf",
+    "contains": "Strict-Transport-Security"
+  }
+]

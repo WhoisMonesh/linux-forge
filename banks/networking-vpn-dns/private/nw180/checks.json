@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-peak.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-peak.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51879",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-peak.conf",
+    "contains": "ListenPort = 51879"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-peak.conf",
+    "mode": "0600"
+  }
+]

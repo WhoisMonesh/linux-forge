@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/nova.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/nova.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains nova.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/nova.corefile",
+    "contains": "nova.local:53"
+  }
+]

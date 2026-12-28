@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/blob.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/blob.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/blob",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/blob.conf",
+    "contains": "/run/blob"
+  }
+]

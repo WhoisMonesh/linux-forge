@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/helix.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/helix.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: helix",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/helix.yaml",
+    "contains": "name: helix"
+  }
+]

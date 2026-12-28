@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-graphql/conf/tomcat-users.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-graphql/conf/tomcat-users.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains username=\"deploy-graphql\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-graphql/conf/tomcat-users.xml",
+    "contains": "username=\"deploy-graphql\""
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/opt/tomcat-graphql/conf/tomcat-users.xml",
+    "mode": "0600"
+  }
+]

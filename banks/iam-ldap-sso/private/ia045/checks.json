@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/grpc.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/grpc.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=grpc,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/grpc.ldif",
+    "contains": "uid=grpc,ou=users"
+  }
+]

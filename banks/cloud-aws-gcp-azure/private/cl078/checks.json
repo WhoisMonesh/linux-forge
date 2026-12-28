@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/aws/s3/comet-lifecycle.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/aws/s3/comet-lifecycle.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains expire-comet",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/aws/s3/comet-lifecycle.json",
+    "contains": "expire-comet"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/matrix/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/matrix/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-matrix",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/matrix/Jenkinsfile",
+    "contains": "Build-matrix"
+  }
+]

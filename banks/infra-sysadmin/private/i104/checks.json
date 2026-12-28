@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "vm.overcommit_memory=1",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "vm.overcommit_memory",
+    "equals": "1"
+  }
+]

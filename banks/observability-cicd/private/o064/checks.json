@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/blue-green-cutover.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/blue-green-cutover.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: blue-green-cutover",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/blue-green-cutover.yml",
+    "contains": "name: blue-green-cutover"
+  }
+]

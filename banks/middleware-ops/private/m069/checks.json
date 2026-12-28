@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/proxybuf.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/proxybuf.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains proxy_buffer_size 128k;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/proxybuf.conf",
+    "contains": "proxy_buffer_size 128k;"
+  }
+]

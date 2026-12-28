@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/exports.d/job.exports exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/exports.d/job.exports"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /srv/nfs/job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/exports.d/job.exports",
+    "contains": "/srv/nfs/job"
+  }
+]

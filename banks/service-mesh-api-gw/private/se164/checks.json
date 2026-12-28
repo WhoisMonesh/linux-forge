@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/form.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/form.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: form_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/form.yaml",
+    "contains": "name: form_cluster"
+  }
+]

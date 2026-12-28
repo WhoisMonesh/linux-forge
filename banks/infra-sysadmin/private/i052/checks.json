@@ -1,0 +1,10 @@
+[
+  {
+    "id": "h",
+    "desc": "/etc/hosts maps redis2.internal",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/etc/hosts",
+    "contains": "10.20.30.122 redis2.internal"
+  }
+]

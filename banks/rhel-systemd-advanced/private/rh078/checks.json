@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-calc.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-calc.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/calc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-calc.path",
+    "contains": "PathChanged=/opt/watch/calc"
+  }
+]

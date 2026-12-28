@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group frontend exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "frontend"
+  },
+  {
+    "id": "u",
+    "desc": "User ines-web exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "ines-web"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "ines-web",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "ines-web in frontend",
+    "kind": "user_group",
+    "points": 2,
+    "user": "ines-web",
+    "group": "frontend"
+  },
+  {
+    "id": "sp",
+    "desc": "ines-web in www-data",
+    "kind": "user_group",
+    "points": 1,
+    "user": "ines-web",
+    "group": "www-data"
+  }
+]

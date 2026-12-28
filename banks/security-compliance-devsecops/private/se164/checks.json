@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/falco/rules.d/form.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/falco/rules.d/form.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Detect form Shell",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/falco/rules.d/form.yaml",
+    "contains": "Detect form Shell"
+  }
+]

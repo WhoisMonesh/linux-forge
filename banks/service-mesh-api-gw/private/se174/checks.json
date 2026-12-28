@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/iam.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/iam.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: iam_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/iam.yaml",
+    "contains": "name: iam_cluster"
+  }
+]

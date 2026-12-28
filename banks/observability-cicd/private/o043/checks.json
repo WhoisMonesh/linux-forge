@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/backup-logs.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/backup-logs.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: backup-logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/backup-logs.yml",
+    "contains": "name: backup-logs"
+  }
+]

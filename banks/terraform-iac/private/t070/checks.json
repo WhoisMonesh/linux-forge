@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/bastion/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/bastion/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"bastion\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/bastion/main.tf",
+    "contains": "module \"bastion\""
+  }
+]

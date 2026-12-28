@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/azure/nova.bicep exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/azure/nova.bicep"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stgnovalf",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/azure/nova.bicep",
+    "contains": "stgnovalf"
+  }
+]

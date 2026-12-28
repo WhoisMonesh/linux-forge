@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/vars/bucket_versioning.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/vars/bucket_versioning.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains variable \"bucket_versioning\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/vars/bucket_versioning.tf",
+    "contains": "variable \"bucket_versioning\""
+  }
+]

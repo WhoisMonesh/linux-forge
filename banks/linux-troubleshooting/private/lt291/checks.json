@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed INVALID_CRON",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/etc/cron.d/fix-legacy",
+    "contains": "INVALID_CRON",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Fixed to 0 * * * *",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/etc/cron.d/fix-legacy",
+    "contains": "0 * * * *"
+  }
+]

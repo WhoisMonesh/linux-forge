@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/fed.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/fed.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FED.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/fed.conf",
+    "contains": "FED.INTERNAL"
+  }
+]

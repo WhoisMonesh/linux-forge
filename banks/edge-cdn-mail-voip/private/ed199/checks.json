@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cloudflared/conf.d/boot.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cloudflared/conf.d/boot.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains boot.edge.example.com",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cloudflared/conf.d/boot.yml",
+    "contains": "boot.edge.example.com"
+  }
+]

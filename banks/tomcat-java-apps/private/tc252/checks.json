@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/tomcat-catalog.service exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-catalog.service"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Apache Tomcat for catalog",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-catalog.service",
+    "contains": "Description=Apache Tomcat for catalog"
+  }
+]

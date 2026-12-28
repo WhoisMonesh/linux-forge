@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pm2/geo.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pm2/geo.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8735",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pm2/geo.json",
+    "contains": "8735"
+  }
+]

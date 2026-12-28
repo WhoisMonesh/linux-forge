@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-app.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-app.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"app\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-app.rules",
+    "contains": "ID_SERIAL}==\"app\""
+  }
+]

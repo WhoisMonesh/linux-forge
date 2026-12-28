@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group backups exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "backups"
+  },
+  {
+    "id": "u",
+    "desc": "User liam-bkp exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "liam-bkp"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /usr/sbin/nologin",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "liam-bkp",
+    "shell": "/usr/sbin/nologin"
+  },
+  {
+    "id": "m",
+    "desc": "liam-bkp in backups",
+    "kind": "user_group",
+    "points": 2,
+    "user": "liam-bkp",
+    "group": "backups"
+  }
+]

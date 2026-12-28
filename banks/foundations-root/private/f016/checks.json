@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group audit exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "audit"
+  },
+  {
+    "id": "u",
+    "desc": "User priya-aud exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "priya-aud"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "priya-aud",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "priya-aud in audit",
+    "kind": "user_group",
+    "points": 2,
+    "user": "priya-aud",
+    "group": "audit"
+  }
+]

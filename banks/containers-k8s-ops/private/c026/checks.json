@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/api-redis/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/api-redis/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains api-redis:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/api-redis/docker-compose.yml",
+    "contains": "api-redis:"
+  }
+]

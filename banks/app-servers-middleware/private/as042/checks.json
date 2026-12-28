@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/traefik/dynamic/admin.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/traefik/dynamic/admin.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8542",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/traefik/dynamic/admin.yml",
+    "contains": "8542"
+  }
+]

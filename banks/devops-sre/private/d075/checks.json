@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container promo-web running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "promo-web"
+  }
+]

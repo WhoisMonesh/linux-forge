@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/sudoers.d/tls-renew exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/sudoers.d/tls-renew"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tls-renew ALL=(ALL) NOPASSWD:/usr/bin/op",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/sudoers.d/tls-renew",
+    "contains": "tls-renew ALL=(ALL) NOPASSWD:/usr/bin/openssl"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0440",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/sudoers.d/tls-renew",
+    "mode": "0440"
+  }
+]

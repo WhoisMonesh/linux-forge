@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/drift.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/drift.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:drift@prod-proj.iam.gservic",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/drift.yaml",
+    "contains": "serviceAccount:drift@prod-proj.iam.gserviceaccount.com"
+  }
+]

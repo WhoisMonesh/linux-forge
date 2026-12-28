@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/cart.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/cart.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cart-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/cart.yaml",
+    "contains": "name: cart-scale"
+  }
+]

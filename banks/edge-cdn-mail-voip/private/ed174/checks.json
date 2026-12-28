@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/squid/conf.d/iam.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/squid/conf.d/iam.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains allow_iam",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/squid/conf.d/iam.conf",
+    "contains": "allow_iam"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-falcon.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-falcon.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51844",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-falcon.conf",
+    "contains": "ListenPort = 51844"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-falcon.conf",
+    "mode": "0600"
+  }
+]

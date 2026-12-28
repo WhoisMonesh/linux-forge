@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/resources/google_container_cluster_gke.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/resources/google_container_cluster_gke.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains resource \"google_container_cluster\" \"gke",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/resources/google_container_cluster_gke.tf",
+    "contains": "resource \"google_container_cluster\" \"gke\""
+  }
+]

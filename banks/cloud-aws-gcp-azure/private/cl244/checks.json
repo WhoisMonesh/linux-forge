@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/delta.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/delta.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: delta-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/delta.yaml",
+    "contains": "hostname: delta-node"
+  }
+]

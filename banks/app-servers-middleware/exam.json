@@ -1,0 +1,4507 @@
+{
+  "id": "app-servers-middleware",
+  "title": "App Servers, Proxies & Middleware",
+  "certification": "APPSRV",
+  "track": "Middleware",
+  "level": "advanced",
+  "description": "320 unique practical labs across HAProxy, Traefik, Caddy, Gunicorn, uWSGI, PM2, PHP-FPM pools, and Varnish cache backends.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Load Balancers": 25,
+    "Web Proxies": 15,
+    "Python & Node App Servers": 35,
+    "JVM, PHP & Caching": 25
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "mw-cluster-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "as001",
+      "title": "HAProxy Frontend/Backend: accounts (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as002",
+      "title": "HAProxy Frontend/Backend: admin (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as003",
+      "title": "HAProxy Frontend/Backend: analytics (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as004",
+      "title": "HAProxy Frontend/Backend: api (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as005",
+      "title": "HAProxy Frontend/Backend: assets (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as006",
+      "title": "HAProxy Frontend/Backend: audit (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as007",
+      "title": "HAProxy Frontend/Backend: auth (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as008",
+      "title": "HAProxy Frontend/Backend: billing (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as009",
+      "title": "HAProxy Frontend/Backend: blog (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as010",
+      "title": "HAProxy Frontend/Backend: booking (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as011",
+      "title": "HAProxy Frontend/Backend: cart (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as012",
+      "title": "HAProxy Frontend/Backend: catalog (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as013",
+      "title": "HAProxy Frontend/Backend: cdn (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as014",
+      "title": "HAProxy Frontend/Backend: chat (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as015",
+      "title": "HAProxy Frontend/Backend: checkout (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as016",
+      "title": "HAProxy Frontend/Backend: cms (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as017",
+      "title": "HAProxy Frontend/Backend: config (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as018",
+      "title": "HAProxy Frontend/Backend: crm (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as019",
+      "title": "HAProxy Frontend/Backend: dashboard (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as020",
+      "title": "HAProxy Frontend/Backend: data (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as021",
+      "title": "HAProxy Frontend/Backend: docs (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as022",
+      "title": "HAProxy Frontend/Backend: downloads (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as023",
+      "title": "HAProxy Frontend/Backend: email (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as024",
+      "title": "HAProxy Frontend/Backend: erp (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as025",
+      "title": "HAProxy Frontend/Backend: events (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as026",
+      "title": "HAProxy Frontend/Backend: export (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as027",
+      "title": "HAProxy Frontend/Backend: feed (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as028",
+      "title": "HAProxy Frontend/Backend: files (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as029",
+      "title": "HAProxy Frontend/Backend: finance (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as030",
+      "title": "HAProxy Frontend/Backend: flags (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as031",
+      "title": "HAProxy Frontend/Backend: forms (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as032",
+      "title": "HAProxy Frontend/Backend: forum (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as033",
+      "title": "HAProxy Frontend/Backend: fraud (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as034",
+      "title": "HAProxy Frontend/Backend: gateway (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as035",
+      "title": "HAProxy Frontend/Backend: geo (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as036",
+      "title": "HAProxy Frontend/Backend: graphql (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as037",
+      "title": "HAProxy Frontend/Backend: grpc (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as038",
+      "title": "HAProxy Frontend/Backend: helpdesk (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as039",
+      "title": "HAProxy Frontend/Backend: hr (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as040",
+      "title": "HAProxy Frontend/Backend: identity (haproxy)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as041",
+      "title": "Traefik Dynamic Router: accounts (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as042",
+      "title": "Traefik Dynamic Router: admin (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as043",
+      "title": "Traefik Dynamic Router: analytics (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as044",
+      "title": "Traefik Dynamic Router: api (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as045",
+      "title": "Traefik Dynamic Router: assets (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as046",
+      "title": "Traefik Dynamic Router: audit (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as047",
+      "title": "Traefik Dynamic Router: auth (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as048",
+      "title": "Traefik Dynamic Router: billing (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as049",
+      "title": "Traefik Dynamic Router: blog (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as050",
+      "title": "Traefik Dynamic Router: booking (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as051",
+      "title": "Traefik Dynamic Router: cart (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as052",
+      "title": "Traefik Dynamic Router: catalog (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as053",
+      "title": "Traefik Dynamic Router: cdn (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as054",
+      "title": "Traefik Dynamic Router: chat (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as055",
+      "title": "Traefik Dynamic Router: checkout (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as056",
+      "title": "Traefik Dynamic Router: cms (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as057",
+      "title": "Traefik Dynamic Router: config (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as058",
+      "title": "Traefik Dynamic Router: crm (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as059",
+      "title": "Traefik Dynamic Router: dashboard (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as060",
+      "title": "Traefik Dynamic Router: data (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as061",
+      "title": "Traefik Dynamic Router: docs (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as062",
+      "title": "Traefik Dynamic Router: downloads (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as063",
+      "title": "Traefik Dynamic Router: email (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as064",
+      "title": "Traefik Dynamic Router: erp (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as065",
+      "title": "Traefik Dynamic Router: events (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as066",
+      "title": "Traefik Dynamic Router: export (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as067",
+      "title": "Traefik Dynamic Router: feed (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as068",
+      "title": "Traefik Dynamic Router: files (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as069",
+      "title": "Traefik Dynamic Router: finance (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as070",
+      "title": "Traefik Dynamic Router: flags (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as071",
+      "title": "Traefik Dynamic Router: forms (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as072",
+      "title": "Traefik Dynamic Router: forum (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as073",
+      "title": "Traefik Dynamic Router: fraud (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as074",
+      "title": "Traefik Dynamic Router: gateway (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as075",
+      "title": "Traefik Dynamic Router: geo (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as076",
+      "title": "Traefik Dynamic Router: graphql (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as077",
+      "title": "Traefik Dynamic Router: grpc (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as078",
+      "title": "Traefik Dynamic Router: helpdesk (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as079",
+      "title": "Traefik Dynamic Router: hr (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as080",
+      "title": "Traefik Dynamic Router: identity (traefik)",
+      "domain": "Load Balancers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as081",
+      "title": "Caddy Reverse Proxy: accounts (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as082",
+      "title": "Caddy Reverse Proxy: admin (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as083",
+      "title": "Caddy Reverse Proxy: analytics (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as084",
+      "title": "Caddy Reverse Proxy: api (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as085",
+      "title": "Caddy Reverse Proxy: assets (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as086",
+      "title": "Caddy Reverse Proxy: audit (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as087",
+      "title": "Caddy Reverse Proxy: auth (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as088",
+      "title": "Caddy Reverse Proxy: billing (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as089",
+      "title": "Caddy Reverse Proxy: blog (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as090",
+      "title": "Caddy Reverse Proxy: booking (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as091",
+      "title": "Caddy Reverse Proxy: cart (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as092",
+      "title": "Caddy Reverse Proxy: catalog (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as093",
+      "title": "Caddy Reverse Proxy: cdn (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as094",
+      "title": "Caddy Reverse Proxy: chat (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as095",
+      "title": "Caddy Reverse Proxy: checkout (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as096",
+      "title": "Caddy Reverse Proxy: cms (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as097",
+      "title": "Caddy Reverse Proxy: config (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as098",
+      "title": "Caddy Reverse Proxy: crm (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as099",
+      "title": "Caddy Reverse Proxy: dashboard (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as100",
+      "title": "Caddy Reverse Proxy: data (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as101",
+      "title": "Caddy Reverse Proxy: docs (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as102",
+      "title": "Caddy Reverse Proxy: downloads (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as103",
+      "title": "Caddy Reverse Proxy: email (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as104",
+      "title": "Caddy Reverse Proxy: erp (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as105",
+      "title": "Caddy Reverse Proxy: events (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as106",
+      "title": "Caddy Reverse Proxy: export (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as107",
+      "title": "Caddy Reverse Proxy: feed (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as108",
+      "title": "Caddy Reverse Proxy: files (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as109",
+      "title": "Caddy Reverse Proxy: finance (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as110",
+      "title": "Caddy Reverse Proxy: flags (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as111",
+      "title": "Caddy Reverse Proxy: forms (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as112",
+      "title": "Caddy Reverse Proxy: forum (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as113",
+      "title": "Caddy Reverse Proxy: fraud (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as114",
+      "title": "Caddy Reverse Proxy: gateway (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as115",
+      "title": "Caddy Reverse Proxy: geo (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as116",
+      "title": "Caddy Reverse Proxy: graphql (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as117",
+      "title": "Caddy Reverse Proxy: grpc (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as118",
+      "title": "Caddy Reverse Proxy: helpdesk (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as119",
+      "title": "Caddy Reverse Proxy: hr (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as120",
+      "title": "Caddy Reverse Proxy: identity (caddy)",
+      "domain": "Web Proxies",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as121",
+      "title": "Gunicorn WSGI Worker: accounts (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as122",
+      "title": "Gunicorn WSGI Worker: admin (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as123",
+      "title": "Gunicorn WSGI Worker: analytics (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as124",
+      "title": "Gunicorn WSGI Worker: api (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as125",
+      "title": "Gunicorn WSGI Worker: assets (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as126",
+      "title": "Gunicorn WSGI Worker: audit (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as127",
+      "title": "Gunicorn WSGI Worker: auth (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as128",
+      "title": "Gunicorn WSGI Worker: billing (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as129",
+      "title": "Gunicorn WSGI Worker: blog (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as130",
+      "title": "Gunicorn WSGI Worker: booking (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as131",
+      "title": "Gunicorn WSGI Worker: cart (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as132",
+      "title": "Gunicorn WSGI Worker: catalog (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as133",
+      "title": "Gunicorn WSGI Worker: cdn (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as134",
+      "title": "Gunicorn WSGI Worker: chat (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as135",
+      "title": "Gunicorn WSGI Worker: checkout (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as136",
+      "title": "Gunicorn WSGI Worker: cms (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as137",
+      "title": "Gunicorn WSGI Worker: config (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as138",
+      "title": "Gunicorn WSGI Worker: crm (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as139",
+      "title": "Gunicorn WSGI Worker: dashboard (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as140",
+      "title": "Gunicorn WSGI Worker: data (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as141",
+      "title": "Gunicorn WSGI Worker: docs (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as142",
+      "title": "Gunicorn WSGI Worker: downloads (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as143",
+      "title": "Gunicorn WSGI Worker: email (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as144",
+      "title": "Gunicorn WSGI Worker: erp (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as145",
+      "title": "Gunicorn WSGI Worker: events (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as146",
+      "title": "Gunicorn WSGI Worker: export (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as147",
+      "title": "Gunicorn WSGI Worker: feed (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as148",
+      "title": "Gunicorn WSGI Worker: files (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as149",
+      "title": "Gunicorn WSGI Worker: finance (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as150",
+      "title": "Gunicorn WSGI Worker: flags (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as151",
+      "title": "Gunicorn WSGI Worker: forms (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as152",
+      "title": "Gunicorn WSGI Worker: forum (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as153",
+      "title": "Gunicorn WSGI Worker: fraud (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as154",
+      "title": "Gunicorn WSGI Worker: gateway (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as155",
+      "title": "Gunicorn WSGI Worker: geo (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as156",
+      "title": "Gunicorn WSGI Worker: graphql (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as157",
+      "title": "Gunicorn WSGI Worker: grpc (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as158",
+      "title": "Gunicorn WSGI Worker: helpdesk (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as159",
+      "title": "Gunicorn WSGI Worker: hr (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as160",
+      "title": "Gunicorn WSGI Worker: identity (gunicorn)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as161",
+      "title": "uWSGI App Config: accounts (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as162",
+      "title": "uWSGI App Config: admin (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as163",
+      "title": "uWSGI App Config: analytics (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as164",
+      "title": "uWSGI App Config: api (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as165",
+      "title": "uWSGI App Config: assets (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as166",
+      "title": "uWSGI App Config: audit (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as167",
+      "title": "uWSGI App Config: auth (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as168",
+      "title": "uWSGI App Config: billing (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as169",
+      "title": "uWSGI App Config: blog (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as170",
+      "title": "uWSGI App Config: booking (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as171",
+      "title": "uWSGI App Config: cart (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as172",
+      "title": "uWSGI App Config: catalog (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as173",
+      "title": "uWSGI App Config: cdn (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as174",
+      "title": "uWSGI App Config: chat (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as175",
+      "title": "uWSGI App Config: checkout (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as176",
+      "title": "uWSGI App Config: cms (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as177",
+      "title": "uWSGI App Config: config (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as178",
+      "title": "uWSGI App Config: crm (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as179",
+      "title": "uWSGI App Config: dashboard (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as180",
+      "title": "uWSGI App Config: data (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as181",
+      "title": "uWSGI App Config: docs (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as182",
+      "title": "uWSGI App Config: downloads (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as183",
+      "title": "uWSGI App Config: email (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as184",
+      "title": "uWSGI App Config: erp (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as185",
+      "title": "uWSGI App Config: events (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as186",
+      "title": "uWSGI App Config: export (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as187",
+      "title": "uWSGI App Config: feed (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as188",
+      "title": "uWSGI App Config: files (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as189",
+      "title": "uWSGI App Config: finance (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as190",
+      "title": "uWSGI App Config: flags (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as191",
+      "title": "uWSGI App Config: forms (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as192",
+      "title": "uWSGI App Config: forum (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as193",
+      "title": "uWSGI App Config: fraud (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as194",
+      "title": "uWSGI App Config: gateway (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as195",
+      "title": "uWSGI App Config: geo (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as196",
+      "title": "uWSGI App Config: graphql (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as197",
+      "title": "uWSGI App Config: grpc (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as198",
+      "title": "uWSGI App Config: helpdesk (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as199",
+      "title": "uWSGI App Config: hr (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as200",
+      "title": "uWSGI App Config: identity (uwsgi)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as201",
+      "title": "PM2 Node Cluster Config: accounts (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as202",
+      "title": "PM2 Node Cluster Config: admin (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as203",
+      "title": "PM2 Node Cluster Config: analytics (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as204",
+      "title": "PM2 Node Cluster Config: api (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as205",
+      "title": "PM2 Node Cluster Config: assets (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as206",
+      "title": "PM2 Node Cluster Config: audit (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as207",
+      "title": "PM2 Node Cluster Config: auth (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as208",
+      "title": "PM2 Node Cluster Config: billing (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as209",
+      "title": "PM2 Node Cluster Config: blog (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as210",
+      "title": "PM2 Node Cluster Config: booking (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as211",
+      "title": "PM2 Node Cluster Config: cart (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as212",
+      "title": "PM2 Node Cluster Config: catalog (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as213",
+      "title": "PM2 Node Cluster Config: cdn (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as214",
+      "title": "PM2 Node Cluster Config: chat (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as215",
+      "title": "PM2 Node Cluster Config: checkout (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as216",
+      "title": "PM2 Node Cluster Config: cms (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as217",
+      "title": "PM2 Node Cluster Config: config (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as218",
+      "title": "PM2 Node Cluster Config: crm (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as219",
+      "title": "PM2 Node Cluster Config: dashboard (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as220",
+      "title": "PM2 Node Cluster Config: data (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as221",
+      "title": "PM2 Node Cluster Config: docs (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as222",
+      "title": "PM2 Node Cluster Config: downloads (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as223",
+      "title": "PM2 Node Cluster Config: email (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as224",
+      "title": "PM2 Node Cluster Config: erp (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as225",
+      "title": "PM2 Node Cluster Config: events (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as226",
+      "title": "PM2 Node Cluster Config: export (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as227",
+      "title": "PM2 Node Cluster Config: feed (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as228",
+      "title": "PM2 Node Cluster Config: files (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as229",
+      "title": "PM2 Node Cluster Config: finance (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as230",
+      "title": "PM2 Node Cluster Config: flags (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as231",
+      "title": "PM2 Node Cluster Config: forms (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as232",
+      "title": "PM2 Node Cluster Config: forum (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as233",
+      "title": "PM2 Node Cluster Config: fraud (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as234",
+      "title": "PM2 Node Cluster Config: gateway (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as235",
+      "title": "PM2 Node Cluster Config: geo (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as236",
+      "title": "PM2 Node Cluster Config: graphql (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as237",
+      "title": "PM2 Node Cluster Config: grpc (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as238",
+      "title": "PM2 Node Cluster Config: helpdesk (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as239",
+      "title": "PM2 Node Cluster Config: hr (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as240",
+      "title": "PM2 Node Cluster Config: identity (pm2)",
+      "domain": "Python & Node App Servers",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as241",
+      "title": "PHP-FPM Pool Config: accounts (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as242",
+      "title": "PHP-FPM Pool Config: admin (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as243",
+      "title": "PHP-FPM Pool Config: analytics (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as244",
+      "title": "PHP-FPM Pool Config: api (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as245",
+      "title": "PHP-FPM Pool Config: assets (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as246",
+      "title": "PHP-FPM Pool Config: audit (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as247",
+      "title": "PHP-FPM Pool Config: auth (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as248",
+      "title": "PHP-FPM Pool Config: billing (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as249",
+      "title": "PHP-FPM Pool Config: blog (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as250",
+      "title": "PHP-FPM Pool Config: booking (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as251",
+      "title": "PHP-FPM Pool Config: cart (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as252",
+      "title": "PHP-FPM Pool Config: catalog (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as253",
+      "title": "PHP-FPM Pool Config: cdn (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as254",
+      "title": "PHP-FPM Pool Config: chat (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as255",
+      "title": "PHP-FPM Pool Config: checkout (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as256",
+      "title": "PHP-FPM Pool Config: cms (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as257",
+      "title": "PHP-FPM Pool Config: config (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as258",
+      "title": "PHP-FPM Pool Config: crm (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as259",
+      "title": "PHP-FPM Pool Config: dashboard (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as260",
+      "title": "PHP-FPM Pool Config: data (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as261",
+      "title": "PHP-FPM Pool Config: docs (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as262",
+      "title": "PHP-FPM Pool Config: downloads (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as263",
+      "title": "PHP-FPM Pool Config: email (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as264",
+      "title": "PHP-FPM Pool Config: erp (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as265",
+      "title": "PHP-FPM Pool Config: events (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as266",
+      "title": "PHP-FPM Pool Config: export (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as267",
+      "title": "PHP-FPM Pool Config: feed (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as268",
+      "title": "PHP-FPM Pool Config: files (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as269",
+      "title": "PHP-FPM Pool Config: finance (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as270",
+      "title": "PHP-FPM Pool Config: flags (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as271",
+      "title": "PHP-FPM Pool Config: forms (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as272",
+      "title": "PHP-FPM Pool Config: forum (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as273",
+      "title": "PHP-FPM Pool Config: fraud (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as274",
+      "title": "PHP-FPM Pool Config: gateway (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as275",
+      "title": "PHP-FPM Pool Config: geo (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as276",
+      "title": "PHP-FPM Pool Config: graphql (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as277",
+      "title": "PHP-FPM Pool Config: grpc (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as278",
+      "title": "PHP-FPM Pool Config: helpdesk (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as279",
+      "title": "PHP-FPM Pool Config: hr (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as280",
+      "title": "PHP-FPM Pool Config: identity (php-fpm)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as281",
+      "title": "Varnish Cache Backend: accounts (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as282",
+      "title": "Varnish Cache Backend: admin (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as283",
+      "title": "Varnish Cache Backend: analytics (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as284",
+      "title": "Varnish Cache Backend: api (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as285",
+      "title": "Varnish Cache Backend: assets (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as286",
+      "title": "Varnish Cache Backend: audit (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as287",
+      "title": "Varnish Cache Backend: auth (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as288",
+      "title": "Varnish Cache Backend: billing (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as289",
+      "title": "Varnish Cache Backend: blog (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as290",
+      "title": "Varnish Cache Backend: booking (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as291",
+      "title": "Varnish Cache Backend: cart (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as292",
+      "title": "Varnish Cache Backend: catalog (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as293",
+      "title": "Varnish Cache Backend: cdn (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as294",
+      "title": "Varnish Cache Backend: chat (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as295",
+      "title": "Varnish Cache Backend: checkout (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as296",
+      "title": "Varnish Cache Backend: cms (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as297",
+      "title": "Varnish Cache Backend: config (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as298",
+      "title": "Varnish Cache Backend: crm (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as299",
+      "title": "Varnish Cache Backend: dashboard (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as300",
+      "title": "Varnish Cache Backend: data (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as301",
+      "title": "Varnish Cache Backend: docs (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as302",
+      "title": "Varnish Cache Backend: downloads (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as303",
+      "title": "Varnish Cache Backend: email (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as304",
+      "title": "Varnish Cache Backend: erp (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as305",
+      "title": "Varnish Cache Backend: events (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as306",
+      "title": "Varnish Cache Backend: export (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as307",
+      "title": "Varnish Cache Backend: feed (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as308",
+      "title": "Varnish Cache Backend: files (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as309",
+      "title": "Varnish Cache Backend: finance (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as310",
+      "title": "Varnish Cache Backend: flags (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as311",
+      "title": "Varnish Cache Backend: forms (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as312",
+      "title": "Varnish Cache Backend: forum (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as313",
+      "title": "Varnish Cache Backend: fraud (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as314",
+      "title": "Varnish Cache Backend: gateway (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as315",
+      "title": "Varnish Cache Backend: geo (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as316",
+      "title": "Varnish Cache Backend: graphql (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as317",
+      "title": "Varnish Cache Backend: grpc (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as318",
+      "title": "Varnish Cache Backend: helpdesk (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as319",
+      "title": "Varnish Cache Backend: hr (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "as320",
+      "title": "Varnish Cache Backend: identity (varnish)",
+      "domain": "JVM, PHP & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "HAProxy & Middleware Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    }
+  ]
+}

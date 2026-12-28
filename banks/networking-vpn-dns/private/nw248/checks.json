@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/omega.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/omega.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet omega_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/omega.nft",
+    "contains": "table inet omega_filter"
+  }
+]

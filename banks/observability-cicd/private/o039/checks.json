@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/logging/api-gateway.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/logging/api-gateway.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: api-gateway",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/logging/api-gateway.yml",
+    "contains": "name: api-gateway"
+  }
+]

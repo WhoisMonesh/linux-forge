@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/security/limits.d/www.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/security/limits.d/www.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains www-data soft nofile 65536",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/security/limits.d/www.conf",
+    "contains": "www-data soft nofile 65536"
+  }
+]

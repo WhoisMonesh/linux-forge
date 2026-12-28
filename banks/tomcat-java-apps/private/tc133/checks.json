@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/tomcat-cdn/conf/context.xml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/tomcat-cdn/conf/context.xml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name=\"jdbc/cdnDS\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat-cdn/conf/context.xml",
+    "contains": "name=\"jdbc/cdnDS\""
+  }
+]

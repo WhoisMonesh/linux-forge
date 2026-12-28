@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/idx.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/idx.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: idx-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/idx.yaml",
+    "contains": "id: idx-up"
+  }
+]

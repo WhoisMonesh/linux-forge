@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/chat.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/chat.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains CHAT.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/chat.conf",
+    "contains": "CHAT.INTERNAL"
+  }
+]

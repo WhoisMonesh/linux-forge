@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/lattice/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/lattice/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-lattice",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/lattice/Jenkinsfile",
+    "contains": "Build-lattice"
+  }
+]

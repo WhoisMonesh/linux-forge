@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-oasis.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-oasis.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51874",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-oasis.conf",
+    "contains": "ListenPort = 51874"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-oasis.conf",
+    "mode": "0600"
+  }
+]

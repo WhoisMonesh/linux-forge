@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/map_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/map_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains map_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/map_dag.py",
+    "contains": "map_pipeline"
+  }
+]

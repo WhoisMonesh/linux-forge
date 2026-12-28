@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/glide.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/glide.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet glide_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/glide.nft",
+    "contains": "table inet glide_filter"
+  }
+]

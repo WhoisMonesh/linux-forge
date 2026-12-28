@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/varnish/vcl.d/events.vcl exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/varnish/vcl.d/events.vcl"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8805",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/varnish/vcl.d/events.vcl",
+    "contains": "8805"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/tmpfiles.d/cert.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/cert.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /run/cert",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/tmpfiles.d/cert.conf",
+    "contains": "/run/cert"
+  }
+]

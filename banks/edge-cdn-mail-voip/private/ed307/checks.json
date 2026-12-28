@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/mail.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/mail.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe mail",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/mail.rules",
+    "contains": "Probe mail"
+  }
+]

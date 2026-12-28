@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/alpine-tools/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/alpine-tools/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM alpine:3.20",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/alpine-tools/Dockerfile",
+    "contains": "FROM alpine:3.20"
+  }
+]

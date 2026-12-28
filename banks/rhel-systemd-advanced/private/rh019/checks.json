@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-cert.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-cert.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9418",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-cert.socket",
+    "contains": "ListenStream=9418"
+  }
+]

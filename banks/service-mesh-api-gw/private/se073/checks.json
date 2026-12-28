@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-bill.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-bill.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bill-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-bill.yaml",
+    "contains": "name: bill-strict"
+  }
+]

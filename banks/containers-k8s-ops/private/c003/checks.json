@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/python-api/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/python-api/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM python:3.12-slim",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/python-api/Dockerfile",
+    "contains": "FROM python:3.12-slim"
+  }
+]

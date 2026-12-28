@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/grafana-custom/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/grafana-custom/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM grafana/grafana:11.2.0",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/grafana-custom/Dockerfile",
+    "contains": "FROM grafana/grafana:11.2.0"
+  }
+]

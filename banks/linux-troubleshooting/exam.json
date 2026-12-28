@@ -1,0 +1,4367 @@
+{
+  "id": "linux-troubleshooting",
+  "title": "Linux SysAdmin Break/Fix Scenarios",
+  "certification": "LNX-FIX",
+  "track": "Troubleshooting",
+  "level": "advanced",
+  "description": "310 unique real-world Linux break/fix labs repairing broken SSH drop-ins, secret permissions, fstab mount flags, sysctl regressions, and corrupt cron schedules.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "SSH & Access Recovery": 20,
+    "Permissions & Account Repair": 20,
+    "Storage & Boot Recovery": 20,
+    "Kernel & Systemd Repair": 40
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "rescue-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "lt001",
+      "title": "Fix SSH Root Login Enabled (alpha)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt002",
+      "title": "Fix SSH Root Login Enabled (beta)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt003",
+      "title": "Fix SSH Root Login Enabled (gamma)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt004",
+      "title": "Fix SSH Root Login Enabled (delta)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt005",
+      "title": "Fix SSH Root Login Enabled (epsilon)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt006",
+      "title": "Fix SSH Root Login Enabled (zeta)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt007",
+      "title": "Fix SSH Root Login Enabled (theta)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt008",
+      "title": "Fix SSH Root Login Enabled (omega)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt009",
+      "title": "Fix SSH Root Login Enabled (apex)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt010",
+      "title": "Fix SSH Root Login Enabled (atlas)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt011",
+      "title": "Fix SSH Root Login Enabled (beacon)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt012",
+      "title": "Fix SSH Root Login Enabled (bridge)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt013",
+      "title": "Fix SSH Root Login Enabled (carbon)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt014",
+      "title": "Fix SSH Root Login Enabled (cedar)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt015",
+      "title": "Fix SSH Root Login Enabled (cipher)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt016",
+      "title": "Fix SSH Root Login Enabled (cloud)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt017",
+      "title": "Fix SSH Root Login Enabled (cobalt)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt018",
+      "title": "Fix SSH Root Login Enabled (comet)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt019",
+      "title": "Fix SSH Root Login Enabled (core)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt020",
+      "title": "Fix SSH Root Login Enabled (crown)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt021",
+      "title": "Fix SSH Root Login Enabled (drift)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt022",
+      "title": "Fix SSH Root Login Enabled (echo)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt023",
+      "title": "Fix SSH Root Login Enabled (edge)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt024",
+      "title": "Fix SSH Root Login Enabled (ember)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt025",
+      "title": "Fix SSH Root Login Enabled (falcon)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt026",
+      "title": "Fix SSH Root Login Enabled (fiber)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt027",
+      "title": "Fix SSH Root Login Enabled (flare)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt028",
+      "title": "Fix SSH Root Login Enabled (forge)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt029",
+      "title": "Fix SSH Root Login Enabled (frost)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt030",
+      "title": "Fix SSH Root Login Enabled (fusion)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt031",
+      "title": "Fix SSH Root Login Enabled (glide)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt032",
+      "title": "Fix SSH Root Login Enabled (granite)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt033",
+      "title": "Fix SSH Root Login Enabled (harbor)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt034",
+      "title": "Fix SSH Root Login Enabled (helix)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt035",
+      "title": "Fix SSH Root Login Enabled (horizon)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt036",
+      "title": "Fix SSH Root Login Enabled (iron)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt037",
+      "title": "Fix SSH Root Login Enabled (jade)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt038",
+      "title": "Fix SSH Root Login Enabled (jet)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt039",
+      "title": "Fix SSH Root Login Enabled (kernel)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt040",
+      "title": "Fix SSH Root Login Enabled (kite)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt041",
+      "title": "Fix SSH Root Login Enabled (lantern)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt042",
+      "title": "Fix SSH Root Login Enabled (lattice)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt043",
+      "title": "Fix SSH Root Login Enabled (legacy)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt044",
+      "title": "Fix SSH Root Login Enabled (lens)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt045",
+      "title": "Fix SSH Root Login Enabled (lunar)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt046",
+      "title": "Fix SSH Root Login Enabled (matrix)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt047",
+      "title": "Fix SSH Root Login Enabled (meadow)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt048",
+      "title": "Fix SSH Root Login Enabled (mercury)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt049",
+      "title": "Fix SSH Root Login Enabled (mesh)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt050",
+      "title": "Fix SSH Root Login Enabled (meteor)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt051",
+      "title": "Fix SSH Root Login Enabled (nexus)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt052",
+      "title": "Fix SSH Root Login Enabled (nimbus)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt053",
+      "title": "Fix SSH Root Login Enabled (node)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt054",
+      "title": "Fix SSH Root Login Enabled (nova)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt055",
+      "title": "Fix SSH Root Login Enabled (oasis)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt056",
+      "title": "Fix SSH Root Login Enabled (onyx)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt057",
+      "title": "Fix SSH Root Login Enabled (orbit)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt058",
+      "title": "Fix SSH Root Login Enabled (origin)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt059",
+      "title": "Fix SSH Root Login Enabled (oxide)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt060",
+      "title": "Fix SSH Root Login Enabled (peak)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt061",
+      "title": "Fix SSH Root Login Enabled (phoenix)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt062",
+      "title": "Fix SSH Root Login Enabled (pilot)",
+      "domain": "SSH & Access Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt063",
+      "title": "Fix Insecure World-Readable Secret (alpha)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt064",
+      "title": "Fix Insecure World-Readable Secret (beta)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt065",
+      "title": "Fix Insecure World-Readable Secret (gamma)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt066",
+      "title": "Fix Insecure World-Readable Secret (delta)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt067",
+      "title": "Fix Insecure World-Readable Secret (epsilon)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt068",
+      "title": "Fix Insecure World-Readable Secret (zeta)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt069",
+      "title": "Fix Insecure World-Readable Secret (theta)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt070",
+      "title": "Fix Insecure World-Readable Secret (omega)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt071",
+      "title": "Fix Insecure World-Readable Secret (apex)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt072",
+      "title": "Fix Insecure World-Readable Secret (atlas)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt073",
+      "title": "Fix Insecure World-Readable Secret (beacon)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt074",
+      "title": "Fix Insecure World-Readable Secret (bridge)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt075",
+      "title": "Fix Insecure World-Readable Secret (carbon)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt076",
+      "title": "Fix Insecure World-Readable Secret (cedar)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt077",
+      "title": "Fix Insecure World-Readable Secret (cipher)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt078",
+      "title": "Fix Insecure World-Readable Secret (cloud)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt079",
+      "title": "Fix Insecure World-Readable Secret (cobalt)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt080",
+      "title": "Fix Insecure World-Readable Secret (comet)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt081",
+      "title": "Fix Insecure World-Readable Secret (core)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt082",
+      "title": "Fix Insecure World-Readable Secret (crown)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt083",
+      "title": "Fix Insecure World-Readable Secret (drift)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt084",
+      "title": "Fix Insecure World-Readable Secret (echo)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt085",
+      "title": "Fix Insecure World-Readable Secret (edge)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt086",
+      "title": "Fix Insecure World-Readable Secret (ember)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt087",
+      "title": "Fix Insecure World-Readable Secret (falcon)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt088",
+      "title": "Fix Insecure World-Readable Secret (fiber)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt089",
+      "title": "Fix Insecure World-Readable Secret (flare)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt090",
+      "title": "Fix Insecure World-Readable Secret (forge)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt091",
+      "title": "Fix Insecure World-Readable Secret (frost)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt092",
+      "title": "Fix Insecure World-Readable Secret (fusion)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt093",
+      "title": "Fix Insecure World-Readable Secret (glide)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt094",
+      "title": "Fix Insecure World-Readable Secret (granite)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt095",
+      "title": "Fix Insecure World-Readable Secret (harbor)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt096",
+      "title": "Fix Insecure World-Readable Secret (helix)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt097",
+      "title": "Fix Insecure World-Readable Secret (horizon)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt098",
+      "title": "Fix Insecure World-Readable Secret (iron)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt099",
+      "title": "Fix Insecure World-Readable Secret (jade)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt100",
+      "title": "Fix Insecure World-Readable Secret (jet)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt101",
+      "title": "Fix Insecure World-Readable Secret (kernel)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt102",
+      "title": "Fix Insecure World-Readable Secret (kite)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt103",
+      "title": "Fix Insecure World-Readable Secret (lantern)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt104",
+      "title": "Fix Insecure World-Readable Secret (lattice)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt105",
+      "title": "Fix Insecure World-Readable Secret (legacy)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt106",
+      "title": "Fix Insecure World-Readable Secret (lens)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt107",
+      "title": "Fix Insecure World-Readable Secret (lunar)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt108",
+      "title": "Fix Insecure World-Readable Secret (matrix)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt109",
+      "title": "Fix Insecure World-Readable Secret (meadow)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt110",
+      "title": "Fix Insecure World-Readable Secret (mercury)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt111",
+      "title": "Fix Insecure World-Readable Secret (mesh)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt112",
+      "title": "Fix Insecure World-Readable Secret (meteor)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt113",
+      "title": "Fix Insecure World-Readable Secret (nexus)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt114",
+      "title": "Fix Insecure World-Readable Secret (nimbus)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt115",
+      "title": "Fix Insecure World-Readable Secret (node)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt116",
+      "title": "Fix Insecure World-Readable Secret (nova)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt117",
+      "title": "Fix Insecure World-Readable Secret (oasis)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt118",
+      "title": "Fix Insecure World-Readable Secret (onyx)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt119",
+      "title": "Fix Insecure World-Readable Secret (orbit)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt120",
+      "title": "Fix Insecure World-Readable Secret (origin)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt121",
+      "title": "Fix Insecure World-Readable Secret (oxide)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt122",
+      "title": "Fix Insecure World-Readable Secret (peak)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt123",
+      "title": "Fix Insecure World-Readable Secret (phoenix)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt124",
+      "title": "Fix Insecure World-Readable Secret (pilot)",
+      "domain": "Permissions & Account Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt125",
+      "title": "Fix Broken fstab AutoMount Option (alpha)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt126",
+      "title": "Fix Broken fstab AutoMount Option (beta)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt127",
+      "title": "Fix Broken fstab AutoMount Option (gamma)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt128",
+      "title": "Fix Broken fstab AutoMount Option (delta)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt129",
+      "title": "Fix Broken fstab AutoMount Option (epsilon)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt130",
+      "title": "Fix Broken fstab AutoMount Option (zeta)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt131",
+      "title": "Fix Broken fstab AutoMount Option (theta)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt132",
+      "title": "Fix Broken fstab AutoMount Option (omega)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt133",
+      "title": "Fix Broken fstab AutoMount Option (apex)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt134",
+      "title": "Fix Broken fstab AutoMount Option (atlas)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt135",
+      "title": "Fix Broken fstab AutoMount Option (beacon)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt136",
+      "title": "Fix Broken fstab AutoMount Option (bridge)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt137",
+      "title": "Fix Broken fstab AutoMount Option (carbon)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt138",
+      "title": "Fix Broken fstab AutoMount Option (cedar)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt139",
+      "title": "Fix Broken fstab AutoMount Option (cipher)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt140",
+      "title": "Fix Broken fstab AutoMount Option (cloud)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt141",
+      "title": "Fix Broken fstab AutoMount Option (cobalt)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt142",
+      "title": "Fix Broken fstab AutoMount Option (comet)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt143",
+      "title": "Fix Broken fstab AutoMount Option (core)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt144",
+      "title": "Fix Broken fstab AutoMount Option (crown)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt145",
+      "title": "Fix Broken fstab AutoMount Option (drift)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt146",
+      "title": "Fix Broken fstab AutoMount Option (echo)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt147",
+      "title": "Fix Broken fstab AutoMount Option (edge)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt148",
+      "title": "Fix Broken fstab AutoMount Option (ember)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt149",
+      "title": "Fix Broken fstab AutoMount Option (falcon)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt150",
+      "title": "Fix Broken fstab AutoMount Option (fiber)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt151",
+      "title": "Fix Broken fstab AutoMount Option (flare)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt152",
+      "title": "Fix Broken fstab AutoMount Option (forge)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt153",
+      "title": "Fix Broken fstab AutoMount Option (frost)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt154",
+      "title": "Fix Broken fstab AutoMount Option (fusion)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt155",
+      "title": "Fix Broken fstab AutoMount Option (glide)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt156",
+      "title": "Fix Broken fstab AutoMount Option (granite)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt157",
+      "title": "Fix Broken fstab AutoMount Option (harbor)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt158",
+      "title": "Fix Broken fstab AutoMount Option (helix)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt159",
+      "title": "Fix Broken fstab AutoMount Option (horizon)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt160",
+      "title": "Fix Broken fstab AutoMount Option (iron)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt161",
+      "title": "Fix Broken fstab AutoMount Option (jade)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt162",
+      "title": "Fix Broken fstab AutoMount Option (jet)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt163",
+      "title": "Fix Broken fstab AutoMount Option (kernel)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt164",
+      "title": "Fix Broken fstab AutoMount Option (kite)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt165",
+      "title": "Fix Broken fstab AutoMount Option (lantern)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt166",
+      "title": "Fix Broken fstab AutoMount Option (lattice)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt167",
+      "title": "Fix Broken fstab AutoMount Option (legacy)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt168",
+      "title": "Fix Broken fstab AutoMount Option (lens)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt169",
+      "title": "Fix Broken fstab AutoMount Option (lunar)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt170",
+      "title": "Fix Broken fstab AutoMount Option (matrix)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt171",
+      "title": "Fix Broken fstab AutoMount Option (meadow)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt172",
+      "title": "Fix Broken fstab AutoMount Option (mercury)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt173",
+      "title": "Fix Broken fstab AutoMount Option (mesh)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt174",
+      "title": "Fix Broken fstab AutoMount Option (meteor)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt175",
+      "title": "Fix Broken fstab AutoMount Option (nexus)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt176",
+      "title": "Fix Broken fstab AutoMount Option (nimbus)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt177",
+      "title": "Fix Broken fstab AutoMount Option (node)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt178",
+      "title": "Fix Broken fstab AutoMount Option (nova)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt179",
+      "title": "Fix Broken fstab AutoMount Option (oasis)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt180",
+      "title": "Fix Broken fstab AutoMount Option (onyx)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt181",
+      "title": "Fix Broken fstab AutoMount Option (orbit)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt182",
+      "title": "Fix Broken fstab AutoMount Option (origin)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt183",
+      "title": "Fix Broken fstab AutoMount Option (oxide)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt184",
+      "title": "Fix Broken fstab AutoMount Option (peak)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt185",
+      "title": "Fix Broken fstab AutoMount Option (phoenix)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt186",
+      "title": "Fix Broken fstab AutoMount Option (pilot)",
+      "domain": "Storage & Boot Recovery",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt187",
+      "title": "Fix Sysctl Forwarding Regression (alpha)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt188",
+      "title": "Fix Sysctl Forwarding Regression (beta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt189",
+      "title": "Fix Sysctl Forwarding Regression (gamma)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt190",
+      "title": "Fix Sysctl Forwarding Regression (delta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt191",
+      "title": "Fix Sysctl Forwarding Regression (epsilon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt192",
+      "title": "Fix Sysctl Forwarding Regression (zeta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt193",
+      "title": "Fix Sysctl Forwarding Regression (theta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt194",
+      "title": "Fix Sysctl Forwarding Regression (omega)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt195",
+      "title": "Fix Sysctl Forwarding Regression (apex)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt196",
+      "title": "Fix Sysctl Forwarding Regression (atlas)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt197",
+      "title": "Fix Sysctl Forwarding Regression (beacon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt198",
+      "title": "Fix Sysctl Forwarding Regression (bridge)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt199",
+      "title": "Fix Sysctl Forwarding Regression (carbon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt200",
+      "title": "Fix Sysctl Forwarding Regression (cedar)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt201",
+      "title": "Fix Sysctl Forwarding Regression (cipher)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt202",
+      "title": "Fix Sysctl Forwarding Regression (cloud)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt203",
+      "title": "Fix Sysctl Forwarding Regression (cobalt)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt204",
+      "title": "Fix Sysctl Forwarding Regression (comet)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt205",
+      "title": "Fix Sysctl Forwarding Regression (core)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt206",
+      "title": "Fix Sysctl Forwarding Regression (crown)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt207",
+      "title": "Fix Sysctl Forwarding Regression (drift)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt208",
+      "title": "Fix Sysctl Forwarding Regression (echo)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt209",
+      "title": "Fix Sysctl Forwarding Regression (edge)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt210",
+      "title": "Fix Sysctl Forwarding Regression (ember)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt211",
+      "title": "Fix Sysctl Forwarding Regression (falcon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt212",
+      "title": "Fix Sysctl Forwarding Regression (fiber)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt213",
+      "title": "Fix Sysctl Forwarding Regression (flare)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt214",
+      "title": "Fix Sysctl Forwarding Regression (forge)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt215",
+      "title": "Fix Sysctl Forwarding Regression (frost)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt216",
+      "title": "Fix Sysctl Forwarding Regression (fusion)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt217",
+      "title": "Fix Sysctl Forwarding Regression (glide)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt218",
+      "title": "Fix Sysctl Forwarding Regression (granite)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt219",
+      "title": "Fix Sysctl Forwarding Regression (harbor)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt220",
+      "title": "Fix Sysctl Forwarding Regression (helix)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt221",
+      "title": "Fix Sysctl Forwarding Regression (horizon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt222",
+      "title": "Fix Sysctl Forwarding Regression (iron)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt223",
+      "title": "Fix Sysctl Forwarding Regression (jade)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt224",
+      "title": "Fix Sysctl Forwarding Regression (jet)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt225",
+      "title": "Fix Sysctl Forwarding Regression (kernel)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt226",
+      "title": "Fix Sysctl Forwarding Regression (kite)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt227",
+      "title": "Fix Sysctl Forwarding Regression (lantern)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt228",
+      "title": "Fix Sysctl Forwarding Regression (lattice)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt229",
+      "title": "Fix Sysctl Forwarding Regression (legacy)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt230",
+      "title": "Fix Sysctl Forwarding Regression (lens)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt231",
+      "title": "Fix Sysctl Forwarding Regression (lunar)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt232",
+      "title": "Fix Sysctl Forwarding Regression (matrix)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt233",
+      "title": "Fix Sysctl Forwarding Regression (meadow)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt234",
+      "title": "Fix Sysctl Forwarding Regression (mercury)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt235",
+      "title": "Fix Sysctl Forwarding Regression (mesh)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt236",
+      "title": "Fix Sysctl Forwarding Regression (meteor)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt237",
+      "title": "Fix Sysctl Forwarding Regression (nexus)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt238",
+      "title": "Fix Sysctl Forwarding Regression (nimbus)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt239",
+      "title": "Fix Sysctl Forwarding Regression (node)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt240",
+      "title": "Fix Sysctl Forwarding Regression (nova)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt241",
+      "title": "Fix Sysctl Forwarding Regression (oasis)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt242",
+      "title": "Fix Sysctl Forwarding Regression (onyx)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt243",
+      "title": "Fix Sysctl Forwarding Regression (orbit)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt244",
+      "title": "Fix Sysctl Forwarding Regression (origin)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt245",
+      "title": "Fix Sysctl Forwarding Regression (oxide)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt246",
+      "title": "Fix Sysctl Forwarding Regression (peak)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt247",
+      "title": "Fix Sysctl Forwarding Regression (phoenix)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt248",
+      "title": "Fix Sysctl Forwarding Regression (pilot)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt249",
+      "title": "Fix Corrupt Cron Schedule Syntax (alpha)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt250",
+      "title": "Fix Corrupt Cron Schedule Syntax (beta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt251",
+      "title": "Fix Corrupt Cron Schedule Syntax (gamma)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt252",
+      "title": "Fix Corrupt Cron Schedule Syntax (delta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt253",
+      "title": "Fix Corrupt Cron Schedule Syntax (epsilon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt254",
+      "title": "Fix Corrupt Cron Schedule Syntax (zeta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt255",
+      "title": "Fix Corrupt Cron Schedule Syntax (theta)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt256",
+      "title": "Fix Corrupt Cron Schedule Syntax (omega)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt257",
+      "title": "Fix Corrupt Cron Schedule Syntax (apex)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt258",
+      "title": "Fix Corrupt Cron Schedule Syntax (atlas)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt259",
+      "title": "Fix Corrupt Cron Schedule Syntax (beacon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt260",
+      "title": "Fix Corrupt Cron Schedule Syntax (bridge)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt261",
+      "title": "Fix Corrupt Cron Schedule Syntax (carbon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt262",
+      "title": "Fix Corrupt Cron Schedule Syntax (cedar)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt263",
+      "title": "Fix Corrupt Cron Schedule Syntax (cipher)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt264",
+      "title": "Fix Corrupt Cron Schedule Syntax (cloud)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt265",
+      "title": "Fix Corrupt Cron Schedule Syntax (cobalt)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt266",
+      "title": "Fix Corrupt Cron Schedule Syntax (comet)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt267",
+      "title": "Fix Corrupt Cron Schedule Syntax (core)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt268",
+      "title": "Fix Corrupt Cron Schedule Syntax (crown)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt269",
+      "title": "Fix Corrupt Cron Schedule Syntax (drift)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt270",
+      "title": "Fix Corrupt Cron Schedule Syntax (echo)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt271",
+      "title": "Fix Corrupt Cron Schedule Syntax (edge)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt272",
+      "title": "Fix Corrupt Cron Schedule Syntax (ember)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt273",
+      "title": "Fix Corrupt Cron Schedule Syntax (falcon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt274",
+      "title": "Fix Corrupt Cron Schedule Syntax (fiber)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt275",
+      "title": "Fix Corrupt Cron Schedule Syntax (flare)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt276",
+      "title": "Fix Corrupt Cron Schedule Syntax (forge)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt277",
+      "title": "Fix Corrupt Cron Schedule Syntax (frost)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt278",
+      "title": "Fix Corrupt Cron Schedule Syntax (fusion)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt279",
+      "title": "Fix Corrupt Cron Schedule Syntax (glide)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt280",
+      "title": "Fix Corrupt Cron Schedule Syntax (granite)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt281",
+      "title": "Fix Corrupt Cron Schedule Syntax (harbor)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt282",
+      "title": "Fix Corrupt Cron Schedule Syntax (helix)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt283",
+      "title": "Fix Corrupt Cron Schedule Syntax (horizon)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt284",
+      "title": "Fix Corrupt Cron Schedule Syntax (iron)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt285",
+      "title": "Fix Corrupt Cron Schedule Syntax (jade)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt286",
+      "title": "Fix Corrupt Cron Schedule Syntax (jet)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt287",
+      "title": "Fix Corrupt Cron Schedule Syntax (kernel)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt288",
+      "title": "Fix Corrupt Cron Schedule Syntax (kite)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt289",
+      "title": "Fix Corrupt Cron Schedule Syntax (lantern)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt290",
+      "title": "Fix Corrupt Cron Schedule Syntax (lattice)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt291",
+      "title": "Fix Corrupt Cron Schedule Syntax (legacy)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt292",
+      "title": "Fix Corrupt Cron Schedule Syntax (lens)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt293",
+      "title": "Fix Corrupt Cron Schedule Syntax (lunar)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt294",
+      "title": "Fix Corrupt Cron Schedule Syntax (matrix)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt295",
+      "title": "Fix Corrupt Cron Schedule Syntax (meadow)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt296",
+      "title": "Fix Corrupt Cron Schedule Syntax (mercury)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt297",
+      "title": "Fix Corrupt Cron Schedule Syntax (mesh)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt298",
+      "title": "Fix Corrupt Cron Schedule Syntax (meteor)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt299",
+      "title": "Fix Corrupt Cron Schedule Syntax (nexus)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt300",
+      "title": "Fix Corrupt Cron Schedule Syntax (nimbus)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt301",
+      "title": "Fix Corrupt Cron Schedule Syntax (node)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt302",
+      "title": "Fix Corrupt Cron Schedule Syntax (nova)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt303",
+      "title": "Fix Corrupt Cron Schedule Syntax (oasis)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt304",
+      "title": "Fix Corrupt Cron Schedule Syntax (onyx)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt305",
+      "title": "Fix Corrupt Cron Schedule Syntax (orbit)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt306",
+      "title": "Fix Corrupt Cron Schedule Syntax (origin)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt307",
+      "title": "Fix Corrupt Cron Schedule Syntax (oxide)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt308",
+      "title": "Fix Corrupt Cron Schedule Syntax (peak)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt309",
+      "title": "Fix Corrupt Cron Schedule Syntax (phoenix)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    },
+    {
+      "id": "lt310",
+      "title": "Fix Corrupt Cron Schedule Syntax (pilot)",
+      "domain": "Kernel & Systemd Repair",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 210,
+      "docs": [
+        {
+          "label": "Linux Troubleshooting",
+          "url": "https://man7.org/linux/man-pages/"
+        }
+      ]
+    }
+  ]
+}

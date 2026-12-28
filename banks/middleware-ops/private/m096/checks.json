@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/ldap-sync exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/ldap-sync"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 15 2 * * * root /usr/local/bin/ldap-sync",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/ldap-sync",
+    "contains": "15 2 * * * root /usr/local/bin/ldap-sync.sh"
+  }
+]

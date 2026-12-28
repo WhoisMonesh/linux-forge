@@ -1,0 +1,40 @@
+[
+  {
+    "id": "g",
+    "desc": "Group platform exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "platform"
+  },
+  {
+    "id": "u",
+    "desc": "User alice-adm exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "alice-adm"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "alice-adm",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "alice-adm in platform",
+    "kind": "user_group",
+    "points": 2,
+    "user": "alice-adm",
+    "group": "platform"
+  },
+  {
+    "id": "sp",
+    "desc": "alice-adm in sudo",
+    "kind": "user_group",
+    "points": 1,
+    "user": "alice-adm",
+    "group": "sudo"
+  }
+]

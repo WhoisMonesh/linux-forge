@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/cert.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/cert.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cert_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/cert.sql",
+    "contains": "cert_logs"
+  }
+]

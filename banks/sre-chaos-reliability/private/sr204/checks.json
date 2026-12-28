@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/runbooks/cdn.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/runbooks/cdn.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Runbook: cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/runbooks/cdn.md",
+    "contains": "Runbook: cdn"
+  }
+]

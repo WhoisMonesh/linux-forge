@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:fin-acl:r",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/budget.csv",
+    "contains": "u:fin-acl:r"
+  }
+]

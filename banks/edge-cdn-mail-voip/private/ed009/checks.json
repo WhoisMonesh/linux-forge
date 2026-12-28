@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postfix/maps/bak.cf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postfix/maps/bak.cf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains bak.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postfix/maps/bak.cf",
+    "contains": "bak.corp.internal"
+  }
+]

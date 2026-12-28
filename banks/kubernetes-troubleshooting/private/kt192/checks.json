@@ -1,0 +1,19 @@
+[
+  {
+    "id": "gone",
+    "desc": "Removed wrong-label",
+    "kind": "file_contains",
+    "points": 3,
+    "path": "/opt/k8s-fix/svc-arch.yaml",
+    "contains": "wrong-label",
+    "absent": true
+  },
+  {
+    "id": "ok",
+    "desc": "Fixed to app: arch",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/opt/k8s-fix/svc-arch.yaml",
+    "contains": "app: arch"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/disable-ipv6.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/disable-ipv6.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains disable_ipv6",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/disable-ipv6.yml",
+    "contains": "disable_ipv6"
+  }
+]

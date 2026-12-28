@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:ops-acl:rw",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/inventory.ini",
+    "contains": "u:ops-acl:rw"
+  }
+]

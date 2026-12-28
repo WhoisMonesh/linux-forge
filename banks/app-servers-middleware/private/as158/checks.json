@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/helpdesk.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/helpdesk.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8658",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/helpdesk.py",
+    "contains": "8658"
+  }
+]

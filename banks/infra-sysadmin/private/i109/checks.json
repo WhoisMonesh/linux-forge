@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sc",
+    "desc": "net.ipv6.conf.all.disable_ipv6=1",
+    "kind": "sysctl_value",
+    "points": 6,
+    "key": "net.ipv6.conf.all.disable_ipv6",
+    "equals": "1"
+  }
+]

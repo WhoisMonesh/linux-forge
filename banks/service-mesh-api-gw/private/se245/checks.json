@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/mail.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/mail.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: mail-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/mail.yaml",
+    "contains": "name: mail-svc"
+  }
+]

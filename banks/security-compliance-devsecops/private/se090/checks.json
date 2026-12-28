@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/db.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/db.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/db.yaml",
+    "contains": "name: enforce-db"
+  }
+]

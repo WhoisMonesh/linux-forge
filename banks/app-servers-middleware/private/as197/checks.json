@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/uwsgi/apps-available/grpc.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/uwsgi/apps-available/grpc.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8697",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/uwsgi/apps-available/grpc.ini",
+    "contains": "8697"
+  }
+]

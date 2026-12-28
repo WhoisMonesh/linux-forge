@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/PodCrashLooping.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/PodCrashLooping.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: PodCrashLooping",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/PodCrashLooping.yml",
+    "contains": "alert: PodCrashLooping"
+  }
+]

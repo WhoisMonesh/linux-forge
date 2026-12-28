@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-blob.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-blob.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice blob",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-blob.slice",
+    "contains": "Description=Slice blob"
+  }
+]

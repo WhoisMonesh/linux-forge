@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/git.yaml",
+    "contains": "service: git"
+  }
+]

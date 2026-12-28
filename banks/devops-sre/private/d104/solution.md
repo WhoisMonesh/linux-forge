@@ -1,0 +1,3 @@
+```bash
+openssl req -x509 -nodes -keyout /etc/ssl/private/redis.key -out /etc/ssl/certs/redis.crt
+```

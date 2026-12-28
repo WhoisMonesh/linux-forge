@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-gw.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-gw.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9445",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-gw.socket",
+    "contains": "ListenStream=9445"
+  }
+]

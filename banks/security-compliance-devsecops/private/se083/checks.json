@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/ci.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/ci.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-ci",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/ci.yaml",
+    "contains": "name: enforce-ci"
+  }
+]

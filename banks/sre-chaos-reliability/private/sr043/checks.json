@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-git",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/git.yaml",
+    "contains": "name: kill-git"
+  }
+]

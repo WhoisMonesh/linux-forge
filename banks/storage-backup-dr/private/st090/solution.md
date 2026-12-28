@@ -1,0 +1,6 @@
+```bash
+mkdir -p /etc/mdadm/conf.d
+cat <<'EOF' > /etc/mdadm/conf.d/db.conf
+ARRAY /dev/md/db metadata=1.2 level=raid1 num-devices=2
+EOF
+```

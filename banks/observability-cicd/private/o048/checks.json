@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cicd/.github/workflows/python-pytest.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/python-pytest.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: python-pytest",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cicd/.github/workflows/python-pytest.yml",
+    "contains": "name: python-pytest"
+  }
+]

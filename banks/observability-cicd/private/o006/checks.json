@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/SSLCertExpiringSoon.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/SSLCertExpiringSoon.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: SSLCertExpiringSoon",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/SSLCertExpiringSoon.yml",
+    "contains": "alert: SSLCertExpiringSoon"
+  }
+]

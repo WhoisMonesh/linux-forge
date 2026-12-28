@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/email-dispatch.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/email-dispatch.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 99.5%",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/email-dispatch.md",
+    "contains": "99.5%"
+  }
+]

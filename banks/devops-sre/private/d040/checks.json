@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains Mem:",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-free.txt",
+    "contains": "Mem:"
+  }
+]

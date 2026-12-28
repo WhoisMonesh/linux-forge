@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/form.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/form.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: form-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/form.yaml",
+    "contains": "id: form-up"
+  }
+]

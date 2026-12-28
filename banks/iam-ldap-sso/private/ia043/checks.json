@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/git.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/git.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=git,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/git.ldif",
+    "contains": "uid=git,ou=users"
+  }
+]

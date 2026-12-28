@@ -1,0 +1,3 @@
+```bash
+sysctl -w net.core.somaxconn=4096
+```

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/gcp/iam/orbit.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/gcp/iam/orbit.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains serviceAccount:orbit@prod-proj.iam.gservic",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/gcp/iam/orbit.yaml",
+    "contains": "serviceAccount:orbit@prod-proj.iam.gserviceaccount.com"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g",
+    "desc": "Group dataeng exists",
+    "kind": "group_exists",
+    "points": 2,
+    "group": "dataeng"
+  },
+  {
+    "id": "u",
+    "desc": "User rohan-etl exists",
+    "kind": "user_exists",
+    "points": 2,
+    "user": "rohan-etl"
+  },
+  {
+    "id": "s",
+    "desc": "Shell is /bin/bash",
+    "kind": "user_shell",
+    "points": 1,
+    "user": "rohan-etl",
+    "shell": "/bin/bash"
+  },
+  {
+    "id": "m",
+    "desc": "rohan-etl in dataeng",
+    "kind": "user_group",
+    "points": 2,
+    "user": "rohan-etl",
+    "group": "dataeng"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains /etc/passwd",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/t_pw_wc.txt",
+    "contains": "/etc/passwd"
+  }
+]

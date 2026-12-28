@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apparmor.d/local/form exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/form"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /usr/local/bin/form",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apparmor.d/local/form",
+    "contains": "/usr/local/bin/form"
+  }
+]

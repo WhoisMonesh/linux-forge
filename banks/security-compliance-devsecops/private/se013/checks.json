@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/boot.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/boot.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package boot.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/boot.rego",
+    "contains": "package boot.authz"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/fail2ban/jail.d/recidive.local exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/fail2ban/jail.d/recidive.local"
+  },
+  {
+    "id": "body",
+    "desc": "Contains bantime = 86400",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/fail2ban/jail.d/recidive.local",
+    "contains": "bantime = 86400"
+  }
+]

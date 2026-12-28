@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/cms.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/cms.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: cms_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/cms.yaml",
+    "contains": "name: cms_cluster"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/airflow/dags/git_dag.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/airflow/dags/git_dag.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains git_pipeline",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/airflow/dags/git_dag.py",
+    "contains": "git_pipeline"
+  }
+]

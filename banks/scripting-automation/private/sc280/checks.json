@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/kite.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/kite.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:kite')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/kite.py",
+    "contains": "import sys; print('ok:kite')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/kite.py"
+  }
+]

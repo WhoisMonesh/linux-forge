@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/bak.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/bak.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bak-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/bak.yaml",
+    "contains": "name: bak-svc"
+  }
+]

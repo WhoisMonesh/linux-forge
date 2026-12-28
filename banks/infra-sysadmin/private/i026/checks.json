@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/fstab.d/mount-06.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/fstab.d/mount-06.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains /mnt/store-06",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/fstab.d/mount-06.conf",
+    "contains": "/mnt/store-06"
+  }
+]

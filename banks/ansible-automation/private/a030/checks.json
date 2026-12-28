@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/playbooks/install-postgres.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/playbooks/install-postgres.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains postgresql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/playbooks/install-postgres.yml",
+    "contains": "postgresql"
+  }
+]

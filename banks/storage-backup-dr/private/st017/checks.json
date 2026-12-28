@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/zfs/conf.d/cart.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/zfs/conf.d/cart.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains tank/cart",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/zfs/conf.d/cart.conf",
+    "contains": "tank/cart"
+  }
+]

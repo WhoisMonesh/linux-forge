@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/samba/conf.d/inv.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/samba/conf.d/inv.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains path = /srv/smb/inv",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/samba/conf.d/inv.conf",
+    "contains": "path = /srv/smb/inv"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/finance.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/finance.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8649",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/finance.py",
+    "contains": "8649"
+  }
+]

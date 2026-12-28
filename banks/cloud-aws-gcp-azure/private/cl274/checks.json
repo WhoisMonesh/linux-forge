@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/helix.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/helix.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: helix-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/helix.yaml",
+    "contains": "hostname: helix-node"
+  }
+]

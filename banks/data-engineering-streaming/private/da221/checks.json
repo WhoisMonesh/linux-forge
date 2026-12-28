@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/fed.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/fed.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains fed_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/fed.sql",
+    "contains": "fed_logs"
+  }
+]

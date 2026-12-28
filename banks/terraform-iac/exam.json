@@ -1,0 +1,1567 @@
+{
+  "id": "terraform-iac",
+  "title": "Terraform & IaC Engineering",
+  "certification": "TF-IAC",
+  "track": "Terraform / IaC",
+  "level": "advanced",
+  "description": "110 unique hands-on labs for Terraform resources, AWS/GCP/Azure blocks, variables, reusable modules, workspaces, and cloud security group IaC.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Providers, Resources & State": 30,
+    "Variables, Outputs & Locals": 25,
+    "Modules & Workspaces": 25,
+    "Cloud Networking & Security IaC": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "tf-runner-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "t001",
+      "title": "Terraform Resource: aws_vpc.main",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t002",
+      "title": "Terraform Resource: aws_subnet.public_a",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t003",
+      "title": "Terraform Resource: aws_subnet.private_a",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t004",
+      "title": "Terraform Resource: aws_internet_gateway.igw",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t005",
+      "title": "Terraform Resource: aws_nat_gateway.nat",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t006",
+      "title": "Terraform Resource: aws_route_table.pub_rt",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t007",
+      "title": "Terraform Resource: aws_instance.web",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t008",
+      "title": "Terraform Resource: aws_instance.bastion",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t009",
+      "title": "Terraform Resource: aws_s3_bucket.assets",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t010",
+      "title": "Terraform Resource: aws_s3_bucket.backups",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t011",
+      "title": "Terraform Resource: aws_s3_bucket.tfstate",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t012",
+      "title": "Terraform Resource: aws_s3_bucket.logs",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t013",
+      "title": "Terraform Resource: aws_db_instance.postgres",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t014",
+      "title": "Terraform Resource: aws_elasticache_cluster.redis",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t015",
+      "title": "Terraform Resource: aws_eks_cluster.core",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t016",
+      "title": "Terraform Resource: aws_ecs_cluster.apps",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t017",
+      "title": "Terraform Resource: aws_lb.alb",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t018",
+      "title": "Terraform Resource: aws_lb_target_group.api",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t019",
+      "title": "Terraform Resource: aws_route53_zone.corp",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t020",
+      "title": "Terraform Resource: aws_kms_key.data",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t021",
+      "title": "Terraform Resource: aws_iam_role.eks_node",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t022",
+      "title": "Terraform Resource: aws_iam_role.ci_deploy",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t023",
+      "title": "Terraform Resource: aws_ecr_repository.api",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t024",
+      "title": "Terraform Resource: aws_cloudwatch_log_group.app",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t025",
+      "title": "Terraform Resource: aws_autoscaling_group.web",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t026",
+      "title": "Terraform Resource: aws_launch_template.app",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t027",
+      "title": "Terraform Resource: aws_sqs_queue.jobs",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t028",
+      "title": "Terraform Resource: aws_sns_topic.alerts",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t029",
+      "title": "Terraform Resource: aws_dynamodb_table.locks",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t030",
+      "title": "Terraform Resource: aws_secretsmanager_secret.db",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t031",
+      "title": "Terraform Resource: google_compute_network.vpc",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t032",
+      "title": "Terraform Resource: google_container_cluster.gke",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t033",
+      "title": "Terraform Resource: azurerm_resource_group.core",
+      "domain": "Providers, Resources & State",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t034",
+      "title": "Terraform Variable: aws_region (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t035",
+      "title": "Terraform Variable: vpc_cidr (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t036",
+      "title": "Terraform Variable: environment (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t037",
+      "title": "Terraform Variable: instance_type (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t038",
+      "title": "Terraform Variable: min_nodes (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t039",
+      "title": "Terraform Variable: max_nodes (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t040",
+      "title": "Terraform Variable: enable_nat (bool)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t041",
+      "title": "Terraform Variable: enable_https (bool)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t042",
+      "title": "Terraform Variable: db_engine_version (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t043",
+      "title": "Terraform Variable: db_allocated_gb (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t044",
+      "title": "Terraform Variable: redis_node_type (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t045",
+      "title": "Terraform Variable: eks_version (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t046",
+      "title": "Terraform Variable: log_retention_days (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t047",
+      "title": "Terraform Variable: domain_name (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t048",
+      "title": "Terraform Variable: owner_team (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t049",
+      "title": "Terraform Variable: cost_center (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t050",
+      "title": "Terraform Variable: ssh_cidr (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t051",
+      "title": "Terraform Variable: app_port (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t052",
+      "title": "Terraform Variable: replica_count (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t053",
+      "title": "Terraform Variable: backup_window (string)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t054",
+      "title": "Terraform Variable: multi_az (bool)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t055",
+      "title": "Terraform Variable: kms_rotation (bool)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t056",
+      "title": "Terraform Variable: bucket_versioning (bool)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t057",
+      "title": "Terraform Variable: alb_idle_timeout (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t058",
+      "title": "Terraform Variable: waf_enabled (bool)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t059",
+      "title": "Terraform Variable: dns_ttl (number)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t060",
+      "title": "Terraform Variable: spot_enabled (bool)",
+      "domain": "Variables, Outputs & Locals",
+      "difficulty": "quick",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t061",
+      "title": "Terraform Module Call: vpc",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t062",
+      "title": "Terraform Module Call: eks",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t063",
+      "title": "Terraform Module Call: rds",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t064",
+      "title": "Terraform Module Call: redis",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t065",
+      "title": "Terraform Module Call: alb",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t066",
+      "title": "Terraform Module Call: s3_bucket",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t067",
+      "title": "Terraform Module Call: iam_role",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t068",
+      "title": "Terraform Module Call: kms_key",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t069",
+      "title": "Terraform Module Call: ecr_repo",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t070",
+      "title": "Terraform Module Call: bastion",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t071",
+      "title": "Terraform Module Call: vpn_gateway",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t072",
+      "title": "Terraform Module Call: nat_gateway",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t073",
+      "title": "Terraform Module Call: route53_zone",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t074",
+      "title": "Terraform Module Call: acm_cert",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t075",
+      "title": "Terraform Module Call: waf_acl",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t076",
+      "title": "Terraform Module Call: cloudfront",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t077",
+      "title": "Terraform Module Call: sqs_queue",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t078",
+      "title": "Terraform Module Call: sns_topic",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t079",
+      "title": "Terraform Module Call: lambda_fn",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t080",
+      "title": "Terraform Module Call: api_gateway",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t081",
+      "title": "Terraform Module Call: dynamodb",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t082",
+      "title": "Terraform Module Call: opensearch",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t083",
+      "title": "Terraform Module Call: kafka_msk",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t084",
+      "title": "Terraform Module Call: cloudwatch",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t085",
+      "title": "Terraform Module Call: prometheus_amp",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t086",
+      "title": "Terraform Module Call: grafana_amg",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t087",
+      "title": "Terraform Module Call: secrets_mgr",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t088",
+      "title": "Terraform Module Call: argocd_addon",
+      "domain": "Modules & Workspaces",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t089",
+      "title": "TF Security Group: HTTPS-Only Ingress Security Group",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t090",
+      "title": "TF Security Group: HTTP Redirect Security Group",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t091",
+      "title": "TF Security Group: Bastion-Restricted SSH SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t092",
+      "title": "TF Security Group: Private PostgreSQL SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t093",
+      "title": "TF Security Group: Private MySQL SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t094",
+      "title": "TF Security Group: Private Redis SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t095",
+      "title": "TF Security Group: Private Kafka SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t096",
+      "title": "TF Security Group: EKS Control Plane API SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t097",
+      "title": "TF Security Group: Prometheus Scrape SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t098",
+      "title": "TF Security Group: Grafana Dashboard SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t099",
+      "title": "TF Security Group: Loki Ingestion SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t100",
+      "title": "TF Security Group: Vault API SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t101",
+      "title": "TF Security Group: Consul Mesh SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t102",
+      "title": "TF Security Group: Backend API 8080 SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t103",
+      "title": "TF Security Group: gRPC Service SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t104",
+      "title": "TF Security Group: OpenTelemetry OTLP gRPC SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t105",
+      "title": "TF Security Group: OpenTelemetry OTLP HTTP SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t106",
+      "title": "TF Security Group: MinIO Object API SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t107",
+      "title": "TF Security Group: Elasticsearch 9200 SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t108",
+      "title": "TF Security Group: RabbitMQ AMQP SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t109",
+      "title": "TF Security Group: Internal DNS SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "t110",
+      "title": "TF Security Group: Internal NTP SG",
+      "domain": "Cloud Networking & Security IaC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    }
+  ]
+}

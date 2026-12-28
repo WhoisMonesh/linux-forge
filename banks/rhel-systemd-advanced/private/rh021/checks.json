@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-ci.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-ci.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9420",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-ci.socket",
+    "contains": "ListenStream=9420"
+  }
+]

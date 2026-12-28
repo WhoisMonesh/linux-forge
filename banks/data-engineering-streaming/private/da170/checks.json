@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/gw.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/gw.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.gw_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/gw.sql",
+    "contains": "raw.gw_events"
+  }
+]

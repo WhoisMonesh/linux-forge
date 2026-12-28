@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/lunar.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/lunar.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: lunar-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/lunar.yaml",
+    "contains": "hostname: lunar-node"
+  }
+]

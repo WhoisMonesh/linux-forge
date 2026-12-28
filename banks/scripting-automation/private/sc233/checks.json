@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/audit/node.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/audit/node.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains stat /etc/shadow",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/audit/node.sh",
+    "contains": "stat /etc/shadow"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/audit/node.sh"
+  }
+]

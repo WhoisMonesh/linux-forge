@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/security/sg_consul_mesh.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/security/sg_consul_mesh.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains from_port = 8500",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/security/sg_consul_mesh.tf",
+    "contains": "from_port = 8500"
+  }
+]

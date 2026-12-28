@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/backstage/job.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/backstage/job.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains owner: team-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/backstage/job.yaml",
+    "contains": "owner: team-job"
+  }
+]

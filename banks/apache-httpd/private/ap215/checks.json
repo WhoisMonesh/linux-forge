@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/conf-available/rewrite-geo.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/rewrite-geo.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains https://geo.corp.internal/",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/conf-available/rewrite-geo.conf",
+    "contains": "https://geo.corp.internal/"
+  }
+]

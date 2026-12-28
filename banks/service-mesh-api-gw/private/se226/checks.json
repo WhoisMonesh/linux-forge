@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/form.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/form.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: form-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/form.yaml",
+    "contains": "name: form-svc"
+  }
+]

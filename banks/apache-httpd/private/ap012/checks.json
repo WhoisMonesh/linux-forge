@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/sites-available/catalog.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/sites-available/catalog.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ServerName catalog.corp.internal",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/catalog.conf",
+    "contains": "ServerName catalog.corp.internal"
+  }
+]

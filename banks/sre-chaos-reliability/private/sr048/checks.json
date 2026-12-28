@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/hook.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/hook.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-hook",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/hook.yaml",
+    "contains": "name: kill-hook"
+  }
+]

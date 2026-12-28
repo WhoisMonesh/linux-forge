@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/redis/conf.d/ledger.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/redis/conf.d/ledger.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains bind 127.0.0.1",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/redis/conf.d/ledger.conf",
+    "contains": "bind 127.0.0.1"
+  }
+]

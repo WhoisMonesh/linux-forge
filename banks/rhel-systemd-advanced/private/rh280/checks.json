@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-etl.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-etl.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"etl\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-etl.rules",
+    "contains": "ID_SERIAL}==\"etl\""
+  }
+]

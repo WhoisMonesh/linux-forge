@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/dbt/models/boot.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/dbt/models/boot.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains raw.boot_events",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/dbt/models/boot.sql",
+    "contains": "raw.boot_events"
+  }
+]

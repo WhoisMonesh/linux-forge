@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/backstage/cdn.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/backstage/cdn.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains owner: team-cdn",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/backstage/cdn.yaml",
+    "contains": "owner: team-cdn"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/dovecot/conf.d/90-docs.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/dovecot/conf.d/90-docs.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains namespace docs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/dovecot/conf.d/90-docs.conf",
+    "contains": "namespace docs"
+  }
+]

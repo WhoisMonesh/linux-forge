@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/app-arch.slice exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/app-arch.slice"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Slice arch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/app-arch.slice",
+    "contains": "Description=Slice arch"
+  }
+]

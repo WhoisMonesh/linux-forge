@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/hook.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/hook.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hook_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/hook.sql",
+    "contains": "hook_logs"
+  }
+]

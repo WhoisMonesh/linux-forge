@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains docker:",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/t_docker_grp.txt",
+    "contains": "docker:"
+  }
+]

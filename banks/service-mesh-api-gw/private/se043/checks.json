@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/istio/vs-git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/istio/vs-git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains git.svc.cluster.local",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/istio/vs-git.yaml",
+    "contains": "git.svc.cluster.local"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "c",
+    "desc": "Container cache-redis-1 running",
+    "kind": "container_running",
+    "points": 6,
+    "target": "cache-redis-1"
+  }
+]

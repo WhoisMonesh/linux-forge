@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/spark/run-cache.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/spark/run-cache.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains --name cache-job",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/spark/run-cache.sh",
+    "contains": "--name cache-job"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/data/spark/run-cache.sh"
+  }
+]

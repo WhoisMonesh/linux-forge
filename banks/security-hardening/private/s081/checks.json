@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/audit/rules.d/sshd.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/audit/rules.d/sshd.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains -w /etc/ssh/sshd_config -p wa -k sshd",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/audit/rules.d/sshd.rules",
+    "contains": "-w /etc/ssh/sshd_config -p wa -k sshd"
+  }
+]

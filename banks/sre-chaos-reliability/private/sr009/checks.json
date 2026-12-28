@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/bak.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/bak.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-bak",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/bak.yaml",
+    "contains": "name: kill-bak"
+  }
+]

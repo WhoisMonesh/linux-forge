@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/flag.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/flag.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package flag.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/flag.rego",
+    "contains": "package flag.authz"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/envoy/clusters/core.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/envoy/clusters/core.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: core_cluster",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/envoy/clusters/core.yaml",
+    "contains": "name: core_cluster"
+  }
+]

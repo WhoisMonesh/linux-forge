@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/tomcat-forum.service exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/tomcat-forum.service"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Description=Apache Tomcat for forum",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-forum.service",
+    "contains": "Description=Apache Tomcat for forum"
+  }
+]

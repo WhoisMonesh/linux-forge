@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/batch.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/batch.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-batch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/batch.json",
+    "contains": "cdc-batch"
+  }
+]

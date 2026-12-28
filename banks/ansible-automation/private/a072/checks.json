@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/group_vars/auditd_cis.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/group_vars/auditd_cis.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains role_name: auditd_cis",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/group_vars/auditd_cis.yml",
+    "contains": "role_name: auditd_cis"
+  }
+]

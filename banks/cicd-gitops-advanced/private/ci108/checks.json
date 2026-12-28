@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/mercury/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/mercury/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-mercury",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/mercury/Jenkinsfile",
+    "contains": "Build-mercury"
+  }
+]

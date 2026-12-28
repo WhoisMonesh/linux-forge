@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/sock-db.socket exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/sock-db.socket"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenStream=9427",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/sock-db.socket",
+    "contains": "ListenStream=9427"
+  }
+]

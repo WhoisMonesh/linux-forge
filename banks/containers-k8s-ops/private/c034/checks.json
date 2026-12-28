@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/minio-mc/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/minio-mc/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains minio-mc:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/minio-mc/docker-compose.yml",
+    "contains": "minio-mc:"
+  }
+]

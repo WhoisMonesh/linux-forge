@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/ing.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/ing.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: ing-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/ing.yaml",
+    "contains": "id: ing-up"
+  }
+]

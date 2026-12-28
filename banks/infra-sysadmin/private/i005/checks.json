@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vg",
+    "desc": "VG vg_web created",
+    "kind": "lvm_vg",
+    "points": 3,
+    "target": "vg_web"
+  },
+  {
+    "id": "lv",
+    "desc": "LV lv_assets created",
+    "kind": "lvm_lv",
+    "points": 3,
+    "target": "lv_assets"
+  },
+  {
+    "id": "mt",
+    "desc": "Mounted on /var/www/assets",
+    "kind": "mount_exists",
+    "points": 4,
+    "path": "/var/www/assets"
+  }
+]

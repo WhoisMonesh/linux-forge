@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/fw.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/fw.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-fw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/fw.json",
+    "contains": "cdc-fw"
+  }
+]

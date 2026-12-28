@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/bus.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/bus.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-bus",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/bus.yaml",
+    "contains": "name: pool-bus"
+  }
+]

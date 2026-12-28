@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/git.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/git.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: git-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/git.yaml",
+    "contains": "id: git-up"
+  }
+]

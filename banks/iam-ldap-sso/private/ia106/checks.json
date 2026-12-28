@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/krb5.conf.d/gql.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/krb5.conf.d/gql.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains GQL.INTERNAL",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/krb5.conf.d/gql.conf",
+    "contains": "GQL.INTERNAL"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/theta.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/theta.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:theta')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/theta.py",
+    "contains": "import sys; print('ok:theta')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/theta.py"
+  }
+]

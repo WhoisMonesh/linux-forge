@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/PostgresDown.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/PostgresDown.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: PostgresDown",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/PostgresDown.yml",
+    "contains": "alert: PostgresDown"
+  }
+]

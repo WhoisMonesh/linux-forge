@@ -1,0 +1,4227 @@
+{
+  "id": "databases-messaging",
+  "title": "Databases, Caching & Messaging Ops",
+  "certification": "DB-MSG",
+  "track": "Data & Messaging",
+  "level": "intermediate",
+  "description": "300 unique practical labs covering PostgreSQL, MySQL/MariaDB, Redis hardening, RabbitMQ, Kafka brokers, and Elasticsearch node configs.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "PostgreSQL & MySQL": 33,
+    "Redis & Caching": 17,
+    "Kafka & RabbitMQ": 33,
+    "Search & MongoDB": 17
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "data-ops-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "db001",
+      "title": "PostgreSQL Tuning: accounts (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db002",
+      "title": "PostgreSQL Tuning: admin (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db003",
+      "title": "PostgreSQL Tuning: analytics (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db004",
+      "title": "PostgreSQL Tuning: api (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db005",
+      "title": "PostgreSQL Tuning: assets (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db006",
+      "title": "PostgreSQL Tuning: audit (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db007",
+      "title": "PostgreSQL Tuning: auth (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db008",
+      "title": "PostgreSQL Tuning: billing (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db009",
+      "title": "PostgreSQL Tuning: blog (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db010",
+      "title": "PostgreSQL Tuning: booking (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db011",
+      "title": "PostgreSQL Tuning: cart (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db012",
+      "title": "PostgreSQL Tuning: catalog (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db013",
+      "title": "PostgreSQL Tuning: cdn (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db014",
+      "title": "PostgreSQL Tuning: chat (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db015",
+      "title": "PostgreSQL Tuning: checkout (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db016",
+      "title": "PostgreSQL Tuning: cms (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db017",
+      "title": "PostgreSQL Tuning: config (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db018",
+      "title": "PostgreSQL Tuning: crm (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db019",
+      "title": "PostgreSQL Tuning: dashboard (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db020",
+      "title": "PostgreSQL Tuning: data (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db021",
+      "title": "PostgreSQL Tuning: docs (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db022",
+      "title": "PostgreSQL Tuning: downloads (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db023",
+      "title": "PostgreSQL Tuning: email (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db024",
+      "title": "PostgreSQL Tuning: erp (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db025",
+      "title": "PostgreSQL Tuning: events (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db026",
+      "title": "PostgreSQL Tuning: export (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db027",
+      "title": "PostgreSQL Tuning: feed (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db028",
+      "title": "PostgreSQL Tuning: files (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db029",
+      "title": "PostgreSQL Tuning: finance (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db030",
+      "title": "PostgreSQL Tuning: flags (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db031",
+      "title": "PostgreSQL Tuning: forms (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db032",
+      "title": "PostgreSQL Tuning: forum (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db033",
+      "title": "PostgreSQL Tuning: fraud (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db034",
+      "title": "PostgreSQL Tuning: gateway (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db035",
+      "title": "PostgreSQL Tuning: geo (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db036",
+      "title": "PostgreSQL Tuning: graphql (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db037",
+      "title": "PostgreSQL Tuning: grpc (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db038",
+      "title": "PostgreSQL Tuning: helpdesk (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db039",
+      "title": "PostgreSQL Tuning: hr (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db040",
+      "title": "PostgreSQL Tuning: identity (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db041",
+      "title": "PostgreSQL Tuning: images (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db042",
+      "title": "PostgreSQL Tuning: ingest (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db043",
+      "title": "PostgreSQL Tuning: inventory (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db044",
+      "title": "PostgreSQL Tuning: invoice (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db045",
+      "title": "PostgreSQL Tuning: jobs (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db046",
+      "title": "PostgreSQL Tuning: kiosk (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db047",
+      "title": "PostgreSQL Tuning: ledger (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db048",
+      "title": "PostgreSQL Tuning: legal (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db049",
+      "title": "PostgreSQL Tuning: links (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db050",
+      "title": "PostgreSQL Tuning: loyalty (postgres)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db051",
+      "title": "MySQL/MariaDB Tuning: accounts (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db052",
+      "title": "MySQL/MariaDB Tuning: admin (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db053",
+      "title": "MySQL/MariaDB Tuning: analytics (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db054",
+      "title": "MySQL/MariaDB Tuning: api (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db055",
+      "title": "MySQL/MariaDB Tuning: assets (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db056",
+      "title": "MySQL/MariaDB Tuning: audit (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db057",
+      "title": "MySQL/MariaDB Tuning: auth (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db058",
+      "title": "MySQL/MariaDB Tuning: billing (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db059",
+      "title": "MySQL/MariaDB Tuning: blog (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db060",
+      "title": "MySQL/MariaDB Tuning: booking (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db061",
+      "title": "MySQL/MariaDB Tuning: cart (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db062",
+      "title": "MySQL/MariaDB Tuning: catalog (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db063",
+      "title": "MySQL/MariaDB Tuning: cdn (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db064",
+      "title": "MySQL/MariaDB Tuning: chat (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db065",
+      "title": "MySQL/MariaDB Tuning: checkout (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db066",
+      "title": "MySQL/MariaDB Tuning: cms (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db067",
+      "title": "MySQL/MariaDB Tuning: config (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db068",
+      "title": "MySQL/MariaDB Tuning: crm (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db069",
+      "title": "MySQL/MariaDB Tuning: dashboard (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db070",
+      "title": "MySQL/MariaDB Tuning: data (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db071",
+      "title": "MySQL/MariaDB Tuning: docs (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db072",
+      "title": "MySQL/MariaDB Tuning: downloads (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db073",
+      "title": "MySQL/MariaDB Tuning: email (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db074",
+      "title": "MySQL/MariaDB Tuning: erp (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db075",
+      "title": "MySQL/MariaDB Tuning: events (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db076",
+      "title": "MySQL/MariaDB Tuning: export (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db077",
+      "title": "MySQL/MariaDB Tuning: feed (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db078",
+      "title": "MySQL/MariaDB Tuning: files (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db079",
+      "title": "MySQL/MariaDB Tuning: finance (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db080",
+      "title": "MySQL/MariaDB Tuning: flags (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db081",
+      "title": "MySQL/MariaDB Tuning: forms (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db082",
+      "title": "MySQL/MariaDB Tuning: forum (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db083",
+      "title": "MySQL/MariaDB Tuning: fraud (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db084",
+      "title": "MySQL/MariaDB Tuning: gateway (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db085",
+      "title": "MySQL/MariaDB Tuning: geo (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db086",
+      "title": "MySQL/MariaDB Tuning: graphql (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db087",
+      "title": "MySQL/MariaDB Tuning: grpc (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db088",
+      "title": "MySQL/MariaDB Tuning: helpdesk (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db089",
+      "title": "MySQL/MariaDB Tuning: hr (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db090",
+      "title": "MySQL/MariaDB Tuning: identity (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db091",
+      "title": "MySQL/MariaDB Tuning: images (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db092",
+      "title": "MySQL/MariaDB Tuning: ingest (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db093",
+      "title": "MySQL/MariaDB Tuning: inventory (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db094",
+      "title": "MySQL/MariaDB Tuning: invoice (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db095",
+      "title": "MySQL/MariaDB Tuning: jobs (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db096",
+      "title": "MySQL/MariaDB Tuning: kiosk (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db097",
+      "title": "MySQL/MariaDB Tuning: ledger (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db098",
+      "title": "MySQL/MariaDB Tuning: legal (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db099",
+      "title": "MySQL/MariaDB Tuning: links (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db100",
+      "title": "MySQL/MariaDB Tuning: loyalty (mysql)",
+      "domain": "PostgreSQL & MySQL",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db101",
+      "title": "Redis Hardening: accounts (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db102",
+      "title": "Redis Hardening: admin (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db103",
+      "title": "Redis Hardening: analytics (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db104",
+      "title": "Redis Hardening: api (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db105",
+      "title": "Redis Hardening: assets (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db106",
+      "title": "Redis Hardening: audit (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db107",
+      "title": "Redis Hardening: auth (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db108",
+      "title": "Redis Hardening: billing (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db109",
+      "title": "Redis Hardening: blog (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db110",
+      "title": "Redis Hardening: booking (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db111",
+      "title": "Redis Hardening: cart (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db112",
+      "title": "Redis Hardening: catalog (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db113",
+      "title": "Redis Hardening: cdn (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db114",
+      "title": "Redis Hardening: chat (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db115",
+      "title": "Redis Hardening: checkout (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db116",
+      "title": "Redis Hardening: cms (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db117",
+      "title": "Redis Hardening: config (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db118",
+      "title": "Redis Hardening: crm (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db119",
+      "title": "Redis Hardening: dashboard (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db120",
+      "title": "Redis Hardening: data (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db121",
+      "title": "Redis Hardening: docs (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db122",
+      "title": "Redis Hardening: downloads (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db123",
+      "title": "Redis Hardening: email (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db124",
+      "title": "Redis Hardening: erp (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db125",
+      "title": "Redis Hardening: events (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db126",
+      "title": "Redis Hardening: export (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db127",
+      "title": "Redis Hardening: feed (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db128",
+      "title": "Redis Hardening: files (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db129",
+      "title": "Redis Hardening: finance (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db130",
+      "title": "Redis Hardening: flags (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db131",
+      "title": "Redis Hardening: forms (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db132",
+      "title": "Redis Hardening: forum (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db133",
+      "title": "Redis Hardening: fraud (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db134",
+      "title": "Redis Hardening: gateway (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db135",
+      "title": "Redis Hardening: geo (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db136",
+      "title": "Redis Hardening: graphql (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db137",
+      "title": "Redis Hardening: grpc (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db138",
+      "title": "Redis Hardening: helpdesk (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db139",
+      "title": "Redis Hardening: hr (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db140",
+      "title": "Redis Hardening: identity (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db141",
+      "title": "Redis Hardening: images (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db142",
+      "title": "Redis Hardening: ingest (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db143",
+      "title": "Redis Hardening: inventory (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db144",
+      "title": "Redis Hardening: invoice (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db145",
+      "title": "Redis Hardening: jobs (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db146",
+      "title": "Redis Hardening: kiosk (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db147",
+      "title": "Redis Hardening: ledger (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db148",
+      "title": "Redis Hardening: legal (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db149",
+      "title": "Redis Hardening: links (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db150",
+      "title": "Redis Hardening: loyalty (redis)",
+      "domain": "Redis & Caching",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db151",
+      "title": "RabbitMQ Config: accounts (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db152",
+      "title": "RabbitMQ Config: admin (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db153",
+      "title": "RabbitMQ Config: analytics (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db154",
+      "title": "RabbitMQ Config: api (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db155",
+      "title": "RabbitMQ Config: assets (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db156",
+      "title": "RabbitMQ Config: audit (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db157",
+      "title": "RabbitMQ Config: auth (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db158",
+      "title": "RabbitMQ Config: billing (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db159",
+      "title": "RabbitMQ Config: blog (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db160",
+      "title": "RabbitMQ Config: booking (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db161",
+      "title": "RabbitMQ Config: cart (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db162",
+      "title": "RabbitMQ Config: catalog (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db163",
+      "title": "RabbitMQ Config: cdn (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db164",
+      "title": "RabbitMQ Config: chat (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db165",
+      "title": "RabbitMQ Config: checkout (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db166",
+      "title": "RabbitMQ Config: cms (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db167",
+      "title": "RabbitMQ Config: config (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db168",
+      "title": "RabbitMQ Config: crm (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db169",
+      "title": "RabbitMQ Config: dashboard (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db170",
+      "title": "RabbitMQ Config: data (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db171",
+      "title": "RabbitMQ Config: docs (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db172",
+      "title": "RabbitMQ Config: downloads (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db173",
+      "title": "RabbitMQ Config: email (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db174",
+      "title": "RabbitMQ Config: erp (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db175",
+      "title": "RabbitMQ Config: events (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db176",
+      "title": "RabbitMQ Config: export (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db177",
+      "title": "RabbitMQ Config: feed (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db178",
+      "title": "RabbitMQ Config: files (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db179",
+      "title": "RabbitMQ Config: finance (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db180",
+      "title": "RabbitMQ Config: flags (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db181",
+      "title": "RabbitMQ Config: forms (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db182",
+      "title": "RabbitMQ Config: forum (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db183",
+      "title": "RabbitMQ Config: fraud (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db184",
+      "title": "RabbitMQ Config: gateway (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db185",
+      "title": "RabbitMQ Config: geo (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db186",
+      "title": "RabbitMQ Config: graphql (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db187",
+      "title": "RabbitMQ Config: grpc (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db188",
+      "title": "RabbitMQ Config: helpdesk (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db189",
+      "title": "RabbitMQ Config: hr (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db190",
+      "title": "RabbitMQ Config: identity (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db191",
+      "title": "RabbitMQ Config: images (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db192",
+      "title": "RabbitMQ Config: ingest (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db193",
+      "title": "RabbitMQ Config: inventory (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db194",
+      "title": "RabbitMQ Config: invoice (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db195",
+      "title": "RabbitMQ Config: jobs (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db196",
+      "title": "RabbitMQ Config: kiosk (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db197",
+      "title": "RabbitMQ Config: ledger (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db198",
+      "title": "RabbitMQ Config: legal (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db199",
+      "title": "RabbitMQ Config: links (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db200",
+      "title": "RabbitMQ Config: loyalty (rabbitmq)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db201",
+      "title": "Kafka Broker Config: accounts (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db202",
+      "title": "Kafka Broker Config: admin (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db203",
+      "title": "Kafka Broker Config: analytics (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db204",
+      "title": "Kafka Broker Config: api (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db205",
+      "title": "Kafka Broker Config: assets (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db206",
+      "title": "Kafka Broker Config: audit (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db207",
+      "title": "Kafka Broker Config: auth (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db208",
+      "title": "Kafka Broker Config: billing (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db209",
+      "title": "Kafka Broker Config: blog (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db210",
+      "title": "Kafka Broker Config: booking (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db211",
+      "title": "Kafka Broker Config: cart (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db212",
+      "title": "Kafka Broker Config: catalog (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db213",
+      "title": "Kafka Broker Config: cdn (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db214",
+      "title": "Kafka Broker Config: chat (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db215",
+      "title": "Kafka Broker Config: checkout (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db216",
+      "title": "Kafka Broker Config: cms (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db217",
+      "title": "Kafka Broker Config: config (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db218",
+      "title": "Kafka Broker Config: crm (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db219",
+      "title": "Kafka Broker Config: dashboard (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db220",
+      "title": "Kafka Broker Config: data (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db221",
+      "title": "Kafka Broker Config: docs (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db222",
+      "title": "Kafka Broker Config: downloads (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db223",
+      "title": "Kafka Broker Config: email (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db224",
+      "title": "Kafka Broker Config: erp (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db225",
+      "title": "Kafka Broker Config: events (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db226",
+      "title": "Kafka Broker Config: export (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db227",
+      "title": "Kafka Broker Config: feed (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db228",
+      "title": "Kafka Broker Config: files (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db229",
+      "title": "Kafka Broker Config: finance (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db230",
+      "title": "Kafka Broker Config: flags (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db231",
+      "title": "Kafka Broker Config: forms (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db232",
+      "title": "Kafka Broker Config: forum (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db233",
+      "title": "Kafka Broker Config: fraud (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db234",
+      "title": "Kafka Broker Config: gateway (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db235",
+      "title": "Kafka Broker Config: geo (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db236",
+      "title": "Kafka Broker Config: graphql (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db237",
+      "title": "Kafka Broker Config: grpc (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db238",
+      "title": "Kafka Broker Config: helpdesk (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db239",
+      "title": "Kafka Broker Config: hr (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db240",
+      "title": "Kafka Broker Config: identity (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db241",
+      "title": "Kafka Broker Config: images (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db242",
+      "title": "Kafka Broker Config: ingest (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db243",
+      "title": "Kafka Broker Config: inventory (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db244",
+      "title": "Kafka Broker Config: invoice (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db245",
+      "title": "Kafka Broker Config: jobs (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db246",
+      "title": "Kafka Broker Config: kiosk (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db247",
+      "title": "Kafka Broker Config: ledger (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db248",
+      "title": "Kafka Broker Config: legal (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db249",
+      "title": "Kafka Broker Config: links (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db250",
+      "title": "Kafka Broker Config: loyalty (kafka)",
+      "domain": "Kafka & RabbitMQ",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db251",
+      "title": "Elasticsearch Config: accounts (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db252",
+      "title": "Elasticsearch Config: admin (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db253",
+      "title": "Elasticsearch Config: analytics (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db254",
+      "title": "Elasticsearch Config: api (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db255",
+      "title": "Elasticsearch Config: assets (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db256",
+      "title": "Elasticsearch Config: audit (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db257",
+      "title": "Elasticsearch Config: auth (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db258",
+      "title": "Elasticsearch Config: billing (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db259",
+      "title": "Elasticsearch Config: blog (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db260",
+      "title": "Elasticsearch Config: booking (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db261",
+      "title": "Elasticsearch Config: cart (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db262",
+      "title": "Elasticsearch Config: catalog (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db263",
+      "title": "Elasticsearch Config: cdn (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db264",
+      "title": "Elasticsearch Config: chat (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db265",
+      "title": "Elasticsearch Config: checkout (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db266",
+      "title": "Elasticsearch Config: cms (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db267",
+      "title": "Elasticsearch Config: config (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db268",
+      "title": "Elasticsearch Config: crm (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db269",
+      "title": "Elasticsearch Config: dashboard (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db270",
+      "title": "Elasticsearch Config: data (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db271",
+      "title": "Elasticsearch Config: docs (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db272",
+      "title": "Elasticsearch Config: downloads (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db273",
+      "title": "Elasticsearch Config: email (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db274",
+      "title": "Elasticsearch Config: erp (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db275",
+      "title": "Elasticsearch Config: events (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db276",
+      "title": "Elasticsearch Config: export (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db277",
+      "title": "Elasticsearch Config: feed (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db278",
+      "title": "Elasticsearch Config: files (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db279",
+      "title": "Elasticsearch Config: finance (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db280",
+      "title": "Elasticsearch Config: flags (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db281",
+      "title": "Elasticsearch Config: forms (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db282",
+      "title": "Elasticsearch Config: forum (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db283",
+      "title": "Elasticsearch Config: fraud (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db284",
+      "title": "Elasticsearch Config: gateway (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db285",
+      "title": "Elasticsearch Config: geo (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db286",
+      "title": "Elasticsearch Config: graphql (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db287",
+      "title": "Elasticsearch Config: grpc (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db288",
+      "title": "Elasticsearch Config: helpdesk (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db289",
+      "title": "Elasticsearch Config: hr (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db290",
+      "title": "Elasticsearch Config: identity (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db291",
+      "title": "Elasticsearch Config: images (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db292",
+      "title": "Elasticsearch Config: ingest (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db293",
+      "title": "Elasticsearch Config: inventory (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db294",
+      "title": "Elasticsearch Config: invoice (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db295",
+      "title": "Elasticsearch Config: jobs (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db296",
+      "title": "Elasticsearch Config: kiosk (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db297",
+      "title": "Elasticsearch Config: ledger (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db298",
+      "title": "Elasticsearch Config: legal (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db299",
+      "title": "Elasticsearch Config: links (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "db300",
+      "title": "Elasticsearch Config: loyalty (elastic)",
+      "domain": "Search & MongoDB",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "PostgreSQL & DB Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    }
+  ]
+}

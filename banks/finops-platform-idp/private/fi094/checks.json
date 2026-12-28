@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/etl.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/etl.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: etl-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/etl.yaml",
+    "contains": "name: etl-db"
+  }
+]

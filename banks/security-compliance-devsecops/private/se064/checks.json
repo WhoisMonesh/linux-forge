@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/adm.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/adm.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-adm",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/adm.yaml",
+    "contains": "name: enforce-adm"
+  }
+]

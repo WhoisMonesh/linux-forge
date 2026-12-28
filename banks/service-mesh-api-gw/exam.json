@@ -1,0 +1,4368 @@
+{
+  "id": "service-mesh-api-gw",
+  "title": "Service Mesh & API Gateways",
+  "certification": "MESH-GW",
+  "track": "Mesh & Gateways",
+  "level": "advanced",
+  "description": "310 unique practical labs across Istio VirtualService/PeerAuth, Envoy listeners, Kong declarative routes, APISIX, and Linkerd.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "Istio Mesh": 20,
+    "Istio Security": 20,
+    "Envoy Proxy": 20,
+    "Kong Gateway": 20,
+    "APISIX Gateway": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "servic-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "se001",
+      "title": "Istio VirtualService: acct (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se002",
+      "title": "Istio VirtualService: adm (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se003",
+      "title": "Istio VirtualService: alert (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se004",
+      "title": "Istio VirtualService: api (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se005",
+      "title": "Istio VirtualService: app (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se006",
+      "title": "Istio VirtualService: arch (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se007",
+      "title": "Istio VirtualService: auth (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se008",
+      "title": "Istio VirtualService: auto (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se009",
+      "title": "Istio VirtualService: bak (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se010",
+      "title": "Istio VirtualService: batch (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se011",
+      "title": "Istio VirtualService: bill (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se012",
+      "title": "Istio VirtualService: blob (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se013",
+      "title": "Istio VirtualService: boot (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se014",
+      "title": "Istio VirtualService: bus (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se015",
+      "title": "Istio VirtualService: cache (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se016",
+      "title": "Istio VirtualService: calc (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se017",
+      "title": "Istio VirtualService: cart (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se018",
+      "title": "Istio VirtualService: cdn (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se019",
+      "title": "Istio VirtualService: cert (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se020",
+      "title": "Istio VirtualService: chat (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se021",
+      "title": "Istio VirtualService: ci (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se022",
+      "title": "Istio VirtualService: cli (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se023",
+      "title": "Istio VirtualService: cms (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se024",
+      "title": "Istio VirtualService: core (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se025",
+      "title": "Istio VirtualService: crm (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se026",
+      "title": "Istio VirtualService: cron (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se027",
+      "title": "Istio VirtualService: data (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se028",
+      "title": "Istio VirtualService: db (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se029",
+      "title": "Istio VirtualService: dns (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se030",
+      "title": "Istio VirtualService: docs (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se031",
+      "title": "Istio VirtualService: edge (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se032",
+      "title": "Istio VirtualService: etl (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se033",
+      "title": "Istio VirtualService: evt (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se034",
+      "title": "Istio VirtualService: exp (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se035",
+      "title": "Istio VirtualService: fed (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se036",
+      "title": "Istio VirtualService: file (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se037",
+      "title": "Istio VirtualService: fin (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se038",
+      "title": "Istio VirtualService: flag (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se039",
+      "title": "Istio VirtualService: flow (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se040",
+      "title": "Istio VirtualService: form (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se041",
+      "title": "Istio VirtualService: fw (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se042",
+      "title": "Istio VirtualService: geo (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se043",
+      "title": "Istio VirtualService: git (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se044",
+      "title": "Istio VirtualService: gql (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se045",
+      "title": "Istio VirtualService: grpc (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se046",
+      "title": "Istio VirtualService: gw (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se047",
+      "title": "Istio VirtualService: ha (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se048",
+      "title": "Istio VirtualService: hook (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se049",
+      "title": "Istio VirtualService: hr (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se050",
+      "title": "Istio VirtualService: iam (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se051",
+      "title": "Istio VirtualService: idx (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se052",
+      "title": "Istio VirtualService: img (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se053",
+      "title": "Istio VirtualService: ing (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se054",
+      "title": "Istio VirtualService: inv (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se055",
+      "title": "Istio VirtualService: job (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se056",
+      "title": "Istio VirtualService: key (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se057",
+      "title": "Istio VirtualService: kiosk (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se058",
+      "title": "Istio VirtualService: log (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se059",
+      "title": "Istio VirtualService: mail (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se060",
+      "title": "Istio VirtualService: map (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se061",
+      "title": "Istio VirtualService: mesh (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se062",
+      "title": "Istio VirtualService: meta (istio)",
+      "domain": "Istio Mesh",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se063",
+      "title": "Istio mTLS PeerAuth: acct (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se064",
+      "title": "Istio mTLS PeerAuth: adm (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se065",
+      "title": "Istio mTLS PeerAuth: alert (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se066",
+      "title": "Istio mTLS PeerAuth: api (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se067",
+      "title": "Istio mTLS PeerAuth: app (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se068",
+      "title": "Istio mTLS PeerAuth: arch (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se069",
+      "title": "Istio mTLS PeerAuth: auth (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se070",
+      "title": "Istio mTLS PeerAuth: auto (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se071",
+      "title": "Istio mTLS PeerAuth: bak (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se072",
+      "title": "Istio mTLS PeerAuth: batch (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se073",
+      "title": "Istio mTLS PeerAuth: bill (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se074",
+      "title": "Istio mTLS PeerAuth: blob (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se075",
+      "title": "Istio mTLS PeerAuth: boot (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se076",
+      "title": "Istio mTLS PeerAuth: bus (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se077",
+      "title": "Istio mTLS PeerAuth: cache (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se078",
+      "title": "Istio mTLS PeerAuth: calc (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se079",
+      "title": "Istio mTLS PeerAuth: cart (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se080",
+      "title": "Istio mTLS PeerAuth: cdn (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se081",
+      "title": "Istio mTLS PeerAuth: cert (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se082",
+      "title": "Istio mTLS PeerAuth: chat (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se083",
+      "title": "Istio mTLS PeerAuth: ci (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se084",
+      "title": "Istio mTLS PeerAuth: cli (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se085",
+      "title": "Istio mTLS PeerAuth: cms (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se086",
+      "title": "Istio mTLS PeerAuth: core (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se087",
+      "title": "Istio mTLS PeerAuth: crm (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se088",
+      "title": "Istio mTLS PeerAuth: cron (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se089",
+      "title": "Istio mTLS PeerAuth: data (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se090",
+      "title": "Istio mTLS PeerAuth: db (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se091",
+      "title": "Istio mTLS PeerAuth: dns (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se092",
+      "title": "Istio mTLS PeerAuth: docs (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se093",
+      "title": "Istio mTLS PeerAuth: edge (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se094",
+      "title": "Istio mTLS PeerAuth: etl (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se095",
+      "title": "Istio mTLS PeerAuth: evt (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se096",
+      "title": "Istio mTLS PeerAuth: exp (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se097",
+      "title": "Istio mTLS PeerAuth: fed (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se098",
+      "title": "Istio mTLS PeerAuth: file (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se099",
+      "title": "Istio mTLS PeerAuth: fin (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se100",
+      "title": "Istio mTLS PeerAuth: flag (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se101",
+      "title": "Istio mTLS PeerAuth: flow (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se102",
+      "title": "Istio mTLS PeerAuth: form (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se103",
+      "title": "Istio mTLS PeerAuth: fw (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se104",
+      "title": "Istio mTLS PeerAuth: geo (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se105",
+      "title": "Istio mTLS PeerAuth: git (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se106",
+      "title": "Istio mTLS PeerAuth: gql (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se107",
+      "title": "Istio mTLS PeerAuth: grpc (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se108",
+      "title": "Istio mTLS PeerAuth: gw (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se109",
+      "title": "Istio mTLS PeerAuth: ha (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se110",
+      "title": "Istio mTLS PeerAuth: hook (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se111",
+      "title": "Istio mTLS PeerAuth: hr (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se112",
+      "title": "Istio mTLS PeerAuth: iam (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se113",
+      "title": "Istio mTLS PeerAuth: idx (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se114",
+      "title": "Istio mTLS PeerAuth: img (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se115",
+      "title": "Istio mTLS PeerAuth: ing (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se116",
+      "title": "Istio mTLS PeerAuth: inv (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se117",
+      "title": "Istio mTLS PeerAuth: job (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se118",
+      "title": "Istio mTLS PeerAuth: key (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se119",
+      "title": "Istio mTLS PeerAuth: kiosk (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se120",
+      "title": "Istio mTLS PeerAuth: log (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se121",
+      "title": "Istio mTLS PeerAuth: mail (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se122",
+      "title": "Istio mTLS PeerAuth: map (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se123",
+      "title": "Istio mTLS PeerAuth: mesh (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se124",
+      "title": "Istio mTLS PeerAuth: meta (mtls)",
+      "domain": "Istio Security",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se125",
+      "title": "Envoy Cluster Config: acct (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se126",
+      "title": "Envoy Cluster Config: adm (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se127",
+      "title": "Envoy Cluster Config: alert (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se128",
+      "title": "Envoy Cluster Config: api (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se129",
+      "title": "Envoy Cluster Config: app (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se130",
+      "title": "Envoy Cluster Config: arch (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se131",
+      "title": "Envoy Cluster Config: auth (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se132",
+      "title": "Envoy Cluster Config: auto (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se133",
+      "title": "Envoy Cluster Config: bak (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se134",
+      "title": "Envoy Cluster Config: batch (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se135",
+      "title": "Envoy Cluster Config: bill (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se136",
+      "title": "Envoy Cluster Config: blob (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se137",
+      "title": "Envoy Cluster Config: boot (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se138",
+      "title": "Envoy Cluster Config: bus (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se139",
+      "title": "Envoy Cluster Config: cache (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se140",
+      "title": "Envoy Cluster Config: calc (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se141",
+      "title": "Envoy Cluster Config: cart (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se142",
+      "title": "Envoy Cluster Config: cdn (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se143",
+      "title": "Envoy Cluster Config: cert (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se144",
+      "title": "Envoy Cluster Config: chat (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se145",
+      "title": "Envoy Cluster Config: ci (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se146",
+      "title": "Envoy Cluster Config: cli (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se147",
+      "title": "Envoy Cluster Config: cms (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se148",
+      "title": "Envoy Cluster Config: core (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se149",
+      "title": "Envoy Cluster Config: crm (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se150",
+      "title": "Envoy Cluster Config: cron (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se151",
+      "title": "Envoy Cluster Config: data (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se152",
+      "title": "Envoy Cluster Config: db (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se153",
+      "title": "Envoy Cluster Config: dns (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se154",
+      "title": "Envoy Cluster Config: docs (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se155",
+      "title": "Envoy Cluster Config: edge (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se156",
+      "title": "Envoy Cluster Config: etl (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se157",
+      "title": "Envoy Cluster Config: evt (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se158",
+      "title": "Envoy Cluster Config: exp (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se159",
+      "title": "Envoy Cluster Config: fed (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se160",
+      "title": "Envoy Cluster Config: file (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se161",
+      "title": "Envoy Cluster Config: fin (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se162",
+      "title": "Envoy Cluster Config: flag (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se163",
+      "title": "Envoy Cluster Config: flow (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se164",
+      "title": "Envoy Cluster Config: form (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se165",
+      "title": "Envoy Cluster Config: fw (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se166",
+      "title": "Envoy Cluster Config: geo (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se167",
+      "title": "Envoy Cluster Config: git (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se168",
+      "title": "Envoy Cluster Config: gql (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se169",
+      "title": "Envoy Cluster Config: grpc (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se170",
+      "title": "Envoy Cluster Config: gw (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se171",
+      "title": "Envoy Cluster Config: ha (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se172",
+      "title": "Envoy Cluster Config: hook (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se173",
+      "title": "Envoy Cluster Config: hr (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se174",
+      "title": "Envoy Cluster Config: iam (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se175",
+      "title": "Envoy Cluster Config: idx (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se176",
+      "title": "Envoy Cluster Config: img (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se177",
+      "title": "Envoy Cluster Config: ing (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se178",
+      "title": "Envoy Cluster Config: inv (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se179",
+      "title": "Envoy Cluster Config: job (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se180",
+      "title": "Envoy Cluster Config: key (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se181",
+      "title": "Envoy Cluster Config: kiosk (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se182",
+      "title": "Envoy Cluster Config: log (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se183",
+      "title": "Envoy Cluster Config: mail (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se184",
+      "title": "Envoy Cluster Config: map (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se185",
+      "title": "Envoy Cluster Config: mesh (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se186",
+      "title": "Envoy Cluster Config: meta (envoy)",
+      "domain": "Envoy Proxy",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se187",
+      "title": "Kong Declarative Route: acct (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se188",
+      "title": "Kong Declarative Route: adm (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se189",
+      "title": "Kong Declarative Route: alert (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se190",
+      "title": "Kong Declarative Route: api (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se191",
+      "title": "Kong Declarative Route: app (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se192",
+      "title": "Kong Declarative Route: arch (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se193",
+      "title": "Kong Declarative Route: auth (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se194",
+      "title": "Kong Declarative Route: auto (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se195",
+      "title": "Kong Declarative Route: bak (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se196",
+      "title": "Kong Declarative Route: batch (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se197",
+      "title": "Kong Declarative Route: bill (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se198",
+      "title": "Kong Declarative Route: blob (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se199",
+      "title": "Kong Declarative Route: boot (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se200",
+      "title": "Kong Declarative Route: bus (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se201",
+      "title": "Kong Declarative Route: cache (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se202",
+      "title": "Kong Declarative Route: calc (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se203",
+      "title": "Kong Declarative Route: cart (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se204",
+      "title": "Kong Declarative Route: cdn (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se205",
+      "title": "Kong Declarative Route: cert (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se206",
+      "title": "Kong Declarative Route: chat (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se207",
+      "title": "Kong Declarative Route: ci (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se208",
+      "title": "Kong Declarative Route: cli (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se209",
+      "title": "Kong Declarative Route: cms (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se210",
+      "title": "Kong Declarative Route: core (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se211",
+      "title": "Kong Declarative Route: crm (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se212",
+      "title": "Kong Declarative Route: cron (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se213",
+      "title": "Kong Declarative Route: data (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se214",
+      "title": "Kong Declarative Route: db (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se215",
+      "title": "Kong Declarative Route: dns (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se216",
+      "title": "Kong Declarative Route: docs (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se217",
+      "title": "Kong Declarative Route: edge (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se218",
+      "title": "Kong Declarative Route: etl (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se219",
+      "title": "Kong Declarative Route: evt (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se220",
+      "title": "Kong Declarative Route: exp (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se221",
+      "title": "Kong Declarative Route: fed (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se222",
+      "title": "Kong Declarative Route: file (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se223",
+      "title": "Kong Declarative Route: fin (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se224",
+      "title": "Kong Declarative Route: flag (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se225",
+      "title": "Kong Declarative Route: flow (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se226",
+      "title": "Kong Declarative Route: form (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se227",
+      "title": "Kong Declarative Route: fw (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se228",
+      "title": "Kong Declarative Route: geo (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se229",
+      "title": "Kong Declarative Route: git (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se230",
+      "title": "Kong Declarative Route: gql (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se231",
+      "title": "Kong Declarative Route: grpc (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se232",
+      "title": "Kong Declarative Route: gw (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se233",
+      "title": "Kong Declarative Route: ha (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se234",
+      "title": "Kong Declarative Route: hook (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se235",
+      "title": "Kong Declarative Route: hr (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se236",
+      "title": "Kong Declarative Route: iam (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se237",
+      "title": "Kong Declarative Route: idx (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se238",
+      "title": "Kong Declarative Route: img (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se239",
+      "title": "Kong Declarative Route: ing (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se240",
+      "title": "Kong Declarative Route: inv (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se241",
+      "title": "Kong Declarative Route: job (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se242",
+      "title": "Kong Declarative Route: key (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se243",
+      "title": "Kong Declarative Route: kiosk (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se244",
+      "title": "Kong Declarative Route: log (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se245",
+      "title": "Kong Declarative Route: mail (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se246",
+      "title": "Kong Declarative Route: map (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se247",
+      "title": "Kong Declarative Route: mesh (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se248",
+      "title": "Kong Declarative Route: meta (kong)",
+      "domain": "Kong Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se249",
+      "title": "APISIX Upstream Spec: acct (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se250",
+      "title": "APISIX Upstream Spec: adm (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se251",
+      "title": "APISIX Upstream Spec: alert (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se252",
+      "title": "APISIX Upstream Spec: api (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se253",
+      "title": "APISIX Upstream Spec: app (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se254",
+      "title": "APISIX Upstream Spec: arch (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se255",
+      "title": "APISIX Upstream Spec: auth (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se256",
+      "title": "APISIX Upstream Spec: auto (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se257",
+      "title": "APISIX Upstream Spec: bak (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se258",
+      "title": "APISIX Upstream Spec: batch (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se259",
+      "title": "APISIX Upstream Spec: bill (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se260",
+      "title": "APISIX Upstream Spec: blob (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se261",
+      "title": "APISIX Upstream Spec: boot (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se262",
+      "title": "APISIX Upstream Spec: bus (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se263",
+      "title": "APISIX Upstream Spec: cache (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se264",
+      "title": "APISIX Upstream Spec: calc (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se265",
+      "title": "APISIX Upstream Spec: cart (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se266",
+      "title": "APISIX Upstream Spec: cdn (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se267",
+      "title": "APISIX Upstream Spec: cert (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se268",
+      "title": "APISIX Upstream Spec: chat (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se269",
+      "title": "APISIX Upstream Spec: ci (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se270",
+      "title": "APISIX Upstream Spec: cli (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se271",
+      "title": "APISIX Upstream Spec: cms (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se272",
+      "title": "APISIX Upstream Spec: core (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se273",
+      "title": "APISIX Upstream Spec: crm (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se274",
+      "title": "APISIX Upstream Spec: cron (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se275",
+      "title": "APISIX Upstream Spec: data (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se276",
+      "title": "APISIX Upstream Spec: db (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se277",
+      "title": "APISIX Upstream Spec: dns (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se278",
+      "title": "APISIX Upstream Spec: docs (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se279",
+      "title": "APISIX Upstream Spec: edge (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se280",
+      "title": "APISIX Upstream Spec: etl (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se281",
+      "title": "APISIX Upstream Spec: evt (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se282",
+      "title": "APISIX Upstream Spec: exp (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se283",
+      "title": "APISIX Upstream Spec: fed (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se284",
+      "title": "APISIX Upstream Spec: file (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se285",
+      "title": "APISIX Upstream Spec: fin (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se286",
+      "title": "APISIX Upstream Spec: flag (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se287",
+      "title": "APISIX Upstream Spec: flow (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se288",
+      "title": "APISIX Upstream Spec: form (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se289",
+      "title": "APISIX Upstream Spec: fw (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se290",
+      "title": "APISIX Upstream Spec: geo (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se291",
+      "title": "APISIX Upstream Spec: git (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se292",
+      "title": "APISIX Upstream Spec: gql (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se293",
+      "title": "APISIX Upstream Spec: grpc (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se294",
+      "title": "APISIX Upstream Spec: gw (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se295",
+      "title": "APISIX Upstream Spec: ha (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se296",
+      "title": "APISIX Upstream Spec: hook (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se297",
+      "title": "APISIX Upstream Spec: hr (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se298",
+      "title": "APISIX Upstream Spec: iam (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se299",
+      "title": "APISIX Upstream Spec: idx (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se300",
+      "title": "APISIX Upstream Spec: img (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se301",
+      "title": "APISIX Upstream Spec: ing (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se302",
+      "title": "APISIX Upstream Spec: inv (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se303",
+      "title": "APISIX Upstream Spec: job (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se304",
+      "title": "APISIX Upstream Spec: key (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se305",
+      "title": "APISIX Upstream Spec: kiosk (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se306",
+      "title": "APISIX Upstream Spec: log (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se307",
+      "title": "APISIX Upstream Spec: mail (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se308",
+      "title": "APISIX Upstream Spec: map (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se309",
+      "title": "APISIX Upstream Spec: mesh (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    },
+    {
+      "id": "se310",
+      "title": "APISIX Upstream Spec: meta (apisix)",
+      "domain": "APISIX Gateway",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "Istio Docs",
+          "url": "https://istio.io/latest/docs/"
+        }
+      ]
+    }
+  ]
+}

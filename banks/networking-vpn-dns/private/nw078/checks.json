@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/comet.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/comet.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains comet.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/comet.corefile",
+    "contains": "comet.local:53"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/kyverno/edge.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/edge.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: enforce-edge",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/kyverno/edge.yaml",
+    "contains": "name: enforce-edge"
+  }
+]

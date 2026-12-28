@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/tls.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/tls.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ssl_protocols TLSv1.2 TLSv1.3;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/tls.conf",
+    "contains": "ssl_protocols TLSv1.2 TLSv1.3;"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/compose/prom-grafana/docker-compose.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/compose/prom-grafana/docker-compose.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains prom-grafana:",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/compose/prom-grafana/docker-compose.yml",
+    "contains": "prom-grafana:"
+  }
+]

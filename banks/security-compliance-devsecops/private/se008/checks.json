@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/auto.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/auto.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package auto.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/auto.rego",
+    "contains": "package auto.authz"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/sns_topic/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/sns_topic/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"sns_topic\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/sns_topic/main.tf",
+    "contains": "module \"sns_topic\""
+  }
+]

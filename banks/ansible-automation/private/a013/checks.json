@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/inventories/eu-central/hosts.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/inventories/eu-central/hosts.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains [eu-central_web]",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/inventories/eu-central/hosts.ini",
+    "contains": "[eu-central_web]"
+  }
+]

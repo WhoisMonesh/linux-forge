@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains api-gateway",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-docker-ps.txt",
+    "contains": "api-gateway"
+  }
+]

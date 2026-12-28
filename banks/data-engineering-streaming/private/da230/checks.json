@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/clickhouse/gql.sql exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/clickhouse/gql.sql"
+  },
+  {
+    "id": "body",
+    "desc": "Contains gql_logs",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/clickhouse/gql.sql",
+    "contains": "gql_logs"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-mesh.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-mesh.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51868",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-mesh.conf",
+    "contains": "ListenPort = 51868"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-mesh.conf",
+    "mode": "0600"
+  }
+]

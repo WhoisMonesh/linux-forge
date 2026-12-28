@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/bak.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/bak.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bak-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/bak.yaml",
+    "contains": "name: bak-scale"
+  }
+]

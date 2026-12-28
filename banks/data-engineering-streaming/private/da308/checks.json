@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/map.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/map.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-map",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/map.json",
+    "contains": "cdc-map"
+  }
+]

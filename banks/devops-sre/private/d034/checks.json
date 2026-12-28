@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains 401",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/incidents/inc-401-hits.log",
+    "contains": "401"
+  }
+]

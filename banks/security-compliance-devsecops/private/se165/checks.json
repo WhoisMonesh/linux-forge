@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/falco/rules.d/fw.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/falco/rules.d/fw.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Detect fw Shell",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/falco/rules.d/fw.yaml",
+    "contains": "Detect fw Shell"
+  }
+]

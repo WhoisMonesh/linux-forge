@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nftables.d/edge.nft exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nftables.d/edge.nft"
+  },
+  {
+    "id": "body",
+    "desc": "Contains table inet edge_filter",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nftables.d/edge.nft",
+    "contains": "table inet edge_filter"
+  }
+]

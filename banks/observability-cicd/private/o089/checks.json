@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/slos/deploy-lead-time.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/slos/deploy-lead-time.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 1h",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/slos/deploy-lead-time.md",
+    "contains": "1h"
+  }
+]

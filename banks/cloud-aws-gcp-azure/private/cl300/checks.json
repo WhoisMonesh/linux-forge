@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/cloud/cloud-init/peak.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/cloud/cloud-init/peak.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains hostname: peak-node",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/cloud/cloud-init/peak.yaml",
+    "contains": "hostname: peak-node"
+  }
+]

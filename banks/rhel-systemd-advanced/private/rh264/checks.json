@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/udev/rules.d/99-calc.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-calc.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ID_SERIAL}==\"calc\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/udev/rules.d/99-calc.rules",
+    "contains": "ID_SERIAL}==\"calc\""
+  }
+]

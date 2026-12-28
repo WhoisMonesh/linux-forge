@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/istio/vs-grpc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/istio/vs-grpc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains grpc.svc.cluster.local",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/istio/vs-grpc.yaml",
+    "contains": "grpc.svc.cluster.local"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-gql.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-gql.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-gql.path",
+    "contains": "PathChanged=/opt/watch/gql"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/cache.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/cache.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=cache,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/cache.ldif",
+    "contains": "uid=cache,ou=users"
+  }
+]

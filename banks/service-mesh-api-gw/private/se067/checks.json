@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/mesh/mtls/pa-app.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/mesh/mtls/pa-app.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: app-strict",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/mesh/mtls/pa-app.yaml",
+    "contains": "name: app-strict"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/bus.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/bus.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: bus-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/bus.yaml",
+    "contains": "name: bus-svc"
+  }
+]

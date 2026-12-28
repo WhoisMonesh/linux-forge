@@ -1,0 +1,4368 @@
+{
+  "id": "iam-ldap-sso",
+  "title": "IAM, LDAP, Kerberos, PAM & SSO",
+  "certification": "IAM-SSO",
+  "track": "Identity & Access",
+  "level": "advanced",
+  "description": "310 unique practical labs covering OpenLDAP LDIF entries, Kerberos realms, SSSD configs, Keycloak clients, and PAM rules.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 70,
+  "examLength": 15,
+  "domainWeights": {
+    "OpenLDAP": 20,
+    "Kerberos": 20,
+    "SSSD": 20,
+    "Keycloak & OIDC": 20,
+    "PAM Hardening": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "iam-ld-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "ia001",
+      "title": "LDAP OU/User LDIF: acct (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia002",
+      "title": "LDAP OU/User LDIF: adm (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia003",
+      "title": "LDAP OU/User LDIF: alert (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia004",
+      "title": "LDAP OU/User LDIF: api (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia005",
+      "title": "LDAP OU/User LDIF: app (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia006",
+      "title": "LDAP OU/User LDIF: arch (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia007",
+      "title": "LDAP OU/User LDIF: auth (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia008",
+      "title": "LDAP OU/User LDIF: auto (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia009",
+      "title": "LDAP OU/User LDIF: bak (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia010",
+      "title": "LDAP OU/User LDIF: batch (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia011",
+      "title": "LDAP OU/User LDIF: bill (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia012",
+      "title": "LDAP OU/User LDIF: blob (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia013",
+      "title": "LDAP OU/User LDIF: boot (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia014",
+      "title": "LDAP OU/User LDIF: bus (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia015",
+      "title": "LDAP OU/User LDIF: cache (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia016",
+      "title": "LDAP OU/User LDIF: calc (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia017",
+      "title": "LDAP OU/User LDIF: cart (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia018",
+      "title": "LDAP OU/User LDIF: cdn (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia019",
+      "title": "LDAP OU/User LDIF: cert (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia020",
+      "title": "LDAP OU/User LDIF: chat (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia021",
+      "title": "LDAP OU/User LDIF: ci (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia022",
+      "title": "LDAP OU/User LDIF: cli (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia023",
+      "title": "LDAP OU/User LDIF: cms (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia024",
+      "title": "LDAP OU/User LDIF: core (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia025",
+      "title": "LDAP OU/User LDIF: crm (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia026",
+      "title": "LDAP OU/User LDIF: cron (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia027",
+      "title": "LDAP OU/User LDIF: data (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia028",
+      "title": "LDAP OU/User LDIF: db (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia029",
+      "title": "LDAP OU/User LDIF: dns (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia030",
+      "title": "LDAP OU/User LDIF: docs (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia031",
+      "title": "LDAP OU/User LDIF: edge (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia032",
+      "title": "LDAP OU/User LDIF: etl (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia033",
+      "title": "LDAP OU/User LDIF: evt (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia034",
+      "title": "LDAP OU/User LDIF: exp (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia035",
+      "title": "LDAP OU/User LDIF: fed (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia036",
+      "title": "LDAP OU/User LDIF: file (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia037",
+      "title": "LDAP OU/User LDIF: fin (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia038",
+      "title": "LDAP OU/User LDIF: flag (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia039",
+      "title": "LDAP OU/User LDIF: flow (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia040",
+      "title": "LDAP OU/User LDIF: form (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia041",
+      "title": "LDAP OU/User LDIF: fw (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia042",
+      "title": "LDAP OU/User LDIF: geo (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia043",
+      "title": "LDAP OU/User LDIF: git (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia044",
+      "title": "LDAP OU/User LDIF: gql (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia045",
+      "title": "LDAP OU/User LDIF: grpc (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia046",
+      "title": "LDAP OU/User LDIF: gw (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia047",
+      "title": "LDAP OU/User LDIF: ha (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia048",
+      "title": "LDAP OU/User LDIF: hook (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia049",
+      "title": "LDAP OU/User LDIF: hr (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia050",
+      "title": "LDAP OU/User LDIF: iam (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia051",
+      "title": "LDAP OU/User LDIF: idx (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia052",
+      "title": "LDAP OU/User LDIF: img (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia053",
+      "title": "LDAP OU/User LDIF: ing (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia054",
+      "title": "LDAP OU/User LDIF: inv (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia055",
+      "title": "LDAP OU/User LDIF: job (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia056",
+      "title": "LDAP OU/User LDIF: key (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia057",
+      "title": "LDAP OU/User LDIF: kiosk (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia058",
+      "title": "LDAP OU/User LDIF: log (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia059",
+      "title": "LDAP OU/User LDIF: mail (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia060",
+      "title": "LDAP OU/User LDIF: map (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia061",
+      "title": "LDAP OU/User LDIF: mesh (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia062",
+      "title": "LDAP OU/User LDIF: meta (ldap)",
+      "domain": "OpenLDAP",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia063",
+      "title": "Kerberos Realm Config: acct (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia064",
+      "title": "Kerberos Realm Config: adm (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia065",
+      "title": "Kerberos Realm Config: alert (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia066",
+      "title": "Kerberos Realm Config: api (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia067",
+      "title": "Kerberos Realm Config: app (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia068",
+      "title": "Kerberos Realm Config: arch (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia069",
+      "title": "Kerberos Realm Config: auth (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia070",
+      "title": "Kerberos Realm Config: auto (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia071",
+      "title": "Kerberos Realm Config: bak (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia072",
+      "title": "Kerberos Realm Config: batch (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia073",
+      "title": "Kerberos Realm Config: bill (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia074",
+      "title": "Kerberos Realm Config: blob (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia075",
+      "title": "Kerberos Realm Config: boot (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia076",
+      "title": "Kerberos Realm Config: bus (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia077",
+      "title": "Kerberos Realm Config: cache (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia078",
+      "title": "Kerberos Realm Config: calc (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia079",
+      "title": "Kerberos Realm Config: cart (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia080",
+      "title": "Kerberos Realm Config: cdn (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia081",
+      "title": "Kerberos Realm Config: cert (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia082",
+      "title": "Kerberos Realm Config: chat (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia083",
+      "title": "Kerberos Realm Config: ci (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia084",
+      "title": "Kerberos Realm Config: cli (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia085",
+      "title": "Kerberos Realm Config: cms (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia086",
+      "title": "Kerberos Realm Config: core (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia087",
+      "title": "Kerberos Realm Config: crm (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia088",
+      "title": "Kerberos Realm Config: cron (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia089",
+      "title": "Kerberos Realm Config: data (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia090",
+      "title": "Kerberos Realm Config: db (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia091",
+      "title": "Kerberos Realm Config: dns (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia092",
+      "title": "Kerberos Realm Config: docs (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia093",
+      "title": "Kerberos Realm Config: edge (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia094",
+      "title": "Kerberos Realm Config: etl (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia095",
+      "title": "Kerberos Realm Config: evt (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia096",
+      "title": "Kerberos Realm Config: exp (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia097",
+      "title": "Kerberos Realm Config: fed (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia098",
+      "title": "Kerberos Realm Config: file (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia099",
+      "title": "Kerberos Realm Config: fin (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia100",
+      "title": "Kerberos Realm Config: flag (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia101",
+      "title": "Kerberos Realm Config: flow (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia102",
+      "title": "Kerberos Realm Config: form (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia103",
+      "title": "Kerberos Realm Config: fw (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia104",
+      "title": "Kerberos Realm Config: geo (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia105",
+      "title": "Kerberos Realm Config: git (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia106",
+      "title": "Kerberos Realm Config: gql (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia107",
+      "title": "Kerberos Realm Config: grpc (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia108",
+      "title": "Kerberos Realm Config: gw (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia109",
+      "title": "Kerberos Realm Config: ha (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia110",
+      "title": "Kerberos Realm Config: hook (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia111",
+      "title": "Kerberos Realm Config: hr (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia112",
+      "title": "Kerberos Realm Config: iam (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia113",
+      "title": "Kerberos Realm Config: idx (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia114",
+      "title": "Kerberos Realm Config: img (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia115",
+      "title": "Kerberos Realm Config: ing (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia116",
+      "title": "Kerberos Realm Config: inv (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia117",
+      "title": "Kerberos Realm Config: job (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia118",
+      "title": "Kerberos Realm Config: key (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia119",
+      "title": "Kerberos Realm Config: kiosk (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia120",
+      "title": "Kerberos Realm Config: log (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia121",
+      "title": "Kerberos Realm Config: mail (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia122",
+      "title": "Kerberos Realm Config: map (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia123",
+      "title": "Kerberos Realm Config: mesh (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia124",
+      "title": "Kerberos Realm Config: meta (krb5)",
+      "domain": "Kerberos",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia125",
+      "title": "SSSD Domain Profile: acct (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia126",
+      "title": "SSSD Domain Profile: adm (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia127",
+      "title": "SSSD Domain Profile: alert (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia128",
+      "title": "SSSD Domain Profile: api (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia129",
+      "title": "SSSD Domain Profile: app (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia130",
+      "title": "SSSD Domain Profile: arch (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia131",
+      "title": "SSSD Domain Profile: auth (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia132",
+      "title": "SSSD Domain Profile: auto (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia133",
+      "title": "SSSD Domain Profile: bak (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia134",
+      "title": "SSSD Domain Profile: batch (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia135",
+      "title": "SSSD Domain Profile: bill (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia136",
+      "title": "SSSD Domain Profile: blob (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia137",
+      "title": "SSSD Domain Profile: boot (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia138",
+      "title": "SSSD Domain Profile: bus (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia139",
+      "title": "SSSD Domain Profile: cache (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia140",
+      "title": "SSSD Domain Profile: calc (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia141",
+      "title": "SSSD Domain Profile: cart (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia142",
+      "title": "SSSD Domain Profile: cdn (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia143",
+      "title": "SSSD Domain Profile: cert (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia144",
+      "title": "SSSD Domain Profile: chat (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia145",
+      "title": "SSSD Domain Profile: ci (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia146",
+      "title": "SSSD Domain Profile: cli (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia147",
+      "title": "SSSD Domain Profile: cms (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia148",
+      "title": "SSSD Domain Profile: core (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia149",
+      "title": "SSSD Domain Profile: crm (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia150",
+      "title": "SSSD Domain Profile: cron (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia151",
+      "title": "SSSD Domain Profile: data (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia152",
+      "title": "SSSD Domain Profile: db (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia153",
+      "title": "SSSD Domain Profile: dns (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia154",
+      "title": "SSSD Domain Profile: docs (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia155",
+      "title": "SSSD Domain Profile: edge (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia156",
+      "title": "SSSD Domain Profile: etl (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia157",
+      "title": "SSSD Domain Profile: evt (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia158",
+      "title": "SSSD Domain Profile: exp (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia159",
+      "title": "SSSD Domain Profile: fed (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia160",
+      "title": "SSSD Domain Profile: file (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia161",
+      "title": "SSSD Domain Profile: fin (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia162",
+      "title": "SSSD Domain Profile: flag (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia163",
+      "title": "SSSD Domain Profile: flow (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia164",
+      "title": "SSSD Domain Profile: form (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia165",
+      "title": "SSSD Domain Profile: fw (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia166",
+      "title": "SSSD Domain Profile: geo (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia167",
+      "title": "SSSD Domain Profile: git (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia168",
+      "title": "SSSD Domain Profile: gql (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia169",
+      "title": "SSSD Domain Profile: grpc (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia170",
+      "title": "SSSD Domain Profile: gw (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia171",
+      "title": "SSSD Domain Profile: ha (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia172",
+      "title": "SSSD Domain Profile: hook (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia173",
+      "title": "SSSD Domain Profile: hr (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia174",
+      "title": "SSSD Domain Profile: iam (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia175",
+      "title": "SSSD Domain Profile: idx (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia176",
+      "title": "SSSD Domain Profile: img (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia177",
+      "title": "SSSD Domain Profile: ing (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia178",
+      "title": "SSSD Domain Profile: inv (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia179",
+      "title": "SSSD Domain Profile: job (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia180",
+      "title": "SSSD Domain Profile: key (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia181",
+      "title": "SSSD Domain Profile: kiosk (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia182",
+      "title": "SSSD Domain Profile: log (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia183",
+      "title": "SSSD Domain Profile: mail (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia184",
+      "title": "SSSD Domain Profile: map (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia185",
+      "title": "SSSD Domain Profile: mesh (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia186",
+      "title": "SSSD Domain Profile: meta (sssd)",
+      "domain": "SSSD",
+      "difficulty": "core",
+      "weight": 8,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia187",
+      "title": "OIDC Client Spec: acct (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia188",
+      "title": "OIDC Client Spec: adm (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia189",
+      "title": "OIDC Client Spec: alert (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia190",
+      "title": "OIDC Client Spec: api (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia191",
+      "title": "OIDC Client Spec: app (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia192",
+      "title": "OIDC Client Spec: arch (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia193",
+      "title": "OIDC Client Spec: auth (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia194",
+      "title": "OIDC Client Spec: auto (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia195",
+      "title": "OIDC Client Spec: bak (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia196",
+      "title": "OIDC Client Spec: batch (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia197",
+      "title": "OIDC Client Spec: bill (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia198",
+      "title": "OIDC Client Spec: blob (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia199",
+      "title": "OIDC Client Spec: boot (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia200",
+      "title": "OIDC Client Spec: bus (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia201",
+      "title": "OIDC Client Spec: cache (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia202",
+      "title": "OIDC Client Spec: calc (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia203",
+      "title": "OIDC Client Spec: cart (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia204",
+      "title": "OIDC Client Spec: cdn (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia205",
+      "title": "OIDC Client Spec: cert (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia206",
+      "title": "OIDC Client Spec: chat (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia207",
+      "title": "OIDC Client Spec: ci (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia208",
+      "title": "OIDC Client Spec: cli (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia209",
+      "title": "OIDC Client Spec: cms (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia210",
+      "title": "OIDC Client Spec: core (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia211",
+      "title": "OIDC Client Spec: crm (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia212",
+      "title": "OIDC Client Spec: cron (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia213",
+      "title": "OIDC Client Spec: data (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia214",
+      "title": "OIDC Client Spec: db (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia215",
+      "title": "OIDC Client Spec: dns (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia216",
+      "title": "OIDC Client Spec: docs (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia217",
+      "title": "OIDC Client Spec: edge (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia218",
+      "title": "OIDC Client Spec: etl (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia219",
+      "title": "OIDC Client Spec: evt (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia220",
+      "title": "OIDC Client Spec: exp (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia221",
+      "title": "OIDC Client Spec: fed (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia222",
+      "title": "OIDC Client Spec: file (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia223",
+      "title": "OIDC Client Spec: fin (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia224",
+      "title": "OIDC Client Spec: flag (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia225",
+      "title": "OIDC Client Spec: flow (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia226",
+      "title": "OIDC Client Spec: form (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia227",
+      "title": "OIDC Client Spec: fw (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia228",
+      "title": "OIDC Client Spec: geo (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia229",
+      "title": "OIDC Client Spec: git (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia230",
+      "title": "OIDC Client Spec: gql (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia231",
+      "title": "OIDC Client Spec: grpc (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia232",
+      "title": "OIDC Client Spec: gw (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia233",
+      "title": "OIDC Client Spec: ha (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia234",
+      "title": "OIDC Client Spec: hook (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia235",
+      "title": "OIDC Client Spec: hr (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia236",
+      "title": "OIDC Client Spec: iam (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia237",
+      "title": "OIDC Client Spec: idx (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia238",
+      "title": "OIDC Client Spec: img (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia239",
+      "title": "OIDC Client Spec: ing (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia240",
+      "title": "OIDC Client Spec: inv (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia241",
+      "title": "OIDC Client Spec: job (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia242",
+      "title": "OIDC Client Spec: key (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia243",
+      "title": "OIDC Client Spec: kiosk (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia244",
+      "title": "OIDC Client Spec: log (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia245",
+      "title": "OIDC Client Spec: mail (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia246",
+      "title": "OIDC Client Spec: map (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia247",
+      "title": "OIDC Client Spec: mesh (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia248",
+      "title": "OIDC Client Spec: meta (oidc)",
+      "domain": "Keycloak & OIDC",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia249",
+      "title": "PAM Policy Drop-In: acct (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia250",
+      "title": "PAM Policy Drop-In: adm (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia251",
+      "title": "PAM Policy Drop-In: alert (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia252",
+      "title": "PAM Policy Drop-In: api (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia253",
+      "title": "PAM Policy Drop-In: app (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia254",
+      "title": "PAM Policy Drop-In: arch (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia255",
+      "title": "PAM Policy Drop-In: auth (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia256",
+      "title": "PAM Policy Drop-In: auto (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia257",
+      "title": "PAM Policy Drop-In: bak (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia258",
+      "title": "PAM Policy Drop-In: batch (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia259",
+      "title": "PAM Policy Drop-In: bill (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia260",
+      "title": "PAM Policy Drop-In: blob (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia261",
+      "title": "PAM Policy Drop-In: boot (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia262",
+      "title": "PAM Policy Drop-In: bus (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia263",
+      "title": "PAM Policy Drop-In: cache (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia264",
+      "title": "PAM Policy Drop-In: calc (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia265",
+      "title": "PAM Policy Drop-In: cart (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia266",
+      "title": "PAM Policy Drop-In: cdn (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia267",
+      "title": "PAM Policy Drop-In: cert (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia268",
+      "title": "PAM Policy Drop-In: chat (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia269",
+      "title": "PAM Policy Drop-In: ci (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia270",
+      "title": "PAM Policy Drop-In: cli (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia271",
+      "title": "PAM Policy Drop-In: cms (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia272",
+      "title": "PAM Policy Drop-In: core (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia273",
+      "title": "PAM Policy Drop-In: crm (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia274",
+      "title": "PAM Policy Drop-In: cron (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia275",
+      "title": "PAM Policy Drop-In: data (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia276",
+      "title": "PAM Policy Drop-In: db (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia277",
+      "title": "PAM Policy Drop-In: dns (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia278",
+      "title": "PAM Policy Drop-In: docs (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia279",
+      "title": "PAM Policy Drop-In: edge (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia280",
+      "title": "PAM Policy Drop-In: etl (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia281",
+      "title": "PAM Policy Drop-In: evt (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia282",
+      "title": "PAM Policy Drop-In: exp (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia283",
+      "title": "PAM Policy Drop-In: fed (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia284",
+      "title": "PAM Policy Drop-In: file (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia285",
+      "title": "PAM Policy Drop-In: fin (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia286",
+      "title": "PAM Policy Drop-In: flag (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia287",
+      "title": "PAM Policy Drop-In: flow (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia288",
+      "title": "PAM Policy Drop-In: form (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia289",
+      "title": "PAM Policy Drop-In: fw (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia290",
+      "title": "PAM Policy Drop-In: geo (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia291",
+      "title": "PAM Policy Drop-In: git (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia292",
+      "title": "PAM Policy Drop-In: gql (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia293",
+      "title": "PAM Policy Drop-In: grpc (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia294",
+      "title": "PAM Policy Drop-In: gw (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia295",
+      "title": "PAM Policy Drop-In: ha (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia296",
+      "title": "PAM Policy Drop-In: hook (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia297",
+      "title": "PAM Policy Drop-In: hr (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia298",
+      "title": "PAM Policy Drop-In: iam (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia299",
+      "title": "PAM Policy Drop-In: idx (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia300",
+      "title": "PAM Policy Drop-In: img (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia301",
+      "title": "PAM Policy Drop-In: ing (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia302",
+      "title": "PAM Policy Drop-In: inv (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia303",
+      "title": "PAM Policy Drop-In: job (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia304",
+      "title": "PAM Policy Drop-In: key (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia305",
+      "title": "PAM Policy Drop-In: kiosk (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia306",
+      "title": "PAM Policy Drop-In: log (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia307",
+      "title": "PAM Policy Drop-In: mail (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia308",
+      "title": "PAM Policy Drop-In: map (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia309",
+      "title": "PAM Policy Drop-In: mesh (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    },
+    {
+      "id": "ia310",
+      "title": "PAM Policy Drop-In: meta (pam)",
+      "domain": "PAM Hardening",
+      "difficulty": "core",
+      "weight": 6,
+      "targetSeconds": 180,
+      "docs": [
+        {
+          "label": "OpenLDAP & SSSD Docs",
+          "url": "https://www.openldap.org/doc/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/NginxReloadFailed.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/NginxReloadFailed.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: NginxReloadFailed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/NginxReloadFailed.yml",
+    "contains": "alert: NginxReloadFailed"
+  }
+]

@@ -1,0 +1,3 @@
+# Fix Sysctl Forwarding Regression (oasis)
+
+Break/fix ticket for **`oasis`**: repair the faulty setting (`ip_forward=0`) inside `/etc/sysctl.d/fix-oasis.conf` to `net.ipv4.ip_forward=1`.

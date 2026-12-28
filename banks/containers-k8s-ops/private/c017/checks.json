@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/dockerfiles/haproxy-lb/Dockerfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/dockerfiles/haproxy-lb/Dockerfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains FROM haproxy:3.0-alpine",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/dockerfiles/haproxy-lb/Dockerfile",
+    "contains": "FROM haproxy:3.0-alpine"
+  }
+]

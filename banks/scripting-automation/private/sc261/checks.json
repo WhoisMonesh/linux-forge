@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/scripts/pycheck/drift.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/drift.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains import sys; print('ok:drift')",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/scripts/pycheck/drift.py",
+    "contains": "import sys; print('ok:drift')"
+  },
+  {
+    "id": "exec",
+    "desc": "Executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/scripts/pycheck/drift.py"
+  }
+]

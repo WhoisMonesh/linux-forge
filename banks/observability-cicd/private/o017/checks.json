@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/prometheus/alerts/SystemdUnitFailed.yml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/SystemdUnitFailed.yml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains alert: SystemdUnitFailed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/prometheus/alerts/SystemdUnitFailed.yml",
+    "contains": "alert: SystemdUnitFailed"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/wireguard/wg-lens.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/wireguard/wg-lens.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ListenPort = 51863",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/wireguard/wg-lens.conf",
+    "contains": "ListenPort = 51863"
+  },
+  {
+    "id": "mode",
+    "desc": "Mode is 0600",
+    "kind": "file_mode",
+    "points": 2,
+    "path": "/etc/wireguard/wg-lens.conf",
+    "mode": "0600"
+  }
+]

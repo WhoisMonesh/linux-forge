@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/journald.conf.d/retention.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/journald.conf.d/retention.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains MaxRetentionSec=14day",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/journald.conf.d/retention.conf",
+    "contains": "MaxRetentionSec=14day"
+  }
+]

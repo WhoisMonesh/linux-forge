@@ -1,0 +1,10 @@
+[
+  {
+    "id": "c",
+    "desc": "Contains /api/login",
+    "kind": "file_contains",
+    "points": 6,
+    "path": "/root/t_401.txt",
+    "contains": "/api/login"
+  }
+]

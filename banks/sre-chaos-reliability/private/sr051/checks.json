@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/chaos/pod/idx.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/chaos/pod/idx.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kill-idx",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/chaos/pod/idx.yaml",
+    "contains": "name: kill-idx"
+  }
+]

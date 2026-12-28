@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/caddy/sites/export.caddy exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/caddy/sites/export.caddy"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8606",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/caddy/sites/export.caddy",
+    "contains": "8606"
+  }
+]

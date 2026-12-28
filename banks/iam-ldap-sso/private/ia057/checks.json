@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/ldap/ldif/kiosk.ldif exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/ldap/ldif/kiosk.ldif"
+  },
+  {
+    "id": "body",
+    "desc": "Contains uid=kiosk,ou=users",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/ldap/ldif/kiosk.ldif",
+    "contains": "uid=kiosk,ou=users"
+  }
+]

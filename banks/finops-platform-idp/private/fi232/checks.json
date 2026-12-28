@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/gw.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/gw.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-gw",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/gw.yaml",
+    "contains": "name: pool-gw"
+  }
+]

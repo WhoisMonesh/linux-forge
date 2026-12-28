@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/kong/routes/core.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/kong/routes/core.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: core-svc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/kong/routes/core.yaml",
+    "contains": "name: core-svc"
+  }
+]

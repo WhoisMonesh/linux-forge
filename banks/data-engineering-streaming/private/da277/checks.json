@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/data/debezium/dns.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/data/debezium/dns.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains cdc-dns",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/data/debezium/dns.json",
+    "contains": "cdc-dns"
+  }
+]

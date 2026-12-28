@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/budgets/fed.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/budgets/fed.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: fed",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/budgets/fed.yaml",
+    "contains": "service: fed"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/pam.d/custom-batch exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/pam.d/custom-batch"
+  },
+  {
+    "id": "body",
+    "desc": "Contains service: batch",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/pam.d/custom-batch",
+    "contains": "service: batch"
+  }
+]

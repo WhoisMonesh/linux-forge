@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apisix/upstreams/hr.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/hr.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains id: hr-up",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apisix/upstreams/hr.yaml",
+    "contains": "id: hr-up"
+  }
+]

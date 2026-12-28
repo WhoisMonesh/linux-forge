@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/apache2/conf-available/proxy-files.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/apache2/conf-available/proxy-files.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 127.0.0.1:9227/files",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/apache2/conf-available/proxy-files.conf",
+    "contains": "127.0.0.1:9227/files"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exists",
+    "desc": "/usr/local/bin/git-tag.sh exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/usr/local/bin/git-tag.sh"
+  },
+  {
+    "id": "body",
+    "desc": "Contains git status",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/usr/local/bin/git-tag.sh",
+    "contains": "git status"
+  },
+  {
+    "id": "exec",
+    "desc": "File is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/usr/local/bin/git-tag.sh"
+  }
+]

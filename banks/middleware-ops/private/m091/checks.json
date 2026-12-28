@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/cron.d/tmp-prune exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/cron.d/tmp-prune"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 0 0 * * 0 root /usr/local/bin/tmp-prune.",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/tmp-prune",
+    "contains": "0 0 * * 0 root /usr/local/bin/tmp-prune.sh"
+  }
+]

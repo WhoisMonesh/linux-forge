@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/postgresql/16/main/conf.d/crm.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/postgresql/16/main/conf.d/crm.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains max_connections = 200",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/postgresql/16/main/conf.d/crm.conf",
+    "contains": "max_connections = 200"
+  }
+]

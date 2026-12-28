@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/gunicorn.d/booking.py exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/gunicorn.d/booking.py"
+  },
+  {
+    "id": "body",
+    "desc": "Contains 8630",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/gunicorn.d/booking.py",
+    "contains": "8630"
+  }
+]

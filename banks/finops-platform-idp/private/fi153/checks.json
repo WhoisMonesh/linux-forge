@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/keda/dns.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/keda/dns.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: dns-scale",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/keda/dns.yaml",
+    "contains": "name: dns-scale"
+  }
+]

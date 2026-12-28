@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/coredns/conf.d/peak.corefile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/peak.corefile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains peak.local:53",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/coredns/conf.d/peak.corefile",
+    "contains": "peak.local:53"
+  }
+]

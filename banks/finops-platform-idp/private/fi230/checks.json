@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/karpenter/gql.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/karpenter/gql.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: pool-gql",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/karpenter/gql.yaml",
+    "contains": "name: pool-gql"
+  }
+]

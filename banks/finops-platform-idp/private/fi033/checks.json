@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/backstage/evt.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/backstage/evt.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains owner: team-evt",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/backstage/evt.yaml",
+    "contains": "owner: team-evt"
+  }
+]

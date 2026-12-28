@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/ansible/inventories/edge-lax/hosts.ini exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/ansible/inventories/edge-lax/hosts.ini"
+  },
+  {
+    "id": "body",
+    "desc": "Contains [edge-lax_web]",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/inventories/edge-lax/hosts.ini",
+    "contains": "[edge-lax_web]"
+  }
+]

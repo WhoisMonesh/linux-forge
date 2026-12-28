@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/devsec/opa/hr.rego exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/devsec/opa/hr.rego"
+  },
+  {
+    "id": "body",
+    "desc": "Contains package hr.authz",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/devsec/opa/hr.rego",
+    "contains": "package hr.authz"
+  }
+]

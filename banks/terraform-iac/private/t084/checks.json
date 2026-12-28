@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/terraform/modules/cloudwatch/main.tf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/terraform/modules/cloudwatch/main.tf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains module \"cloudwatch\"",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/terraform/modules/cloudwatch/main.tf",
+    "contains": "module \"cloudwatch\""
+  }
+]

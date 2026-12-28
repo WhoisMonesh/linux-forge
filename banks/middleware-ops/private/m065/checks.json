@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/nginx/conf.d/tokens.conf exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/tokens.conf"
+  },
+  {
+    "id": "body",
+    "desc": "Contains server_tokens off;",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/tokens.conf",
+    "contains": "server_tokens off;"
+  }
+]

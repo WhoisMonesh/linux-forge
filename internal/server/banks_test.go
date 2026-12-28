@@ -1,0 +1,77 @@
+package server
+
+import (
+	"context"
+	"path/filepath"
+	"regexp"
+	"strings"
+	"testing"
+
+	"linux-forge/internal/bank"
+	"linux-forge/internal/grader"
+	"linux-forge/internal/linuxsim"
+)
+
+var bashBlockRe = regexp.MustCompile("(?s)```bash\\n(.*?)```")
+
+func TestAllHandsOnLabsSolveCleanly(t *testing.T) {
+	banksDir := filepath.Join("..", "..", "banks")
+	catalog, err := bank.LoadCatalog(banksDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(catalog) != 30 {
+		t.Fatalf("expected 30 banks, got %d", len(catalog))
+	}
+	totalHandsOn := 0
+	for _, b := range catalog {
+		if b.ExamType != bank.TypeHandsOn {
+			continue
+		}
+		b := b
+		t.Run(b.ID, func(t *testing.T) {
+			t.Parallel()
+			for _, q := range b.Questions {
+				sb, err := linuxsim.OpenSandbox(filepath.Join(t.TempDir(), "sb"), b.Environment.Hostname, "root")
+				if err != nil {
+					t.Fatal(err)
+				}
+				params := bank.ResolveParams("a1b2c3", q)
+				if setup, has, err := b.ReadSetupScript(q.ID, params); err != nil {
+					t.Fatalf("%s read setup: %v", q.ID, err)
+				} else if has {
+					sb.RunAsRoot(setup)
+				}
+				sol, err := b.ReadSolution(q.ID, params)
+				if err != nil {
+					t.Fatalf("%s read solution: %v", q.ID, err)
+				}
+				m := bashBlockRe.FindStringSubmatch(sol)
+				if m == nil {
+					t.Fatalf("%s no bash block in solution", q.ID)
+				}
+				cmd := strings.TrimSpace(m[1])
+				sb.RunAsRoot(cmd)
+				res := grader.Grade(context.Background(), b, []string{q.ID}, grader.Options{
+					Workers: 1,
+					Sandbox: sb,
+					Params:  map[string]map[string]string{q.ID: params},
+					Mode:    "training",
+					Seed:    "a1b2c3",
+				})
+				qr := res.Questions[0]
+				if qr.Verdict != "correct" {
+					var details []string
+					for _, c := range qr.Checks {
+						if !c.Passed {
+							details = append(details, c.ID+": "+c.Message+" (expect="+c.Expect+" actual="+c.Actual+")")
+						}
+					}
+					t.Fatalf("%s verdict=%s (%d/%d) failed: %s\nCMD:\n%s", q.ID, qr.Verdict, qr.Earned, qr.Total, strings.Join(details, "; "), cmd)
+				}
+			}
+		})
+		totalHandsOn += len(b.Questions)
+	}
+	t.Logf("Scheduled E2E verification across %d hands-on labs!", totalHandsOn)
+}

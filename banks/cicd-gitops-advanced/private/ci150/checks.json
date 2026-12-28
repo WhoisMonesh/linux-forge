@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/fusion.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/fusion.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: fusion",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/fusion.yaml",
+    "contains": "name: fusion"
+  }
+]

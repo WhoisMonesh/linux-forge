@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/systemd/system/watch-fin.path exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-fin.path"
+  },
+  {
+    "id": "body",
+    "desc": "Contains PathChanged=/opt/watch/fin",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/systemd/system/watch-fin.path",
+    "contains": "PathChanged=/opt/watch/fin"
+  }
+]

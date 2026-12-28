@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/keycloak/clients/ha.json exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/keycloak/clients/ha.json"
+  },
+  {
+    "id": "body",
+    "desc": "Contains ha-app",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/keycloak/clients/ha.json",
+    "contains": "ha-app"
+  }
+]

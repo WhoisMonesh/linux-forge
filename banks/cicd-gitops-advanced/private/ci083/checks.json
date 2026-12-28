@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/jenkins/edge/Jenkinsfile exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/jenkins/edge/Jenkinsfile"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Build-edge",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/jenkins/edge/Jenkinsfile",
+    "contains": "Build-edge"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/idp/crossplane/calc.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/idp/crossplane/calc.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: calc-db",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/idp/crossplane/calc.yaml",
+    "contains": "name: calc-db"
+  }
+]

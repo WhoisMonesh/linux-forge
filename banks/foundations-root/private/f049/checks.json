@@ -1,0 +1,10 @@
+[
+  {
+    "id": "acl",
+    "desc": "ACL u:sre-acl:rwx",
+    "kind": "acl_contains",
+    "points": 8,
+    "path": "/opt/acl/runbook.md",
+    "contains": "u:sre-acl:rwx"
+  }
+]

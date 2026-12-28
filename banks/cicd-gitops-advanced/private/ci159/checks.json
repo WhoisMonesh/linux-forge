@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/argocd/kernel.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/argocd/kernel.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: kernel",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/argocd/kernel.yaml",
+    "contains": "name: kernel"
+  }
+]

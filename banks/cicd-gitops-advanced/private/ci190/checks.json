@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/gitops/flux/atlas.yaml exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/gitops/flux/atlas.yaml"
+  },
+  {
+    "id": "body",
+    "desc": "Contains name: atlas",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/gitops/flux/atlas.yaml",
+    "contains": "name: atlas"
+  }
+]

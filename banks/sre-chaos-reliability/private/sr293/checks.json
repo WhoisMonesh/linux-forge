@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/opt/sre/gameday/grpc.md exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/opt/sre/gameday/grpc.md"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Game Day: grpc",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/sre/gameday/grpc.md",
+    "contains": "Game Day: grpc"
+  }
+]

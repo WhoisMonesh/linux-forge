@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exists",
+    "desc": "/etc/suricata/rules/ha.rules exists",
+    "kind": "file_exists",
+    "points": 2,
+    "path": "/etc/suricata/rules/ha.rules"
+  },
+  {
+    "id": "body",
+    "desc": "Contains Probe ha",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/suricata/rules/ha.rules",
+    "contains": "Probe ha"
+  }
+]
