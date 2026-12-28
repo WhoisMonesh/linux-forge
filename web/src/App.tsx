@@ -8,12 +8,13 @@ import {
   type QuestionResult,
   type Results,
   type SessionSnapshot,
+  type StudyGuide,
   type SystemOverview,
 } from "./api";
 import { Markdown } from "./components/Markdown";
 import { TerminalPane } from "./TerminalPane";
 
-type Screen = "tracks" | "roadmaps" | "mode" | "reference" | "progress";
+type Screen = "tracks" | "roadmaps" | "guides" | "mode" | "reference" | "progress";
 
 const ROADMAPS = [
   {
@@ -125,7 +126,14 @@ export function App() {
   const [history, setHistory] = useState<Attempt[]>([]);
   const [analytics, setAnalytics] = useState<Analytics | null>(null);
   const [refs, setRefs] = useState<{ category: string; cmd: string; desc: string }[]>([]);
+  const [guides, setGuides] = useState<StudyGuide[]>([]);
+  const [activeGuideId, setActiveGuideId] = useState("users-root-sudo");
+  const [guideQuery, setGuideQuery] = useState("");
+  const [refCat, setRefCat] = useState("all");
   const [refQuery, setRefQuery] = useState("");
+  const [bookmarks, setBookmarks] = useState<{ key: string; bankId: string; qid: string; title: string }[]>(() => {
+    try { return JSON.parse(localStorage.getItem("lf.bookmarks") || "[]"); } catch { return []; }
+  });
   const [levelFilter, setLevelFilter] = useState("all");
   const [catFilter, setCatFilter] = useState("all");
   const [trackQuery, setTrackQuery] = useState("");
@@ -167,13 +175,14 @@ export function App() {
   }, [theme]);
 
   const refresh = async () => {
-    const [b, s, h, a, inf, rf] = await Promise.all([
+    const [b, s, h, a, inf, rf, gd] = await Promise.all([
       api.banks(),
       api.session(),
       api.history(),
       api.analytics(),
       api.info(),
       api.reference(),
+      api.guides(),
     ]);
     setBanks(b.banks);
     setSession(s);
@@ -181,6 +190,7 @@ export function App() {
     setAnalytics(a);
     setInfo(inf);
     setRefs(rf.items);
+    setGuides(gd.guides);
     if (s.state === "ended") {
       api.results().then(setResults).catch(() => {});
     }
@@ -297,9 +307,15 @@ export function App() {
     const items = [
       { kind: "Nav", label: "Browse All Tracks (30)", action: () => { setScreen("tracks"); setPaletteOpen(false); } },
       { kind: "Nav", label: "Open Career Roadmaps (7)", action: () => { setScreen("roadmaps"); setPaletteOpen(false); } },
+      { kind: "Nav", label: "Open Study Guides Library (12)", action: () => { setScreen("guides"); setPaletteOpen(false); } },
       { kind: "Nav", label: "Open Quick Reference", action: () => { setScreen("reference"); setPaletteOpen(false); } },
       { kind: "Nav", label: "Open Progress Dashboard", action: () => { setScreen("progress"); setPaletteOpen(false); } },
       { kind: "UI", label: `Toggle Theme (${theme === "dark" ? "Switch to Light" : "Switch to Dark"})`, action: () => { setTheme((t) => (t === "dark" ? "light" : "dark")); setPaletteOpen(false); } },
+      ...guides.map((g) => ({
+        kind: "Guide",
+        label: g.title,
+        action: () => { setActiveGuideId(g.id); setScreen("guides"); setPaletteOpen(false); },
+      })),
       ...banks.map((b) => ({
         kind: `${b.questionCount} labs`,
         label: b.title,
@@ -321,11 +337,30 @@ export function App() {
     setCopiedCmd(cmd);
     setTimeout(() => setCopiedCmd(""), 1400);
   };
+  const refCategories = useMemo(() => ["all", ...Array.from(new Set(refs.map((r) => r.category)))], [refs]);
   const filteredRefs = useMemo(() => {
     const q = refQuery.trim().toLowerCase();
-    if (!q) return refs;
-    return refs.filter((r) => r.cmd.toLowerCase().includes(q) || r.desc.toLowerCase().includes(q) || r.category.toLowerCase().includes(q));
-  }, [refs, refQuery]);
+    return refs.filter((r) => {
+      const catOk = refCat === "all" || r.category === refCat;
+      const qOk = !q || r.cmd.toLowerCase().includes(q) || r.desc.toLowerCase().includes(q) || r.category.toLowerCase().includes(q);
+      return catOk && qOk;
+    });
+  }, [refs, refQuery, refCat]);
+  const filteredGuides = useMemo(() => {
+    const q = guideQuery.trim().toLowerCase();
+    if (!q) return guides;
+    return guides.filter((g) => g.title.toLowerCase().includes(q) || g.summary.toLowerCase().includes(q) || g.category.toLowerCase().includes(q));
+  }, [guides, guideQuery]);
+  const activeGuide = useMemo(() => guides.find((g) => g.id === activeGuideId) || guides[0] || null, [guides, activeGuideId]);
+  const toggleBookmark = (bankId: string, qid: string, title: string) => {
+    const key = `${bankId}/${qid}`;
+    setBookmarks((prev) => {
+      const exists = prev.some((b) => b.key === key);
+      const next = exists ? prev.filter((b) => b.key !== key) : [{ key, bankId, qid, title }, ...prev];
+      localStorage.setItem("lf.bookmarks", JSON.stringify(next));
+      return next;
+    });
+  };
 
   const bestByBank = useMemo(() => {
     const m: Record<string, { count: number; best: number; passed: boolean }> = {};
@@ -486,6 +521,15 @@ export function App() {
                   </button>
                 ))}
                 <div className="spacer" />
+                {currentMeta && session.bankId && (
+                  <button
+                    className={`btn btn-sm ${bookmarks.some((b) => b.key === `${session.bankId}/${currentMeta.id}`) ? "btn-primary" : ""}`}
+                    onClick={() => toggleBookmark(session.bankId!, currentMeta.id, currentMeta.title)}
+                    title="Bookmark task for later review"
+                  >
+                    {bookmarks.some((b) => b.key === `${session.bankId}/${currentMeta.id}`) ? "🔖" : "☆ Save"}
+                  </button>
+                )}
                 {currentMeta && (
                   <button
                     className={`btn btn-sm ${flagged.has(currentMeta.id) ? "btn-warn" : ""}`}
@@ -854,7 +898,8 @@ export function App() {
           </button>
           <button className={`nav-tab ${screen === "tracks" || screen === "mode" ? "active" : ""}`} onClick={() => setScreen("tracks")}>Tracks ({info?.totalTracks || 30})</button>
           <button className={`nav-tab ${screen === "roadmaps" ? "active" : ""}`} onClick={() => setScreen("roadmaps")}>Roadmaps</button>
-          <button className={`nav-tab ${screen === "reference" ? "active" : ""}`} onClick={() => setScreen("reference")}>Quick Reference</button>
+          <button className={`nav-tab ${screen === "guides" ? "active" : ""}`} onClick={() => setScreen("guides")}>Study Guides</button>
+          <button className={`nav-tab ${screen === "reference" ? "active" : ""}`} onClick={() => setScreen("reference")}>Quick Ref</button>
           <button className={`nav-tab ${screen === "progress" ? "active" : ""}`} onClick={() => setScreen("progress")}>Progress</button>
         </div>
         <div className="row">
@@ -1070,12 +1115,58 @@ export function App() {
           </>
         )}
 
+        {screen === "guides" && (
+          <>
+            <div className="hero">
+              <div>
+                <span className="pill pill-green">BUILT-IN REFERENCE LIBRARY</span>
+                <h1 style={{ marginTop: "0.45rem" }}>Study Guides &amp; Production Handbooks</h1>
+                <p>Deep-dive notes covering Linux Root/Sudo, Permissions/ACLs, Systemd, Apache, Tomcat/JVM, Nginx/HAProxy, LVM/ZFS, Networking/VPN, CIS Security, Ansible, Terraform, Kubernetes, GitOps &amp; SRE — with one-click copyable commands.</p>
+              </div>
+              <input className="input" placeholder="Search guides..." value={guideQuery} onChange={(e) => setGuideQuery(e.target.value)} style={{ width: 260 }} />
+            </div>
+            <div className="guide-layout">
+              <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                {filteredGuides.map((g) => (
+                  <button key={g.id} className={`guide-item ${activeGuide?.id === g.id ? "active" : ""}`} onClick={() => setActiveGuideId(g.id)}>
+                    <div className="row">
+                      <span className="pill pill-cyan">{g.category}</span>
+                      <span style={{ fontSize: "0.7rem", color: "var(--muted)" }}>{g.readTime}</span>
+                    </div>
+                    <strong style={{ fontSize: "0.9rem" }}>{g.title}</strong>
+                    <span style={{ fontSize: "0.77rem", color: "var(--muted)" }}>{g.summary}</span>
+                  </button>
+                ))}
+              </div>
+              {activeGuide && (
+                <div className="card" style={{ padding: "1.5rem" }}>
+                  <div className="row">
+                    <span className="pill pill-green">{activeGuide.category}</span>
+                    <span className="pill">{activeGuide.level}</span>
+                    <span className="pill pill-cyan">{activeGuide.readTime} read</span>
+                  </div>
+                  <h2 style={{ margin: "0.25rem 0 0", fontSize: "1.45rem" }}>{activeGuide.title}</h2>
+                  <p className="card-desc">{activeGuide.summary}</p>
+                  <Markdown content={activeGuide.markdown} />
+                </div>
+              )}
+            </div>
+          </>
+        )}
+
         {screen === "reference" && (
           <>
-            <div className="row" style={{ marginBottom: "1rem" }}>
-              <h1 style={{ margin: 0 }}>Linux Quick Reference</h1>
+            <div className="row" style={{ marginBottom: "0.75rem" }}>
+              <h1 style={{ margin: 0 }}>Linux &amp; DevOps Quick Reference</h1>
               <div className="spacer" />
               <input className="input" placeholder="Filter commands..." value={refQuery} onChange={(e) => setRefQuery(e.target.value)} style={{ width: 280 }} />
+            </div>
+            <div className="row" style={{ marginBottom: "1rem" }}>
+              {refCategories.map((c) => (
+                <button key={c} className={`chip ${refCat === c ? "on" : ""}`} onClick={() => setRefCat(c)}>
+                  {c === "all" ? `All (${refs.length})` : c}
+                </button>
+              ))}
             </div>
             <div className="card">
               <table className="tbl">
@@ -1106,6 +1197,7 @@ export function App() {
               <div className="spacer" />
               <a className="btn btn-sm" href="/api/history/export">Export JSON</a>
               <button className="btn btn-sm" onClick={() => fileRef.current?.click()}>Import JSON</button>
+              <button className="btn btn-sm btn-danger" onClick={async () => { await api.clearHistory(); refresh(); }}>Clear History</button>
               <input ref={fileRef} type="file" accept=".json" hidden onChange={async (e) => {
                 const f = e.target.files?.[0];
                 if (!f) return;
@@ -1145,6 +1237,18 @@ export function App() {
                 </div>
               );
             })()}
+            {bookmarks.length > 0 && (
+              <div className="card" style={{ marginBottom: "1.25rem" }}>
+                <strong>Saved Bookmarks ({bookmarks.length})</strong>
+                <div className="row">
+                  {bookmarks.map((bm) => (
+                    <button key={bm.key} className="chip" onClick={() => { setSelectedBankId(bm.bankId); setScreen("mode"); }}>
+                      🔖 {bm.bankId}/{bm.qid}: {bm.title}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
             <div className="card">
               <strong>Attempt History</strong>
               {history.length === 0 ? (

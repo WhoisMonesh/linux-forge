@@ -144,6 +144,7 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("GET /api/system/overview", s.handleSystemOverview)
 	s.mux.HandleFunc("POST /api/system/reset", s.handleSystemReset)
 	s.mux.HandleFunc("GET /api/reference", s.handleReference)
+	s.mux.HandleFunc("GET /api/guides", s.handleGuides)
 	s.mux.Handle("GET /api/terminal", linuxsim.WSHandler(func() (*linuxsim.Sandbox, string) {
 		snap := s.sessions.Snapshot()
 		user := "root"
@@ -655,6 +656,20 @@ func (s *Server) handleReference(w http.ResponseWriter, _ *http.Request) {
 		{"category": "Databases", "cmd": "redis-cli ping && pg_ctl status", "desc": "Verify Redis cache and PostgreSQL service status"},
 		{"category": "Networking", "cmd": "wg show && nft list ruleset", "desc": "Inspect WireGuard VPN tunnels and nftables rules"},
 		{"category": "Cloud & GitOps", "cmd": "argocd app list && flux get all && trivy image nginx", "desc": "Inspect GitOps sync status and scan image CVEs"},
+		{"category": "Storage & DR", "cmd": "zfs list && zpool status && exportfs -v", "desc": "Inspect ZFS datasets/pools and NFS exports"},
+		{"category": "Storage & DR", "cmd": "find / -type f -perm -4000 2>/dev/null", "desc": "Audit all SUID binaries across the filesystem"},
+		{"category": "Storage & DR", "cmd": "df -i && df -h", "desc": "Check both inode exhaustion and byte usage"},
+		{"category": "Security", "cmd": "auditctl -l && ausearch -k identity", "desc": "List active auditd rules and query identity events"},
+		{"category": "Security", "cmd": "fail2ban-client status sshd", "desc": "Check banned attacker IPs in SSHD jail"},
+		{"category": "Security", "cmd": "getenforce && aa-status", "desc": "Inspect SELinux and AppArmor MAC status"},
+		{"category": "Security", "cmd": "openssl x509 -in cert.crt -noout -dates", "desc": "Inspect TLS certificate expiry dates"},
+		{"category": "Performance", "cmd": "vmstat 1 5 && iostat -xz 1", "desc": "Diagnose CPU, swap, and disk I/O bottlenecks"},
+		{"category": "Performance", "cmd": "lsof -i :8080 && ss -s", "desc": "Find process owning a port and socket summary"},
+		{"category": "Performance", "cmd": "journalctl -u nginx.service -p err -n 30", "desc": "Show recent error-level systemd logs"},
+		{"category": "Automation", "cmd": "tar -czf /var/backups/etc.tar.gz /etc/nginx", "desc": "Create compressed backup tarball"},
+		{"category": "Automation", "cmd": "sha256sum file && sha256sum -c sums.txt", "desc": "Generate and verify file integrity hashes"},
+		{"category": "Automation", "cmd": "ln -sfn /srv/releases/v2 /srv/current", "desc": "Atomic blue/green symlink release cutover"},
+		{"category": "Automation", "cmd": "crontab -l && ls -la /etc/cron.d/", "desc": "Inspect user and system cron schedules"},
 	}
 	writeJSON(w, http.StatusOK, map[string]any{"items": refs})
 }

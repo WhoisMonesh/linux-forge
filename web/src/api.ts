@@ -178,4 +178,16 @@ export const api = {
   systemOverview: () => req<SystemOverview>("/api/system/overview"),
   systemReset: () => req<{ ok: boolean }>("/api/system/reset", { method: "POST" }),
   reference: () => req<{ items: { category: string; cmd: string; desc: string }[] }>("/api/reference"),
+  guides: () => req<{ guides: StudyGuide[] }>("/api/guides"),
+  clearHistory: () => req<{ ok: boolean }>("/api/history", { method: "DELETE" }),
 };
+
+export interface StudyGuide {
+  id: string;
+  title: string;
+  category: string;
+  level: string;
+  readTime: string;
+  summary: string;
+  markdown: string;
+}
