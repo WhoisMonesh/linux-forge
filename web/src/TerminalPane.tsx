@@ -5,6 +5,8 @@ import { FitAddon } from "@xterm/addon-fit";
 interface Props {
   sessionSeed?: string;
   quickCmd?: { text: string; seq: number } | null;
+  fontSize?: number;
+  showQuickChips?: boolean;
 }
 
 const QUICK_CHIPS = [
@@ -17,9 +19,11 @@ const QUICK_CHIPS = [
   { label: "clear", cmd: "clear" },
 ];
 
-export function TerminalPane({ sessionSeed, quickCmd }: Props) {
+export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuickChips = true }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
   const wsRef = useRef<WebSocket | null>(null);
+  const termRef = useRef<Terminal | null>(null);
+  const fitRef = useRef<FitAddon | null>(null);
 
   useEffect(() => {
     const el = hostRef.current;
@@ -45,6 +49,8 @@ export function TerminalPane({ sessionSeed, quickCmd }: Props) {
     term.loadAddon(fit);
     term.open(el);
     fit.fit();
+    termRef.current = term;
+    fitRef.current = fit;
 
     const proto = location.protocol === "https:" ? "wss:" : "ws:";
     const ws = new WebSocket(`${proto}//${location.host}/api/terminal`);
@@ -72,10 +78,19 @@ export function TerminalPane({ sessionSeed, quickCmd }: Props) {
       ro.disconnect();
       sub.dispose();
       wsRef.current = null;
+      termRef.current = null;
+      fitRef.current = null;
       ws.close();
       term.dispose();
     };
   }, [sessionSeed]);
+
+  useEffect(() => {
+    if (termRef.current) {
+      termRef.current.options.fontSize = fontSize;
+      fitRef.current?.fit();
+    }
+  }, [fontSize]);
 
   const sendCmd = (cmd: string) => {
     const ws = wsRef.current;
@@ -97,28 +112,30 @@ export function TerminalPane({ sessionSeed, quickCmd }: Props) {
 
   return (
     <div style={{ display: "flex", flexDirection: "column", flex: 1, minHeight: 0 }}>
-      <div
-        style={{
-          display: "flex",
-          gap: 6,
-          flexWrap: "wrap",
-          padding: "6px 8px",
-          background: "#0b111a",
-          borderBottom: "1px solid rgba(148,163,184,0.14)",
-        }}
-      >
-        {QUICK_CHIPS.map((c) => (
-          <button
-            key={c.label}
-            type="button"
-            className="btn btn-sm btn-ghost"
-            style={{ fontSize: 11, padding: "2px 8px", fontFamily: "ui-monospace, monospace" }}
-            onClick={() => sendCmd(c.cmd)}
-          >
-            {c.label}
-          </button>
-        ))}
-      </div>
+      {showQuickChips && (
+        <div
+          style={{
+            display: "flex",
+            gap: 6,
+            flexWrap: "wrap",
+            padding: "6px 8px",
+            background: "#0b111a",
+            borderBottom: "1px solid rgba(148,163,184,0.14)",
+          }}
+        >
+          {QUICK_CHIPS.map((c) => (
+            <button
+              key={c.label}
+              type="button"
+              className="btn btn-sm btn-ghost"
+              style={{ fontSize: 11, padding: "2px 8px", fontFamily: "ui-monospace, monospace" }}
+              onClick={() => sendCmd(c.cmd)}
+            >
+              {c.label}
+            </button>
+          ))}
+        </div>
+      )}
       <div ref={hostRef} className="term-box" style={{ flex: 1, minHeight: 0 }} />
     </div>
   );

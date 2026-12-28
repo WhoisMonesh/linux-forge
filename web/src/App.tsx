@@ -114,6 +114,45 @@ const ROADMAPS = [
   },
 ];
 
+interface UserSettings {
+  showHints: boolean;
+  showSolution: boolean;
+  showRunSolution: boolean;
+  showDocsLinks: boolean;
+  showResetButtons: boolean;
+  showFileInspectorBtns: boolean;
+  showQuickChips: boolean;
+  autoCheckAfterReset: boolean;
+  compactCards: boolean;
+  terminalFontSize: number;
+}
+
+const DEFAULT_SETTINGS: UserSettings = {
+  showHints: true,
+  showSolution: true,
+  showRunSolution: true,
+  showDocsLinks: true,
+  showResetButtons: true,
+  showFileInspectorBtns: true,
+  showQuickChips: true,
+  autoCheckAfterReset: false,
+  compactCards: false,
+  terminalFontSize: 13.5,
+};
+
+const STRICT_EXAM_SETTINGS: UserSettings = {
+  showHints: false,
+  showSolution: false,
+  showRunSolution: false,
+  showDocsLinks: true,
+  showResetButtons: false,
+  showFileInspectorBtns: false,
+  showQuickChips: false,
+  autoCheckAfterReset: false,
+  compactCards: false,
+  terminalFontSize: 13.5,
+};
+
 function fmtClock(sec: number): string {
   const m = Math.floor(sec / 60);
   const s = sec % 60;
@@ -150,6 +189,19 @@ export function App() {
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [paletteQuery, setPaletteQuery] = useState("");
   const [helpOpen, setHelpOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [settings, setSettings] = useState<UserSettings>(() => {
+    try {
+      return { ...DEFAULT_SETTINGS, ...(JSON.parse(localStorage.getItem("lf.settings") || "{}") as Partial<UserSettings>) };
+    } catch {
+      return DEFAULT_SETTINGS;
+    }
+  });
+  useEffect(() => {
+    localStorage.setItem("lf.settings", JSON.stringify(settings));
+  }, [settings]);
+  const updateSetting = <K extends keyof UserSettings>(k: K, v: UserSettings[K]) =>
+    setSettings((prev) => ({ ...prev, [k]: v }));
   const [notesOpen, setNotesOpen] = useState(false);
   const [noteText, setNoteText] = useState("");
   const [copiedCmd, setCopiedCmd] = useState("");
@@ -529,11 +581,13 @@ export function App() {
             <span className={timerCls}>{clockText}</span>
             <button className="btn btn-sm btn-ghost" onClick={() => { setPaletteOpen(true); setPaletteQuery(""); }} title="Command Palette (Cmd/Ctrl+K)">⌘K</button>
             <button className="btn btn-sm btn-ghost" onClick={() => setNotesOpen((v) => !v)} title="Task Scratchpad">Notes</button>
+            <button className="btn btn-sm btn-ghost" onClick={() => setSettingsOpen(true)} title="Customize Settings">⚙ Settings</button>
             <button className="btn btn-sm btn-ghost" onClick={() => setHelpOpen(true)} title="Shortcuts (?)">?</button>
             {session.bankId && (
               <button className="btn btn-sm" onClick={() => openTips(session.bankId!)}>Cheat Sheet</button>
             )}
-            <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
+            <button className="btn btn-sm btn-ghost" onClick={() => setSettingsOpen(true)} title="Customize Settings">⚙ Settings</button>
+          <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
               {theme === "dark" ? "☀" : "☾"}
             </button>
             <button className="btn btn-sm btn-danger" onClick={endExam}>End &amp; Grade</button>
@@ -622,7 +676,7 @@ export function App() {
                   )}
                   <Markdown content={qDetail.markdown} />
 
-                  {qDetail.docs && qDetail.docs.length > 0 && (
+                  {settings.showDocsLinks && qDetail.docs && qDetail.docs.length > 0 && (
                     <div className="row">
                       {qDetail.docs.map((d) => (
                         <a key={d.url} href={d.url} target="_blank" rel="noreferrer" className="pill pill-cyan" style={{ textDecoration: "none" }}>
@@ -634,8 +688,12 @@ export function App() {
 
                   {session.helpAllowed && (
                     <div className="row" style={{ paddingTop: "0.4rem" }}>
-                      <button className="btn btn-sm" onClick={() => api.hint(qDetail.id, 1).then((h) => setHint(h.markdown))}>Hint</button>
-                      <button className="btn btn-sm" onClick={() => api.solution(qDetail.id).then((s) => setSolution(s.markdown))}>Solution</button>
+                      {settings.showHints && (
+                        <button className="btn btn-sm" onClick={() => api.hint(qDetail.id, 1).then((h) => setHint(h.markdown))}>Hint</button>
+                      )}
+                      {settings.showSolution && (
+                        <button className="btn btn-sm" onClick={() => api.solution(qDetail.id).then((s) => setSolution(s.markdown))}>Solution</button>
+                      )}
                       <button
                         className="btn btn-sm btn-primary"
                         onClick={() =>
@@ -648,15 +706,25 @@ export function App() {
                         Check Task
                       </button>
                       <button className="btn btn-sm" onClick={runCheckAll}>Check All</button>
-                      <button
-                        className="btn btn-sm"
-                        onClick={() => {
-                          api.resetOne(qDetail.id).then(() => setToast(`Re-seeded ${qDetail.id}`));
-                        }}
-                      >
-                        Reset Task
-                      </button>
-                      {(() => {
+                      {settings.showResetButtons && (
+                        <button
+                          className="btn btn-sm"
+                          onClick={() => {
+                            api.resetOne(qDetail.id).then(() => {
+                              setToast(`Re-seeded ${qDetail.id}`);
+                              if (settings.autoCheckAfterReset) {
+                                api.checkOne(qDetail.id).then((r) => {
+                                  setLiveCheck(r);
+                                  setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
+                                });
+                              }
+                            });
+                          }}
+                        >
+                          Reset Task
+                        </button>
+                      )}
+                      {settings.showFileInspectorBtns && (() => {
                         const tp = detectTargetPath(qDetail.markdown);
                         return tp ? (
                           <>
@@ -672,49 +740,53 @@ export function App() {
                     </div>
                   )}
 
-                  {hint && (
+                  {settings.showHints && hint && (
                     <div className="callout callout-warn">
                       <strong>Hint</strong>
                       <Markdown content={hint} />
                     </div>
                   )}
-                  {solution && (
+                  {settings.showSolution && solution && (
                     <div className="callout callout-ok">
                       <div className="row" style={{ marginBottom: "0.35rem" }}>
                         <strong>Solution</strong>
                         <div className="spacer" />
-                        <button
-                          className="btn btn-sm btn-primary"
-                          disabled={runningSol}
-                          onClick={() => {
-                            setRunningSol(true);
-                            api.runSolution(qDetail.id)
-                              .then((res) => {
-                                setRunOut({ stdout: res.stdout, stderr: res.stderr, exitCode: res.exitCode });
-                                if (res.result) {
-                                  setLiveCheck(res.result);
-                                  setCheckMap((m) => ({ ...m, [qDetail.id]: res.result.verdict }));
+                        {settings.showRunSolution && (
+                          <>
+                            <button
+                              className="btn btn-sm btn-primary"
+                              disabled={runningSol}
+                              onClick={() => {
+                                setRunningSol(true);
+                                api.runSolution(qDetail.id)
+                                  .then((res) => {
+                                    setRunOut({ stdout: res.stdout, stderr: res.stderr, exitCode: res.exitCode });
+                                    if (res.result) {
+                                      setLiveCheck(res.result);
+                                      setCheckMap((m) => ({ ...m, [qDetail.id]: res.result.verdict }));
+                                    }
+                                    setToast(`Solution ran (exit ${res.exitCode})`);
+                                  })
+                                  .catch((e) => setToast(`Run failed: ${e.message}`))
+                                  .finally(() => setRunningSol(false));
+                              }}
+                            >
+                              {runningSol ? "Running..." : "▶ Run & Verify"}
+                            </button>
+                            <button
+                              className="btn btn-sm"
+                              onClick={() => {
+                                const m = solution.match(/```bash\s*\n([\s\S]*?)```/);
+                                if (m) {
+                                  setRightTab("terminal");
+                                  setQuickCmd({ text: m[1].trim(), seq: Date.now() });
                                 }
-                                setToast(`Solution ran (exit ${res.exitCode})`);
-                              })
-                              .catch((e) => setToast(`Run failed: ${e.message}`))
-                              .finally(() => setRunningSol(false));
-                          }}
-                        >
-                          {runningSol ? "Running..." : "▶ Run & Verify"}
-                        </button>
-                        <button
-                          className="btn btn-sm"
-                          onClick={() => {
-                            const m = solution.match(/```bash\s*\n([\s\S]*?)```/);
-                            if (m) {
-                              setRightTab("terminal");
-                              setQuickCmd({ text: m[1].trim(), seq: Date.now() });
-                            }
-                          }}
-                        >
-                          Run in Terminal
-                        </button>
+                              }}
+                            >
+                              Run in Terminal
+                            </button>
+                          </>
+                        )}
                       </div>
                       <Markdown content={solution} />
                       {runOut && (
@@ -763,17 +835,26 @@ export function App() {
                   Quick Reference
                 </button>
                 <div className="spacer" />
-                <button
-                  className="btn btn-sm btn-ghost"
-                  onClick={() => {
-                    api.systemReset().then(() => setToast("Sandbox reset to clean baseline"));
-                  }}
-                >
-                  Reset Sandbox
-                </button>
+                {settings.showResetButtons && (
+                  <button
+                    className="btn btn-sm btn-ghost"
+                    onClick={() => {
+                      api.systemReset().then(() => setToast("Sandbox reset to clean baseline"));
+                    }}
+                  >
+                    Reset Sandbox
+                  </button>
+                )}
               </div>
 
-              {rightTab === "terminal" && <TerminalPane sessionSeed={session.seed} quickCmd={quickCmd} />}
+              {rightTab === "terminal" && (
+                <TerminalPane
+                  sessionSeed={session.seed}
+                  quickCmd={quickCmd}
+                  fontSize={settings.terminalFontSize}
+                  showQuickChips={settings.showQuickChips}
+                />
+              )}
 
               {rightTab === "system" && sysOv && (
                 <div className="sys-box">
@@ -1047,6 +1128,7 @@ export function App() {
           <span className="pill pill-green" title={`Active profile: ${info?.profile || "sandbox"} | Detected runtimes: ${(info?.runtimes || []).join(", ") || "none"} | Uptime: ${info?.uptimeSec || 0}s`}>
             <span className="pulse-dot" /> {info?.profile || "sandbox"}: ready{info?.runtimes?.length ? ` (+${info.runtimes.join("/")})` : ""}
           </span>
+          <button className="btn btn-sm btn-ghost" onClick={() => setSettingsOpen(true)} title="Customize Settings">⚙ Settings</button>
           <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
             {theme === "dark" ? "☀ Light" : "☾ Dark"}
           </button>
@@ -1126,7 +1208,7 @@ export function App() {
                 const st = bestByBank[b.id];
                 const avCls = b.examType === "mcq" ? "avatar mcq" : b.id === "security-hardening" ? "avatar sec" : "avatar";
                 return (
-                  <div key={b.id} className="card">
+                  <div key={b.id} className="card" style={settings.compactCards ? { padding: "0.75rem", gap: "0.45rem" } : undefined}>
                     <div className="row" style={{ alignItems: "flex-start" }}>
                       <div className={avCls}>{b.certification}</div>
                       <div style={{ flex: 1 }}>
@@ -1507,6 +1589,75 @@ export function App() {
             <pre style={{ background: "#070b10", color: "#e6edf3", padding: "0.9rem", borderRadius: 8, overflow: "auto", maxHeight: "65vh", fontSize: 12.5, lineHeight: 1.5 }}>
               {fileModal.content.split("\n").map((ln, idx) => `${String(idx + 1).padStart(3, " ")} | ${ln}`).join("\n")}
             </pre>
+          </div>
+        </div>
+      )}
+
+      {settingsOpen && (
+        <div className="modal-bg" onClick={() => setSettingsOpen(false)}>
+          <div className="modal" style={{ maxWidth: 560 }} onClick={(e) => e.stopPropagation()}>
+            <div className="row" style={{ marginBottom: "0.75rem" }}>
+              <strong>⚙ Settings &amp; Customization</strong>
+              <div className="spacer" />
+              <button className="btn btn-sm" onClick={() => setSettingsOpen(false)}>Close</button>
+            </div>
+            <div className="row" style={{ marginBottom: "0.9rem", flexWrap: "wrap", gap: "0.5rem" }}>
+              <button className="btn btn-sm btn-primary" onClick={() => { setSettings(DEFAULT_SETTINGS); setToast("Applied Guided Practice preset"); }}>
+                Guided Practice Preset
+              </button>
+              <button className="btn btn-sm" onClick={() => { setSettings(STRICT_EXAM_SETTINGS); setToast("Applied Strict Exam preset"); }}>
+                Strict Exam Preset
+              </button>
+              <div className="spacer" />
+              <button className="btn btn-sm btn-ghost" onClick={() => { setSettings(DEFAULT_SETTINGS); setTheme("dark"); setToast("Settings reset"); }}>
+                Reset Defaults
+              </button>
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: "0.55rem" }}>
+              {([
+                ["showHints", "Show Hint button & hint panel"],
+                ["showSolution", "Show Solution button & answer key"],
+                ["showRunSolution", "Show Run & Verify / Run in Terminal buttons"],
+                ["showDocsLinks", "Show external documentation links"],
+                ["showResetButtons", "Show Reset Task & Reset Sandbox buttons"],
+                ["showFileInspectorBtns", "Show Inspect File & cat in term buttons"],
+                ["showQuickChips", "Show terminal quick-action chips"],
+                ["autoCheckAfterReset", "Auto re-check task after Reset Task"],
+                ["compactCards", "Compact track cards on dashboard"],
+              ] as [keyof UserSettings, string][]).map(([key, label]) => (
+                <label key={key} className="row" style={{ cursor: "pointer", padding: "0.35rem 0.5rem", borderRadius: 6, background: "rgba(148,163,184,0.06)" }}>
+                  <input
+                    type="checkbox"
+                    checked={Boolean(settings[key])}
+                    onChange={(e) => updateSetting(key, e.target.checked as UserSettings[typeof key])}
+                  />
+                  <span style={{ fontSize: "0.88rem" }}>{label}</span>
+                </label>
+              ))}
+              <label className="row" style={{ padding: "0.45rem 0.5rem", borderRadius: 6, background: "rgba(148,163,184,0.06)" }}>
+                <span style={{ fontSize: "0.88rem" }}>Terminal Font Size</span>
+                <div className="spacer" />
+                <input
+                  type="range"
+                  min={11}
+                  max={18}
+                  step={0.5}
+                  value={settings.terminalFontSize}
+                  onChange={(e) => updateSetting("terminalFontSize", Number(e.target.value))}
+                />
+                <code style={{ minWidth: 42, textAlign: "right" }}>{settings.terminalFontSize}px</code>
+              </label>
+              <label className="row" style={{ padding: "0.45rem 0.5rem", borderRadius: 6, background: "rgba(148,163,184,0.06)" }}>
+                <span style={{ fontSize: "0.88rem" }}>Color Theme</span>
+                <div className="spacer" />
+                <button className="btn btn-sm" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
+                  {theme === "dark" ? "Dark (switch to Light)" : "Light (switch to Dark)"}
+                </button>
+              </label>
+            </div>
+            <div style={{ marginTop: "0.75rem", fontSize: "0.76rem", color: "var(--muted)" }}>
+              All preferences save automatically to your browser (<code>localStorage</code>).
+            </div>
           </div>
         </div>
       )}
