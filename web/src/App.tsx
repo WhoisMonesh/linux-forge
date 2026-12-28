@@ -127,7 +127,14 @@ export function App() {
   const [refs, setRefs] = useState<{ category: string; cmd: string; desc: string }[]>([]);
   const [refQuery, setRefQuery] = useState("");
   const [levelFilter, setLevelFilter] = useState("all");
+  const [catFilter, setCatFilter] = useState("all");
   const [trackQuery, setTrackQuery] = useState("");
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  const [paletteQuery, setPaletteQuery] = useState("");
+  const [helpOpen, setHelpOpen] = useState(false);
+  const [notesOpen, setNotesOpen] = useState(false);
+  const [noteText, setNoteText] = useState("");
+  const [copiedCmd, setCopiedCmd] = useState("");
   const [selectedBankId, setSelectedBankId] = useState<string | null>(null);
   const [pickedDomains, setPickedDomains] = useState<string[]>([]);
   const [seed, setSeed] = useState("");
@@ -197,6 +204,41 @@ export function App() {
     return () => clearInterval(t);
   }, [session.state, rightTab]);
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setPaletteOpen((v) => !v);
+        setPaletteQuery("");
+        return;
+      }
+      if (e.key === "Escape") {
+        setPaletteOpen(false);
+        setHelpOpen(false);
+        return;
+      }
+      if ((e.target as HTMLElement)?.closest("input, textarea, .term-box")) return;
+      if (e.key === "?") {
+        setHelpOpen((v) => !v);
+      } else if (session.state === "running") {
+        if (e.key === "[") setActiveQ((x) => Math.max(0, x - 1));
+        else if (e.key === "]") setActiveQ((x) => Math.min((session.questions?.length || 1) - 1, x + 1));
+        else if (e.key === "f" && session.questions?.[activeQ]) {
+          const id = session.questions[activeQ].id;
+          setFlagged((p) => {
+            const n = new Set(p);
+            n.has(id) ? n.delete(id) : n.add(id);
+            return n;
+          });
+        } else if (e.key === "t" && session.bankId) {
+          openTips(session.bankId);
+        }
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [session.state, session.questions, activeQ, session.bankId]);
+
   const currentMeta = session.questions?.[activeQ];
 
   useEffect(() => {
@@ -204,6 +246,7 @@ export function App() {
     setHint("");
     setSolution("");
     setLiveCheck(null);
+    setNoteText(localStorage.getItem(`lf.note.${session.seed}.${currentMeta.id}`) || "");
     setViewed((prev) => new Set(prev).add(currentMeta.id));
     api.question(currentMeta.id).then(setQDetail).catch((e) => setError(e.message));
     api.focus(currentMeta.id).catch(() => {});
@@ -225,17 +268,59 @@ export function App() {
     };
   }, []);
 
+  const trackCategory = (b: BankSummary): string => {
+    const id = b.id;
+    if (["foundations-root", "infra-sysadmin", "rhel-systemd-advanced", "storage-backup-dr", "networking-vpn-dns", "edge-cdn-mail-voip"].includes(id)) return "linux";
+    if (["middleware-ops", "apache-httpd", "tomcat-java-apps", "app-servers-middleware", "databases-messaging"].includes(id)) return "middleware";
+    if (["web-troubleshooting", "linux-troubleshooting", "kubernetes-troubleshooting"].includes(id)) return "troubleshooting";
+    if (["ansible-automation", "terraform-iac", "cicd-gitops-advanced", "scripting-automation", "devops-sre"].includes(id)) return "iac";
+    if (["cloud-aws-gcp-azure", "containers-k8s-ops", "service-mesh-api-gw", "finops-platform-idp", "data-engineering-streaming", "observability-cicd", "sre-chaos-reliability"].includes(id)) return "cloud";
+    if (["security-hardening", "iam-ldap-sso", "security-compliance-devsecops"].includes(id)) return "security";
+    return "quiz";
+  };
+
   const selectedBank = useMemo(() => banks.find((b) => b.id === selectedBankId) || null, [banks, selectedBankId]);
   const filteredBanks = useMemo(
     () =>
       banks.filter((b) => {
         const lvlOk = levelFilter === "all" || (b.level || "").toLowerCase() === levelFilter;
+        const catOk = catFilter === "all" || trackCategory(b) === catFilter;
         const q = trackQuery.trim().toLowerCase();
         const qOk = !q || b.title.toLowerCase().includes(q) || (b.description || "").toLowerCase().includes(q) || b.certification.toLowerCase().includes(q);
-        return lvlOk && qOk;
+        return lvlOk && catOk && qOk;
       }),
-    [banks, levelFilter, trackQuery]
+    [banks, levelFilter, catFilter, trackQuery]
   );
+
+  const paletteMatches = useMemo(() => {
+    const q = paletteQuery.trim().toLowerCase();
+    const items = [
+      { kind: "Nav", label: "Browse All Tracks (30)", action: () => { setScreen("tracks"); setPaletteOpen(false); } },
+      { kind: "Nav", label: "Open Career Roadmaps (7)", action: () => { setScreen("roadmaps"); setPaletteOpen(false); } },
+      { kind: "Nav", label: "Open Quick Reference", action: () => { setScreen("reference"); setPaletteOpen(false); } },
+      { kind: "Nav", label: "Open Progress Dashboard", action: () => { setScreen("progress"); setPaletteOpen(false); } },
+      { kind: "UI", label: `Toggle Theme (${theme === "dark" ? "Switch to Light" : "Switch to Dark"})`, action: () => { setTheme((t) => (t === "dark" ? "light" : "dark")); setPaletteOpen(false); } },
+      ...banks.map((b) => ({
+        kind: `${b.questionCount} labs`,
+        label: b.title,
+        action: () => {
+          setSelectedBankId(b.id);
+          setPickedDomains([]);
+          setSeed("");
+          setScreen("mode");
+          setPaletteOpen(false);
+        },
+      })),
+    ];
+    if (!q) return items.slice(0, 14);
+    return items.filter((it) => it.label.toLowerCase().includes(q) || it.kind.toLowerCase().includes(q)).slice(0, 16);
+  }, [banks, paletteQuery, theme]);
+
+  const copyCmd = (cmd: string) => {
+    navigator.clipboard?.writeText(cmd);
+    setCopiedCmd(cmd);
+    setTimeout(() => setCopiedCmd(""), 1400);
+  };
   const filteredRefs = useMemo(() => {
     const q = refQuery.trim().toLowerCase();
     if (!q) return refs;
@@ -368,6 +453,9 @@ export function App() {
           <div className="row">
             {toast && <span className="pill pill-amber">{toast}</span>}
             <span className={timerCls}>{clockText}</span>
+            <button className="btn btn-sm btn-ghost" onClick={() => { setPaletteOpen(true); setPaletteQuery(""); }} title="Command Palette (Cmd/Ctrl+K)">⌘K</button>
+            <button className="btn btn-sm btn-ghost" onClick={() => setNotesOpen((v) => !v)} title="Task Scratchpad">Notes</button>
+            <button className="btn btn-sm btn-ghost" onClick={() => setHelpOpen(true)} title="Shortcuts (?)">?</button>
             {session.bankId && (
               <button className="btn btn-sm" onClick={() => openTips(session.bankId!)}>Cheat Sheet</button>
             )}
@@ -428,6 +516,25 @@ export function App() {
                           {k}=<strong>{v}</strong>
                         </span>
                       ))}
+                    </div>
+                  )}
+                  {notesOpen && currentMeta && (
+                    <div className="callout">
+                      <div className="row" style={{ marginBottom: "0.35rem" }}>
+                        <strong style={{ fontSize: "0.8rem" }}>Scratchpad ({currentMeta.id})</strong>
+                        <span style={{ fontSize: "0.72rem", color: "var(--muted)" }}>auto-saved locally</span>
+                      </div>
+                      <textarea
+                        className="input"
+                        rows={3}
+                        style={{ width: "100%", resize: "vertical" }}
+                        value={noteText}
+                        onChange={(e) => {
+                          setNoteText(e.target.value);
+                          localStorage.setItem(`lf.note.${session.seed}.${currentMeta.id}`, e.target.value);
+                        }}
+                        placeholder="Jot IPs, configs, paths, or commands..."
+                      />
                     </div>
                   )}
                   <Markdown content={qDetail.markdown} />
@@ -751,7 +858,8 @@ export function App() {
           <button className={`nav-tab ${screen === "progress" ? "active" : ""}`} onClick={() => setScreen("progress")}>Progress</button>
         </div>
         <div className="row">
-          <span className="pill pill-green">sandbox: ready (root)</span>
+          <button className="btn btn-sm btn-ghost" onClick={() => { setPaletteOpen(true); setPaletteQuery(""); }} title="Command Palette (Cmd/Ctrl+K)">⌘K Jump</button>
+          <span className="pill pill-green"><span className="pulse-dot" /> sandbox: ready (root)</span>
           <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
             {theme === "dark" ? "☀ Light" : "☾ Dark"}
           </button>
@@ -776,6 +884,22 @@ export function App() {
               </div>
             </div>
 
+            <div className="row" style={{ marginBottom: "0.65rem" }}>
+              {[
+                ["all", "All Tracks (30)"],
+                ["linux", "Linux & Root"],
+                ["middleware", "Apache / Tomcat / MW"],
+                ["troubleshooting", "Break/Fix"],
+                ["iac", "Ansible / Terraform / CI"],
+                ["cloud", "Cloud / K8s / SRE"],
+                ["security", "Security & IAM"],
+                ["quiz", "MCQs"],
+              ].map(([id, label]) => (
+                <button key={id} className={`chip ${catFilter === id ? "on" : ""}`} onClick={() => setCatFilter(id)}>
+                  {label}
+                </button>
+              ))}
+            </div>
             <div className="row" style={{ marginBottom: "1rem" }}>
               {["all", "beginner", "intermediate", "advanced"].map((lv) => (
                 <button key={lv} className={`chip ${levelFilter === lv ? "on" : ""}`} onClick={() => setLevelFilter(lv)}>
@@ -960,7 +1084,12 @@ export function App() {
                   {filteredRefs.map((r, i) => (
                     <tr key={i}>
                       <td><span className="pill">{r.category}</span></td>
-                      <td><code>{r.cmd}</code></td>
+                      <td>
+                        <code>{r.cmd}</code>{" "}
+                        <button className="pill copy-pill" style={{ marginLeft: "0.35rem" }} onClick={() => copyCmd(r.cmd)}>
+                          {copiedCmd === r.cmd ? "✓ Copied" : "Copy"}
+                        </button>
+                      </td>
                       <td style={{ fontFamily: "var(--font)", color: "var(--text-2)" }}>{r.desc}</td>
                     </tr>
                   ))}
@@ -991,6 +1120,31 @@ export function App() {
               <div className="card"><div className="kpi-lbl">Best Score</div><div className="kpi-val">{analytics?.bestScore || 0}%</div></div>
               <div className="card"><div className="kpi-lbl">Streak</div><div className="kpi-val">{analytics?.currentStreak || 0}</div></div>
             </div>
+            {(analytics?.recentTrend?.length || 0) > 1 && (() => {
+              const pts = analytics!.recentTrend!;
+              const w = 640, h = 130, pad = 16;
+              const coords = pts.map((v, i) => {
+                const x = pad + (i / Math.max(1, pts.length - 1)) * (w - pad * 2);
+                const y = h - pad - (v / 100) * (h - pad * 2);
+                return `${x.toFixed(1)},${y.toFixed(1)}`;
+              });
+              const area = `${pad},${h - pad} ${coords.join(" ")} ${w - pad},${h - pad}`;
+              return (
+                <div className="card" style={{ marginBottom: "1.25rem" }}>
+                  <div className="row"><strong>Score Trend (Last {pts.length} Runs)</strong><span className="pill pill-green">70% target line</span></div>
+                  <svg viewBox={`0 0 ${w} ${h}`} className="trend-box">
+                    <line x1={pad} y1={h - pad - 0.7 * (h - pad * 2)} x2={w - pad} y2={h - pad - 0.7 * (h - pad * 2)} stroke="rgba(245,158,11,0.45)" strokeDasharray="5 5" />
+                    <polygon points={area} fill="rgba(16,185,129,0.16)" />
+                    <polyline points={coords.join(" ")} fill="none" stroke="#10b981" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                    {pts.map((v, i) => {
+                      const x = pad + (i / Math.max(1, pts.length - 1)) * (w - pad * 2);
+                      const y = h - pad - (v / 100) * (h - pad * 2);
+                      return <circle key={i} cx={x} cy={y} r="4.5" fill="#34d399" />;
+                    })}
+                  </svg>
+                </div>
+              );
+            })()}
             <div className="card">
               <strong>Attempt History</strong>
               {history.length === 0 ? (
@@ -1015,6 +1169,57 @@ export function App() {
           </>
         )}
       </div>
+
+      {paletteOpen && (
+        <div className="modal-bg" onClick={() => setPaletteOpen(false)}>
+          <div className="modal" onClick={(e) => e.stopPropagation()}>
+            <div className="row" style={{ marginBottom: "0.5rem" }}>
+              <strong>Command Palette</strong>
+              <span className="pill">Cmd/Ctrl + K</span>
+              <div className="spacer" />
+              <button className="btn btn-sm" onClick={() => setPaletteOpen(false)}>Esc</button>
+            </div>
+            <input
+              autoFocus
+              className="input"
+              style={{ width: "100%" }}
+              placeholder="Jump to any track (apache, tomcat, ansible, terraform, k8s, fix...)"
+              value={paletteQuery}
+              onChange={(e) => setPaletteQuery(e.target.value)}
+            />
+            <div className="palette-list">
+              {paletteMatches.map((it, idx) => (
+                <button key={idx} className="palette-item" onClick={it.action}>
+                  <span className="pill pill-cyan">{it.kind}</span>
+                  <span>{it.label}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {helpOpen && (
+        <div className="modal-bg" onClick={() => setHelpOpen(false)}>
+          <div className="modal" onClick={(e) => e.stopPropagation()}>
+            <div className="row" style={{ marginBottom: "0.6rem" }}>
+              <strong>Keyboard Shortcuts</strong>
+              <div className="spacer" />
+              <button className="btn btn-sm" onClick={() => setHelpOpen(false)}>Close</button>
+            </div>
+            <table className="tbl">
+              <tbody>
+                <tr><td><span className="pill">Cmd/Ctrl + K</span></td><td>Open Command Palette (jump to any of 30 tracks)</td></tr>
+                <tr><td><span className="pill">[</span> / <span className="pill">]</span></td><td>Previous / Next lab task</td></tr>
+                <tr><td><span className="pill">f</span></td><td>Flag current task for review</td></tr>
+                <tr><td><span className="pill">t</span></td><td>Toggle track Cheat Sheet</td></tr>
+                <tr><td><span className="pill">?</span></td><td>Toggle Keyboard Shortcuts</td></tr>
+                <tr><td><span className="pill">Esc</span></td><td>Close active modal</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

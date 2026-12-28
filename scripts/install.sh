@@ -221,8 +221,11 @@ sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null ||
         ensure_brew
         step "Installing Apple container CLI..."
         run brew install container </dev/null
-        run container system start </dev/null >/dev/null 2>&1 || true
-        ok "Apple container ready"
+        step "Configuring recommended kernel & starting Apple container service..."
+        run container system kernel set --recommended </dev/null >/dev/null 2>&1 || true
+        run container system start --disable-kernel-install </dev/null >/dev/null 2>&1 \
+          || run container system start </dev/null >/dev/null 2>&1 || true
+        ok "Apple container ready ($(container --version 2>/dev/null || echo 'ok'))"
         ;;
       *)
         fail "Unknown --runtime value: $choice (expected: sandbox, orbstack, docker, apple-container, skip)"
