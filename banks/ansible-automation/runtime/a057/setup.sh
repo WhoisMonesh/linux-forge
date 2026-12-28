@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/patch-os.yml
 ---
 # Ansible Automation YAML (ansible-rolling-os-security- | a057)
----
 - name: Rolling OS Security Patch Playbook
   hosts: all
   become: true

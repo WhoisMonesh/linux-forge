@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-node-exp.yml
 ---
 # Ansible Automation YAML (ansible-deploy-node-exporter | a032)
----
 - name: Deploy Node Exporter Playbook
   hosts: all
   become: true

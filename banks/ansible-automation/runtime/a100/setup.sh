@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/handlers
 cat <<'EOF' > /opt/ansible/handlers/restart_cron.yml
 ---
 # Production YAML configuration (idempotent-ansible-handler-r | ansible-automation/a100)
----
 - name: LEGACY_DRIFT_A100
   ansible.builtin.service:
     name: cron

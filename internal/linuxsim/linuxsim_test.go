@@ -125,4 +125,47 @@ func TestSystemdLVMUFWPipesAndScripts(t *testing.T) {
 	if !strings.Contains(out, "mesh-deploy") || !strings.Contains(out, "Running") {
 		t.Fatalf("expected Running after fix, got: %q", out)
 	}
+
+	// Real ansible-playbook execution: fails on LEGACY_DRIFT_, applies package install cleanly after fix!
+	sb.Exec(s, "mkdir -p /opt/ansible/playbooks")
+	sb.Exec(s, "cat <<'EOF' > /opt/ansible/playbooks/install-tmux.yml\n---\n- name: Install Tmux Multiplexer Playbook\n  hosts: all\n  become: true\n  tasks:\n    - name: Execute install-tmux\n      ansible.builtin.debug:\n        msg: \"LEGACY_DRIFT_A041\"\nEOF")
+	if _, _, code := sb.Exec(s, "ansible-playbook /opt/ansible/playbooks/install-tmux.yml"); code == 0 {
+		t.Fatalf("expected ansible-playbook to fail on LEGACY_DRIFT_A041")
+	}
+	sb.Exec(s, "sed -i 's|LEGACY_DRIFT_A041|Applying tmux|g' /opt/ansible/playbooks/install-tmux.yml")
+	out, e, code = sb.Exec(s, "ansible-playbook --check /opt/ansible/playbooks/install-tmux.yml")
+	if code != 0 || !strings.Contains(out, "check mode") {
+		t.Fatalf("expected check mode success, got code=%d out=%q err=%q", code, out, e)
+	}
+	if sb.StateSnapshot().Packages["tmux"].Installed {
+		t.Fatalf("check mode must not mutate package state")
+	}
+	out, e, code = sb.Exec(s, "ansible-playbook /opt/ansible/playbooks/install-tmux.yml")
+	if code != 0 || !strings.Contains(out, "Execute install-tmux") {
+		t.Fatalf("expected ansible-playbook success, got code=%d out=%q err=%q", code, out, e)
+	}
+	if !sb.StateSnapshot().Packages["tmux"].Installed {
+		t.Fatalf("expected tmux to be marked installed after ansible-playbook")
+	}
+
+	// Real terraform parsing: rejects LEGACY_RESOURCE_, plans/applies real resources into terraform.tfstate!
+	sb.Exec(s, "mkdir -p /opt/terraform/resources")
+	sb.Exec(s, "cat <<'EOF' > /opt/terraform/resources/aws_vpc_main.tf\nLEGACY_RESOURCE_t001 {\n  cidr_block = \"10.0.0.0/16\"\n}\nEOF")
+	s.Cwd = "/opt/terraform/resources"
+	if _, _, code := sb.Exec(s, "terraform validate"); code == 0 {
+		t.Fatalf("expected terraform validate to fail on LEGACY_RESOURCE_")
+	}
+	sb.Exec(s, "sed -i 's|LEGACY_RESOURCE_t001|resource \"aws_vpc\" \"main\"|g' /opt/terraform/resources/aws_vpc_main.tf")
+	out, e, code = sb.Exec(s, "terraform validate")
+	if code != 0 || !strings.Contains(out, "Success!") {
+		t.Fatalf("expected terraform validate success, got code=%d out=%q err=%q", code, out, e)
+	}
+	out, _, code = sb.Exec(s, "terraform apply")
+	if code != 0 || !strings.Contains(out, "aws_vpc.main") || !strings.Contains(out, "1 added") {
+		t.Fatalf("expected terraform apply to create aws_vpc.main, got code=%d out=%q", code, out)
+	}
+	out, _, code = sb.Exec(s, "terraform state list")
+	if code != 0 || !strings.Contains(out, "aws_vpc.main") {
+		t.Fatalf("expected terraform state list to show aws_vpc.main, got code=%d out=%q", code, out)
+	}
 }

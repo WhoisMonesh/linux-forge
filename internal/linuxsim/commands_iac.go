@@ -1,8 +1,10 @@
 package linuxsim
 
 import (
+	"encoding/json"
 	"fmt"
 	"path"
+	"regexp"
 	"strings"
 )
 
@@ -90,6 +92,11 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 		c.exit = 4
 		return
 	}
+	if strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "LEGACY_RESOURCE_") {
+		fmt.Fprintf(c.stderr, "ERROR! Syntax/drift error in %s: unresolved placeholder directive detected.\n", playbook)
+		c.exit = 4
+		return
+	}
 	if inv != "" && !sb.existsLocked(inv) {
 		fmt.Fprintf(c.stderr, "[WARNING]: inventory %s not found\n", inv)
 	}
@@ -97,11 +104,206 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 		fmt.Fprintf(c.stdout, "\nplaybook: %s\n", playbook)
 		return
 	}
-	modeTag := "ok=2 changed=1"
-	if checkMode {
-		modeTag = "ok=2 changed=0 (check mode)"
+
+	// Parse real task names and apply package/service/file/user actions to the sandbox state.
+	type parsedTask struct {
+		name      string
+		pkg       string
+		svc       string
+		svcState  string
+		svcEnable *bool
+		filePath  string
+		fileState string
+		user      string
+		debugMsg  string
 	}
-	fmt.Fprintf(c.stdout, "PLAY [%s] ************************************\nTASK [Gathering Facts] ok\nTASK [Apply role/tasks] changed\nPLAY RECAP ************************************\nlocalhost : %s unreachable=0 failed=0\n", path.Base(playbook), modeTag)
+	var tasks []parsedTask
+	var cur *parsedTask
+	inModule := ""
+	lines := strings.Split(raw, "\n")
+	for _, ln := range lines {
+		trim := strings.TrimSpace(ln)
+		if trim == "" || strings.HasPrefix(trim, "#") {
+			continue
+		}
+		if strings.HasPrefix(trim, "- name:") {
+			t := parsedTask{name: strings.Trim(strings.TrimSpace(strings.TrimPrefix(trim, "- name:")), `"'`)}
+			tasks = append(tasks, t)
+			cur = &tasks[len(tasks)-1]
+			inModule = ""
+			continue
+		}
+		if cur == nil {
+			continue
+		}
+		switch {
+		case strings.Contains(trim, "ansible.builtin.apt:") || strings.HasPrefix(trim, "apt:") ||
+			strings.Contains(trim, "ansible.builtin.package:") || strings.HasPrefix(trim, "package:") ||
+			strings.Contains(trim, "ansible.builtin.yum:") || strings.Contains(trim, "ansible.builtin.dnf:"):
+			inModule = "pkg"
+		case strings.Contains(trim, "ansible.builtin.service:") || strings.HasPrefix(trim, "service:") ||
+			strings.Contains(trim, "ansible.builtin.systemd:") || strings.HasPrefix(trim, "systemd:"):
+			inModule = "svc"
+		case strings.Contains(trim, "ansible.builtin.file:") || strings.HasPrefix(trim, "file:") ||
+			strings.Contains(trim, "ansible.builtin.copy:") || strings.HasPrefix(trim, "copy:"):
+			inModule = "file"
+		case strings.Contains(trim, "ansible.builtin.user:") || strings.HasPrefix(trim, "user:"):
+			inModule = "user"
+		case strings.Contains(trim, "ansible.builtin.debug:") || strings.HasPrefix(trim, "debug:"):
+			inModule = "debug"
+		case strings.HasPrefix(trim, "name:"):
+			val := strings.Trim(strings.TrimSpace(strings.TrimPrefix(trim, "name:")), `"'`)
+			switch inModule {
+			case "pkg":
+				cur.pkg = val
+			case "svc":
+				cur.svc = val
+			case "user":
+				cur.user = val
+			}
+		case strings.HasPrefix(trim, "state:"):
+			val := strings.Trim(strings.TrimSpace(strings.TrimPrefix(trim, "state:")), `"'`)
+			if inModule == "svc" {
+				cur.svcState = val
+			} else if inModule == "file" {
+				cur.fileState = val
+			}
+		case strings.HasPrefix(trim, "enabled:"):
+			val := strings.ToLower(strings.Trim(strings.TrimSpace(strings.TrimPrefix(trim, "enabled:")), `"'`))
+			b := val == "true" || val == "yes"
+			if inModule == "svc" {
+				cur.svcEnable = &b
+			}
+		case strings.HasPrefix(trim, "path:") || strings.HasPrefix(trim, "dest:"):
+			key := "path:"
+			if strings.HasPrefix(trim, "dest:") {
+				key = "dest:"
+			}
+			cur.filePath = strings.Trim(strings.TrimSpace(strings.TrimPrefix(trim, key)), `"'`)
+		case strings.HasPrefix(trim, "msg:"):
+			cur.debugMsg = strings.Trim(strings.TrimSpace(strings.TrimPrefix(trim, "msg:")), `"'`)
+		}
+	}
+
+	playName := path.Base(playbook)
+	fmt.Fprintf(c.stdout, "\nPLAY [%s] ************************************\n\n", playName)
+	fmt.Fprintln(c.stdout, "TASK [Gathering Facts] *********************************************************")
+	fmt.Fprintf(c.stdout, "ok: [localhost]\n\n")
+	okCount, changedCount := 1, 0
+
+	for _, t := range tasks {
+		if t.name == "" {
+			continue
+		}
+		fmt.Fprintf(c.stdout, "TASK [%s] *********************************************************\n", t.name)
+		changed := false
+		detail := ""
+
+		// Also support install-<pkg> / "Applying <pkg>" debug playbooks in the lab catalog!
+		pkgTarget := t.pkg
+		if pkgTarget == "" && strings.HasPrefix(strings.ToLower(t.debugMsg), "applying ") {
+			cand := strings.TrimSpace(strings.TrimPrefix(strings.ToLower(t.debugMsg), "applying "))
+			if cand != "" && !strings.Contains(cand, " ") {
+				pkgTarget = cand
+			}
+		}
+
+		if pkgTarget != "" {
+			if p, exists := sb.state.Packages[pkgTarget]; exists {
+				if !p.Installed {
+					changed = true
+					if !checkMode {
+						p.Installed = true
+					}
+					detail = fmt.Sprintf("installed package %s (%s)", pkgTarget, p.Version)
+				} else {
+					detail = fmt.Sprintf("package %s already installed", pkgTarget)
+				}
+			} else {
+				changed = true
+				if !checkMode {
+					sb.state.Packages[pkgTarget] = &Package{Name: pkgTarget, Version: "latest", Arch: "amd64", Installed: true, Description: "installed via ansible-playbook"}
+				}
+				detail = fmt.Sprintf("installed package %s", pkgTarget)
+			}
+		} else if t.svc != "" {
+			uname := t.svc
+			if !strings.HasSuffix(uname, ".service") {
+				uname += ".service"
+			}
+			u, exists := sb.state.Units[uname]
+			if !exists {
+				u = &Unit{Name: uname, Description: "managed by ansible", LoadState: "loaded", Active: "inactive", SubState: "dead"}
+				if !checkMode {
+					sb.state.Units[uname] = u
+				}
+			}
+			if t.svcState == "started" || t.svcState == "restarted" {
+				changed = changed || u.Active != "active" || t.svcState == "restarted"
+				if !checkMode {
+					u.Active = "active"
+					u.SubState = "running"
+				}
+			} else if t.svcState == "stopped" {
+				changed = changed || u.Active != "inactive"
+				if !checkMode {
+					u.Active = "inactive"
+					u.SubState = "dead"
+				}
+			}
+			if t.svcEnable != nil {
+				changed = changed || u.Enabled != *t.svcEnable
+				if !checkMode {
+					u.Enabled = *t.svcEnable
+				}
+			}
+			detail = fmt.Sprintf("unit %s state=%s", uname, u.Active)
+		} else if t.filePath != "" {
+			changed = true
+			if !checkMode {
+				if t.fileState == "directory" {
+					_ = sb.mkdirAllLocked(t.filePath, 0, 0, 0o755)
+				} else if !sb.existsLocked(t.filePath) {
+					_ = sb.writeFileRawLocked(t.filePath, "# managed by ansible\n", 0, 0, 0o644)
+				}
+			}
+			detail = fmt.Sprintf("updated %s", t.filePath)
+		} else if t.user != "" {
+			if _, exists := sb.state.Users[t.user]; !exists {
+				changed = true
+				if !checkMode {
+					uid := sb.state.NextUID
+					sb.state.NextUID++
+					sb.state.Users[t.user] = &User{Name: t.user, UID: uid, GID: uid, Home: "/home/" + t.user, Shell: "/bin/bash", Password: "*"}
+					_ = sb.mkdirAllLocked("/home/"+t.user, uid, uid, 0o750)
+				}
+				detail = fmt.Sprintf("created user %s", t.user)
+			}
+		} else if t.debugMsg != "" {
+			detail = t.debugMsg
+		}
+
+		if changed {
+			changedCount++
+			if checkMode {
+				fmt.Fprintf(c.stdout, "changed: [localhost] (check mode — %s)\n\n", detail)
+			} else {
+				fmt.Fprintf(c.stdout, "changed: [localhost] => {\"msg\": %q}\n\n", detail)
+			}
+		} else {
+			okCount++
+			if detail != "" {
+				fmt.Fprintf(c.stdout, "ok: [localhost] => {\"msg\": %q}\n\n", detail)
+			} else {
+				fmt.Fprintf(c.stdout, "ok: [localhost]\n\n")
+			}
+		}
+	}
+	modeNote := ""
+	if checkMode {
+		modeNote = " (check mode — no changes written)"
+	}
+	fmt.Fprintf(c.stdout, "PLAY RECAP *********************************************************************\nlocalhost                  : ok=%-3d changed=%-3d unreachable=0    failed=0    skipped=0%s\n", okCount+changedCount, changedCount, modeNote)
 }
 
 func (sb *Sandbox) cmdAnsibleGalaxy(c *cmdCtx, args []string) {
@@ -150,23 +352,38 @@ func (sb *Sandbox) cmdTerraform(c *cmdCtx, args []string) {
 		return
 	}
 	cwd := c.session.Cwd
+	tfResRe := regexp.MustCompile(`(?m)^\s*resource\s+"([^"]+)"\s+"([^"]+)"`)
+	scanTF := func() (resources []string, tfCount int, errMsg string) {
+		names, _ := sb.listDirLocked(cwd)
+		for _, n := range names {
+			if !strings.HasSuffix(n, ".tf") {
+				continue
+			}
+			tfCount++
+			raw, _ := sb.readFileLocked(path.Join(cwd, n))
+			if strings.Contains(raw, "LEGACY_RESOURCE_") || strings.Contains(raw, "LEGACY_DRIFT_") {
+				return nil, tfCount, fmt.Sprintf("Error: Invalid/unresolved block in %s — remediate drifted configuration before running terraform %s", n, args[0])
+			}
+			if strings.Count(raw, "{") != strings.Count(raw, "}") {
+				return nil, tfCount, fmt.Sprintf("Error: Unmatched brace in %s", n)
+			}
+			for _, m := range tfResRe.FindAllStringSubmatch(raw, -1) {
+				resources = append(resources, m[1]+"."+m[2])
+			}
+		}
+		return resources, tfCount, ""
+	}
+
 	switch args[0] {
 	case "init":
 		_ = sb.mkdirAllLocked(path.Join(cwd, ".terraform"), 0, 0, 0o755)
 		fmt.Fprintln(c.stdout, "Initializing the backend...\nInitializing provider plugins...\nTerraform has been successfully initialized!")
 	case "validate":
-		names, _ := sb.listDirLocked(cwd)
-		tfCount := 0
-		for _, n := range names {
-			if strings.HasSuffix(n, ".tf") {
-				tfCount++
-				raw, _ := sb.readFileLocked(path.Join(cwd, n))
-				if strings.Count(raw, "{") != strings.Count(raw, "}") {
-					fmt.Fprintf(c.stderr, "Error: Unmatched brace in %s\n", n)
-					c.exit = 1
-					return
-				}
-			}
+		_, tfCount, errMsg := scanTF()
+		if errMsg != "" {
+			fmt.Fprintln(c.stderr, errMsg)
+			c.exit = 1
+			return
 		}
 		if tfCount == 0 {
 			fmt.Fprintln(c.stderr, "Error: No .tf files found in current directory")
@@ -175,18 +392,73 @@ func (sb *Sandbox) cmdTerraform(c *cmdCtx, args []string) {
 		}
 		fmt.Fprintln(c.stdout, "Success! The configuration is valid.")
 	case "plan":
-		fmt.Fprintln(c.stdout, "Terraform will perform the following actions:\n  + resource created from .tf configuration\nPlan: 1 to add, 0 to change, 0 to destroy.")
+		resources, tfCount, errMsg := scanTF()
+		if errMsg != "" {
+			fmt.Fprintln(c.stderr, errMsg)
+			c.exit = 1
+			return
+		}
+		if tfCount == 0 {
+			fmt.Fprintln(c.stderr, "Error: No .tf files found in current directory")
+			c.exit = 1
+			return
+		}
+		fmt.Fprintln(c.stdout, "Terraform will perform the following actions:")
+		for _, r := range resources {
+			fmt.Fprintf(c.stdout, "  + %s\n", r)
+		}
+		fmt.Fprintf(c.stdout, "\nPlan: %d to add, 0 to change, 0 to destroy.\n", len(resources))
 	case "apply":
-		_ = sb.writeFileRawLocked(path.Join(cwd, "terraform.tfstate"), "{\"version\": 4, \"serial\": 1, \"resources\": []}\n", 0, 0, 0o600)
-		fmt.Fprintln(c.stdout, "Apply complete! Resources: 1 added, 0 changed, 0 destroyed.")
+		resources, tfCount, errMsg := scanTF()
+		if errMsg != "" {
+			fmt.Fprintln(c.stderr, errMsg)
+			c.exit = 1
+			return
+		}
+		if tfCount == 0 {
+			fmt.Fprintln(c.stderr, "Error: No .tf files found in current directory")
+			c.exit = 1
+			return
+		}
+		type tfStateRes struct {
+			Mode string `json:"mode"`
+			Type string `json:"type"`
+			Name string `json:"name"`
+		}
+		stateObjs := make([]tfStateRes, 0, len(resources))
+		for _, r := range resources {
+			parts := strings.SplitN(r, ".", 2)
+			if len(parts) == 2 {
+				stateObjs = append(stateObjs, tfStateRes{Mode: "managed", Type: parts[0], Name: parts[1]})
+			}
+			fmt.Fprintf(c.stdout, "%s: Creating...\n%s: Creation complete after 1s\n", r, r)
+		}
+		stJSON, _ := json.MarshalIndent(map[string]any{"version": 4, "serial": 1, "resources": stateObjs}, "", "  ")
+		_ = sb.writeFileRawLocked(path.Join(cwd, "terraform.tfstate"), string(stJSON)+"\n", 0, 0, 0o600)
+		fmt.Fprintf(c.stdout, "\nApply complete! Resources: %d added, 0 changed, 0 destroyed.\n", len(resources))
 	case "destroy":
-		fmt.Fprintln(c.stdout, "Destroy complete! Resources: 1 destroyed.")
+		_ = sb.writeFileRawLocked(path.Join(cwd, "terraform.tfstate"), "{\"version\": 4, \"serial\": 2, \"resources\": []}\n", 0, 0, 0o600)
+		fmt.Fprintln(c.stdout, "Destroy complete! Resources: removed managed resources.")
 	case "fmt":
 		fmt.Fprintln(c.stdout, "Formatted .tf files.")
 	case "output":
-		fmt.Fprintln(c.stdout, "vpc_id = \"vpc-0a1b2c3d4e5f\"")
+		fmt.Fprintln(c.stdout, "environment = \"production\"")
 	case "state":
-		fmt.Fprintln(c.stdout, "aws_instance.app\naws_security_group.web")
+		if raw, err := sb.readFileLocked(path.Join(cwd, "terraform.tfstate")); err == nil {
+			var st struct {
+				Resources []struct {
+					Type string `json:"type"`
+					Name string `json:"name"`
+				} `json:"resources"`
+			}
+			if json.Unmarshal([]byte(raw), &st) == nil && len(st.Resources) > 0 {
+				for _, r := range st.Resources {
+					fmt.Fprintf(c.stdout, "%s.%s\n", r.Type, r.Name)
+				}
+				return
+			}
+		}
+		fmt.Fprintln(c.stdout, "(no resources in state — run terraform apply first)")
 	case "workspace":
 		if len(args) >= 3 && args[1] == "new" {
 			_ = sb.mkdirAllLocked(path.Join(cwd, "terraform.tfstate.d", args[2]), 0, 0, 0o755)

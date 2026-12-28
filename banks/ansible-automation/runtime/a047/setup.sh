@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/configure-logrotate.yml
 ---
 # Ansible Automation YAML (ansible-deploy-LEGACY_DRIFT_A047-pol | a047)
----
 - name: Deploy Logrotate Policy Playbook
   hosts: all
   become: true

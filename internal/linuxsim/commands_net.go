@@ -581,7 +581,7 @@ func (sb *Sandbox) cmdOpenSSL(c *cmdCtx, args []string) {
 
 func (sb *Sandbox) cmdMan(c *cmdCtx, args []string) {
 	if len(args) == 0 {
-		fmt.Fprintln(c.stdout, "Usage: man <command>  (try: useradd, usermod, chmod, chown, setfacl, systemctl, journalctl, ufw, lvm, crontab, find, grep, awk, sed, sshd_config)")
+		fmt.Fprintln(c.stdout, "Usage: man <command>  (try: ansible-playbook, terraform, kubectl, apachectl, nginx, useradd, chmod, chown, setfacl, systemctl, journalctl, ufw, lvm, crontab, find, grep, awk, sed, apt, dpkg, docker, sshd_config)")
 		return
 	}
 	if page, ok := manPages[args[0]]; ok {
@@ -606,22 +606,39 @@ Sys & Systemd: ps top kill pkill pgrep renice systemctl journalctl crontab
                uptime nproc lscpu env export alias history logger dmesg
 Storage/LVM  : lsblk blkid pvcreate pvs vgcreate vgextend vgs lvcreate
                lvextend lvs mkfs.ext4 mkfs.xfs mkswap swapon mount umount lsof
-Net & Sec    : ip ss ping dig curl ufw iptables firewall-cmd nginx openssl
-DevOps Tools : apt apt-get dpkg docker git bash sh test [ man help clear`)
+Net & Sec    : ip ss ping dig curl ufw iptables firewall-cmd nginx apachectl
+               openssl certbot
+DevOps & IaC : ansible ansible-playbook ansible-galaxy ansible-vault terraform
+               kubectl helm docker apt apt-get dpkg git bash sh test [
+Docs/Help    : man <cmd> (e.g. man ansible-playbook, man terraform, man kubectl)
+               help clear`)
 }
 
 var manPages = map[string]string{
-	"useradd":     "USERADD(8)\n  useradd -m -s /bin/bash -G sudo,docker -c \"DevOps\" alice\n  -m create home dir  -s shell  -g primary group  -G supp groups  -u uid  -r system user  -e expire YYYY-MM-DD",
-	"usermod":     "USERMOD(8)\n  usermod -aG sudo alice   (always use -a with -G to append!)\n  -s change shell  -L lock  -U unlock  -l rename  -d home  -e expire",
-	"chmod":       "CHMOD(1)\n  chmod 0640 file | chmod 4755 bin (SUID) | chmod 2770 dir (SGID) | chmod 1777 /shared (sticky)\n  Symbolic: chmod u+x,g+s,o-rwx target   -R recursive",
-	"chown":       "CHOWN(1)\n  chown -R www-data:www-data /var/www/app   |   chown :devs /srv/shared",
-	"setfacl":     "SETFACL(1)\n  setfacl -m u:alice:rwx file   |   setfacl -m g:qa:rx dir   |   setfacl -x u:alice file   |   setfacl -b file",
-	"systemctl":   "SYSTEMCTL(1)\n  systemctl daemon-reload | start | stop | restart | reload | enable --now | disable | mask | unmask | status | is-active | is-enabled <unit>",
-	"journalctl":  "JOURNALCTL(1)\n  journalctl -u nginx.service -n 20   (view recent logs for a unit)",
-	"ufw":         "UFW(8)\n  ufw status numbered | ufw default deny incoming | ufw allow 22/tcp | ufw allow 443/tcp | ufw allow from 10.0.0.0/8 to any port 5432 | ufw enable",
-	"lvm":         "LVM(8)\n  pvcreate /dev/sdb && vgcreate vg_data /dev/sdb && lvcreate -L 10G -n lv_app vg_data && mkfs.ext4 /dev/vg_data/lv_app && mount /dev/vg_data/lv_app /data",
-	"crontab":     "CRONTAB(1)\n  Format: MIN HOUR DOM MON DOW COMMAND   (e.g. '*/5 * * * * /usr/local/bin/check.sh')\n  crontab -l | crontab -r | echo '0 3 * * * /backup.sh' | crontab -",
-	"sshd_config": "SSHD_CONFIG(5)\n  Hardening best practices in /etc/ssh/sshd_config:\n    PermitRootLogin no\n    PasswordAuthentication no\n    PubkeyAuthentication yes\n    MaxAuthTries 3\n    Port 2222\n    AllowUsers ops deploy",
+	"useradd":          "USERADD(8)\n  useradd -m -s /bin/bash -G sudo,docker -c \"DevOps\" alice\n  -m create home dir  -s shell  -g primary group  -G supp groups  -u uid  -r system user  -e expire YYYY-MM-DD",
+	"usermod":          "USERMOD(8)\n  usermod -aG sudo alice   (always use -a with -G to append!)\n  -s change shell  -L lock  -U unlock  -l rename  -d home  -e expire",
+	"chmod":            "CHMOD(1)\n  chmod 0640 file | chmod 4755 bin (SUID) | chmod 2770 dir (SGID) | chmod 1777 /shared (sticky)\n  Symbolic: chmod u+x,g+s,o-rwx target   -R recursive",
+	"chown":            "CHOWN(1)\n  chown -R www-data:www-data /var/www/app   |   chown :devs /srv/shared",
+	"setfacl":          "SETFACL(1)\n  setfacl -m u:alice:rwx file   |   setfacl -m g:qa:rx dir   |   setfacl -x u:alice file   |   setfacl -b file",
+	"systemctl":        "SYSTEMCTL(1)\n  systemctl daemon-reload | start | stop | restart | reload | enable --now | disable | mask | unmask | status | is-active | is-enabled <unit>",
+	"journalctl":       "JOURNALCTL(1)\n  journalctl -u nginx.service -n 20   (view recent logs for a unit)",
+	"ufw":              "UFW(8)\n  ufw status numbered | ufw default deny incoming | ufw allow 22/tcp | ufw allow 443/tcp | ufw allow from 10.0.0.0/8 to any port 5432 | ufw enable",
+	"lvm":              "LVM(8)\n  pvcreate /dev/sdb && vgcreate vg_data /dev/sdb && lvcreate -L 10G -n lv_app vg_data && mkfs.ext4 /dev/vg_data/lv_app && mount /dev/vg_data/lv_app /data",
+	"crontab":          "CRONTAB(1)\n  Format: MIN HOUR DOM MON DOW COMMAND   (e.g. '*/5 * * * * /usr/local/bin/check.sh')\n  crontab -l | crontab -r | echo '0 3 * * * /backup.sh' | crontab -",
+	"sshd_config":      "SSHD_CONFIG(5)\n  Hardening best practices in /etc/ssh/sshd_config:\n    PermitRootLogin no\n    PasswordAuthentication no\n    PubkeyAuthentication yes\n    MaxAuthTries 3\n    Port 2222\n    AllowUsers ops deploy",
+	"ansible":          "ANSIBLE(1)\n  ansible all -i inventory.ini -m ping\n  ansible web -i inventory.ini -m setup\n  ansible all -m shell -a 'uptime'",
+	"ansible-playbook": "ANSIBLE-PLAYBOOK(1)\n  ansible-playbook --syntax-check playbook.yml   # Validate YAML & hosts field\n  ansible-playbook --check playbook.yml          # Dry-run without mutating state\n  ansible-playbook playbook.yml                  # Execute tasks live (installs pkgs, updates services/users/files!)",
+	"terraform":        "TERRAFORM(1)\n  terraform init       # Initialize backend & providers in cwd\n  terraform validate   # Validate .tf braces and detect drifted blocks\n  terraform plan       # Show actual resources from .tf files\n  terraform apply      # Create resources and write terraform.tfstate\n  terraform state list # List applied resources from terraform.tfstate\n  terraform destroy    # Clear managed resources from state",
+	"kubectl":          "KUBECTL(1)\n  kubectl get pods -A          # Live status scanned from /opt/k8s-fix & /opt/k8s YAML\n  kubectl get svc -A           # Services & endpoints\n  kubectl describe pod <name>  # Inspect failure reason\n  kubectl logs <name>          # View simulated container logs",
+	"apachectl":        "APACHECTL(8)\n  apachectl configtest   # Validate Apache VirtualHost syntax under /etc/apache2/sites-enabled",
+	"nginx":            "NGINX(8)\n  nginx -t               # Test Nginx configuration syntax\n  nginx -s reload        # Reload Nginx after config fix",
+	"sed":              "SED(1)\n  sed -i 's|OLD|NEW|g' file   # Surgical in-place replace (use | delimiter for paths/URLs)\n  grep -n 'OLD' file          # Always inspect matching lines first",
+	"grep":             "GREP(1)\n  grep -n 'pattern' file        # Show line numbers\n  grep -nE 'a|b|c' file         # Extended regex alternation\n  grep -rn 'pattern' /etc/app/  # Recursive search",
+	"awk":              "AWK(1)\n  awk '{print $1, $3}' file\n  awk -F: '$3 >= 1000 {print $1}' /etc/passwd",
+	"find":             "FIND(1)\n  find /etc -name '*.conf'\n  find /var -type f -perm -4000",
+	"apt":              "APT(8)\n  apt update && apt install -y tmux\n  apt remove -y pkg | apt list --installed",
+	"dpkg":             "DPKG(1)\n  dpkg -l | grep tmux   # Verify packages installed via apt or ansible-playbook",
+	"docker":           "DOCKER(1)\n  docker ps -a | docker images | docker run -d --name app nginx:1.27-alpine | docker logs app | docker rm -f app",
 }
 
 func (sb *Sandbox) registerBuiltins() {

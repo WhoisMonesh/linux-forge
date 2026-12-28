@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/setup-swap.yml
 ---
 # Ansible Automation YAML (ansible-provision-swapfile-p | a060)
----
 - name: Provision Swapfile Playbook
   hosts: all
   become: true

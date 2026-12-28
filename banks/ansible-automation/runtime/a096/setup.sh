@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/handlers
 cat <<'EOF' > /opt/ansible/handlers/restart_prometheus.yml
 ---
 # Production YAML configuration (idempotent-ansible-handler-r | ansible-automation/a096)
----
 - name: LEGACY_DRIFT_A096
   ansible.builtin.service:
     name: prometheus

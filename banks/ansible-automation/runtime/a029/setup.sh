@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-docker.yml
 ---
 # Ansible Automation YAML (ansible-install-docker-engin | a029)
----
 - name: Install Docker Engine Playbook
   hosts: all
   become: true

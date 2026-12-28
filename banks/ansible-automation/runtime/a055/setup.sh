@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/deploy-tls.yml
 ---
 # Ansible Automation YAML (ansible-deploy-tls-cert-key- | a055)
----
 - name: Deploy TLS Cert & Key Playbook
   hosts: all
   become: true

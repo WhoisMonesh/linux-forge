@@ -3,7 +3,6 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/backup-db.yml
 ---
 # Ansible Automation YAML (ansible-automated-db-backup- | a056)
----
 - name: Automated DB Backup Playbook
   hosts: all
   become: true
