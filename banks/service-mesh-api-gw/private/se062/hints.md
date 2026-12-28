@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/istio/vs-meta.yaml`.
-
----
-
-Ensure `meta.svc.cluster.local` is present.
+Inspect `/opt/mesh/istio/vs-meta.yaml` first to locate the drifted setting. Update the line so it enforces `meta.svc.cluster.local` without deleting the rest of the file.

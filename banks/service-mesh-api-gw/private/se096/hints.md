@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-exp.yaml`.
-
----
-
-Ensure `name: exp-strict` is present.
+Inspect `/opt/mesh/mtls/pa-exp.yaml` first to locate the drifted setting. Update the line so it enforces `name: exp-strict` without deleting the rest of the file.

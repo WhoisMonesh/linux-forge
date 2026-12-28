@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /opt/devsec/kyverno
+cat <<'EOF' > /opt/devsec/kyverno/crm.yaml
+# Kubernetes / Cloud-Native Manifest (kyverno-clusterpolicy-crm-ky | security-compliance-devsecops/se087)
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  LEGACY_DRIFT_SE087
+spec:
+  validationFailureAction: Enforce
+EOF

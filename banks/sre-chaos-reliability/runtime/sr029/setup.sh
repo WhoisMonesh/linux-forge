@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/chaos/pod
+cat <<'EOF' > /opt/chaos/pod/dns.yaml
+# Kubernetes / Cloud-Native Manifest (podchaos-experiment-dns-chao | sre-chaos-reliability/sr029)
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PodChaos
+metadata:
+  LEGACY_DRIFT_SR029
+spec:
+  action: pod-kill
+  mode: one
+EOF

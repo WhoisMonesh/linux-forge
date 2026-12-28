@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/blob.yaml`.
-
----
-
-Ensure `name: kill-blob` is present.
+Inspect `/opt/chaos/pod/blob.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-blob` without deleting the rest of the file.

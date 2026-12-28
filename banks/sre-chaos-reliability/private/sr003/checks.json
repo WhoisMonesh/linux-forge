@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/chaos/pod/alert.yaml",
     "contains": "name: kill-alert"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/chaos/pod/alert.yaml",
+    "contains": "LEGACY_DRIFT_SR003",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/chaos/pod/alert.yaml",
+    "contains": "apiVersion:"
   }
 ]

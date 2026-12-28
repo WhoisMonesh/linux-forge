@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/map.md`.
-
----
-
-Ensure `Runbook: map` is present.
+Inspect `/opt/sre/runbooks/map.md` first to locate the drifted setting. Update the line so it enforces `Runbook: map` without deleting the rest of the file.

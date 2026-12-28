@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/idx.yaml`.
-
----
-
-Ensure `name: kill-idx` is present.
+Inspect `/opt/chaos/pod/idx.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-idx` without deleting the rest of the file.

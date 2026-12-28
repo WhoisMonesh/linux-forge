@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/flow`.
-
----
-
-Ensure `/usr/local/bin/flow` is present.
+Inspect `/etc/apparmor.d/local/flow` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/flow` without deleting the rest of the file.

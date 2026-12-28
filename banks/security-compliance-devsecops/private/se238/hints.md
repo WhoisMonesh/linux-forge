@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/img`.
-
----
-
-Ensure `/usr/local/bin/img` is present.
+Inspect `/etc/apparmor.d/local/img` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/img` without deleting the rest of the file.

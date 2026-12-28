@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/sre/gameday
-cat <<'EOF' > /opt/sre/gameday/job.md
-# Game Day: job
-
-- Hypothesis: job survives single-AZ failover
-- Abort threshold: 5xx > 2%
-EOF
+grep -n 'LEGACY_DRIFT_SR303' /opt/sre/gameday/job.md
+sed -i 's|LEGACY_DRIFT_SR303|Game Day: job|g' /opt/sre/gameday/job.md
+cat /opt/sre/gameday/job.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/gameday/job.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR303`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

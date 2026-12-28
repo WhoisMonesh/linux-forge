@@ -1,3 +1,7 @@
 # OPA Admission Policy: auth (opa)
 
-Write default-deny OPA Rego policy `package auth.authz`.
+Compliance scan reported a policy violation on **`OPA Admission Policy: auth (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/auth.rego`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/opa/auth.rego` and remediate the misconfigured/drifted setting so that it enforces **`package auth.authz`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

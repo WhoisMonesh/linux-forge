@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/file`.
-
----
-
-Ensure `/usr/local/bin/file` is present.
+Inspect `/etc/apparmor.d/local/file` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/file` without deleting the rest of the file.

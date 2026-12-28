@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/devsec/kyverno/acct.yaml",
     "contains": "name: enforce-acct"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/acct.yaml",
+    "contains": "LEGACY_DRIFT_SE063",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/devsec/kyverno/acct.yaml",
+    "contains": "apiVersion:"
   }
 ]

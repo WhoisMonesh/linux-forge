@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/ha.rego`.
-
----
-
-Ensure `package ha.authz` is present.
+Inspect `/opt/devsec/opa/ha.rego` first to locate the drifted setting. Update the line so it enforces `package ha.authz` without deleting the rest of the file.

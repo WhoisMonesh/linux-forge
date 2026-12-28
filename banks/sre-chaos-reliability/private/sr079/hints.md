@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/cart.js`.
-
----
-
-Ensure `http://localhost/cart` is present.
+Inspect `/opt/loadtest/k6/cart.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/cart` without deleting the rest of the file.

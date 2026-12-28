@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/cache.yaml`.
-
----
-
-Ensure `service: cache` is present.
+Inspect `/opt/sre/budgets/cache.yaml` first to locate the drifted setting. Update the line so it enforces `service: cache` without deleting the rest of the file.

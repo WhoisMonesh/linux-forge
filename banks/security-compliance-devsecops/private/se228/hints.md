@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/geo`.
-
----
-
-Ensure `/usr/local/bin/geo` is present.
+Inspect `/etc/apparmor.d/local/geo` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/geo` without deleting the rest of the file.

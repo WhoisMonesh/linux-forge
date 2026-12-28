@@ -1,5 +1,1 @@
-Create `/etc/security/pwquality.d/cis.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `minlen = 14`.
+Inspect `/etc/security/pwquality.d/cis.conf` first to locate the drifted setting. Update the line so it enforces `minlen = 14` without deleting the rest of the file.

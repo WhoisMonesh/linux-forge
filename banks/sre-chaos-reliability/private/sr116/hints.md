@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/inv.js`.
-
----
-
-Ensure `http://localhost/inv` is present.
+Inspect `/opt/loadtest/k6/inv.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/inv` without deleting the rest of the file.

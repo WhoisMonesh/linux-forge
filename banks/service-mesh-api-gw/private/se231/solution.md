@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/kong/routes
-cat <<'EOF' > /etc/kong/routes/grpc.yaml
-_format_version: "3.0"
-services:
-  - name: grpc-svc
-    url: http://127.0.0.1:8644
-EOF
+grep -n 'LEGACY_DRIFT_SE231' /etc/kong/routes/grpc.yaml
+sed -i 's|LEGACY_DRIFT_SE231|name: grpc-svc|g' /etc/kong/routes/grpc.yaml
+cat /etc/kong/routes/grpc.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/kong/routes/grpc.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE231`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

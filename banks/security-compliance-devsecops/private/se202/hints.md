@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/calc`.
-
----
-
-Ensure `/usr/local/bin/calc` is present.
+Inspect `/etc/apparmor.d/local/calc` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/calc` without deleting the rest of the file.

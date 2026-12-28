@@ -1,3 +1,7 @@
 # APISIX Upstream Spec: etl (apisix)
 
-Define APISIX round-robin upstream `etl-up`.
+Configuration drift was detected during routine verification for **`APISIX Upstream Spec: etl (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/etl.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apisix/upstreams/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: etl-up`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

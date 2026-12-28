@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/acct.yaml`.
-
----
-
-Ensure `name: kill-acct` is present.
+Inspect `/opt/chaos/pod/acct.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-acct` without deleting the rest of the file.

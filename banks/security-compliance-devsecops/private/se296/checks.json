@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/vault/policies/hook.hcl",
     "contains": "secret/data/hook/*"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/vault/policies/hook.hcl",
+    "contains": "LEGACY_DRIFT_SE296",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/vault/policies/hook.hcl",
+    "contains": "Audit metadata"
   }
 ]

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/kiosk.rego`.
-
----
-
-Ensure `package kiosk.authz` is present.
+Inspect `/opt/devsec/opa/kiosk.rego` first to locate the drifted setting. Update the line so it enforces `package kiosk.authz` without deleting the rest of the file.

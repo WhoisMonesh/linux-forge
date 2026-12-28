@@ -1,3 +1,7 @@
 # Kyverno ClusterPolicy: dns (kyverno)
 
-Author enforcing Kyverno `ClusterPolicy` `enforce-dns`.
+Compliance scan reported a policy violation on **`Kyverno ClusterPolicy: dns (kyverno)`**. A full configuration file is already staged at **`/opt/devsec/kyverno/dns.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/kyverno/dns.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: enforce-dns`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

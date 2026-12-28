@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/edge.md`.
-
----
-
-Ensure `Game Day: edge` is present.
+Inspect `/opt/sre/gameday/edge.md` first to locate the drifted setting. Update the line so it enforces `Game Day: edge` without deleting the rest of the file.

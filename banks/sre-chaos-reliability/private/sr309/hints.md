@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/mesh.md`.
-
----
-
-Ensure `Game Day: mesh` is present.
+Inspect `/opt/sre/gameday/mesh.md` first to locate the drifted setting. Update the line so it enforces `Game Day: mesh` without deleting the rest of the file.

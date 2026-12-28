@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /etc/vault/policies
+cat <<'EOF' > /etc/vault/policies/cache.hcl
+# HashiCorp HCL policy/configuration (hashicorp-vault-hcl-cache-va / se263)
+# Environment: production | Owner: platform-sre
+path "LEGACY_DRIFT_SE263" {
+  capabilities = ["read"]
+}
+# Audit metadata block
+labels = ["env=prod", "change=se263"]
+EOF

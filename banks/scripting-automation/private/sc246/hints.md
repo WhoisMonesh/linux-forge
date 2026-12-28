@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/zeta.py`.
+Inspect `/opt/scripts/pycheck/zeta.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:zeta')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

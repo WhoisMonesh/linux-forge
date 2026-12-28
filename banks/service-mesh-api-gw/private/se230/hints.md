@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/gql.yaml`.
-
----
-
-Ensure `name: gql-svc` is present.
+Inspect `/etc/kong/routes/gql.yaml` first to locate the drifted setting. Update the line so it enforces `name: gql-svc` without deleting the rest of the file.

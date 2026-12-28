@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/sre/gameday/key.md",
     "contains": "Game Day: key"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/sre/gameday/key.md",
+    "contains": "LEGACY_DRIFT_SR304",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/sre/gameday/key.md",
+    "contains": "Platform Engineering"
   }
 ]

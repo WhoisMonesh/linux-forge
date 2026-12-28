@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/mesh.yaml`.
-
----
-
-Ensure `name: enforce-mesh` is present.
+Inspect `/opt/devsec/kyverno/mesh.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-mesh` without deleting the rest of the file.

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /opt/sre/runbooks
+cat <<'EOF' > /opt/sre/runbooks/db.md
+<!-- Operational runbook: db.md | sr214 -->
+# LEGACY_DRIFT_SR214
+
+1. Check `systemctl status db`
+2. Inspect `journalctl -u db -n 50`
+3. Escalate if unrecovered in 15m.
+
+---
+*Maintained by Platform Engineering (sre-chaos-reliability).*
+EOF

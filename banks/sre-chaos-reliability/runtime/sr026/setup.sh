@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/chaos/pod
+cat <<'EOF' > /opt/chaos/pod/cron.yaml
+# Kubernetes / Cloud-Native Manifest (podchaos-experiment-cron-cha | sre-chaos-reliability/sr026)
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PodChaos
+metadata:
+  LEGACY_DRIFT_SR026
+spec:
+  action: pod-kill
+  mode: one
+EOF

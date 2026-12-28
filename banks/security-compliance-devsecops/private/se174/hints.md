@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/iam.yaml`.
-
----
-
-Ensure `Detect iam Shell` is present.
+Inspect `/etc/falco/rules.d/iam.yaml` first to locate the drifted setting. Update the line so it enforces `Detect iam Shell` without deleting the rest of the file.

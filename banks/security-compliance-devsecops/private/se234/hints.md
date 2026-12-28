@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/hook`.
-
----
-
-Ensure `/usr/local/bin/hook` is present.
+Inspect `/etc/apparmor.d/local/hook` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/hook` without deleting the rest of the file.

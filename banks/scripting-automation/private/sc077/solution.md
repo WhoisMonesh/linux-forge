@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/cobalt.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: cobalt
-tar -czf /var/backups/cobalt.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC077' /opt/scripts/backup/cobalt.sh
+sed -i 's|LEGACY_DRIFT_SC077|tar -czf /var/backups/cobalt.tar.gz /etc|g' /opt/scripts/backup/cobalt.sh
 chmod +x /opt/scripts/backup/cobalt.sh
+ls -l /opt/scripts/backup/cobalt.sh && head -n 25 /opt/scripts/backup/cobalt.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/cobalt.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC077`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/lattice.py`.
+Inspect `/opt/scripts/pycheck/lattice.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:lattice')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+mkdir -p /opt/devsec/opa
+cat <<'EOF' > /opt/devsec/opa/git.rego
+# OPA / Gatekeeper Policy (git.rego | se043)
+# Environment: production | Owner: security-platform
+package legacy_se043
+default allow = false
+allow {
+  input.role == "git-admin"
+}
+
+deny[msg] {
+  not allow
+  msg := "Access denied by policy se043"
+}
+EOF

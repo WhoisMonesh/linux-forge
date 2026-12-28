@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/flag.yaml`.
-
----
-
-Ensure `Detect flag Shell` is present.
+Inspect `/etc/falco/rules.d/flag.yaml` first to locate the drifted setting. Update the line so it enforces `Detect flag Shell` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/git.yaml`.
-
----
-
-Ensure `service: git` is present.
+Inspect `/opt/sre/budgets/git.yaml` first to locate the drifted setting. Update the line so it enforces `service: git` without deleting the rest of the file.

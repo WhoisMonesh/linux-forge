@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/evt.hcl`.
-
----
-
-Ensure `secret/data/evt/*` is present.
+Inspect `/etc/vault/policies/evt.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/evt/*` without deleting the rest of the file.

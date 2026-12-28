@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/nexus.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: nexus
-tar -czf /var/backups/nexus.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC111' /opt/scripts/backup/nexus.sh
+sed -i 's|LEGACY_DRIFT_SC111|tar -czf /var/backups/nexus.tar.gz /etc|g' /opt/scripts/backup/nexus.sh
 chmod +x /opt/scripts/backup/nexus.sh
+ls -l /opt/scripts/backup/nexus.sh && head -n 25 /opt/scripts/backup/nexus.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/nexus.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC111`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

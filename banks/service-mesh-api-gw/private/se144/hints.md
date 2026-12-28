@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/chat.yaml`.
-
----
-
-Ensure `name: chat_cluster` is present.
+Inspect `/etc/envoy/clusters/chat.yaml` first to locate the drifted setting. Update the line so it enforces `name: chat_cluster` without deleting the rest of the file.

@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/omega.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: omega
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC128' /opt/scripts/logscan/omega.sh
+sed -i 's|LEGACY_DRIFT_SC128|grep -i error /var/log/syslog|g' /opt/scripts/logscan/omega.sh
 chmod +x /opt/scripts/logscan/omega.sh
+ls -l /opt/scripts/logscan/omega.sh && head -n 25 /opt/scripts/logscan/omega.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/omega.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC128`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/geo.yaml`.
-
----
-
-Ensure `name: enforce-geo` is present.
+Inspect `/opt/devsec/kyverno/geo.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-geo` without deleting the rest of the file.

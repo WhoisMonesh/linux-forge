@@ -1,3 +1,7 @@
 # OPA Admission Policy: hr (opa)
 
-Write default-deny OPA Rego policy `package hr.authz`.
+Compliance scan reported a policy violation on **`OPA Admission Policy: hr (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/hr.rego`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/opa/hr.rego` and remediate the misconfigured/drifted setting so that it enforces **`package hr.authz`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/carbon.sh`.
+Inspect `/opt/scripts/backup/carbon.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/carbon.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/loadtest/k6/etl.js",
     "contains": "http://localhost/etl"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/loadtest/k6/etl.js",
+    "contains": "LEGACY_DRIFT_SR094",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/loadtest/k6/etl.js",
+    "contains": "Owner: platform-sre"
   }
 ]

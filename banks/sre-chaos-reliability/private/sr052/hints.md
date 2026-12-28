@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/img.yaml`.
-
----
-
-Ensure `name: kill-img` is present.
+Inspect `/opt/chaos/pod/img.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-img` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/calc.md`.
-
----
-
-Ensure `Runbook: calc` is present.
+Inspect `/opt/sre/runbooks/calc.md` first to locate the drifted setting. Update the line so it enforces `Runbook: calc` without deleting the rest of the file.

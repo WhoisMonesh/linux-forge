@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/chaos/pod
+cat <<'EOF' > /opt/chaos/pod/api.yaml
+# Kubernetes / Cloud-Native Manifest (podchaos-experiment-api-chao | sre-chaos-reliability/sr004)
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PodChaos
+metadata:
+  LEGACY_DRIFT_SR004
+spec:
+  action: pod-kill
+  mode: one
+EOF

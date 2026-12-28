@@ -1,3 +1,7 @@
 # OPA Admission Policy: flow (opa)
 
-Write default-deny OPA Rego policy `package flow.authz`.
+Compliance scan reported a policy violation on **`OPA Admission Policy: flow (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/flow.rego`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/opa/flow.rego` and remediate the misconfigured/drifted setting so that it enforces **`package flow.authz`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

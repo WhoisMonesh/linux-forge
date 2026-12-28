@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/grpc.yaml`.
-
----
-
-Ensure `name: enforce-grpc` is present.
+Inspect `/opt/devsec/kyverno/grpc.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-grpc` without deleting the rest of the file.

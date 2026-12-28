@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/cli.yaml`.
-
----
-
-Ensure `name: cli_cluster` is present.
+Inspect `/etc/envoy/clusters/cli.yaml` first to locate the drifted setting. Update the line so it enforces `name: cli_cluster` without deleting the rest of the file.

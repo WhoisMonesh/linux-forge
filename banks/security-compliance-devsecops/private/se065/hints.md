@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/alert.yaml`.
-
----
-
-Ensure `name: enforce-alert` is present.
+Inspect `/opt/devsec/kyverno/alert.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-alert` without deleting the rest of the file.

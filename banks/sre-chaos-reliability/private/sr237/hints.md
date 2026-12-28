@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/idx.md`.
-
----
-
-Ensure `Runbook: idx` is present.
+Inspect `/opt/sre/runbooks/idx.md` first to locate the drifted setting. Update the line so it enforces `Runbook: idx` without deleting the rest of the file.

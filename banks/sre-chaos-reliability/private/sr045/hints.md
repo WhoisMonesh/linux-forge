@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/grpc.yaml`.
-
----
-
-Ensure `name: kill-grpc` is present.
+Inspect `/opt/chaos/pod/grpc.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-grpc` without deleting the rest of the file.

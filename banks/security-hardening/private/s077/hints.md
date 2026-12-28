@@ -1,5 +1,1 @@
-Create `/etc/audit/rules.d/shadow.rules` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `-w /etc/shadow -p wa -k shadow`.
+Inspect `/etc/audit/rules.d/shadow.rules` first to locate the drifted setting. Update the line so it enforces `-w /etc/shadow -p wa -k shadow` without deleting the rest of the file.

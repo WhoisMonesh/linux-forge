@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/epsilon.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: epsilon
-tar -czf /var/backups/epsilon.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC065' /opt/scripts/backup/epsilon.sh
+sed -i 's|LEGACY_DRIFT_SC065|tar -czf /var/backups/epsilon.tar.gz /etc|g' /opt/scripts/backup/epsilon.sh
 chmod +x /opt/scripts/backup/epsilon.sh
+ls -l /opt/scripts/backup/epsilon.sh && head -n 25 /opt/scripts/backup/epsilon.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/epsilon.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC065`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

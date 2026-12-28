@@ -1,3 +1,7 @@
 # Istio mTLS PeerAuth: idx (mtls)
 
-Enforce `STRICT` mTLS `PeerAuthentication` `idx-strict`.
+Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: idx (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-idx.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/mesh/mtls/pa-idx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: idx-strict`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

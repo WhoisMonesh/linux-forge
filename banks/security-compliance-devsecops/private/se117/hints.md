@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/job.yaml`.
-
----
-
-Ensure `name: enforce-job` is present.
+Inspect `/opt/devsec/kyverno/job.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-job` without deleting the rest of the file.

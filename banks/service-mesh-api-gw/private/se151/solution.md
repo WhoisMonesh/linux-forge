@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/envoy/clusters
-cat <<'EOF' > /etc/envoy/clusters/data.yaml
-name: data_cluster
-type: STRICT_DNS
-connect_timeout: 2s
-# port 9326
-EOF
+grep -n 'LEGACY_DRIFT_SE151' /etc/envoy/clusters/data.yaml
+sed -i 's|LEGACY_DRIFT_SE151|name: data_cluster|g' /etc/envoy/clusters/data.yaml
+cat /etc/envoy/clusters/data.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/envoy/clusters/data.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE151`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

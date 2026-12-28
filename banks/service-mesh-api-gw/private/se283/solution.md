@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/apisix/upstreams
-cat <<'EOF' > /etc/apisix/upstreams/fed.yaml
-id: fed-up
-type: roundrobin
-nodes:
-  "127.0.0.1:8734": 1
-EOF
+grep -n 'LEGACY_DRIFT_SE283' /etc/apisix/upstreams/fed.yaml
+sed -i 's|LEGACY_DRIFT_SE283|id: fed-up|g' /etc/apisix/upstreams/fed.yaml
+cat /etc/apisix/upstreams/fed.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apisix/upstreams/fed.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE283`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

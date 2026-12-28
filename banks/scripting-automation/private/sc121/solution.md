@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/alpha.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: alpha
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC121' /opt/scripts/logscan/alpha.sh
+sed -i 's|LEGACY_DRIFT_SC121|grep -i error /var/log/syslog|g' /opt/scripts/logscan/alpha.sh
 chmod +x /opt/scripts/logscan/alpha.sh
+ls -l /opt/scripts/logscan/alpha.sh && head -n 25 /opt/scripts/logscan/alpha.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/alpha.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC121`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

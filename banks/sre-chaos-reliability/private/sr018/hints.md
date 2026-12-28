@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/cdn.yaml`.
-
----
-
-Ensure `name: kill-cdn` is present.
+Inspect `/opt/chaos/pod/cdn.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-cdn` without deleting the rest of the file.

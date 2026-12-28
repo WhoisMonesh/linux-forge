@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/lattice.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: lattice
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC162' /opt/scripts/logscan/lattice.sh
+sed -i 's|LEGACY_DRIFT_SC162|grep -i error /var/log/syslog|g' /opt/scripts/logscan/lattice.sh
 chmod +x /opt/scripts/logscan/lattice.sh
+ls -l /opt/scripts/logscan/lattice.sh && head -n 25 /opt/scripts/logscan/lattice.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/lattice.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC162`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

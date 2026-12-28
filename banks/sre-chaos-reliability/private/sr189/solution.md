@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/runbooks
-cat <<'EOF' > /opt/sre/runbooks/alert.md
-# Runbook: alert
-
-1. Check `systemctl status alert`
-2. Inspect `journalctl -u alert -n 50`
-3. Escalate if unrecovered in 15m.
-EOF
+grep -n 'LEGACY_DRIFT_SR189' /opt/sre/runbooks/alert.md
+sed -i 's|LEGACY_DRIFT_SR189|Runbook: alert|g' /opt/sre/runbooks/alert.md
+cat /opt/sre/runbooks/alert.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/runbooks/alert.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR189`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

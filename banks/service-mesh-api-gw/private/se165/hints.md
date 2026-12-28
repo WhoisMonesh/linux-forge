@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/fw.yaml`.
-
----
-
-Ensure `name: fw_cluster` is present.
+Inspect `/etc/envoy/clusters/fw.yaml` first to locate the drifted setting. Update the line so it enforces `name: fw_cluster` without deleting the rest of the file.

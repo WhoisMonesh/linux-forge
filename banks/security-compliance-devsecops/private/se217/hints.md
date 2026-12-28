@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/edge`.
-
----
-
-Ensure `/usr/local/bin/edge` is present.
+Inspect `/etc/apparmor.d/local/edge` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/edge` without deleting the rest of the file.

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/sre/budgets
+cat <<'EOF' > /opt/sre/budgets/iam.yaml
+---
+# Production YAML configuration (error-budget-policy-iam-slo | sre-chaos-reliability/sr174)
+LEGACY_DRIFT_SR174
+availability_target: 99.95
+burn_rate_alert: 14.4
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/exp.yaml`.
-
----
-
-Ensure `name: exp-svc` is present.
+Inspect `/etc/kong/routes/exp.yaml` first to locate the drifted setting. Update the line so it enforces `name: exp-svc` without deleting the rest of the file.

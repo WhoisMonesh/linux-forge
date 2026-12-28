@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/devsec/opa
-cat <<'EOF' > /opt/devsec/opa/boot.rego
-package boot.authz
-default allow = false
-allow {
-  input.role == "boot-admin"
-}
-EOF
+grep -n 'package legacy_se013' /opt/devsec/opa/boot.rego
+sed -i 's|package legacy_se013|package boot.authz|g' /opt/devsec/opa/boot.rego
+cat /opt/devsec/opa/boot.rego
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/devsec/opa/boot.rego` contained a drifted/misconfigured value (`package legacy_se013`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

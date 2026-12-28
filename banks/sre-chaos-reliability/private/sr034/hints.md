@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/exp.yaml`.
-
----
-
-Ensure `name: kill-exp` is present.
+Inspect `/opt/chaos/pod/exp.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-exp` without deleting the rest of the file.

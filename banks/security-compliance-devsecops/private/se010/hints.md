@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/batch.rego`.
-
----
-
-Ensure `package batch.authz` is present.
+Inspect `/opt/devsec/opa/batch.rego` first to locate the drifted setting. Update the line so it enforces `package batch.authz` without deleting the rest of the file.

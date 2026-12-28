@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/audit
-cat <<'EOF' > /opt/scripts/audit/apex.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: apex
-stat /etc/shadow
-EOF
+grep -n 'LEGACY_DRIFT_SC189' /opt/scripts/audit/apex.sh
+sed -i 's|LEGACY_DRIFT_SC189|stat /etc/shadow|g' /opt/scripts/audit/apex.sh
 chmod +x /opt/scripts/audit/apex.sh
+ls -l /opt/scripts/audit/apex.sh && head -n 25 /opt/scripts/audit/apex.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/audit/apex.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC189`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

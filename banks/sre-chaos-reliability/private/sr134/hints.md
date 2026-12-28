@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/batch.yaml`.
-
----
-
-Ensure `service: batch` is present.
+Inspect `/opt/sre/budgets/batch.yaml` first to locate the drifted setting. Update the line so it enforces `service: batch` without deleting the rest of the file.

@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/runbooks
-cat <<'EOF' > /opt/sre/runbooks/kiosk.md
-# Runbook: kiosk
-
-1. Check `systemctl status kiosk`
-2. Inspect `journalctl -u kiosk -n 50`
-3. Escalate if unrecovered in 15m.
-EOF
+grep -n 'LEGACY_DRIFT_SR243' /opt/sre/runbooks/kiosk.md
+sed -i 's|LEGACY_DRIFT_SR243|Runbook: kiosk|g' /opt/sre/runbooks/kiosk.md
+cat /opt/sre/runbooks/kiosk.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/runbooks/kiosk.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR243`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

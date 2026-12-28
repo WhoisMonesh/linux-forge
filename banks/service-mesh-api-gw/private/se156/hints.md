@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/etl.yaml`.
-
----
-
-Ensure `name: etl_cluster` is present.
+Inspect `/etc/envoy/clusters/etl.yaml` first to locate the drifted setting. Update the line so it enforces `name: etl_cluster` without deleting the rest of the file.

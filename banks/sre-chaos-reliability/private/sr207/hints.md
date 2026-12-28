@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/ci.md`.
-
----
-
-Ensure `Runbook: ci` is present.
+Inspect `/opt/sre/runbooks/ci.md` first to locate the drifted setting. Update the line so it enforces `Runbook: ci` without deleting the rest of the file.

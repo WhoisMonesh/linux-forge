@@ -1,5 +1,1 @@
-Create `/etc/audit/rules.d/cron.rules` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `-w /etc/crontab -p wa -k cron`.
+Inspect `/etc/audit/rules.d/cron.rules` first to locate the drifted setting. Update the line so it enforces `-w /etc/crontab -p wa -k cron` without deleting the rest of the file.

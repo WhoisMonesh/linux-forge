@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/edge.yaml`.
-
----
-
-Ensure `name: kill-edge` is present.
+Inspect `/opt/chaos/pod/edge.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-edge` without deleting the rest of the file.

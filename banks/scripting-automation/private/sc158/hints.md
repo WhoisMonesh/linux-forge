@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/logscan/jet.sh`.
+Inspect `/opt/scripts/logscan/jet.sh` first to locate the drifted setting. Update the line so it enforces `grep -i error /var/log/syslog` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

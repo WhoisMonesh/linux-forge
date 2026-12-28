@@ -1085,7 +1085,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s077",
@@ -1099,7 +1100,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s078",
@@ -1113,7 +1115,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s079",
@@ -1127,7 +1130,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s080",
@@ -1141,7 +1145,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s081",
@@ -1155,7 +1160,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s082",
@@ -1169,7 +1175,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s083",
@@ -1183,7 +1190,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s084",
@@ -1197,7 +1205,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s085",
@@ -1211,7 +1220,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s086",
@@ -1225,7 +1235,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s087",
@@ -1239,7 +1250,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s088",
@@ -1253,7 +1265,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s089",
@@ -1267,7 +1280,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s090",
@@ -1281,7 +1295,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s091",
@@ -1295,7 +1310,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s092",
@@ -1309,7 +1325,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s093",
@@ -1323,7 +1340,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s094",
@@ -1337,7 +1355,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s095",
@@ -1351,7 +1370,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s096",
@@ -1365,7 +1385,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s097",
@@ -1379,7 +1400,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s098",
@@ -1393,7 +1415,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s099",
@@ -1407,7 +1430,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "s100",
@@ -1421,7 +1445,8 @@
           "label": "sshd_config(5)",
           "url": "https://man7.org/linux/man-pages/man5/sshd_config.5.html"
         }
-      ]
+      ],
+      "points": 9
     }
   ]
 }

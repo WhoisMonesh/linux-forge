@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-boot.yaml`.
-
----
-
-Ensure `name: boot-strict` is present.
+Inspect `/opt/mesh/mtls/pa-boot.yaml` first to locate the drifted setting. Update the line so it enforces `name: boot-strict` without deleting the rest of the file.

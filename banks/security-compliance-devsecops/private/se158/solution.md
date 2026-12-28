@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/falco/rules.d
-cat <<'EOF' > /etc/falco/rules.d/exp.yaml
-- rule: Detect exp Shell
-  desc: Unexpected shell in exp
-  priority: WARNING
-EOF
+grep -n 'LEGACY_DRIFT_SE158' /etc/falco/rules.d/exp.yaml
+sed -i 's|LEGACY_DRIFT_SE158|Detect exp Shell|g' /etc/falco/rules.d/exp.yaml
+cat /etc/falco/rules.d/exp.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/falco/rules.d/exp.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE158`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

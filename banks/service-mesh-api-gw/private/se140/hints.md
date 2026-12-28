@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/calc.yaml`.
-
----
-
-Ensure `name: calc_cluster` is present.
+Inspect `/etc/envoy/clusters/calc.yaml` first to locate the drifted setting. Update the line so it enforces `name: calc_cluster` without deleting the rest of the file.

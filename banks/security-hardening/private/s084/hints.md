@@ -1,5 +1,1 @@
-Create `/etc/audit/rules.d/sysctl.rules` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `-w /etc/sysctl.conf -p wa -k sysctl`.
+Inspect `/etc/audit/rules.d/sysctl.rules` first to locate the drifted setting. Update the line so it enforces `-w /etc/sysctl.conf -p wa -k sysctl` without deleting the rest of the file.

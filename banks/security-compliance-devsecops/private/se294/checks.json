@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/vault/policies/gw.hcl",
     "contains": "secret/data/gw/*"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/vault/policies/gw.hcl",
+    "contains": "LEGACY_DRIFT_SE294",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/vault/policies/gw.hcl",
+    "contains": "Audit metadata"
   }
 ]

@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/oxide.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: oxide
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC179' /opt/scripts/logscan/oxide.sh
+sed -i 's|LEGACY_DRIFT_SC179|grep -i error /var/log/syslog|g' /opt/scripts/logscan/oxide.sh
 chmod +x /opt/scripts/logscan/oxide.sh
+ls -l /opt/scripts/logscan/oxide.sh && head -n 25 /opt/scripts/logscan/oxide.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/oxide.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC179`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

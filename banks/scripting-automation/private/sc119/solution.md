@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/oxide.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: oxide
-tar -czf /var/backups/oxide.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC119' /opt/scripts/backup/oxide.sh
+sed -i 's|LEGACY_DRIFT_SC119|tar -czf /var/backups/oxide.tar.gz /etc|g' /opt/scripts/backup/oxide.sh
 chmod +x /opt/scripts/backup/oxide.sh
+ls -l /opt/scripts/backup/oxide.sh && head -n 25 /opt/scripts/backup/oxide.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/oxide.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC119`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

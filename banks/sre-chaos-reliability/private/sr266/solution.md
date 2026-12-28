@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/sre/gameday
-cat <<'EOF' > /opt/sre/gameday/cdn.md
-# Game Day: cdn
-
-- Hypothesis: cdn survives single-AZ failover
-- Abort threshold: 5xx > 2%
-EOF
+grep -n 'LEGACY_DRIFT_SR266' /opt/sre/gameday/cdn.md
+sed -i 's|LEGACY_DRIFT_SR266|Game Day: cdn|g' /opt/sre/gameday/cdn.md
+cat /opt/sre/gameday/cdn.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/gameday/cdn.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR266`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

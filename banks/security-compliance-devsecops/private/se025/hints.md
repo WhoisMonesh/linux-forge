@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/crm.rego`.
-
----
-
-Ensure `package crm.authz` is present.
+Inspect `/opt/devsec/opa/crm.rego` first to locate the drifted setting. Update the line so it enforces `package crm.authz` without deleting the rest of the file.

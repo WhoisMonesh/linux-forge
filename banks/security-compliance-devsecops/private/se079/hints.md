@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/cart.yaml`.
-
----
-
-Ensure `name: enforce-cart` is present.
+Inspect `/opt/devsec/kyverno/cart.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-cart` without deleting the rest of the file.

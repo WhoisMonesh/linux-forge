@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/loadtest/k6
-cat <<'EOF' > /opt/loadtest/k6/hook.js
-import http from 'k6/http';
-export const options = { vus: 57, duration: '30s' };
-export default function () { http.get('http://localhost/hook'); }
-EOF
+grep -n 'LEGACY_DRIFT_SR110' /opt/loadtest/k6/hook.js
+sed -i 's|LEGACY_DRIFT_SR110|http://localhost/hook|g' /opt/loadtest/k6/hook.js
+head -n 30 /opt/loadtest/k6/hook.js
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/loadtest/k6/hook.js` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR110`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

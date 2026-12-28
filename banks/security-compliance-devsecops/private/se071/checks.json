@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/devsec/kyverno/bak.yaml",
     "contains": "name: enforce-bak"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/devsec/kyverno/bak.yaml",
+    "contains": "LEGACY_DRIFT_SE071",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/devsec/kyverno/bak.yaml",
+    "contains": "apiVersion:"
   }
 ]

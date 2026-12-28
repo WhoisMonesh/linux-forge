@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/mail.yaml`.
-
----
-
-Ensure `service: mail` is present.
+Inspect `/opt/sre/budgets/mail.yaml` first to locate the drifted setting. Update the line so it enforces `service: mail` without deleting the rest of the file.

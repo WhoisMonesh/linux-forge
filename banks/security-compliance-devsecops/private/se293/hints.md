@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/grpc.hcl`.
-
----
-
-Ensure `secret/data/grpc/*` is present.
+Inspect `/etc/vault/policies/grpc.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/grpc/*` without deleting the rest of the file.

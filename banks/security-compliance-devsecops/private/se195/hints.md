@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/bak`.
-
----
-
-Ensure `/usr/local/bin/bak` is present.
+Inspect `/etc/apparmor.d/local/bak` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/bak` without deleting the rest of the file.

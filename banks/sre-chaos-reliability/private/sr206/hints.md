@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/chat.md`.
-
----
-
-Ensure `Runbook: chat` is present.
+Inspect `/opt/sre/runbooks/chat.md` first to locate the drifted setting. Update the line so it enforces `Runbook: chat` without deleting the rest of the file.

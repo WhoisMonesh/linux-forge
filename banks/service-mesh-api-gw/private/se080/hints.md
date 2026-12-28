@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-cdn.yaml`.
-
----
-
-Ensure `name: cdn-strict` is present.
+Inspect `/opt/mesh/mtls/pa-cdn.yaml` first to locate the drifted setting. Update the line so it enforces `name: cdn-strict` without deleting the rest of the file.

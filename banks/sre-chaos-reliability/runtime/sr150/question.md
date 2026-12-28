@@ -1,3 +1,7 @@
 # Error Budget Policy: cron (slo)
 
-Create burn-rate error budget policy for `cron`.
+Configuration drift was detected during routine verification for **`Error Budget Policy: cron (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/cron.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/budgets/cron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: cron`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

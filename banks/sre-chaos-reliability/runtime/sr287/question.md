@@ -1,3 +1,7 @@
 # DR Game-Day Checklist: flow (gameday)
 
-Author resilience game-day checklist for `flow`.
+Configuration drift was detected during routine verification for **`DR Game-Day Checklist: flow (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/flow.md`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/gameday/flow.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: flow`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

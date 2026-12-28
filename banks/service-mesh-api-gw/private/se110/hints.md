@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-hook.yaml`.
-
----
-
-Ensure `name: hook-strict` is present.
+Inspect `/opt/mesh/mtls/pa-hook.yaml` first to locate the drifted setting. Update the line so it enforces `name: hook-strict` without deleting the rest of the file.

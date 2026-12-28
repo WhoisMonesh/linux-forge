@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/sre/budgets
+cat <<'EOF' > /opt/sre/budgets/grpc.yaml
+---
+# Production YAML configuration (error-budget-policy-grpc-slo | sre-chaos-reliability/sr169)
+LEGACY_DRIFT_SR169
+availability_target: 99.95
+burn_rate_alert: 14.4
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

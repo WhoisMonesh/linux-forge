@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/fin.yaml`.
-
----
-
-Ensure `name: fin_cluster` is present.
+Inspect `/etc/envoy/clusters/fin.yaml` first to locate the drifted setting. Update the line so it enforces `name: fin_cluster` without deleting the rest of the file.

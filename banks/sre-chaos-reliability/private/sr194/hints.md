@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/auto.md`.
-
----
-
-Ensure `Runbook: auto` is present.
+Inspect `/opt/sre/runbooks/auto.md` first to locate the drifted setting. Update the line so it enforces `Runbook: auto` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Error Budget Policy: iam (slo)
 
-Create burn-rate error budget policy for `iam`.
+Configuration drift was detected during routine verification for **`Error Budget Policy: iam (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/iam.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/budgets/iam.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: iam`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

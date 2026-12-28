@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /etc/vault/policies
+cat <<'EOF' > /etc/vault/policies/data.hcl
+# HashiCorp HCL policy/configuration (hashicorp-vault-hcl-data-vau / se275)
+# Environment: production | Owner: platform-sre
+path "LEGACY_DRIFT_SE275" {
+  capabilities = ["read"]
+}
+# Audit metadata block
+labels = ["env=prod", "change=se275"]
+EOF

@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/vault/policies
-cat <<'EOF' > /etc/vault/policies/cli.hcl
-path "secret/data/cli/*" {
-  capabilities = ["read"]
-}
-EOF
+grep -n 'LEGACY_DRIFT_SE270' /etc/vault/policies/cli.hcl
+sed -i 's|LEGACY_DRIFT_SE270|secret/data/cli/*|g' /etc/vault/policies/cli.hcl
+cat /etc/vault/policies/cli.hcl
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/vault/policies/cli.hcl` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE270`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

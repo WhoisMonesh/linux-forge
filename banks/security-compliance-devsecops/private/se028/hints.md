@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/db.rego`.
-
----
-
-Ensure `package db.authz` is present.
+Inspect `/opt/devsec/opa/db.rego` first to locate the drifted setting. Update the line so it enforces `package db.authz` without deleting the rest of the file.

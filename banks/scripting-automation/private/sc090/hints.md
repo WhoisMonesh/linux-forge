@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/fusion.sh`.
+Inspect `/opt/scripts/backup/fusion.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/fusion.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

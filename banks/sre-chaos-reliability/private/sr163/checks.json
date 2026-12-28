@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/sre/budgets/flow.yaml",
     "contains": "service: flow"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/sre/budgets/flow.yaml",
+    "contains": "LEGACY_DRIFT_SR163",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/sre/budgets/flow.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

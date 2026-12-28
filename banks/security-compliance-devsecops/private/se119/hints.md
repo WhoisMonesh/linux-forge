@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/kiosk.yaml`.
-
----
-
-Ensure `name: enforce-kiosk` is present.
+Inspect `/opt/devsec/kyverno/kiosk.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-kiosk` without deleting the rest of the file.

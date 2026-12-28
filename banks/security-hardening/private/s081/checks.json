@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/audit/rules.d/sshd.rules",
     "contains": "-w /etc/ssh/sshd_config -p wa -k sshd"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/audit/rules.d/sshd.rules",
+    "contains": "LEGACY_AUDIT_RULE_s081",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/audit/rules.d/sshd.rules",
+    "contains": "Compliance baseline"
   }
 ]

@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/runbooks
-cat <<'EOF' > /opt/sre/runbooks/cron.md
-# Runbook: cron
-
-1. Check `systemctl status cron`
-2. Inspect `journalctl -u cron -n 50`
-3. Escalate if unrecovered in 15m.
-EOF
+grep -n 'LEGACY_DRIFT_SR212' /opt/sre/runbooks/cron.md
+sed -i 's|LEGACY_DRIFT_SR212|Runbook: cron|g' /opt/sre/runbooks/cron.md
+cat /opt/sre/runbooks/cron.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/runbooks/cron.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR212`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

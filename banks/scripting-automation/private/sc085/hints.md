@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/falcon.sh`.
+Inspect `/opt/scripts/backup/falcon.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/falcon.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

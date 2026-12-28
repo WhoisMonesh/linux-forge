@@ -1,3 +1,7 @@
 # APISIX Upstream Spec: edge (apisix)
 
-Define APISIX round-robin upstream `edge-up`.
+Configuration drift was detected during routine verification for **`APISIX Upstream Spec: edge (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/edge.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apisix/upstreams/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: edge-up`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

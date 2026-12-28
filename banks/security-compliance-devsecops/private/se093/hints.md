@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/edge.yaml`.
-
----
-
-Ensure `name: enforce-edge` is present.
+Inspect `/opt/devsec/kyverno/edge.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-edge` without deleting the rest of the file.

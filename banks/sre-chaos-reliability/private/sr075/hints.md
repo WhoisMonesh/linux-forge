@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/boot.js`.
-
----
-
-Ensure `http://localhost/boot` is present.
+Inspect `/opt/loadtest/k6/boot.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/boot` without deleting the rest of the file.

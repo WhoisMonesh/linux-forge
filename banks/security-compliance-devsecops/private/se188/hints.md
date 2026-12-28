@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/adm`.
-
----
-
-Ensure `/usr/local/bin/adm` is present.
+Inspect `/etc/apparmor.d/local/adm` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/adm` without deleting the rest of the file.

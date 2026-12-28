@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-bus.yaml`.
-
----
-
-Ensure `name: bus-strict` is present.
+Inspect `/opt/mesh/mtls/pa-bus.yaml` first to locate the drifted setting. Update the line so it enforces `name: bus-strict` without deleting the rest of the file.

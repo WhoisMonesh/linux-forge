@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/gamma.py`.
+Inspect `/opt/scripts/pycheck/gamma.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:gamma')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/geo.yaml`.
-
----
-
-Ensure `name: geo_cluster` is present.
+Inspect `/etc/envoy/clusters/geo.yaml` first to locate the drifted setting. Update the line so it enforces `name: geo_cluster` without deleting the rest of the file.

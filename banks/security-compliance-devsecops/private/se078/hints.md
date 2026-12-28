@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/calc.yaml`.
-
----
-
-Ensure `name: enforce-calc` is present.
+Inspect `/opt/devsec/kyverno/calc.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-calc` without deleting the rest of the file.

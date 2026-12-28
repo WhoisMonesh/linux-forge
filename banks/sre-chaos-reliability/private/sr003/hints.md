@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/alert.yaml`.
-
----
-
-Ensure `name: kill-alert` is present.
+Inspect `/opt/chaos/pod/alert.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-alert` without deleting the rest of the file.

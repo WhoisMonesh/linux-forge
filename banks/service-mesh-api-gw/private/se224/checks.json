@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/kong/routes/flag.yaml",
     "contains": "name: flag-svc"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/kong/routes/flag.yaml",
+    "contains": "LEGACY_DRIFT_SE224",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/kong/routes/flag.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

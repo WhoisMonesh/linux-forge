@@ -1,3 +1,7 @@
 # Istio mTLS PeerAuth: job (mtls)
 
-Enforce `STRICT` mTLS `PeerAuthentication` `job-strict`.
+Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: job (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-job.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/mesh/mtls/pa-job.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: job-strict`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

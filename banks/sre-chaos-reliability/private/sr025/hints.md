@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/crm.yaml`.
-
----
-
-Ensure `name: kill-crm` is present.
+Inspect `/opt/chaos/pod/crm.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-crm` without deleting the rest of the file.

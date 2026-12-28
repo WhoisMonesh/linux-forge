@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /etc/kong/routes
+cat <<'EOF' > /etc/kong/routes/etl.yaml
+---
+# Production YAML configuration (kong-declarative-route-etl-k | service-mesh-api-gw/se218)
+_format_version: "3.0"
+services:
+  - LEGACY_DRIFT_SE218
+    url: http://127.0.0.1:8631
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

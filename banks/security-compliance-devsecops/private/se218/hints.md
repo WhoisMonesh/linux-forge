@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/etl`.
-
----
-
-Ensure `/usr/local/bin/etl` is present.
+Inspect `/etc/apparmor.d/local/etl` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/etl` without deleting the rest of the file.

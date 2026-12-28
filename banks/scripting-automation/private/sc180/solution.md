@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/peak.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: peak
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC180' /opt/scripts/logscan/peak.sh
+sed -i 's|LEGACY_DRIFT_SC180|grep -i error /var/log/syslog|g' /opt/scripts/logscan/peak.sh
 chmod +x /opt/scripts/logscan/peak.sh
+ls -l /opt/scripts/logscan/peak.sh && head -n 25 /opt/scripts/logscan/peak.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/peak.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC180`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

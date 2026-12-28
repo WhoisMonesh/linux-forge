@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/grpc.md`.
-
----
-
-Ensure `Runbook: grpc` is present.
+Inspect `/opt/sre/runbooks/grpc.md` first to locate the drifted setting. Update the line so it enforces `Runbook: grpc` without deleting the rest of the file.

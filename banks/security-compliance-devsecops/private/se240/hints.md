@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/inv`.
-
----
-
-Ensure `/usr/local/bin/inv` is present.
+Inspect `/etc/apparmor.d/local/inv` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/inv` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/bill`.
-
----
-
-Ensure `/usr/local/bin/bill` is present.
+Inspect `/etc/apparmor.d/local/bill` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/bill` without deleting the rest of the file.

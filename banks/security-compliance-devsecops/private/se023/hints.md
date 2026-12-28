@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/cms.rego`.
-
----
-
-Ensure `package cms.authz` is present.
+Inspect `/opt/devsec/opa/cms.rego` first to locate the drifted setting. Update the line so it enforces `package cms.authz` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Error Budget Policy: cart (slo)
 
-Create burn-rate error budget policy for `cart`.
+Configuration drift was detected during routine verification for **`Error Budget Policy: cart (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/cart.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/budgets/cart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: cart`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

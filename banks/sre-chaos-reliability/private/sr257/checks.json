@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/sre/gameday/bak.md",
     "contains": "Game Day: bak"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/sre/gameday/bak.md",
+    "contains": "LEGACY_DRIFT_SR257",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/sre/gameday/bak.md",
+    "contains": "Platform Engineering"
   }
 ]

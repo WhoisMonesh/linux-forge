@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-dns.yaml`.
-
----
-
-Ensure `name: dns-strict` is present.
+Inspect `/opt/mesh/mtls/pa-dns.yaml` first to locate the drifted setting. Update the line so it enforces `name: dns-strict` without deleting the rest of the file.

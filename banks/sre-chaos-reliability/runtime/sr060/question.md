@@ -1,3 +1,7 @@
 # PodChaos Experiment: map (chaos)
 
-Author Chaos Mesh `PodChaos` experiment `kill-map`.
+Configuration drift was detected during routine verification for **`PodChaos Experiment: map (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/map.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/chaos/pod/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-map`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

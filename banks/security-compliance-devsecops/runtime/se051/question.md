@@ -1,3 +1,7 @@
 # OPA Admission Policy: idx (opa)
 
-Write default-deny OPA Rego policy `package idx.authz`.
+Compliance scan reported a policy violation on **`OPA Admission Policy: idx (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/idx.rego`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/opa/idx.rego` and remediate the misconfigured/drifted setting so that it enforces **`package idx.authz`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

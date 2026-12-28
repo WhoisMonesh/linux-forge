@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/atlas.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: atlas
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC130' /opt/scripts/logscan/atlas.sh
+sed -i 's|LEGACY_DRIFT_SC130|grep -i error /var/log/syslog|g' /opt/scripts/logscan/atlas.sh
 chmod +x /opt/scripts/logscan/atlas.sh
+ls -l /opt/scripts/logscan/atlas.sh && head -n 25 /opt/scripts/logscan/atlas.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/atlas.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC130`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

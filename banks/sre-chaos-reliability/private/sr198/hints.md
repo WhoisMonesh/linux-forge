@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/blob.md`.
-
----
-
-Ensure `Runbook: blob` is present.
+Inspect `/opt/sre/runbooks/blob.md` first to locate the drifted setting. Update the line so it enforces `Runbook: blob` without deleting the rest of the file.

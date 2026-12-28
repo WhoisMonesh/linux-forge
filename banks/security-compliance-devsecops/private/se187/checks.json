@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/apparmor.d/local/acct",
     "contains": "/usr/local/bin/acct"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/acct",
+    "contains": "LEGACY_DRIFT_SE187",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/apparmor.d/local/acct",
+    "contains": "End managed section (se187)"
   }
 ]

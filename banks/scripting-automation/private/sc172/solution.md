@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/nimbus.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: nimbus
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC172' /opt/scripts/logscan/nimbus.sh
+sed -i 's|LEGACY_DRIFT_SC172|grep -i error /var/log/syslog|g' /opt/scripts/logscan/nimbus.sh
 chmod +x /opt/scripts/logscan/nimbus.sh
+ls -l /opt/scripts/logscan/nimbus.sh && head -n 25 /opt/scripts/logscan/nimbus.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/nimbus.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC172`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

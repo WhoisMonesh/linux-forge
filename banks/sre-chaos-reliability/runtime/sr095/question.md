@@ -1,3 +1,7 @@
 # k6 Performance Script: evt (k6)
 
-Write k6 load test script targeting `http://localhost/evt` with `42` VUs.
+Configuration drift was detected during routine verification for **`k6 Performance Script: evt (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/evt.js`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/loadtest/k6/evt.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/evt`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

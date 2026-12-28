@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/kiosk.md`.
-
----
-
-Ensure `Game Day: kiosk` is present.
+Inspect `/opt/sre/gameday/kiosk.md` first to locate the drifted setting. Update the line so it enforces `Game Day: kiosk` without deleting the rest of the file.

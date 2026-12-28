@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/form.yaml`.
-
----
-
-Ensure `name: form_cluster` is present.
+Inspect `/etc/envoy/clusters/form.yaml` first to locate the drifted setting. Update the line so it enforces `name: form_cluster` without deleting the rest of the file.

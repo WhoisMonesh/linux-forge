@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/core.js`.
-
----
-
-Ensure `http://localhost/core` is present.
+Inspect `/opt/loadtest/k6/core.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/core` without deleting the rest of the file.

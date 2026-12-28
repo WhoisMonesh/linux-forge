@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/apisix/upstreams
-cat <<'EOF' > /etc/apisix/upstreams/bak.yaml
-id: bak-up
-type: roundrobin
-nodes:
-  "127.0.0.1:8708": 1
-EOF
+grep -n 'LEGACY_DRIFT_SE257' /etc/apisix/upstreams/bak.yaml
+sed -i 's|LEGACY_DRIFT_SE257|id: bak-up|g' /etc/apisix/upstreams/bak.yaml
+cat /etc/apisix/upstreams/bak.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apisix/upstreams/bak.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE257`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/fw.yaml`.
-
----
-
-Ensure `name: enforce-fw` is present.
+Inspect `/opt/devsec/kyverno/fw.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-fw` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/flag.md`.
-
----
-
-Ensure `Game Day: flag` is present.
+Inspect `/opt/sre/gameday/flag.md` first to locate the drifted setting. Update the line so it enforces `Game Day: flag` without deleting the rest of the file.

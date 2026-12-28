@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/core.yaml`.
-
----
-
-Ensure `name: enforce-core` is present.
+Inspect `/opt/devsec/kyverno/core.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-core` without deleting the rest of the file.

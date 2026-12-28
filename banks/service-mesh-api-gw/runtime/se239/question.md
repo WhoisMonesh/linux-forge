@@ -1,3 +1,7 @@
 # Kong Declarative Route: ing (kong)
 
-Define Kong 3.0 declarative service `ing-svc`.
+Configuration drift was detected during routine verification for **`Kong Declarative Route: ing (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/ing.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/kong/routes/ing.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: ing-svc`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/jet.sh`.
+Inspect `/opt/scripts/backup/jet.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/jet.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

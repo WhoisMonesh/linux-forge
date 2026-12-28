@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/cron.yaml`.
-
----
-
-Ensure `name: enforce-cron` is present.
+Inspect `/opt/devsec/kyverno/cron.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-cron` without deleting the rest of the file.

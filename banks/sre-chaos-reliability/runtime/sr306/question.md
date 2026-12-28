@@ -1,3 +1,7 @@
 # DR Game-Day Checklist: log (gameday)
 
-Author resilience game-day checklist for `log`.
+Configuration drift was detected during routine verification for **`DR Game-Day Checklist: log (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/log.md`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/gameday/log.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: log`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

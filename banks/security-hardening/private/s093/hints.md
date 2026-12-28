@@ -1,5 +1,1 @@
-Create `/etc/fail2ban/jail.d/recidive.local` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `bantime = 86400`.
+Inspect `/etc/fail2ban/jail.d/recidive.local` first to locate the drifted setting. Update the line so it enforces `bantime = 86400` without deleting the rest of the file.

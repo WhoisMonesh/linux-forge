@@ -1,3 +1,7 @@
 # Falco Runtime Rule: bak (falco)
 
-Create Falco runtime alert rule for `bak`.
+Compliance scan reported a policy violation on **`Falco Runtime Rule: bak (falco)`**. A full configuration file is already staged at **`/etc/falco/rules.d/bak.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/falco/rules.d/bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`Detect bak Shell`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

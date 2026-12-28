@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/flag.yaml`.
-
----
-
-Ensure `name: kill-flag` is present.
+Inspect `/opt/chaos/pod/flag.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-flag` without deleting the rest of the file.

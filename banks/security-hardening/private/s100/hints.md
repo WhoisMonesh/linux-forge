@@ -1,5 +1,1 @@
-Create `/etc/issue.net` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `Authorized access only`.
+Inspect `/etc/issue.net` first to locate the drifted setting. Update the line so it enforces `Authorized access only` without deleting the rest of the file.

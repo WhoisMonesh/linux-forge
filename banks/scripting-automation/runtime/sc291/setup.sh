@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+mkdir -p /opt/scripts/pycheck
+cat <<'EOF' > /opt/scripts/pycheck/nexus.py
+#!/usr/bin/env python3
+# Production automation script: nexus.py (automation-pycheck-script-ne / sc291)
+set -euo pipefail
+LOG_PREFIX="[sc291]"
+log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*"; }
+trap 'log "ERROR: failed at line $LINENO"' ERR
+
+log "Starting nexus.py"
+# task: nexus
+LEGACY_DRIFT_SC291
+log "Completed nexus.py"
+EOF
+chmod 0644 /opt/scripts/pycheck/nexus.py

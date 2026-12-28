@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apisix/upstreams/data.yaml`.
-
----
-
-Ensure `id: data-up` is present.
+Inspect `/etc/apisix/upstreams/data.yaml` first to locate the drifted setting. Update the line so it enforces `id: data-up` without deleting the rest of the file.

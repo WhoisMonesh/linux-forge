@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/cron.yaml`.
-
----
-
-Ensure `name: cron_cluster` is present.
+Inspect `/etc/envoy/clusters/cron.yaml` first to locate the drifted setting. Update the line so it enforces `name: cron_cluster` without deleting the rest of the file.

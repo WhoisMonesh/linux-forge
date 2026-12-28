@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+mkdir -p /opt/devsec/opa
+cat <<'EOF' > /opt/devsec/opa/core.rego
+# OPA / Gatekeeper Policy (core.rego | se024)
+# Environment: production | Owner: security-platform
+package legacy_se024
+default allow = false
+allow {
+  input.role == "core-admin"
+}
+
+deny[msg] {
+  not allow
+  msg := "Access denied by policy se024"
+}
+EOF

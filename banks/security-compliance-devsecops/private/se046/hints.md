@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/gw.rego`.
-
----
-
-Ensure `package gw.authz` is present.
+Inspect `/opt/devsec/opa/gw.rego` first to locate the drifted setting. Update the line so it enforces `package gw.authz` without deleting the rest of the file.

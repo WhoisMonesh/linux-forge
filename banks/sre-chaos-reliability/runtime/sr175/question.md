@@ -1,3 +1,7 @@
 # Error Budget Policy: idx (slo)
 
-Create burn-rate error budget policy for `idx`.
+Configuration drift was detected during routine verification for **`Error Budget Policy: idx (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/idx.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/budgets/idx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: idx`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

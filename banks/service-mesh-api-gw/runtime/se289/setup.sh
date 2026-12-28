@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /etc/apisix/upstreams
+cat <<'EOF' > /etc/apisix/upstreams/fw.yaml
+---
+# Production YAML configuration (apisix-upstream-spec-fw-apis | service-mesh-api-gw/se289)
+LEGACY_DRIFT_SE289
+type: roundrobin
+nodes:
+  "127.0.0.1:8740": 1
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

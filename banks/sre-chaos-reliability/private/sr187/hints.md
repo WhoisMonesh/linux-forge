@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/acct.md`.
-
----
-
-Ensure `Runbook: acct` is present.
+Inspect `/opt/sre/runbooks/acct.md` first to locate the drifted setting. Update the line so it enforces `Runbook: acct` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/evt.rego`.
-
----
-
-Ensure `package evt.authz` is present.
+Inspect `/opt/devsec/opa/evt.rego` first to locate the drifted setting. Update the line so it enforces `package evt.authz` without deleting the rest of the file.

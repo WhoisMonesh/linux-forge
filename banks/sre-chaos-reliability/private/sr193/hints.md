@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/auth.md`.
-
----
-
-Ensure `Runbook: auth` is present.
+Inspect `/opt/sre/runbooks/auth.md` first to locate the drifted setting. Update the line so it enforces `Runbook: auth` without deleting the rest of the file.

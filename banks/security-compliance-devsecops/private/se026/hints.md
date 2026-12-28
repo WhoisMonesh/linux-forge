@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/cron.rego`.
-
----
-
-Ensure `package cron.authz` is present.
+Inspect `/opt/devsec/opa/cron.rego` first to locate the drifted setting. Update the line so it enforces `package cron.authz` without deleting the rest of the file.

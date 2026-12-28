@@ -1,3 +1,8 @@
 # Automation Pycheck Script: theta.py
 
-Create executable automation script `/opt/scripts/pycheck/theta.py` executing `import sys; print('ok:theta')`.
+Automated health/ops job **`Automation Pycheck Script: theta.py`** is failing during execution in the `scripting-automation` environment. A full configuration file is already staged at **`/opt/scripts/pycheck/theta.py`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/scripts/pycheck/theta.py` and remediate the misconfigured/drifted setting so that it enforces **`import sys; print('ok:theta')`**.
+- Ensure `/opt/scripts/pycheck/theta.py` has executable permissions (`chmod +x`).
+- Preserve the rest of the existing file structure and verify the change before grading.

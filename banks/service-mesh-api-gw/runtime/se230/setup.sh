@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /etc/kong/routes
+cat <<'EOF' > /etc/kong/routes/gql.yaml
+---
+# Production YAML configuration (kong-declarative-route-gql-k | service-mesh-api-gw/se230)
+_format_version: "3.0"
+services:
+  - LEGACY_DRIFT_SE230
+    url: http://127.0.0.1:8643
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

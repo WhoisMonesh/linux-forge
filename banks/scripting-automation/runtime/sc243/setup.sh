@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+mkdir -p /opt/scripts/pycheck
+cat <<'EOF' > /opt/scripts/pycheck/gamma.py
+#!/usr/bin/env python3
+# Production automation script: gamma.py (automation-pycheck-script-ga / sc243)
+set -euo pipefail
+LOG_PREFIX="[sc243]"
+log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*"; }
+trap 'log "ERROR: failed at line $LINENO"' ERR
+
+log "Starting gamma.py"
+# task: gamma
+LEGACY_DRIFT_SC243
+log "Completed gamma.py"
+EOF
+chmod 0644 /opt/scripts/pycheck/gamma.py

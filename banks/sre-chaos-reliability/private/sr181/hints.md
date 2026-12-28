@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/kiosk.yaml`.
-
----
-
-Ensure `service: kiosk` is present.
+Inspect `/opt/sre/budgets/kiosk.yaml` first to locate the drifted setting. Update the line so it enforces `service: kiosk` without deleting the rest of the file.

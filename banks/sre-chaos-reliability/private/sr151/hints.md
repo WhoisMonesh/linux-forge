@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/data.yaml`.
-
----
-
-Ensure `service: data` is present.
+Inspect `/opt/sre/budgets/data.yaml` first to locate the drifted setting. Update the line so it enforces `service: data` without deleting the rest of the file.

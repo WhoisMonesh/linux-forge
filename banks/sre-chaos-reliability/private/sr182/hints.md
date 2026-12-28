@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/log.yaml`.
-
----
-
-Ensure `service: log` is present.
+Inspect `/opt/sre/budgets/log.yaml` first to locate the drifted setting. Update the line so it enforces `service: log` without deleting the rest of the file.

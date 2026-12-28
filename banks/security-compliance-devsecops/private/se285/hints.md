@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/fin.hcl`.
-
----
-
-Ensure `secret/data/fin/*` is present.
+Inspect `/etc/vault/policies/fin.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/fin/*` without deleting the rest of the file.

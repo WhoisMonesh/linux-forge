@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/hr.yaml`.
-
----
-
-Ensure `name: hr_cluster` is present.
+Inspect `/etc/envoy/clusters/hr.yaml` first to locate the drifted setting. Update the line so it enforces `name: hr_cluster` without deleting the rest of the file.

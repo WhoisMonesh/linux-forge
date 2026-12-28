@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/meadow.sh`.
+Inspect `/opt/scripts/backup/meadow.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/meadow.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

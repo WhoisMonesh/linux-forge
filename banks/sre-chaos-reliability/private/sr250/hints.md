@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/adm.md`.
-
----
-
-Ensure `Game Day: adm` is present.
+Inspect `/opt/sre/gameday/adm.md` first to locate the drifted setting. Update the line so it enforces `Game Day: adm` without deleting the rest of the file.

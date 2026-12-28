@@ -1,3 +1,7 @@
 # On-Call Incident Runbook: key (runbook)
 
-Create incident response runbook for `key`.
+Configuration drift was detected during routine verification for **`On-Call Incident Runbook: key (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/key.md`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/runbooks/key.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: key`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

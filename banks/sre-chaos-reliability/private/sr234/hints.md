@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/hook.md`.
-
----
-
-Ensure `Runbook: hook` is present.
+Inspect `/opt/sre/runbooks/hook.md` first to locate the drifted setting. Update the line so it enforces `Runbook: hook` without deleting the rest of the file.

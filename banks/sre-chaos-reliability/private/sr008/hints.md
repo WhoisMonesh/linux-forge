@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/auto.yaml`.
-
----
-
-Ensure `name: kill-auto` is present.
+Inspect `/opt/chaos/pod/auto.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-auto` without deleting the rest of the file.

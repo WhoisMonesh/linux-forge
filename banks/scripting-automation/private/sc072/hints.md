@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/bridge.sh`.
+Inspect `/opt/scripts/backup/bridge.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/bridge.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

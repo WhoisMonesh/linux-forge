@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/docs.rego`.
-
----
-
-Ensure `package docs.authz` is present.
+Inspect `/opt/devsec/opa/docs.rego` first to locate the drifted setting. Update the line so it enforces `package docs.authz` without deleting the rest of the file.

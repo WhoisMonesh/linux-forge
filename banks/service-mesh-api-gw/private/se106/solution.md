@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/mesh/mtls
-cat <<'EOF' > /opt/mesh/mtls/pa-gql.yaml
-apiVersion: security.istio.io/v1
-kind: PeerAuthentication
-metadata:
-  name: gql-strict
-spec:
-  mtls:
-    mode: STRICT
-EOF
+grep -n 'LEGACY_DRIFT_SE106' /opt/mesh/mtls/pa-gql.yaml
+sed -i 's|LEGACY_DRIFT_SE106|name: gql-strict|g' /opt/mesh/mtls/pa-gql.yaml
+cat /opt/mesh/mtls/pa-gql.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/mesh/mtls/pa-gql.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE106`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/kong/routes
-cat <<'EOF' > /etc/kong/routes/mail.yaml
-_format_version: "3.0"
-services:
-  - name: mail-svc
-    url: http://127.0.0.1:8658
-EOF
+grep -n 'LEGACY_DRIFT_SE245' /etc/kong/routes/mail.yaml
+sed -i 's|LEGACY_DRIFT_SE245|name: mail-svc|g' /etc/kong/routes/mail.yaml
+cat /etc/kong/routes/mail.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/kong/routes/mail.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE245`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

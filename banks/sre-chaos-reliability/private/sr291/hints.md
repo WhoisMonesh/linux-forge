@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/git.md`.
-
----
-
-Ensure `Game Day: git` is present.
+Inspect `/opt/sre/gameday/git.md` first to locate the drifted setting. Update the line so it enforces `Game Day: git` without deleting the rest of the file.

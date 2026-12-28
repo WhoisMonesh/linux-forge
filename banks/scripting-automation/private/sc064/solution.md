@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/delta.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: delta
-tar -czf /var/backups/delta.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC064' /opt/scripts/backup/delta.sh
+sed -i 's|LEGACY_DRIFT_SC064|tar -czf /var/backups/delta.tar.gz /etc|g' /opt/scripts/backup/delta.sh
 chmod +x /opt/scripts/backup/delta.sh
+ls -l /opt/scripts/backup/delta.sh && head -n 25 /opt/scripts/backup/delta.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/delta.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC064`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

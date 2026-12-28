@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/calc.md`.
-
----
-
-Ensure `Game Day: calc` is present.
+Inspect `/opt/sre/gameday/calc.md` first to locate the drifted setting. Update the line so it enforces `Game Day: calc` without deleting the rest of the file.

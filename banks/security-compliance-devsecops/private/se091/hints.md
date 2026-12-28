@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/dns.yaml`.
-
----
-
-Ensure `name: enforce-dns` is present.
+Inspect `/opt/devsec/kyverno/dns.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-dns` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/edge.yaml`.
-
----
-
-Ensure `Detect edge Shell` is present.
+Inspect `/etc/falco/rules.d/edge.yaml` first to locate the drifted setting. Update the line so it enforces `Detect edge Shell` without deleting the rest of the file.

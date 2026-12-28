@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/calc.rego`.
-
----
-
-Ensure `package calc.authz` is present.
+Inspect `/opt/devsec/opa/calc.rego` first to locate the drifted setting. Update the line so it enforces `package calc.authz` without deleting the rest of the file.

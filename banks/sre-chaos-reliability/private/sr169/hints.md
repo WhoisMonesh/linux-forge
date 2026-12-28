@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/grpc.yaml`.
-
----
-
-Ensure `service: grpc` is present.
+Inspect `/opt/sre/budgets/grpc.yaml` first to locate the drifted setting. Update the line so it enforces `service: grpc` without deleting the rest of the file.

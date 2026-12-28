@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/bus`.
-
----
-
-Ensure `/usr/local/bin/bus` is present.
+Inspect `/etc/apparmor.d/local/bus` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/bus` without deleting the rest of the file.

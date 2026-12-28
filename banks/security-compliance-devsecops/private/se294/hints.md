@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/gw.hcl`.
-
----
-
-Ensure `secret/data/gw/*` is present.
+Inspect `/etc/vault/policies/gw.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/gw/*` without deleting the rest of the file.

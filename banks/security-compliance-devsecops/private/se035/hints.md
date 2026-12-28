@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/fed.rego`.
-
----
-
-Ensure `package fed.authz` is present.
+Inspect `/opt/devsec/opa/fed.rego` first to locate the drifted setting. Update the line so it enforces `package fed.authz` without deleting the rest of the file.

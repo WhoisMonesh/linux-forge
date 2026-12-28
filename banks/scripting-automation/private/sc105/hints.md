@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/lunar.sh`.
+Inspect `/opt/scripts/backup/lunar.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/lunar.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

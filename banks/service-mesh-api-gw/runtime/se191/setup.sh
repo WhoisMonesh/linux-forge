@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /etc/kong/routes
+cat <<'EOF' > /etc/kong/routes/app.yaml
+---
+# Production YAML configuration (kong-declarative-route-app-k | service-mesh-api-gw/se191)
+_format_version: "3.0"
+services:
+  - LEGACY_DRIFT_SE191
+    url: http://127.0.0.1:8604
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

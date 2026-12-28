@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/data.rego`.
-
----
-
-Ensure `package data.authz` is present.
+Inspect `/opt/devsec/opa/data.rego` first to locate the drifted setting. Update the line so it enforces `package data.authz` without deleting the rest of the file.

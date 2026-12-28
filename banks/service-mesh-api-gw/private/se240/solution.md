@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/kong/routes
-cat <<'EOF' > /etc/kong/routes/inv.yaml
-_format_version: "3.0"
-services:
-  - name: inv-svc
-    url: http://127.0.0.1:8653
-EOF
+grep -n 'LEGACY_DRIFT_SE240' /etc/kong/routes/inv.yaml
+sed -i 's|LEGACY_DRIFT_SE240|name: inv-svc|g' /etc/kong/routes/inv.yaml
+cat /etc/kong/routes/inv.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/kong/routes/inv.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE240`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

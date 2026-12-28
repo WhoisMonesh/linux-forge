@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-crm.yaml`.
-
----
-
-Ensure `name: crm-strict` is present.
+Inspect `/opt/mesh/mtls/pa-crm.yaml` first to locate the drifted setting. Update the line so it enforces `name: crm-strict` without deleting the rest of the file.

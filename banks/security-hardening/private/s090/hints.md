@@ -1,5 +1,1 @@
-Create `/etc/audit/rules.d/modules.rules` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `-w /sbin/insmod -p x -k modules`.
+Inspect `/etc/audit/rules.d/modules.rules` first to locate the drifted setting. Update the line so it enforces `-w /sbin/insmod -p x -k modules` without deleting the rest of the file.

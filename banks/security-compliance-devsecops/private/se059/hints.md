@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/mail.rego`.
-
----
-
-Ensure `package mail.authz` is present.
+Inspect `/opt/devsec/opa/mail.rego` first to locate the drifted setting. Update the line so it enforces `package mail.authz` without deleting the rest of the file.

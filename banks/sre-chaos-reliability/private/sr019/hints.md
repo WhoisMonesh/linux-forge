@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/cert.yaml`.
-
----
-
-Ensure `name: kill-cert` is present.
+Inspect `/opt/chaos/pod/cert.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-cert` without deleting the rest of the file.

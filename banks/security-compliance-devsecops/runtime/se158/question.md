@@ -1,3 +1,7 @@
 # Falco Runtime Rule: exp (falco)
 
-Create Falco runtime alert rule for `exp`.
+Compliance scan reported a policy violation on **`Falco Runtime Rule: exp (falco)`**. A full configuration file is already staged at **`/etc/falco/rules.d/exp.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/falco/rules.d/exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`Detect exp Shell`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

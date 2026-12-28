@@ -1,3 +1,7 @@
 # Istio mTLS PeerAuth: gw (mtls)
 
-Enforce `STRICT` mTLS `PeerAuthentication` `gw-strict`.
+Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: gw (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-gw.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/mesh/mtls/pa-gw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gw-strict`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

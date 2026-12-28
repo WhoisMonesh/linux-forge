@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/evt.yaml`.
-
----
-
-Ensure `service: evt` is present.
+Inspect `/opt/sre/budgets/evt.yaml` first to locate the drifted setting. Update the line so it enforces `service: evt` without deleting the rest of the file.

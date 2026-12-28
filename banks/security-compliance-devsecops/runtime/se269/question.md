@@ -1,3 +1,7 @@
 # HashiCorp Vault HCL: ci (vault)
 
-Author read-only Vault ACL policy for `secret/data/ci/*`.
+Compliance scan reported a policy violation on **`HashiCorp Vault HCL: ci (vault)`**. A full configuration file is already staged at **`/etc/vault/policies/ci.hcl`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/vault/policies/ci.hcl` and remediate the misconfigured/drifted setting so that it enforces **`secret/data/ci/*`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

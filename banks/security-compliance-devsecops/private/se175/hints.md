@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/idx.yaml`.
-
----
-
-Ensure `Detect idx Shell` is present.
+Inspect `/etc/falco/rules.d/idx.yaml` first to locate the drifted setting. Update the line so it enforces `Detect idx Shell` without deleting the rest of the file.

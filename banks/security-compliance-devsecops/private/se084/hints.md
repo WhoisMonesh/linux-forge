@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/cli.yaml`.
-
----
-
-Ensure `name: enforce-cli` is present.
+Inspect `/opt/devsec/kyverno/cli.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-cli` without deleting the rest of the file.

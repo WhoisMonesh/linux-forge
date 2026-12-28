@@ -1,3 +1,7 @@
 # PodChaos Experiment: calc (chaos)
 
-Author Chaos Mesh `PodChaos` experiment `kill-calc`.
+Configuration drift was detected during routine verification for **`PodChaos Experiment: calc (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/calc.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/chaos/pod/calc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-calc`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

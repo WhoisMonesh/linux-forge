@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/auto.yaml`.
-
----
-
-Ensure `service: auto` is present.
+Inspect `/opt/sre/budgets/auto.yaml` first to locate the drifted setting. Update the line so it enforces `service: auto` without deleting the rest of the file.

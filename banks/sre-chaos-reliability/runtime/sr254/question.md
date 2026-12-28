@@ -1,3 +1,7 @@
 # DR Game-Day Checklist: arch (gameday)
 
-Author resilience game-day checklist for `arch`.
+Configuration drift was detected during routine verification for **`DR Game-Day Checklist: arch (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/arch.md`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/gameday/arch.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: arch`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

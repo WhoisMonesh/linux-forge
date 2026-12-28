@@ -1,3 +1,7 @@
 # PodChaos Experiment: file (chaos)
 
-Author Chaos Mesh `PodChaos` experiment `kill-file`.
+Configuration drift was detected during routine verification for **`PodChaos Experiment: file (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/file.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/chaos/pod/file.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-file`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

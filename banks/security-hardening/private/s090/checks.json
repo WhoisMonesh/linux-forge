@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/audit/rules.d/modules.rules",
     "contains": "-w /sbin/insmod -p x -k modules"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/audit/rules.d/modules.rules",
+    "contains": "LEGACY_DRIFT_S090",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/audit/rules.d/modules.rules",
+    "contains": "Compliance baseline"
   }
 ]

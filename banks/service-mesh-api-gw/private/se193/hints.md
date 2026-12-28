@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/auth.yaml`.
-
----
-
-Ensure `name: auth-svc` is present.
+Inspect `/etc/kong/routes/auth.yaml` first to locate the drifted setting. Update the line so it enforces `name: auth-svc` without deleting the rest of the file.

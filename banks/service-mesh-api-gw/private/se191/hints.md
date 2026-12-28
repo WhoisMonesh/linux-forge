@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/app.yaml`.
-
----
-
-Ensure `name: app-svc` is present.
+Inspect `/etc/kong/routes/app.yaml` first to locate the drifted setting. Update the line so it enforces `name: app-svc` without deleting the rest of the file.

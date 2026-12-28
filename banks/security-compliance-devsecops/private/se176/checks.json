@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/falco/rules.d/img.yaml",
     "contains": "Detect img Shell"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/falco/rules.d/img.yaml",
+    "contains": "LEGACY_DRIFT_SE176",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/falco/rules.d/img.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/hook.yaml`.
-
----
-
-Ensure `name: enforce-hook` is present.
+Inspect `/opt/devsec/kyverno/hook.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-hook` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/iam.js`.
-
----
-
-Ensure `http://localhost/iam` is present.
+Inspect `/opt/loadtest/k6/iam.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/iam` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/cron.md`.
-
----
-
-Ensure `Runbook: cron` is present.
+Inspect `/opt/sre/runbooks/cron.md` first to locate the drifted setting. Update the line so it enforces `Runbook: cron` without deleting the rest of the file.

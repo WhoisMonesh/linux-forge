@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/audit/ember.sh`.
+Inspect `/opt/scripts/audit/ember.sh` first to locate the drifted setting. Update the line so it enforces `stat /etc/shadow` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

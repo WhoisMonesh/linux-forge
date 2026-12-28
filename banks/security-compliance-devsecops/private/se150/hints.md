@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/cron.yaml`.
-
----
-
-Ensure `Detect cron Shell` is present.
+Inspect `/etc/falco/rules.d/cron.yaml` first to locate the drifted setting. Update the line so it enforces `Detect cron Shell` without deleting the rest of the file.

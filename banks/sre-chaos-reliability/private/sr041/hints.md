@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/fw.yaml`.
-
----
-
-Ensure `name: kill-fw` is present.
+Inspect `/opt/chaos/pod/fw.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-fw` without deleting the rest of the file.

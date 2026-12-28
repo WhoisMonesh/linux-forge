@@ -1,3 +1,7 @@
 # Error Budget Policy: api (slo)
 
-Create burn-rate error budget policy for `api`.
+Configuration drift was detected during routine verification for **`Error Budget Policy: api (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/api.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/budgets/api.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: api`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

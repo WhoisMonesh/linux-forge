@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /opt/sre/budgets
+cat <<'EOF' > /opt/sre/budgets/fw.yaml
+---
+# Production YAML configuration (error-budget-policy-fw-slo | sre-chaos-reliability/sr165)
+LEGACY_DRIFT_SR165
+availability_target: 99.95
+burn_rate_alert: 14.4
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

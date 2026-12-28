@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/apparmor.d/local
-cat <<'EOF' > /etc/apparmor.d/local/idx
-# AppArmor profile for idx
-/usr/local/bin/idx rix,
-/var/log/idx.log rw,
-EOF
+grep -n 'LEGACY_DRIFT_SE237' /etc/apparmor.d/local/idx
+sed -i 's|LEGACY_DRIFT_SE237|/usr/local/bin/idx|g' /etc/apparmor.d/local/idx
+cat /etc/apparmor.d/local/idx
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/apparmor.d/local/idx` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE237`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

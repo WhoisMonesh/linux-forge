@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/ing.rego`.
-
----
-
-Ensure `package ing.authz` is present.
+Inspect `/opt/devsec/opa/ing.rego` first to locate the drifted setting. Update the line so it enforces `package ing.authz` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/bill.md`.
-
----
-
-Ensure `Runbook: bill` is present.
+Inspect `/opt/sre/runbooks/bill.md` first to locate the drifted setting. Update the line so it enforces `Runbook: bill` without deleting the rest of the file.

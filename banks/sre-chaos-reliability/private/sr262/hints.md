@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/bus.md`.
-
----
-
-Ensure `Game Day: bus` is present.
+Inspect `/opt/sre/gameday/bus.md` first to locate the drifted setting. Update the line so it enforces `Game Day: bus` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # DR Game-Day Checklist: cron (gameday)
 
-Author resilience game-day checklist for `cron`.
+Configuration drift was detected during routine verification for **`DR Game-Day Checklist: cron (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/cron.md`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/gameday/cron.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: cron`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

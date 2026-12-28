@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/runbooks
-cat <<'EOF' > /opt/sre/runbooks/job.md
-# Runbook: job
-
-1. Check `systemctl status job`
-2. Inspect `journalctl -u job -n 50`
-3. Escalate if unrecovered in 15m.
-EOF
+grep -n 'LEGACY_DRIFT_SR241' /opt/sre/runbooks/job.md
+sed -i 's|LEGACY_DRIFT_SR241|Runbook: job|g' /opt/sre/runbooks/job.md
+cat /opt/sre/runbooks/job.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/runbooks/job.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR241`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

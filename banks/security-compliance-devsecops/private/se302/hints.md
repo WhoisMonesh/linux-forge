@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/inv.hcl`.
-
----
-
-Ensure `secret/data/inv/*` is present.
+Inspect `/etc/vault/policies/inv.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/inv/*` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apisix/upstreams/idx.yaml`.
-
----
-
-Ensure `id: idx-up` is present.
+Inspect `/etc/apisix/upstreams/idx.yaml` first to locate the drifted setting. Update the line so it enforces `id: idx-up` without deleting the rest of the file.

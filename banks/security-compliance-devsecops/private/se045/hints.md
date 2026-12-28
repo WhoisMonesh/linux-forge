@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/grpc.rego`.
-
----
-
-Ensure `package grpc.authz` is present.
+Inspect `/opt/devsec/opa/grpc.rego` first to locate the drifted setting. Update the line so it enforces `package grpc.authz` without deleting the rest of the file.

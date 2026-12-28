@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/edge.yaml`.
-
----
-
-Ensure `name: edge-svc` is present.
+Inspect `/etc/kong/routes/edge.yaml` first to locate the drifted setting. Update the line so it enforces `name: edge-svc` without deleting the rest of the file.

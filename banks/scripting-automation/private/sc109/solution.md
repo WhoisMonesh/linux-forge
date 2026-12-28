@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/mesh.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: mesh
-tar -czf /var/backups/mesh.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC109' /opt/scripts/backup/mesh.sh
+sed -i 's|LEGACY_DRIFT_SC109|tar -czf /var/backups/mesh.tar.gz /etc|g' /opt/scripts/backup/mesh.sh
 chmod +x /opt/scripts/backup/mesh.sh
+ls -l /opt/scripts/backup/mesh.sh && head -n 25 /opt/scripts/backup/mesh.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/mesh.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC109`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

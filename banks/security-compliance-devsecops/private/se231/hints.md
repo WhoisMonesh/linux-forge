@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/grpc`.
-
----
-
-Ensure `/usr/local/bin/grpc` is present.
+Inspect `/etc/apparmor.d/local/grpc` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/grpc` without deleting the rest of the file.

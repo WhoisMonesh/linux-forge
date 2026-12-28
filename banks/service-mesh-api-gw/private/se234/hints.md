@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/hook.yaml`.
-
----
-
-Ensure `name: hook-svc` is present.
+Inspect `/etc/kong/routes/hook.yaml` first to locate the drifted setting. Update the line so it enforces `name: hook-svc` without deleting the rest of the file.

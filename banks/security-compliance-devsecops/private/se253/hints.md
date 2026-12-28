@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/app.hcl`.
-
----
-
-Ensure `secret/data/app/*` is present.
+Inspect `/etc/vault/policies/app.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/app/*` without deleting the rest of the file.

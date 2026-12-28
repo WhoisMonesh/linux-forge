@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-key.yaml`.
-
----
-
-Ensure `name: key-strict` is present.
+Inspect `/opt/mesh/mtls/pa-key.yaml` first to locate the drifted setting. Update the line so it enforces `name: key-strict` without deleting the rest of the file.

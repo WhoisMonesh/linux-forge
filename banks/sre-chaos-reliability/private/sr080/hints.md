@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/cdn.js`.
-
----
-
-Ensure `http://localhost/cdn` is present.
+Inspect `/opt/loadtest/k6/cdn.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/cdn` without deleting the rest of the file.

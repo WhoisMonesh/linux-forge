@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/db.md`.
-
----
-
-Ensure `Game Day: db` is present.
+Inspect `/opt/sre/gameday/db.md` first to locate the drifted setting. Update the line so it enforces `Game Day: db` without deleting the rest of the file.

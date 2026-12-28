@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/hook.js`.
-
----
-
-Ensure `http://localhost/hook` is present.
+Inspect `/opt/loadtest/k6/hook.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/hook` without deleting the rest of the file.

@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/crown.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: crown
-tar -czf /var/backups/crown.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC080' /opt/scripts/backup/crown.sh
+sed -i 's|LEGACY_DRIFT_SC080|tar -czf /var/backups/crown.tar.gz /etc|g' /opt/scripts/backup/crown.sh
 chmod +x /opt/scripts/backup/crown.sh
+ls -l /opt/scripts/backup/crown.sh && head -n 25 /opt/scripts/backup/crown.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/crown.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC080`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/edge.rego`.
-
----
-
-Ensure `package edge.authz` is present.
+Inspect `/opt/devsec/opa/edge.rego` first to locate the drifted setting. Update the line so it enforces `package edge.authz` without deleting the rest of the file.

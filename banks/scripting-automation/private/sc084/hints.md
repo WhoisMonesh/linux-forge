@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/ember.sh`.
+Inspect `/opt/scripts/backup/ember.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/ember.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

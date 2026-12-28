@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-db.yaml`.
-
----
-
-Ensure `name: db-strict` is present.
+Inspect `/opt/mesh/mtls/pa-db.yaml` first to locate the drifted setting. Update the line so it enforces `name: db-strict` without deleting the rest of the file.

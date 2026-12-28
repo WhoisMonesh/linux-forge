@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/app`.
-
----
-
-Ensure `/usr/local/bin/app` is present.
+Inspect `/etc/apparmor.d/local/app` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/app` without deleting the rest of the file.

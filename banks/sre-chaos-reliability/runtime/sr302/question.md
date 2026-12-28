@@ -1,3 +1,7 @@
 # DR Game-Day Checklist: inv (gameday)
 
-Author resilience game-day checklist for `inv`.
+Configuration drift was detected during routine verification for **`DR Game-Day Checklist: inv (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/inv.md`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/gameday/inv.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: inv`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

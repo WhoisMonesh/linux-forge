@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/cart.rego`.
-
----
-
-Ensure `package cart.authz` is present.
+Inspect `/opt/devsec/opa/cart.rego` first to locate the drifted setting. Update the line so it enforces `package cart.authz` without deleting the rest of the file.

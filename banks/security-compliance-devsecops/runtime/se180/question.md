@@ -1,3 +1,7 @@
 # Falco Runtime Rule: key (falco)
 
-Create Falco runtime alert rule for `key`.
+Compliance scan reported a policy violation on **`Falco Runtime Rule: key (falco)`**. A full configuration file is already staged at **`/etc/falco/rules.d/key.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/falco/rules.d/key.yaml` and remediate the misconfigured/drifted setting so that it enforces **`Detect key Shell`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

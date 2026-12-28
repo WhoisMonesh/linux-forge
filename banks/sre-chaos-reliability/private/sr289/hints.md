@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/fw.md`.
-
----
-
-Ensure `Game Day: fw` is present.
+Inspect `/opt/sre/gameday/fw.md` first to locate the drifted setting. Update the line so it enforces `Game Day: fw` without deleting the rest of the file.

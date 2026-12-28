@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/apparmor.d/local/cdn",
     "contains": "/usr/local/bin/cdn"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/cdn",
+    "contains": "LEGACY_DRIFT_SE204",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/apparmor.d/local/cdn",
+    "contains": "End managed section (se204)"
   }
 ]

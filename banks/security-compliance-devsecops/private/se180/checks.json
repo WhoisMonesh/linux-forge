@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/falco/rules.d/key.yaml",
     "contains": "Detect key Shell"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/falco/rules.d/key.yaml",
+    "contains": "LEGACY_DRIFT_SE180",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/falco/rules.d/key.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

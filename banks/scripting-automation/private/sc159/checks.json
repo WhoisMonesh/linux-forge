@@ -20,5 +20,22 @@
     "kind": "file_executable",
     "points": 2,
     "path": "/opt/scripts/logscan/kernel.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/scripts/logscan/kernel.sh",
+    "contains": "LEGACY_DRIFT_SC159",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/scripts/logscan/kernel.sh",
+    "contains": "set -euo pipefail"
   }
 ]

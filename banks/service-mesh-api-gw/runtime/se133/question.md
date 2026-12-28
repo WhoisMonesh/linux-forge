@@ -1,3 +1,7 @@
 # Envoy Cluster Config: bak (envoy)
 
-Configure Envoy cluster `bak_cluster` with `STRICT_DNS`.
+Configuration drift was detected during routine verification for **`Envoy Cluster Config: bak (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/bak.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/envoy/clusters/bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bak_cluster`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

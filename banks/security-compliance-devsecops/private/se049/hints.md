@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/hr.rego`.
-
----
-
-Ensure `package hr.authz` is present.
+Inspect `/opt/devsec/opa/hr.rego` first to locate the drifted setting. Update the line so it enforces `package hr.authz` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/batch`.
-
----
-
-Ensure `/usr/local/bin/batch` is present.
+Inspect `/etc/apparmor.d/local/batch` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/batch` without deleting the rest of the file.

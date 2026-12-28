@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/sre/runbooks/ha.md",
     "contains": "Runbook: ha"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/sre/runbooks/ha.md",
+    "contains": "LEGACY_DRIFT_SR233",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/sre/runbooks/ha.md",
+    "contains": "Platform Engineering"
   }
 ]

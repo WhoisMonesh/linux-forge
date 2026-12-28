@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/log.yaml`.
-
----
-
-Ensure `Detect log Shell` is present.
+Inspect `/etc/falco/rules.d/log.yaml` first to locate the drifted setting. Update the line so it enforces `Detect log Shell` without deleting the rest of the file.

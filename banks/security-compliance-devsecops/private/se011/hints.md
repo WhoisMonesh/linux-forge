@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/bill.rego`.
-
----
-
-Ensure `package bill.authz` is present.
+Inspect `/opt/devsec/opa/bill.rego` first to locate the drifted setting. Update the line so it enforces `package bill.authz` without deleting the rest of the file.

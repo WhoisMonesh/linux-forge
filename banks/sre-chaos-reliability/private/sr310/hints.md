@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/meta.md`.
-
----
-
-Ensure `Game Day: meta` is present.
+Inspect `/opt/sre/gameday/meta.md` first to locate the drifted setting. Update the line so it enforces `Game Day: meta` without deleting the rest of the file.

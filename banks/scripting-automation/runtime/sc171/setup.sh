@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+mkdir -p /opt/scripts/logscan
+cat <<'EOF' > /opt/scripts/logscan/nexus.sh
+#!/usr/bin/env bash
+# Production automation script: nexus.sh (automation-logscan-script-ne / sc171)
+LOG_PREFIX="[sc171]"
+log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*"; }
+trap 'log "ERROR: failed at line $LINENO"' ERR
+
+log "Starting nexus.sh"
+set -euo pipefail
+# task: nexus
+LEGACY_DRIFT_SC171
+log "Completed nexus.sh"
+EOF
+chmod 0644 /opt/scripts/logscan/nexus.sh

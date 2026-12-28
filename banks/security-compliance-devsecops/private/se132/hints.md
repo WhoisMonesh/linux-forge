@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/auto.yaml`.
-
----
-
-Ensure `Detect auto Shell` is present.
+Inspect `/etc/falco/rules.d/auto.yaml` first to locate the drifted setting. Update the line so it enforces `Detect auto Shell` without deleting the rest of the file.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/drift.sh`.
+Inspect `/opt/scripts/backup/drift.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/drift.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

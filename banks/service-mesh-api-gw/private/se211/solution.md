@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/kong/routes
-cat <<'EOF' > /etc/kong/routes/crm.yaml
-_format_version: "3.0"
-services:
-  - name: crm-svc
-    url: http://127.0.0.1:8624
-EOF
+grep -n 'LEGACY_DRIFT_SE211' /etc/kong/routes/crm.yaml
+sed -i 's|LEGACY_DRIFT_SE211|name: crm-svc|g' /etc/kong/routes/crm.yaml
+cat /etc/kong/routes/crm.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/kong/routes/crm.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE211`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

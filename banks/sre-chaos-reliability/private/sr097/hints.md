@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/fed.js`.
-
----
-
-Ensure `http://localhost/fed` is present.
+Inspect `/opt/loadtest/k6/fed.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/fed` without deleting the rest of the file.

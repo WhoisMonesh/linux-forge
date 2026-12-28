@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/api.yaml`.
-
----
-
-Ensure `name: api_cluster` is present.
+Inspect `/etc/envoy/clusters/api.yaml` first to locate the drifted setting. Update the line so it enforces `name: api_cluster` without deleting the rest of the file.

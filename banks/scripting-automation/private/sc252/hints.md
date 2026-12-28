@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/bridge.py`.
+Inspect `/opt/scripts/pycheck/bridge.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:bridge')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

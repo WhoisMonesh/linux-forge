@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/falco/rules.d
-cat <<'EOF' > /etc/falco/rules.d/hr.yaml
-- rule: Detect hr Shell
-  desc: Unexpected shell in hr
-  priority: WARNING
-EOF
+grep -n 'LEGACY_DRIFT_SE173' /etc/falco/rules.d/hr.yaml
+sed -i 's|LEGACY_DRIFT_SE173|Detect hr Shell|g' /etc/falco/rules.d/hr.yaml
+cat /etc/falco/rules.d/hr.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/falco/rules.d/hr.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE173`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

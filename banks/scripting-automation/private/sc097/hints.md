@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/jade.sh`.
+Inspect `/opt/scripts/backup/jade.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/jade.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

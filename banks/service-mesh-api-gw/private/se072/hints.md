@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-batch.yaml`.
-
----
-
-Ensure `name: batch-strict` is present.
+Inspect `/opt/mesh/mtls/pa-batch.yaml` first to locate the drifted setting. Update the line so it enforces `name: batch-strict` without deleting the rest of the file.

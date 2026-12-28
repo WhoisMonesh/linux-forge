@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/data.yaml`.
-
----
-
-Ensure `name: kill-data` is present.
+Inspect `/opt/chaos/pod/data.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-data` without deleting the rest of the file.

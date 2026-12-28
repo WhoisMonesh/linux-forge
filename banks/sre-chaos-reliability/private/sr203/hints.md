@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/cart.md`.
-
----
-
-Ensure `Runbook: cart` is present.
+Inspect `/opt/sre/runbooks/cart.md` first to locate the drifted setting. Update the line so it enforces `Runbook: cart` without deleting the rest of the file.

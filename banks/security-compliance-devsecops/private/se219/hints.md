@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/evt`.
-
----
-
-Ensure `/usr/local/bin/evt` is present.
+Inspect `/etc/apparmor.d/local/evt` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/evt` without deleting the rest of the file.

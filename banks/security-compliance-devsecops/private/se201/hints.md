@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/cache`.
-
----
-
-Ensure `/usr/local/bin/cache` is present.
+Inspect `/etc/apparmor.d/local/cache` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/cache` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/arch.yaml`.
-
----
-
-Ensure `name: arch_cluster` is present.
+Inspect `/etc/envoy/clusters/arch.yaml` first to locate the drifted setting. Update the line so it enforces `name: arch_cluster` without deleting the rest of the file.

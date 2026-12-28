@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/devsec/opa
-cat <<'EOF' > /opt/devsec/opa/meta.rego
-package meta.authz
-default allow = false
-allow {
-  input.role == "meta-admin"
-}
-EOF
+grep -n 'package legacy_se062' /opt/devsec/opa/meta.rego
+sed -i 's|package legacy_se062|package meta.authz|g' /opt/devsec/opa/meta.rego
+cat /opt/devsec/opa/meta.rego
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/devsec/opa/meta.rego` contained a drifted/misconfigured value (`package legacy_se062`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

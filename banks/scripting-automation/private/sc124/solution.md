@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/logscan
-cat <<'EOF' > /opt/scripts/logscan/delta.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: delta
-grep -i error /var/log/syslog
-EOF
+grep -n 'LEGACY_DRIFT_SC124' /opt/scripts/logscan/delta.sh
+sed -i 's|LEGACY_DRIFT_SC124|grep -i error /var/log/syslog|g' /opt/scripts/logscan/delta.sh
 chmod +x /opt/scripts/logscan/delta.sh
+ls -l /opt/scripts/logscan/delta.sh && head -n 25 /opt/scripts/logscan/delta.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/logscan/delta.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC124`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

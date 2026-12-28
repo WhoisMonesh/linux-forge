@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/dns.yaml`.
-
----
-
-Ensure `name: kill-dns` is present.
+Inspect `/opt/chaos/pod/dns.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-dns` without deleting the rest of the file.

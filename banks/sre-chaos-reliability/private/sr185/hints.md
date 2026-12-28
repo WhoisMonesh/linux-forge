@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/mesh.yaml`.
-
----
-
-Ensure `service: mesh` is present.
+Inspect `/opt/sre/budgets/mesh.yaml` first to locate the drifted setting. Update the line so it enforces `service: mesh` without deleting the rest of the file.

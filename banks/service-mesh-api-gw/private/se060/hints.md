@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/istio/vs-map.yaml`.
-
----
-
-Ensure `map.svc.cluster.local` is present.
+Inspect `/opt/mesh/istio/vs-map.yaml` first to locate the drifted setting. Update the line so it enforces `map.svc.cluster.local` without deleting the rest of the file.

@@ -1,3 +1,8 @@
 # Automation Logscan Script: carbon.sh
 
-Create executable automation script `/opt/scripts/logscan/carbon.sh` executing `grep -i error /var/log/syslog`.
+Automated health/ops job **`Automation Logscan Script: carbon.sh`** is failing during execution in the `scripting-automation` environment. A full configuration file is already staged at **`/opt/scripts/logscan/carbon.sh`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/scripts/logscan/carbon.sh` and remediate the misconfigured/drifted setting so that it enforces **`grep -i error /var/log/syslog`**.
+- Ensure `/opt/scripts/logscan/carbon.sh` has executable permissions (`chmod +x`).
+- Preserve the rest of the existing file structure and verify the change before grading.

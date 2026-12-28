@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/docs.hcl`.
-
----
-
-Ensure `secret/data/docs/*` is present.
+Inspect `/etc/vault/policies/docs.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/docs/*` without deleting the rest of the file.

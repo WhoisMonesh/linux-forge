@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/apex.sh`.
+Inspect `/opt/scripts/backup/apex.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/apex.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

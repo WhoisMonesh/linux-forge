@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/matrix.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: matrix
-tar -czf /var/backups/matrix.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC106' /opt/scripts/backup/matrix.sh
+sed -i 's|LEGACY_DRIFT_SC106|tar -czf /var/backups/matrix.tar.gz /etc|g' /opt/scripts/backup/matrix.sh
 chmod +x /opt/scripts/backup/matrix.sh
+ls -l /opt/scripts/backup/matrix.sh && head -n 25 /opt/scripts/backup/matrix.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/matrix.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC106`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

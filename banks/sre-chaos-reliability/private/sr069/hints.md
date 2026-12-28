@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/auth.js`.
-
----
-
-Ensure `http://localhost/auth` is present.
+Inspect `/opt/loadtest/k6/auth.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/auth` without deleting the rest of the file.

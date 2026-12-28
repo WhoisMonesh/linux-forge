@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/git.yaml`.
-
----
-
-Ensure `name: enforce-git` is present.
+Inspect `/opt/devsec/kyverno/git.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-git` without deleting the rest of the file.

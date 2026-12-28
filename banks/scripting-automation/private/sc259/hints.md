@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/core.py`.
+Inspect `/opt/scripts/pycheck/core.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:core')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

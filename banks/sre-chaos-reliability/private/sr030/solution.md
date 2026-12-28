@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/chaos/pod
-cat <<'EOF' > /opt/chaos/pod/docs.yaml
-apiVersion: chaos-mesh.org/v1alpha1
-kind: PodChaos
-metadata:
-  name: kill-docs
-spec:
-  action: pod-kill
-  mode: one
-EOF
+grep -n 'LEGACY_DRIFT_SR030' /opt/chaos/pod/docs.yaml
+sed -i 's|LEGACY_DRIFT_SR030|name: kill-docs|g' /opt/chaos/pod/docs.yaml
+cat /opt/chaos/pod/docs.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/chaos/pod/docs.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR030`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

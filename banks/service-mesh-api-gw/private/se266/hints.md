@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apisix/upstreams/cdn.yaml`.
-
----
-
-Ensure `id: cdn-up` is present.
+Inspect `/etc/apisix/upstreams/cdn.yaml` first to locate the drifted setting. Update the line so it enforces `id: cdn-up` without deleting the rest of the file.

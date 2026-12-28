@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/peak.sh`.
+Inspect `/opt/scripts/backup/peak.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/peak.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

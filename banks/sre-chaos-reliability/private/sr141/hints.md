@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/cart.yaml`.
-
----
-
-Ensure `service: cart` is present.
+Inspect `/opt/sre/budgets/cart.yaml` first to locate the drifted setting. Update the line so it enforces `service: cart` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/mesh.yaml`.
-
----
-
-Ensure `name: kill-mesh` is present.
+Inspect `/opt/chaos/pod/mesh.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-mesh` without deleting the rest of the file.

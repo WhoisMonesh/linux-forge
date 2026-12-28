@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/devsec/kyverno
-cat <<'EOF' > /opt/devsec/kyverno/docs.yaml
-apiVersion: kyverno.io/v1
-kind: ClusterPolicy
-metadata:
-  name: enforce-docs
-spec:
-  validationFailureAction: Enforce
-EOF
+grep -n 'LEGACY_DRIFT_SE092' /opt/devsec/kyverno/docs.yaml
+sed -i 's|LEGACY_DRIFT_SE092|name: enforce-docs|g' /opt/devsec/kyverno/docs.yaml
+cat /opt/devsec/kyverno/docs.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/devsec/kyverno/docs.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE092`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

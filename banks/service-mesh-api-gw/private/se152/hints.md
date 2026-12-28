@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/db.yaml`.
-
----
-
-Ensure `name: db_cluster` is present.
+Inspect `/etc/envoy/clusters/db.yaml` first to locate the drifted setting. Update the line so it enforces `name: db_cluster` without deleting the rest of the file.

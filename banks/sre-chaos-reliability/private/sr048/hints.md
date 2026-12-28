@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/hook.yaml`.
-
----
-
-Ensure `name: kill-hook` is present.
+Inspect `/opt/chaos/pod/hook.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-hook` without deleting the rest of the file.

@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/audit
-cat <<'EOF' > /opt/scripts/audit/node.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: node
-stat /etc/shadow
-EOF
+grep -n 'LEGACY_DRIFT_SC233' /opt/scripts/audit/node.sh
+sed -i 's|LEGACY_DRIFT_SC233|stat /etc/shadow|g' /opt/scripts/audit/node.sh
 chmod +x /opt/scripts/audit/node.sh
+ls -l /opt/scripts/audit/node.sh && head -n 25 /opt/scripts/audit/node.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/audit/node.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC233`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

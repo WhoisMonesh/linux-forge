@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/gql`.
-
----
-
-Ensure `/usr/local/bin/gql` is present.
+Inspect `/etc/apparmor.d/local/gql` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/gql` without deleting the rest of the file.

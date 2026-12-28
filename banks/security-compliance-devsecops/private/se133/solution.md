@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/falco/rules.d
-cat <<'EOF' > /etc/falco/rules.d/bak.yaml
-- rule: Detect bak Shell
-  desc: Unexpected shell in bak
-  priority: WARNING
-EOF
+grep -n 'LEGACY_DRIFT_SE133' /etc/falco/rules.d/bak.yaml
+sed -i 's|LEGACY_DRIFT_SE133|Detect bak Shell|g' /etc/falco/rules.d/bak.yaml
+cat /etc/falco/rules.d/bak.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/falco/rules.d/bak.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE133`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

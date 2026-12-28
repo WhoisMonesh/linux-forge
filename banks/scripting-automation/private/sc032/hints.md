@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/healthcheck/granite.sh`.
+Inspect `/opt/scripts/healthcheck/granite.sh` first to locate the drifted setting. Update the line so it enforces `curl -sf http://localhost/healthz` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

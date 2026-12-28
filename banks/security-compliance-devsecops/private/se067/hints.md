@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/app.yaml`.
-
----
-
-Ensure `name: enforce-app` is present.
+Inspect `/opt/devsec/kyverno/app.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-app` without deleting the rest of the file.

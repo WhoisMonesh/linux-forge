@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/flag.yaml`.
-
----
-
-Ensure `name: flag-svc` is present.
+Inspect `/etc/kong/routes/flag.yaml` first to locate the drifted setting. Update the line so it enforces `name: flag-svc` without deleting the rest of the file.

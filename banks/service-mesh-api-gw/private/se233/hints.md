@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/ha.yaml`.
-
----
-
-Ensure `name: ha-svc` is present.
+Inspect `/etc/kong/routes/ha.yaml` first to locate the drifted setting. Update the line so it enforces `name: ha-svc` without deleting the rest of the file.

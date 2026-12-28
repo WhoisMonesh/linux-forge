@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/acct.rego`.
-
----
-
-Ensure `package acct.authz` is present.
+Inspect `/opt/devsec/opa/acct.rego` first to locate the drifted setting. Update the line so it enforces `package acct.authz` without deleting the rest of the file.

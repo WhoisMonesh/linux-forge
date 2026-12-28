@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/bak.yaml`.
-
----
-
-Ensure `name: bak_cluster` is present.
+Inspect `/etc/envoy/clusters/bak.yaml` first to locate the drifted setting. Update the line so it enforces `name: bak_cluster` without deleting the rest of the file.

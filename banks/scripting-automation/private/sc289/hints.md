@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/mesh.py`.
+Inspect `/opt/scripts/pycheck/mesh.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:mesh')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/mercury.py`.
+Inspect `/opt/scripts/pycheck/mercury.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:mercury')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

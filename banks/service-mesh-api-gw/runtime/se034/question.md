@@ -1,3 +1,7 @@
 # Istio VirtualService: exp (istio)
 
-Author Istio `VirtualService` routing `exp.svc.cluster.local`.
+Configuration drift was detected during routine verification for **`Istio VirtualService: exp (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-exp.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/mesh/istio/vs-exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`exp.svc.cluster.local`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

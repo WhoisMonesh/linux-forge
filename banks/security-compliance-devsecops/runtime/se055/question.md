@@ -1,3 +1,7 @@
 # OPA Admission Policy: job (opa)
 
-Write default-deny OPA Rego policy `package job.authz`.
+Compliance scan reported a policy violation on **`OPA Admission Policy: job (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/job.rego`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/opa/job.rego` and remediate the misconfigured/drifted setting so that it enforces **`package job.authz`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

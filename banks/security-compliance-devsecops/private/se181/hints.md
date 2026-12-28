@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/falco/rules.d/kiosk.yaml`.
-
----
-
-Ensure `Detect kiosk Shell` is present.
+Inspect `/etc/falco/rules.d/kiosk.yaml` first to locate the drifted setting. Update the line so it enforces `Detect kiosk Shell` without deleting the rest of the file.

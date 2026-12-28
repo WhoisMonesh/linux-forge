@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/pycheck/edge.py`.
+Inspect `/opt/scripts/pycheck/edge.py` first to locate the drifted setting. Update the line so it enforces `import sys; print('ok:edge')` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

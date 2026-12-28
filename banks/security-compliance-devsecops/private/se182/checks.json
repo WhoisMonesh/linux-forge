@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/falco/rules.d/log.yaml",
     "contains": "Detect log Shell"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/falco/rules.d/log.yaml",
+    "contains": "LEGACY_DRIFT_SE182",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/falco/rules.d/log.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

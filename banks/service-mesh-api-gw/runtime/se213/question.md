@@ -1,3 +1,7 @@
 # Kong Declarative Route: data (kong)
 
-Define Kong 3.0 declarative service `data-svc`.
+Configuration drift was detected during routine verification for **`Kong Declarative Route: data (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/data.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/kong/routes/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: data-svc`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/mercury.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: mercury
-tar -czf /var/backups/mercury.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC108' /opt/scripts/backup/mercury.sh
+sed -i 's|LEGACY_DRIFT_SC108|tar -czf /var/backups/mercury.tar.gz /etc|g' /opt/scripts/backup/mercury.sh
 chmod +x /opt/scripts/backup/mercury.sh
+ls -l /opt/scripts/backup/mercury.sh && head -n 25 /opt/scripts/backup/mercury.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/mercury.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC108`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

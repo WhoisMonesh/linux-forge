@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/boot.yaml`.
-
----
-
-Ensure `name: kill-boot` is present.
+Inspect `/opt/chaos/pod/boot.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-boot` without deleting the rest of the file.

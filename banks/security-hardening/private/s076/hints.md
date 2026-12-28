@@ -1,5 +1,1 @@
-Create `/etc/audit/rules.d/identity.rules` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `-w /etc/passwd -p wa -k identity`.
+Inspect `/etc/audit/rules.d/identity.rules` first to locate the drifted setting. Update the line so it enforces `-w /etc/passwd -p wa -k identity` without deleting the rest of the file.

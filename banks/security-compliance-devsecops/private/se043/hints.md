@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/git.rego`.
-
----
-
-Ensure `package git.authz` is present.
+Inspect `/opt/devsec/opa/git.rego` first to locate the drifted setting. Update the line so it enforces `package git.authz` without deleting the rest of the file.

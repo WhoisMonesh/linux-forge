@@ -1,3 +1,7 @@
 # APISIX Upstream Spec: auth (apisix)
 
-Define APISIX round-robin upstream `auth-up`.
+Configuration drift was detected during routine verification for **`APISIX Upstream Spec: auth (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/auth.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/apisix/upstreams/auth.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: auth-up`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

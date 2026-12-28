@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/meta.rego`.
-
----
-
-Ensure `package meta.authz` is present.
+Inspect `/opt/devsec/opa/meta.rego` first to locate the drifted setting. Update the line so it enforces `package meta.authz` without deleting the rest of the file.

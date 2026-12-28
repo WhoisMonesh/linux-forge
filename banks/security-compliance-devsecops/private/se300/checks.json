@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/vault/policies/img.hcl",
     "contains": "secret/data/img/*"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/vault/policies/img.hcl",
+    "contains": "LEGACY_DRIFT_SE300",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/vault/policies/img.hcl",
+    "contains": "Audit metadata"
   }
 ]

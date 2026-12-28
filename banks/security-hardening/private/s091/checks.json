@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/fail2ban/jail.d/sshd.local",
     "contains": "maxretry = 3"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/fail2ban/jail.d/sshd.local",
+    "contains": "LEGACY_DRIFT_S091",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/fail2ban/jail.d/sshd.local",
+    "contains": "End managed section (s091)"
   }
 ]

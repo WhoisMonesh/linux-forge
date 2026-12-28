@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/fin`.
-
----
-
-Ensure `/usr/local/bin/fin` is present.
+Inspect `/etc/apparmor.d/local/fin` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/fin` without deleting the rest of the file.

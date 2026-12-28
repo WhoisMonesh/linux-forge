@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/backup
-cat <<'EOF' > /opt/scripts/backup/peak.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: peak
-tar -czf /var/backups/peak.tar.gz /etc
-EOF
+grep -n 'LEGACY_DRIFT_SC120' /opt/scripts/backup/peak.sh
+sed -i 's|LEGACY_DRIFT_SC120|tar -czf /var/backups/peak.tar.gz /etc|g' /opt/scripts/backup/peak.sh
 chmod +x /opt/scripts/backup/peak.sh
+ls -l /opt/scripts/backup/peak.sh && head -n 25 /opt/scripts/backup/peak.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/backup/peak.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC120`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

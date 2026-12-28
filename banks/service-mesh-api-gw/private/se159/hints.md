@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/fed.yaml`.
-
----
-
-Ensure `name: fed_cluster` is present.
+Inspect `/etc/envoy/clusters/fed.yaml` first to locate the drifted setting. Update the line so it enforces `name: fed_cluster` without deleting the rest of the file.

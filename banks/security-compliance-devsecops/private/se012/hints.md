@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/blob.rego`.
-
----
-
-Ensure `package blob.authz` is present.
+Inspect `/opt/devsec/opa/blob.rego` first to locate the drifted setting. Update the line so it enforces `package blob.authz` without deleting the rest of the file.

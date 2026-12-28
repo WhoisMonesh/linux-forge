@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/apparmor.d/local/img",
     "contains": "/usr/local/bin/img"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/img",
+    "contains": "LEGACY_DRIFT_SE238",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/apparmor.d/local/img",
+    "contains": "End managed section (se238)"
   }
 ]

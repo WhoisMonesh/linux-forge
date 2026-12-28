@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/crm.yaml`.
-
----
-
-Ensure `service: crm` is present.
+Inspect `/opt/sre/budgets/crm.yaml` first to locate the drifted setting. Update the line so it enforces `service: crm` without deleting the rest of the file.

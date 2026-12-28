@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/devsec/opa
-cat <<'EOF' > /opt/devsec/opa/alert.rego
-package alert.authz
-default allow = false
-allow {
-  input.role == "alert-admin"
-}
-EOF
+grep -n 'package legacy_se003' /opt/devsec/opa/alert.rego
+sed -i 's|package legacy_se003|package alert.authz|g' /opt/devsec/opa/alert.rego
+cat /opt/devsec/opa/alert.rego
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/devsec/opa/alert.rego` contained a drifted/misconfigured value (`package legacy_se003`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

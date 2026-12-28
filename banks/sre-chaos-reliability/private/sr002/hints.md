@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/adm.yaml`.
-
----
-
-Ensure `name: kill-adm` is present.
+Inspect `/opt/chaos/pod/adm.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-adm` without deleting the rest of the file.

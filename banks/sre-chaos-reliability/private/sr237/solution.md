@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/runbooks
-cat <<'EOF' > /opt/sre/runbooks/idx.md
-# Runbook: idx
-
-1. Check `systemctl status idx`
-2. Inspect `journalctl -u idx -n 50`
-3. Escalate if unrecovered in 15m.
-EOF
+grep -n 'LEGACY_DRIFT_SR237' /opt/sre/runbooks/idx.md
+sed -i 's|LEGACY_DRIFT_SR237|Runbook: idx|g' /opt/sre/runbooks/idx.md
+cat /opt/sre/runbooks/idx.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/runbooks/idx.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR237`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,3 +1,7 @@
 # Kyverno ClusterPolicy: cart (kyverno)
 
-Author enforcing Kyverno `ClusterPolicy` `enforce-cart`.
+Compliance scan reported a policy violation on **`Kyverno ClusterPolicy: cart (kyverno)`**. A full configuration file is already staged at **`/opt/devsec/kyverno/cart.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/kyverno/cart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: enforce-cart`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

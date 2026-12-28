@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/runbooks/adm.md`.
-
----
-
-Ensure `Runbook: adm` is present.
+Inspect `/opt/sre/runbooks/adm.md` first to locate the drifted setting. Update the line so it enforces `Runbook: adm` without deleting the rest of the file.

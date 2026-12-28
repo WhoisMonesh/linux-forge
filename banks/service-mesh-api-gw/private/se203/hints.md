@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kong/routes/cart.yaml`.
-
----
-
-Ensure `name: cart-svc` is present.
+Inspect `/etc/kong/routes/cart.yaml` first to locate the drifted setting. Update the line so it enforces `name: cart-svc` without deleting the rest of the file.

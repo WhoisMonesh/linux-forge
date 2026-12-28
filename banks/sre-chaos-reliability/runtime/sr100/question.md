@@ -1,3 +1,7 @@
 # k6 Performance Script: flag (k6)
 
-Write k6 load test script targeting `http://localhost/flag` with `47` VUs.
+Configuration drift was detected during routine verification for **`k6 Performance Script: flag (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/flag.js`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/loadtest/k6/flag.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/flag`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

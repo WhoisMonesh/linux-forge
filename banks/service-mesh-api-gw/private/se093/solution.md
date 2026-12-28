@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/mesh/mtls
-cat <<'EOF' > /opt/mesh/mtls/pa-edge.yaml
-apiVersion: security.istio.io/v1
-kind: PeerAuthentication
-metadata:
-  name: edge-strict
-spec:
-  mtls:
-    mode: STRICT
-EOF
+grep -n 'LEGACY_DRIFT_SE093' /opt/mesh/mtls/pa-edge.yaml
+sed -i 's|LEGACY_DRIFT_SE093|name: edge-strict|g' /opt/mesh/mtls/pa-edge.yaml
+cat /opt/mesh/mtls/pa-edge.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/mesh/mtls/pa-edge.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE093`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

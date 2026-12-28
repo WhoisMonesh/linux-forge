@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/logscan/kernel.sh`.
+Inspect `/opt/scripts/logscan/kernel.sh` first to locate the drifted setting. Update the line so it enforces `grep -i error /var/log/syslog` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

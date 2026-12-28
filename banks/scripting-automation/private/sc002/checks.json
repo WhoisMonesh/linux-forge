@@ -20,5 +20,22 @@
     "kind": "file_executable",
     "points": 2,
     "path": "/opt/scripts/healthcheck/beta.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/scripts/healthcheck/beta.sh",
+    "contains": "LEGACY_PROBE_CMD_sc002",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/scripts/healthcheck/beta.sh",
+    "contains": "set -euo pipefail"
   }
 ]

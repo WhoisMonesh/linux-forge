@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/cert.yaml`.
-
----
-
-Ensure `service: cert` is present.
+Inspect `/opt/sre/budgets/cert.yaml` first to locate the drifted setting. Update the line so it enforces `service: cert` without deleting the rest of the file.

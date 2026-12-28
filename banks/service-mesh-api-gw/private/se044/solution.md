@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/mesh/istio
-cat <<'EOF' > /opt/mesh/istio/vs-gql.yaml
-apiVersion: networking.istio.io/v1
-kind: VirtualService
-metadata:
-  name: gql
-spec:
-  hosts: [gql.svc.cluster.local]
-EOF
+grep -n 'legacy-se044.invalid' /opt/mesh/istio/vs-gql.yaml
+sed -i 's|legacy-se044.invalid|gql.svc.cluster.local|g' /opt/mesh/istio/vs-gql.yaml
+cat /opt/mesh/istio/vs-gql.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/mesh/istio/vs-gql.yaml` contained a drifted/misconfigured value (`legacy-se044.invalid`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

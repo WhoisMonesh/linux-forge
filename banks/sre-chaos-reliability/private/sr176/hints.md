@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/img.yaml`.
-
----
-
-Ensure `service: img` is present.
+Inspect `/opt/sre/budgets/img.yaml` first to locate the drifted setting. Update the line so it enforces `service: img` without deleting the rest of the file.

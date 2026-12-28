@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /opt/sre/budgets
-cat <<'EOF' > /opt/sre/budgets/ing.yaml
-service: ing
-availability_target: 99.95
-burn_rate_alert: 14.4
-EOF
+grep -n 'LEGACY_DRIFT_SR177' /opt/sre/budgets/ing.yaml
+sed -i 's|LEGACY_DRIFT_SR177|service: ing|g' /opt/sre/budgets/ing.yaml
+cat /opt/sre/budgets/ing.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/budgets/ing.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR177`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

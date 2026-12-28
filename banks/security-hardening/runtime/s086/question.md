@@ -1,3 +1,7 @@
 # Audit Rule: Watch /etc/selinux
 
-Add `-w /etc/selinux/ -p wa -k mac` to `/etc/audit/rules.d/selinux.rules` for CIS-aligned security auditing/hardening.
+Compliance scan reported a policy violation on **`Audit Rule: Watch /etc/selinux`**. A full configuration file is already staged at **`/etc/audit/rules.d/selinux.rules`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/audit/rules.d/selinux.rules` and remediate the misconfigured/drifted setting so that it enforces **`-w /etc/selinux/ -p wa -k mac`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/cobalt.sh`.
+Inspect `/opt/scripts/backup/cobalt.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/cobalt.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

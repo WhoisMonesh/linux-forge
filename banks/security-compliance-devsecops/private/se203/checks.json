@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/apparmor.d/local/cart",
     "contains": "/usr/local/bin/cart"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/apparmor.d/local/cart",
+    "contains": "LEGACY_DRIFT_SE203",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/apparmor.d/local/cart",
+    "contains": "End managed section (se203)"
   }
 ]

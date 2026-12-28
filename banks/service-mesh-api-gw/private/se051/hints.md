@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/istio/vs-idx.yaml`.
-
----
-
-Ensure `idx.svc.cluster.local` is present.
+Inspect `/opt/mesh/istio/vs-idx.yaml` first to locate the drifted setting. Update the line so it enforces `idx.svc.cluster.local` without deleting the rest of the file.

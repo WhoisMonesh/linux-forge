@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/ing`.
-
----
-
-Ensure `/usr/local/bin/ing` is present.
+Inspect `/etc/apparmor.d/local/ing` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/ing` without deleting the rest of the file.

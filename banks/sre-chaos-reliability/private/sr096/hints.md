@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/exp.js`.
-
----
-
-Ensure `http://localhost/exp` is present.
+Inspect `/opt/loadtest/k6/exp.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/exp` without deleting the rest of the file.

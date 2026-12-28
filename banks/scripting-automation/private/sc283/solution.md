@@ -1,9 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/pycheck
-cat <<'EOF' > /opt/scripts/pycheck/legacy.py
-#!/usr/bin/env python3
-# task: legacy
-import sys; print('ok:legacy')
-EOF
+grep -n 'LEGACY_DRIFT_SC283' /opt/scripts/pycheck/legacy.py
+sed -i "s|LEGACY_DRIFT_SC283|import sys; print('ok:legacy')|g" /opt/scripts/pycheck/legacy.py
 chmod +x /opt/scripts/pycheck/legacy.py
+ls -l /opt/scripts/pycheck/legacy.py && head -n 25 /opt/scripts/pycheck/legacy.py
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/pycheck/legacy.py` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC283`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/cdn.yaml`.
-
----
-
-Ensure `name: cdn_cluster` is present.
+Inspect `/etc/envoy/clusters/cdn.yaml` first to locate the drifted setting. Update the line so it enforces `name: cdn_cluster` without deleting the rest of the file.

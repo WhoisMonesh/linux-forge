@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/job.rego`.
-
----
-
-Ensure `package job.authz` is present.
+Inspect `/opt/devsec/opa/job.rego` first to locate the drifted setting. Update the line so it enforces `package job.authz` without deleting the rest of the file.

@@ -1,1 +1,1 @@
-Write the required file to `/opt/scripts/backup/orbit.sh`.
+Inspect `/opt/scripts/backup/orbit.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf /var/backups/orbit.tar.gz /etc` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

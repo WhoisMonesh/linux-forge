@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/envoy/clusters/crm.yaml`.
-
----
-
-Ensure `name: crm_cluster` is present.
+Inspect `/etc/envoy/clusters/crm.yaml` first to locate the drifted setting. Update the line so it enforces `name: crm_cluster` without deleting the rest of the file.

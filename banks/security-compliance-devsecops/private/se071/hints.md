@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/kyverno/bak.yaml`.
-
----
-
-Ensure `name: enforce-bak` is present.
+Inspect `/opt/devsec/kyverno/bak.yaml` first to locate the drifted setting. Update the line so it enforces `name: enforce-bak` without deleting the rest of the file.

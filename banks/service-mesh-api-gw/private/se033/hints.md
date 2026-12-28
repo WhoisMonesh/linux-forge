@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/istio/vs-evt.yaml`.
-
----
-
-Ensure `evt.svc.cluster.local` is present.
+Inspect `/opt/mesh/istio/vs-evt.yaml` first to locate the drifted setting. Update the line so it enforces `evt.svc.cluster.local` without deleting the rest of the file.

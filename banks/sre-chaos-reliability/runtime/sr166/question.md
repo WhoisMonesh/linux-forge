@@ -1,3 +1,7 @@
 # Error Budget Policy: geo (slo)
 
-Create burn-rate error budget policy for `geo`.
+Configuration drift was detected during routine verification for **`Error Budget Policy: geo (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/geo.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/budgets/geo.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: geo`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

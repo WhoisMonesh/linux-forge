@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-file.yaml`.
-
----
-
-Ensure `name: file-strict` is present.
+Inspect `/opt/mesh/mtls/pa-file.yaml` first to locate the drifted setting. Update the line so it enforces `name: file-strict` without deleting the rest of the file.

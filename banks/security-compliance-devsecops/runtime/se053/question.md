@@ -1,3 +1,7 @@
 # OPA Admission Policy: ing (opa)
 
-Write default-deny OPA Rego policy `package ing.authz`.
+Compliance scan reported a policy violation on **`OPA Admission Policy: ing (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/ing.rego`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/devsec/opa/ing.rego` and remediate the misconfigured/drifted setting so that it enforces **`package ing.authz`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

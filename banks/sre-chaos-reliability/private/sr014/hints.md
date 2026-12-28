@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/chaos/pod/bus.yaml`.
-
----
-
-Ensure `name: kill-bus` is present.
+Inspect `/opt/chaos/pod/bus.yaml` first to locate the drifted setting. Update the line so it enforces `name: kill-bus` without deleting the rest of the file.

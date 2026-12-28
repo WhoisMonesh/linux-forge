@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /opt/scripts/audit
-cat <<'EOF' > /opt/scripts/audit/cloud.sh
-#!/usr/bin/env bash
-set -euo pipefail
-# task: cloud
-stat /etc/shadow
-EOF
+grep -n 'LEGACY_DRIFT_SC196' /opt/scripts/audit/cloud.sh
+sed -i 's|LEGACY_DRIFT_SC196|stat /etc/shadow|g' /opt/scripts/audit/cloud.sh
 chmod +x /opt/scripts/audit/cloud.sh
+ls -l /opt/scripts/audit/cloud.sh && head -n 25 /opt/scripts/audit/cloud.sh
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/scripts/audit/cloud.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC196`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

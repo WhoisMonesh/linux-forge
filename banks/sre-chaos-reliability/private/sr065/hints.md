@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/alert.js`.
-
----
-
-Ensure `http://localhost/alert` is present.
+Inspect `/opt/loadtest/k6/alert.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/alert` without deleting the rest of the file.

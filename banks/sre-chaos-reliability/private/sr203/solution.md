@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/runbooks
-cat <<'EOF' > /opt/sre/runbooks/cart.md
-# Runbook: cart
-
-1. Check `systemctl status cart`
-2. Inspect `journalctl -u cart -n 50`
-3. Escalate if unrecovered in 15m.
-EOF
+grep -n 'LEGACY_DRIFT_SR203' /opt/sre/runbooks/cart.md
+sed -i 's|LEGACY_DRIFT_SR203|Runbook: cart|g' /opt/sre/runbooks/cart.md
+cat /opt/sre/runbooks/cart.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/runbooks/cart.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR203`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

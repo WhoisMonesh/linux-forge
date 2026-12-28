@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/gameday/img.md`.
-
----
-
-Ensure `Game Day: img` is present.
+Inspect `/opt/sre/gameday/img.md` first to locate the drifted setting. Update the line so it enforces `Game Day: img` without deleting the rest of the file.

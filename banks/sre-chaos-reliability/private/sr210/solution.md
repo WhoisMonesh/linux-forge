@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/runbooks
-cat <<'EOF' > /opt/sre/runbooks/core.md
-# Runbook: core
-
-1. Check `systemctl status core`
-2. Inspect `journalctl -u core -n 50`
-3. Escalate if unrecovered in 15m.
-EOF
+grep -n 'LEGACY_DRIFT_SR210' /opt/sre/runbooks/core.md
+sed -i 's|LEGACY_DRIFT_SR210|Runbook: core|g' /opt/sre/runbooks/core.md
+cat /opt/sre/runbooks/core.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/runbooks/core.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR210`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/api.rego`.
-
----
-
-Ensure `package api.authz` is present.
+Inspect `/opt/devsec/opa/api.rego` first to locate the drifted setting. Update the line so it enforces `package api.authz` without deleting the rest of the file.

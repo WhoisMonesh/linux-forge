@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/devsec/opa/cache.rego`.
-
----
-
-Ensure `package cache.authz` is present.
+Inspect `/opt/devsec/opa/cache.rego` first to locate the drifted setting. Update the line so it enforces `package cache.authz` without deleting the rest of the file.

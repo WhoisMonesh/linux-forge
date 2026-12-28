@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/vault/policies/api.hcl`.
-
----
-
-Ensure `secret/data/api/*` is present.
+Inspect `/etc/vault/policies/api.hcl` first to locate the drifted setting. Update the line so it enforces `secret/data/api/*` without deleting the rest of the file.

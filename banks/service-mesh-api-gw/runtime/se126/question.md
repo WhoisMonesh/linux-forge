@@ -1,3 +1,7 @@
 # Envoy Cluster Config: adm (envoy)
 
-Configure Envoy cluster `adm_cluster` with `STRICT_DNS`.
+Configuration drift was detected during routine verification for **`Envoy Cluster Config: adm (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/adm.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/envoy/clusters/adm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: adm_cluster`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

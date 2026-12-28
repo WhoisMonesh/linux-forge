@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/crm`.
-
----
-
-Ensure `/usr/local/bin/crm` is present.
+Inspect `/etc/apparmor.d/local/crm` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/crm` without deleting the rest of the file.

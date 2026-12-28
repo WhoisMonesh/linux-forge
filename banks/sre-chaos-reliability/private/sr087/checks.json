@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/loadtest/k6/crm.js",
     "contains": "http://localhost/crm"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/loadtest/k6/crm.js",
+    "contains": "LEGACY_DRIFT_SR087",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/loadtest/k6/crm.js",
+    "contains": "Owner: platform-sre"
   }
 ]

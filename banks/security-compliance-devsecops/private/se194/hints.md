@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/auto`.
-
----
-
-Ensure `/usr/local/bin/auto` is present.
+Inspect `/etc/apparmor.d/local/auto` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/auto` without deleting the rest of the file.

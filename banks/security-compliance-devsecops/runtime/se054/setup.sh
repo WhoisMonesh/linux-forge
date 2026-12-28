@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+mkdir -p /opt/devsec/opa
+cat <<'EOF' > /opt/devsec/opa/inv.rego
+# OPA / Gatekeeper Policy (inv.rego | se054)
+# Environment: production | Owner: security-platform
+package legacy_se054
+default allow = false
+allow {
+  input.role == "inv-admin"
+}
+
+deny[msg] {
+  not allow
+  msg := "Access denied by policy se054"
+}
+EOF

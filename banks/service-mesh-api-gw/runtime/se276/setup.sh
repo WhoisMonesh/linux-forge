@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /etc/apisix/upstreams
+cat <<'EOF' > /etc/apisix/upstreams/db.yaml
+---
+# Production YAML configuration (apisix-upstream-spec-db-apis | service-mesh-api-gw/se276)
+LEGACY_DRIFT_SE276
+type: roundrobin
+nodes:
+  "127.0.0.1:8727": 1
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

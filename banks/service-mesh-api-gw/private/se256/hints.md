@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apisix/upstreams/auto.yaml`.
-
----
-
-Ensure `id: auto-up` is present.
+Inspect `/etc/apisix/upstreams/auto.yaml` first to locate the drifted setting. Update the line so it enforces `id: auto-up` without deleting the rest of the file.

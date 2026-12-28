@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/apparmor.d/local/iam`.
-
----
-
-Ensure `/usr/local/bin/iam` is present.
+Inspect `/etc/apparmor.d/local/iam` first to locate the drifted setting. Update the line so it enforces `/usr/local/bin/iam` without deleting the rest of the file.

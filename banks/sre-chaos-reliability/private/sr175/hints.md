@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/sre/budgets/idx.yaml`.
-
----
-
-Ensure `service: idx` is present.
+Inspect `/opt/sre/budgets/idx.yaml` first to locate the drifted setting. Update the line so it enforces `service: idx` without deleting the rest of the file.

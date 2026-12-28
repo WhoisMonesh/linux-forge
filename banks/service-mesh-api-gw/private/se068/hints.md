@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/mesh/mtls/pa-arch.yaml`.
-
----
-
-Ensure `name: arch-strict` is present.
+Inspect `/opt/mesh/mtls/pa-arch.yaml` first to locate the drifted setting. Update the line so it enforces `name: arch-strict` without deleting the rest of the file.

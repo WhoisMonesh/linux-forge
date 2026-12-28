@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/loadtest/k6/blob.js`.
-
----
-
-Ensure `http://localhost/blob` is present.
+Inspect `/opt/loadtest/k6/blob.js` first to locate the drifted setting. Update the line so it enforces `http://localhost/blob` without deleting the rest of the file.

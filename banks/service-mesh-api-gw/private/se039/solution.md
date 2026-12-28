@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /opt/mesh/istio
-cat <<'EOF' > /opt/mesh/istio/vs-flow.yaml
-apiVersion: networking.istio.io/v1
-kind: VirtualService
-metadata:
-  name: flow
-spec:
-  hosts: [flow.svc.cluster.local]
-EOF
+grep -n 'legacy-se039.invalid' /opt/mesh/istio/vs-flow.yaml
+sed -i 's|legacy-se039.invalid|flow.svc.cluster.local|g' /opt/mesh/istio/vs-flow.yaml
+cat /opt/mesh/istio/vs-flow.yaml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/mesh/istio/vs-flow.yaml` contained a drifted/misconfigured value (`legacy-se039.invalid`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

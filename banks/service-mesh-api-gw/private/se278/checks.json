@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/apisix/upstreams/docs.yaml",
     "contains": "id: docs-up"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/apisix/upstreams/docs.yaml",
+    "contains": "LEGACY_DRIFT_SE278",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/apisix/upstreams/docs.yaml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]
