@@ -1332,9 +1332,13 @@ func (sb *Sandbox) cmdSed(c *cmdCtx, args []string) {
 					return strings.Replace(text, oldStr, newStr, 1)
 				}
 				if global {
-					return re.ReplaceAllString(text, newStr)
+					return re.ReplaceAllLiteralString(text, newStr)
 				}
-				return strings.Replace(text, re.FindString(text), newStr, 1)
+				loc := re.FindStringIndex(text)
+				if loc == nil {
+					return text
+				}
+				return text[:loc[0]] + newStr + text[loc[1]:]
 			}
 		}
 		return text

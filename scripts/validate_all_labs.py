@@ -110,6 +110,8 @@ def main() -> int:
                     errs.append(f"{full_id}: solution.md missing non-empty ```bash block")
                 else:
                     bash_cmd = m.group(1)
+                    if re.search(r"<<-?\s*['\"]?[A-Za-z_]", bash_cmd):
+                        errs.append(f"{full_id}: solution.md uses forbidden heredoc (<<EOF) — use full pre-staged file + surgical fix commands instead")
                     sm = re.search(r"sed -i 's\|([^|]+)\|([^|]+)\|g'", bash_cmd)
                     sp = bdir / "runtime" / qid / "setup.sh"
                     if sm and sp.exists():
