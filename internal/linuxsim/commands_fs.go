@@ -1509,6 +1509,8 @@ func (sb *Sandbox) cmdWhich(c *cmdCtx, args []string) {
 	for _, a := range args {
 		if _, ok := sb.builtins[a]; ok {
 			fmt.Fprintf(c.stdout, "/usr/bin/%s\n", a)
+		} else if pkg := pkgForBinary(a); sb.isPkgInstalledLocked(pkg) {
+			fmt.Fprintf(c.stdout, "/usr/bin/%s\n", a)
 		} else {
 			c.exit = 1
 		}

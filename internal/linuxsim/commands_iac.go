@@ -63,10 +63,10 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 			syntaxOnly = true
 		case "--check", "-C":
 			checkMode = true
-		case "-i", "-e", "-l", "--tags", "--limit":
+		case "-i", "-c", "-e", "-l", "--tags", "--limit":
 			if i+1 < len(args) {
 				if args[i] == "-i" {
-					inv = c.session.resolveVPath(args[i+1])
+					inv = args[i+1]
 				}
 				i++
 			}
@@ -97,7 +97,7 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 		c.exit = 4
 		return
 	}
-	if inv != "" && !sb.existsLocked(inv) {
+	if inv != "" && !strings.Contains(inv, ",") && !sb.existsLocked(c.session.resolveVPath(inv)) {
 		fmt.Fprintf(c.stderr, "[WARNING]: inventory %s not found\n", inv)
 	}
 	if syntaxOnly {
@@ -120,10 +120,23 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 	var tasks []parsedTask
 	var cur *parsedTask
 	inModule := ""
+	inTasks := false
+	playTitle := path.Base(playbook)
 	lines := strings.Split(raw, "\n")
 	for _, ln := range lines {
 		trim := strings.TrimSpace(ln)
 		if trim == "" || strings.HasPrefix(trim, "#") {
+			continue
+		}
+		if trim == "tasks:" || strings.HasPrefix(trim, "tasks:") {
+			inTasks = true
+			continue
+		}
+		if !inTasks {
+			if strings.HasPrefix(trim, "- name:") || strings.HasPrefix(trim, "name:") {
+				val := strings.TrimPrefix(strings.TrimPrefix(trim, "- name:"), "name:")
+				playTitle = strings.Trim(strings.TrimSpace(val), `"'`)
+			}
 			continue
 		}
 		if strings.HasPrefix(trim, "- name:") {
@@ -185,8 +198,7 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 		}
 	}
 
-	playName := path.Base(playbook)
-	fmt.Fprintf(c.stdout, "\nPLAY [%s] ************************************\n\n", playName)
+	fmt.Fprintf(c.stdout, "\nPLAY [%s] ************************************\n\n", playTitle)
 	fmt.Fprintln(c.stdout, "TASK [Gathering Facts] *********************************************************")
 	fmt.Fprintf(c.stdout, "ok: [localhost]\n\n")
 	okCount, changedCount := 1, 0

@@ -643,6 +643,8 @@ func (sb *Sandbox) execSimpleLocked(s *ShellSession, raw, stdin string) (string,
 			fmt.Fprintf(c.stderr, "bash: %s: No such file or directory\n", name)
 			c.exit = 127
 		}
+	} else if sb.runInstalledPkgLocked(c, name, cmdArgs) {
+		// Handled by an installed package binary (e.g. tmux, htop, tree, fail2ban-client, rsync, certbot).
 	} else {
 		fmt.Fprintf(c.stderr, "bash: %s: command not found\n", name)
 		c.exit = 127

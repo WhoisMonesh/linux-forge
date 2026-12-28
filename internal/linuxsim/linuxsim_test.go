@@ -132,6 +132,12 @@ func TestSystemdLVMUFWPipesAndScripts(t *testing.T) {
 	if _, _, code := sb.Exec(s, "ansible-playbook /opt/ansible/playbooks/install-tmux.yml"); code == 0 {
 		t.Fatalf("expected ansible-playbook to fail on LEGACY_DRIFT_A041")
 	}
+	if _, _, code := sb.Exec(s, "tmux -V"); code != 127 {
+		t.Fatalf("expected tmux -V to fail with 127 before install, got %d", code)
+	}
+	if _, _, code := sb.Exec(s, "which tmux"); code == 0 {
+		t.Fatalf("expected which tmux to fail before install")
+	}
 	sb.Exec(s, "sed -i 's|LEGACY_DRIFT_A041|Applying tmux|g' /opt/ansible/playbooks/install-tmux.yml")
 	out, e, code = sb.Exec(s, "ansible-playbook --check /opt/ansible/playbooks/install-tmux.yml")
 	if code != 0 || !strings.Contains(out, "check mode") {
@@ -140,12 +146,24 @@ func TestSystemdLVMUFWPipesAndScripts(t *testing.T) {
 	if sb.StateSnapshot().Packages["tmux"].Installed {
 		t.Fatalf("check mode must not mutate package state")
 	}
-	out, e, code = sb.Exec(s, "ansible-playbook /opt/ansible/playbooks/install-tmux.yml")
+	out, e, code = sb.Exec(s, "ansible-playbook -i localhost, -c local /opt/ansible/playbooks/install-tmux.yml")
 	if code != 0 || !strings.Contains(out, "Execute install-tmux") {
 		t.Fatalf("expected ansible-playbook success, got code=%d out=%q err=%q", code, out, e)
 	}
+	if strings.Contains(e, "WARNING") {
+		t.Fatalf("inline inventory -i localhost, must not warn, got stderr=%q", e)
+	}
+	if strings.Contains(out, "TASK [Install Tmux Multiplexer Playbook]") {
+		t.Fatalf("play header must not be printed as a TASK, got out=%q", out)
+	}
 	if !sb.StateSnapshot().Packages["tmux"].Installed {
 		t.Fatalf("expected tmux to be marked installed after ansible-playbook")
+	}
+	if tout, terr, tcode := sb.Exec(s, "tmux -V"); tcode != 0 || !strings.Contains(tout, "tmux 3.4") {
+		t.Fatalf("expected tmux -V -> 'tmux 3.4' after install, got code=%d out=%q err=%q", tcode, tout, terr)
+	}
+	if wout, _, wcode := sb.Exec(s, "which tmux"); wcode != 0 || strings.TrimSpace(wout) != "/usr/bin/tmux" {
+		t.Fatalf("expected which tmux -> /usr/bin/tmux, got code=%d out=%q", wcode, wout)
 	}
 
 	// Real terraform parsing: rejects LEGACY_RESOURCE_, plans/applies real resources into terraform.tfstate!
