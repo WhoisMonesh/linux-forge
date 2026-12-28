@@ -1,3 +1,7 @@
 # Postfix Transport Map: geo (postfix)
 
-Configure Postfix SMTP transport mapping for `geo.corp.internal`.
+Configuration drift was detected during routine verification for **`Postfix Transport Map: geo (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/geo.cf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/postfix/maps/geo.cf` and remediate the misconfigured/drifted setting so that it enforces **`geo.corp.internal`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

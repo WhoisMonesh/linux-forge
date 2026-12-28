@@ -1,3 +1,7 @@
 # Elasticsearch Config: cart (elastic)
 
-Create `elastic` config `/etc/elasticsearch/conf.d/cart.yml` for workload `cart`.
+Configuration drift was detected during routine verification for **`Elasticsearch Config: cart (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/cart.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/elasticsearch/conf.d/cart.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

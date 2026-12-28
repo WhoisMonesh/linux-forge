@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/fw.cf`.
-
----
-
-Ensure `fw.corp.internal` is present.
+Inspect `/etc/postfix/maps/fw.cf` first to locate the drifted setting. Update the line so it enforces `fw.corp.internal` without deleting the rest of the file.

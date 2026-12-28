@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/rabbitmq/conf.d
-cat <<'EOF' > /etc/rabbitmq/conf.d/assets.conf
-# rabbitmq assets
-listeners.tcp.default = 5672
-vm_memory_high_watermark.relative = 0.6
-EOF
+grep -n 'LEGACY_DRIFT_DB155' /etc/rabbitmq/conf.d/assets.conf
+sed -i 's|LEGACY_DRIFT_DB155|listeners.tcp.default = 5672|g' /etc/rabbitmq/conf.d/assets.conf
+cat /etc/rabbitmq/conf.d/assets.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/rabbitmq/conf.d/assets.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_DB155`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

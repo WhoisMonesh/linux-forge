@@ -1,3 +1,7 @@
 # Kafka Broker Config: geo (kafka)
 
-Create `kafka` config `/etc/kafka/configs/geo.properties` for workload `geo`.
+Configuration drift was detected during routine verification for **`Kafka Broker Config: geo (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/geo.properties`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/kafka/configs/geo.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

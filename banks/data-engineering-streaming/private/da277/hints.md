@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/dns.json`.
-
----
-
-Ensure `cdc-dns` is present.
+Inspect `/opt/data/debezium/dns.json` first to locate the drifted setting. Update the line so it enforces `cdc-dns` without deleting the rest of the file.

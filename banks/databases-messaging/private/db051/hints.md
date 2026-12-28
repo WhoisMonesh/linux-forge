@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/accounts.cnf`.
-
----
-
-Ensure `# accounts` is present.
+Inspect `/etc/mysql/mysql.conf.d/accounts.cnf` first to locate the drifted setting. Update the line so it enforces `# accounts` without deleting the rest of the file.

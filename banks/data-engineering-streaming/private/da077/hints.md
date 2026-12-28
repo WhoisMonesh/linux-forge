@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-cache.sh`.
-
----
-
-Ensure `--name cache-job` is present.
+Inspect `/opt/data/spark/run-cache.sh` first to locate the drifted setting. Update the line so it enforces `--name cache-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

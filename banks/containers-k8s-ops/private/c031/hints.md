@@ -1,5 +1,1 @@
-Create `/opt/compose/kafka-zk/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `kafka-zk:`.
+Inspect `/opt/compose/kafka-zk/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `kafka-zk:` without deleting the rest of the file.

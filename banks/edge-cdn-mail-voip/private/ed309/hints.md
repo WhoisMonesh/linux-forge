@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/mesh.rules`.
-
----
-
-Ensure `Probe mesh` is present.
+Inspect `/etc/suricata/rules/mesh.rules` first to locate the drifted setting. Update the line so it enforces `Probe mesh` without deleting the rest of the file.

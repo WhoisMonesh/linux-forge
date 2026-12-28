@@ -1,3 +1,7 @@
 # RabbitMQ Config: jobs (rabbitmq)
 
-Create `rabbitmq` config `/etc/rabbitmq/conf.d/jobs.conf` for workload `jobs`.
+Configuration drift was detected during routine verification for **`RabbitMQ Config: jobs (rabbitmq)`**. A full configuration file is already staged at **`/etc/rabbitmq/conf.d/jobs.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/rabbitmq/conf.d/jobs.conf` and remediate the misconfigured/drifted setting so that it enforces **`listeners.tcp.default = 5672`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

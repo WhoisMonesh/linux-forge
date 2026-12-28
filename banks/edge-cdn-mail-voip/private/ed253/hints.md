@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/app.rules`.
-
----
-
-Ensure `Probe app` is present.
+Inspect `/etc/suricata/rules/app.rules` first to locate the drifted setting. Update the line so it enforces `Probe app` without deleting the rest of the file.

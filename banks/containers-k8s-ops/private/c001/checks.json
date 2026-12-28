@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/dockerfiles/go-api/Dockerfile",
     "contains": "FROM golang:1.23-alpine"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/dockerfiles/go-api/Dockerfile",
+    "contains": "FROM legacy-base:deprecated",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/dockerfiles/go-api/Dockerfile",
+    "contains": "syntax=docker/dockerfile"
   }
 ]

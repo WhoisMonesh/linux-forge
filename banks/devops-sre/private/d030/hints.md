@@ -1,5 +1,1 @@
-Create `/usr/local/bin/rollback-link.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `readlink`.
+Inspect `/usr/local/bin/rollback-link.sh` first to locate the drifted setting. Update the line so it enforces `readlink` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

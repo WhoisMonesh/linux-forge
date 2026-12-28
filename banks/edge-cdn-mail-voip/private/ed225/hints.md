@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/cloudflared/conf.d/flow.yml`.
-
----
-
-Ensure `flow.edge.example.com` is present.
+Inspect `/etc/cloudflared/conf.d/flow.yml` first to locate the drifted setting. Update the line so it enforces `flow.edge.example.com` without deleting the rest of the file.

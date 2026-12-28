@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/auth.cnf`.
-
----
-
-Ensure `# auth` is present.
+Inspect `/etc/mysql/mysql.conf.d/auth.cnf` first to locate the drifted setting. Update the line so it enforces `# auth` without deleting the rest of the file.

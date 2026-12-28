@@ -1,3 +1,7 @@
 # Compose Stack Definition: kafka-zk
 
-Create Docker Compose stack `/opt/compose/kafka-zk/docker-compose.yml` defining service `kafka-zk` with `restart: unless-stopped`.
+Configuration drift was detected during routine verification for **`Compose Stack Definition: kafka-zk`**. A full configuration file is already staged at **`/opt/compose/kafka-zk/docker-compose.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/compose/kafka-zk/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`kafka-zk:`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

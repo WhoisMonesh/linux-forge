@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/cdn.cnf`.
-
----
-
-Ensure `# cdn` is present.
+Inspect `/etc/mysql/mysql.conf.d/cdn.cnf` first to locate the drifted setting. Update the line so it enforces `# cdn` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-ha.sh`.
-
----
-
-Ensure `--name ha-job` is present.
+Inspect `/opt/data/spark/run-ha.sh` first to locate the drifted setting. Update the line so it enforces `--name ha-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

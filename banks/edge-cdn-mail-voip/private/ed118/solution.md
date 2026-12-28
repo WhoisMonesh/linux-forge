@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/dovecot/conf.d
-cat <<'EOF' > /etc/dovecot/conf.d/90-key.conf
-namespace key {
-  prefix = key/
-  mailbox Sent { auto = subscribe }
-}
-EOF
+grep -n 'LEGACY_DRIFT_ED118' /etc/dovecot/conf.d/90-key.conf
+sed -i 's|LEGACY_DRIFT_ED118|namespace key|g' /etc/dovecot/conf.d/90-key.conf
+cat /etc/dovecot/conf.d/90-key.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/dovecot/conf.d/90-key.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED118`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

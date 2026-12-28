@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/cache.json`.
-
----
-
-Ensure `cdc-cache` is present.
+Inspect `/opt/data/debezium/cache.json` first to locate the drifted setting. Update the line so it enforces `cdc-cache` without deleting the rest of the file.

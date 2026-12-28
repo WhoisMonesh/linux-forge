@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/bus.sql`.
-
----
-
-Ensure `bus_logs` is present.
+Inspect `/opt/data/clickhouse/bus.sql` first to locate the drifted setting. Update the line so it enforces `bus_logs` without deleting the rest of the file.

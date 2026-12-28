@@ -1,5 +1,1 @@
-Create `/opt/k8s/poddisruptionbudget-api-pdb.yaml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `kind: PodDisruptionBudget`.
+Inspect `/opt/k8s/poddisruptionbudget-api-pdb.yaml` first to locate the drifted setting. Update the line so it enforces `kind: PodDisruptionBudget` without deleting the rest of the file.

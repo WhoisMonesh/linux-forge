@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/mysql/mysql.conf.d
+cat <<'EOF' > /etc/mysql/mysql.conf.d/jobs.cnf
+# Production configuration: jobs.cnf (mysql-mariadb-tuning-jobs-my | db095)
+# Track: databases-messaging | Environment: production
+[mysqld]
+LEGACY_DRIFT_DB095
+innodb_buffer_pool_size = 1G
+max_connections = 250
+bind-address = 127.0.0.1
+# End of managed configuration (db095)
+EOF

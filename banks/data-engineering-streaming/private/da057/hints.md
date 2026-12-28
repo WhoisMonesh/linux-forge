@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/airflow/dags/kiosk_dag.py`.
-
----
-
-Ensure `kiosk_pipeline` is present.
+Inspect `/opt/data/airflow/dags/kiosk_dag.py` first to locate the drifted setting. Update the line so it enforces `kiosk_pipeline` without deleting the rest of the file.

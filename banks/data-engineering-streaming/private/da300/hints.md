@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/img.json`.
-
----
-
-Ensure `cdc-img` is present.
+Inspect `/opt/data/debezium/img.json` first to locate the drifted setting. Update the line so it enforces `cdc-img` without deleting the rest of the file.

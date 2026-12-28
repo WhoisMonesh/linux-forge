@@ -1,5 +1,1 @@
-Create `/opt/compose/gitlab-runner/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `gitlab-runner:`.
+Inspect `/opt/compose/gitlab-runner/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `gitlab-runner:` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Create `/usr/local/bin/release-link.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `ln -sfn`.
+Inspect `/usr/local/bin/release-link.sh` first to locate the drifted setting. Update the line so it enforces `ln -sfn` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

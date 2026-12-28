@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/dbt/models/calc.sql`.
-
----
-
-Ensure `raw.calc_events` is present.
+Inspect `/opt/data/dbt/models/calc.sql` first to locate the drifted setting. Update the line so it enforces `raw.calc_events` without deleting the rest of the file.

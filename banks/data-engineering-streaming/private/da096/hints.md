@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-exp.sh`.
-
----
-
-Ensure `--name exp-job` is present.
+Inspect `/opt/data/spark/run-exp.sh` first to locate the drifted setting. Update the line so it enforces `--name exp-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

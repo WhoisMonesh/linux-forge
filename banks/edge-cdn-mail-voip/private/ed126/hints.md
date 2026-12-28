@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/adm.conf`.
-
----
-
-Ensure `allow_adm` is present.
+Inspect `/etc/squid/conf.d/adm.conf` first to locate the drifted setting. Update the line so it enforces `allow_adm` without deleting the rest of the file.

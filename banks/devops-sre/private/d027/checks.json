@@ -20,5 +20,14 @@
     "kind": "file_executable",
     "points": 2,
     "path": "/usr/local/bin/env-guard.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/usr/local/bin/env-guard.sh",
+    "contains": "LEGACY_DRIFT_D027",
+    "absent": true
   }
 ]

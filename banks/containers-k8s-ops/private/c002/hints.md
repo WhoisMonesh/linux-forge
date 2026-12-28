@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/node-web/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM node:22-alpine`.
+Inspect `/opt/dockerfiles/node-web/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM node:22-alpine` without deleting the rest of the file.

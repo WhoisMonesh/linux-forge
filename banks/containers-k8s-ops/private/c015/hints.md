@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/caddy-edge/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM caddy:2.8-alpine`.
+Inspect `/opt/dockerfiles/caddy-edge/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM caddy:2.8-alpine` without deleting the rest of the file.

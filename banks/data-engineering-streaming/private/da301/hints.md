@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/ing.json`.
-
----
-
-Ensure `cdc-ing` is present.
+Inspect `/opt/data/debezium/ing.json` first to locate the drifted setting. Update the line so it enforces `cdc-ing` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Create `/usr/local/bin/http-probe.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `curl -sf`.
+Inspect `/usr/local/bin/http-probe.sh` first to locate the drifted setting. Update the line so it enforces `curl -sf` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

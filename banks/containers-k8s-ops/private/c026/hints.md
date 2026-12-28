@@ -1,5 +1,1 @@
-Create `/opt/compose/api-redis/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `api-redis:`.
+Inspect `/opt/compose/api-redis/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `api-redis:` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/hr.rules`.
-
----
-
-Ensure `Probe hr` is present.
+Inspect `/etc/suricata/rules/hr.rules` first to locate the drifted setting. Update the line so it enforces `Probe hr` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/map.conf`.
-
----
-
-Ensure `allow_map` is present.
+Inspect `/etc/squid/conf.d/map.conf` first to locate the drifted setting. Update the line so it enforces `allow_map` without deleting the rest of the file.

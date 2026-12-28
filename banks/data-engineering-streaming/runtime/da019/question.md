@@ -1,3 +1,7 @@
 # Airflow DAG Python: cert (airflow)
 
-Create daily Airflow DAG `cert_pipeline` (`catchup=False`).
+Configuration drift was detected during routine verification for **`Airflow DAG Python: cert (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/cert_dag.py`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/airflow/dags/cert_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`cert_pipeline`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

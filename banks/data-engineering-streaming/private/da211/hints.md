@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/crm.sql`.
-
----
-
-Ensure `crm_logs` is present.
+Inspect `/opt/data/clickhouse/crm.sql` first to locate the drifted setting. Update the line so it enforces `crm_logs` without deleting the rest of the file.

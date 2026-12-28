@@ -1,3 +1,7 @@
 # Cloudflare Tunnel Ingress: iam (cf)
 
-Configure Cloudflared tunnel route for `iam.edge.example.com`.
+Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: iam (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/iam.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/cloudflared/conf.d/iam.yml` and remediate the misconfigured/drifted setting so that it enforces **`iam.edge.example.com`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

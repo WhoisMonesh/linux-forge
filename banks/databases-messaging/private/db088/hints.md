@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/helpdesk.cnf`.
-
----
-
-Ensure `# helpdesk` is present.
+Inspect `/etc/mysql/mysql.conf.d/helpdesk.cnf` first to locate the drifted setting. Update the line so it enforces `# helpdesk` without deleting the rest of the file.

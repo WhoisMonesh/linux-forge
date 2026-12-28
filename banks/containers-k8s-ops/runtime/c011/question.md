@@ -1,3 +1,7 @@
 # Non-Root Dockerfile for prom-custom
 
-Author a hardened non-root Dockerfile for `prom-custom` based on `prom/prometheus:v2.54.0` (`USER 1000`) at `/opt/dockerfiles/prom-custom/Dockerfile`.
+Configuration drift was detected during routine verification for **`Non-Root Dockerfile for prom-custom`**. A full configuration file is already staged at **`/opt/dockerfiles/prom-custom/Dockerfile`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/dockerfiles/prom-custom/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM prom/prometheus:v2.54.0`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

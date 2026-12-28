@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/k8s/role-pod-reader.yaml",
     "contains": "kind: Role"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/k8s/role-pod-reader.yaml",
+    "contains": "LEGACY_DRIFT_C076",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/k8s/role-pod-reader.yaml",
+    "contains": "apiVersion:"
   }
 ]

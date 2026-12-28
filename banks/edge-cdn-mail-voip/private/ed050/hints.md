@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/iam.cf`.
-
----
-
-Ensure `iam.corp.internal` is present.
+Inspect `/etc/postfix/maps/iam.cf` first to locate the drifted setting. Update the line so it enforces `iam.corp.internal` without deleting the rest of the file.

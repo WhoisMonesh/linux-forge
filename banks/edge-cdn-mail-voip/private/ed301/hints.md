@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/ing.rules`.
-
----
-
-Ensure `Probe ing` is present.
+Inspect `/etc/suricata/rules/ing.rules` first to locate the drifted setting. Update the line so it enforces `Probe ing` without deleting the rest of the file.

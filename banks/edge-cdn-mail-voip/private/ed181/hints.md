@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/kiosk.conf`.
-
----
-
-Ensure `allow_kiosk` is present.
+Inspect `/etc/squid/conf.d/kiosk.conf` first to locate the drifted setting. Update the line so it enforces `allow_kiosk` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/idx.json`.
-
----
-
-Ensure `cdc-idx` is present.
+Inspect `/opt/data/debezium/idx.json` first to locate the drifted setting. Update the line so it enforces `cdc-idx` without deleting the rest of the file.

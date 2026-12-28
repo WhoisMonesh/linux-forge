@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /etc/cloudflared/conf.d
-cat <<'EOF' > /etc/cloudflared/conf.d/ing.yml
-hostname: ing.edge.example.com
-service: http://127.0.0.1:8852
-EOF
+grep -n 'LEGACY_DRIFT_ED239' /etc/cloudflared/conf.d/ing.yml
+sed -i 's|LEGACY_DRIFT_ED239|ing.edge.example.com|g' /etc/cloudflared/conf.d/ing.yml
+cat /etc/cloudflared/conf.d/ing.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/cloudflared/conf.d/ing.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED239`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

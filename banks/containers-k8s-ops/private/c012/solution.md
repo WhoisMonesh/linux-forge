@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/dockerfiles/grafana-custom
-cat <<'EOF' > /opt/dockerfiles/grafana-custom/Dockerfile
-FROM grafana/grafana:11.2.0
-USER 1000
-WORKDIR /app
-EXPOSE 8080
-EOF
+grep -n 'FROM legacy-base:deprecated' /opt/dockerfiles/grafana-custom/Dockerfile
+sed -i 's|FROM legacy-base:deprecated|FROM grafana/grafana:11.2.0|g' /opt/dockerfiles/grafana-custom/Dockerfile
+head -n 20 /opt/dockerfiles/grafana-custom/Dockerfile
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/dockerfiles/grafana-custom/Dockerfile` contained a drifted/misconfigured value (`FROM legacy-base:deprecated`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -20,5 +20,22 @@
     "kind": "file_executable",
     "points": 2,
     "path": "/opt/data/spark/run-gql.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/data/spark/run-gql.sh",
+    "contains": "LEGACY_DRIFT_DA106",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/data/spark/run-gql.sh",
+    "contains": "set -euo pipefail"
   }
 ]

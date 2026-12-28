@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /opt/data/dbt/models
-cat <<'EOF' > /opt/data/dbt/models/auth.sql
-{{ config(materialized='table') }}
-SELECT * FROM raw.auth_events;
-EOF
+grep -n 'LEGACY_DRIFT_DA131' /opt/data/dbt/models/auth.sql
+sed -i 's|LEGACY_DRIFT_DA131|raw.auth_events|g' /opt/data/dbt/models/auth.sql
+cat /opt/data/dbt/models/auth.sql
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/data/dbt/models/auth.sql` contained a drifted/misconfigured value (`LEGACY_DRIFT_DA131`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

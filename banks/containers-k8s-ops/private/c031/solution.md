@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/compose/kafka-zk
-cat <<'EOF' > /opt/compose/kafka-zk/docker-compose.yml
-services:
-  kafka-zk:
-    image: nginx:1.27-alpine
-    restart: unless-stopped
-EOF
+grep -n 'LEGACY_DRIFT_C031' /opt/compose/kafka-zk/docker-compose.yml
+sed -i 's|LEGACY_DRIFT_C031|kafka-zk:|g' /opt/compose/kafka-zk/docker-compose.yml
+cat /opt/compose/kafka-zk/docker-compose.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/compose/kafka-zk/docker-compose.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_C031`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/files.cnf`.
-
----
-
-Ensure `# files` is present.
+Inspect `/etc/mysql/mysql.conf.d/files.cnf` first to locate the drifted setting. Update the line so it enforces `# files` without deleting the rest of the file.

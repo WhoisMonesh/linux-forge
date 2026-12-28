@@ -1,3 +1,7 @@
 # Suricata Alert Rule: edge (suricata)
 
-Write Suricata IDS alert rule detecting probes on port `8930` for `edge`.
+Configuration drift was detected during routine verification for **`Suricata Alert Rule: edge (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/edge.rules`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/suricata/rules/edge.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe edge`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/bill.conf`.
-
----
-
-Ensure `allow_bill` is present.
+Inspect `/etc/squid/conf.d/bill.conf` first to locate the drifted setting. Update the line so it enforces `allow_bill` without deleting the rest of the file.

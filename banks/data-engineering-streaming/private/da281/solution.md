@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /opt/data/debezium
-cat <<'EOF' > /opt/data/debezium/evt.json
-{"name":"cdc-evt","config":{"topic.prefix":"evt","table.include.list":"public.evt"}}
-EOF
+grep -n 'LEGACY_DRIFT_DA281' /opt/data/debezium/evt.json
+sed -i 's|LEGACY_DRIFT_DA281|cdc-evt|g' /opt/data/debezium/evt.json
+cat /opt/data/debezium/evt.json
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/data/debezium/evt.json` contained a drifted/misconfigured value (`LEGACY_DRIFT_DA281`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

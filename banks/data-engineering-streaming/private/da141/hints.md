@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/dbt/models/cart.sql`.
-
----
-
-Ensure `raw.cart_events` is present.
+Inspect `/opt/data/dbt/models/cart.sql` first to locate the drifted setting. Update the line so it enforces `raw.cart_events` without deleting the rest of the file.

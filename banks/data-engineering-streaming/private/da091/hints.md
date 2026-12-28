@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-dns.sh`.
-
----
-
-Ensure `--name dns-job` is present.
+Inspect `/opt/data/spark/run-dns.sh` first to locate the drifted setting. Update the line so it enforces `--name dns-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

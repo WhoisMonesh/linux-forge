@@ -1,3 +1,7 @@
 # Suricata Alert Rule: api (suricata)
 
-Write Suricata IDS alert rule detecting probes on port `8903` for `api`.
+Configuration drift was detected during routine verification for **`Suricata Alert Rule: api (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/api.rules`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/suricata/rules/api.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe api`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

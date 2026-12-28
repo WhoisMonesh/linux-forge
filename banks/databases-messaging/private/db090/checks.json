@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/mysql/mysql.conf.d/identity.cnf",
     "contains": "# identity"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/identity.cnf",
+    "contains": "LEGACY_DRIFT_DB090",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/mysql/mysql.conf.d/identity.cnf",
+    "contains": "End of managed configuration (db090)"
   }
 ]

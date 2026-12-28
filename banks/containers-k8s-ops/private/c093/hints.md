@@ -1,5 +1,1 @@
-Create `/opt/helm/kafka-chart/Chart.yaml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: kafka-chart`.
+Inspect `/opt/helm/kafka-chart/Chart.yaml` first to locate the drifted setting. Update the line so it enforces `name: kafka-chart` without deleting the rest of the file.

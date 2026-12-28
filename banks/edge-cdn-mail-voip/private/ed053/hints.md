@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/ing.cf`.
-
----
-
-Ensure `ing.corp.internal` is present.
+Inspect `/etc/postfix/maps/ing.cf` first to locate the drifted setting. Update the line so it enforces `ing.corp.internal` without deleting the rest of the file.

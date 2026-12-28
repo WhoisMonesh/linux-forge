@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/squid/conf.d/mail.conf",
     "contains": "allow_mail"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/squid/conf.d/mail.conf",
+    "contains": "LEGACY_DRIFT_ED183",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/squid/conf.d/mail.conf",
+    "contains": "End of managed configuration (ed183)"
   }
 ]

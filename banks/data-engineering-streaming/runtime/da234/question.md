@@ -1,3 +1,7 @@
 # ClickHouse Table DDL: hook (ch)
 
-Create ClickHouse MergeTree DDL for `hook_logs`.
+Configuration drift was detected during routine verification for **`ClickHouse Table DDL: hook (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/hook.sql`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/clickhouse/hook.sql` and remediate the misconfigured/drifted setting so that it enforces **`hook_logs`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

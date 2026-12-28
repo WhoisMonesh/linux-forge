@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/alpine-tools/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM alpine:3.20`.
+Inspect `/opt/dockerfiles/alpine-tools/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM alpine:3.20` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/kiosk.json`.
-
----
-
-Ensure `cdc-kiosk` is present.
+Inspect `/opt/data/debezium/kiosk.json` first to locate the drifted setting. Update the line so it enforces `cdc-kiosk` without deleting the rest of the file.

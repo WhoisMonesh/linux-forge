@@ -1,3 +1,7 @@
 # Non-Root Dockerfile for php-fpm
 
-Author a hardened non-root Dockerfile for `php-fpm` based on `php:8.3-fpm-alpine` (`USER 1000`) at `/opt/dockerfiles/php-fpm/Dockerfile`.
+Configuration drift was detected during routine verification for **`Non-Root Dockerfile for php-fpm`**. A full configuration file is already staged at **`/opt/dockerfiles/php-fpm/Dockerfile`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/dockerfiles/php-fpm/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM php:8.3-fpm-alpine`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

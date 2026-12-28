@@ -1,3 +1,7 @@
 # Suricata Alert Rule: grpc (suricata)
 
-Write Suricata IDS alert rule detecting probes on port `8944` for `grpc`.
+Configuration drift was detected during routine verification for **`Suricata Alert Rule: grpc (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/grpc.rules`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/suricata/rules/grpc.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe grpc`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

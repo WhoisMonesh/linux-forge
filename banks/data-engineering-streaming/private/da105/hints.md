@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-git.sh`.
-
----
-
-Ensure `--name git-job` is present.
+Inspect `/opt/data/spark/run-git.sh` first to locate the drifted setting. Update the line so it enforces `--name git-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

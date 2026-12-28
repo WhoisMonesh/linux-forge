@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-api.sh`.
-
----
-
-Ensure `--name api-job` is present.
+Inspect `/opt/data/spark/run-api.sh` first to locate the drifted setting. Update the line so it enforces `--name api-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

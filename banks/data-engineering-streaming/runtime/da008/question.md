@@ -1,3 +1,7 @@
 # Airflow DAG Python: auto (airflow)
 
-Create daily Airflow DAG `auto_pipeline` (`catchup=False`).
+Configuration drift was detected during routine verification for **`Airflow DAG Python: auto (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/auto_dag.py`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/airflow/dags/auto_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`auto_pipeline`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

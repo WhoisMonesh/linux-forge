@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /opt/data/dbt/models
-cat <<'EOF' > /opt/data/dbt/models/map.sql
-{{ config(materialized='table') }}
-SELECT * FROM raw.map_events;
-EOF
+grep -n 'LEGACY_DRIFT_DA184' /opt/data/dbt/models/map.sql
+sed -i 's|LEGACY_DRIFT_DA184|raw.map_events|g' /opt/data/dbt/models/map.sql
+cat /opt/data/dbt/models/map.sql
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/data/dbt/models/map.sql` contained a drifted/misconfigured value (`LEGACY_DRIFT_DA184`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

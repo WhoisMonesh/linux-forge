@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/suricata/rules
-cat <<'EOF' > /etc/suricata/rules/gw.rules
-alert tcp any any -> any 8945 (msg:"Probe gw"; sid:900046; rev:1;)
-EOF
+grep -n 'LEGACY_DRIFT_ED294' /etc/suricata/rules/gw.rules
+sed -i 's|LEGACY_DRIFT_ED294|Probe gw|g' /etc/suricata/rules/gw.rules
+cat /etc/suricata/rules/gw.rules
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/suricata/rules/gw.rules` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED294`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

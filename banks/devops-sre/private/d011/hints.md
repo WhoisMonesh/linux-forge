@@ -1,5 +1,1 @@
-Create `/usr/local/bin/dns-probe.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `dig +short`.
+Inspect `/usr/local/bin/dns-probe.sh` first to locate the drifted setting. Update the line so it enforces `dig +short` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

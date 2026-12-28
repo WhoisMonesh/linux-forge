@@ -1,5 +1,1 @@
-Create `/usr/local/bin/cron-audit.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `crontab -l`.
+Inspect `/usr/local/bin/cron-audit.sh` first to locate the drifted setting. Update the line so it enforces `crontab -l` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

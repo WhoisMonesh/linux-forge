@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/data/debezium/job.json",
     "contains": "cdc-job"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/data/debezium/job.json",
+    "contains": "LEGACY_DRIFT_DA303",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/data/debezium/job.json",
+    "contains": "\"_meta\""
   }
 ]

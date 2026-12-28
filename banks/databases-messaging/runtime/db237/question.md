@@ -1,3 +1,7 @@
 # Kafka Broker Config: grpc (kafka)
 
-Create `kafka` config `/etc/kafka/configs/grpc.properties` for workload `grpc`.
+Configuration drift was detected during routine verification for **`Kafka Broker Config: grpc (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/grpc.properties`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/kafka/configs/grpc.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

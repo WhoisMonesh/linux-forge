@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/dockerfiles/caddy-edge
-cat <<'EOF' > /opt/dockerfiles/caddy-edge/Dockerfile
-FROM caddy:2.8-alpine
-USER 1000
-WORKDIR /app
-EXPOSE 8080
-EOF
+grep -n 'FROM legacy-base:deprecated' /opt/dockerfiles/caddy-edge/Dockerfile
+sed -i 's|FROM legacy-base:deprecated|FROM caddy:2.8-alpine|g' /opt/dockerfiles/caddy-edge/Dockerfile
+head -n 20 /opt/dockerfiles/caddy-edge/Dockerfile
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/dockerfiles/caddy-edge/Dockerfile` contained a drifted/misconfigured value (`FROM legacy-base:deprecated`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

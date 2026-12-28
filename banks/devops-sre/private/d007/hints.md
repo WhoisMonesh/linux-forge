@@ -1,5 +1,1 @@
-Create `/usr/local/bin/ssh-audit.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `Failed password`.
+Inspect `/usr/local/bin/ssh-audit.sh` first to locate the drifted setting. Update the line so it enforces `Failed password` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

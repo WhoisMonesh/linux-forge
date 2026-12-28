@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/auth.json`.
-
----
-
-Ensure `cdc-auth` is present.
+Inspect `/opt/data/debezium/auth.json` first to locate the drifted setting. Update the line so it enforces `cdc-auth` without deleting the rest of the file.

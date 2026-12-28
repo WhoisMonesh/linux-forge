@@ -1,3 +1,7 @@
 # Postfix Transport Map: key (postfix)
 
-Configure Postfix SMTP transport mapping for `key.corp.internal`.
+Configuration drift was detected during routine verification for **`Postfix Transport Map: key (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/key.cf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/postfix/maps/key.cf` and remediate the misconfigured/drifted setting so that it enforces **`key.corp.internal`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

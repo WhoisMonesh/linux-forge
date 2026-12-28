@@ -1,3 +1,7 @@
 # Squid ACL Policy: exp (squid)
 
-Define Squid forward-proxy domain ACL for `.exp.internal`.
+Configuration drift was detected during routine verification for **`Squid ACL Policy: exp (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/exp.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/squid/conf.d/exp.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_exp`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

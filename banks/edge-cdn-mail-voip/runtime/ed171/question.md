@@ -1,3 +1,7 @@
 # Squid ACL Policy: ha (squid)
 
-Define Squid forward-proxy domain ACL for `.ha.internal`.
+Configuration drift was detected during routine verification for **`Squid ACL Policy: ha (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/ha.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/squid/conf.d/ha.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_ha`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

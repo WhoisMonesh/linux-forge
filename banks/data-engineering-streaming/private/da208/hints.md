@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/cli.sql`.
-
----
-
-Ensure `cli_logs` is present.
+Inspect `/opt/data/clickhouse/cli.sql` first to locate the drifted setting. Update the line so it enforces `cli_logs` without deleting the rest of the file.

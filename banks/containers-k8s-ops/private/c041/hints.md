@@ -1,5 +1,1 @@
-Create `/opt/compose/traefik-whoami/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `traefik-whoami:`.
+Inspect `/opt/compose/traefik-whoami/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `traefik-whoami:` without deleting the rest of the file.

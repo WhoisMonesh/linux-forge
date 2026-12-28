@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/data/debezium/cli.json",
     "contains": "cdc-cli"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/data/debezium/cli.json",
+    "contains": "LEGACY_DRIFT_DA270",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/data/debezium/cli.json",
+    "contains": "\"_meta\""
   }
 ]

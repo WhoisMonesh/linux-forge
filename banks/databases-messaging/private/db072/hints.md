@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/downloads.cnf`.
-
----
-
-Ensure `# downloads` is present.
+Inspect `/etc/mysql/mysql.conf.d/downloads.cnf` first to locate the drifted setting. Update the line so it enforces `# downloads` without deleting the rest of the file.

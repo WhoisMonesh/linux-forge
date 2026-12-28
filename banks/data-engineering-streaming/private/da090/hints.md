@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-db.sh`.
-
----
-
-Ensure `--name db-job` is present.
+Inspect `/opt/data/spark/run-db.sh` first to locate the drifted setting. Update the line so it enforces `--name db-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

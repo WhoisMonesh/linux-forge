@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/key.cf`.
-
----
-
-Ensure `key.corp.internal` is present.
+Inspect `/etc/postfix/maps/key.cf` first to locate the drifted setting. Update the line so it enforces `key.corp.internal` without deleting the rest of the file.

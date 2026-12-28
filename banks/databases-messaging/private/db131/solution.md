@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/redis/conf.d
-cat <<'EOF' > /etc/redis/conf.d/forms.conf
-# redis instance forms
-bind 127.0.0.1
-protected-mode yes
-maxmemory 512mb
-maxmemory-policy allkeys-lru
-EOF
+grep -n 'LEGACY_DRIFT_DB131' /etc/redis/conf.d/forms.conf
+sed -i 's|LEGACY_DRIFT_DB131|bind 127.0.0.1|g' /etc/redis/conf.d/forms.conf
+cat /etc/redis/conf.d/forms.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/redis/conf.d/forms.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_DB131`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

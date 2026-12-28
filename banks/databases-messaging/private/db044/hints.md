@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postgresql/16/main/conf.d/invoice.conf`.
-
----
-
-Ensure `max_connections = 200` is present.
+Inspect `/etc/postgresql/16/main/conf.d/invoice.conf` first to locate the drifted setting. Update the line so it enforces `max_connections = 200` without deleting the rest of the file.

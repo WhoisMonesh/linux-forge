@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/rabbitmq/conf.d/ingest.conf",
     "contains": "listeners.tcp.default = 5672"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/rabbitmq/conf.d/ingest.conf",
+    "contains": "LEGACY_DRIFT_DB192",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/rabbitmq/conf.d/ingest.conf",
+    "contains": "End of managed configuration (db192)"
   }
 ]

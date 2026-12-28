@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/mysql/mysql.conf.d/inventory.cnf",
     "contains": "# inventory"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/mysql/mysql.conf.d/inventory.cnf",
+    "contains": "LEGACY_DRIFT_DB093",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/mysql/mysql.conf.d/inventory.cnf",
+    "contains": "End of managed configuration (db093)"
   }
 ]

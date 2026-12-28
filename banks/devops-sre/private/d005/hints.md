@@ -1,5 +1,1 @@
-Create `/usr/local/bin/svc-watch.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `systemctl is-active`.
+Inspect `/usr/local/bin/svc-watch.sh` first to locate the drifted setting. Update the line so it enforces `systemctl is-active` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

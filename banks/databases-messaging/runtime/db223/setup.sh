@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+mkdir -p /etc/kafka/configs
+cat <<'EOF' > /etc/kafka/configs/email.properties
+# Production configuration: email.properties (kafka-broker-config-email-ka | db223)
+# Track: databases-messaging | Environment: production
+# kafka topic email
+LEGACY_DRIFT_DB223
+compression.type=lz4
+num.partitions=6
+# End of managed configuration (db223)
+EOF

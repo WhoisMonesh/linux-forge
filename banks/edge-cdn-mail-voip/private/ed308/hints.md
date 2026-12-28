@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/map.rules`.
-
----
-
-Ensure `Probe map` is present.
+Inspect `/etc/suricata/rules/map.rules` first to locate the drifted setting. Update the line so it enforces `Probe map` without deleting the rest of the file.

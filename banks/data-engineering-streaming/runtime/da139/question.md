@@ -1,3 +1,7 @@
 # dbt Analytics SQL Model: cache (dbt)
 
-Author dbt table model selecting from `raw.cache_events`.
+Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: cache (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/cache.sql`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/dbt/models/cache.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.cache_events`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

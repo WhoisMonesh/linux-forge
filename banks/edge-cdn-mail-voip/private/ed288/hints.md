@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/form.rules`.
-
----
-
-Ensure `Probe form` is present.
+Inspect `/etc/suricata/rules/form.rules` first to locate the drifted setting. Update the line so it enforces `Probe form` without deleting the rest of the file.

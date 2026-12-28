@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/dbt/models/cdn.sql`.
-
----
-
-Ensure `raw.cdn_events` is present.
+Inspect `/opt/data/dbt/models/cdn.sql` first to locate the drifted setting. Update the line so it enforces `raw.cdn_events` without deleting the rest of the file.

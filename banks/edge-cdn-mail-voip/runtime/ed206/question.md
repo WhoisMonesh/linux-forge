@@ -1,3 +1,7 @@
 # Cloudflare Tunnel Ingress: chat (cf)
 
-Configure Cloudflared tunnel route for `chat.edge.example.com`.
+Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: chat (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/chat.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/cloudflared/conf.d/chat.yml` and remediate the misconfigured/drifted setting so that it enforces **`chat.edge.example.com`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

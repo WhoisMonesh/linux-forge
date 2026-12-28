@@ -1,5 +1,1 @@
-Create `/usr/local/bin/nginx-reload.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `nginx -t`.
+Inspect `/usr/local/bin/nginx-reload.sh` first to locate the drifted setting. Update the line so it enforces `nginx -t` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

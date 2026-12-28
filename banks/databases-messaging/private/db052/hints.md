@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/admin.cnf`.
-
----
-
-Ensure `# admin` is present.
+Inspect `/etc/mysql/mysql.conf.d/admin.cnf` first to locate the drifted setting. Update the line so it enforces `# admin` without deleting the rest of the file.

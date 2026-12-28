@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/elasticsearch/conf.d/kiosk.yml`.
-
----
-
-Ensure `network.host: 127.0.0.1` is present.
+Inspect `/etc/elasticsearch/conf.d/kiosk.yml` first to locate the drifted setting. Update the line so it enforces `network.host: 127.0.0.1` without deleting the rest of the file.

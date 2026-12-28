@@ -1,5 +1,1 @@
-Create `/usr/local/bin/disk-alert.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `df -h`.
+Inspect `/usr/local/bin/disk-alert.sh` first to locate the drifted setting. Update the line so it enforces `df -h` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

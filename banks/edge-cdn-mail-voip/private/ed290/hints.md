@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/geo.rules`.
-
----
-
-Ensure `Probe geo` is present.
+Inspect `/etc/suricata/rules/geo.rules` first to locate the drifted setting. Update the line so it enforces `Probe geo` without deleting the rest of the file.

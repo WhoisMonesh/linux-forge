@@ -1,5 +1,1 @@
-Create `/usr/local/bin/secret-scan.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `chmod 0600`.
+Inspect `/usr/local/bin/secret-scan.sh` first to locate the drifted setting. Update the line so it enforces `chmod 0600` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

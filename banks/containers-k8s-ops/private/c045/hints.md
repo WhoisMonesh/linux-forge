@@ -1,5 +1,1 @@
-Create `/opt/compose/rabbit-mgmt/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `rabbit-mgmt:`.
+Inspect `/opt/compose/rabbit-mgmt/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `rabbit-mgmt:` without deleting the rest of the file.

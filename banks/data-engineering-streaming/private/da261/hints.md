@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/boot.json`.
-
----
-
-Ensure `cdc-boot` is present.
+Inspect `/opt/data/debezium/boot.json` first to locate the drifted setting. Update the line so it enforces `cdc-boot` without deleting the rest of the file.

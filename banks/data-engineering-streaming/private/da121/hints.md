@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-mail.sh`.
-
----
-
-Ensure `--name mail-job` is present.
+Inspect `/opt/data/spark/run-mail.sh` first to locate the drifted setting. Update the line so it enforces `--name mail-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

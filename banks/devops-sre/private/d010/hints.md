@@ -1,5 +1,1 @@
-Create `/usr/local/bin/cert-expiry.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `openssl x509`.
+Inspect `/usr/local/bin/cert-expiry.sh` first to locate the drifted setting. Update the line so it enforces `openssl x509` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

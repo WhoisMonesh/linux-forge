@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/data.json`.
-
----
-
-Ensure `cdc-data` is present.
+Inspect `/opt/data/debezium/data.json` first to locate the drifted setting. Update the line so it enforces `cdc-data` without deleting the rest of the file.

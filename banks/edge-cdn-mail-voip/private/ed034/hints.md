@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/exp.cf`.
-
----
-
-Ensure `exp.corp.internal` is present.
+Inspect `/etc/postfix/maps/exp.cf` first to locate the drifted setting. Update the line so it enforces `exp.corp.internal` without deleting the rest of the file.

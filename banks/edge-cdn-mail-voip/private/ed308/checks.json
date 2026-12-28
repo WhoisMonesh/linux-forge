@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/suricata/rules/map.rules",
     "contains": "Probe map"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/suricata/rules/map.rules",
+    "contains": "LEGACY_DRIFT_ED308",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/suricata/rules/map.rules",
+    "contains": "Compliance baseline"
   }
 ]

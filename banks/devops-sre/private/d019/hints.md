@@ -1,5 +1,1 @@
-Create `/usr/local/bin/hash-verify.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `sha256sum`.
+Inspect `/usr/local/bin/hash-verify.sh` first to locate the drifted setting. Update the line so it enforces `sha256sum` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

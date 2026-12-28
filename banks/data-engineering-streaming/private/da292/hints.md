@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/gql.json`.
-
----
-
-Ensure `cdc-gql` is present.
+Inspect `/opt/data/debezium/gql.json` first to locate the drifted setting. Update the line so it enforces `cdc-gql` without deleting the rest of the file.

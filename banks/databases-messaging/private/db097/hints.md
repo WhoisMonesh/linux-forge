@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/ledger.cnf`.
-
----
-
-Ensure `# ledger` is present.
+Inspect `/etc/mysql/mysql.conf.d/ledger.cnf` first to locate the drifted setting. Update the line so it enforces `# ledger` without deleting the rest of the file.

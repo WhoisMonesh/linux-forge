@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/postfix/maps
-cat <<'EOF' > /etc/postfix/maps/grpc.cf
-grpc.corp.internal smtp:[10.40.1.54]:25
-EOF
+grep -n 'LEGACY_DRIFT_ED045' /etc/postfix/maps/grpc.cf
+sed -i 's|LEGACY_DRIFT_ED045|grpc.corp.internal|g' /etc/postfix/maps/grpc.cf
+cat /etc/postfix/maps/grpc.cf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/postfix/maps/grpc.cf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED045`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

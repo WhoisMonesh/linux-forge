@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/acct.json`.
-
----
-
-Ensure `cdc-acct` is present.
+Inspect `/opt/data/debezium/acct.json` first to locate the drifted setting. Update the line so it enforces `cdc-acct` without deleting the rest of the file.

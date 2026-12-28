@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-data.sh`.
-
----
-
-Ensure `--name data-job` is present.
+Inspect `/opt/data/spark/run-data.sh` first to locate the drifted setting. Update the line so it enforces `--name data-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

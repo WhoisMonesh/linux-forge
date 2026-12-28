@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/data/debezium/batch.json",
     "contains": "cdc-batch"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/data/debezium/batch.json",
+    "contains": "LEGACY_DRIFT_DA258",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/data/debezium/batch.json",
+    "contains": "\"_meta\""
   }
 ]

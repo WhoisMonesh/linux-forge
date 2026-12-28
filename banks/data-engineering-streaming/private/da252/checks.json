@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/data/debezium/api.json",
     "contains": "cdc-api"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/data/debezium/api.json",
+    "contains": "LEGACY_DRIFT_DA252",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/data/debezium/api.json",
+    "contains": "\"_meta\""
   }
 ]

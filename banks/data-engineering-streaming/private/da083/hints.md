@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-ci.sh`.
-
----
-
-Ensure `--name ci-job` is present.
+Inspect `/opt/data/spark/run-ci.sh` first to locate the drifted setting. Update the line so it enforces `--name ci-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

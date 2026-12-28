@@ -1,3 +1,7 @@
 # Squid ACL Policy: dns (squid)
 
-Define Squid forward-proxy domain ACL for `.dns.internal`.
+Configuration drift was detected during routine verification for **`Squid ACL Policy: dns (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/dns.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/squid/conf.d/dns.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_dns`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

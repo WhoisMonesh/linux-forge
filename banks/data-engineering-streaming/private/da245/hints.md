@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/mail.sql`.
-
----
-
-Ensure `mail_logs` is present.
+Inspect `/opt/data/clickhouse/mail.sql` first to locate the drifted setting. Update the line so it enforces `mail_logs` without deleting the rest of the file.

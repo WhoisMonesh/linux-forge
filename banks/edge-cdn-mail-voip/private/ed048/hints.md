@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/hook.cf`.
-
----
-
-Ensure `hook.corp.internal` is present.
+Inspect `/etc/postfix/maps/hook.cf` first to locate the drifted setting. Update the line so it enforces `hook.corp.internal` without deleting the rest of the file.

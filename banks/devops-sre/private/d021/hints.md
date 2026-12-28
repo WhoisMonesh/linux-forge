@@ -1,5 +1,1 @@
-Create `/usr/local/bin/lvm-check.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `lvs`.
+Inspect `/usr/local/bin/lvm-check.sh` first to locate the drifted setting. Update the line so it enforces `lvs` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

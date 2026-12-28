@@ -1,5 +1,1 @@
-Create `/usr/local/bin/ip-dump.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `ip addr`.
+Inspect `/usr/local/bin/ip-dump.sh` first to locate the drifted setting. Update the line so it enforces `ip addr` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

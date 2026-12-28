@@ -1,5 +1,1 @@
-Create `/usr/local/bin/docker-clean.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `docker ps`.
+Inspect `/usr/local/bin/docker-clean.sh` first to locate the drifted setting. Update the line so it enforces `docker ps` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

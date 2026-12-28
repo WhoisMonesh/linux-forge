@@ -1,5 +1,1 @@
-Create `/usr/local/bin/journal-err.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `journalctl`.
+Inspect `/usr/local/bin/journal-err.sh` first to locate the drifted setting. Update the line so it enforces `journalctl` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

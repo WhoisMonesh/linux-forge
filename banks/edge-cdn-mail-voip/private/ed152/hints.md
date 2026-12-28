@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/db.conf`.
-
----
-
-Ensure `allow_db` is present.
+Inspect `/etc/squid/conf.d/db.conf` first to locate the drifted setting. Update the line so it enforces `allow_db` without deleting the rest of the file.

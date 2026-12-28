@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/cms.json`.
-
----
-
-Ensure `cdc-cms` is present.
+Inspect `/opt/data/debezium/cms.json` first to locate the drifted setting. Update the line so it enforces `cdc-cms` without deleting the rest of the file.

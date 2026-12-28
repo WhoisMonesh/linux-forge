@@ -1,5 +1,1 @@
-Create `/usr/local/bin/user-audit.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `/etc/passwd`.
+Inspect `/usr/local/bin/user-audit.sh` first to locate the drifted setting. Update the line so it enforces `/etc/passwd` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

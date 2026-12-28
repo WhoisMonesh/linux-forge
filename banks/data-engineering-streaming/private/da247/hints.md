@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/mesh.sql`.
-
----
-
-Ensure `mesh_logs` is present.
+Inspect `/opt/data/clickhouse/mesh.sql` first to locate the drifted setting. Update the line so it enforces `mesh_logs` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Redis Hardening: export (redis)
 
-Create `redis` config `/etc/redis/conf.d/export.conf` for workload `export`.
+Configuration drift was detected during routine verification for **`Redis Hardening: export (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/export.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/redis/conf.d/export.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

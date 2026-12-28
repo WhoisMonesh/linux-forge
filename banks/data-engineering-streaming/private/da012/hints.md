@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/airflow/dags/blob_dag.py`.
-
----
-
-Ensure `blob_pipeline` is present.
+Inspect `/opt/data/airflow/dags/blob_dag.py` first to locate the drifted setting. Update the line so it enforces `blob_pipeline` without deleting the rest of the file.

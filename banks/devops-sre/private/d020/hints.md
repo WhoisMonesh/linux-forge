@@ -1,5 +1,1 @@
-Create `/usr/local/bin/sysctl-dump.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `sysctl -a`.
+Inspect `/usr/local/bin/sysctl-dump.sh` first to locate the drifted setting. Update the line so it enforces `sysctl -a` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

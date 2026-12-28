@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/fw.rules`.
-
----
-
-Ensure `Probe fw` is present.
+Inspect `/etc/suricata/rules/fw.rules` first to locate the drifted setting. Update the line so it enforces `Probe fw` without deleting the rest of the file.

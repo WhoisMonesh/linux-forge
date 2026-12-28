@@ -1,3 +1,7 @@
 # Postfix Transport Map: grpc (postfix)
 
-Configure Postfix SMTP transport mapping for `grpc.corp.internal`.
+Configuration drift was detected during routine verification for **`Postfix Transport Map: grpc (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/grpc.cf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/postfix/maps/grpc.cf` and remediate the misconfigured/drifted setting so that it enforces **`grpc.corp.internal`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

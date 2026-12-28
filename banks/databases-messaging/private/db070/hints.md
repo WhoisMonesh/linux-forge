@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/mysql/mysql.conf.d/data.cnf`.
-
----
-
-Ensure `# data` is present.
+Inspect `/etc/mysql/mysql.conf.d/data.cnf` first to locate the drifted setting. Update the line so it enforces `# data` without deleting the rest of the file.

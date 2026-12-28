@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/evt.cf`.
-
----
-
-Ensure `evt.corp.internal` is present.
+Inspect `/etc/postfix/maps/evt.cf` first to locate the drifted setting. Update the line so it enforces `evt.corp.internal` without deleting the rest of the file.

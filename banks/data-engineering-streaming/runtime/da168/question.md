@@ -1,3 +1,7 @@
 # dbt Analytics SQL Model: gql (dbt)
 
-Author dbt table model selecting from `raw.gql_events`.
+Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: gql (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/gql.sql`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/dbt/models/gql.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.gql_events`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

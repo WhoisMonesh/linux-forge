@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/suricata/rules/grpc.rules`.
-
----
-
-Ensure `Probe grpc` is present.
+Inspect `/etc/suricata/rules/grpc.rules` first to locate the drifted setting. Update the line so it enforces `Probe grpc` without deleting the rest of the file.

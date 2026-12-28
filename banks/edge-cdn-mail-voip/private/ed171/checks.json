@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/squid/conf.d/ha.conf",
     "contains": "allow_ha"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/squid/conf.d/ha.conf",
+    "contains": "LEGACY_DRIFT_ED171",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/squid/conf.d/ha.conf",
+    "contains": "End of managed configuration (ed171)"
   }
 ]

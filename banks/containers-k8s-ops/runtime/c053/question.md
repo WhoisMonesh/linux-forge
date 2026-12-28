@@ -1,3 +1,7 @@
 # K8s Deployment: catalog
 
-Author Kubernetes `Deployment` manifest named `catalog` in namespace `prod` at `/opt/k8s/deployment-catalog.yaml`.
+Configuration drift was detected during routine verification for **`K8s Deployment: catalog`**. A full configuration file is already staged at **`/opt/k8s/deployment-catalog.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/k8s/deployment-catalog.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Deployment`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

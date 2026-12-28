@@ -1,5 +1,1 @@
-Create `/usr/local/bin/env-guard.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `set -euo pipefail`.
+Inspect `/usr/local/bin/env-guard.sh` first to locate the drifted setting. Update the line so it enforces `set -euo pipefail` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

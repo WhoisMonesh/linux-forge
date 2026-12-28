@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/suricata/rules
-cat <<'EOF' > /etc/suricata/rules/idx.rules
-alert tcp any any -> any 8950 (msg:"Probe idx"; sid:900051; rev:1;)
-EOF
+grep -n 'LEGACY_DRIFT_ED299' /etc/suricata/rules/idx.rules
+sed -i 's|LEGACY_DRIFT_ED299|Probe idx|g' /etc/suricata/rules/idx.rules
+cat /etc/suricata/rules/idx.rules
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/suricata/rules/idx.rules` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED299`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

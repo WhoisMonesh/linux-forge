@@ -1,3 +1,7 @@
 # MySQL/MariaDB Tuning: geo (mysql)
 
-Create `mysql` config `/etc/mysql/mysql.conf.d/geo.cnf` for workload `geo`.
+Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: geo (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/geo.cnf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/geo.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# geo`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

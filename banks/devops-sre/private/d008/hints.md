@@ -1,5 +1,1 @@
-Create `/usr/local/bin/port-audit.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `ss -tulpn`.
+Inspect `/usr/local/bin/port-audit.sh` first to locate the drifted setting. Update the line so it enforces `ss -tulpn` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

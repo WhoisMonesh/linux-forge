@@ -1,5 +1,1 @@
-Create `/opt/helm/postgres-chart/Chart.yaml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: postgres-chart`.
+Inspect `/opt/helm/postgres-chart/Chart.yaml` first to locate the drifted setting. Update the line so it enforces `name: postgres-chart` without deleting the rest of the file.

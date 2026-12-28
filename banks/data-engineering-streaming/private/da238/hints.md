@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/img.sql`.
-
----
-
-Ensure `img_logs` is present.
+Inspect `/opt/data/clickhouse/img.sql` first to locate the drifted setting. Update the line so it enforces `img_logs` without deleting the rest of the file.

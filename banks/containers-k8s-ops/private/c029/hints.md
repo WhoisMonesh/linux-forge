@@ -1,5 +1,1 @@
-Create `/opt/compose/prom-grafana/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `prom-grafana:`.
+Inspect `/opt/compose/prom-grafana/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `prom-grafana:` without deleting the rest of the file.

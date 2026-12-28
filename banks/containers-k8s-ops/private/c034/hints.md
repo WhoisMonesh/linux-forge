@@ -1,5 +1,1 @@
-Create `/opt/compose/minio-mc/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `minio-mc:`.
+Inspect `/opt/compose/minio-mc/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `minio-mc:` without deleting the rest of the file.

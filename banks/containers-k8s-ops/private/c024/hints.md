@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/minio-obj/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM minio/minio:latest`.
+Inspect `/opt/dockerfiles/minio-obj/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM minio/minio:latest` without deleting the rest of the file.

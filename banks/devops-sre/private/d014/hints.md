@@ -1,5 +1,1 @@
-Create `/usr/local/bin/sudo-audit.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `/etc/sudoers`.
+Inspect `/usr/local/bin/sudo-audit.sh` first to locate the drifted setting. Update the line so it enforces `/etc/sudoers` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

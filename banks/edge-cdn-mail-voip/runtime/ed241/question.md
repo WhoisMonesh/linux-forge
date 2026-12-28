@@ -1,3 +1,7 @@
 # Cloudflare Tunnel Ingress: job (cf)
 
-Configure Cloudflared tunnel route for `job.edge.example.com`.
+Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: job (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/job.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/cloudflared/conf.d/job.yml` and remediate the misconfigured/drifted setting so that it enforces **`job.edge.example.com`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

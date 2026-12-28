@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/postfix/maps/hook.cf",
     "contains": "hook.corp.internal"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/postfix/maps/hook.cf",
+    "contains": "LEGACY_DRIFT_ED048",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/postfix/maps/hook.cf",
+    "contains": "End of managed configuration (ed048)"
   }
 ]

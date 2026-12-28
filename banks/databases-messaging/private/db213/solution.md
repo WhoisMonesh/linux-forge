@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /etc/kafka/configs
-cat <<'EOF' > /etc/kafka/configs/cdn.properties
-# kafka topic cdn
-log.retention.hours=168
-compression.type=lz4
-num.partitions=6
-EOF
+grep -n 'LEGACY_DRIFT_DB213' /etc/kafka/configs/cdn.properties
+sed -i 's|LEGACY_DRIFT_DB213|log.retention.hours=168|g' /etc/kafka/configs/cdn.properties
+cat /etc/kafka/configs/cdn.properties
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/kafka/configs/cdn.properties` contained a drifted/misconfigured value (`LEGACY_DRIFT_DB213`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,5 +1,1 @@
-Create `/opt/k8s/deployment-auth.yaml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `kind: Deployment`.
+Inspect `/opt/k8s/deployment-auth.yaml` first to locate the drifted setting. Update the line so it enforces `kind: Deployment` without deleting the rest of the file.

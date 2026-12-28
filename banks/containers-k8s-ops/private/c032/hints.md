@@ -1,5 +1,1 @@
-Create `/opt/compose/elastic-kibana/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `elastic-kibana:`.
+Inspect `/opt/compose/elastic-kibana/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `elastic-kibana:` without deleting the rest of the file.

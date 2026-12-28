@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/dotnet-api/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM mcr.microsoft.com/dotnet/aspnet:8.0`.
+Inspect `/opt/dockerfiles/dotnet-api/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM mcr.microsoft.com/dotnet/aspnet:8.0` without deleting the rest of the file.

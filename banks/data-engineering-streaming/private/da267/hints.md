@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/cert.json`.
-
----
-
-Ensure `cdc-cert` is present.
+Inspect `/opt/data/debezium/cert.json` first to locate the drifted setting. Update the line so it enforces `cdc-cert` without deleting the rest of the file.

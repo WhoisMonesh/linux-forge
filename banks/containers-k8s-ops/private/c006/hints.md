@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/nginx-static/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM nginx:1.27-alpine`.
+Inspect `/opt/dockerfiles/nginx-static/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM nginx:1.27-alpine` without deleting the rest of the file.

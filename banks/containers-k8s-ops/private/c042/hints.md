@@ -1,5 +1,1 @@
-Create `/opt/compose/tempo-otel/docker-compose.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `tempo-otel:`.
+Inspect `/opt/compose/tempo-otel/docker-compose.yml` first to locate the drifted setting. Update the line so it enforces `tempo-otel:` without deleting the rest of the file.

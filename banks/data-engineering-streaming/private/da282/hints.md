@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/exp.json`.
-
----
-
-Ensure `cdc-exp` is present.
+Inspect `/opt/data/debezium/exp.json` first to locate the drifted setting. Update the line so it enforces `cdc-exp` without deleting the rest of the file.

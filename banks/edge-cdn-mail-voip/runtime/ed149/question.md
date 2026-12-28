@@ -1,3 +1,7 @@
 # Squid ACL Policy: crm (squid)
 
-Define Squid forward-proxy domain ACL for `.crm.internal`.
+Configuration drift was detected during routine verification for **`Squid ACL Policy: crm (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/crm.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/squid/conf.d/crm.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_crm`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

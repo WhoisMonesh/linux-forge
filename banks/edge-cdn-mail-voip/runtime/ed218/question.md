@@ -1,3 +1,7 @@
 # Cloudflare Tunnel Ingress: etl (cf)
 
-Configure Cloudflared tunnel route for `etl.edge.example.com`.
+Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: etl (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/etl.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/cloudflared/conf.d/etl.yml` and remediate the misconfigured/drifted setting so that it enforces **`etl.edge.example.com`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

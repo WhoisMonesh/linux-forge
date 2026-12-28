@@ -1,5 +1,1 @@
-Create `/opt/helm/web-chart/Chart.yaml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: web-chart`.
+Inspect `/opt/helm/web-chart/Chart.yaml` first to locate the drifted setting. Update the line so it enforces `name: web-chart` without deleting the rest of the file.

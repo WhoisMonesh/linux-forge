@@ -1,3 +1,7 @@
 # ClickHouse Table DDL: ha (ch)
 
-Create ClickHouse MergeTree DDL for `ha_logs`.
+Configuration drift was detected during routine verification for **`ClickHouse Table DDL: ha (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/ha.sql`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/clickhouse/ha.sql` and remediate the misconfigured/drifted setting so that it enforces **`ha_logs`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

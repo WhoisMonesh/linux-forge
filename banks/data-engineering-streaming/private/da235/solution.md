@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /opt/data/clickhouse
-cat <<'EOF' > /opt/data/clickhouse/hr.sql
-CREATE TABLE IF NOT EXISTS hr_logs (ts DateTime, msg String) ENGINE = MergeTree() ORDER BY ts;
-EOF
+grep -n 'LEGACY_DRIFT_DA235' /opt/data/clickhouse/hr.sql
+sed -i 's|LEGACY_DRIFT_DA235|hr_logs|g' /opt/data/clickhouse/hr.sql
+cat /opt/data/clickhouse/hr.sql
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/data/clickhouse/hr.sql` contained a drifted/misconfigured value (`LEGACY_DRIFT_DA235`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

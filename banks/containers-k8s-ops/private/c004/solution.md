@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/dockerfiles/rust-gw
-cat <<'EOF' > /opt/dockerfiles/rust-gw/Dockerfile
-FROM rust:1.82-alpine
-USER 1000
-WORKDIR /app
-EXPOSE 8080
-EOF
+grep -n 'FROM legacy-base:deprecated' /opt/dockerfiles/rust-gw/Dockerfile
+sed -i 's|FROM legacy-base:deprecated|FROM rust:1.82-alpine|g' /opt/dockerfiles/rust-gw/Dockerfile
+head -n 20 /opt/dockerfiles/rust-gw/Dockerfile
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/dockerfiles/rust-gw/Dockerfile` contained a drifted/misconfigured value (`FROM legacy-base:deprecated`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

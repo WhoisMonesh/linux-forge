@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/etl.json`.
-
----
-
-Ensure `cdc-etl` is present.
+Inspect `/opt/data/debezium/etl.json` first to locate the drifted setting. Update the line so it enforces `cdc-etl` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/kafka/configs/graphql.properties`.
-
----
-
-Ensure `log.retention.hours=168` is present.
+Inspect `/etc/kafka/configs/graphql.properties` first to locate the drifted setting. Update the line so it enforces `log.retention.hours=168` without deleting the rest of the file.

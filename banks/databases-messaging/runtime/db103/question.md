@@ -1,3 +1,7 @@
 # Redis Hardening: analytics (redis)
 
-Create `redis` config `/etc/redis/conf.d/analytics.conf` for workload `analytics`.
+Configuration drift was detected during routine verification for **`Redis Hardening: analytics (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/analytics.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/redis/conf.d/analytics.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

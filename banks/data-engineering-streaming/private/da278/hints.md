@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/docs.json`.
-
----
-
-Ensure `cdc-docs` is present.
+Inspect `/opt/data/debezium/docs.json` first to locate the drifted setting. Update the line so it enforces `cdc-docs` without deleting the rest of the file.

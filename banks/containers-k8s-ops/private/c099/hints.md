@@ -1,5 +1,1 @@
-Create `/opt/helm/canary-chart/Chart.yaml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: canary-chart`.
+Inspect `/opt/helm/canary-chart/Chart.yaml` first to locate the drifted setting. Update the line so it enforces `name: canary-chart` without deleting the rest of the file.

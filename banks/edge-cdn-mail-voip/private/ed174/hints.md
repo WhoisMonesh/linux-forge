@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/iam.conf`.
-
----
-
-Ensure `allow_iam` is present.
+Inspect `/etc/squid/conf.d/iam.conf` first to locate the drifted setting. Update the line so it enforces `allow_iam` without deleting the rest of the file.

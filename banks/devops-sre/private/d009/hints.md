@@ -1,5 +1,1 @@
-Create `/usr/local/bin/backup-etc.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `tar -czf`.
+Inspect `/usr/local/bin/backup-etc.sh` first to locate the drifted setting. Update the line so it enforces `tar -czf` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

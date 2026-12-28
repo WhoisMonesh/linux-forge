@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/busybox-init/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM busybox:1.37`.
+Inspect `/opt/dockerfiles/busybox-init/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM busybox:1.37` without deleting the rest of the file.

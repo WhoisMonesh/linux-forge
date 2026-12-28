@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/data/dbt/models/fed.sql",
     "contains": "raw.fed_events"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/data/dbt/models/fed.sql",
+    "contains": "LEGACY_DRIFT_DA159",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/data/dbt/models/fed.sql",
+    "contains": "COMMIT;"
   }
 ]

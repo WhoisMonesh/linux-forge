@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/gw.json`.
-
----
-
-Ensure `cdc-gw` is present.
+Inspect `/opt/data/debezium/gw.json` first to locate the drifted setting. Update the line so it enforces `cdc-gw` without deleting the rest of the file.

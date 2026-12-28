@@ -1,3 +1,7 @@
 # K8s NetworkPolicy: deny-all
 
-Author Kubernetes `NetworkPolicy` manifest named `deny-all` in namespace `prod` at `/opt/k8s/networkpolicy-deny-all.yaml`.
+Configuration drift was detected during routine verification for **`K8s NetworkPolicy: deny-all`**. A full configuration file is already staged at **`/opt/k8s/networkpolicy-deny-all.yaml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/k8s/networkpolicy-deny-all.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: NetworkPolicy`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

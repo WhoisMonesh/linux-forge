@@ -1,5 +1,1 @@
-Create `/opt/dockerfiles/traefik-gw/Dockerfile` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `FROM traefik:v3.1`.
+Inspect `/opt/dockerfiles/traefik-gw/Dockerfile` first to locate the drifted setting. Update the line so it enforces `FROM traefik:v3.1` without deleting the rest of the file.

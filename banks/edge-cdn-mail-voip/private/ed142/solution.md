@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /etc/squid/conf.d
-cat <<'EOF' > /etc/squid/conf.d/cdn.conf
-acl allow_cdn dstdomain .cdn.internal
-http_access allow allow_cdn
-EOF
+grep -n 'LEGACY_DRIFT_ED142' /etc/squid/conf.d/cdn.conf
+sed -i 's|LEGACY_DRIFT_ED142|allow_cdn|g' /etc/squid/conf.d/cdn.conf
+cat /etc/squid/conf.d/cdn.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/squid/conf.d/cdn.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED142`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

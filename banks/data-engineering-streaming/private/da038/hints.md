@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/airflow/dags/flag_dag.py`.
-
----
-
-Ensure `flag_pipeline` is present.
+Inspect `/opt/data/airflow/dags/flag_dag.py` first to locate the drifted setting. Update the line so it enforces `flag_pipeline` without deleting the rest of the file.

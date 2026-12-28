@@ -1,5 +1,1 @@
-Create `/usr/local/bin/route-dump.sh` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `ip route`.
+Inspect `/usr/local/bin/route-dump.sh` first to locate the drifted setting. Update the line so it enforces `ip route` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

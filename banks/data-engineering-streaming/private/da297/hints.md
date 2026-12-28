@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/hr.json`.
-
----
-
-Ensure `cdc-hr` is present.
+Inspect `/opt/data/debezium/hr.json` first to locate the drifted setting. Update the line so it enforces `cdc-hr` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-ing.sh`.
-
----
-
-Ensure `--name ing-job` is present.
+Inspect `/opt/data/spark/run-ing.sh` first to locate the drifted setting. Update the line so it enforces `--name ing-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

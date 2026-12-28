@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/squid/conf.d/flow.conf",
     "contains": "allow_flow"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/squid/conf.d/flow.conf",
+    "contains": "LEGACY_DRIFT_ED163",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/squid/conf.d/flow.conf",
+    "contains": "End of managed configuration (ed163)"
   }
 ]

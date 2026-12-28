@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/blob.conf`.
-
----
-
-Ensure `allow_blob` is present.
+Inspect `/etc/squid/conf.d/blob.conf` first to locate the drifted setting. Update the line so it enforces `allow_blob` without deleting the rest of the file.

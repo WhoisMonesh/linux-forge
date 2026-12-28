@@ -1,3 +1,7 @@
 # Elasticsearch Config: erp (elastic)
 
-Create `elastic` config `/etc/elasticsearch/conf.d/erp.yml` for workload `erp`.
+Configuration drift was detected during routine verification for **`Elasticsearch Config: erp (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/erp.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/elasticsearch/conf.d/erp.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

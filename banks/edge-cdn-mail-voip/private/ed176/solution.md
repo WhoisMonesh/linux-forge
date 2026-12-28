@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /etc/squid/conf.d
-cat <<'EOF' > /etc/squid/conf.d/img.conf
-acl allow_img dstdomain .img.internal
-http_access allow allow_img
-EOF
+grep -n 'LEGACY_DRIFT_ED176' /etc/squid/conf.d/img.conf
+sed -i 's|LEGACY_DRIFT_ED176|allow_img|g' /etc/squid/conf.d/img.conf
+cat /etc/squid/conf.d/img.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/squid/conf.d/img.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED176`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

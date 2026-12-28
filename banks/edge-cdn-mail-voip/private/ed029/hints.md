@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/dns.cf`.
-
----
-
-Ensure `dns.corp.internal` is present.
+Inspect `/etc/postfix/maps/dns.cf` first to locate the drifted setting. Update the line so it enforces `dns.corp.internal` without deleting the rest of the file.

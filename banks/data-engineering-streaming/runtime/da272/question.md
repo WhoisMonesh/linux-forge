@@ -1,3 +1,7 @@
 # Debezium Connector JSON: core (cdc)
 
-Configure Debezium CDC connector `cdc-core`.
+Configuration drift was detected during routine verification for **`Debezium Connector JSON: core (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/core.json`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/debezium/core.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-core`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

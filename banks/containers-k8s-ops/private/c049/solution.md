@@ -1,9 +1,7 @@
 ```bash
-mkdir -p /opt/compose/caddy-api
-cat <<'EOF' > /opt/compose/caddy-api/docker-compose.yml
-services:
-  caddy-api:
-    image: nginx:1.27-alpine
-    restart: unless-stopped
-EOF
+grep -n 'LEGACY_DRIFT_C049' /opt/compose/caddy-api/docker-compose.yml
+sed -i 's|LEGACY_DRIFT_C049|caddy-api:|g' /opt/compose/caddy-api/docker-compose.yml
+cat /opt/compose/caddy-api/docker-compose.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/compose/caddy-api/docker-compose.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_C049`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

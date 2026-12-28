@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/geo.sql`.
-
----
-
-Ensure `geo_logs` is present.
+Inspect `/opt/data/clickhouse/geo.sql` first to locate the drifted setting. Update the line so it enforces `geo_logs` without deleting the rest of the file.

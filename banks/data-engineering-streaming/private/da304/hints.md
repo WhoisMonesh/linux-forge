@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/key.json`.
-
----
-
-Ensure `cdc-key` is present.
+Inspect `/opt/data/debezium/key.json` first to locate the drifted setting. Update the line so it enforces `cdc-key` without deleting the rest of the file.

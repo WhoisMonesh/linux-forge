@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/spark/run-cert.sh`.
-
----
-
-Ensure `--name cert-job` is present.
+Inspect `/opt/data/spark/run-cert.sh` first to locate the drifted setting. Update the line so it enforces `--name cert-job` without deleting the rest of the file. Remember to make the script executable with `chmod +x`.

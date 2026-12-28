@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/fw.json`.
-
----
-
-Ensure `cdc-fw` is present.
+Inspect `/opt/data/debezium/fw.json` first to locate the drifted setting. Update the line so it enforces `cdc-fw` without deleting the rest of the file.

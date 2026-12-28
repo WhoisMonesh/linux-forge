@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/api.conf`.
-
----
-
-Ensure `allow_api` is present.
+Inspect `/etc/squid/conf.d/api.conf` first to locate the drifted setting. Update the line so it enforces `allow_api` without deleting the rest of the file.

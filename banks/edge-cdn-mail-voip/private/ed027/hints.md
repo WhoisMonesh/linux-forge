@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/postfix/maps/data.cf`.
-
----
-
-Ensure `data.corp.internal` is present.
+Inspect `/etc/postfix/maps/data.cf` first to locate the drifted setting. Update the line so it enforces `data.corp.internal` without deleting the rest of the file.

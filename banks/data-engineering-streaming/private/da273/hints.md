@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/crm.json`.
-
----
-
-Ensure `cdc-crm` is present.
+Inspect `/opt/data/debezium/crm.json` first to locate the drifted setting. Update the line so it enforces `cdc-crm` without deleting the rest of the file.

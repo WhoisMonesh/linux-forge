@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/clickhouse/batch.sql`.
-
----
-
-Ensure `batch_logs` is present.
+Inspect `/opt/data/clickhouse/batch.sql` first to locate the drifted setting. Update the line so it enforces `batch_logs` without deleting the rest of the file.

@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/postfix/maps
-cat <<'EOF' > /etc/postfix/maps/mesh.cf
-mesh.corp.internal smtp:[10.40.1.70]:25
-EOF
+grep -n 'LEGACY_DRIFT_ED061' /etc/postfix/maps/mesh.cf
+sed -i 's|LEGACY_DRIFT_ED061|mesh.corp.internal|g' /etc/postfix/maps/mesh.cf
+cat /etc/postfix/maps/mesh.cf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/postfix/maps/mesh.cf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED061`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

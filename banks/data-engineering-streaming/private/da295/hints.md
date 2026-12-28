@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/ha.json`.
-
----
-
-Ensure `cdc-ha` is present.
+Inspect `/opt/data/debezium/ha.json` first to locate the drifted setting. Update the line so it enforces `cdc-ha` without deleting the rest of the file.

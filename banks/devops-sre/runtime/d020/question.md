@@ -1,3 +1,8 @@
 # Write Kernel Sysctl Snapshot Script
 
-Create executable Bash script `/usr/local/bin/sysctl-dump.sh` using `sysctl -a`.
+Automated health/ops job **`Write Kernel Sysctl Snapshot Script`** is failing during execution in the `devops-sre` environment. A full configuration file is already staged at **`/usr/local/bin/sysctl-dump.sh`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/usr/local/bin/sysctl-dump.sh` and remediate the misconfigured/drifted setting so that it enforces **`sysctl -a`**.
+- Ensure `/usr/local/bin/sysctl-dump.sh` has executable permissions (`chmod +x`).
+- Preserve the rest of the existing file structure and verify the change before grading.

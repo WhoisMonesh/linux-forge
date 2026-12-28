@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/file.conf`.
-
----
-
-Ensure `allow_file` is present.
+Inspect `/etc/squid/conf.d/file.conf` first to locate the drifted setting. Update the line so it enforces `allow_file` without deleting the rest of the file.

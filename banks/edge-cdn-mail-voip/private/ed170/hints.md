@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/squid/conf.d/gw.conf`.
-
----
-
-Ensure `allow_gw` is present.
+Inspect `/etc/squid/conf.d/gw.conf` first to locate the drifted setting. Update the line so it enforces `allow_gw` without deleting the rest of the file.

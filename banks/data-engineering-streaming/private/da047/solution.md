@@ -1,7 +1,7 @@
 ```bash
-mkdir -p /opt/data/airflow/dags
-cat <<'EOF' > /opt/data/airflow/dags/ha_dag.py
-from airflow import DAG
-dag = DAG(dag_id='ha_pipeline', schedule='@daily', catchup=False)
-EOF
+grep -n 'LEGACY_DRIFT_DA047' /opt/data/airflow/dags/ha_dag.py
+sed -i 's|LEGACY_DRIFT_DA047|ha_pipeline|g' /opt/data/airflow/dags/ha_dag.py
+head -n 30 /opt/data/airflow/dags/ha_dag.py
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/data/airflow/dags/ha_dag.py` contained a drifted/misconfigured value (`LEGACY_DRIFT_DA047`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

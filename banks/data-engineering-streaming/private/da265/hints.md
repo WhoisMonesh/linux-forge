@@ -1,5 +1,1 @@
-Write the required configuration to `/opt/data/debezium/cart.json`.
-
----
-
-Ensure `cdc-cart` is present.
+Inspect `/opt/data/debezium/cart.json` first to locate the drifted setting. Update the line so it enforces `cdc-cart` without deleting the rest of the file.

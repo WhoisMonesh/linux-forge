@@ -1,3 +1,7 @@
 # dbt Analytics SQL Model: img (dbt)
 
-Author dbt table model selecting from `raw.img_events`.
+Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: img (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/img.sql`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/data/dbt/models/img.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.img_events`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

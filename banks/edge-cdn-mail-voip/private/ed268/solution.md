@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/suricata/rules
-cat <<'EOF' > /etc/suricata/rules/chat.rules
-alert tcp any any -> any 8919 (msg:"Probe chat"; sid:900020; rev:1;)
-EOF
+grep -n 'LEGACY_DRIFT_ED268' /etc/suricata/rules/chat.rules
+sed -i 's|LEGACY_DRIFT_ED268|Probe chat|g' /etc/suricata/rules/chat.rules
+cat /etc/suricata/rules/chat.rules
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/suricata/rules/chat.rules` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED268`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

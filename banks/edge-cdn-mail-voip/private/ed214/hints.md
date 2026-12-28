@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/cloudflared/conf.d/db.yml`.
-
----
-
-Ensure `db.edge.example.com` is present.
+Inspect `/etc/cloudflared/conf.d/db.yml` first to locate the drifted setting. Update the line so it enforces `db.edge.example.com` without deleting the rest of the file.
