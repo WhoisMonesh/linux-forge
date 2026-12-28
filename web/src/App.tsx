@@ -169,6 +169,8 @@ export function App() {
   const [checkMap, setCheckMap] = useState<Record<string, "correct" | "partial" | "failed">>({});
   const [hint, setHint] = useState("");
   const [solution, setSolution] = useState("");
+  const [runOut, setRunOut] = useState<{ stdout: string; stderr: string; exitCode: number } | null>(null);
+  const [runningSol, setRunningSol] = useState(false);
   const [liveCheck, setLiveCheck] = useState<QuestionResult | null>(null);
   const [rightTab, setRightTab] = useState<"terminal" | "system" | "ref">("terminal");
   const [sysOv, setSysOv] = useState<SystemOverview | null>(null);
@@ -291,6 +293,7 @@ export function App() {
     if (session.state !== "running" || !currentMeta) return;
     setHint("");
     setSolution("");
+    setRunOut(null);
     setLiveCheck(null);
     setNoteText(localStorage.getItem(`lf.note.${session.seed}.${currentMeta.id}`) || "");
     setViewed((prev) => new Set(prev).add(currentMeta.id));
@@ -677,8 +680,48 @@ export function App() {
                   )}
                   {solution && (
                     <div className="callout callout-ok">
-                      <strong>Solution</strong>
+                      <div className="row" style={{ marginBottom: "0.35rem" }}>
+                        <strong>Solution</strong>
+                        <div className="spacer" />
+                        <button
+                          className="btn btn-sm btn-primary"
+                          disabled={runningSol}
+                          onClick={() => {
+                            setRunningSol(true);
+                            api.runSolution(qDetail.id)
+                              .then((res) => {
+                                setRunOut({ stdout: res.stdout, stderr: res.stderr, exitCode: res.exitCode });
+                                if (res.result) {
+                                  setLiveCheck(res.result);
+                                  setCheckMap((m) => ({ ...m, [qDetail.id]: res.result.verdict }));
+                                }
+                                setToast(`Solution ran (exit ${res.exitCode})`);
+                              })
+                              .catch((e) => setToast(`Run failed: ${e.message}`))
+                              .finally(() => setRunningSol(false));
+                          }}
+                        >
+                          {runningSol ? "Running..." : "▶ Run & Verify"}
+                        </button>
+                        <button
+                          className="btn btn-sm"
+                          onClick={() => {
+                            const m = solution.match(/```bash\s*\n([\s\S]*?)```/);
+                            if (m) {
+                              setRightTab("terminal");
+                              setQuickCmd({ text: m[1].trim(), seq: Date.now() });
+                            }
+                          }}
+                        >
+                          Run in Terminal
+                        </button>
+                      </div>
                       <Markdown content={solution} />
+                      {runOut && (
+                        <pre style={{ background: "#070b10", color: "#e6edf3", padding: "0.65rem", borderRadius: 6, marginTop: "0.5rem", fontSize: 12, overflow: "auto", maxHeight: 200 }}>
+                          {`$ exit ${runOut.exitCode}\n${runOut.stdout}${runOut.stderr ? `\n[stderr]\n${runOut.stderr}` : ""}`.trim()}
+                        </pre>
+                      )}
                     </div>
                   )}
                   {liveCheck && (

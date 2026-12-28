@@ -1,13 +1,61 @@
 package server
 
 import (
+	"context"
 	"fmt"
 	"net/http"
 	"os/exec"
+	"regexp"
 	"sort"
 	"strconv"
 	"strings"
+
+	"linux-forge/internal/grader"
+	"linux-forge/internal/session"
 )
+
+var solBashBlockRe = regexp.MustCompile("(?s)```bash\\s*\\n(.*?)```")
+
+func (s *Server) handleRunSolution(w http.ResponseWriter, r *http.Request) {
+	snap := s.sessions.Snapshot()
+	if !snap.HelpAllowed() {
+		writeErr(w, http.StatusForbidden, session.ErrHelpLocked.Error())
+		return
+	}
+	qid := r.PathValue("id")
+	b, ok := s.banks[snap.BankID]
+	if !ok {
+		writeErr(w, http.StatusNotFound, "bank not found")
+		return
+	}
+	sol, err := b.ReadSolution(qid, snap.Params[qid])
+	if err != nil {
+		writeErr(w, http.StatusNotFound, err.Error())
+		return
+	}
+	m := solBashBlockRe.FindStringSubmatch(sol)
+	if m == nil {
+		writeErr(w, http.StatusBadRequest, "no bash block in solution")
+		return
+	}
+	cmd := strings.TrimSpace(m[1])
+	stdout, stderr, exitCode := s.sandbox.RunAsRoot(cmd)
+	res := grader.Grade(context.Background(), b, []string{qid}, grader.Options{
+		Workers: 1, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
+		Mode: string(snap.Mode), Seed: snap.Seed,
+	})
+	var qr any
+	if len(res.Questions) > 0 {
+		qr = res.Questions[0]
+	}
+	writeJSON(w, http.StatusOK, map[string]any{
+		"command":  cmd,
+		"stdout":   stdout,
+		"stderr":   stderr,
+		"exitCode": exitCode,
+		"result":   qr,
+	})
+}
 
 func detectRuntimes() []string {
 	var found []string

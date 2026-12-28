@@ -200,6 +200,8 @@ export const api = {
   answer: (id: string, selected: number[]) =>
     req<{ ok: boolean }>(`/api/questions/${id}/answer`, { method: "PUT", body: JSON.stringify({ selected }) }),
   checkOne: (id: string) => req<QuestionResult>(`/api/questions/${id}/check`, { method: "POST" }),
+  runSolution: (id: string) =>
+    req<{ command: string; stdout: string; stderr: string; exitCode: number; result: QuestionResult }>(`/api/questions/${id}/run-solution`, { method: "POST" }),
   checkAll: () => req<Results>("/api/questions/check-all", { method: "POST" }),
   resetOne: (id: string) => req<{ ok: boolean }>(`/api/questions/${id}/reset`, { method: "POST" }),
   results: () => req<Results>("/api/results"),

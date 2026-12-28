@@ -80,7 +80,12 @@ export function TerminalPane({ sessionSeed, quickCmd }: Props) {
   const sendCmd = (cmd: string) => {
     const ws = wsRef.current;
     if (ws && ws.readyState === WebSocket.OPEN) {
-      ws.send(cmd + "\r");
+      const normalized = cmd
+        .split(/\r?\n/)
+        .map((ln) => ln.trim())
+        .filter(Boolean)
+        .join("\r");
+      ws.send(normalized + "\r");
     }
   };
 

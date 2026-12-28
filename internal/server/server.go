@@ -133,6 +133,7 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("GET /api/questions/{id}/solution", s.handleSolution)
 	s.mux.HandleFunc("PUT /api/questions/{id}/answer", s.handleAnswer)
 	s.mux.HandleFunc("POST /api/questions/{id}/check", s.handleCheckOne)
+	s.mux.HandleFunc("POST /api/questions/{id}/run-solution", s.handleRunSolution)
 	s.mux.HandleFunc("POST /api/questions/check-all", s.handleCheckAll)
 	s.mux.HandleFunc("POST /api/questions/{id}/reset", s.handleResetOne)
 	s.mux.HandleFunc("GET /api/results", s.handleResults)
