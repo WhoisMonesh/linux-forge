@@ -83,6 +83,13 @@ ART
     done
   }
 
+  ver_ge() {
+    # Returns 0 if version $1 >= $2 (numeric dot comparison, e.g. 1.27.5 >= 1.24)
+    python3 -c 'import sys
+def p(v): return [int(x) for x in v.split(".")[:3] if x.isdigit()]
+sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null || return 0
+  }
+
   install_pkg() {
     local pkg="$1"
     if [ "$OS" = "Darwin" ]; then
@@ -95,8 +102,70 @@ ART
     elif command -v dnf >/dev/null 2>&1; then
       step "Installing ${pkg} via dnf..."
       run sudo dnf install -y "$pkg" </dev/null
+    elif command -v yum >/dev/null 2>&1; then
+      step "Installing ${pkg} via yum..."
+      run sudo yum install -y "$pkg" </dev/null
+    elif command -v pacman >/dev/null 2>&1; then
+      step "Installing ${pkg} via pacman..."
+      run sudo pacman -Sy --noconfirm "$pkg" </dev/null
+    elif command -v zypper >/dev/null 2>&1; then
+      step "Installing ${pkg} via zypper..."
+      run sudo zypper --non-interactive install "$pkg" </dev/null
     else
       fail "Missing required tool '${pkg}'. Please install it and re-run."
+    fi
+  }
+
+  ensure_go() {
+    local min_go="1.24"
+    if command -v go >/dev/null 2>&1; then
+      local gv
+      gv="$(go version | awk '{print $3}' | sed 's/^go//')"
+      if ver_ge "$gv" "$min_go"; then
+        ok "go ${gv} (requires >= ${min_go})"
+        return 0
+      fi
+      warn "go ${gv} is older than required >= ${min_go}; upgrading..."
+    fi
+    if [ "$OS" = "Darwin" ]; then
+      ensure_brew
+      run brew install go </dev/null || run brew upgrade go </dev/null
+    elif [ "$OS" = "Linux" ]; then
+      local garch="amd64"
+      case "$ARCH" in aarch64|arm64) garch="arm64" ;; esac
+      step "Installing Go 1.24.2 (${garch}) to /usr/local/go..."
+      run sh -c "curl -fsSL https://go.dev/dl/go1.24.2.linux-${garch}.tar.gz | sudo tar -C /usr/local -xz" </dev/null
+      export PATH="/usr/local/go/bin:$PATH"
+    fi
+    if [ "$DRY_RUN" -eq 0 ] && command -v go >/dev/null 2>&1; then
+      ok "go ready: $(go version)"
+    fi
+  }
+
+  ensure_node() {
+    local min_node="20"
+    if command -v node >/dev/null 2>&1 && command -v npm >/dev/null 2>&1; then
+      local nv
+      nv="$(node -v | sed 's/^v//')"
+      local nmajor="${nv%%.*}"
+      if [ "${nmajor:-0}" -ge "$min_node" ] 2>/dev/null; then
+        ok "node v${nv} + npm $(npm -v) (requires >= v${min_node})"
+        return 0
+      fi
+      warn "node v${nv} is older than required >= v${min_node}; upgrading..."
+    fi
+    if [ "$OS" = "Darwin" ]; then
+      ensure_brew
+      run brew install node </dev/null || run brew upgrade node </dev/null
+    elif command -v apt-get >/dev/null 2>&1; then
+      step "Installing Node.js 22 LTS via NodeSource..."
+      run sh -c "curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-get install -y nodejs" </dev/null
+    else
+      install_pkg nodejs
+      command -v npm >/dev/null 2>&1 || install_pkg npm
+    fi
+    if [ "$DRY_RUN" -eq 0 ] && command -v node >/dev/null 2>&1; then
+      ok "node ready: $(node -v) (npm $(npm -v))"
     fi
   }
 
@@ -193,13 +262,21 @@ ART
 
   step "Detected system: ${OS} (${ARCH}, ~${RAM_GB} GB RAM)"
 
+  step "Checking prerequisites"
+  command -v curl >/dev/null 2>&1 || install_pkg curl
+  ok "curl ready"
+  if [ "$OS" = "Darwin" ] && ! xcode-select -p >/dev/null 2>&1; then
+    warn "Xcode Command Line Tools missing — triggering install..."
+    run xcode-select --install </dev/null || true
+  fi
   command -v git >/dev/null 2>&1 || install_pkg git
-  ok "git found: $(git --version)"
-  command -v go >/dev/null 2>&1 || install_pkg go
-  ok "go found: $(go version)"
-  command -v node >/dev/null 2>&1 || install_pkg node
-  ok "node found: $(node -v)"
-  command -v python3 >/dev/null 2>&1 && ok "python3 found: $(python3 --version)" || warn "python3 optional (needed for './lf validate')"
+  ok "git ready: $(git --version)"
+  command -v python3 >/dev/null 2>&1 || install_pkg python3
+  if [ "$DRY_RUN" -eq 0 ] && command -v python3 >/dev/null 2>&1; then
+    ok "python3 ready: $(python3 --version)"
+  fi
+  ensure_go
+  ensure_node
 
   if [ -n "$RUNTIME" ]; then
     install_optional_runtime "$RUNTIME"

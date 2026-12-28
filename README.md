@@ -16,6 +16,17 @@
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-slate?style=flat-square" />
 </p>
 
+## Prerequisites (Auto-Installed by Scripts)
+
+| Tool | Requirement | Purpose |
+|---|---|---|
+| **Git** | Required | Clone/update repository |
+| **Go** | Required (`>= 1.24`) | Compile zero-dependency `lf-server` backend |
+| **Node.js + npm** | Required (`>= 20`) | Build React + `xterm.js` web UI |
+| **Python 3** | Recommended | Run `./lf validate` deep lab/uniqueness audit |
+| **curl** | Required | Fetch installer & health checks |
+| **Docker / OrbStack / Podman / Apple `container`** | **Optional** | **Not needed** for all 7,222 labs (built-in Root Sandbox runs natively). Only for optional `./lf docker-up` Ubuntu 24.04 node. |
+
 ## One-Command Install &amp; Launch
 
 ### macOS &amp; Linux (interactive: Built-in Sandbox / OrbStack / Docker Desktop / Apple `container`)

@@ -79,23 +79,47 @@ Step "Detected system: Windows ($arch, ~${ramGB} GB RAM)"
 
 if (Get-Command wsl -ErrorAction SilentlyContinue) { Ok "WSL available" }
 
-foreach ($spec in @(
-  @{ Cmd = "git";  Id = "Git.Git" },
-  @{ Cmd = "go";   Id = "GoLang.Go" },
-  @{ Cmd = "node"; Id = "OpenJS.NodeJS.LTS" }
-)) {
+Step "Checking prerequisites"
+function Refresh-EnvPath {
+  $env:Path = [System.Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path", "User")
+}
+
+$prereqs = @(
+  @{ Cmd = "git";    Id = "Git.Git";            Label = "Git for Windows";      Required = $true },
+  @{ Cmd = "go";     Id = "GoLang.Go";          Label = "Go (>= 1.24)";         Required = $true },
+  @{ Cmd = "node";   Id = "OpenJS.NodeJS.LTS";  Label = "Node.js LTS (>= 20)";  Required = $true },
+  @{ Cmd = "python"; Id = "Python.Python.3.12"; Label = "Python 3 (validator)"; Required = $false }
+)
+foreach ($spec in $prereqs) {
   if (-not (Get-Command $spec.Cmd -ErrorAction SilentlyContinue)) {
     if (Get-Command winget -ErrorAction SilentlyContinue) {
-      Step "Installing $($spec.Cmd) via winget..."
+      Step "Installing missing prerequisite: $($spec.Label) via winget..."
       Invoke-Step "winget install $($spec.Id)" {
         winget install --id $spec.Id -e --accept-package-agreements --accept-source-agreements
-        $env:Path = [System.Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path", "User")
+        Refresh-EnvPath
       }
+    } elseif ($spec.Required) {
+      throw "Missing required tool '$($spec.Label)'. Install it via winget ($($spec.Id)) or manually and re-run."
     } else {
-      throw "$($spec.Cmd) is required. Install $($spec.Id) and re-run."
+      Warn "Optional prerequisite '$($spec.Label)' not found — skipping."
+      continue
     }
   }
-  if (-not $DryRun) { Ok "$($spec.Cmd) ready" }
+  if (-not $DryRun -and (Get-Command $spec.Cmd -ErrorAction SilentlyContinue)) {
+    Ok "$($spec.Label) ready"
+  }
+}
+
+if (-not $DryRun -and (Get-Command node -ErrorAction SilentlyContinue)) {
+  $nodeVer = (node -v).TrimStart('v')
+  $nodeMajor = [int]($nodeVer.Split('.')[0])
+  if ($nodeMajor -lt 20) {
+    Warn "Node.js v$nodeVer is older than recommended v20+. Upgrading via winget..."
+    if (Get-Command winget -ErrorAction SilentlyContinue) {
+      winget upgrade --id OpenJS.NodeJS.LTS -e --accept-package-agreements --accept-source-agreements
+      Refresh-EnvPath
+    }
+  }
 }
 
 if ($Runtime) {

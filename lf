@@ -14,12 +14,28 @@ cd "$SCRIPT_DIR"
 cmd="${1:-help}"
 case "$cmd" in
   doctor)
-    echo "linux-forge preflight"
-    echo "os/arch : $(uname -s)/$(uname -m)"
-    echo "go      : $(go version 2>/dev/null || echo MISSING)"
-    echo "node    : $(node -v 2>/dev/null || echo MISSING)"
-    echo "python3 : $(python3 --version 2>/dev/null || echo optional)"
-    echo "docker  : $(docker --version 2>/dev/null || echo 'optional (built-in root sandbox runs with zero Docker!)')"
+    echo "linux-forge prerequisite check"
+    echo "──────────────────────────────"
+    printf "  %-12s : %s\n" "os/arch" "$(uname -s)/$(uname -m)"
+    chk() {
+      local label="$1" req="$2" cmd_out="$3"
+      if [ -n "$cmd_out" ]; then
+        printf "  [OK] %-7s : %s  (req: %s)\n" "$label" "$cmd_out" "$req"
+      else
+        printf "  [--] %-7s : MISSING  (req: %s)\n" "$label" "$req"
+      fi
+    }
+    chk "git"     "required" "$(git --version 2>/dev/null || true)"
+    chk "go"      ">= 1.24"  "$(go version 2>/dev/null || true)"
+    chk "node"    ">= 20"    "$(node -v 2>/dev/null || true)"
+    chk "npm"     "required" "$(npm -v 2>/dev/null || true)"
+    chk "python3" "validate" "$(python3 --version 2>/dev/null || true)"
+    chk "curl"    "required" "$(curl --version 2>/dev/null | head -n1 || true)"
+    if command -v docker >/dev/null 2>&1; then
+      printf "  [OK] %-7s : %s  (optional real Ubuntu container)\n" "docker" "$(docker --version)"
+    else
+      printf "  [OK] %-7s : not needed (built-in root sandbox active)\n" "docker"
+    fi
     ;;
   validate)
     python3 scripts/validate_all_labs.py
