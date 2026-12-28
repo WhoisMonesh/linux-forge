@@ -96,4 +96,20 @@ func TestSystemdLVMUFWPipesAndScripts(t *testing.T) {
 	if code != 0 || !strings.Contains(out, "item-c") {
 		t.Fatalf("script failed (%d): out=%q err=%q", code, out, e)
 	}
+
+	// PostgreSQL heredoc config creation
+	if d := detectHeredocDelim("cat <<'EOF' > /etc/postgresql/16/main/conf.d/jobs.conf"); d != "EOF" {
+		t.Fatalf("expected EOF delim, got %q", d)
+	}
+	if d := detectHeredocDelim("cat <<-END > /tmp/x"); d != "END" {
+		t.Fatalf("expected END delim, got %q", d)
+	}
+	sb.Exec(s, "mkdir -p /etc/postgresql/16/main/conf.d")
+	if _, e, code := sb.Exec(s, "cat <<'EOF' > /etc/postgresql/16/main/conf.d/jobs.conf\n# tuning for jobs\nmax_connections = 200\nshared_buffers = 1GB\nwork_mem = 16MB\nEOF"); code != 0 {
+		t.Fatalf("postgres heredoc failed (%d): %s", code, e)
+	}
+	cfg, err := sb.ReadFile("/etc/postgresql/16/main/conf.d/jobs.conf")
+	if err != nil || !strings.Contains(cfg, "max_connections = 200") || !strings.Contains(cfg, "work_mem = 16MB") {
+		t.Fatalf("unexpected jobs.conf: err=%v content=%q", err, cfg)
+	}
 }

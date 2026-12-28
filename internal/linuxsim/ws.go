@@ -90,9 +90,18 @@ func WSHandler(getSandbox func() (*Sandbox, string), allowed func() bool) http.H
 		cursor := 0
 		histIdx := -1
 		var savedLine string
+		heredocDelim := ""
+		var heredocBuf []string
+
+		activePrompt := func() string {
+			if heredocDelim != "" {
+				return "> "
+			}
+			return prompt()
+		}
 
 		redrawLine := func() {
-			p := prompt()
+			p := activePrompt()
 			moveLeft := len(line) - cursor
 			out := "\r\x1b[K" + p + string(line)
 			if moveLeft > 0 {
@@ -310,7 +319,7 @@ func WSHandler(getSandbox func() (*Sandbox, string), allowed func() bool) http.H
 					handleNanoInput(data)
 					continue
 				}
-				s := string(data)
+				s := strings.ReplaceAll(string(data), "\r\n", "\n")
 				// Arrow keys & special escape sequences
 				if s == "\x1b[A" { // Up history
 					sb.mu.Lock()
@@ -364,21 +373,49 @@ func WSHandler(getSandbox func() (*Sandbox, string), allowed func() bool) http.H
 				for _, ch := range s {
 					switch ch {
 					case '\r', '\n':
-						cmdStr := strings.TrimSpace(string(line))
+						cmdStr := string(line)
 						send("\n")
 						line = line[:0]
 						cursor = 0
 						histIdx = -1
-						if cmdStr != "" {
+
+						// If collecting a multi-line heredoc (e.g. cat <<'EOF' > file ... EOF)
+						if heredocDelim != "" {
+							heredocBuf = append(heredocBuf, cmdStr)
+							if strings.TrimSpace(cmdStr) == heredocDelim {
+								fullCmd := strings.Join(heredocBuf, "\n")
+								heredocDelim = ""
+								heredocBuf = nil
+								o, e, _ := sb.Exec(sess, fullCmd)
+								if o != "" {
+									send(o)
+								}
+								if e != "" {
+									send("\x1b[31m" + e + "\x1b[0m")
+								}
+							}
+							send(activePrompt())
+							break
+						}
+
+						trimmed := strings.TrimSpace(cmdStr)
+						if trimmed != "" {
 							sb.mu.Lock()
-							sb.state.History = append(sb.state.History, cmdStr)
+							sb.state.History = append(sb.state.History, trimmed)
 							if len(sb.state.History) > 200 {
 								sb.state.History = sb.state.History[len(sb.state.History)-200:]
 							}
 							sb.mu.Unlock()
 						}
+						// Detect start of a heredoc so pasted multi-line blocks execute atomically
+						if delim := detectHeredocDelim(trimmed); delim != "" {
+							heredocDelim = delim
+							heredocBuf = []string{trimmed}
+							send(activePrompt())
+							break
+						}
 						// Intercept interactive editors
-						if fields := strings.Fields(cmdStr); len(fields) > 0 && (fields[0] == "nano" || fields[0] == "vi" || fields[0] == "vim") {
+						if fields := strings.Fields(trimmed); len(fields) > 0 && (fields[0] == "nano" || fields[0] == "vi" || fields[0] == "vim") {
 							target := ""
 							if len(fields) > 1 {
 								target = fields[1]
@@ -386,12 +423,12 @@ func WSHandler(getSandbox func() (*Sandbox, string), allowed func() bool) http.H
 							openNano(target)
 							break
 						}
-						if cmdStr == "reset-lab" {
+						if trimmed == "reset-lab" {
 							_ = sb.Reset(sess.Hostname)
 							sess = sb.NewSession(startUser)
 							send("Sandbox reset to clean baseline.\n")
-						} else if cmdStr != "" {
-							o, e, _ := sb.Exec(sess, cmdStr)
+						} else if trimmed != "" {
+							o, e, _ := sb.Exec(sess, trimmed)
 							if o != "" {
 								send(o)
 							}
@@ -399,13 +436,15 @@ func WSHandler(getSandbox func() (*Sandbox, string), allowed func() bool) http.H
 								send("\x1b[31m" + e + "\x1b[0m")
 							}
 						}
-						send(prompt())
+						send(activePrompt())
 					case '\t':
 						complete()
 					case 0x03: // Ctrl+C
 						line = line[:0]
 						cursor = 0
-						send("^C\n" + prompt())
+						heredocDelim = ""
+						heredocBuf = nil
+						send("^C\n" + activePrompt())
 					case 0x0c: // Ctrl+L
 						send("\x1b[2J\x1b[H")
 						redrawLine()
@@ -445,6 +484,29 @@ func WSHandler(getSandbox func() (*Sandbox, string), allowed func() bool) http.H
 			}
 		}
 	})
+}
+
+func detectHeredocDelim(line string) string {
+	idx := strings.Index(line, "<<")
+	if idx < 0 {
+		return ""
+	}
+	// Ignore <<< here-strings
+	if idx+2 < len(line) && line[idx+2] == '<' {
+		return ""
+	}
+	after := strings.TrimSpace(line[idx+2:])
+	if after == "" {
+		return ""
+	}
+	tok := strings.Fields(after)[0]
+	tok = strings.TrimPrefix(tok, "-")
+	if (strings.HasPrefix(tok, "'") && strings.HasSuffix(tok, "'")) || (strings.HasPrefix(tok, "\"") && strings.HasSuffix(tok, "\"")) {
+		if len(tok) >= 2 {
+			tok = tok[1 : len(tok)-1]
+		}
+	}
+	return strings.TrimSpace(tok)
 }
 
 func computeAccept(key string) string {
