@@ -18,33 +18,33 @@
 
 ## One-Command Install &amp; Launch
 
-### macOS &amp; Linux
+### macOS &amp; Linux (interactive: Built-in Sandbox / OrbStack / Docker Desktop / Apple `container`)
 ```bash
 curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up
 ```
-*Local checkout:* `bash scripts/install.sh --auto-up`
+*(Flags: `--auto-up`, `--runtime=sandbox|orbstack|docker|apple-container|skip`, `--ref=<tag>`, `--dry-run`, `--uninstall`, `--remove-runtime`)*
 
-### Windows (PowerShell)
+### Windows (PowerShell — interactive: Built-in Sandbox / Docker Desktop / Rancher / Podman)
 ```powershell
 & ([scriptblock]::Create((irm https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.ps1))) -AutoUp
 ```
-*Local checkout:* `powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -AutoUp`
+*(Flags: `-AutoUp`, `-Runtime sandbox|docker|rancher|podman|skip`, `-Ref <tag>`, `-DryRun`, `-Uninstall`, `-RemoveRuntime`)*
 
-## Clean Uninstall
+## Complete Cleanup / Uninstall
+
+Removes `linux-forge`, CLI shims, `~/.linux-forge`, shell `PATH` entries, and optional Docker/OrbStack/Apple `container` runtimes:
 
 ### macOS &amp; Linux
 ```bash
-bash scripts/uninstall.sh                # interactive (backup history or remove all)
-bash scripts/uninstall.sh --keep-data    # backs up history.json & removes app
-bash scripts/uninstall.sh --remove-all   # removes app + .data/ completely
+curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/uninstall.sh | bash
 ```
+*(Flags: `-s -- --dry-run` · `-s -- --keep-runtime` · `-s -- --remove-runtime`)*
 
 ### Windows (PowerShell)
 ```powershell
-.\scripts\uninstall.ps1                  # interactive
-.\scripts\uninstall.ps1 -KeepData        # backs up history.json & removes app
-.\scripts\uninstall.ps1 -RemoveAll       # removes app + .data\ completely
+irm https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/uninstall.ps1 | iex
 ```
+*(Flags: `-DryRun` · `-KeepRuntime` · `-RemoveRuntime`)*
 
 ## 7,222 Completely Unique Labs Across 30 Tracks (Zero Duplicates)
 

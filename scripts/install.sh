@@ -1,126 +1,302 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# linux-forge installer for macOS and Linux
-# Usage:
-#   bash scripts/install.sh [--auto-up] [--ref=<branch-or-tag>] [--dir=<path>] [--dry-run]
-#   bash scripts/install.sh --uninstall
+# Wrap entire script in main() so bash parses the whole file before running,
+# preventing child commands (brew, git, go, npm, orbctl) from eating stdin under `curl | bash`.
+main() {
+  REPO_URL="${LINUX_FORGE_REPO:-https://github.com/WhoisMonesh/linux-forge.git}"
+  INSTALL_DIR="${LINUX_FORGE_HOME:-$HOME/.linux-forge}"
+  BIN_DIR="${LINUX_FORGE_BIN:-$HOME/.local/bin}"
+  REF="${LINUX_FORGE_REF:-main}"
+  AUTO_UP="${LINUX_FORGE_AUTO_UP:-0}"
+  RUNTIME="${LINUX_FORGE_RUNTIME:-}"
+  UNINSTALL=0
+  REMOVE_RUNTIME=0
+  DRY_RUN=0
 
-REPO_URL="${LINUX_FORGE_REPO:-https://github.com/WhoisMonesh/linux-forge.git}"
-INSTALL_DIR="${HOME}/.linux-forge"
-BIN_DIR="${HOME}/.local/bin"
-REF="main"
-AUTO_UP=0
-DRY_RUN=0
+  for arg in "$@"; do
+    case "$arg" in
+      --auto-up) AUTO_UP=1 ;;
+      --dry-run) DRY_RUN=1 ;;
+      --uninstall) UNINSTALL=1 ;;
+      --remove-runtime) REMOVE_RUNTIME=1 ;;
+      --runtime=*) RUNTIME="${arg#--runtime=}" ;;
+      --ref=*) REF="${arg#--ref=}" ;;
+      --help|-h)
+        cat <<'USAGE'
+usage: install.sh [options]
+  --runtime=sandbox|orbstack|docker|apple-container|skip   Runtime mode (default: sandbox, zero Docker needed)
+  --auto-up                                                Build & start linux-forge immediately after install
+  --ref=<branch|tag>                                       Git ref/tag to install (default: main)
+  --dry-run                                                Preview actions without modifying the system
+  --uninstall                                              Remove linux-forge cleanly
+  --remove-runtime                                         With --uninstall, also remove OrbStack/Docker/Apple container
+USAGE
+        exit 0
+        ;;
+    esac
+  done
 
-for arg in "$@"; do
-  case "$arg" in
-    --auto-up) AUTO_UP=1 ;;
-    --dry-run) DRY_RUN=1 ;;
-    --ref=*) REF="${arg#*=}" ;;
-    --dir=*) INSTALL_DIR="${arg#*=}" ;;
-    --uninstall)
-      exec bash "$(dirname "${BASH_SOURCE[0]}")/uninstall.sh"
-      ;;
-    -h|--help)
-      echo "Usage: install.sh [--auto-up] [--ref=<tag|branch>] [--dir=<path>] [--dry-run] [--uninstall]"
-      exit 0
-      ;;
-  esac
-done
+  GREEN='\033[32m'
+  CYAN='\033[36m'
+  YELLOW='\033[33m'
+  RED='\033[31m'
+  BOLD='\033[1m'
+  RESET='\033[0m'
 
-run() {
-  if [ "$DRY_RUN" -eq 1 ]; then
-    echo "[dry-run] $*"
-  else
-    "$@"
+  print_banner() {
+    printf "%b" "${GREEN}"
+    cat <<'ART'
+  _ _                        __                      
+ | (_)_ __  _   ___  __     / _| ___  _ __ __ _  ___ 
+ | | | '_ \| | | \ \/ /____| |_ / _ \| '__/ _` |/ _ \
+ | | | | | | |_| |>  <_____|  _| (_) | | | (_| |  __/
+ |_|_|_| |_|\__,_/_/\_\    |_|  \___/|_|  \__, |\___|
+                                          |___/      
+ART
+    printf "%b" "${RESET}"
+    printf "  %bAutomated Installer%b  |  7,222 Unique Labs · 30 Tracks · 7 Roadmaps\n" "${BOLD}" "${RESET}"
+    printf "  %s\n\n" "https://github.com/WhoisMonesh/linux-forge"
+  }
+
+  run() {
+    if [ "$DRY_RUN" -eq 1 ]; then
+      printf "  %b[dry-run]%b %s\n" "${YELLOW}" "${RESET}" "$*"
+    else
+      "$@"
+    fi
+  }
+
+  step() { printf "%b==>%b %b%s%b\n" "${CYAN}" "${RESET}" "${BOLD}" "$1" "${RESET}"; }
+  ok()   { printf "  %b✓%b %s\n" "${GREEN}" "${RESET}" "$1"; }
+  warn() { printf "  %b!%b %s\n" "${YELLOW}" "${RESET}" "$1"; }
+  fail() { printf "  %b✗%b %s\n" "${RED}" "${RESET}" "$1" >&2; exit 1; }
+
+  ensure_brew() {
+    if command -v brew >/dev/null 2>&1; then
+      return 0
+    fi
+    step "Installing Homebrew..."
+    run /bin/bash -c 'NONINTERACTIVE=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"' </dev/null
+    for b in /opt/homebrew/bin /usr/local/bin; do
+      [ -x "$b/brew" ] && export PATH="$b:$PATH"
+    done
+  }
+
+  install_pkg() {
+    local pkg="$1"
+    if [ "$OS" = "Darwin" ]; then
+      ensure_brew
+      step "Installing ${pkg} via Homebrew..."
+      run brew install "$pkg" </dev/null
+    elif command -v apt-get >/dev/null 2>&1; then
+      step "Installing ${pkg} via apt-get..."
+      run sudo apt-get update -qq && run sudo apt-get install -y "$pkg" </dev/null
+    elif command -v dnf >/dev/null 2>&1; then
+      step "Installing ${pkg} via dnf..."
+      run sudo dnf install -y "$pkg" </dev/null
+    else
+      fail "Missing required tool '${pkg}'. Please install it and re-run."
+    fi
+  }
+
+  wait_for_docker() {
+    local tries="${1:-45}"
+    for _ in $(seq 1 "$tries"); do
+      if [ -S /var/run/docker.sock ] || [ -S "$HOME/.docker/run/docker.sock" ] || [ -S "$HOME/.orbstack/run/docker.sock" ]; then
+        docker info >/dev/null 2>&1 && return 0
+      fi
+      sleep 2
+    done
+    return 1
+  }
+
+  install_optional_runtime() {
+    local choice="$1"
+    case "$choice" in
+      sandbox|skip|"")
+        ok "Using built-in isolated Root Linux Sandbox (zero Docker required)"
+        ;;
+      orbstack)
+        [ "$OS" = "Darwin" ] || fail "OrbStack is macOS-only. Use --runtime=docker on Linux."
+        ensure_brew
+        step "Installing OrbStack (optional real Ubuntu 24.04 container profile)..."
+        run brew install --cask orbstack </dev/null
+        export PATH="$HOME/.orbstack/bin:$PATH"
+        run orbctl start >/dev/null 2>&1 </dev/null || open -a OrbStack >/dev/null 2>&1 || true
+        if [ "$DRY_RUN" -eq 0 ] && wait_for_docker 45; then
+          ok "OrbStack & Docker engine ready"
+        else
+          warn "OrbStack setup continuing in background; built-in sandbox still works immediately."
+        fi
+        ;;
+      docker)
+        if [ "$OS" = "Darwin" ]; then
+          ensure_brew
+          step "Installing Docker Desktop (optional real Linux container profile)..."
+          run brew install --cask docker-desktop </dev/null || run brew install --cask docker </dev/null
+          open -a Docker >/dev/null 2>&1 || true
+          if [ "$DRY_RUN" -eq 0 ] && wait_for_docker 60; then
+            ok "Docker Desktop engine ready"
+          else
+            warn "Finish Docker Desktop first-run setup; built-in sandbox still works immediately."
+          fi
+        elif [ "$OS" = "Linux" ]; then
+          step "Installing Docker Engine via get.docker.com..."
+          run sh -c "curl -fsSL https://get.docker.com | sh" </dev/null
+          ok "Docker Engine installed"
+        fi
+        ;;
+      apple-container)
+        [ "$OS" = "Darwin" ] && [ "$ARCH" = "arm64" ] || fail "Apple container requires macOS Apple Silicon (arm64)."
+        ensure_brew
+        step "Installing Apple container CLI..."
+        run brew install container </dev/null
+        run container system start </dev/null >/dev/null 2>&1 || true
+        ok "Apple container ready"
+        ;;
+      *)
+        fail "Unknown --runtime value: $choice (expected: sandbox, orbstack, docker, apple-container, skip)"
+        ;;
+    esac
+  }
+
+  print_banner
+
+  if [ "$UNINSTALL" -eq 1 ]; then
+    if [ "$REMOVE_RUNTIME" -eq 1 ]; then
+      exec bash "$INSTALL_DIR/scripts/uninstall.sh" --remove-runtime
+    else
+      exec bash "$INSTALL_DIR/scripts/uninstall.sh"
+    fi
   fi
-}
 
-log() { printf '\033[32m[linux-forge]\033[0m %s\n' "$*"; }
-warn() { printf '\033[33m[warn]\033[0m %s\n' "$*"; }
-die() { printf '\033[31m[error]\033[0m %s\n' "$*" >&2; exit 1; }
+  for p in "$HOME/.orbstack/bin" "/opt/homebrew/bin" "/usr/local/bin" "$BIN_DIR"; do
+    if [ -d "$p" ]; then
+      case ":$PATH:" in
+        *":$p:"*) ;;
+        *) export PATH="$p:$PATH" ;;
+      esac
+    fi
+  done
 
-OS="$(uname -s)"
-ARCH="$(uname -m)"
-log "Detected ${OS}/${ARCH}"
-
-# Ensure Homebrew / local bins are discoverable
-for p in "/opt/homebrew/bin" "/usr/local/bin" "${HOME}/.local/bin"; do
-  [ -d "$p" ] && case ":$PATH:" in *":$p:"*) ;; *) export PATH="$p:$PATH" ;; esac
-done
-
-# Check prerequisites (Go, Node, Python3, Git)
-has() { command -v "$1" >/dev/null 2>&1; }
-
-install_hint() {
-  local pkg="$1"
-  if [ "$OS" = "Darwin" ] && has brew; then
-    log "Installing ${pkg} via Homebrew..."
-    run brew install "$pkg"
-  elif [ "$OS" = "Linux" ] && has apt-get; then
-    log "Installing ${pkg} via apt-get..."
-    run sudo apt-get update -qq && run sudo apt-get install -y "$pkg"
-  else
-    die "Missing required tool '${pkg}'. Please install it and re-run."
-  fi
-}
-
-has git || install_hint git
-has go || install_hint go
-has node || install_hint node
-has python3 || warn "python3 not found (optional; needed for './lf validate')"
-
-if [ -d "${INSTALL_DIR}/.git" ]; then
-  log "Updating existing install in ${INSTALL_DIR} (${REF})..."
-  run git -C "$INSTALL_DIR" fetch --all --tags
-  run git -C "$INSTALL_DIR" checkout "$REF"
-  run git -C "$INSTALL_DIR" pull --ff-only origin "$REF" || true
-elif [ -f "$(pwd)/lf" ] && [ -d "$(pwd)/banks" ]; then
-  log "Installing from local checkout: $(pwd)"
-  if [ "$(pwd)" != "$INSTALL_DIR" ]; then
-    run mkdir -p "$INSTALL_DIR"
-    run cp -R "$(pwd)/." "$INSTALL_DIR/"
-  fi
-else
-  log "Cloning ${REPO_URL} (${REF}) into ${INSTALL_DIR}..."
-  run git clone --branch "$REF" --depth 1 "$REPO_URL" "$INSTALL_DIR"
-fi
-
-if [ "$DRY_RUN" -eq 0 ]; then
-  cd "$INSTALL_DIR"
-  chmod +x lf scripts/*.sh 2>/dev/null || true
-  if has python3; then
-    log "Validating all labs..."
-    ./lf validate
-  fi
-  log "Building Go server (zero external deps) & React/xterm.js UI..."
-  mkdir -p bin
-  go build -o bin/lf-server ./cmd/lf-server
-  (cd web && npm install --no-audit --no-fund && npm run build)
-fi
-
-run mkdir -p "$BIN_DIR"
-run ln -sfn "${INSTALL_DIR}/lf" "${BIN_DIR}/linux-forge"
-log "Linked command: ${BIN_DIR}/linux-forge -> ${INSTALL_DIR}/lf"
-
-case ":$PATH:" in
-  *":${BIN_DIR}:"*) ;;
-  *) warn "Add '${BIN_DIR}' to your PATH to run 'linux-forge' from anywhere." ;;
-esac
-
-log "Installation complete!"
-if [ "$AUTO_UP" -eq 1 ] && [ "$DRY_RUN" -eq 0 ]; then
-  log "Launching linux-forge at http://localhost:8091 ..."
+  OS="$(uname -s)"
+  ARCH="$(uname -m)"
+  RAM_GB="?"
   if [ "$OS" = "Darwin" ]; then
-    (sleep 2 && open "http://localhost:8091") >/dev/null 2>&1 &
-  elif has xdg-open; then
-    (sleep 2 && xdg-open "http://localhost:8091") >/dev/null 2>&1 &
+    BYTES=$(sysctl -n hw.memsize 2>/dev/null || echo 0)
+    [ "$BYTES" -gt 0 ] && RAM_GB=$((BYTES / 1024 / 1024 / 1024))
+  elif [ -r /proc/meminfo ]; then
+    KB=$(awk '/MemTotal:/ {print $2}' /proc/meminfo)
+    [ "${KB:-0}" -gt 0 ] && RAM_GB=$((KB / 1024 / 1024))
   fi
-  exec "${INSTALL_DIR}/lf" up
-else
-  echo ""
-  echo "  Start anytime with:   linux-forge up"
-  echo "  Open in browser:      http://localhost:8091"
-  echo "  Uninstall cleanly:    bash ${INSTALL_DIR}/scripts/uninstall.sh"
-fi
+
+  step "Detected system: ${OS} (${ARCH}, ~${RAM_GB} GB RAM)"
+
+  command -v git >/dev/null 2>&1 || install_pkg git
+  ok "git found: $(git --version)"
+  command -v go >/dev/null 2>&1 || install_pkg go
+  ok "go found: $(go version)"
+  command -v node >/dev/null 2>&1 || install_pkg node
+  ok "node found: $(node -v)"
+  command -v python3 >/dev/null 2>&1 && ok "python3 found: $(python3 --version)" || warn "python3 optional (needed for './lf validate')"
+
+  if [ -n "$RUNTIME" ]; then
+    install_optional_runtime "$RUNTIME"
+  elif [ "$DRY_RUN" -eq 0 ] && [ -r /dev/tty ]; then
+    echo ""
+    printf "  %bChoose execution runtime:%b\n" "${BOLD}" "${RESET}"
+    printf "    1) Built-in Root Sandbox  %b(Recommended — instant, zero Docker, all 7,222 labs)%b\n" "${GREEN}" "${RESET}"
+    if [ "$OS" = "Darwin" ]; then
+      printf "    2) + OrbStack             (Optional real Ubuntu 24.04 container)\n"
+      printf "    3) + Docker Desktop       (Optional real Ubuntu 24.04 container)\n"
+      if [ "$ARCH" = "arm64" ]; then
+        printf "    4) + Apple container CLI  (macOS 26+ native micro-VM)\n"
+      fi
+    else
+      printf "    2) + Docker Engine        (Optional real Ubuntu 24.04 container)\n"
+    fi
+    printf "  Select [1-4] (default 1): "
+    read -r pick </dev/tty || pick="1"
+    case "${pick:-1}" in
+      2) if [ "$OS" = "Darwin" ]; then install_optional_runtime "orbstack"; else install_optional_runtime "docker"; fi ;;
+      3) install_optional_runtime "docker" ;;
+      4) install_optional_runtime "apple-container" ;;
+      *) install_optional_runtime "sandbox" ;;
+    esac
+  else
+    ok "Using built-in isolated Root Linux Sandbox (zero Docker required)"
+  fi
+
+  # Clone or update linux-forge (or install from local checkout when present)
+  step "Installing linux-forge (${REF}) into ${INSTALL_DIR}"
+  if [ -d "$INSTALL_DIR/.git" ]; then
+    run git -C "$INSTALL_DIR" fetch --tags origin </dev/null
+    run git -C "$INSTALL_DIR" checkout -q "$REF" 2>/dev/null || run git -C "$INSTALL_DIR" checkout -q main
+    run git -C "$INSTALL_DIR" pull --ff-only origin "$REF" 2>/dev/null || true
+    ok "Updated existing installation"
+  elif [ -f "$(pwd)/lf" ] && [ -d "$(pwd)/banks" ]; then
+    if [ "$(pwd)" != "$INSTALL_DIR" ]; then
+      run mkdir -p "$INSTALL_DIR"
+      run cp -R "$(pwd)/." "$INSTALL_DIR/"
+    fi
+    ok "Installed from local checkout"
+  else
+    run git clone --depth 1 --branch "$REF" "$REPO_URL" "$INSTALL_DIR" </dev/null 2>/dev/null \
+      || run git clone --depth 1 "$REPO_URL" "$INSTALL_DIR" </dev/null
+    ok "Cloned repository"
+  fi
+
+  if [ "$DRY_RUN" -eq 0 ]; then
+    chmod +x "$INSTALL_DIR/lf" "$INSTALL_DIR/scripts/"*.sh 2>/dev/null || true
+    if command -v python3 >/dev/null 2>&1; then
+      step "Validating all 7,222 labs & uniqueness"
+      (cd "$INSTALL_DIR" && ./lf validate)
+    fi
+    step "Building Go backend & React + xterm.js UI"
+    (cd "$INSTALL_DIR" && mkdir -p bin && go build -o bin/lf-server ./cmd/lf-server && (cd web && npm install --no-audit --no-fund && npm run build))
+    ok "Built bin/lf-server and web/dist"
+  fi
+
+  run mkdir -p "$BIN_DIR"
+  run ln -sf "$INSTALL_DIR/lf" "$BIN_DIR/linux-forge"
+  ok "Linked ${BIN_DIR}/linux-forge -> ${INSTALL_DIR}/lf"
+
+  # Persist PATH in shell profile
+  PROFILE_FILE="$HOME/.bashrc"
+  if [ "$OS" = "Darwin" ] || [ "$(basename "${SHELL:-}")" = "zsh" ]; then
+    PROFILE_FILE="$HOME/.zprofile"
+  fi
+  if ! grep -Fq "$BIN_DIR" "$PROFILE_FILE" 2>/dev/null; then
+    if [ "$DRY_RUN" -eq 1 ]; then
+      printf "  %b[dry-run]%b add %s to %s\n" "${YELLOW}" "${RESET}" "$BIN_DIR" "$PROFILE_FILE"
+    else
+      {
+        echo ""
+        echo "# linux-forge CLI"
+        echo "export PATH=\"$BIN_DIR:\$PATH\""
+      } >> "$PROFILE_FILE"
+      ok "Added ${BIN_DIR} to ${PROFILE_FILE}"
+    fi
+  fi
+
+  if [ "$AUTO_UP" -eq 1 ] && [ "$DRY_RUN" -eq 0 ]; then
+    step "Auto-starting linux-forge (--auto-up) at http://localhost:8091"
+    if [ "$OS" = "Darwin" ]; then
+      (sleep 2 && open "http://localhost:8091") >/dev/null 2>&1 &
+    elif command -v xdg-open >/dev/null 2>&1; then
+      (sleep 2 && xdg-open "http://localhost:8091") >/dev/null 2>&1 &
+    fi
+    exec "$BIN_DIR/linux-forge" up
+  fi
+
+  printf "\n%bInstallation complete!%b\n\n" "${GREEN}${BOLD}" "${RESET}"
+  printf "  Run now:\n"
+  printf "    %blinux-forge doctor%b\n" "${CYAN}" "${RESET}"
+  printf "    %blinux-forge validate%b\n" "${CYAN}" "${RESET}"
+  printf "    %blinux-forge up%b\n" "${CYAN}" "${RESET}"
+  printf "    %bhttp://localhost:8091%b\n\n" "${BOLD}" "${RESET}"
+  printf "  (Open a new terminal tab if 'linux-forge' isn't on PATH yet.)\n"
+}
+
+main "$@"

@@ -1,94 +1,251 @@
-# linux-forge installer for Windows (PowerShell)
-# Usage:
-#   .\scripts\install.ps1 [-AutoUp] [-Ref main] [-InstallDir "$env:USERPROFILE\.linux-forge"] [-DryRun]
-
-param(
+﻿param(
+  [string]$Ref = "main",
+  [ValidateSet("", "sandbox", "docker", "rancher", "podman", "skip")]
+  [string]$Runtime = "",
   [switch]$AutoUp,
   [switch]$DryRun,
-  [string]$Ref = "main",
-  [string]$InstallDir = (Join-Path $env:USERPROFILE ".linux-forge")
+  [switch]$Uninstall,
+  [switch]$RemoveRuntime
 )
 
 $ErrorActionPreference = "Stop"
+
 $RepoUrl = if ($env:LINUX_FORGE_REPO) { $env:LINUX_FORGE_REPO } else { "https://github.com/WhoisMonesh/linux-forge.git" }
+$InstallDir = if ($env:LINUX_FORGE_HOME) { $env:LINUX_FORGE_HOME } else { Join-Path $HOME ".linux-forge" }
+$BinDir = if ($env:LINUX_FORGE_BIN) { $env:LINUX_FORGE_BIN } else { Join-Path $HOME ".local\bin" }
 
-function Write-LF([string]$Msg) { Write-Host "[linux-forge] $Msg" -ForegroundColor Green }
-function Exec-OrDry([scriptblock]$Action, [string]$Desc) {
-  if ($DryRun) { Write-Host "[dry-run] $Desc" -ForegroundColor Yellow } else { & $Action }
+Write-Host @'
+  _ _                        __                      
+ | (_)_ __  _   ___  __     / _| ___  _ __ __ _  ___ 
+ | | | '_ \| | | \ \/ /____| |_ / _ \| '__/ _` |/ _ \
+ | | | | | | |_| |>  <_____|  _| (_) | | | (_| |  __/
+ |_|_|_| |_|\__,_/_/\_\    |_|  \___/|_|  \__, |\___|
+                                          |___/      
+'@ -ForegroundColor Green
+Write-Host "  Automated Installer (Windows)  |  7,222 Unique Labs · 30 Tracks · 7 Roadmaps" -ForegroundColor White
+Write-Host "  https://github.com/WhoisMonesh/linux-forge`n" -ForegroundColor DarkGray
+
+function Step([string]$Msg) { Write-Host "==> $Msg" -ForegroundColor Cyan }
+function Ok([string]$Msg)   { Write-Host "  ✓ $Msg" -ForegroundColor Green }
+function Warn([string]$Msg) { Write-Host "  ! $Msg" -ForegroundColor Yellow }
+function Invoke-Step([string]$Label, [scriptblock]$Action) {
+  if ($DryRun) { Write-Host "  [dry-run] $Label" -ForegroundColor Yellow } else { & $Action }
 }
 
-Write-LF "Detected Windows ($([System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture))"
+if ($Uninstall) {
+  $uScript = Join-Path $InstallDir "scripts\uninstall.ps1"
+  if (Test-Path $uScript) {
+    if ($RemoveRuntime) { & $uScript -RemoveRuntime } else { & $uScript }
+  } else {
+    Warn "uninstall.ps1 not found at $uScript. Run:"
+    Write-Host "  irm https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/uninstall.ps1 | iex"
+  }
+  exit 0
+}
 
-foreach ($tool in @("git", "go", "node")) {
-  if (-not (Get-Command $tool -ErrorAction SilentlyContinue)) {
-    throw "Missing required tool '$tool'. Install it via winget (e.g. winget install GoLang.Go / OpenJS.NodeJS.LTS / Git.Git) and re-run."
+function Install-OptionalRuntime([string]$Choice) {
+  $hasWinget = [bool](Get-Command winget -ErrorAction SilentlyContinue)
+  switch ($Choice) {
+    "docker" {
+      if (-not $hasWinget) { Warn "winget not found. Download Docker Desktop manually."; return }
+      Step "Installing Docker Desktop via winget (optional real Ubuntu 24.04 container)..."
+      Invoke-Step "winget install Docker.DockerDesktop" {
+        winget install --id Docker.DockerDesktop -e --accept-package-agreements --accept-source-agreements
+      }
+    }
+    "rancher" {
+      if (-not $hasWinget) { Warn "winget not found. Download Rancher Desktop manually."; return }
+      Step "Installing Rancher Desktop via winget..."
+      Invoke-Step "winget install suse.RancherDesktop" {
+        winget install --id suse.RancherDesktop -e --accept-package-agreements --accept-source-agreements
+      }
+    }
+    "podman" {
+      if (-not $hasWinget) { Warn "winget not found. Download Podman Desktop manually."; return }
+      Step "Installing Podman Desktop via winget..."
+      Invoke-Step "winget install RedHat.Podman-Desktop" {
+        winget install --id RedHat.Podman-Desktop -e --accept-package-agreements --accept-source-agreements
+      }
+    }
+    default {
+      Ok "Using built-in isolated Root Linux Sandbox (zero Docker required)"
+    }
   }
 }
 
-$hasPython = [bool](Get-Command python -ErrorAction SilentlyContinue)
+$arch = [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture
+$ramGB = [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB)
+Step "Detected system: Windows ($arch, ~${ramGB} GB RAM)"
 
+if (Get-Command wsl -ErrorAction SilentlyContinue) { Ok "WSL available" }
+
+foreach ($spec in @(
+  @{ Cmd = "git";  Id = "Git.Git" },
+  @{ Cmd = "go";   Id = "GoLang.Go" },
+  @{ Cmd = "node"; Id = "OpenJS.NodeJS.LTS" }
+)) {
+  if (-not (Get-Command $spec.Cmd -ErrorAction SilentlyContinue)) {
+    if (Get-Command winget -ErrorAction SilentlyContinue) {
+      Step "Installing $($spec.Cmd) via winget..."
+      Invoke-Step "winget install $($spec.Id)" {
+        winget install --id $spec.Id -e --accept-package-agreements --accept-source-agreements
+        $env:Path = [System.Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path", "User")
+      }
+    } else {
+      throw "$($spec.Cmd) is required. Install $($spec.Id) and re-run."
+    }
+  }
+  if (-not $DryRun) { Ok "$($spec.Cmd) ready" }
+}
+
+if ($Runtime) {
+  Install-OptionalRuntime $Runtime
+} elseif (-not $DryRun) {
+  Write-Host "`n  Choose execution runtime:" -ForegroundColor White
+  Write-Host "    1) Built-in Root Sandbox  (Recommended — instant, zero Docker, all 7,222 labs)" -ForegroundColor Green
+  Write-Host "    2) + Docker Desktop       (Optional real Ubuntu 24.04 container)"
+  Write-Host "    3) + Rancher Desktop      (Optional open-source container engine)"
+  Write-Host "    4) + Podman Desktop       (Optional daemonless container engine)"
+  $pick = Read-Host "  Select [1-4] (default 1)"
+  switch ($pick) {
+    "2" { Install-OptionalRuntime "docker" }
+    "3" { Install-OptionalRuntime "rancher" }
+    "4" { Install-OptionalRuntime "podman" }
+    default { Install-OptionalRuntime "sandbox" }
+  }
+}
+
+Step "Installing linux-forge ($Ref) into $InstallDir"
 if (Test-Path (Join-Path $InstallDir ".git")) {
-  Write-LF "Updating existing installation at $InstallDir ($Ref)..."
-  Exec-OrDry { git -C $InstallDir fetch --all --tags } "git fetch"
-  Exec-OrDry { git -C $InstallDir checkout $Ref } "git checkout $Ref"
-  Exec-OrDry { git -C $InstallDir pull --ff-only origin $Ref } "git pull"
-} elseif ((Test-Path ".\lf") -and (Test-Path ".\banks")) {
-  Write-LF "Installing from local checkout: $(Get-Location)"
-  if ((Get-Location).Path -ne $InstallDir) {
-    Exec-OrDry { New-Item -ItemType Directory -Force -Path $InstallDir | Out-Null } "mkdir $InstallDir"
-    Exec-OrDry { Copy-Item -Recurse -Force ".\*" $InstallDir } "copy repo to $InstallDir"
+  Invoke-Step "Update existing clone" {
+    git -C $InstallDir fetch --tags origin
+    git -C $InstallDir checkout -q $Ref 2>$null
+    if ($LASTEXITCODE -ne 0) { git -C $InstallDir checkout -q main }
+    git -C $InstallDir pull --ff-only origin $Ref 2>$null
   }
+  Ok "Updated existing installation"
+} elseif ((Test-Path ".\lf") -and (Test-Path ".\banks")) {
+  if ((Get-Location).Path -ne $InstallDir) {
+    Invoke-Step "Copy local checkout to $InstallDir" {
+      New-Item -ItemType Directory -Force -Path $InstallDir | Out-Null
+      Copy-Item -Recurse -Force ".\*" $InstallDir
+    }
+  }
+  Ok "Installed from local checkout"
 } else {
-  Write-LF "Cloning $RepoUrl ($Ref) into $InstallDir..."
-  Exec-OrDry { git clone --branch $Ref --depth 1 $RepoUrl $InstallDir } "git clone"
+  Invoke-Step "git clone $RepoUrl" {
+    git clone --depth 1 --branch $Ref $RepoUrl $InstallDir 2>$null
+    if ($LASTEXITCODE -ne 0) { git clone --depth 1 $RepoUrl $InstallDir }
+  }
+  Ok "Cloned repository"
 }
 
 if (-not $DryRun) {
   Push-Location $InstallDir
   try {
-    if ($hasPython -and (Test-Path "scripts\validate_all_labs.py")) {
-      Write-LF "Validating all labs..."
+    if ((Get-Command python -ErrorAction SilentlyContinue) -and (Test-Path "scripts\validate_all_labs.py")) {
+      Step "Validating all 7,222 labs & uniqueness"
       python scripts\validate_all_labs.py
     }
-    Write-LF "Building lf-server.exe (zero external Go deps)..."
+    Step "Building lf-server.exe (zero external Go deps) & React + xterm.js UI"
     New-Item -ItemType Directory -Force -Path "bin" | Out-Null
     go build -o bin\lf-server.exe .\cmd\lf-server
-
-    Write-LF "Building React + xterm.js UI..."
     Push-Location web
     try {
       npm install --no-audit --no-fund
       npm run build
-    } finally {
-      Pop-Location
-    }
-  } finally {
-    Pop-Location
-  }
+    } finally { Pop-Location }
+    Ok "Built bin\lf-server.exe and web\dist"
+  } finally { Pop-Location }
 }
 
-# Create convenient wrapper in %LOCALAPPDATA%\linux-forge\bin
-$BinDir = Join-Path $env:LOCALAPPDATA "linux-forge\bin"
-$Wrapper = Join-Path $BinDir "linux-forge.cmd"
-Exec-OrDry {
-  New-Item -ItemType Directory -Force -Path $BinDir | Out-Null
-  @"
+# Create native Windows CLI shim: linux-forge.cmd
+$shimPath = Join-Path $BinDir "linux-forge.cmd"
+Invoke-Step "Write CLI shim $shimPath" {
+  if (-not (Test-Path $BinDir)) { New-Item -ItemType Directory -Path $BinDir -Force | Out-Null }
+  $shimContent = @"
 @echo off
-cd /d "$InstallDir"
-bin\lf-server.exe -addr :8091 %*
-"@ | Set-Content -Path $Wrapper -Encoding ASCII
-} "write wrapper $Wrapper"
+setlocal
+set "LF_HOME=$InstallDir"
+cd /d "%LF_HOME%"
+if "%~1"=="up" (
+  start "" http://localhost:8091
+  bin\lf-server.exe -addr :8091
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="dev" (
+  bin\lf-server.exe -addr :8091
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="validate" (
+  python scripts\validate_all_labs.py
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="test" (
+  go test ./...
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="build" (
+  go build -o bin\lf-server.exe .\cmd\lf-server && pushd web && npm run build && popd
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="docker-up" (
+  docker compose -f deploy\linux\compose.yaml up -d --build
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="docker-down" (
+  docker compose -f deploy\linux\compose.yaml down --remove-orphans
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="reset-state" (
+  if exist .data rmdir /s /q .data
+  echo Cleared .data state
+  exit /b 0
+)
+if "%~1"=="uninstall" (
+  powershell -NoProfile -ExecutionPolicy Bypass -File "%LF_HOME%\scripts\uninstall.ps1" %2 %3
+  exit /b %ERRORLEVEL%
+)
+if "%~1"=="doctor" (
+  echo linux-forge preflight (Windows)
+  go version 2>nul || echo go     : MISSING
+  node -v 2>nul || echo node   : MISSING
+  python --version 2>nul || echo python : optional
+  docker version --format "docker : {{.Server.Version}}" 2>nul || echo docker : optional (built-in sandbox ready!)
+  exit /b 0
+)
+echo usage: linux-forge {doctor^|validate^|test^|build^|up^|dev^|docker-up^|docker-down^|reset-state^|uninstall [-DryRun] [-RemoveRuntime]}
+exit /b 1
+"@
+  Set-Content -Path $shimPath -Value $shimContent -Encoding ASCII
+}
+Ok "Created CLI shim: $shimPath"
 
-Write-LF "Installation complete!"
+# Add $BinDir to User PATH if missing
+$userPath = [System.Environment]::GetEnvironmentVariable("Path", "User")
+if (-not $userPath) { $userPath = "" }
+if ($userPath -notlike "*$BinDir*") {
+  Invoke-Step "Add $BinDir to User PATH" {
+    $newPath = if ($userPath.TrimEnd(';')) { "$($userPath.TrimEnd(';'));$BinDir" } else { $BinDir }
+    [System.Environment]::SetEnvironmentVariable("Path", $newPath, "User")
+    $env:Path = "$env:Path;$BinDir"
+  }
+  Ok "Added $BinDir to User PATH"
+}
+
 if ($AutoUp -and -not $DryRun) {
-  Write-LF "Starting linux-forge at http://localhost:8091 ..."
+  Step "Auto-starting linux-forge (-AutoUp) at http://localhost:8091"
   Start-Process "http://localhost:8091"
   Push-Location $InstallDir
   & ".\bin\lf-server.exe" -addr :8091
   Pop-Location
-} else {
-  Write-Host ""
-  Write-Host "  Start anytime:   $Wrapper"
-  Write-Host "  Open browser:    http://localhost:8091"
-  Write-Host "  Uninstall:       powershell -ExecutionPolicy Bypass -File $InstallDir\scripts\uninstall.ps1"
+  exit 0
 }
+
+Write-Host "`nInstallation complete!" -ForegroundColor Green
+Write-Host "`n  Run now:" -ForegroundColor White
+Write-Host "    linux-forge doctor" -ForegroundColor Cyan
+Write-Host "    linux-forge validate" -ForegroundColor Cyan
+Write-Host "    linux-forge up" -ForegroundColor Cyan
+Write-Host "    http://localhost:8091`n" -ForegroundColor White
+Write-Host "  (Open a new PowerShell window if 'linux-forge' isn't on PATH yet.)" -ForegroundColor DarkGray
