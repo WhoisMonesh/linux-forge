@@ -149,8 +149,40 @@ async function req<T>(url: string, init?: RequestInit): Promise<T> {
   return data as T;
 }
 
+export interface AuditEntry {
+  time: string;
+  user: string;
+  cwd: string;
+  command: string;
+  exitCode: number;
+}
+
+export interface LabFileInfo {
+  path: string;
+  size: number;
+  mode: string;
+  lines: number;
+}
+
+export interface SearchHit {
+  bankId: string;
+  bankTitle: string;
+  examType: string;
+  id: string;
+  title: string;
+  domain: string;
+  difficulty?: string;
+}
+
+export interface Recommendation {
+  bankId: string;
+  title: string;
+  reason: string;
+  avgPct: number;
+}
+
 export const api = {
-  info: () => req<{ name: string; version: string; profile: string; totalTracks: number; totalTasks: number }>("/api/info"),
+  info: () => req<{ name: string; version: string; profile: string; runtimes?: string[]; totalTracks: number; totalTasks: number; uptimeSec?: number }>("/api/info"),
   banks: () => req<{ banks: BankSummary[] }>("/api/banks"),
   bankDetail: (id: string) => req<{ tips: string }>(`/api/banks/${id}`),
   session: () => req<SessionSnapshot>("/api/session"),
@@ -176,6 +208,12 @@ export const api = {
   importHistory: (items: Attempt[]) =>
     req<{ added: number }>("/api/history/import", { method: "POST", body: JSON.stringify(items) }),
   systemOverview: () => req<SystemOverview>("/api/system/overview"),
+  systemFiles: () => req<{ files: LabFileInfo[] }>("/api/system/files"),
+  systemFile: (path: string) => req<{ path: string; lines: number; content: string }>(`/api/system/file?path=${encodeURIComponent(path)}`),
+  systemAudit: () => req<{ entries: AuditEntry[] }>("/api/system/audit"),
+  clearAudit: () => req<{ ok: boolean }>("/api/system/audit", { method: "DELETE" }),
+  searchLabs: (q: string, limit = 30) => req<{ query: string; count: number; hits: SearchHit[] }>(`/api/search?q=${encodeURIComponent(q)}&limit=${limit}`),
+  recommendations: () => req<{ recommendations: Recommendation[] }>("/api/recommendations"),
   systemReset: () => req<{ ok: boolean }>("/api/system/reset", { method: "POST" }),
   reference: () => req<{ items: { category: string; cmd: string; desc: string }[] }>("/api/reference"),
   guides: () => req<{ guides: StudyGuide[] }>("/api/guides"),

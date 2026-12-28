@@ -143,6 +143,13 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("DELETE /api/history", s.handleHistoryClear)
 	s.mux.HandleFunc("GET /api/system/overview", s.handleSystemOverview)
 	s.mux.HandleFunc("POST /api/system/reset", s.handleSystemReset)
+	s.mux.HandleFunc("GET /api/system/files", s.handleSystemFiles)
+	s.mux.HandleFunc("GET /api/system/file", s.handleSystemFile)
+	s.mux.HandleFunc("GET /api/system/audit", s.handleSystemAudit)
+	s.mux.HandleFunc("DELETE /api/system/audit", s.handleSystemAuditClear)
+	s.mux.HandleFunc("GET /api/search", s.handleSearch)
+	s.mux.HandleFunc("GET /api/recommendations", s.handleRecommendations)
+	s.mux.HandleFunc("GET /api/results/markdown", s.handleResultsMarkdown)
 	s.mux.HandleFunc("GET /api/reference", s.handleReference)
 	s.mux.HandleFunc("GET /api/guides", s.handleGuides)
 	s.mux.Handle("GET /api/terminal", linuxsim.WSHandler(func() (*linuxsim.Sandbox, string) {
@@ -194,8 +201,9 @@ func (s *Server) handleInfo(w http.ResponseWriter, _ *http.Request) {
 	}
 	writeJSON(w, http.StatusOK, map[string]any{
 		"name":         "linux-forge",
-		"version":      "1.0.0",
+		"version":      "1.1.0",
 		"profile":      s.cfg.Profile,
+		"runtimes":     detectRuntimes(),
 		"sandboxReady": s.sandbox != nil,
 		"os":           runtime.GOOS + "/" + runtime.GOARCH,
 		"totalTracks":  len(s.banks),

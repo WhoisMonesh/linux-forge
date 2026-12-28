@@ -53,8 +53,17 @@ type State struct {
 	Routes        []string                `json:"routes"`
 	Journal       []JournalEntry          `json:"journal"`
 	History       []string                `json:"history"`
+	AuditLog      []AuditEntry            `json:"auditLog,omitempty"`
 	Repos         map[string]*GitRepo     `json:"repos"`
 	HTTPEndpoints map[string]HTTPEndpoint `json:"httpEndpoints"`
+}
+
+type AuditEntry struct {
+	Time     string `json:"time"`
+	User     string `json:"user"`
+	Cwd      string `json:"cwd"`
+	Command  string `json:"command"`
+	ExitCode int    `json:"exitCode"`
 }
 
 type User struct {
@@ -449,6 +458,72 @@ type OverviewSnapshot struct {
 	Crontabs   map[string][]string `json:"crontabs"`
 	Sysctl     map[string]string   `json:"sysctl"`
 	Journal    []JournalEntry      `json:"journal"`
+}
+
+func (sb *Sandbox) AuditEntries() []AuditEntry {
+	sb.mu.Lock()
+	defer sb.mu.Unlock()
+	out := make([]AuditEntry, len(sb.state.AuditLog))
+	copy(out, sb.state.AuditLog)
+	return out
+}
+
+func (sb *Sandbox) ClearAudit() {
+	sb.mu.Lock()
+	defer sb.mu.Unlock()
+	sb.state.AuditLog = nil
+	_ = sb.saveLocked()
+}
+
+type LabFileInfo struct {
+	Path  string `json:"path"`
+	Size  int64  `json:"size"`
+	Mode  string `json:"mode"`
+	Lines int    `json:"lines"`
+}
+
+func (sb *Sandbox) ListLabFiles() []LabFileInfo {
+	sb.mu.Lock()
+	defer sb.mu.Unlock()
+	roots := []string{"/opt", "/etc/apache2", "/etc/nginx", "/etc/haproxy", "/etc/systemd/system", "/etc/ssh/sshd_config.d", "/etc/sysctl.d", "/etc/sudoers.d", "/etc/audit/rules.d", "/etc/bind", "/usr/local/bin"}
+	seen := map[string]bool{}
+	var out []LabFileInfo
+	for _, r := range roots {
+		hp := sb.hostPath(r)
+		_ = filepath.WalkDir(hp, func(p string, d os.DirEntry, err error) error {
+			if err != nil || d.IsDir() || len(out) >= 200 {
+				return nil
+			}
+			rel, rerr := filepath.Rel(sb.rootDir, p)
+			if rerr != nil {
+				return nil
+			}
+			vp := "/" + filepath.ToSlash(rel)
+			if seen[vp] {
+				return nil
+			}
+			seen[vp] = true
+			info, ierr := d.Info()
+			if ierr != nil {
+				return nil
+			}
+			mode := fmt.Sprintf("%04o", info.Mode().Perm())
+			if m, ok := sb.state.Meta[vp]; ok {
+				mode = fmt.Sprintf("%04o", m.Mode)
+			}
+			lines := 0
+			if data, derr := os.ReadFile(p); derr == nil && len(data) < 128*1024 {
+				lines = strings.Count(strings.TrimRight(string(data), "\n"), "\n") + 1
+				if len(strings.TrimSpace(string(data))) == 0 {
+					lines = 0
+				}
+			}
+			out = append(out, LabFileInfo{Path: vp, Size: info.Size(), Mode: mode, Lines: lines})
+			return nil
+		})
+	}
+	sort.Slice(out, func(i, j int) bool { return out[i].Path < out[j].Path })
+	return out
 }
 
 func (sb *Sandbox) Overview() OverviewSnapshot {

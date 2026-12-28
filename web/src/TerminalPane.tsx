@@ -4,10 +4,22 @@ import { FitAddon } from "@xterm/addon-fit";
 
 interface Props {
   sessionSeed?: string;
+  quickCmd?: { text: string; seq: number } | null;
 }
 
-export function TerminalPane({ sessionSeed }: Props) {
+const QUICK_CHIPS = [
+  { label: "ls -la", cmd: "ls -la" },
+  { label: "help", cmd: "help" },
+  { label: "man", cmd: "man" },
+  { label: "kubectl pods", cmd: "kubectl get pods -A" },
+  { label: "apachectl -t", cmd: "apachectl configtest" },
+  { label: "nginx -t", cmd: "nginx -t" },
+  { label: "clear", cmd: "clear" },
+];
+
+export function TerminalPane({ sessionSeed, quickCmd }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
+  const wsRef = useRef<WebSocket | null>(null);
 
   useEffect(() => {
     const el = hostRef.current;
@@ -36,6 +48,7 @@ export function TerminalPane({ sessionSeed }: Props) {
 
     const proto = location.protocol === "https:" ? "wss:" : "ws:";
     const ws = new WebSocket(`${proto}//${location.host}/api/terminal`);
+    wsRef.current = ws;
 
     ws.onmessage = (ev) => {
       if (typeof ev.data === "string") term.write(ev.data);
@@ -58,10 +71,50 @@ export function TerminalPane({ sessionSeed }: Props) {
     return () => {
       ro.disconnect();
       sub.dispose();
+      wsRef.current = null;
       ws.close();
       term.dispose();
     };
   }, [sessionSeed]);
 
-  return <div ref={hostRef} className="term-box" />;
+  const sendCmd = (cmd: string) => {
+    const ws = wsRef.current;
+    if (ws && ws.readyState === WebSocket.OPEN) {
+      ws.send(cmd + "\r");
+    }
+  };
+
+  useEffect(() => {
+    if (quickCmd && quickCmd.text) {
+      sendCmd(quickCmd.text);
+    }
+  }, [quickCmd]);
+
+  return (
+    <div style={{ display: "flex", flexDirection: "column", flex: 1, minHeight: 0 }}>
+      <div
+        style={{
+          display: "flex",
+          gap: 6,
+          flexWrap: "wrap",
+          padding: "6px 8px",
+          background: "#0b111a",
+          borderBottom: "1px solid rgba(148,163,184,0.14)",
+        }}
+      >
+        {QUICK_CHIPS.map((c) => (
+          <button
+            key={c.label}
+            type="button"
+            className="btn btn-sm btn-ghost"
+            style={{ fontSize: 11, padding: "2px 8px", fontFamily: "ui-monospace, monospace" }}
+            onClick={() => sendCmd(c.cmd)}
+          >
+            {c.label}
+          </button>
+        ))}
+      </div>
+      <div ref={hostRef} className="term-box" style={{ flex: 1, minHeight: 0 }} />
+    </div>
+  );
 }

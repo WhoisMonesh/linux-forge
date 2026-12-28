@@ -3,10 +3,14 @@ import {
   api,
   type Analytics,
   type Attempt,
+  type AuditEntry,
   type BankSummary,
+  type LabFileInfo,
   type QuestionDetail,
   type QuestionResult,
+  type Recommendation,
   type Results,
+  type SearchHit,
   type SessionSnapshot,
   type StudyGuide,
   type SystemOverview,
@@ -120,7 +124,13 @@ export function App() {
   const [screen, setScreen] = useState<Screen>("tracks");
   const [theme, setTheme] = useState<"dark" | "light">(() => (localStorage.getItem("lf.theme") as "dark" | "light") || "dark");
   const [banks, setBanks] = useState<BankSummary[]>([]);
-  const [info, setInfo] = useState<{ totalTracks: number; totalTasks: number; profile: string } | null>(null);
+  const [info, setInfo] = useState<{ totalTracks: number; totalTasks: number; profile: string; runtimes?: string[]; uptimeSec?: number } | null>(null);
+  const [recs, setRecs] = useState<Recommendation[]>([]);
+  const [labFiles, setLabFiles] = useState<LabFileInfo[]>([]);
+  const [auditLog, setAuditLog] = useState<AuditEntry[]>([]);
+  const [fileModal, setFileModal] = useState<{ path: string; lines: number; content: string } | null>(null);
+  const [searchHits, setSearchHits] = useState<SearchHit[]>([]);
+  const [quickCmd, setQuickCmd] = useState<{ text: string; seq: number } | null>(null);
   const [session, setSession] = useState<SessionSnapshot>({ state: "idle", durationSeconds: 0 });
   const [results, setResults] = useState<Results | null>(null);
   const [history, setHistory] = useState<Attempt[]>([]);
@@ -175,7 +185,7 @@ export function App() {
   }, [theme]);
 
   const refresh = async () => {
-    const [b, s, h, a, inf, rf, gd] = await Promise.all([
+    const [b, s, h, a, inf, rf, gd, rc] = await Promise.all([
       api.banks(),
       api.session(),
       api.history(),
@@ -183,6 +193,7 @@ export function App() {
       api.info(),
       api.reference(),
       api.guides(),
+      api.recommendations(),
     ]);
     setBanks(b.banks);
     setSession(s);
@@ -191,6 +202,7 @@ export function App() {
     setInfo(inf);
     setRefs(rf.items);
     setGuides(gd.guides);
+    setRecs(rc.recommendations || []);
     if (s.state === "ended") {
       api.results().then(setResults).catch(() => {});
     }
@@ -208,11 +220,35 @@ export function App() {
 
   useEffect(() => {
     if (session.state !== "running" || rightTab !== "system") return;
-    const load = () => api.systemOverview().then(setSysOv).catch(() => {});
+    const load = () => {
+      api.systemOverview().then(setSysOv).catch(() => {});
+      api.systemFiles().then((r) => setLabFiles(r.files || [])).catch(() => {});
+      api.systemAudit().then((r) => setAuditLog(r.entries || [])).catch(() => {});
+    };
     load();
     const t = setInterval(load, 4000);
     return () => clearInterval(t);
   }, [session.state, rightTab]);
+
+  useEffect(() => {
+    if (!paletteOpen || paletteQuery.trim().length < 2) {
+      setSearchHits([]);
+      return;
+    }
+    const t = setTimeout(() => {
+      api.searchLabs(paletteQuery.trim(), 12).then((r) => setSearchHits(r.hits || [])).catch(() => {});
+    }, 150);
+    return () => clearTimeout(t);
+  }, [paletteOpen, paletteQuery]);
+
+  const openFilePreview = (p: string) => {
+    api.systemFile(p).then((res) => setFileModal(res)).catch((e) => setToast(`Cannot open ${p}: ${e.message}`));
+  };
+
+  const detectTargetPath = (md: string): string | null => {
+    const m = md.match(/(\/(?:opt|etc|usr\/local\/bin|var\/www|srv)\/[A-Za-z0-9_.\-\/]+)/);
+    return m ? m[1] : null;
+  };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -617,6 +653,19 @@ export function App() {
                       >
                         Reset Task
                       </button>
+                      {(() => {
+                        const tp = detectTargetPath(qDetail.markdown);
+                        return tp ? (
+                          <>
+                            <button className="btn btn-sm" onClick={() => openFilePreview(tp)} title={`Peek ${tp}`}>
+                              Inspect File
+                            </button>
+                            <button className="btn btn-sm btn-ghost" onClick={() => { setRightTab("terminal"); setQuickCmd({ text: `cat ${tp}`, seq: Date.now() }); }}>
+                              cat in term
+                            </button>
+                          </>
+                        ) : null;
+                      })()}
                     </div>
                   )}
 
@@ -681,7 +730,7 @@ export function App() {
                 </button>
               </div>
 
-              {rightTab === "terminal" && <TerminalPane sessionSeed={session.seed} />}
+              {rightTab === "terminal" && <TerminalPane sessionSeed={session.seed} quickCmd={quickCmd} />}
 
               {rightTab === "system" && sysOv && (
                 <div className="sys-box">
@@ -746,6 +795,54 @@ export function App() {
                         ))}
                       </tbody>
                     </table>
+                  </div>
+
+                  <div>
+                    <h4 style={{ margin: "0.4rem 0" }}>Staged Lab Files ({labFiles.length})</h4>
+                    {labFiles.length === 0 ? (
+                      <div style={{ color: "var(--muted)", fontSize: "0.82rem" }}>No staged files under /opt or /etc yet.</div>
+                    ) : (
+                      <table className="tbl">
+                        <thead><tr><th>Path</th><th>Mode</th><th>Lines</th><th>Action</th></tr></thead>
+                        <tbody>
+                          {labFiles.slice(0, 40).map((f) => (
+                            <tr key={f.path}>
+                              <td><code>{f.path}</code></td>
+                              <td>{f.mode}</td>
+                              <td>{f.lines}</td>
+                              <td><button className="btn btn-sm btn-ghost" onClick={() => openFilePreview(f.path)}>View</button></td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    )}
+                  </div>
+
+                  <div>
+                    <div className="row" style={{ margin: "0.4rem 0" }}>
+                      <h4 style={{ margin: 0 }}>Command Audit Log ({auditLog.length})</h4>
+                      <div className="spacer" />
+                      {auditLog.length > 0 && (
+                        <button className="btn btn-sm btn-ghost" onClick={() => api.clearAudit().then(() => setAuditLog([]))}>Clear</button>
+                      )}
+                    </div>
+                    {auditLog.length === 0 ? (
+                      <div style={{ color: "var(--muted)", fontSize: "0.82rem" }}>Run commands in the terminal to inspect your live audit trail.</div>
+                    ) : (
+                      <table className="tbl">
+                        <thead><tr><th>Time</th><th>Cwd</th><th>Command</th><th>Exit</th></tr></thead>
+                        <tbody>
+                          {auditLog.slice().reverse().slice(0, 25).map((e, i) => (
+                            <tr key={i}>
+                              <td>{e.time}</td>
+                              <td><code>{e.cwd}</code></td>
+                              <td><code>{e.command}</code></td>
+                              <td style={{ color: e.exitCode === 0 ? "var(--accent-strong)" : "#f87171" }}>{e.exitCode}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    )}
                   </div>
                 </div>
               )}
@@ -904,7 +1001,9 @@ export function App() {
         </div>
         <div className="row">
           <button className="btn btn-sm btn-ghost" onClick={() => { setPaletteOpen(true); setPaletteQuery(""); }} title="Command Palette (Cmd/Ctrl+K)">⌘K Jump</button>
-          <span className="pill pill-green"><span className="pulse-dot" /> sandbox: ready (root)</span>
+          <span className="pill pill-green" title={`Active profile: ${info?.profile || "sandbox"} | Detected runtimes: ${(info?.runtimes || []).join(", ") || "none"} | Uptime: ${info?.uptimeSec || 0}s`}>
+            <span className="pulse-dot" /> {info?.profile || "sandbox"}: ready{info?.runtimes?.length ? ` (+${info.runtimes.join("/")})` : ""}
+          </span>
           <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
             {theme === "dark" ? "☀ Light" : "☾ Dark"}
           </button>
@@ -928,6 +1027,29 @@ export function App() {
                 <div className="kpi"><div className="kpi-val">{analytics?.totalAttempts || 0}</div><div className="kpi-lbl">Runs</div></div>
               </div>
             </div>
+
+            {recs.length > 0 && (
+              <div className="card" style={{ marginBottom: "0.9rem", padding: "0.75rem 1rem" }}>
+                <div className="row" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
+                  <strong style={{ fontSize: "0.86rem" }}>Recommended Next:</strong>
+                  {recs.map((rc) => (
+                    <button
+                      key={rc.bankId}
+                      className="chip"
+                      title={rc.reason}
+                      onClick={() => {
+                        setSelectedBankId(rc.bankId);
+                        setPickedDomains([]);
+                        setSeed("");
+                        setScreen("mode");
+                      }}
+                    >
+                      {rc.title}{rc.avgPct > 0 ? ` (${rc.avgPct}%)` : ""}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
 
             <div className="row" style={{ marginBottom: "0.65rem" }}>
               {[
@@ -983,6 +1105,9 @@ export function App() {
                       <div>
                         <div className="row" style={{ fontSize: "0.78rem", marginBottom: "0.25rem" }}>
                           <span>Best: <strong>{st.best}%</strong></span>
+                          <span className={`pill ${st.best >= 85 ? "pill-green" : st.best >= b.passingScore ? "pill-cyan" : "pill-red"}`}>
+                            {st.best >= 85 ? "Mastered" : st.best >= b.passingScore ? "Passed" : "In Progress"}
+                          </span>
                           <div className="spacer" />
                           <span>{st.count} attempt{st.count === 1 ? "" : "s"}</span>
                         </div>
@@ -1298,7 +1423,47 @@ export function App() {
                   <span>{it.label}</span>
                 </button>
               ))}
+              {searchHits.length > 0 && (
+                <>
+                  <div style={{ fontSize: "0.74rem", color: "var(--muted)", padding: "0.45rem 0.6rem 0.2rem" }}>
+                    Matching Labs (across 7,222 unique labs)
+                  </div>
+                  {searchHits.map((h) => (
+                    <button
+                      key={`${h.bankId}/${h.id}`}
+                      className="palette-item"
+                      onClick={() => {
+                        setSelectedBankId(h.bankId);
+                        setPickedDomains([]);
+                        setSeed("");
+                        setScreen("mode");
+                        setPaletteOpen(false);
+                      }}
+                    >
+                      <span className="pill pill-green">{h.bankId}/{h.id}</span>
+                      <span>{h.title}</span>
+                    </button>
+                  ))}
+                </>
+              )}
             </div>
+          </div>
+        </div>
+      )}
+
+      {fileModal && (
+        <div className="modal-bg" onClick={() => setFileModal(null)}>
+          <div className="modal" style={{ maxWidth: 820 }} onClick={(e) => e.stopPropagation()}>
+            <div className="row" style={{ marginBottom: "0.5rem" }}>
+              <code><strong>{fileModal.path}</strong></code>
+              <span className="pill">{fileModal.lines} lines</span>
+              <div className="spacer" />
+              <button className="btn btn-sm" onClick={() => { navigator.clipboard?.writeText(fileModal.content); setToast("Copied file contents"); }}>Copy</button>
+              <button className="btn btn-sm" onClick={() => setFileModal(null)}>Close</button>
+            </div>
+            <pre style={{ background: "#070b10", color: "#e6edf3", padding: "0.9rem", borderRadius: 8, overflow: "auto", maxHeight: "65vh", fontSize: 12.5, lineHeight: 1.5 }}>
+              {fileModal.content.split("\n").map((ln, idx) => `${String(idx + 1).padStart(3, " ")} | ${ln}`).join("\n")}
+            </pre>
           </div>
         </div>
       )}

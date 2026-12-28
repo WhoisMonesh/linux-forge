@@ -9,6 +9,7 @@ import (
 	"sort"
 	"strconv"
 	"strings"
+	"time"
 )
 
 type cmdCtx struct {
@@ -27,7 +28,27 @@ func (sb *Sandbox) Exec(s *ShellSession, input string) (stdout, stderr string, e
 	sb.mu.Lock()
 	defer sb.mu.Unlock()
 	defer func() { _ = sb.saveLocked() }()
-	return sb.execLinesLocked(s, input)
+	stdout, stderr, exitCode = sb.execLinesLocked(s, input)
+	cmd := strings.TrimSpace(strings.ReplaceAll(input, "\r\n", " "))
+	if cmd != "" && len(cmd) <= 240 && !strings.Contains(cmd, "\n") {
+		user := "root"
+		cwd := "/"
+		if s != nil {
+			user = s.User
+			cwd = s.Cwd
+		}
+		sb.state.AuditLog = append(sb.state.AuditLog, AuditEntry{
+			Time:     time.Now().UTC().Format("15:04:05"),
+			User:     user,
+			Cwd:      cwd,
+			Command:  cmd,
+			ExitCode: exitCode,
+		})
+		if len(sb.state.AuditLog) > 100 {
+			sb.state.AuditLog = sb.state.AuditLog[len(sb.state.AuditLog)-100:]
+		}
+	}
+	return stdout, stderr, exitCode
 }
 
 func (sb *Sandbox) execLinesLocked(s *ShellSession, input string) (string, string, int) {
