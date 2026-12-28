@@ -1,5 +1,1 @@
-Write `[Unit]`, `[Service]`, and `[Install]` to `/etc/systemd/system/daemon-cache.service`.
-
----
-
-Run `systemctl daemon-reload && systemctl enable --now daemon-cache.service`.
+Inspect `/etc/systemd/system/daemon-cache.service` first to locate the drifted setting. Use `systemctl daemon-reload && systemctl enable --now daemon-cache.service`.

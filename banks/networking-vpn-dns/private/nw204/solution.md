@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/ember.conf
-vrrp_instance VI_EMBER {
-    state BACKUP
-    interface eth0
-    virtual_router_id 73
-    virtual_ipaddress { 10.60.24.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW204' /etc/keepalived/conf.d/ember.conf
+sed -i 's|STALE_ADDR_NW204|10.60.24.254|g' /etc/keepalived/conf.d/ember.conf
+cat /etc/keepalived/conf.d/ember.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/ember.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW204`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

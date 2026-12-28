@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-app.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/app` is present.
+Inspect `/etc/systemd/system/watch-app.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/app` without deleting the rest of the file.

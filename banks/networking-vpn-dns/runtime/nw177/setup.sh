@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/wireguard
+cat <<'EOF' > /etc/wireguard/wg-orbit.conf
+# Production configuration: wg-orbit.conf (wireguard-vpn-tunnel-config- | nw177)
+# Track: networking-vpn-dns | Environment: production
+[Interface]
+Address = 10.80.57.1/24
+LEGACY_DRIFT_NW177
+PrivateKey = SIMULATED_WG_KEY
+# End of managed configuration (nw177)
+EOF
+chmod 0644 /etc/wireguard/wg-orbit.conf

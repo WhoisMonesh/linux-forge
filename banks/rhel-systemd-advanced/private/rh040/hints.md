@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/sock-form.socket`.
-
----
-
-Ensure `ListenStream=9439` is present.
+Inspect `/etc/systemd/system/sock-form.socket` first to locate the drifted setting. Update the line so it enforces `ListenStream=9439` without deleting the rest of the file.

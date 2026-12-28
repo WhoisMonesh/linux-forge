@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/docs-publish.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: docs-publish`.
+Inspect `/opt/cicd/.github/workflows/docs-publish.yml` first to locate the drifted setting. Update the line so it enforces `name: docs-publish` without deleting the rest of the file.

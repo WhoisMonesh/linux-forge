@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-mail` with `cat /etc/cron.d/fix-mail`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-mail` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

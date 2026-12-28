@@ -1,5 +1,1 @@
-Create `/opt/sre/slos/deploy-lead-time.md` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `1h`.
+Inspect `/opt/sre/slos/deploy-lead-time.md` first to locate the drifted setting. Update the line so it enforces `1h` without deleting the rest of the file.

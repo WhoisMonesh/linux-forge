@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/peak.conf
-vrrp_instance VI_PEAK {
-    state BACKUP
-    interface eth0
-    virtual_router_id 109
-    virtual_ipaddress { 10.60.60.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW240' /etc/keepalived/conf.d/peak.conf
+sed -i 's|STALE_ADDR_NW240|10.60.60.254|g' /etc/keepalived/conf.d/peak.conf
+cat /etc/keepalived/conf.d/peak.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/peak.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW240`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

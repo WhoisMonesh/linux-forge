@@ -1,5 +1,1 @@
-Create `/opt/sre/slos/auth-latency-p95.md` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `150ms`.
+Inspect `/opt/sre/slos/auth-latency-p95.md` first to locate the drifted setting. Update the line so it enforces `150ms` without deleting the rest of the file.

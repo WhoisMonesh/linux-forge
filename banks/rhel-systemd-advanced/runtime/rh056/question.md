@@ -1,3 +1,7 @@
 # Systemd .socket Unit: key (socket)
 
-Create systemd socket activation unit for `key` on port `9455`.
+Configuration drift was detected during routine verification for **`Systemd .socket Unit: key (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-key.socket`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/sock-key.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9455`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

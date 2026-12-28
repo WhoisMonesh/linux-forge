@@ -1,3 +1,7 @@
 # Systemd .socket Unit: flag (socket)
 
-Create systemd socket activation unit for `flag` on port `9437`.
+Configuration drift was detected during routine verification for **`Systemd .socket Unit: flag (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-flag.socket`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/sock-flag.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9437`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

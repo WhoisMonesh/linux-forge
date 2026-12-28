@@ -1,5 +1,1 @@
-Create `/opt/sre/slos/etl-freshness.md` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `15m`.
+Inspect `/opt/sre/slos/etl-freshness.md` first to locate the drifted setting. Update the line so it enforces `15m` without deleting the rest of the file.

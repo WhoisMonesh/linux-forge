@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/jade.conf
-vrrp_instance VI_JADE {
-    state BACKUP
-    interface eth0
-    virtual_router_id 86
-    virtual_ipaddress { 10.60.37.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW217' /etc/keepalived/conf.d/jade.conf
+sed -i 's|STALE_ADDR_NW217|10.60.37.254|g' /etc/keepalived/conf.d/jade.conf
+cat /etc/keepalived/conf.d/jade.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/jade.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW217`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

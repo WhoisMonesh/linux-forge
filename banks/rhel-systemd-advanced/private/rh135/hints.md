@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/app-bill.slice`.
-
----
-
-Ensure `Description=Slice bill` is present.
+Inspect `/etc/systemd/system/app-bill.slice` first to locate the drifted setting. Update the line so it enforces `Description=Slice bill` without deleting the rest of the file.

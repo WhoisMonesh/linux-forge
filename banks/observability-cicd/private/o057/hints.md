@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/k8s-deploy.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: k8s-deploy`.
+Inspect `/opt/cicd/.github/workflows/k8s-deploy.yml` first to locate the drifted setting. Update the line so it enforces `name: k8s-deploy` without deleting the rest of the file.

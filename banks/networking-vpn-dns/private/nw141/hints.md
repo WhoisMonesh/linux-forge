@@ -1,1 +1,1 @@
-Write the required file to `/etc/wireguard/wg-drift.conf`.
+Inspect `/etc/wireguard/wg-drift.conf` first to locate the drifted setting. Update the line so it enforces `ListenPort = 51840` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

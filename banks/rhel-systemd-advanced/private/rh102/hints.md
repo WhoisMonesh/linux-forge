@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-form.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/form` is present.
+Inspect `/etc/systemd/system/watch-form.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/form` without deleting the rest of the file.

@@ -1,1 +1,1 @@
-Write the required file to `/etc/wireguard/wg-frost.conf`.
+Inspect `/etc/wireguard/wg-frost.conf` first to locate the drifted setting. Update the line so it enforces `ListenPort = 51848` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

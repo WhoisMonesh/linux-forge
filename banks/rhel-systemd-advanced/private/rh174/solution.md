@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/app-iam.slice
-[Unit]
-Description=Slice iam
-[Slice]
-CPUQuota=50%
-MemoryMax=1G
-EOF
+grep -n 'LEGACY_DRIFT_RH174' /etc/systemd/system/app-iam.slice
+sed -i 's|LEGACY_DRIFT_RH174|Description=Slice iam|g' /etc/systemd/system/app-iam.slice
+cat /etc/systemd/system/app-iam.slice
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/app-iam.slice` contained a drifted/misconfigured value (`LEGACY_DRIFT_RH174`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

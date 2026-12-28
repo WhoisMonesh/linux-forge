@@ -1,3 +1,7 @@
 # Nightly LDAP Directory Sync Cron
 
-Schedule `ldap-sync.sh` with expression `15 2 * * *` inside `/etc/cron.d/ldap-sync`.
+Configuration drift was detected during routine verification for **`Nightly LDAP Directory Sync Cron`**. A full configuration file is already staged at **`/etc/cron.d/ldap-sync`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/cron.d/ldap-sync` and remediate the misconfigured/drifted setting so that it enforces **`15 2 * * * root /usr/local/bin/ldap-sync.sh`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

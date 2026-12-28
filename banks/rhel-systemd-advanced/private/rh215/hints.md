@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/dns.conf`.
-
----
-
-Ensure `/run/dns` is present.
+Inspect `/etc/tmpfiles.d/dns.conf` first to locate the drifted setting. Update the line so it enforces `/run/dns` without deleting the rest of the file.

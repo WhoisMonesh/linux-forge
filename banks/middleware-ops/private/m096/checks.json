@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/cron.d/ldap-sync",
     "contains": "15 2 * * * root /usr/local/bin/ldap-sync.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/cron.d/ldap-sync",
+    "contains": "LEGACY_DRIFT_M096",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/cron.d/ldap-sync",
+    "contains": "End managed section (m096)"
   }
 ]

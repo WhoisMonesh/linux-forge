@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/BackupFailed.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: BackupFailed`.
+Inspect `/opt/prometheus/alerts/BackupFailed.yml` first to locate the drifted setting. Update the line so it enforces `alert: BackupFailed` without deleting the rest of the file.

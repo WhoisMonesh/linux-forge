@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/NginxReloadFailed.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: NginxReloadFailed`.
+Inspect `/opt/prometheus/alerts/NginxReloadFailed.yml` first to locate the drifted setting. Update the line so it enforces `alert: NginxReloadFailed` without deleting the rest of the file.

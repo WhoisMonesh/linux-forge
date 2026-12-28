@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/wireguard
-cat <<'EOF' > /etc/wireguard/wg-nimbus.conf
-[Interface]
-Address = 10.80.52.1/24
-ListenPort = 51871
-PrivateKey = SIMULATED_WG_KEY
-EOF
+grep -n 'LEGACY_DRIFT_NW172' /etc/wireguard/wg-nimbus.conf
+sed -i 's|LEGACY_DRIFT_NW172|ListenPort = 51871|g' /etc/wireguard/wg-nimbus.conf
 chmod 0600 /etc/wireguard/wg-nimbus.conf
+cat /etc/wireguard/wg-nimbus.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/wireguard/wg-nimbus.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_NW172`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Tightening permissions to `0600` satisfies least-privilege policy.

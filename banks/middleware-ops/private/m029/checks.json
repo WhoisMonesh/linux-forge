@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/nginx/sites-available/pdf-worker.conf",
     "contains": "127.0.0.1:8128"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/nginx/sites-available/pdf-worker.conf",
+    "contains": "STALE_ADDR_M029",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/nginx/sites-available/pdf-worker.conf",
+    "contains": "Nginx production configuration"
   }
 ]

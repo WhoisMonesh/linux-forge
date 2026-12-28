@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/app-acct.slice`.
-
----
-
-Ensure `Description=Slice acct` is present.
+Inspect `/etc/systemd/system/app-acct.slice` first to locate the drifted setting. Update the line so it enforces `Description=Slice acct` without deleting the rest of the file.

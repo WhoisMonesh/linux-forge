@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-gw` with `cat /etc/cron.d/fix-gw`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-gw` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

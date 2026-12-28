@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/rust-cargo-ci.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: rust-cargo-ci`.
+Inspect `/opt/cicd/.github/workflows/rust-cargo-ci.yml` first to locate the drifted setting. Update the line so it enforces `name: rust-cargo-ci` without deleting the rest of the file.

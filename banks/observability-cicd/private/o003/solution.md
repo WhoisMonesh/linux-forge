@@ -1,12 +1,8 @@
 ```bash
-mkdir -p /opt/prometheus/alerts
-cat <<'EOF' > /opt/prometheus/alerts/DiskSpaceLow.yml
-groups:
-  - name: DiskSpaceLow
-    rules:
-      - alert: DiskSpaceLow
-        expr: up == 0
-        for: 5m
-EOF
+grep -n 'alert: LegacyPlaceholder_o003' /opt/prometheus/alerts/DiskSpaceLow.yml
+sed -i 's|alert: LegacyPlaceholder_o003|alert: DiskSpaceLow|g' /opt/prometheus/alerts/DiskSpaceLow.yml
 promtool check config /opt/prometheus/alerts/DiskSpaceLow.yml
+cat /opt/prometheus/alerts/DiskSpaceLow.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/prometheus/alerts/DiskSpaceLow.yml` contained a drifted/misconfigured value (`alert: LegacyPlaceholder_o003`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

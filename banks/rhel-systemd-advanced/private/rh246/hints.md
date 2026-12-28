@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/map.conf`.
-
----
-
-Ensure `/run/map` is present.
+Inspect `/etc/tmpfiles.d/map.conf` first to locate the drifted setting. Update the line so it enforces `/run/map` without deleting the rest of the file.

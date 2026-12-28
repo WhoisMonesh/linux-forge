@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cicd/.github/workflows/secret-gitleaks.yml",
     "contains": "name: secret-gitleaks"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/secret-gitleaks.yml",
+    "contains": "LEGACY_DRIFT_O059",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cicd/.github/workflows/secret-gitleaks.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

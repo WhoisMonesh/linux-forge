@@ -1,1 +1,1 @@
-Write the required file to `/etc/coredns/conf.d/beta.corefile`.
+Inspect `/etc/coredns/conf.d/beta.corefile` first to locate the drifted setting. Update the line so it enforces `beta.local:53` without deleting the rest of the file.

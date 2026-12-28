@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/bind/zones
-cat <<'EOF' > /etc/bind/zones/db.onyx.internal
-$TTL 300
-@ IN SOA ns1.onyx.internal. admin.onyx.internal. (2026122801 3600 600 86400 300)
-@ IN A 10.50.56.10
-EOF
+grep -n 'STALE_ADDR_NW056' /etc/bind/zones/db.onyx.internal
+sed -i 's|STALE_ADDR_NW056|10.50.56.10|g' /etc/bind/zones/db.onyx.internal
+cat /etc/bind/zones/db.onyx.internal
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/bind/zones/db.onyx.internal` contained a drifted/misconfigured value (`STALE_ADDR_NW056`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

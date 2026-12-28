@@ -1,5 +1,1 @@
-Create `/opt/logging/falco-alerts.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: falco-alerts`.
+Inspect `/opt/logging/falco-alerts.yml` first to locate the drifted setting. Update the line so it enforces `name: falco-alerts` without deleting the rest of the file.

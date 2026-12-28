@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/wireguard
-cat <<'EOF' > /etc/wireguard/wg-cedar.conf
-[Interface]
-Address = 10.80.14.1/24
-ListenPort = 51833
-PrivateKey = SIMULATED_WG_KEY
-EOF
+grep -n 'LEGACY_DRIFT_NW134' /etc/wireguard/wg-cedar.conf
+sed -i 's|LEGACY_DRIFT_NW134|ListenPort = 51833|g' /etc/wireguard/wg-cedar.conf
 chmod 0600 /etc/wireguard/wg-cedar.conf
+cat /etc/wireguard/wg-cedar.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/wireguard/wg-cedar.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_NW134`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Tightening permissions to `0600` satisfies least-privilege policy.

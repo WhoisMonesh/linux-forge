@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/cron.d/standup-digest",
     "contains": "0 6 * * 1-5 root /usr/local/bin/standup-digest.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/cron.d/standup-digest",
+    "contains": "LEGACY_DRIFT_M095",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/cron.d/standup-digest",
+    "contains": "End managed section (m095)"
   }
 ]

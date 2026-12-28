@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-idx.rules`.
-
----
-
-Ensure `ID_SERIAL}=="idx"` is present.
+Inspect `/etc/udev/rules.d/99-idx.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="idx"` without deleting the rest of the file.

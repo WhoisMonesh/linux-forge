@@ -1,5 +1,1 @@
-Create `/opt/logging/nginx-access.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: nginx-access`.
+Inspect `/opt/logging/nginx-access.yml` first to locate the drifted setting. Update the line so it enforces `name: nginx-access` without deleting the rest of the file.

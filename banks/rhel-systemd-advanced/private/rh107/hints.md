@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-grpc.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/grpc` is present.
+Inspect `/etc/systemd/system/watch-grpc.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/grpc` without deleting the rest of the file.

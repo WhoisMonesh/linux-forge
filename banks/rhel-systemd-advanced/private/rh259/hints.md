@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-bill.rules`.
-
----
-
-Ensure `ID_SERIAL}=="bill"` is present.
+Inspect `/etc/udev/rules.d/99-bill.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="bill"` without deleting the rest of the file.

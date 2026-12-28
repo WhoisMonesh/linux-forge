@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/delta.conf
-vrrp_instance VI_DELTA {
-    state BACKUP
-    interface eth0
-    virtual_router_id 53
-    virtual_ipaddress { 10.60.4.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW184' /etc/keepalived/conf.d/delta.conf
+sed -i 's|STALE_ADDR_NW184|10.60.4.254|g' /etc/keepalived/conf.d/delta.conf
+cat /etc/keepalived/conf.d/delta.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/delta.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW184`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

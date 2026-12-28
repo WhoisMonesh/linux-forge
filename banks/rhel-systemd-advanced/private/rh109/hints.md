@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-ha.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/ha` is present.
+Inspect `/etc/systemd/system/watch-ha.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/ha` without deleting the rest of the file.

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/wireguard
+cat <<'EOF' > /etc/wireguard/wg-cedar.conf
+# Production configuration: wg-cedar.conf (wireguard-vpn-tunnel-config- | nw134)
+# Track: networking-vpn-dns | Environment: production
+[Interface]
+Address = 10.80.14.1/24
+LEGACY_DRIFT_NW134
+PrivateKey = SIMULATED_WG_KEY
+# End of managed configuration (nw134)
+EOF
+chmod 0644 /etc/wireguard/wg-cedar.conf

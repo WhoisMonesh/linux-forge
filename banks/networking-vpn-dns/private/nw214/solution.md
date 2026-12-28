@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/helix.conf
-vrrp_instance VI_HELIX {
-    state BACKUP
-    interface eth0
-    virtual_router_id 83
-    virtual_ipaddress { 10.60.34.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW214' /etc/keepalived/conf.d/helix.conf
+sed -i 's|STALE_ADDR_NW214|10.60.34.254|g' /etc/keepalived/conf.d/helix.conf
+cat /etc/keepalived/conf.d/helix.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/helix.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW214`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

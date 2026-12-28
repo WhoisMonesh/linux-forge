@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/bind/zones
-cat <<'EOF' > /etc/bind/zones/db.frost.internal
-$TTL 300
-@ IN SOA ns1.frost.internal. admin.frost.internal. (2026122801 3600 600 86400 300)
-@ IN A 10.50.29.10
-EOF
+grep -n 'STALE_ADDR_NW029' /etc/bind/zones/db.frost.internal
+sed -i 's|STALE_ADDR_NW029|10.50.29.10|g' /etc/bind/zones/db.frost.internal
+cat /etc/bind/zones/db.frost.internal
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/bind/zones/db.frost.internal` contained a drifted/misconfigured value (`STALE_ADDR_NW029`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

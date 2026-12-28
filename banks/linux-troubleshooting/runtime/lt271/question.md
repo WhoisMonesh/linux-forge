@@ -1,3 +1,8 @@
 # Fix Corrupt Cron Schedule Syntax (cms)
 
-Cron skipped job `cms` due to invalid schedule **`INVALID_CRON`** in `/etc/cron.d/fix-cms`. Change it to hourly **`0 * * * *`**.
+Host audit / runtime health check flagged an incident related to **`/etc/cron.d/fix-cms`**.
+
+**Tasks:**
+1. Inspect `/etc/cron.d/fix-cms` and identify the non-compliant or broken parameter.
+2. Update the file cleanly so it enforces **`0 * * * *`**.
+3. Preserve the surrounding configuration and confirm the fix with `cat /etc/cron.d/fix-cms`.

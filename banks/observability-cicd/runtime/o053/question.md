@@ -1,3 +1,7 @@
 # GitHub Actions Workflow: terraform-plan
 
-Create GitHub Actions workflow `terraform-plan` triggered on `push` at `/opt/cicd/.github/workflows/terraform-plan.yml`.
+Configuration drift was detected during routine verification for **`GitHub Actions Workflow: terraform-plan`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/terraform-plan.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/cicd/.github/workflows/terraform-plan.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: terraform-plan`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,3 +1,7 @@
 # Systemd .socket Unit: arch (socket)
 
-Create systemd socket activation unit for `arch` on port `9405`.
+Configuration drift was detected during routine verification for **`Systemd .socket Unit: arch (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-arch.socket`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/sock-arch.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9405`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/DiskSpaceLow.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: DiskSpaceLow`.
+Inspect `/opt/prometheus/alerts/DiskSpaceLow.yml` first to locate the drifted setting. Update the line so it enforces `alert: DiskSpaceLow` without deleting the rest of the file.

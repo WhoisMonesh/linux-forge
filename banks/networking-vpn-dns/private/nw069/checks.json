@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/coredns/conf.d/apex.corefile",
     "contains": "apex.local:53"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/coredns/conf.d/apex.corefile",
+    "contains": "LEGACY_DRIFT_NW069",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/coredns/conf.d/apex.corefile",
+    "contains": "End managed section (nw069)"
   }
 ]

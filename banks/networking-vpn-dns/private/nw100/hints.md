@@ -1,1 +1,1 @@
-Write the required file to `/etc/coredns/conf.d/kite.corefile`.
+Inspect `/etc/coredns/conf.d/kite.corefile` first to locate the drifted setting. Update the line so it enforces `kite.local:53` without deleting the rest of the file.

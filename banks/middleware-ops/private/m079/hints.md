@@ -1,5 +1,1 @@
-Create `/etc/systemd/journald.conf.d/size.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `SystemMaxUse=500M`.
+Inspect `/etc/systemd/journald.conf.d/size.conf` first to locate the drifted setting. Update the line so it enforces `SystemMaxUse=500M` without deleting the rest of the file.

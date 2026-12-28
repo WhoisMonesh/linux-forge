@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-exp` with `cat /etc/cron.d/fix-exp`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-exp` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

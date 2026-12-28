@@ -1,5 +1,1 @@
-Create `/opt/sre/slos/backup-rpo.md` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `5m`.
+Inspect `/opt/sre/slos/backup-rpo.md` first to locate the drifted setting. Update the line so it enforces `5m` without deleting the rest of the file.

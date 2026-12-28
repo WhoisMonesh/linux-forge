@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/wireguard
+cat <<'EOF' > /etc/wireguard/wg-forge.conf
+# Production configuration: wg-forge.conf (wireguard-vpn-tunnel-config- | nw148)
+# Track: networking-vpn-dns | Environment: production
+[Interface]
+Address = 10.80.28.1/24
+LEGACY_DRIFT_NW148
+PrivateKey = SIMULATED_WG_KEY
+# End of managed configuration (nw148)
+EOF
+chmod 0644 /etc/wireguard/wg-forge.conf

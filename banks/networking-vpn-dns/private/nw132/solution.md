@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/wireguard
-cat <<'EOF' > /etc/wireguard/wg-bridge.conf
-[Interface]
-Address = 10.80.12.1/24
-ListenPort = 51831
-PrivateKey = SIMULATED_WG_KEY
-EOF
+grep -n 'LEGACY_DRIFT_NW132' /etc/wireguard/wg-bridge.conf
+sed -i 's|LEGACY_DRIFT_NW132|ListenPort = 51831|g' /etc/wireguard/wg-bridge.conf
 chmod 0600 /etc/wireguard/wg-bridge.conf
+cat /etc/wireguard/wg-bridge.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/wireguard/wg-bridge.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_NW132`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Tightening permissions to `0600` satisfies least-privilege policy.

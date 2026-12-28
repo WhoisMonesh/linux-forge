@@ -1,5 +1,1 @@
-Create `/etc/security/limits.d/www.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `www-data soft nofile 65536`.
+Inspect `/etc/security/limits.d/www.conf` first to locate the drifted setting. Update the line so it enforces `www-data soft nofile 65536` without deleting the rest of the file.

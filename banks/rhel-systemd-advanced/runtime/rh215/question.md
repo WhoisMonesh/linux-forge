@@ -1,3 +1,7 @@
 # tmpfiles.d Cleanup Spec: dns (tmpfiles)
 
-Define tmpfiles.d entry managing `/run/dns` with mode `0750`.
+Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: dns (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/dns.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/tmpfiles.d/dns.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/dns`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

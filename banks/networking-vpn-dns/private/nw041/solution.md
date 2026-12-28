@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/bind/zones
-cat <<'EOF' > /etc/bind/zones/db.lantern.internal
-$TTL 300
-@ IN SOA ns1.lantern.internal. admin.lantern.internal. (2026122801 3600 600 86400 300)
-@ IN A 10.50.41.10
-EOF
+grep -n 'STALE_ADDR_NW041' /etc/bind/zones/db.lantern.internal
+sed -i 's|STALE_ADDR_NW041|10.50.41.10|g' /etc/bind/zones/db.lantern.internal
+cat /etc/bind/zones/db.lantern.internal
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/bind/zones/db.lantern.internal` contained a drifted/misconfigured value (`STALE_ADDR_NW041`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,5 +1,1 @@
-Write `[Unit]`, `[Service]`, and `[Install]` to `/etc/systemd/system/svc-mailer.service`.
-
----
-
-Run `systemctl daemon-reload && systemctl enable --now svc-mailer.service`.
+Inspect `/etc/systemd/system/svc-mailer.service` first to locate the drifted setting. Use `systemctl daemon-reload && systemctl enable --now svc-mailer.service`.

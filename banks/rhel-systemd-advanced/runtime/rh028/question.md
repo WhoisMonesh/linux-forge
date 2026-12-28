@@ -1,3 +1,7 @@
 # Systemd .socket Unit: db (socket)
 
-Create systemd socket activation unit for `db` on port `9427`.
+Configuration drift was detected during routine verification for **`Systemd .socket Unit: db (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-db.socket`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/sock-db.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9427`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

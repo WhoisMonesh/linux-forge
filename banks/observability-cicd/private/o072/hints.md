@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/image-sign.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: image-sign`.
+Inspect `/opt/cicd/.github/workflows/image-sign.yml` first to locate the drifted setting. Update the line so it enforces `name: image-sign` without deleting the rest of the file.

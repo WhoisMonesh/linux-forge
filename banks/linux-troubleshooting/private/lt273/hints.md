@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-crm` with `cat /etc/cron.d/fix-crm`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-crm` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

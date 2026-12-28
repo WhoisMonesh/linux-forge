@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/wireguard
-cat <<'EOF' > /etc/wireguard/wg-cloud.conf
-[Interface]
-Address = 10.80.16.1/24
-ListenPort = 51835
-PrivateKey = SIMULATED_WG_KEY
-EOF
+grep -n 'LEGACY_DRIFT_NW136' /etc/wireguard/wg-cloud.conf
+sed -i 's|LEGACY_DRIFT_NW136|ListenPort = 51835|g' /etc/wireguard/wg-cloud.conf
 chmod 0600 /etc/wireguard/wg-cloud.conf
+cat /etc/wireguard/wg-cloud.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/wireguard/wg-cloud.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_NW136`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Tightening permissions to `0600` satisfies least-privilege policy.

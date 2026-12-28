@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/docs.conf`.
-
----
-
-Ensure `/run/docs` is present.
+Inspect `/etc/tmpfiles.d/docs.conf` first to locate the drifted setting. Update the line so it enforces `/run/docs` without deleting the rest of the file.

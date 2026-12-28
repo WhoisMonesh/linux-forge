@@ -1,3 +1,7 @@
 # Keepalived VRRP HA Block for cedar
 
-Configure Keepalived VRRP VIP `10.60.14.254` for `cedar` in `/etc/keepalived/conf.d/cedar.conf`.
+Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for cedar`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/cedar.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/keepalived/conf.d/cedar.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.14.254`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

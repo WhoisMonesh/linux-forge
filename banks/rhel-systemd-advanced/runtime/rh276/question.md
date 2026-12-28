@@ -1,3 +1,7 @@
 # udev Device Rule: db (udev)
 
-Write udev rule matching block device serial `db`.
+Configuration drift was detected during routine verification for **`udev Device Rule: db (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-db.rules`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/udev/rules.d/99-db.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="db"`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

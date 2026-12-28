@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/canary-rollout.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: canary-rollout`.
+Inspect `/opt/cicd/.github/workflows/canary-rollout.yml` first to locate the drifted setting. Update the line so it enforces `name: canary-rollout` without deleting the rest of the file.

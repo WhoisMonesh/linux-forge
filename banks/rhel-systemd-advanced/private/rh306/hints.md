@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-log.rules`.
-
----
-
-Ensure `ID_SERIAL}=="log"` is present.
+Inspect `/etc/udev/rules.d/99-log.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="log"` without deleting the rest of the file.

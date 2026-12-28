@@ -1,5 +1,1 @@
-Create `/etc/nginx/conf.d/keepalive.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `keepalive_timeout 65;`.
+Inspect `/etc/nginx/conf.d/keepalive.conf` first to locate the drifted setting. Update the line so it enforces `keepalive_timeout 65;` without deleting the rest of the file.

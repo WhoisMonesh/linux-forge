@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-cert` with `cat /etc/cron.d/fix-cert`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cert` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

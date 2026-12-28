@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/udev/rules.d/99-gql.rules",
     "contains": "ID_SERIAL}==\"gql\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-gql.rules",
+    "contains": "LEGACY_DRIFT_RH292",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/udev/rules.d/99-gql.rules",
+    "contains": "Compliance baseline"
   }
 ]

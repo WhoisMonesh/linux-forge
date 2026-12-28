@@ -1,3 +1,7 @@
 # tmpfiles.d Cleanup Spec: img (tmpfiles)
 
-Define tmpfiles.d entry managing `/run/img` with mode `0750`.
+Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: img (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/img.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/tmpfiles.d/img.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/img`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

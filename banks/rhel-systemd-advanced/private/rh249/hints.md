@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-acct.rules`.
-
----
-
-Ensure `ID_SERIAL}=="acct"` is present.
+Inspect `/etc/udev/rules.d/99-acct.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="acct"` without deleting the rest of the file.

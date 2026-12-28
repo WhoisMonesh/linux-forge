@@ -1,5 +1,1 @@
-Create `/opt/logging/cdn-edge.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: cdn-edge`.
+Inspect `/opt/logging/cdn-edge.yml` first to locate the drifted setting. Update the line so it enforces `name: cdn-edge` without deleting the rest of the file.

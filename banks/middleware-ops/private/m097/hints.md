@@ -1,5 +1,1 @@
-Create `/etc/cron.d/audit-export` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `30 2 * * * root /usr/local/bin/audit-export.sh`.
+Inspect `/etc/cron.d/audit-export` first to locate the drifted setting. Update the line so it enforces `30 2 * * * root /usr/local/bin/audit-export.sh` without deleting the rest of the file.

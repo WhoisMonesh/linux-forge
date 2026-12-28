@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/docker-buildx.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: docker-buildx`.
+Inspect `/opt/cicd/.github/workflows/docker-buildx.yml` first to locate the drifted setting. Update the line so it enforces `name: docker-buildx` without deleting the rest of the file.

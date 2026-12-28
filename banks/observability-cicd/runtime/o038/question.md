@@ -1,3 +1,7 @@
 # Loki Log Shipper Pipeline: cdn-edge
 
-Configure Loki log pipeline `cdn-edge` shipping `/var/log/cdn-edge.log` to `http://loki.internal:3100` in `/opt/logging/cdn-edge.yml`.
+Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: cdn-edge`**. A full configuration file is already staged at **`/opt/logging/cdn-edge.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/logging/cdn-edge.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: cdn-edge`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

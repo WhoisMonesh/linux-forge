@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/chat.conf`.
-
----
-
-Ensure `/run/chat` is present.
+Inspect `/etc/tmpfiles.d/chat.conf` first to locate the drifted setting. Update the line so it enforces `/run/chat` without deleting the rest of the file.

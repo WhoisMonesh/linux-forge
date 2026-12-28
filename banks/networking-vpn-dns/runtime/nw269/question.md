@@ -1,3 +1,7 @@
 # nftables Firewall Table for frost
 
-Write an `nftables` drop-by-default filter table allowing TCP 443 for `frost` at `/etc/nftables.d/frost.nft`.
+Configuration drift was detected during routine verification for **`nftables Firewall Table for frost`**. A full configuration file is already staged at **`/etc/nftables.d/frost.nft`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/nftables.d/frost.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet frost_filter`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

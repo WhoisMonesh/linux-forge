@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/systemd/system/watch-api.path",
     "contains": "PathChanged=/opt/watch/api"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/systemd/system/watch-api.path",
+    "contains": "LEGACY_DRIFT_RH066",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/systemd/system/watch-api.path",
+    "contains": "[Install]"
   }
 ]

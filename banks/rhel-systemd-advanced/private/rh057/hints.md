@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/sock-kiosk.socket`.
-
----
-
-Ensure `ListenStream=9456` is present.
+Inspect `/etc/systemd/system/sock-kiosk.socket` first to locate the drifted setting. Update the line so it enforces `ListenStream=9456` without deleting the rest of the file.

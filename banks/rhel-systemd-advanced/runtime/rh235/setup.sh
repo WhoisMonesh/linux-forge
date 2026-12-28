@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+mkdir -p /etc/tmpfiles.d
+cat <<'EOF' > /etc/tmpfiles.d/hr.conf
+# Production configuration: hr.conf (tmpfiles-d-cleanup-spec-hr-t | rh235)
+# Track: rhel-systemd-advanced | Environment: production
+d LEGACY_DRIFT_RH235 0750 root root 1d
+# End of managed configuration (rh235)
+EOF

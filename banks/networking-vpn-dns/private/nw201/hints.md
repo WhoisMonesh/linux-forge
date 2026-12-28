@@ -1,1 +1,1 @@
-Write the required file to `/etc/keepalived/conf.d/drift.conf`.
+Inspect `/etc/keepalived/conf.d/drift.conf` first to locate the drifted setting. Update the line so it enforces `10.60.21.254` without deleting the rest of the file.

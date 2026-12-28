@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/wireguard
+cat <<'EOF' > /etc/wireguard/wg-peak.conf
+# Production configuration: wg-peak.conf (wireguard-vpn-tunnel-config- | nw180)
+# Track: networking-vpn-dns | Environment: production
+[Interface]
+Address = 10.80.60.1/24
+LEGACY_DRIFT_NW180
+PrivateKey = SIMULATED_WG_KEY
+# End of managed configuration (nw180)
+EOF
+chmod 0644 /etc/wireguard/wg-peak.conf

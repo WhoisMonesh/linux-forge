@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/harbor.conf
-vrrp_instance VI_HARBOR {
-    state BACKUP
-    interface eth0
-    virtual_router_id 82
-    virtual_ipaddress { 10.60.33.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW213' /etc/keepalived/conf.d/harbor.conf
+sed -i 's|STALE_ADDR_NW213|10.60.33.254|g' /etc/keepalived/conf.d/harbor.conf
+cat /etc/keepalived/conf.d/harbor.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/harbor.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW213`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

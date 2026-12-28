@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/cicd/.github/workflows
-cat <<'EOF' > /opt/cicd/.github/workflows/changelog-gen.yml
-name: changelog-gen
-on: [push]
-jobs:
-  run:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-EOF
+grep -n 'LEGACY_DRIFT_O067' /opt/cicd/.github/workflows/changelog-gen.yml
+sed -i 's|LEGACY_DRIFT_O067|name: changelog-gen|g' /opt/cicd/.github/workflows/changelog-gen.yml
+cat /opt/cicd/.github/workflows/changelog-gen.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cicd/.github/workflows/changelog-gen.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_O067`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

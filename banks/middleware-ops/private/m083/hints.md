@@ -1,5 +1,1 @@
-Create `/etc/cron.d/nginx-rotate` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `0 3 * * * root /usr/local/bin/nginx-rotate.sh`.
+Inspect `/etc/cron.d/nginx-rotate` first to locate the drifted setting. Update the line so it enforces `0 3 * * * root /usr/local/bin/nginx-rotate.sh` without deleting the rest of the file.

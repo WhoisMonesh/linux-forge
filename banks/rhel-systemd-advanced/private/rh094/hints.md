@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-etl.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/etl` is present.
+Inspect `/etc/systemd/system/watch-etl.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/etl` without deleting the rest of the file.

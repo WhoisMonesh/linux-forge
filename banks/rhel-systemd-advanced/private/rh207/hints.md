@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/ci.conf`.
-
----
-
-Ensure `/run/ci` is present.
+Inspect `/etc/tmpfiles.d/ci.conf` first to locate the drifted setting. Update the line so it enforces `/run/ci` without deleting the rest of the file.

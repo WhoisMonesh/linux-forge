@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-etl.rules`.
-
----
-
-Ensure `ID_SERIAL}=="etl"` is present.
+Inspect `/etc/udev/rules.d/99-etl.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="etl"` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Prometheus Alert Rule: SSLCertExpiringSoon
 
-Create Prometheus alerting rule `SSLCertExpiringSoon` with `for: 5m` in `/opt/prometheus/alerts/SSLCertExpiringSoon.yml`.
+Configuration drift was detected during routine verification for **`Prometheus Alert Rule: SSLCertExpiringSoon`**. A full configuration file is already staged at **`/opt/prometheus/alerts/SSLCertExpiringSoon.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/prometheus/alerts/SSLCertExpiringSoon.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: SSLCertExpiringSoon`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

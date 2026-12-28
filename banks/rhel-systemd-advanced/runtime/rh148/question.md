@@ -1,3 +1,7 @@
 # Systemd .slice Cgroup: core (slice)
 
-Create systemd resource slice `app-core.slice` limiting CPU to 50% and RAM to 1G.
+Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: core (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-core.slice`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/app-core.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice core`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

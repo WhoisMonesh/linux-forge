@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/data.conf`.
-
----
-
-Ensure `/run/data` is present.
+Inspect `/etc/tmpfiles.d/data.conf` first to locate the drifted setting. Update the line so it enforces `/run/data` without deleting the rest of the file.

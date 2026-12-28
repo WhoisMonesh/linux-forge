@@ -1,1 +1,1 @@
-Write the required file to `/etc/wireguard/wg-crown.conf`.
+Inspect `/etc/wireguard/wg-crown.conf` first to locate the drifted setting. Update the line so it enforces `ListenPort = 51839` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

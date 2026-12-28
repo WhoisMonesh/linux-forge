@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+mkdir -p /opt/cicd/.github/workflows
+cat <<'EOF' > /opt/cicd/.github/workflows/pr-preview.yml
+---
+# Production YAML configuration (github-actions-workflow-pr-p | observability-cicd/o070)
+LEGACY_DRIFT_O070
+on: [push]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

@@ -1,5 +1,1 @@
-Create `/opt/logging/auth-events.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: auth-events`.
+Inspect `/opt/logging/auth-events.yml` first to locate the drifted setting. Update the line so it enforces `name: auth-events` without deleting the rest of the file.

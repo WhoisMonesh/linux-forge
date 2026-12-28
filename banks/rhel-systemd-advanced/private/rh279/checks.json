@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/udev/rules.d/99-edge.rules",
     "contains": "ID_SERIAL}==\"edge\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-edge.rules",
+    "contains": "LEGACY_DRIFT_RH279",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/udev/rules.d/99-edge.rules",
+    "contains": "Compliance baseline"
   }
 ]

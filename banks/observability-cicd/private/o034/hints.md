@@ -1,5 +1,1 @@
-Create `/opt/logging/billing-trace.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: billing-trace`.
+Inspect `/opt/logging/billing-trace.yml` first to locate the drifted setting. Update the line so it enforces `name: billing-trace` without deleting the rest of the file.

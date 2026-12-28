@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/udev/rules.d/99-git.rules",
     "contains": "ID_SERIAL}==\"git\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-git.rules",
+    "contains": "LEGACY_DRIFT_RH291",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/udev/rules.d/99-git.rules",
+    "contains": "Compliance baseline"
   }
 ]

@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/KafkaConsumerLag.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: KafkaConsumerLag`.
+Inspect `/opt/prometheus/alerts/KafkaConsumerLag.yml` first to locate the drifted setting. Update the line so it enforces `alert: KafkaConsumerLag` without deleting the rest of the file.

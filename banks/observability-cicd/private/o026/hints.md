@@ -1,5 +1,1 @@
-Create `/opt/logging/sshd-auth.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: sshd-auth`.
+Inspect `/opt/logging/sshd-auth.yml` first to locate the drifted setting. Update the line so it enforces `name: sshd-auth` without deleting the rest of the file.

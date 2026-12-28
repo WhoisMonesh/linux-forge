@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/key.conf`.
-
----
-
-Ensure `/run/key` is present.
+Inspect `/etc/tmpfiles.d/key.conf` first to locate the drifted setting. Update the line so it enforces `/run/key` without deleting the rest of the file.

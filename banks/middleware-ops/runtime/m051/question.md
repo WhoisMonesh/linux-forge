@@ -1,3 +1,8 @@
-# Author & Enable `svc-checkout.service`
+# Author & Enable Systemd Unit svc-checkout
 
-Create `/etc/systemd/system/svc-checkout.service`, reload systemd, then **enable and start** `svc-checkout.service`.
+Service **`svc-checkout.service`** failed its readiness check after a deployment change on host (`middleware-ops`). A full configuration file is already staged at **`/etc/systemd/system/svc-checkout.service`**.
+
+**Requirements:**
+- Inspect `/etc/systemd/system/svc-checkout.service` and resolve the configuration/runtime issue.
+- Reload systemd and ensure **`svc-checkout.service`** is **enabled and active**.
+- Preserve the rest of the existing file structure and verify the change before grading.

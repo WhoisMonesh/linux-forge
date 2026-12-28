@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/fw.conf`.
-
----
-
-Ensure `/run/fw` is present.
+Inspect `/etc/tmpfiles.d/fw.conf` first to locate the drifted setting. Update the line so it enforces `/run/fw` without deleting the rest of the file.

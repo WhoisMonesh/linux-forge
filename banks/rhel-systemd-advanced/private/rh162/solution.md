@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /etc/systemd/system
-cat <<'EOF' > /etc/systemd/system/app-flag.slice
-[Unit]
-Description=Slice flag
-[Slice]
-CPUQuota=50%
-MemoryMax=1G
-EOF
+grep -n 'LEGACY_DRIFT_RH162' /etc/systemd/system/app-flag.slice
+sed -i 's|LEGACY_DRIFT_RH162|Description=Slice flag|g' /etc/systemd/system/app-flag.slice
+cat /etc/systemd/system/app-flag.slice
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/app-flag.slice` contained a drifted/misconfigured value (`LEGACY_DRIFT_RH162`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

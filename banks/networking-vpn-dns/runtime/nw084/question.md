@@ -1,3 +1,7 @@
 # CoreDNS Corefile Block for ember.local
 
-Create a CoreDNS server block forwarding `ember.local:53` to `10.20.30.1` at `/etc/coredns/conf.d/ember.corefile`.
+Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for ember.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/ember.corefile`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/coredns/conf.d/ember.corefile` and remediate the misconfigured/drifted setting so that it enforces **`ember.local:53`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/ing.conf`.
-
----
-
-Ensure `/run/ing` is present.
+Inspect `/etc/tmpfiles.d/ing.conf` first to locate the drifted setting. Update the line so it enforces `/run/ing` without deleting the rest of the file.

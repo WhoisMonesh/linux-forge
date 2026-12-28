@@ -1,5 +1,1 @@
-Create `/opt/logging/postgres-slow.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: postgres-slow`.
+Inspect `/opt/logging/postgres-slow.yml` first to locate the drifted setting. Update the line so it enforces `name: postgres-slow` without deleting the rest of the file.

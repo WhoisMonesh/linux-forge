@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/security/limits.d/www.conf",
     "contains": "www-data soft nofile 65536"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/security/limits.d/www.conf",
+    "contains": "LEGACY_DRIFT_M076",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/security/limits.d/www.conf",
+    "contains": "End of managed configuration (m076)"
   }
 ]

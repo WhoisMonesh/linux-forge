@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/bind/zones
-cat <<'EOF' > /etc/bind/zones/db.matrix.internal
-$TTL 300
-@ IN SOA ns1.matrix.internal. admin.matrix.internal. (2026122801 3600 600 86400 300)
-@ IN A 10.50.46.10
-EOF
+grep -n 'STALE_ADDR_NW046' /etc/bind/zones/db.matrix.internal
+sed -i 's|STALE_ADDR_NW046|10.50.46.10|g' /etc/bind/zones/db.matrix.internal
+cat /etc/bind/zones/db.matrix.internal
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/bind/zones/db.matrix.internal` contained a drifted/misconfigured value (`STALE_ADDR_NW046`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

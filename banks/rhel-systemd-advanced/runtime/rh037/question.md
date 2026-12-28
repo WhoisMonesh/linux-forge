@@ -1,3 +1,7 @@
 # Systemd .socket Unit: fin (socket)
 
-Create systemd socket activation unit for `fin` on port `9436`.
+Configuration drift was detected during routine verification for **`Systemd .socket Unit: fin (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-fin.socket`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/sock-fin.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9436`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

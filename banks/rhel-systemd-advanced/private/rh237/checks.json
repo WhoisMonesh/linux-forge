@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/tmpfiles.d/idx.conf",
     "contains": "/run/idx"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/idx.conf",
+    "contains": "LEGACY_DRIFT_RH237",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/tmpfiles.d/idx.conf",
+    "contains": "End of managed configuration (rh237)"
   }
 ]

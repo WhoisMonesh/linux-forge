@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-cli.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/cli` is present.
+Inspect `/etc/systemd/system/watch-cli.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/cli` without deleting the rest of the file.

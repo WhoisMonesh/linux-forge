@@ -1,12 +1,8 @@
 ```bash
-cat <<'EOF' > /etc/systemd/system/daemon-queue.service
-[Unit]
-Description=daemon-queue service
-[Service]
-ExecStart=/usr/local/bin/daemon-queue
-Restart=always
-[Install]
-WantedBy=multi-user.target
-EOF
-systemctl daemon-reload && systemctl enable --now daemon-queue.service
+sed -i 's|Restart=no|Restart=always|g' /etc/systemd/system/daemon-queue.service
+systemctl daemon-reload
+systemctl enable --now daemon-queue.service
+cat /etc/systemd/system/daemon-queue.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/daemon-queue.service` contained a drifted/misconfigured value (`maintenance-m047`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/cicd/.github/workflows
-cat <<'EOF' > /opt/cicd/.github/workflows/docs-publish.yml
-name: docs-publish
-on: [push]
-jobs:
-  run:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-EOF
+grep -n 'LEGACY_DRIFT_O071' /opt/cicd/.github/workflows/docs-publish.yml
+sed -i 's|LEGACY_DRIFT_O071|name: docs-publish|g' /opt/cicd/.github/workflows/docs-publish.yml
+cat /opt/cicd/.github/workflows/docs-publish.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cicd/.github/workflows/docs-publish.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_O071`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,3 +1,7 @@
 # nftables Firewall Table for fusion
 
-Write an `nftables` drop-by-default filter table allowing TCP 443 for `fusion` at `/etc/nftables.d/fusion.nft`.
+Configuration drift was detected during routine verification for **`nftables Firewall Table for fusion`**. A full configuration file is already staged at **`/etc/nftables.d/fusion.nft`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/nftables.d/fusion.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet fusion_filter`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

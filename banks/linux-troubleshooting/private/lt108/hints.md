@@ -1,5 +1,1 @@
-Inspect `/opt/fix-perm/gw.env` with `cat /opt/fix-perm/gw.env`.
-
----
-
-Replace `SECRET_BAD=1` with `SECRET_SAFE=1`.
+Inspect `/opt/fix-perm/gw.env` to spot the faulty configuration, then replace it cleanly so `SECRET_SAFE=1` is active.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/tmpfiles.d/docs.conf",
     "contains": "/run/docs"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/docs.conf",
+    "contains": "LEGACY_DRIFT_RH216",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/tmpfiles.d/docs.conf",
+    "contains": "End of managed configuration (rh216)"
   }
 ]

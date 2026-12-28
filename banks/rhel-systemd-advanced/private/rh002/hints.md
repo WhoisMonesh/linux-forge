@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/sock-adm.socket`.
-
----
-
-Ensure `ListenStream=9401` is present.
+Inspect `/etc/systemd/system/sock-adm.socket` first to locate the drifted setting. Update the line so it enforces `ListenStream=9401` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/crm.conf`.
-
----
-
-Ensure `/run/crm` is present.
+Inspect `/etc/tmpfiles.d/crm.conf` first to locate the drifted setting. Update the line so it enforces `/run/crm` without deleting the rest of the file.

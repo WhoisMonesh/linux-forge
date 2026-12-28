@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/wireguard
-cat <<'EOF' > /etc/wireguard/wg-matrix.conf
-[Interface]
-Address = 10.80.46.1/24
-ListenPort = 51865
-PrivateKey = SIMULATED_WG_KEY
-EOF
+grep -n 'LEGACY_DRIFT_NW166' /etc/wireguard/wg-matrix.conf
+sed -i 's|LEGACY_DRIFT_NW166|ListenPort = 51865|g' /etc/wireguard/wg-matrix.conf
 chmod 0600 /etc/wireguard/wg-matrix.conf
+cat /etc/wireguard/wg-matrix.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/wireguard/wg-matrix.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_NW166`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Tightening permissions to `0600` satisfies least-privilege policy.

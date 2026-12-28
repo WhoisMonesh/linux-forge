@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/keepalived/conf.d/helix.conf",
     "contains": "10.60.34.254"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/keepalived/conf.d/helix.conf",
+    "contains": "STALE_ADDR_NW214",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/keepalived/conf.d/helix.conf",
+    "contains": "End of managed configuration (nw214)"
   }
 ]

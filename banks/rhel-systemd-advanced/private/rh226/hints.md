@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/form.conf`.
-
----
-
-Ensure `/run/form` is present.
+Inspect `/etc/tmpfiles.d/form.conf` first to locate the drifted setting. Update the line so it enforces `/run/form` without deleting the rest of the file.

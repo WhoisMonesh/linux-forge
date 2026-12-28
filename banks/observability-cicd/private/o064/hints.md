@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/blue-green-cutover.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: blue-green-cutover`.
+Inspect `/opt/cicd/.github/workflows/blue-green-cutover.yml` first to locate the drifted setting. Update the line so it enforces `name: blue-green-cutover` without deleting the rest of the file.

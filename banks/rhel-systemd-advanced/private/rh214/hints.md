@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/db.conf`.
-
----
-
-Ensure `/run/db` is present.
+Inspect `/etc/tmpfiles.d/db.conf` first to locate the drifted setting. Update the line so it enforces `/run/db` without deleting the rest of the file.

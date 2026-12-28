@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/tmpfiles.d/cdn.conf",
     "contains": "/run/cdn"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/cdn.conf",
+    "contains": "LEGACY_DRIFT_RH204",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/tmpfiles.d/cdn.conf",
+    "contains": "End of managed configuration (rh204)"
   }
 ]

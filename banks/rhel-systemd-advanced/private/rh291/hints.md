@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-git.rules`.
-
----
-
-Ensure `ID_SERIAL}=="git"` is present.
+Inspect `/etc/udev/rules.d/99-git.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="git"` without deleting the rest of the file.

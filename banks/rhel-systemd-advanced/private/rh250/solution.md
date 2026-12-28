@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/udev/rules.d
-cat <<'EOF' > /etc/udev/rules.d/99-adm.rules
-ACTION=="add", SUBSYSTEM=="block", ENV{ID_SERIAL}=="adm", MODE="0660"
-EOF
+grep -n 'LEGACY_DRIFT_RH250' /etc/udev/rules.d/99-adm.rules
+sed -i 's|LEGACY_DRIFT_RH250|ID_SERIAL}=="adm"|g' /etc/udev/rules.d/99-adm.rules
+cat /etc/udev/rules.d/99-adm.rules
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/udev/rules.d/99-adm.rules` contained a drifted/misconfigured value (`LEGACY_DRIFT_RH250`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

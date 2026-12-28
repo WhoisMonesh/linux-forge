@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/cdn.conf`.
-
----
-
-Ensure `/run/cdn` is present.
+Inspect `/etc/tmpfiles.d/cdn.conf` first to locate the drifted setting. Update the line so it enforces `/run/cdn` without deleting the rest of the file.

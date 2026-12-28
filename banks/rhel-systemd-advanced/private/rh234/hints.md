@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/hook.conf`.
-
----
-
-Ensure `/run/hook` is present.
+Inspect `/etc/tmpfiles.d/hook.conf` first to locate the drifted setting. Update the line so it enforces `/run/hook` without deleting the rest of the file.

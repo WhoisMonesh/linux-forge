@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /etc/nftables.d
+cat <<'EOF' > /etc/nftables.d/matrix.nft
+# Security policy rules (matrix.nft | nw286)
+# Compliance baseline: CIS / SOC2
+LEGACY_DRIFT_NW286 {
+    chain input {
+        type filter hook input priority 0; policy drop;
+        tcp dport 443 accept
+    }
+}
+# End of ruleset (nw286)
+EOF

@@ -1,1 +1,1 @@
-Write the required file to `/etc/nftables.d/oasis.nft`.
+Inspect `/etc/nftables.d/oasis.nft` first to locate the drifted setting. Update the line so it enforces `table inet oasis_filter` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/cli.conf`.
-
----
-
-Ensure `/run/cli` is present.
+Inspect `/etc/tmpfiles.d/cli.conf` first to locate the drifted setting. Update the line so it enforces `/run/cli` without deleting the rest of the file.

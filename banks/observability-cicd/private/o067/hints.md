@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/changelog-gen.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: changelog-gen`.
+Inspect `/opt/cicd/.github/workflows/changelog-gen.yml` first to locate the drifted setting. Update the line so it enforces `name: changelog-gen` without deleting the rest of the file.

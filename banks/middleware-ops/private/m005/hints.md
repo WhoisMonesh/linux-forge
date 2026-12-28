@@ -1,5 +1,1 @@
-Create `/etc/nginx/sites-available/search-api.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `127.0.0.1:8104`.
+Inspect `/etc/nginx/sites-available/search-api.conf` first to locate the drifted setting. Update the line so it enforces `127.0.0.1:8104` without deleting the rest of the file.

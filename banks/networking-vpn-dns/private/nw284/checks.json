@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/nftables.d/lens.nft",
     "contains": "table inet lens_filter"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/nftables.d/lens.nft",
+    "contains": "LEGACY_DRIFT_NW284",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/nftables.d/lens.nft",
+    "contains": "Compliance baseline"
   }
 ]

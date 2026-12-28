@@ -1,5 +1,1 @@
-Inspect `/etc/fstab.d/fix-file.conf` with `cat /etc/fstab.d/fix-file.conf`.
-
----
-
-Replace `invalid_opt` with `defaults,nofail`.
+Inspect `/etc/fstab.d/fix-file.conf` to spot the faulty configuration, then replace it cleanly so `defaults,nofail` is active.

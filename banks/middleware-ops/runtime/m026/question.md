@@ -1,3 +1,8 @@
 # Nginx Reverse Proxy for grpc-edge
 
-Create Nginx virtual host `/etc/nginx/sites-available/grpc-edge.conf` reverse-proxying `grpc-edge.internal` to `http://127.0.0.1:8125` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Nginx Reverse Proxy for grpc-edge`**. A full configuration file is already staged at **`/etc/nginx/sites-available/grpc-edge.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/nginx/sites-available/grpc-edge.conf` and remediate the misconfigured/drifted setting so that it enforces **`127.0.0.1:8125`**.
+- Enable the config by linking `/etc/nginx/sites-enabled/grpc-edge.conf` to `/etc/nginx/sites-available/grpc-edge.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write `[Unit]`, `[Service]`, and `[Install]` to `/etc/systemd/system/svc-scheduler.service`.
-
----
-
-Run `systemctl daemon-reload && systemctl enable --now svc-scheduler.service`.
+Inspect `/etc/systemd/system/svc-scheduler.service` first to locate the drifted setting. Use `systemctl daemon-reload && systemctl enable --now svc-scheduler.service`.

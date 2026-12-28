@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-blob` with `cat /etc/cron.d/fix-blob`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-blob` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

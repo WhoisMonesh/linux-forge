@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/flag.conf`.
-
----
-
-Ensure `/run/flag` is present.
+Inspect `/etc/tmpfiles.d/flag.conf` first to locate the drifted setting. Update the line so it enforces `/run/flag` without deleting the rest of the file.

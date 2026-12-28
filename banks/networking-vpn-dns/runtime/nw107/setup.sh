@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+mkdir -p /etc/coredns/conf.d
+cat <<'EOF' > /etc/coredns/conf.d/meadow.corefile
+# Production configuration (meadow.corefile | networking-vpn-dns/nw107)
+LEGACY_DRIFT_NW107 {
+    forward . 10.20.30.1
+    cache 30
+}
+# End managed section (nw107)
+EOF

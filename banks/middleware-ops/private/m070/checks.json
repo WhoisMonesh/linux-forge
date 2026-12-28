@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/nginx/conf.d/realip.conf",
     "contains": "real_ip_header X-Forwarded-For;"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/nginx/conf.d/realip.conf",
+    "contains": "LEGACY_DRIFT_M070",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/nginx/conf.d/realip.conf",
+    "contains": "server_name"
   }
 ]

@@ -1,5 +1,1 @@
-Create `/etc/cron.d/tmp-prune` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `0 0 * * 0 root /usr/local/bin/tmp-prune.sh`.
+Inspect `/etc/cron.d/tmp-prune` first to locate the drifted setting. Update the line so it enforces `0 0 * * 0 root /usr/local/bin/tmp-prune.sh` without deleting the rest of the file.

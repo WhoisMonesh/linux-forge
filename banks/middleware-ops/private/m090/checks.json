@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/cron.d/metrics-flush",
     "contains": "0 * * * * root /usr/local/bin/metrics-flush.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/cron.d/metrics-flush",
+    "contains": "LEGACY_DRIFT_M090",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/cron.d/metrics-flush",
+    "contains": "End managed section (m090)"
   }
 ]

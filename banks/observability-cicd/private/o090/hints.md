@@ -1,5 +1,1 @@
-Create `/opt/sre/slos/change-fail-rate.md` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `5%`.
+Inspect `/opt/sre/slos/change-fail-rate.md` first to locate the drifted setting. Update the line so it enforces `5%` without deleting the rest of the file.

@@ -1,5 +1,1 @@
-Create `/etc/nginx/sites-available/profile-api.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `127.0.0.1:8111`.
+Inspect `/etc/nginx/sites-available/profile-api.conf` first to locate the drifted setting. Update the line so it enforces `127.0.0.1:8111` without deleting the rest of the file.

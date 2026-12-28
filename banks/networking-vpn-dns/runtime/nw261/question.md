@@ -1,3 +1,7 @@
 # nftables Firewall Table for drift
 
-Write an `nftables` drop-by-default filter table allowing TCP 443 for `drift` at `/etc/nftables.d/drift.nft`.
+Configuration drift was detected during routine verification for **`nftables Firewall Table for drift`**. A full configuration file is already staged at **`/etc/nftables.d/drift.nft`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/nftables.d/drift.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet drift_filter`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

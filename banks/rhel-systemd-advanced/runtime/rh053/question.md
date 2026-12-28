@@ -1,3 +1,7 @@
 # Systemd .socket Unit: ing (socket)
 
-Create systemd socket activation unit for `ing` on port `9452`.
+Configuration drift was detected during routine verification for **`Systemd .socket Unit: ing (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-ing.socket`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/sock-ing.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9452`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

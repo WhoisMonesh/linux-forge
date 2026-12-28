@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/app-meta.slice`.
-
----
-
-Ensure `Description=Slice meta` is present.
+Inspect `/etc/systemd/system/app-meta.slice` first to locate the drifted setting. Update the line so it enforces `Description=Slice meta` without deleting the rest of the file.

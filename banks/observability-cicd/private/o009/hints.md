@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/PostgresDown.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: PostgresDown`.
+Inspect `/opt/prometheus/alerts/PostgresDown.yml` first to locate the drifted setting. Update the line so it enforces `alert: PostgresDown` without deleting the rest of the file.

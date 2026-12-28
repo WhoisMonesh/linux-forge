@@ -1,1 +1,1 @@
-Write the required file to `/etc/wireguard/wg-onyx.conf`.
+Inspect `/etc/wireguard/wg-onyx.conf` first to locate the drifted setting. Update the line so it enforces `ListenPort = 51875` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

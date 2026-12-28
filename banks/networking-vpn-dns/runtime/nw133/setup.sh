@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/wireguard
+cat <<'EOF' > /etc/wireguard/wg-carbon.conf
+# Production configuration: wg-carbon.conf (wireguard-vpn-tunnel-config- | nw133)
+# Track: networking-vpn-dns | Environment: production
+[Interface]
+Address = 10.80.13.1/24
+LEGACY_DRIFT_NW133
+PrivateKey = SIMULATED_WG_KEY
+# End of managed configuration (nw133)
+EOF
+chmod 0644 /etc/wireguard/wg-carbon.conf

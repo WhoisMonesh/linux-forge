@@ -1,5 +1,1 @@
-Write `[Unit]`, `[Service]`, and `[Install]` to `/etc/systemd/system/daemon-webhook.service`.
-
----
-
-Run `systemctl daemon-reload && systemctl enable --now daemon-webhook.service`.
+Inspect `/etc/systemd/system/daemon-webhook.service` first to locate the drifted setting. Use `systemctl daemon-reload && systemctl enable --now daemon-webhook.service`.

@@ -1,3 +1,7 @@
 # Keepalived VRRP HA Block for core
 
-Configure Keepalived VRRP VIP `10.60.19.254` for `core` in `/etc/keepalived/conf.d/core.conf`.
+Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for core`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/core.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/keepalived/conf.d/core.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.19.254`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/slos
-cat <<'EOF' > /opt/sre/slos/checkout-availability.md
-# SLO: checkout-availability
-
-- Target: **99.99%**
-- Window: 30d rolling
-- Escalation: PagerDuty On-Call
-EOF
+grep -n 'LEGACY_DRIFT_O074' /opt/sre/slos/checkout-availability.md
+sed -i 's|LEGACY_DRIFT_O074|99.99%|g' /opt/sre/slos/checkout-availability.md
+cat /opt/sre/slos/checkout-availability.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/slos/checkout-availability.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_O074`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

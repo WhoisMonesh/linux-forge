@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-cart` with `cat /etc/cron.d/fix-cart`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cart` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

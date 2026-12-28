@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/secret-gitleaks.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: secret-gitleaks`.
+Inspect `/opt/cicd/.github/workflows/secret-gitleaks.yml` first to locate the drifted setting. Update the line so it enforces `name: secret-gitleaks` without deleting the rest of the file.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/udev/rules.d/99-docs.rules",
     "contains": "ID_SERIAL}==\"docs\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-docs.rules",
+    "contains": "LEGACY_DRIFT_RH278",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/udev/rules.d/99-docs.rules",
+    "contains": "Compliance baseline"
   }
 ]

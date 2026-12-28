@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/PostgresConnectionsHigh.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: PostgresConnectionsHigh`.
+Inspect `/opt/prometheus/alerts/PostgresConnectionsHigh.yml` first to locate the drifted setting. Update the line so it enforces `alert: PostgresConnectionsHigh` without deleting the rest of the file.

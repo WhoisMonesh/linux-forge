@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-cms.rules`.
-
----
-
-Ensure `ID_SERIAL}=="cms"` is present.
+Inspect `/etc/udev/rules.d/99-cms.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="cms"` without deleting the rest of the file.

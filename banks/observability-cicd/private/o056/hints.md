@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/helm-release.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: helm-release`.
+Inspect `/opt/cicd/.github/workflows/helm-release.yml` first to locate the drifted setting. Update the line so it enforces `name: helm-release` without deleting the rest of the file.

@@ -1,3 +1,7 @@
 # Define SRE SLO Document: tls-renewal-lead
 
-Author SRE SLO doc `/opt/sre/slos/tls-renewal-lead.md` targeting **`30d`** over a 30d rolling window.
+Configuration drift was detected during routine verification for **`Define SRE SLO Document: tls-renewal-lead`**. A full configuration file is already staged at **`/opt/sre/slos/tls-renewal-lead.md`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/sre/slos/tls-renewal-lead.md` and remediate the misconfigured/drifted setting so that it enforces **`30d`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

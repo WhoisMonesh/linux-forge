@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/DNSResolutionSlow.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: DNSResolutionSlow`.
+Inspect `/opt/prometheus/alerts/DNSResolutionSlow.yml` first to locate the drifted setting. Update the line so it enforces `alert: DNSResolutionSlow` without deleting the rest of the file.

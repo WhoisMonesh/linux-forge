@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/wireguard
+cat <<'EOF' > /etc/wireguard/wg-nova.conf
+# Production configuration: wg-nova.conf (wireguard-vpn-tunnel-config- | nw174)
+# Track: networking-vpn-dns | Environment: production
+[Interface]
+Address = 10.80.54.1/24
+LEGACY_DRIFT_NW174
+PrivateKey = SIMULATED_WG_KEY
+# End of managed configuration (nw174)
+EOF
+chmod 0644 /etc/wireguard/wg-nova.conf

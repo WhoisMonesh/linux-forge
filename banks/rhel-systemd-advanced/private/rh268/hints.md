@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-chat.rules`.
-
----
-
-Ensure `ID_SERIAL}=="chat"` is present.
+Inspect `/etc/udev/rules.d/99-chat.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="chat"` without deleting the rest of the file.

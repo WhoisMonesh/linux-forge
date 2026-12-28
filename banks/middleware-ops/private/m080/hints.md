@@ -1,5 +1,1 @@
-Create `/etc/systemd/journald.conf.d/retention.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `MaxRetentionSec=14day`.
+Inspect `/etc/systemd/journald.conf.d/retention.conf` first to locate the drifted setting. Update the line so it enforces `MaxRetentionSec=14day` without deleting the rest of the file.

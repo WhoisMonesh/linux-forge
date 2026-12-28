@@ -1,3 +1,8 @@
 # WireGuard VPN Tunnel Config for zeta
 
-Create WireGuard interface config `/etc/wireguard/wg-zeta.conf` listening on port **`51825`** with mode `0600`.
+Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for zeta`**. A full configuration file is already staged at **`/etc/wireguard/wg-zeta.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/wireguard/wg-zeta.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51825`**.
+- Enforce strict file permissions `0600` on `/etc/wireguard/wg-zeta.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

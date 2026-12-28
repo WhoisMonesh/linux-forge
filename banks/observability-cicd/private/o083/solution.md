@@ -1,10 +1,7 @@
 ```bash
-mkdir -p /opt/sre/slos
-cat <<'EOF' > /opt/sre/slos/backup-rto.md
-# SLO: backup-rto
-
-- Target: **30m**
-- Window: 30d rolling
-- Escalation: PagerDuty On-Call
-EOF
+grep -n 'LEGACY_DRIFT_O083' /opt/sre/slos/backup-rto.md
+sed -i 's|LEGACY_DRIFT_O083|30m|g' /opt/sre/slos/backup-rto.md
+cat /opt/sre/slos/backup-rto.md
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/sre/slos/backup-rto.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_O083`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/bind/zones/db.jade.internal",
     "contains": "10.50.37.10"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/bind/zones/db.jade.internal",
+    "contains": "STALE_ADDR_NW037",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/bind/zones/db.jade.internal",
+    "contains": "IN TXT"
   }
 ]

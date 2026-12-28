@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/app-core.slice`.
-
----
-
-Ensure `Description=Slice core` is present.
+Inspect `/etc/systemd/system/app-core.slice` first to locate the drifted setting. Update the line so it enforces `Description=Slice core` without deleting the rest of the file.

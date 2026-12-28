@@ -1,3 +1,7 @@
 # BIND9 DNS Zone File for crown.internal
 
-Create BIND9 forward zone file `/etc/bind/zones/db.crown.internal` resolving `@` to `10.50.20.10`.
+Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for crown.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.crown.internal`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/bind/zones/db.crown.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.20.10`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

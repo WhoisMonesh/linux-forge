@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+mkdir -p /opt/prometheus/alerts
+cat <<'EOF' > /opt/prometheus/alerts/DiskSpaceLow.yml
+---
+# Production YAML configuration (prometheus-alert-rule-disksp | observability-cicd/o003)
+groups:
+  - name: DiskSpaceLow
+    rules:
+      - alert: LegacyPlaceholder_o003
+        expr: up == 0
+        for: 5m
+# Metadata baseline
+# managed-by: linux-forge-ops
+# environment: production
+EOF

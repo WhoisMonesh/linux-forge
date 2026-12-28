@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-alert.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/alert` is present.
+Inspect `/etc/systemd/system/watch-alert.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/alert` without deleting the rest of the file.

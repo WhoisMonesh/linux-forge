@@ -1,6 +1,7 @@
 ```bash
-mkdir -p /etc/udev/rules.d
-cat <<'EOF' > /etc/udev/rules.d/99-cron.rules
-ACTION=="add", SUBSYSTEM=="block", ENV{ID_SERIAL}=="cron", MODE="0660"
-EOF
+grep -n 'LEGACY_DRIFT_RH274' /etc/udev/rules.d/99-cron.rules
+sed -i 's|LEGACY_DRIFT_RH274|ID_SERIAL}=="cron"|g' /etc/udev/rules.d/99-cron.rules
+cat /etc/udev/rules.d/99-cron.rules
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/udev/rules.d/99-cron.rules` contained a drifted/misconfigured value (`LEGACY_DRIFT_RH274`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -1,5 +1,1 @@
-Create `/etc/cron.d/redis-bgsave` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `0 2 * * * root /usr/local/bin/redis-bgsave.sh`.
+Inspect `/etc/cron.d/redis-bgsave` first to locate the drifted setting. Update the line so it enforces `0 2 * * * root /usr/local/bin/redis-bgsave.sh` without deleting the rest of the file.

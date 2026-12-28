@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-cdn` with `cat /etc/cron.d/fix-cdn`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-cdn` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

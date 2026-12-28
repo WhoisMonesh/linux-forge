@@ -1,3 +1,7 @@
 # Systemd .path Unit: idx (path)
 
-Create systemd path watcher unit monitoring `/opt/watch/idx`.
+Configuration drift was detected during routine verification for **`Systemd .path Unit: idx (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-idx.path`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/watch-idx.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/idx`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

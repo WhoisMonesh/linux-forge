@@ -1,3 +1,7 @@
 # Systemd .path Unit: adm (path)
 
-Create systemd path watcher unit monitoring `/opt/watch/adm`.
+Configuration drift was detected during routine verification for **`Systemd .path Unit: adm (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-adm.path`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/watch-adm.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/adm`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

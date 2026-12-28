@@ -1,1 +1,1 @@
-Write the required file to `/etc/bind/zones/db.lens.internal`.
+Inspect `/etc/bind/zones/db.lens.internal` first to locate the drifted setting. Update the line so it enforces `10.50.44.10` without deleting the rest of the file.

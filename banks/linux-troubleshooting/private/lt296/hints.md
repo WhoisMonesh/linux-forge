@@ -1,5 +1,1 @@
-Inspect `/etc/cron.d/fix-hook` with `cat /etc/cron.d/fix-hook`.
-
----
-
-Replace `INVALID_CRON` with `0 * * * *`.
+Inspect `/etc/cron.d/fix-hook` to spot the faulty configuration, then replace it cleanly so `0 * * * *` is active.

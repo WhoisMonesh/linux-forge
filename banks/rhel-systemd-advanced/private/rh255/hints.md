@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-auth.rules`.
-
----
-
-Ensure `ID_SERIAL}=="auth"` is present.
+Inspect `/etc/udev/rules.d/99-auth.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="auth"` without deleting the rest of the file.

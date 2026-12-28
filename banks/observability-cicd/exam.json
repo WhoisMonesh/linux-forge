@@ -35,7 +35,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o002",
@@ -49,7 +50,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o003",
@@ -63,7 +65,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o004",
@@ -77,7 +80,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o005",
@@ -91,7 +95,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o006",
@@ -105,7 +110,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o007",
@@ -119,7 +125,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o008",
@@ -133,7 +140,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o009",
@@ -147,7 +155,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o010",
@@ -161,7 +170,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o011",
@@ -175,7 +185,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o012",
@@ -189,7 +200,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o013",
@@ -203,7 +215,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o014",
@@ -217,7 +230,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o015",
@@ -231,7 +245,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o016",
@@ -245,7 +260,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o017",
@@ -259,7 +275,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o018",
@@ -273,7 +290,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o019",
@@ -287,7 +305,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o020",
@@ -301,7 +320,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o021",
@@ -315,7 +335,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o022",
@@ -329,7 +350,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o023",
@@ -343,7 +365,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o024",
@@ -357,7 +380,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o025",
@@ -371,7 +395,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o026",
@@ -385,7 +410,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o027",
@@ -399,7 +425,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o028",
@@ -413,7 +440,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o029",
@@ -427,7 +455,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o030",
@@ -441,7 +470,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o031",
@@ -455,7 +485,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o032",
@@ -469,7 +500,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o033",
@@ -483,7 +515,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o034",
@@ -497,7 +530,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o035",
@@ -511,7 +545,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o036",
@@ -525,7 +560,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o037",
@@ -539,7 +575,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o038",
@@ -553,7 +590,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o039",
@@ -567,7 +605,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o040",
@@ -581,7 +620,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o041",
@@ -595,7 +635,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o042",
@@ -609,7 +650,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o043",
@@ -623,7 +665,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o044",
@@ -637,7 +680,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o045",
@@ -651,7 +695,8 @@
           "label": "Grafana Loki",
           "url": "https://grafana.com/docs/loki/latest/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o046",
@@ -665,7 +710,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o047",
@@ -679,7 +725,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o048",
@@ -693,7 +740,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o049",
@@ -707,7 +755,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o050",
@@ -721,7 +770,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o051",
@@ -735,7 +785,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o052",
@@ -749,7 +800,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o053",
@@ -763,7 +815,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o054",
@@ -777,7 +830,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o055",
@@ -791,7 +845,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o056",
@@ -805,7 +860,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o057",
@@ -819,7 +875,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o058",
@@ -833,7 +890,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o059",
@@ -847,7 +905,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o060",
@@ -861,7 +920,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o061",
@@ -875,7 +935,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o062",
@@ -889,7 +950,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o063",
@@ -903,7 +965,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o064",
@@ -917,7 +980,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o065",
@@ -931,7 +995,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o066",
@@ -945,7 +1010,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o067",
@@ -959,7 +1025,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o068",
@@ -973,7 +1040,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o069",
@@ -987,7 +1055,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o070",
@@ -1001,7 +1070,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o071",
@@ -1015,7 +1085,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o072",
@@ -1029,7 +1100,8 @@
           "label": "GitHub Actions",
           "url": "https://docs.github.com/en/actions"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o073",
@@ -1043,7 +1115,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o074",
@@ -1057,7 +1130,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o075",
@@ -1071,7 +1145,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o076",
@@ -1085,7 +1160,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o077",
@@ -1099,7 +1175,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o078",
@@ -1113,7 +1190,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o079",
@@ -1127,7 +1205,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o080",
@@ -1141,7 +1220,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o081",
@@ -1155,7 +1235,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o082",
@@ -1169,7 +1250,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o083",
@@ -1183,7 +1265,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o084",
@@ -1197,7 +1280,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o085",
@@ -1211,7 +1295,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o086",
@@ -1225,7 +1310,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o087",
@@ -1239,7 +1325,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o088",
@@ -1253,7 +1340,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o089",
@@ -1267,7 +1355,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     },
     {
       "id": "o090",
@@ -1281,7 +1370,8 @@
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
         }
-      ]
+      ],
+      "points": 9
     }
   ]
 }

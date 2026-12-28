@@ -1,12 +1,8 @@
 ```bash
-cat <<'EOF' > /etc/systemd/system/agent-cert.service
-[Unit]
-Description=agent-cert service
-[Service]
-ExecStart=/usr/local/bin/agent-cert
-Restart=always
-[Install]
-WantedBy=multi-user.target
-EOF
-systemctl daemon-reload && systemctl enable --now agent-cert.service
+sed -i 's|Restart=no|Restart=always|g' /etc/systemd/system/agent-cert.service
+systemctl daemon-reload
+systemctl enable --now agent-cert.service
+cat /etc/systemd/system/agent-cert.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/agent-cert.service` contained a drifted/misconfigured value (`maintenance-m045`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

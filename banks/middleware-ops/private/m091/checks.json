@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/cron.d/tmp-prune",
     "contains": "0 0 * * 0 root /usr/local/bin/tmp-prune.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/cron.d/tmp-prune",
+    "contains": "LEGACY_DRIFT_M091",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/cron.d/tmp-prune",
+    "contains": "End managed section (m091)"
   }
 ]

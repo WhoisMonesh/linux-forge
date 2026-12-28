@@ -1,1 +1,1 @@
-Write the required file to `/etc/bind/zones/db.omega.internal`.
+Inspect `/etc/bind/zones/db.omega.internal` first to locate the drifted setting. Update the line so it enforces `10.50.8.10` without deleting the rest of the file.

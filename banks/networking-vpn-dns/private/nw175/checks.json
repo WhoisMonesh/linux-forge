@@ -21,5 +21,22 @@
     "points": 2,
     "path": "/etc/wireguard/wg-oasis.conf",
     "mode": "0600"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/wireguard/wg-oasis.conf",
+    "contains": "LEGACY_DRIFT_NW175",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/wireguard/wg-oasis.conf",
+    "contains": "End of managed configuration (nw175)"
   }
 ]

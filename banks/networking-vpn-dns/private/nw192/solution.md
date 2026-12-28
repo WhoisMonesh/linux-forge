@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/bridge.conf
-vrrp_instance VI_BRIDGE {
-    state BACKUP
-    interface eth0
-    virtual_router_id 61
-    virtual_ipaddress { 10.60.12.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW192' /etc/keepalived/conf.d/bridge.conf
+sed -i 's|STALE_ADDR_NW192|10.60.12.254|g' /etc/keepalived/conf.d/bridge.conf
+cat /etc/keepalived/conf.d/bridge.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/bridge.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW192`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

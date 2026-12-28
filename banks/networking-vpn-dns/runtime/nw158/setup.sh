@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+mkdir -p /etc/wireguard
+cat <<'EOF' > /etc/wireguard/wg-jet.conf
+# Production configuration: wg-jet.conf (wireguard-vpn-tunnel-config- | nw158)
+# Track: networking-vpn-dns | Environment: production
+[Interface]
+Address = 10.80.38.1/24
+LEGACY_DRIFT_NW158
+PrivateKey = SIMULATED_WG_KEY
+# End of managed configuration (nw158)
+EOF
+chmod 0644 /etc/wireguard/wg-jet.conf

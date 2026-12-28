@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/apex.conf
-vrrp_instance VI_APEX {
-    state BACKUP
-    interface eth0
-    virtual_router_id 58
-    virtual_ipaddress { 10.60.9.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW189' /etc/keepalived/conf.d/apex.conf
+sed -i 's|STALE_ADDR_NW189|10.60.9.254|g' /etc/keepalived/conf.d/apex.conf
+cat /etc/keepalived/conf.d/apex.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/apex.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW189`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

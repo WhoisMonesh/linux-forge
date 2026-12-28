@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/db-migration.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: db-migration`.
+Inspect `/opt/cicd/.github/workflows/db-migration.yml` first to locate the drifted setting. Update the line so it enforces `name: db-migration` without deleting the rest of the file.

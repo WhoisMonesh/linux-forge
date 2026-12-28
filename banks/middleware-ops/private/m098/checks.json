@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/cron.d/geoip-update",
     "contains": "45 3 * * * root /usr/local/bin/geoip-update.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/cron.d/geoip-update",
+    "contains": "LEGACY_DRIFT_M098",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/cron.d/geoip-update",
+    "contains": "End managed section (m098)"
   }
 ]

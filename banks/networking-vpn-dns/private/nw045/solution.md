@@ -1,8 +1,7 @@
 ```bash
-mkdir -p /etc/bind/zones
-cat <<'EOF' > /etc/bind/zones/db.lunar.internal
-$TTL 300
-@ IN SOA ns1.lunar.internal. admin.lunar.internal. (2026122801 3600 600 86400 300)
-@ IN A 10.50.45.10
-EOF
+grep -n 'STALE_ADDR_NW045' /etc/bind/zones/db.lunar.internal
+sed -i 's|STALE_ADDR_NW045|10.50.45.10|g' /etc/bind/zones/db.lunar.internal
+cat /etc/bind/zones/db.lunar.internal
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/bind/zones/db.lunar.internal` contained a drifted/misconfigured value (`STALE_ADDR_NW045`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

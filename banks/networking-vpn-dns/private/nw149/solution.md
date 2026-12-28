@@ -1,10 +1,8 @@
 ```bash
-mkdir -p /etc/wireguard
-cat <<'EOF' > /etc/wireguard/wg-frost.conf
-[Interface]
-Address = 10.80.29.1/24
-ListenPort = 51848
-PrivateKey = SIMULATED_WG_KEY
-EOF
+grep -n 'LEGACY_DRIFT_NW149' /etc/wireguard/wg-frost.conf
+sed -i 's|LEGACY_DRIFT_NW149|ListenPort = 51848|g' /etc/wireguard/wg-frost.conf
 chmod 0600 /etc/wireguard/wg-frost.conf
+cat /etc/wireguard/wg-frost.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/wireguard/wg-frost.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_NW149`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Tightening permissions to `0600` satisfies least-privilege policy.

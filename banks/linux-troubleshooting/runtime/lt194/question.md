@@ -1,3 +1,8 @@
 # Fix Sysctl Forwarding Regression (auto)
 
-Container/VPN routing broke on `auto` because `net.ipv4.ip_forward=0` in `/etc/sysctl.d/fix-auto.conf`. Update it to **`ip_forward=1`**.
+Host audit / runtime health check flagged an incident related to **`/etc/sysctl.d/fix-auto.conf`**.
+
+**Tasks:**
+1. Inspect `/etc/sysctl.d/fix-auto.conf` and identify the non-compliant or broken parameter.
+2. Update the file cleanly so it enforces **`net.ipv4.ip_forward=1`**.
+3. Preserve the surrounding configuration and confirm the fix with `cat /etc/sysctl.d/fix-auto.conf`.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/security/limits.d/pg.conf",
     "contains": "postgres soft nofile 65536"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/security/limits.d/pg.conf",
+    "contains": "LEGACY_DRIFT_M077",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/security/limits.d/pg.conf",
+    "contains": "End of managed configuration (m077)"
   }
 ]

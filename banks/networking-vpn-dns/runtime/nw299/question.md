@@ -1,3 +1,7 @@
 # nftables Firewall Table for oxide
 
-Write an `nftables` drop-by-default filter table allowing TCP 443 for `oxide` at `/etc/nftables.d/oxide.nft`.
+Configuration drift was detected during routine verification for **`nftables Firewall Table for oxide`**. A full configuration file is already staged at **`/etc/nftables.d/oxide.nft`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/nftables.d/oxide.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet oxide_filter`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

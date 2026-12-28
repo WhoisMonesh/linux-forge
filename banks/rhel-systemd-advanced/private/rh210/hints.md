@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/core.conf`.
-
----
-
-Ensure `/run/core` is present.
+Inspect `/etc/tmpfiles.d/core.conf` first to locate the drifted setting. Update the line so it enforces `/run/core` without deleting the rest of the file.

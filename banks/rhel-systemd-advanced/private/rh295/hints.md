@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-ha.rules`.
-
----
-
-Ensure `ID_SERIAL}=="ha"` is present.
+Inspect `/etc/udev/rules.d/99-ha.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="ha"` without deleting the rest of the file.

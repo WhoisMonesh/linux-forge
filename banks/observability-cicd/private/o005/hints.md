@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/InstanceDown.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: InstanceDown`.
+Inspect `/opt/prometheus/alerts/InstanceDown.yml` first to locate the drifted setting. Update the line so it enforces `alert: InstanceDown` without deleting the rest of the file.

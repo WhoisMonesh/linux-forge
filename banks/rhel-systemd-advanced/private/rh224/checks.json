@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/tmpfiles.d/flag.conf",
     "contains": "/run/flag"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/tmpfiles.d/flag.conf",
+    "contains": "LEGACY_DRIFT_RH224",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/tmpfiles.d/flag.conf",
+    "contains": "End of managed configuration (rh224)"
   }
 ]

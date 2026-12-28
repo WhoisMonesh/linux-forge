@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/udev/rules.d/99-exp.rules",
     "contains": "ID_SERIAL}==\"exp\""
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/udev/rules.d/99-exp.rules",
+    "contains": "LEGACY_DRIFT_RH282",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/udev/rules.d/99-exp.rules",
+    "contains": "Compliance baseline"
   }
 ]

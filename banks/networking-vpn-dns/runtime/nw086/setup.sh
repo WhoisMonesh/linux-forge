@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+mkdir -p /etc/coredns/conf.d
+cat <<'EOF' > /etc/coredns/conf.d/fiber.corefile
+# Production configuration (fiber.corefile | networking-vpn-dns/nw086)
+LEGACY_DRIFT_NW086 {
+    forward . 10.20.30.1
+    cache 30
+}
+# End managed section (nw086)
+EOF

@@ -1,3 +1,7 @@
 # BIND9 DNS Zone File for echo.internal
 
-Create BIND9 forward zone file `/etc/bind/zones/db.echo.internal` resolving `@` to `10.50.22.10`.
+Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for echo.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.echo.internal`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/bind/zones/db.echo.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.22.10`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

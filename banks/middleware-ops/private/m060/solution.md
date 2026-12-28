@@ -1,12 +1,8 @@
 ```bash
-cat <<'EOF' > /etc/systemd/system/svc-stream.service
-[Unit]
-Description=svc-stream service
-[Service]
-ExecStart=/usr/local/bin/svc-stream
-Restart=always
-[Install]
-WantedBy=multi-user.target
-EOF
-systemctl daemon-reload && systemctl enable --now svc-stream.service
+sed -i 's|Restart=no|Restart=always|g' /etc/systemd/system/svc-stream.service
+systemctl daemon-reload
+systemctl enable --now svc-stream.service
+cat /etc/systemd/system/svc-stream.service
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/systemd/system/svc-stream.service` contained a drifted/misconfigured value (`maintenance-m060`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

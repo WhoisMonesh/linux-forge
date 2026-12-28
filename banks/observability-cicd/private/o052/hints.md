@@ -1,5 +1,1 @@
-Create `/opt/cicd/.github/workflows/trivy-scan.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: trivy-scan`.
+Inspect `/opt/cicd/.github/workflows/trivy-scan.yml` first to locate the drifted setting. Update the line so it enforces `name: trivy-scan` without deleting the rest of the file.

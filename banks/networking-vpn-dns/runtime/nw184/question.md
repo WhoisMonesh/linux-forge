@@ -1,3 +1,7 @@
 # Keepalived VRRP HA Block for delta
 
-Configure Keepalived VRRP VIP `10.60.4.254` for `delta` in `/etc/keepalived/conf.d/delta.conf`.
+Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for delta`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/delta.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/keepalived/conf.d/delta.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.4.254`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

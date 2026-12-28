@@ -1,5 +1,1 @@
-Create `/etc/nginx/conf.d/limitreq.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `limit_req_zone`.
+Inspect `/etc/nginx/conf.d/limitreq.conf` first to locate the drifted setting. Update the line so it enforces `limit_req_zone` without deleting the rest of the file.

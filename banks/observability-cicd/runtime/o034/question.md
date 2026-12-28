@@ -1,3 +1,7 @@
 # Loki Log Shipper Pipeline: billing-trace
 
-Configure Loki log pipeline `billing-trace` shipping `/var/log/billing-trace.log` to `http://loki.internal:3100` in `/opt/logging/billing-trace.yml`.
+Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: billing-trace`**. A full configuration file is already staged at **`/opt/logging/billing-trace.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/logging/billing-trace.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: billing-trace`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

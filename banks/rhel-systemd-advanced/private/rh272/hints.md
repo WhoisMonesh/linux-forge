@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-core.rules`.
-
----
-
-Ensure `ID_SERIAL}=="core"` is present.
+Inspect `/etc/udev/rules.d/99-core.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="core"` without deleting the rest of the file.

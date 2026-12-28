@@ -1,5 +1,1 @@
-Create `/opt/sre/slos/email-dispatch.md` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `99.5%`.
+Inspect `/opt/sre/slos/email-dispatch.md` first to locate the drifted setting. Update the line so it enforces `99.5%` without deleting the rest of the file.

@@ -1,1 +1,1 @@
-Write the required file to `/etc/wireguard/wg-helix.conf`.
+Inspect `/etc/wireguard/wg-helix.conf` first to locate the drifted setting. Update the line so it enforces `ListenPort = 51853` without deleting the rest of the file. Remember to set mode `0600` with `chmod`.

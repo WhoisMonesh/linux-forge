@@ -1,3 +1,8 @@
 # WireGuard VPN Tunnel Config for frost
 
-Create WireGuard interface config `/etc/wireguard/wg-frost.conf` listening on port **`51848`** with mode `0600`.
+Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for frost`**. A full configuration file is already staged at **`/etc/wireguard/wg-frost.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/wireguard/wg-frost.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51848`**.
+- Enforce strict file permissions `0600` on `/etc/wireguard/wg-frost.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

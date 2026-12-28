@@ -1,12 +1,7 @@
 ```bash
-mkdir -p /opt/cicd/.github/workflows
-cat <<'EOF' > /opt/cicd/.github/workflows/image-sign.yml
-name: image-sign
-on: [push]
-jobs:
-  run:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-EOF
+grep -n 'LEGACY_DRIFT_O072' /opt/cicd/.github/workflows/image-sign.yml
+sed -i 's|LEGACY_DRIFT_O072|name: image-sign|g' /opt/cicd/.github/workflows/image-sign.yml
+cat /opt/cicd/.github/workflows/image-sign.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/cicd/.github/workflows/image-sign.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_O072`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

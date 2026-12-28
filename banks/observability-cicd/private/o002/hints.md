@@ -1,5 +1,1 @@
-Create `/opt/prometheus/alerts/HighMemoryUsage.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `alert: HighMemoryUsage`.
+Inspect `/opt/prometheus/alerts/HighMemoryUsage.yml` first to locate the drifted setting. Update the line so it enforces `alert: HighMemoryUsage` without deleting the rest of the file.

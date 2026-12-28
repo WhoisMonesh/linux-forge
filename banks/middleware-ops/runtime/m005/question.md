@@ -1,3 +1,8 @@
 # Nginx Reverse Proxy for search-api
 
-Create Nginx virtual host `/etc/nginx/sites-available/search-api.conf` reverse-proxying `search-api.internal` to `http://127.0.0.1:8104` and enable it.
+Traffic monitoring reported degraded or misrouted responses for **`Nginx Reverse Proxy for search-api`**. A full configuration file is already staged at **`/etc/nginx/sites-available/search-api.conf`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/nginx/sites-available/search-api.conf` and remediate the misconfigured/drifted setting so that it enforces **`127.0.0.1:8104`**.
+- Enable the config by linking `/etc/nginx/sites-enabled/search-api.conf` to `/etc/nginx/sites-available/search-api.conf`.
+- Preserve the rest of the existing file structure and verify the change before grading.

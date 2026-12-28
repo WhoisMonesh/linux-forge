@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/prometheus/alerts/NginxDown.yml",
     "contains": "alert: NginxDown"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/prometheus/alerts/NginxDown.yml",
+    "contains": "alert: LegacyPlaceholder_o013",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/prometheus/alerts/NginxDown.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

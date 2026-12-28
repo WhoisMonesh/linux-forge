@@ -1,5 +1,1 @@
-Create `/etc/nginx/conf.d/proxybuf.conf` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `proxy_buffer_size 128k;`.
+Inspect `/etc/nginx/conf.d/proxybuf.conf` first to locate the drifted setting. Update the line so it enforces `proxy_buffer_size 128k;` without deleting the rest of the file.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/opt/cicd/.github/workflows/node-lint-build.yml",
     "contains": "name: node-lint-build"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/cicd/.github/workflows/node-lint-build.yml",
+    "contains": "LEGACY_DRIFT_O047",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/opt/cicd/.github/workflows/node-lint-build.yml",
+    "contains": "managed-by: linux-forge-ops"
   }
 ]

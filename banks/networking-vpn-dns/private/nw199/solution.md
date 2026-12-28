@@ -1,11 +1,7 @@
 ```bash
-mkdir -p /etc/keepalived/conf.d
-cat <<'EOF' > /etc/keepalived/conf.d/core.conf
-vrrp_instance VI_CORE {
-    state BACKUP
-    interface eth0
-    virtual_router_id 68
-    virtual_ipaddress { 10.60.19.254 }
-}
-EOF
+grep -n 'STALE_ADDR_NW199' /etc/keepalived/conf.d/core.conf
+sed -i 's|STALE_ADDR_NW199|10.60.19.254|g' /etc/keepalived/conf.d/core.conf
+cat /etc/keepalived/conf.d/core.conf
 ```
+
+**Root cause & fix:** The pre-staged file `/etc/keepalived/conf.d/core.conf` contained a drifted/misconfigured value (`STALE_ADDR_NW199`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

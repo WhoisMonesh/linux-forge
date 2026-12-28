@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+mkdir -p /etc/nftables.d
+cat <<'EOF' > /etc/nftables.d/crown.nft
+# Security policy rules (crown.nft | nw260)
+# Compliance baseline: CIS / SOC2
+LEGACY_DRIFT_NW260 {
+    chain input {
+        type filter hook input priority 0; policy drop;
+        tcp dport 443 accept
+    }
+}
+# End of ruleset (nw260)
+EOF

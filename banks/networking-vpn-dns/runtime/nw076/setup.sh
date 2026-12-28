@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+mkdir -p /etc/coredns/conf.d
+cat <<'EOF' > /etc/coredns/conf.d/cloud.corefile
+# Production configuration (cloud.corefile | networking-vpn-dns/nw076)
+LEGACY_DRIFT_NW076 {
+    forward . 10.20.30.1
+    cache 30
+}
+# End managed section (nw076)
+EOF

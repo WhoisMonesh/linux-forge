@@ -1,3 +1,7 @@
 # nftables Firewall Table for onyx
 
-Write an `nftables` drop-by-default filter table allowing TCP 443 for `onyx` at `/etc/nftables.d/onyx.nft`.
+Configuration drift was detected during routine verification for **`nftables Firewall Table for onyx`**. A full configuration file is already staged at **`/etc/nftables.d/onyx.nft`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/nftables.d/onyx.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet onyx_filter`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

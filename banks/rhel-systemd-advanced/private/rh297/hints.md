@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/udev/rules.d/99-hr.rules`.
-
----
-
-Ensure `ID_SERIAL}=="hr"` is present.
+Inspect `/etc/udev/rules.d/99-hr.rules` first to locate the drifted setting. Update the line so it enforces `ID_SERIAL}=="hr"` without deleting the rest of the file.

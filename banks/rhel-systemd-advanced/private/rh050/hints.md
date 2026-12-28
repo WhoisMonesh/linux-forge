@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/sock-iam.socket`.
-
----
-
-Ensure `ListenStream=9449` is present.
+Inspect `/etc/systemd/system/sock-iam.socket` first to locate the drifted setting. Update the line so it enforces `ListenStream=9449` without deleting the rest of the file.

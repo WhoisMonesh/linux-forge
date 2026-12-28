@@ -1,5 +1,1 @@
-Write `[Unit]`, `[Service]`, and `[Install]` to `/etc/systemd/system/worker-index.service`.
-
----
-
-Run `systemctl daemon-reload && systemctl enable --now worker-index.service`.
+Inspect `/etc/systemd/system/worker-index.service` first to locate the drifted setting. Use `systemctl daemon-reload && systemctl enable --now worker-index.service`.

@@ -1,3 +1,8 @@
-# Author & Enable `worker-export.service`
+# Author & Enable Systemd Unit worker-export
 
-Create `/etc/systemd/system/worker-export.service`, reload systemd, then **enable and start** `worker-export.service`.
+Service **`worker-export.service`** failed its readiness check after a deployment change on host (`middleware-ops`). A full configuration file is already staged at **`/etc/systemd/system/worker-export.service`**.
+
+**Requirements:**
+- Inspect `/etc/systemd/system/worker-export.service` and resolve the configuration/runtime issue.
+- Reload systemd and ensure **`worker-export.service`** is **enabled and active**.
+- Preserve the rest of the existing file structure and verify the change before grading.

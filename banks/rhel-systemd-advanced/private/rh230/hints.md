@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/tmpfiles.d/gql.conf`.
-
----
-
-Ensure `/run/gql` is present.
+Inspect `/etc/tmpfiles.d/gql.conf` first to locate the drifted setting. Update the line so it enforces `/run/gql` without deleting the rest of the file.

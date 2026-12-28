@@ -1,3 +1,7 @@
 # Loki Log Shipper Pipeline: k8s-audit
 
-Configure Loki log pipeline `k8s-audit` shipping `/var/log/k8s-audit.log` to `http://loki.internal:3100` in `/opt/logging/k8s-audit.yml`.
+Compliance scan reported a policy violation on **`Loki Log Shipper Pipeline: k8s-audit`**. A full configuration file is already staged at **`/opt/logging/k8s-audit.yml`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/opt/logging/k8s-audit.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: k8s-audit`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/sock-cart.socket`.
-
----
-
-Ensure `ListenStream=9416` is present.
+Inspect `/etc/systemd/system/sock-cart.socket` first to locate the drifted setting. Update the line so it enforces `ListenStream=9416` without deleting the rest of the file.

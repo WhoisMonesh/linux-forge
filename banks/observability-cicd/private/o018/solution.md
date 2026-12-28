@@ -1,12 +1,8 @@
 ```bash
-mkdir -p /opt/prometheus/alerts
-cat <<'EOF' > /opt/prometheus/alerts/NodeLoadTooHigh.yml
-groups:
-  - name: NodeLoadTooHigh
-    rules:
-      - alert: NodeLoadTooHigh
-        expr: up == 0
-        for: 5m
-EOF
+grep -n 'alert: LegacyPlaceholder_o018' /opt/prometheus/alerts/NodeLoadTooHigh.yml
+sed -i 's|alert: LegacyPlaceholder_o018|alert: NodeLoadTooHigh|g' /opt/prometheus/alerts/NodeLoadTooHigh.yml
 promtool check config /opt/prometheus/alerts/NodeLoadTooHigh.yml
+cat /opt/prometheus/alerts/NodeLoadTooHigh.yml
 ```
+
+**Root cause & fix:** The pre-staged file `/opt/prometheus/alerts/NodeLoadTooHigh.yml` contained a drifted/misconfigured value (`alert: LegacyPlaceholder_o018`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

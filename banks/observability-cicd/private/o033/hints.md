@@ -1,5 +1,1 @@
-Create `/opt/logging/app-json.yml` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `name: app-json`.
+Inspect `/opt/logging/app-json.yml` first to locate the drifted setting. Update the line so it enforces `name: app-json` without deleting the rest of the file.

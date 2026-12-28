@@ -1,3 +1,7 @@
 # Systemd .socket Unit: dns (socket)
 
-Create systemd socket activation unit for `dns` on port `9428`.
+Configuration drift was detected during routine verification for **`Systemd .socket Unit: dns (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-dns.socket`**.
+
+**Requirements:**
+- Inspect the existing configuration in `/etc/systemd/system/sock-dns.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9428`**.
+- Preserve the rest of the existing file structure and verify the change before grading.

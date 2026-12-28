@@ -1,1 +1,1 @@
-Write the required file to `/etc/coredns/conf.d/cipher.corefile`.
+Inspect `/etc/coredns/conf.d/cipher.corefile` first to locate the drifted setting. Update the line so it enforces `cipher.local:53` without deleting the rest of the file.

@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/cron.d/apt-report",
     "contains": "0 3 * * 1 root /usr/local/bin/apt-report.sh"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/cron.d/apt-report",
+    "contains": "LEGACY_DRIFT_M093",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/cron.d/apt-report",
+    "contains": "End managed section (m093)"
   }
 ]

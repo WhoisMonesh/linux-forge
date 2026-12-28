@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/nftables.d/omega.nft",
     "contains": "table inet omega_filter"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/nftables.d/omega.nft",
+    "contains": "LEGACY_DRIFT_NW248",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/nftables.d/omega.nft",
+    "contains": "Compliance baseline"
   }
 ]

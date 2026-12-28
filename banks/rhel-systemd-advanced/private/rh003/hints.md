@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/sock-alert.socket`.
-
----
-
-Ensure `ListenStream=9402` is present.
+Inspect `/etc/systemd/system/sock-alert.socket` first to locate the drifted setting. Update the line so it enforces `ListenStream=9402` without deleting the rest of the file.

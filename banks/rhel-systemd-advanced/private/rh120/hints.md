@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/watch-log.path`.
-
----
-
-Ensure `PathChanged=/opt/watch/log` is present.
+Inspect `/etc/systemd/system/watch-log.path` first to locate the drifted setting. Update the line so it enforces `PathChanged=/opt/watch/log` without deleting the rest of the file.

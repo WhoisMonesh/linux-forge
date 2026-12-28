@@ -1,5 +1,1 @@
-Create `/opt/sre/slos/pdf-render-slo.md` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `99.0%`.
+Inspect `/opt/sre/slos/pdf-render-slo.md` first to locate the drifted setting. Update the line so it enforces `99.0%` without deleting the rest of the file.

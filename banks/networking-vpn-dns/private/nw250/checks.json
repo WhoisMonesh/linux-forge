@@ -13,5 +13,22 @@
     "points": 4,
     "path": "/etc/nftables.d/atlas.nft",
     "contains": "table inet atlas_filter"
+  },
+  {
+    "id": "drift_fixed",
+    "desc": "Faulty/drifted value removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/nftables.d/atlas.nft",
+    "contains": "LEGACY_DRIFT_NW250",
+    "absent": true
+  },
+  {
+    "id": "structure",
+    "desc": "Full configuration structure preserved",
+    "kind": "file_contains",
+    "points": 1,
+    "path": "/etc/nftables.d/atlas.nft",
+    "contains": "Compliance baseline"
   }
 ]

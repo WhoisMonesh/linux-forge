@@ -1,5 +1,1 @@
-Create `/etc/cron.d/metrics-flush` with the required content (ensure parent directories exist).
-
----
-
-Verify the file includes `0 * * * * root /usr/local/bin/metrics-flush.sh`.
+Inspect `/etc/cron.d/metrics-flush` first to locate the drifted setting. Update the line so it enforces `0 * * * * root /usr/local/bin/metrics-flush.sh` without deleting the rest of the file.

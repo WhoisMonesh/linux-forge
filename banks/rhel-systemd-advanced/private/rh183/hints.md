@@ -1,5 +1,1 @@
-Write the required configuration to `/etc/systemd/system/app-mail.slice`.
-
----
-
-Ensure `Description=Slice mail` is present.
+Inspect `/etc/systemd/system/app-mail.slice` first to locate the drifted setting. Update the line so it enforces `Description=Slice mail` without deleting the rest of the file.
