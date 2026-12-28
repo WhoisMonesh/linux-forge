@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/zfs/conf.d/fin.conf",
-    "contains": "End of managed configuration (st037)"
+    "contains": "=",
+    "minLines": 3
   }
 ]

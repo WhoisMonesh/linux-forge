@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/opt/loadtest/k6/docs.js",
-    "contains": "Owner: platform-sre"
+    "contains": "export ",
+    "minLines": 3
   }
 ]

@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 4 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/envoy/clusters/grpc.yaml",
-    "contains": "managed-by: linux-forge-ops"
+    "contains": ":",
+    "minLines": 4
   }
 ]

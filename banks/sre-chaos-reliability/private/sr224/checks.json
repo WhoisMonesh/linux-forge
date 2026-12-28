@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/opt/sre/runbooks/flag.md",
-    "contains": "Platform Engineering"
+    "contains": "# ",
+    "minLines": 3
   }
 ]

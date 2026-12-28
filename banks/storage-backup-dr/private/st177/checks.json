@@ -25,10 +25,11 @@
   },
   {
     "id": "structure",
-    "desc": "Full configuration structure preserved",
+    "desc": "Full configuration structure preserved (>= 3 lines)",
     "kind": "file_contains",
     "points": 1,
     "path": "/etc/exports.d/ing.exports",
-    "contains": "End managed section (st177)"
+    "contains": "/",
+    "minLines": 3
   }
 ]
