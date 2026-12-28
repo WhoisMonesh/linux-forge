@@ -202,13 +202,102 @@ func (sb *Sandbox) cmdKubectl(c *cmdCtx, args []string) {
 		fmt.Fprintln(c.stdout, "kubectl controls the Kubernetes cluster manager.")
 		return
 	}
+	// Scan real YAML manifests in /opt/k8s-fix and /opt/k8s so kubectl reflects live break/fix state!
+	type k8sRow struct {
+		ns, kind, name, ready, status, restarts, reason string
+	}
+	scanManifests := func() []k8sRow {
+		var rows []k8sRow
+		for _, dir := range []string{"/opt/k8s-fix", "/opt/k8s"} {
+			names, err := sb.listDirLocked(dir)
+			if err != nil {
+				continue
+			}
+			for _, fn := range names {
+				if !strings.HasSuffix(fn, ".yaml") && !strings.HasSuffix(fn, ".yml") {
+					continue
+				}
+				raw, err := sb.readFileLocked(path.Join(dir, fn))
+				if err != nil {
+					continue
+				}
+				ns := "prod"
+				kind := "Pod"
+				name := strings.TrimSuffix(strings.TrimSuffix(fn, ".yaml"), ".yml")
+				for _, ln := range strings.Split(raw, "\n") {
+					t := strings.TrimSpace(ln)
+					if strings.HasPrefix(t, "kind:") {
+						kind = strings.TrimSpace(strings.TrimPrefix(t, "kind:"))
+					} else if strings.HasPrefix(t, "namespace:") {
+						ns = strings.TrimSpace(strings.TrimPrefix(t, "namespace:"))
+					} else if strings.HasPrefix(t, "name:") && strings.HasPrefix(ln, "  name:") {
+						name = strings.TrimSpace(strings.TrimPrefix(t, "name:"))
+					}
+				}
+				ready, status, restarts, reason := "1/1", "Running", "0", "OK"
+				switch {
+				case strings.Contains(raw, "broken_cmd"):
+					ready, status, restarts, reason = "0/1", "CrashLoopBackOff", "7", "exec /bin/broken_cmd: no such file or directory"
+				case strings.Contains(raw, "does-not-exist"):
+					ready, status, restarts, reason = "0/1", "ImagePullBackOff", "0", "Failed to pull image \"nginx:does-not-exist\": manifest unknown"
+				case strings.Contains(raw, "16Mi"):
+					ready, status, restarts, reason = "0/1", "OOMKilled", "5", "Last State: Terminated, Reason: OOMKilled (Exit Code 137)"
+				case strings.Contains(raw, "wrong-label"):
+					ready, status, restarts, reason = "0/0", "NoEndpoints", "0", "Selector app=wrong-label matches 0 pods"
+				case strings.Contains(raw, "privileged: true"):
+					ready, status, restarts, reason = "0/1", "Blocked(PSA)", "0", "PodSecurity restricted violation: privileged=true"
+				}
+				rows = append(rows, k8sRow{ns: ns, kind: kind, name: name, ready: ready, status: status, restarts: restarts, reason: reason})
+			}
+		}
+		return rows
+	}
+
 	switch args[0] {
 	case "get":
 		res := "pods"
-		if len(args) > 1 {
-			res = args[1]
+		allNS := false
+		for _, a := range args[1:] {
+			if a == "-A" || a == "--all-namespaces" {
+				allNS = true
+			} else if !strings.HasPrefix(a, "-") && res == "pods" {
+				res = strings.ToLower(a)
+			}
 		}
-		fmt.Fprintf(c.stdout, "NAME                READY   STATUS    RESTARTS   AGE\n%s-sample-01   1/1     Running   0          2d\n", res)
+		rows := scanManifests()
+		if len(rows) == 0 {
+			if allNS {
+				fmt.Fprintln(c.stdout, "NAMESPACE     NAME             READY   STATUS    RESTARTS   AGE")
+				fmt.Fprintln(c.stdout, "kube-system   coredns-0        1/1     Running   0          2d")
+			} else {
+				fmt.Fprintln(c.stdout, "No resources found in default namespace.")
+			}
+			return
+		}
+		if strings.HasPrefix(res, "svc") || strings.HasPrefix(res, "service") || strings.HasPrefix(res, "ep") {
+			fmt.Fprintln(c.stdout, "NAMESPACE   NAME              TYPE        ENDPOINTS   STATUS")
+			for _, r := range rows {
+				if r.kind == "Service" || strings.HasPrefix(res, "ep") {
+					ep := "10.244.1.12:8080"
+					if r.status == "NoEndpoints" {
+						ep = "<none>"
+					}
+					fmt.Fprintf(c.stdout, "%-11s %-17s ClusterIP   %-11s %s\n", r.ns, r.name, ep, r.status)
+				}
+			}
+			return
+		}
+		if allNS {
+			fmt.Fprintln(c.stdout, "NAMESPACE   NAME                     READY   STATUS             RESTARTS   AGE")
+			for _, r := range rows {
+				fmt.Fprintf(c.stdout, "%-11s %-24s %-7s %-18s %-10s 14m\n", r.ns, r.name, r.ready, r.status, r.restarts)
+			}
+		} else {
+			fmt.Fprintln(c.stdout, "NAME                     READY   STATUS             RESTARTS   AGE")
+			for _, r := range rows {
+				fmt.Fprintf(c.stdout, "%-24s %-7s %-18s %-10s 14m\n", r.name, r.ready, r.status, r.restarts)
+			}
+		}
 	case "apply":
 		file := ""
 		for i := 1; i < len(args); i++ {
@@ -221,10 +310,36 @@ func (sb *Sandbox) cmdKubectl(c *cmdCtx, args []string) {
 			c.exit = 1
 			return
 		}
-		fmt.Fprintf(c.stdout, "resource applied from %s\n", file)
+		fmt.Fprintf(c.stdout, "resource applied from %s (run 'kubectl get pods -A' to verify status)\n", file)
 	case "describe":
-		fmt.Fprintln(c.stdout, "Status: Running\nNamespace: default\nEvents: <none>")
+		rows := scanManifests()
+		target := ""
+		if len(args) > 2 {
+			target = args[2]
+		} else if len(args) > 1 {
+			target = args[1]
+		}
+		for _, r := range rows {
+			if target == "" || strings.Contains(r.name, target) {
+				fmt.Fprintf(c.stdout, "Name:       %s\nNamespace:  %s\nKind:       %s\nStatus:     %s\nReady:      %s\nEvents:\n  Message:  %s\n",
+					r.name, r.ns, r.kind, r.status, r.ready, r.reason)
+				return
+			}
+		}
+		fmt.Fprintln(c.stdout, "Status: Running\nNamespace: prod\nEvents: <none>")
 	case "logs":
+		rows := scanManifests()
+		target := ""
+		if len(args) > 1 {
+			target = args[len(args)-1]
+		}
+		for _, r := range rows {
+			if strings.Contains(r.name, target) && r.status != "Running" {
+				fmt.Fprintf(c.stderr, "Error: %s\n", r.reason)
+				c.exit = 1
+				return
+			}
+		}
 		fmt.Fprintln(c.stdout, "2026-12-28T10:00:00Z INFO server listening on :8080")
 	case "scale":
 		fmt.Fprintln(c.stdout, "deployment.apps scaled")

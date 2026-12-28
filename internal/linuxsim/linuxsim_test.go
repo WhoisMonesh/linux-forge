@@ -112,4 +112,17 @@ func TestSystemdLVMUFWPipesAndScripts(t *testing.T) {
 	if err != nil || !strings.Contains(cfg, "max_connections = 200") || !strings.Contains(cfg, "work_mem = 16MB") {
 		t.Fatalf("unexpected jobs.conf: err=%v content=%q", err, cfg)
 	}
+
+	// Dynamic kubectl reflects real /opt/k8s-fix YAML manifests (CrashLoopBackOff -> Running!)
+	sb.Exec(s, "mkdir -p /opt/k8s-fix")
+	sb.Exec(s, "cat <<'EOF' > /opt/k8s-fix/crash-mesh.yaml\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: mesh-deploy\n  namespace: prod\nspec:\n  template:\n    spec:\n      containers:\n        - name: mesh\n          command: [\"/bin/broken_cmd\"]\nEOF")
+	out, _, _ = sb.Exec(s, "kubectl get pods -A")
+	if !strings.Contains(out, "mesh-deploy") || !strings.Contains(out, "CrashLoopBackOff") {
+		t.Fatalf("expected CrashLoopBackOff for mesh-deploy, got: %q", out)
+	}
+	sb.Exec(s, "sed -i 's|broken_cmd|sh|g' /opt/k8s-fix/crash-mesh.yaml")
+	out, _, _ = sb.Exec(s, "kubectl get pods -A")
+	if !strings.Contains(out, "mesh-deploy") || !strings.Contains(out, "Running") {
+		t.Fatalf("expected Running after fix, got: %q", out)
+	}
 }
