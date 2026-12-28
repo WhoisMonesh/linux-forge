@@ -100,6 +100,7 @@ type CheckSpec struct {
 	Command  string            `json:"command,omitempty"`
 	Expect   string            `json:"expect,omitempty"`
 	Absent   bool              `json:"absent,omitempty"`
+	MinLines int               `json:"minLines,omitempty"`
 	Port     int               `json:"port,omitempty"`
 	Proto    string            `json:"proto,omitempty"`
 	Action   string            `json:"action,omitempty"`

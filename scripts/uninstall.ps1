@@ -39,16 +39,43 @@ Invoke-Step "Stop-Process lf-server" {
 }
 Write-Host "  ✓ Server stopped" -ForegroundColor Green
 
-# 2. Clean optional Docker Compose stack
+# 2. Clean ALL linux-forge Docker & Podman resources (compose stacks, containers, volumes, networks, images)
 if (Get-Command docker -ErrorAction SilentlyContinue) {
   docker info *> $null
   if ($LASTEXITCODE -eq 0) {
+    Write-Host "==> Removing linux-forge Docker containers, volumes, networks & images" -ForegroundColor Cyan
     $cfg = Join-Path $InstallDir "deploy\linux\compose.yaml"
     if (Test-Path $cfg) {
-      Write-Host "==> Removing optional linux-forge Docker containers" -ForegroundColor Cyan
       Invoke-Step "docker compose down -v" { docker compose -f $cfg down -v --remove-orphans 2>$null }
-      Write-Host "  ✓ Docker resources cleaned" -ForegroundColor Green
     }
+    Invoke-Step "Remove linux-forge Docker containers/volumes/networks/images" {
+      docker ps -aq --filter "label=com.linux-forge.managed=true" | ForEach-Object { docker rm -f $_ 2>$null }
+      docker ps -aq --filter "name=linux-forge" | ForEach-Object { docker rm -f $_ 2>$null }
+      docker volume ls -q --filter "label=com.linux-forge.managed=true" | ForEach-Object { docker volume rm -f $_ 2>$null }
+      docker volume rm -f linux-forge-workspace 2>$null
+      docker network ls -q --filter "label=com.linux-forge.managed=true" | ForEach-Object { docker network rm $_ 2>$null }
+      docker network rm linux-forge-net 2>$null
+      docker images -q "linux-forge/*" | ForEach-Object { docker rmi -f $_ 2>$null }
+    }
+    Write-Host "  ✓ Docker resources cleaned" -ForegroundColor Green
+  }
+}
+if (Get-Command podman -ErrorAction SilentlyContinue) {
+  podman info *> $null
+  if ($LASTEXITCODE -eq 0) {
+    Write-Host "==> Removing linux-forge Podman containers, volumes, networks & images" -ForegroundColor Cyan
+    $cfg = Join-Path $InstallDir "deploy\linux\compose.yaml"
+    if (Test-Path $cfg) {
+      Invoke-Step "podman compose down -v" { podman compose -f $cfg down -v --remove-orphans 2>$null }
+    }
+    Invoke-Step "Remove linux-forge Podman containers/volumes/networks/images" {
+      podman ps -aq --filter "label=com.linux-forge.managed=true" | ForEach-Object { podman rm -f $_ 2>$null }
+      podman ps -aq --filter "name=linux-forge" | ForEach-Object { podman rm -f $_ 2>$null }
+      podman volume ls -q --filter "label=com.linux-forge.managed=true" | ForEach-Object { podman volume rm -f $_ 2>$null }
+      podman network ls -q --filter "label=com.linux-forge.managed=true" | ForEach-Object { podman network rm $_ 2>$null }
+      podman images -q "linux-forge/*" | ForEach-Object { podman rmi -f $_ 2>$null }
+    }
+    Write-Host "  ✓ Podman resources cleaned" -ForegroundColor Green
   }
 }
 

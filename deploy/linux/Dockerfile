@@ -1,10 +1,16 @@
 FROM ubuntu:24.04
 
+LABEL com.linux-forge.managed="true" \
+      org.opencontainers.image.title="linux-forge lab node" \
+      org.opencontainers.image.source="https://github.com/WhoisMonesh/linux-forge"
+
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    sudo openssh-server nginx ufw iptables cron acl lvm2 \
-    iproute2 dnsutils net-tools curl wget jq vim nano git \
-    tar gzip bzip2 openssl procps psmisc lsof htop fail2ban rsync \
+    sudo openssh-server nginx apache2 haproxy ufw iptables nftables cron rsyslog auditd \
+    acl lvm2 iproute2 dnsutils bind9-utils net-tools curl wget jq vim nano git \
+    python3 python3-yaml gawk sed grep findutils coreutils libxml2-utils \
+    postgresql-client redis-tools tar gzip bzip2 xz-utils openssl ca-certificates \
+    procps psmisc lsof htop fail2ban rsync strace sysstat \
     && rm -rf /var/lib/apt/lists/*
 
 RUN useradd -m -s /bin/bash -G sudo student \

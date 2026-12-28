@@ -304,10 +304,21 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 			}
 			return fail(fmt.Sprintf("%s still exists", c.Path), "present", "absent")
 		}
-		if ok {
-			return pass("exists", c.Path)
+		if !ok {
+			return fail(fmt.Sprintf("%s does not exist", c.Path), "missing", c.Path)
 		}
-		return fail(fmt.Sprintf("%s does not exist", c.Path), "missing", c.Path)
+		if c.MinLines > 0 {
+			text, err := sb.ReadFile(c.Path)
+			if err != nil {
+				return fail(err.Error(), "unreadable", fmt.Sprintf(">= %d lines", c.MinLines))
+			}
+			lines := countLines(text)
+			if lines < c.MinLines {
+				return fail(fmt.Sprintf("%s has %d lines, need >= %d", c.Path, lines, c.MinLines), strconv.Itoa(lines), fmt.Sprintf(">= %d", c.MinLines))
+			}
+			return pass(fmt.Sprintf("exists (%d lines)", lines), strconv.Itoa(lines))
+		}
+		return pass("exists", c.Path)
 
 	case "file_mode":
 		m, _, _, ok := sb.FileMeta(c.Path)
@@ -353,6 +364,12 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 			return fail(fmt.Sprintf("%s still contains %q", c.Path, c.Contains), "present", "absent")
 		}
 		if hit {
+			if c.MinLines > 0 && !c.Absent {
+				lines := countLines(text)
+				if lines < c.MinLines {
+					return fail(fmt.Sprintf("%s has %d lines, need >= %d (preserve full config)", c.Path, lines, c.MinLines), strconv.Itoa(lines), fmt.Sprintf(">= %d", c.MinLines))
+				}
+			}
 			return pass("content matched", c.Contains)
 		}
 		return fail(fmt.Sprintf("%s missing %q", c.Path, c.Contains), "not found", c.Contains)
@@ -639,6 +656,14 @@ func finalize(res *Results, b *bank.Bank) {
 		res.Percent = int(new(big.Int).Quo(score.Num(), score.Denom()).Int64())
 	}
 	res.Passed = res.Percent >= res.PassingScore
+}
+
+func countLines(s string) int {
+	trimmed := strings.TrimRight(s, "\n")
+	if trimmed == "" {
+		return 0
+	}
+	return strings.Count(trimmed, "\n") + 1
 }
 
 func firstNonEmpty(vals ...string) string {

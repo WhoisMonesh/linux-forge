@@ -1,10 +1,33 @@
+name: linux-forge
+
 services:
   linux-lab-node:
+    image: linux-forge/lab-node:latest
+    container_name: linux-forge-lab-node
     build:
       context: .
       dockerfile: Dockerfile
     hostname: srv-real-01
+    labels:
+      com.linux-forge.managed: "true"
+      com.linux-forge.role: "lab-node"
     privileged: true
     tty: true
     stdin_open: true
     restart: unless-stopped
+    volumes:
+      - linux-forge-workspace:/root/workspace
+    networks:
+      - linux-forge-net
+
+volumes:
+  linux-forge-workspace:
+    name: linux-forge-workspace
+    labels:
+      com.linux-forge.managed: "true"
+
+networks:
+  linux-forge-net:
+    name: linux-forge-net
+    labels:
+      com.linux-forge.managed: "true"

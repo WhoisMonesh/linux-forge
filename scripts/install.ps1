@@ -167,9 +167,9 @@ if (Test-Path (Join-Path $InstallDir ".git")) {
 if (-not $DryRun) {
   Push-Location $InstallDir
   try {
-    if ((Get-Command python -ErrorAction SilentlyContinue) -and (Test-Path "scripts\validate_all_labs.py")) {
+    if ((Get-Command python -ErrorAction SilentlyContinue) -and (Test-Path "scripts\validate_banks.py")) {
       Step "Validating all 7,222 labs & uniqueness"
-      python scripts\validate_all_labs.py
+      python scripts\validate_banks.py
     }
     Step "Building lf-server.exe (zero external Go deps) & React + xterm.js UI"
     New-Item -ItemType Directory -Force -Path "bin" | Out-Null
@@ -202,7 +202,7 @@ if "%~1"=="dev" (
   exit /b %ERRORLEVEL%
 )
 if "%~1"=="validate" (
-  python scripts\validate_all_labs.py
+  python scripts\validate_banks.py
   exit /b %ERRORLEVEL%
 )
 if "%~1"=="test" (

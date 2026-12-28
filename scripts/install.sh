@@ -25,7 +25,7 @@ main() {
       --help|-h)
         cat <<'USAGE'
 usage: install.sh [options]
-  --runtime=sandbox|orbstack|docker|apple-container|skip   Runtime mode (default: sandbox, zero Docker needed)
+  --runtime=sandbox|orbstack|docker|podman|apple-container|skip   Runtime mode (default: sandbox, zero Docker needed)
   --auto-up                                                Build & start linux-forge immediately after install
   --ref=<branch|tag>                                       Git ref/tag to install (default: main)
   --dry-run                                                Preview actions without modifying the system
@@ -227,8 +227,19 @@ sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null ||
           || run container system start </dev/null >/dev/null 2>&1 || true
         ok "Apple container ready ($(container --version 2>/dev/null || echo 'ok'))"
         ;;
+      podman)
+        if [ "$OS" = "Darwin" ]; then
+          ensure_brew
+          step "Installing Podman Desktop (optional daemonless Linux container profile)..."
+          run brew install --cask podman-desktop </dev/null || run brew install podman </dev/null
+          ok "Podman installed"
+        else
+          install_pkg podman
+          ok "Podman installed"
+        fi
+        ;;
       *)
-        fail "Unknown --runtime value: $choice (expected: sandbox, orbstack, docker, apple-container, skip)"
+        fail "Unknown --runtime value: $choice (expected: sandbox, orbstack, docker, podman, apple-container, skip)"
         ;;
     esac
   }
@@ -290,18 +301,21 @@ sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null ||
     if [ "$OS" = "Darwin" ]; then
       printf "    2) + OrbStack             (Optional real Ubuntu 24.04 container)\n"
       printf "    3) + Docker Desktop       (Optional real Ubuntu 24.04 container)\n"
+      printf "    4) + Podman Desktop       (Optional daemonless Linux container)\n"
       if [ "$ARCH" = "arm64" ]; then
-        printf "    4) + Apple container CLI  (macOS 26+ native micro-VM)\n"
+        printf "    5) + Apple container CLI  (macOS 26+ native micro-VM)\n"
       fi
     else
       printf "    2) + Docker Engine        (Optional real Ubuntu 24.04 container)\n"
+      printf "    3) + Podman               (Optional daemonless Linux container)\n"
     fi
-    printf "  Select [1-4] (default 1): "
+    printf "  Select [1-5] (default 1): "
     read -r pick </dev/tty || pick="1"
     case "${pick:-1}" in
       2) if [ "$OS" = "Darwin" ]; then install_optional_runtime "orbstack"; else install_optional_runtime "docker"; fi ;;
-      3) install_optional_runtime "docker" ;;
-      4) install_optional_runtime "apple-container" ;;
+      3) if [ "$OS" = "Darwin" ]; then install_optional_runtime "docker"; else install_optional_runtime "podman"; fi ;;
+      4) install_optional_runtime "podman" ;;
+      5) install_optional_runtime "apple-container" ;;
       *) install_optional_runtime "sandbox" ;;
     esac
   else
@@ -374,8 +388,10 @@ sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null ||
   printf "  Run now:\n"
   printf "    %blinux-forge doctor%b\n" "${CYAN}" "${RESET}"
   printf "    %blinux-forge validate%b\n" "${CYAN}" "${RESET}"
-  printf "    %blinux-forge up%b\n" "${CYAN}" "${RESET}"
+  printf "    %blinux-forge up%b                   (built-in root sandbox)\n" "${CYAN}" "${RESET}"
+  printf "    %blinux-forge up --profile=docker%b  (real container node, auto-detects runtime)\n" "${CYAN}" "${RESET}"
   printf "    %bhttp://localhost:8091%b\n\n" "${BOLD}" "${RESET}"
+  printf "  Uninstall: curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/uninstall.sh | bash -s -- --remove-runtime\n"
   printf "  (Open a new terminal tab if 'linux-forge' isn't on PATH yet.)\n"
 }
 

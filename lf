@@ -11,18 +11,41 @@ done
 SCRIPT_DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
 cd "$SCRIPT_DIR"
 
+detect_runtime() {
+  if command -v orbctl >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
+    echo "orbstack"
+  elif command -v docker >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
+    echo "docker"
+  elif command -v podman >/dev/null 2>&1 && podman info >/dev/null 2>&1; then
+    echo "podman"
+  elif command -v container >/dev/null 2>&1; then
+    echo "apple-container"
+  else
+    echo "none"
+  fi
+}
+
 cmd="${1:-help}"
+shift || true
+
+PROFILE="sandbox"
+for arg in "$@"; do
+  case "$arg" in
+    --profile=*) PROFILE="${arg#--profile=}" ;;
+  esac
+done
+
 case "$cmd" in
   doctor)
-    echo "linux-forge prerequisite check"
-    echo "──────────────────────────────"
-    printf "  %-12s : %s\n" "os/arch" "$(uname -s)/$(uname -m)"
+    echo "linux-forge prerequisite & runtime check"
+    echo "────────────────────────────────────────"
+    printf "  %-14s : %s\n" "os/arch" "$(uname -s)/$(uname -m)"
     chk() {
       local label="$1" req="$2" cmd_out="$3"
       if [ -n "$cmd_out" ]; then
-        printf "  [OK] %-7s : %s  (req: %s)\n" "$label" "$cmd_out" "$req"
+        printf "  [OK] %-9s : %s  (req: %s)\n" "$label" "$cmd_out" "$req"
       else
-        printf "  [--] %-7s : MISSING  (req: %s)\n" "$label" "$req"
+        printf "  [--] %-9s : MISSING  (req: %s)\n" "$label" "$req"
       fi
     }
     chk "git"     "required" "$(git --version 2>/dev/null || true)"
@@ -31,17 +54,35 @@ case "$cmd" in
     chk "npm"     "required" "$(npm -v 2>/dev/null || true)"
     chk "python3" "validate" "$(python3 --version 2>/dev/null || true)"
     chk "curl"    "required" "$(curl --version 2>/dev/null | head -n1 || true)"
-    if command -v docker >/dev/null 2>&1; then
-      printf "  [OK] %-7s : %s  (optional real Ubuntu container)\n" "docker" "$(docker --version)"
+    rt="$(detect_runtime)"
+    echo "  ── container runtimes (optional for --profile=docker) ──"
+    if command -v orbctl >/dev/null 2>&1; then
+      printf "  [OK] %-9s : installed (%s)\n" "orbstack" "$(orbctl version 2>/dev/null | head -n1 || echo ready)"
     else
-      printf "  [OK] %-7s : not needed (built-in root sandbox active)\n" "docker"
+      printf "  [--] %-9s : not installed\n" "orbstack"
     fi
+    if command -v docker >/dev/null 2>&1; then
+      printf "  [OK] %-9s : %s\n" "docker" "$(docker --version 2>/dev/null || echo installed)"
+    else
+      printf "  [--] %-9s : not installed\n" "docker"
+    fi
+    if command -v podman >/dev/null 2>&1; then
+      printf "  [OK] %-9s : %s\n" "podman" "$(podman --version 2>/dev/null || echo installed)"
+    else
+      printf "  [--] %-9s : not installed\n" "podman"
+    fi
+    if command -v container >/dev/null 2>&1; then
+      printf "  [OK] %-9s : %s\n" "container" "$(container --version 2>/dev/null | head -n1 || echo installed)"
+    else
+      printf "  [--] %-9s : not installed\n" "container"
+    fi
+    printf "  [OK] %-9s : active=%s (built-in root sandbox always ready)\n" "runtime" "$rt"
     ;;
   validate)
-    python3 scripts/validate_all_labs.py
+    python3 scripts/validate_banks.py
     ;;
   test)
-    go test -v ./...
+    go test -count=1 ./...
     ;;
   build)
     mkdir -p bin
@@ -57,21 +98,65 @@ case "$cmd" in
     if [ ! -d web/dist ]; then
       (cd web && npm install && npm run build)
     fi
-    echo "Starting linux-forge at http://localhost:8091 ..."
-    exec ./bin/lf-server -addr :8091
+    if [ "$PROFILE" = "docker" ]; then
+      rt="$(detect_runtime)"
+      echo "Starting linux-forge (--profile=docker, detected=$rt) at http://localhost:8091 ..."
+      if [ "$rt" = "orbstack" ] || [ "$rt" = "docker" ]; then
+        docker compose -f deploy/linux/compose.yaml up -d --build
+      elif [ "$rt" = "podman" ]; then
+        podman compose -f deploy/linux/compose.yaml up -d --build 2>/dev/null || podman-compose -f deploy/linux/compose.yaml up -d --build
+      fi
+    else
+      echo "Starting linux-forge (--profile=sandbox) at http://localhost:8091 ..."
+    fi
+    exec ./bin/lf-server -addr :8091 -profile "$PROFILE"
     ;;
   docker-up)
-    docker compose -f deploy/linux/compose.yaml up -d --build
+    rt="$(detect_runtime)"
+    if [ "$rt" = "podman" ]; then
+      podman compose -f deploy/linux/compose.yaml up -d --build 2>/dev/null || podman-compose -f deploy/linux/compose.yaml up -d --build
+    else
+      docker compose -f deploy/linux/compose.yaml up -d --build
+    fi
     ;;
   docker-down)
-    docker compose -f deploy/linux/compose.yaml down --remove-orphans
+    if command -v docker >/dev/null 2>&1; then
+      docker compose -f deploy/linux/compose.yaml down -v --remove-orphans || true
+    fi
+    if command -v podman >/dev/null 2>&1; then
+      podman compose -f deploy/linux/compose.yaml down -v --remove-orphans 2>/dev/null || true
+    fi
+    ;;
+  docker-reset)
+    if command -v docker >/dev/null 2>&1; then
+      docker compose -f deploy/linux/compose.yaml down -v --remove-orphans || true
+      docker compose -f deploy/linux/compose.yaml up -d --build
+    elif command -v podman >/dev/null 2>&1; then
+      podman compose -f deploy/linux/compose.yaml down -v --remove-orphans || true
+      podman compose -f deploy/linux/compose.yaml up -d --build
+    else
+      echo "No Docker/Podman runtime available."
+      exit 1
+    fi
+    ;;
+  lab-shell)
+    rt="$(detect_runtime)"
+    lab_id="${1:-lab-session}"
+    if [ "$rt" = "orbstack" ] || [ "$rt" = "docker" ]; then
+      docker run --rm -it --privileged --label com.linux-forge.managed=true --name "linux-forge-${lab_id}" --hostname "${lab_id}" linux-forge/lab-node:latest /bin/bash -l
+    elif [ "$rt" = "podman" ]; then
+      podman run --rm -it --privileged --label com.linux-forge.managed=true --name "linux-forge-${lab_id}" --hostname "${lab_id}" linux-forge/lab-node:latest /bin/bash -l
+    else
+      echo "No running Docker/OrbStack/Podman engine detected. Run './lf doctor' or use './lf up --profile=sandbox'."
+      exit 1
+    fi
     ;;
   reset-state)
     rm -rf .data
     echo "Cleared .data sandbox and history state"
     ;;
   *)
-    echo "usage: ./lf {doctor|validate|test|build|up|dev|docker-up|docker-down|reset-state}"
+    echo "usage: ./lf {doctor|validate|test|build|up [--profile=sandbox|docker]|dev|docker-up|docker-down|docker-reset|lab-shell [id]|reset-state}"
     exit 1
     ;;
 esac

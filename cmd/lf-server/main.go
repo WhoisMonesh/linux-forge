@@ -5,6 +5,7 @@ import (
 	"log"
 	"net/http"
 	"os"
+	"os/exec"
 
 	"linux-forge/internal/server"
 )
@@ -18,20 +19,40 @@ func main() {
 	profile := flag.String("profile", envOr("LF_PROFILE", "sandbox"), "Runtime profile (sandbox|docker)")
 	flag.Parse()
 
+	activeProfile := *profile
+	engine := "builtin-sandbox"
+	if activeProfile == "docker" {
+		if detected := detectContainerRuntime(); detected != "" {
+			engine = detected
+		} else {
+			log.Printf("WARN: --profile=docker requested but no container runtime (orbstack/docker/podman/container) was found; falling back to built-in root sandbox")
+			activeProfile = "sandbox"
+		}
+	}
+
 	srv, err := server.New(server.Config{
 		BanksDir:     *banksDir,
 		StateDir:     *stateDir,
 		StaticDir:    *staticDir,
 		GradeWorkers: *workers,
-		Profile:      *profile,
+		Profile:      activeProfile,
 	})
 	if err != nil {
 		log.Fatalf("linux-forge startup failed: %v", err)
 	}
-	log.Printf("linux-forge listening on http://localhost%s (banks=%s, state=%s, profile=%s)", *addr, *banksDir, *stateDir, *profile)
+	log.Printf("linux-forge listening on http://localhost%s (banks=%s, state=%s, profile=%s, engine=%s)", *addr, *banksDir, *stateDir, activeProfile, engine)
 	if err := http.ListenAndServe(*addr, srv.Handler()); err != nil {
 		log.Fatal(err)
 	}
+}
+
+func detectContainerRuntime() string {
+	for _, bin := range []string{"orbctl", "docker", "podman", "container"} {
+		if _, err := exec.LookPath(bin); err == nil {
+			return bin
+		}
+	}
+	return ""
 }
 
 func envOr(k, fallback string) string {
