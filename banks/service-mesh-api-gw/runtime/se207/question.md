@@ -1,7 +1,10 @@
-# Kong Declarative Route: ci (kong)
+# [Compliance Audit Finding] Kong Declarative Route: ci (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: ci (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/ci.yaml`**.
+Internal security & reliability review raised finding **AUD-1784** for **Kong Declarative Route: ci (kong)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/ci.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: ci-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/kong/routes/ci.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: ci-svc`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/kong/routes/ci.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

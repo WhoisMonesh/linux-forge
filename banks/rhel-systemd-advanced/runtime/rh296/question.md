@@ -1,7 +1,10 @@
-# udev Device Rule: hook (udev)
+# [Staging Promotion Blocker] udev Device Rule: hook (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: hook (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-hook.rules`**.
+Release automation paused promotion for **udev Device Rule: hook (udev)** (`RH296`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-hook.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="hook"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/udev/rules.d/99-hook.rules`
+- **Validation check:** Expects **`ID_SERIAL}=="hook"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/udev/rules.d/99-hook.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

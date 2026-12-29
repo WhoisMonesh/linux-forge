@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: fed (mtls)
+# [Change Request] Istio mTLS PeerAuth: fed (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: fed (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-fed.yaml`**.
+Production change ticket **CR-4253** requires bringing **`Istio mTLS PeerAuth: fed (mtls)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-fed.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fed-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/mtls/pa-fed.yaml`
+- **Required state:** Must enforce **`name: fed-strict`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/mtls/pa-fed.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

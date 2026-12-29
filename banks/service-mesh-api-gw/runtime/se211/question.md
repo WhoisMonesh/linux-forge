@@ -1,7 +1,10 @@
-# Kong Declarative Route: crm (kong)
+# [Staging Promotion Blocker] Kong Declarative Route: crm (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: crm (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/crm.yaml`**.
+Release automation paused promotion for **Kong Declarative Route: crm (kong)** (`SE211`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/crm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: crm-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kong/routes/crm.yaml`
+- **Validation check:** Expects **`name: crm-svc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kong/routes/crm.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

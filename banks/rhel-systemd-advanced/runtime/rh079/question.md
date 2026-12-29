@@ -1,7 +1,10 @@
-# Systemd .path Unit: cart (path)
+# [On-Call Handoff] Systemd .path Unit: cart (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: cart (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-cart.path`**.
+Previous on-call escalated **Systemd .path Unit: cart (path)** (`RH079`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-cart.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/cart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/systemd/system/watch-cart.path`
+- **Goal:** Ensure **`PathChanged=/opt/watch/cart`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/systemd/system/watch-cart.path` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

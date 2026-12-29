@@ -1,7 +1,10 @@
-# Istio VirtualService: form (istio)
+# [Change Request] Istio VirtualService: form (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: form (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-form.yaml`**.
+Production change ticket **CR-7535** requires bringing **`Istio VirtualService: form (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-form.yaml` and remediate the misconfigured/drifted setting so that it enforces **`form.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-form.yaml`
+- **Required state:** Must enforce **`form.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-form.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

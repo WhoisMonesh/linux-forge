@@ -1,7 +1,10 @@
-# Kong Declarative Route: bus (kong)
+# [Compliance Audit Finding] Kong Declarative Route: bus (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: bus (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/bus.yaml`**.
+Internal security & reliability review raised finding **AUD-5354** for **Kong Declarative Route: bus (kong)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/bus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bus-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/kong/routes/bus.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: bus-svc`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/kong/routes/bus.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

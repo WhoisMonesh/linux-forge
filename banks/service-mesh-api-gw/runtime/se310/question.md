@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: meta (apisix)
+# [Compliance Audit Finding] APISIX Upstream Spec: meta (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: meta (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/meta.yaml`**.
+Internal security & reliability review raised finding **AUD-5813** for **APISIX Upstream Spec: meta (apisix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/meta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: meta-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/apisix/upstreams/meta.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`id: meta-up`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/apisix/upstreams/meta.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

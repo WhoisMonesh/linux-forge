@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: key (slice)
+# [Post-Deploy Regression] Systemd .slice Cgroup: key (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: key (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-key.slice`**.
+Following the latest release window, canary verification caught a regression on **Systemd .slice Cgroup: key (slice)** (`RH180`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-key.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/app-key.slice`
+- **Expected baseline:** **`Description=Slice key`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/app-key.slice` without replacing the entire file with a stub.
+- Restore **`Description=Slice key`** and confirm the configuration parses cleanly.

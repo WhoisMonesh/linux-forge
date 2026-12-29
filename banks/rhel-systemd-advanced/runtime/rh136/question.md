@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: blob (slice)
+# [Staging Promotion Blocker] Systemd .slice Cgroup: blob (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: blob (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-blob.slice`**.
+Release automation paused promotion for **Systemd .slice Cgroup: blob (slice)** (`RH136`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-blob.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/app-blob.slice`
+- **Validation check:** Expects **`Description=Slice blob`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/app-blob.slice` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

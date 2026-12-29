@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: cache (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: cache (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: cache (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/cache.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: cache (tmpfiles)** (`RH201`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/cache.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/cache.conf`
+- **Expected baseline:** **`/run/cache`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/cache.conf` without replacing the entire file with a stub.
+- Restore **`/run/cache`** and confirm the configuration parses cleanly.

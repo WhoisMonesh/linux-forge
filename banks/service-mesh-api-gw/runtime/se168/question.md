@@ -1,7 +1,10 @@
-# Envoy Cluster Config: gql (envoy)
+# [On-Call Handoff] Envoy Cluster Config: gql (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: gql (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/gql.yaml`**.
+Previous on-call escalated **Envoy Cluster Config: gql (envoy)** (`SE168`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/gql.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gql_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/envoy/clusters/gql.yaml`
+- **Goal:** Ensure **`name: gql_cluster`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/envoy/clusters/gql.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

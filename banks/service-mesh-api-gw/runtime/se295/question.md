@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: ha (apisix)
+# [Post-Deploy Regression] APISIX Upstream Spec: ha (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: ha (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/ha.yaml`**.
+Following the latest release window, canary verification caught a regression on **APISIX Upstream Spec: ha (apisix)** (`SE295`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/ha.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: ha-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/apisix/upstreams/ha.yaml`
+- **Expected baseline:** **`id: ha-up`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/apisix/upstreams/ha.yaml` without replacing the entire file with a stub.
+- Restore **`id: ha-up`** and confirm the configuration parses cleanly.

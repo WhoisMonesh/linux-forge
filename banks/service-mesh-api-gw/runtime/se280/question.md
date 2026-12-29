@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: etl (apisix)
+# [SEV-2 Alert] APISIX Upstream Spec: etl (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: etl (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/etl.yaml`**.
+Automated health checks flagged **APISIX Upstream Spec: etl (apisix)** (`SE280`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: etl-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/apisix/upstreams/etl.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`id: etl-up`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/apisix/upstreams/etl.yaml` and remediate the faulty directive so **`id: etl-up`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

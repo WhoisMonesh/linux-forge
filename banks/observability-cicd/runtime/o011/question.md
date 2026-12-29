@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: RedisMemoryFull
+# [Staging Promotion Blocker] Prometheus Alert Rule: RedisMemoryFull
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: RedisMemoryFull`**. A full configuration file is already staged at **`/opt/prometheus/alerts/RedisMemoryFull.yml`**.
+Release automation paused promotion for **Prometheus Alert Rule: RedisMemoryFull** (`O011`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/RedisMemoryFull.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: RedisMemoryFull`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/prometheus/alerts/RedisMemoryFull.yml`
+- **Validation check:** Expects **`alert: RedisMemoryFull`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/prometheus/alerts/RedisMemoryFull.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

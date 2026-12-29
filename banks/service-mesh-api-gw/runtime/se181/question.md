@@ -1,7 +1,10 @@
-# Envoy Cluster Config: kiosk (envoy)
+# [Compliance Audit Finding] Envoy Cluster Config: kiosk (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: kiosk (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/kiosk.yaml`**.
+Internal security & reliability review raised finding **AUD-4337** for **Envoy Cluster Config: kiosk (envoy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/kiosk.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kiosk_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/envoy/clusters/kiosk.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: kiosk_cluster`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/envoy/clusters/kiosk.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

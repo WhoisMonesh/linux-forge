@@ -1,7 +1,10 @@
-# udev Device Rule: flag (udev)
+# [Staging Promotion Blocker] udev Device Rule: flag (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: flag (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-flag.rules`**.
+Release automation paused promotion for **udev Device Rule: flag (udev)** (`RH286`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-flag.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="flag"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/udev/rules.d/99-flag.rules`
+- **Validation check:** Expects **`ID_SERIAL}=="flag"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/udev/rules.d/99-flag.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

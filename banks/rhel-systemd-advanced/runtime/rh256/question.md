@@ -1,7 +1,10 @@
-# udev Device Rule: auto (udev)
+# [Compliance Audit Finding] udev Device Rule: auto (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: auto (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-auto.rules`**.
+Internal security & reliability review raised finding **AUD-1998** for **udev Device Rule: auto (udev)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-auto.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="auto"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/udev/rules.d/99-auto.rules`
+- **Control requirement:** Configuration must explicitly enforce **`ID_SERIAL}=="auto"`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/udev/rules.d/99-auto.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: key (tmpfiles)
+# [Staging Promotion Blocker] tmpfiles.d Cleanup Spec: key (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: key (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/key.conf`**.
+Release automation paused promotion for **tmpfiles.d Cleanup Spec: key (tmpfiles)** (`RH242`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/key.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/tmpfiles.d/key.conf`
+- **Validation check:** Expects **`/run/key`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/tmpfiles.d/key.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

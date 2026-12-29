@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: data (tmpfiles)
+# [SEV-2 Alert] tmpfiles.d Cleanup Spec: data (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: data (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/data.conf`**.
+Automated health checks flagged **tmpfiles.d Cleanup Spec: data (tmpfiles)** (`RH213`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/data.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/tmpfiles.d/data.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/run/data`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/tmpfiles.d/data.conf` and remediate the faulty directive so **`/run/data`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

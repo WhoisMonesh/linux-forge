@@ -1,7 +1,10 @@
-# Envoy Cluster Config: exp (envoy)
+# [Compliance Audit Finding] Envoy Cluster Config: exp (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: exp (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/exp.yaml`**.
+Internal security & reliability review raised finding **AUD-8885** for **Envoy Cluster Config: exp (envoy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: exp_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/envoy/clusters/exp.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: exp_cluster`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/envoy/clusters/exp.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

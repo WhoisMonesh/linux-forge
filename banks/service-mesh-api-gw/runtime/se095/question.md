@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: evt (mtls)
+# [Change Request] Istio mTLS PeerAuth: evt (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: evt (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-evt.yaml`**.
+Production change ticket **CR-3715** requires bringing **`Istio mTLS PeerAuth: evt (mtls)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-evt.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: evt-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/mtls/pa-evt.yaml`
+- **Required state:** Must enforce **`name: evt-strict`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/mtls/pa-evt.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

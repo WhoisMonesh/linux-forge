@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: db-migration
+# [Post-Deploy Regression] GitHub Actions Workflow: db-migration
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: db-migration`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/db-migration.yml`**.
+Following the latest release window, canary verification caught a regression on **GitHub Actions Workflow: db-migration** (`O065`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/db-migration.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: db-migration`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cicd/.github/workflows/db-migration.yml`
+- **Expected baseline:** **`name: db-migration`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cicd/.github/workflows/db-migration.yml` without replacing the entire file with a stub.
+- Restore **`name: db-migration`** and confirm the configuration parses cleanly.

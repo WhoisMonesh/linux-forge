@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: app (apisix)
+# [Post-Deploy Regression] APISIX Upstream Spec: app (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: app (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/app.yaml`**.
+Following the latest release window, canary verification caught a regression on **APISIX Upstream Spec: app (apisix)** (`SE253`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/app.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: app-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/apisix/upstreams/app.yaml`
+- **Expected baseline:** **`id: app-up`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/apisix/upstreams/app.yaml` without replacing the entire file with a stub.
+- Restore **`id: app-up`** and confirm the configuration parses cleanly.

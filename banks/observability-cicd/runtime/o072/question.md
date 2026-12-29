@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: image-sign
+# [Post-Deploy Regression] GitHub Actions Workflow: image-sign
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: image-sign`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/image-sign.yml`**.
+Following the latest release window, canary verification caught a regression on **GitHub Actions Workflow: image-sign** (`O072`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/image-sign.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: image-sign`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cicd/.github/workflows/image-sign.yml`
+- **Expected baseline:** **`name: image-sign`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cicd/.github/workflows/image-sign.yml` without replacing the entire file with a stub.
+- Restore **`name: image-sign`** and confirm the configuration parses cleanly.

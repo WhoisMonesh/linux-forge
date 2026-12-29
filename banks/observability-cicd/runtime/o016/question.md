@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: RabbitMQQueueBacklog
+# [SEV-2 Alert] Prometheus Alert Rule: RabbitMQQueueBacklog
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: RabbitMQQueueBacklog`**. A full configuration file is already staged at **`/opt/prometheus/alerts/RabbitMQQueueBacklog.yml`**.
+Automated health checks flagged **Prometheus Alert Rule: RabbitMQQueueBacklog** (`O016`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/RabbitMQQueueBacklog.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: RabbitMQQueueBacklog`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/prometheus/alerts/RabbitMQQueueBacklog.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`alert: RabbitMQQueueBacklog`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/prometheus/alerts/RabbitMQQueueBacklog.yml` and remediate the faulty directive so **`alert: RabbitMQQueueBacklog`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

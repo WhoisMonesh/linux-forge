@@ -1,7 +1,10 @@
-# Define SRE SLO Document: search-latency-p99
+# [Staging Promotion Blocker] Define SRE SLO Document: search-latency-p99
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: search-latency-p99`**. A full configuration file is already staged at **`/opt/sre/slos/search-latency-p99.md`**.
+Release automation paused promotion for **Define SRE SLO Document: search-latency-p99** (`O076`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/search-latency-p99.md` and remediate the misconfigured/drifted setting so that it enforces **`300ms`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/slos/search-latency-p99.md`
+- **Validation check:** Expects **`300ms`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/slos/search-latency-p99.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

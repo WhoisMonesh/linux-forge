@@ -1,7 +1,10 @@
-# Systemd .socket Unit: inv (socket)
+# [Post-Deploy Regression] Systemd .socket Unit: inv (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: inv (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-inv.socket`**.
+Following the latest release window, canary verification caught a regression on **Systemd .socket Unit: inv (socket)** (`RH054`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-inv.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9453`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/sock-inv.socket`
+- **Expected baseline:** **`ListenStream=9453`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/sock-inv.socket` without replacing the entire file with a stub.
+- Restore **`ListenStream=9453`** and confirm the configuration parses cleanly.

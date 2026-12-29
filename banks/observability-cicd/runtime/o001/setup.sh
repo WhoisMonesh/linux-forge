@@ -2,6 +2,7 @@
 mkdir -p /opt/prometheus/alerts
 cat <<'EOF' > /opt/prometheus/alerts/HighCPUUsage.yml
 ---
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # Production YAML configuration (prometheus-alert-rule-highcp | observability-cicd/o001)
 groups:
   - name: HighCPUUsage

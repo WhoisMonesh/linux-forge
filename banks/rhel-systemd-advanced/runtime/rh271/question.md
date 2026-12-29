@@ -1,7 +1,10 @@
-# udev Device Rule: cms (udev)
+# [Compliance Audit Finding] udev Device Rule: cms (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: cms (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-cms.rules`**.
+Internal security & reliability review raised finding **AUD-8225** for **udev Device Rule: cms (udev)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-cms.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="cms"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/udev/rules.d/99-cms.rules`
+- **Control requirement:** Configuration must explicitly enforce **`ID_SERIAL}=="cms"`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/udev/rules.d/99-cms.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

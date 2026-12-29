@@ -1,7 +1,10 @@
-# udev Device Rule: job (udev)
+# [Change Request] udev Device Rule: job (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: job (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-job.rules`**.
+Production change ticket **CR-9676** requires bringing **`udev Device Rule: job (udev)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-job.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="job"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/udev/rules.d/99-job.rules`
+- **Required state:** Must enforce **`ID_SERIAL}=="job"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/udev/rules.d/99-job.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: ing (apisix)
+# [Post-Deploy Regression] APISIX Upstream Spec: ing (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: ing (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/ing.yaml`**.
+Following the latest release window, canary verification caught a regression on **APISIX Upstream Spec: ing (apisix)** (`SE301`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/ing.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: ing-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/apisix/upstreams/ing.yaml`
+- **Expected baseline:** **`id: ing-up`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/apisix/upstreams/ing.yaml` without replacing the entire file with a stub.
+- Restore **`id: ing-up`** and confirm the configuration parses cleanly.

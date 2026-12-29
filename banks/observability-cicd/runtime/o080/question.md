@@ -1,7 +1,10 @@
-# Define SRE SLO Document: pdf-render-slo
+# [Staging Promotion Blocker] Define SRE SLO Document: pdf-render-slo
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: pdf-render-slo`**. A full configuration file is already staged at **`/opt/sre/slos/pdf-render-slo.md`**.
+Release automation paused promotion for **Define SRE SLO Document: pdf-render-slo** (`O080`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/pdf-render-slo.md` and remediate the misconfigured/drifted setting so that it enforces **`99.0%`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/slos/pdf-render-slo.md`
+- **Validation check:** Expects **`99.0%`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/slos/pdf-render-slo.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

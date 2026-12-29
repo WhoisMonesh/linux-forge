@@ -1,7 +1,10 @@
-# Systemd .socket Unit: chat (socket)
+# [Compliance Audit Finding] Systemd .socket Unit: chat (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: chat (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-chat.socket`**.
+Internal security & reliability review raised finding **AUD-3227** for **Systemd .socket Unit: chat (socket)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-chat.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9419`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/sock-chat.socket`
+- **Control requirement:** Configuration must explicitly enforce **`ListenStream=9419`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/sock-chat.socket`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

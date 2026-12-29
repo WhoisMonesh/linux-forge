@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: cert (tmpfiles)
+# [Change Request] tmpfiles.d Cleanup Spec: cert (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: cert (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/cert.conf`**.
+Production change ticket **CR-5299** requires bringing **`tmpfiles.d Cleanup Spec: cert (tmpfiles)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/cert.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/cert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/tmpfiles.d/cert.conf`
+- **Required state:** Must enforce **`/run/cert`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/tmpfiles.d/cert.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

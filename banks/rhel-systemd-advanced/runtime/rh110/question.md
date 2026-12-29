@@ -1,7 +1,10 @@
-# Systemd .path Unit: hook (path)
+# [Compliance Audit Finding] Systemd .path Unit: hook (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: hook (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-hook.path`**.
+Internal security & reliability review raised finding **AUD-6923** for **Systemd .path Unit: hook (path)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-hook.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/watch-hook.path`
+- **Control requirement:** Configuration must explicitly enforce **`PathChanged=/opt/watch/hook`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/watch-hook.path`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

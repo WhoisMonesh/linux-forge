@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: mesh (slice)
+# [Compliance Audit Finding] Systemd .slice Cgroup: mesh (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: mesh (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-mesh.slice`**.
+Internal security & reliability review raised finding **AUD-8032** for **Systemd .slice Cgroup: mesh (slice)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-mesh.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/app-mesh.slice`
+- **Control requirement:** Configuration must explicitly enforce **`Description=Slice mesh`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/app-mesh.slice`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

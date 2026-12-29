@@ -1,7 +1,10 @@
-# Kong Declarative Route: inv (kong)
+# [Change Request] Kong Declarative Route: inv (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: inv (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/inv.yaml`**.
+Production change ticket **CR-1431** requires bringing **`Kong Declarative Route: inv (kong)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/inv.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: inv-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kong/routes/inv.yaml`
+- **Required state:** Must enforce **`name: inv-svc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kong/routes/inv.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

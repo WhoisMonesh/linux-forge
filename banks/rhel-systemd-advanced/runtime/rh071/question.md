@@ -1,7 +1,10 @@
-# Systemd .path Unit: bak (path)
+# [Post-Deploy Regression] Systemd .path Unit: bak (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: bak (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-bak.path`**.
+Following the latest release window, canary verification caught a regression on **Systemd .path Unit: bak (path)** (`RH071`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-bak.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/watch-bak.path`
+- **Expected baseline:** **`PathChanged=/opt/watch/bak`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/watch-bak.path` without replacing the entire file with a stub.
+- Restore **`PathChanged=/opt/watch/bak`** and confirm the configuration parses cleanly.

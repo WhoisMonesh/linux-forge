@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: db (apisix)
+# [Post-Deploy Regression] APISIX Upstream Spec: db (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: db (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/db.yaml`**.
+Following the latest release window, canary verification caught a regression on **APISIX Upstream Spec: db (apisix)** (`SE276`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/db.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: db-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/apisix/upstreams/db.yaml`
+- **Expected baseline:** **`id: db-up`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/apisix/upstreams/db.yaml` without replacing the entire file with a stub.
+- Restore **`id: db-up`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# udev Device Rule: idx (udev)
+# [SEV-2 Alert] udev Device Rule: idx (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: idx (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-idx.rules`**.
+Automated health checks flagged **udev Device Rule: idx (udev)** (`RH299`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-idx.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="idx"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/udev/rules.d/99-idx.rules`
+- **Symptom:** Service compliance verification failed because the expected setting **`ID_SERIAL}=="idx"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/udev/rules.d/99-idx.rules` and remediate the faulty directive so **`ID_SERIAL}=="idx"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Kong Declarative Route: cron (kong)
+# [Post-Deploy Regression] Kong Declarative Route: cron (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: cron (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/cron.yaml`**.
+Following the latest release window, canary verification caught a regression on **Kong Declarative Route: cron (kong)** (`SE212`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/cron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cron-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/kong/routes/cron.yaml`
+- **Expected baseline:** **`name: cron-svc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/kong/routes/cron.yaml` without replacing the entire file with a stub.
+- Restore **`name: cron-svc`** and confirm the configuration parses cleanly.

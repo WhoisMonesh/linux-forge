@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: fw (tmpfiles)
+# [SEV-2 Alert] tmpfiles.d Cleanup Spec: fw (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: fw (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/fw.conf`**.
+Automated health checks flagged **tmpfiles.d Cleanup Spec: fw (tmpfiles)** (`RH227`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/fw.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/tmpfiles.d/fw.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/run/fw`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/tmpfiles.d/fw.conf` and remediate the faulty directive so **`/run/fw`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

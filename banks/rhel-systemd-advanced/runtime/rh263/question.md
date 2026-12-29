@@ -1,7 +1,10 @@
-# udev Device Rule: cache (udev)
+# [Staging Promotion Blocker] udev Device Rule: cache (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: cache (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-cache.rules`**.
+Release automation paused promotion for **udev Device Rule: cache (udev)** (`RH263`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-cache.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="cache"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/udev/rules.d/99-cache.rules`
+- **Validation check:** Expects **`ID_SERIAL}=="cache"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/udev/rules.d/99-cache.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: NginxDown
+# [Staging Promotion Blocker] Prometheus Alert Rule: NginxDown
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: NginxDown`**. A full configuration file is already staged at **`/opt/prometheus/alerts/NginxDown.yml`**.
+Release automation paused promotion for **Prometheus Alert Rule: NginxDown** (`O013`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/NginxDown.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: NginxDown`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/prometheus/alerts/NginxDown.yml`
+- **Validation check:** Expects **`alert: NginxDown`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/prometheus/alerts/NginxDown.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

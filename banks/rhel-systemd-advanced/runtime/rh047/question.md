@@ -1,7 +1,10 @@
-# Systemd .socket Unit: ha (socket)
+# [SEV-2 Alert] Systemd .socket Unit: ha (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: ha (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-ha.socket`**.
+Automated health checks flagged **Systemd .socket Unit: ha (socket)** (`RH047`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-ha.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9446`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/systemd/system/sock-ha.socket`
+- **Symptom:** Service compliance verification failed because the expected setting **`ListenStream=9446`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/systemd/system/sock-ha.socket` and remediate the faulty directive so **`ListenStream=9446`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

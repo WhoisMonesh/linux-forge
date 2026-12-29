@@ -1,7 +1,10 @@
-# Istio VirtualService: flow (istio)
+# [Post-Deploy Regression] Istio VirtualService: flow (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: flow (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-flow.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: flow (istio)** (`SE039`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-flow.yaml` and remediate the misconfigured/drifted setting so that it enforces **`flow.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-flow.yaml`
+- **Expected baseline:** **`flow.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-flow.yaml` without replacing the entire file with a stub.
+- Restore **`flow.svc.cluster.local`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Kong Declarative Route: bill (kong)
+# [Staging Promotion Blocker] Kong Declarative Route: bill (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: bill (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/bill.yaml`**.
+Release automation paused promotion for **Kong Declarative Route: bill (kong)** (`SE197`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/bill.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bill-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kong/routes/bill.yaml`
+- **Validation check:** Expects **`name: bill-svc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kong/routes/bill.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

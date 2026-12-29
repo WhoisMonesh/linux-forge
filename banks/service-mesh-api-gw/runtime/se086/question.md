@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: core (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: core (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: core (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-core.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: core (mtls)** (`SE086`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-core.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: core-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-core.yaml`
+- **Expected baseline:** **`name: core-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-core.yaml` without replacing the entire file with a stub.
+- Restore **`name: core-strict`** and confirm the configuration parses cleanly.

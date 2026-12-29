@@ -1,7 +1,10 @@
-# Kong Declarative Route: git (kong)
+# [Change Request] Kong Declarative Route: git (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: git (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/git.yaml`**.
+Production change ticket **CR-9570** requires bringing **`Kong Declarative Route: git (kong)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/git.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: git-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kong/routes/git.yaml`
+- **Required state:** Must enforce **`name: git-svc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kong/routes/git.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

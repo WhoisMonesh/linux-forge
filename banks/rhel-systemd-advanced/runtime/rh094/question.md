@@ -1,7 +1,10 @@
-# Systemd .path Unit: etl (path)
+# [Staging Promotion Blocker] Systemd .path Unit: etl (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: etl (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-etl.path`**.
+Release automation paused promotion for **Systemd .path Unit: etl (path)** (`RH094`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-etl.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/etl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/watch-etl.path`
+- **Validation check:** Expects **`PathChanged=/opt/watch/etl`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/watch-etl.path` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Istio VirtualService: key (istio)
+# [Post-Deploy Regression] Istio VirtualService: key (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: key (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-key.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: key (istio)** (`SE056`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-key.yaml` and remediate the misconfigured/drifted setting so that it enforces **`key.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-key.yaml`
+- **Expected baseline:** **`key.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-key.yaml` without replacing the entire file with a stub.
+- Restore **`key.svc.cluster.local`** and confirm the configuration parses cleanly.

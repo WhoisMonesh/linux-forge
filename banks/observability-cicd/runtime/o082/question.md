@@ -1,7 +1,10 @@
-# Define SRE SLO Document: backup-rpo
+# [Post-Deploy Regression] Define SRE SLO Document: backup-rpo
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: backup-rpo`**. A full configuration file is already staged at **`/opt/sre/slos/backup-rpo.md`**.
+Following the latest release window, canary verification caught a regression on **Define SRE SLO Document: backup-rpo** (`O082`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/backup-rpo.md` and remediate the misconfigured/drifted setting so that it enforces **`5m`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/slos/backup-rpo.md`
+- **Expected baseline:** **`5m`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/slos/backup-rpo.md` without replacing the entire file with a stub.
+- Restore **`5m`** and confirm the configuration parses cleanly.

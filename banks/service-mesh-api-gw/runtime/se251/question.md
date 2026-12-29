@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: alert (apisix)
+# [Post-Deploy Regression] APISIX Upstream Spec: alert (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: alert (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/alert.yaml`**.
+Following the latest release window, canary verification caught a regression on **APISIX Upstream Spec: alert (apisix)** (`SE251`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/alert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: alert-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/apisix/upstreams/alert.yaml`
+- **Expected baseline:** **`id: alert-up`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/apisix/upstreams/alert.yaml` without replacing the entire file with a stub.
+- Restore **`id: alert-up`** and confirm the configuration parses cleanly.

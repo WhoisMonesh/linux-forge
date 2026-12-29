@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: alert (slice)
+# [Post-Deploy Regression] Systemd .slice Cgroup: alert (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: alert (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-alert.slice`**.
+Following the latest release window, canary verification caught a regression on **Systemd .slice Cgroup: alert (slice)** (`RH127`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-alert.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice alert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/app-alert.slice`
+- **Expected baseline:** **`Description=Slice alert`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/app-alert.slice` without replacing the entire file with a stub.
+- Restore **`Description=Slice alert`** and confirm the configuration parses cleanly.

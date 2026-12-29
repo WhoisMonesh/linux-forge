@@ -1,7 +1,10 @@
-# Envoy Cluster Config: fw (envoy)
+# [Change Request] Envoy Cluster Config: fw (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: fw (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/fw.yaml`**.
+Production change ticket **CR-7774** requires bringing **`Envoy Cluster Config: fw (envoy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/fw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fw_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/envoy/clusters/fw.yaml`
+- **Required state:** Must enforce **`name: fw_cluster`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/envoy/clusters/fw.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

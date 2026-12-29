@@ -1,7 +1,10 @@
-# Istio VirtualService: adm (istio)
+# [Post-Deploy Regression] Istio VirtualService: adm (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: adm (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-adm.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: adm (istio)** (`SE002`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-adm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`adm.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-adm.yaml`
+- **Expected baseline:** **`adm.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-adm.yaml` without replacing the entire file with a stub.
+- Restore **`adm.svc.cluster.local`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Istio VirtualService: gw (istio)
+# [SEV-2 Alert] Istio VirtualService: gw (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: gw (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-gw.yaml`**.
+Automated health checks flagged **Istio VirtualService: gw (istio)** (`SE046`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-gw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`gw.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/mesh/istio/vs-gw.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`gw.svc.cluster.local`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/mesh/istio/vs-gw.yaml` and remediate the faulty directive so **`gw.svc.cluster.local`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

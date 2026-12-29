@@ -1,7 +1,10 @@
-# Systemd .path Unit: arch (path)
+# [Staging Promotion Blocker] Systemd .path Unit: arch (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: arch (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-arch.path`**.
+Release automation paused promotion for **Systemd .path Unit: arch (path)** (`RH068`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-arch.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/watch-arch.path`
+- **Validation check:** Expects **`PathChanged=/opt/watch/arch`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/watch-arch.path` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

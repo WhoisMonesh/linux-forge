@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: calc (tmpfiles)
+# [SEV-2 Alert] tmpfiles.d Cleanup Spec: calc (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: calc (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/calc.conf`**.
+Automated health checks flagged **tmpfiles.d Cleanup Spec: calc (tmpfiles)** (`RH202`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/calc.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/tmpfiles.d/calc.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/run/calc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/tmpfiles.d/calc.conf` and remediate the faulty directive so **`/run/calc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

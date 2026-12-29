@@ -1,7 +1,10 @@
-# Istio VirtualService: kiosk (istio)
+# [Change Request] Istio VirtualService: kiosk (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: kiosk (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-kiosk.yaml`**.
+Production change ticket **CR-2643** requires bringing **`Istio VirtualService: kiosk (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-kiosk.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kiosk.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-kiosk.yaml`
+- **Required state:** Must enforce **`kiosk.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-kiosk.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

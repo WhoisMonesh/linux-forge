@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: chat (apisix)
+# [Compliance Audit Finding] APISIX Upstream Spec: chat (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: chat (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/chat.yaml`**.
+Internal security & reliability review raised finding **AUD-4997** for **APISIX Upstream Spec: chat (apisix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/chat.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: chat-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/apisix/upstreams/chat.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`id: chat-up`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/apisix/upstreams/chat.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

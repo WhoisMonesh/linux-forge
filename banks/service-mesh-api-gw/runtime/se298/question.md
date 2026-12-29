@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: iam (apisix)
+# [Compliance Audit Finding] APISIX Upstream Spec: iam (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: iam (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/iam.yaml`**.
+Internal security & reliability review raised finding **AUD-9254** for **APISIX Upstream Spec: iam (apisix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/iam.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: iam-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/apisix/upstreams/iam.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`id: iam-up`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/apisix/upstreams/iam.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

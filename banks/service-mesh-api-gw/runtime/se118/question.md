@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: key (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: key (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: key (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-key.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: key (mtls)** (`SE118`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-key.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: key-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-key.yaml`
+- **Expected baseline:** **`name: key-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-key.yaml` without replacing the entire file with a stub.
+- Restore **`name: key-strict`** and confirm the configuration parses cleanly.

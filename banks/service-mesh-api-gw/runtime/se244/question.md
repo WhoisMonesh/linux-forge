@@ -1,7 +1,10 @@
-# Kong Declarative Route: log (kong)
+# [Post-Deploy Regression] Kong Declarative Route: log (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: log (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/log.yaml`**.
+Following the latest release window, canary verification caught a regression on **Kong Declarative Route: log (kong)** (`SE244`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/log.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: log-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/kong/routes/log.yaml`
+- **Expected baseline:** **`name: log-svc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/kong/routes/log.yaml` without replacing the entire file with a stub.
+- Restore **`name: log-svc`** and confirm the configuration parses cleanly.

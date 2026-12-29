@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: boot (apisix)
+# [Post-Deploy Regression] APISIX Upstream Spec: boot (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: boot (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/boot.yaml`**.
+Following the latest release window, canary verification caught a regression on **APISIX Upstream Spec: boot (apisix)** (`SE261`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/boot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: boot-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/apisix/upstreams/boot.yaml`
+- **Expected baseline:** **`id: boot-up`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/apisix/upstreams/boot.yaml` without replacing the entire file with a stub.
+- Restore **`id: boot-up`** and confirm the configuration parses cleanly.

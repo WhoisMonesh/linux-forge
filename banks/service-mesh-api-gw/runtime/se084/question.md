@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: cli (mtls)
+# [Compliance Audit Finding] Istio mTLS PeerAuth: cli (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: cli (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-cli.yaml`**.
+Internal security & reliability review raised finding **AUD-6137** for **Istio mTLS PeerAuth: cli (mtls)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-cli.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cli-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/mesh/mtls/pa-cli.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: cli-strict`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/mesh/mtls/pa-cli.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: log (tmpfiles)
+# [Staging Promotion Blocker] tmpfiles.d Cleanup Spec: log (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: log (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/log.conf`**.
+Release automation paused promotion for **tmpfiles.d Cleanup Spec: log (tmpfiles)** (`RH244`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/log.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/tmpfiles.d/log.conf`
+- **Validation check:** Expects **`/run/log`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/tmpfiles.d/log.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

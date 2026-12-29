@@ -1,7 +1,10 @@
-# Systemd .socket Unit: ing (socket)
+# [Staging Promotion Blocker] Systemd .socket Unit: ing (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: ing (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-ing.socket`**.
+Release automation paused promotion for **Systemd .socket Unit: ing (socket)** (`RH053`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-ing.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9452`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/sock-ing.socket`
+- **Validation check:** Expects **`ListenStream=9452`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/sock-ing.socket` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Envoy Cluster Config: acct (envoy)
+# [Post-Deploy Regression] Envoy Cluster Config: acct (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: acct (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/acct.yaml`**.
+Following the latest release window, canary verification caught a regression on **Envoy Cluster Config: acct (envoy)** (`SE125`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/acct.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: acct_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/envoy/clusters/acct.yaml`
+- **Expected baseline:** **`name: acct_cluster`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/envoy/clusters/acct.yaml` without replacing the entire file with a stub.
+- Restore **`name: acct_cluster`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: fin (tmpfiles)
+# [Compliance Audit Finding] tmpfiles.d Cleanup Spec: fin (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: fin (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/fin.conf`**.
+Internal security & reliability review raised finding **AUD-6639** for **tmpfiles.d Cleanup Spec: fin (tmpfiles)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/fin.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/tmpfiles.d/fin.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/run/fin`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/tmpfiles.d/fin.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

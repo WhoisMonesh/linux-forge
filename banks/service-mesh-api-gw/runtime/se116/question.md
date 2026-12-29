@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: inv (mtls)
+# [Compliance Audit Finding] Istio mTLS PeerAuth: inv (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: inv (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-inv.yaml`**.
+Internal security & reliability review raised finding **AUD-9371** for **Istio mTLS PeerAuth: inv (mtls)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-inv.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: inv-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/mesh/mtls/pa-inv.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: inv-strict`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/mesh/mtls/pa-inv.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

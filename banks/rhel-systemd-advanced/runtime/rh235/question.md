@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: hr (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: hr (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: hr (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/hr.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: hr (tmpfiles)** (`RH235`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/hr.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/hr`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/hr.conf`
+- **Expected baseline:** **`/run/hr`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/hr.conf` without replacing the entire file with a stub.
+- Restore **`/run/hr`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Istio VirtualService: etl (istio)
+# [Post-Deploy Regression] Istio VirtualService: etl (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: etl (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-etl.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: etl (istio)** (`SE032`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`etl.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-etl.yaml`
+- **Expected baseline:** **`etl.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-etl.yaml` without replacing the entire file with a stub.
+- Restore **`etl.svc.cluster.local`** and confirm the configuration parses cleanly.

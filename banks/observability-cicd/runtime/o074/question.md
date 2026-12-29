@@ -1,7 +1,10 @@
-# Define SRE SLO Document: checkout-availability
+# [Post-Deploy Regression] Define SRE SLO Document: checkout-availability
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: checkout-availability`**. A full configuration file is already staged at **`/opt/sre/slos/checkout-availability.md`**.
+Following the latest release window, canary verification caught a regression on **Define SRE SLO Document: checkout-availability** (`O074`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/checkout-availability.md` and remediate the misconfigured/drifted setting so that it enforces **`99.99%`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/slos/checkout-availability.md`
+- **Expected baseline:** **`99.99%`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/slos/checkout-availability.md` without replacing the entire file with a stub.
+- Restore **`99.99%`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: fed (slice)
+# [Post-Deploy Regression] Systemd .slice Cgroup: fed (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: fed (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-fed.slice`**.
+Following the latest release window, canary verification caught a regression on **Systemd .slice Cgroup: fed (slice)** (`RH159`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-fed.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/app-fed.slice`
+- **Expected baseline:** **`Description=Slice fed`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/app-fed.slice` without replacing the entire file with a stub.
+- Restore **`Description=Slice fed`** and confirm the configuration parses cleanly.

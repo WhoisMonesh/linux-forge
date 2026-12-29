@@ -1,7 +1,10 @@
-# Envoy Cluster Config: chat (envoy)
+# [Compliance Audit Finding] Envoy Cluster Config: chat (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: chat (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/chat.yaml`**.
+Internal security & reliability review raised finding **AUD-7431** for **Envoy Cluster Config: chat (envoy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/chat.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: chat_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/envoy/clusters/chat.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: chat_cluster`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/envoy/clusters/chat.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

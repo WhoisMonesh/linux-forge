@@ -1,7 +1,10 @@
-# Kong Declarative Route: bak (kong)
+# [Change Request] Kong Declarative Route: bak (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: bak (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/bak.yaml`**.
+Production change ticket **CR-7363** requires bringing **`Kong Declarative Route: bak (kong)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bak-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kong/routes/bak.yaml`
+- **Required state:** Must enforce **`name: bak-svc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kong/routes/bak.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

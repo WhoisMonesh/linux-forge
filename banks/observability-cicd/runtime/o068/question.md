@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: backup-verify
+# [Staging Promotion Blocker] GitHub Actions Workflow: backup-verify
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: backup-verify`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/backup-verify.yml`**.
+Release automation paused promotion for **GitHub Actions Workflow: backup-verify** (`O068`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/backup-verify.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: backup-verify`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cicd/.github/workflows/backup-verify.yml`
+- **Validation check:** Expects **`name: backup-verify`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cicd/.github/workflows/backup-verify.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

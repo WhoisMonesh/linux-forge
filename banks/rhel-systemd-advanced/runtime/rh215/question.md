@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: dns (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: dns (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: dns (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/dns.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: dns (tmpfiles)** (`RH215`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/dns.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/dns`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/dns.conf`
+- **Expected baseline:** **`/run/dns`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/dns.conf` without replacing the entire file with a stub.
+- Restore **`/run/dns`** and confirm the configuration parses cleanly.

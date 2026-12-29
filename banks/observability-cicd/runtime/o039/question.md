@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: api-gateway
+# [SEV-2 Alert] Loki Log Shipper Pipeline: api-gateway
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: api-gateway`**. A full configuration file is already staged at **`/opt/logging/api-gateway.yml`**.
+Automated health checks flagged **Loki Log Shipper Pipeline: api-gateway** (`O039`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/api-gateway.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: api-gateway`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/logging/api-gateway.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: api-gateway`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/logging/api-gateway.yml` and remediate the faulty directive so **`name: api-gateway`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

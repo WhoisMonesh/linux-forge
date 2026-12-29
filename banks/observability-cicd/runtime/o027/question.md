@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: systemd-journal
+# [SEV-2 Alert] Loki Log Shipper Pipeline: systemd-journal
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: systemd-journal`**. A full configuration file is already staged at **`/opt/logging/systemd-journal.yml`**.
+Automated health checks flagged **Loki Log Shipper Pipeline: systemd-journal** (`O027`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/systemd-journal.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: systemd-journal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/logging/systemd-journal.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: systemd-journal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/logging/systemd-journal.yml` and remediate the faulty directive so **`name: systemd-journal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

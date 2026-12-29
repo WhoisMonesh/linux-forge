@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: java-maven-ci
+# [Compliance Audit Finding] GitHub Actions Workflow: java-maven-ci
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: java-maven-ci`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/java-maven-ci.yml`**.
+Internal security & reliability review raised finding **AUD-1242** for **GitHub Actions Workflow: java-maven-ci**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/java-maven-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: java-maven-ci`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cicd/.github/workflows/java-maven-ci.yml`
+- **Control requirement:** Configuration must explicitly enforce **`name: java-maven-ci`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cicd/.github/workflows/java-maven-ci.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: arch (tmpfiles)
+# [Compliance Audit Finding] tmpfiles.d Cleanup Spec: arch (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: arch (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/arch.conf`**.
+Internal security & reliability review raised finding **AUD-7907** for **tmpfiles.d Cleanup Spec: arch (tmpfiles)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/arch.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/tmpfiles.d/arch.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/run/arch`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/tmpfiles.d/arch.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

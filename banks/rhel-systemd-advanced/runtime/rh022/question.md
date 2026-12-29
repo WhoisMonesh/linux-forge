@@ -1,7 +1,10 @@
-# Systemd .socket Unit: cli (socket)
+# [Post-Deploy Regression] Systemd .socket Unit: cli (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: cli (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-cli.socket`**.
+Following the latest release window, canary verification caught a regression on **Systemd .socket Unit: cli (socket)** (`RH022`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-cli.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9421`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/sock-cli.socket`
+- **Expected baseline:** **`ListenStream=9421`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/sock-cli.socket` without replacing the entire file with a stub.
+- Restore **`ListenStream=9421`** and confirm the configuration parses cleanly.

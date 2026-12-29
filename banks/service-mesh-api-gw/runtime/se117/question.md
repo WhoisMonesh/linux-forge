@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: job (mtls)
+# [Change Request] Istio mTLS PeerAuth: job (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: job (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-job.yaml`**.
+Production change ticket **CR-5664** requires bringing **`Istio mTLS PeerAuth: job (mtls)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-job.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: job-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/mtls/pa-job.yaml`
+- **Required state:** Must enforce **`name: job-strict`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/mtls/pa-job.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

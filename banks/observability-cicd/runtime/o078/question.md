@@ -1,7 +1,10 @@
-# Define SRE SLO Document: webhook-delivery
+# [Compliance Audit Finding] Define SRE SLO Document: webhook-delivery
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: webhook-delivery`**. A full configuration file is already staged at **`/opt/sre/slos/webhook-delivery.md`**.
+Internal security & reliability review raised finding **AUD-5198** for **Define SRE SLO Document: webhook-delivery**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/webhook-delivery.md` and remediate the misconfigured/drifted setting so that it enforces **`99.9%`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/slos/webhook-delivery.md`
+- **Control requirement:** Configuration must explicitly enforce **`99.9%`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/slos/webhook-delivery.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

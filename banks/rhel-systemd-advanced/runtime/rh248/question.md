@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: meta (tmpfiles)
+# [Change Request] tmpfiles.d Cleanup Spec: meta (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: meta (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/meta.conf`**.
+Production change ticket **CR-3756** requires bringing **`tmpfiles.d Cleanup Spec: meta (tmpfiles)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/meta.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/tmpfiles.d/meta.conf`
+- **Required state:** Must enforce **`/run/meta`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/tmpfiles.d/meta.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

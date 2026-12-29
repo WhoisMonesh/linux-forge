@@ -1,7 +1,10 @@
-# Define SRE SLO Document: auth-latency-p95
+# [Compliance Audit Finding] Define SRE SLO Document: auth-latency-p95
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: auth-latency-p95`**. A full configuration file is already staged at **`/opt/sre/slos/auth-latency-p95.md`**.
+Internal security & reliability review raised finding **AUD-7861** for **Define SRE SLO Document: auth-latency-p95**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/auth-latency-p95.md` and remediate the misconfigured/drifted setting so that it enforces **`150ms`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/slos/auth-latency-p95.md`
+- **Control requirement:** Configuration must explicitly enforce **`150ms`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/slos/auth-latency-p95.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

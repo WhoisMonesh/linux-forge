@@ -1,7 +1,10 @@
-# Istio VirtualService: gql (istio)
+# [Compliance Audit Finding] Istio VirtualService: gql (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: gql (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-gql.yaml`**.
+Internal security & reliability review raised finding **AUD-2039** for **Istio VirtualService: gql (istio)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-gql.yaml` and remediate the misconfigured/drifted setting so that it enforces **`gql.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/mesh/istio/vs-gql.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`gql.svc.cluster.local`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/mesh/istio/vs-gql.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

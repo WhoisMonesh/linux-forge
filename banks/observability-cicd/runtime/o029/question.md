@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: postgres-slow
+# [Change Request] Loki Log Shipper Pipeline: postgres-slow
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: postgres-slow`**. A full configuration file is already staged at **`/opt/logging/postgres-slow.yml`**.
+Production change ticket **CR-4011** requires bringing **`Loki Log Shipper Pipeline: postgres-slow`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/postgres-slow.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: postgres-slow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/logging/postgres-slow.yml`
+- **Required state:** Must enforce **`name: postgres-slow`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/logging/postgres-slow.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

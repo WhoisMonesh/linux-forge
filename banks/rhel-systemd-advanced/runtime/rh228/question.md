@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: geo (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: geo (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: geo (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/geo.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: geo (tmpfiles)** (`RH228`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/geo.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/geo.conf`
+- **Expected baseline:** **`/run/geo`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/geo.conf` without replacing the entire file with a stub.
+- Restore **`/run/geo`** and confirm the configuration parses cleanly.

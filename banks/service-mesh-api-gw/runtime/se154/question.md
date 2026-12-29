@@ -1,7 +1,10 @@
-# Envoy Cluster Config: docs (envoy)
+# [Post-Deploy Regression] Envoy Cluster Config: docs (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: docs (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/docs.yaml`**.
+Following the latest release window, canary verification caught a regression on **Envoy Cluster Config: docs (envoy)** (`SE154`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/docs.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: docs_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/envoy/clusters/docs.yaml`
+- **Expected baseline:** **`name: docs_cluster`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/envoy/clusters/docs.yaml` without replacing the entire file with a stub.
+- Restore **`name: docs_cluster`** and confirm the configuration parses cleanly.

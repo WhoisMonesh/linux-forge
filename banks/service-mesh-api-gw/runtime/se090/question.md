@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: db (mtls)
+# [Staging Promotion Blocker] Istio mTLS PeerAuth: db (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: db (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-db.yaml`**.
+Release automation paused promotion for **Istio mTLS PeerAuth: db (mtls)** (`SE090`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-db.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: db-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/mtls/pa-db.yaml`
+- **Validation check:** Expects **`name: db-strict`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/mtls/pa-db.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: cdn-edge
+# [Post-Deploy Regression] Loki Log Shipper Pipeline: cdn-edge
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: cdn-edge`**. A full configuration file is already staged at **`/opt/logging/cdn-edge.yml`**.
+Following the latest release window, canary verification caught a regression on **Loki Log Shipper Pipeline: cdn-edge** (`O038`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/cdn-edge.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: cdn-edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/logging/cdn-edge.yml`
+- **Expected baseline:** **`name: cdn-edge`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/logging/cdn-edge.yml` without replacing the entire file with a stub.
+- Restore **`name: cdn-edge`** and confirm the configuration parses cleanly.

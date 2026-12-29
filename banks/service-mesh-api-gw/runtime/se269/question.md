@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: ci (apisix)
+# [Compliance Audit Finding] APISIX Upstream Spec: ci (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: ci (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/ci.yaml`**.
+Internal security & reliability review raised finding **AUD-4961** for **APISIX Upstream Spec: ci (apisix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/ci.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: ci-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/apisix/upstreams/ci.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`id: ci-up`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/apisix/upstreams/ci.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

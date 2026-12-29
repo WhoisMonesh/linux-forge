@@ -1,7 +1,10 @@
-# Envoy Cluster Config: cert (envoy)
+# [Change Request] Envoy Cluster Config: cert (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: cert (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/cert.yaml`**.
+Production change ticket **CR-5983** requires bringing **`Envoy Cluster Config: cert (envoy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/cert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cert_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/envoy/clusters/cert.yaml`
+- **Required state:** Must enforce **`name: cert_cluster`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/envoy/clusters/cert.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

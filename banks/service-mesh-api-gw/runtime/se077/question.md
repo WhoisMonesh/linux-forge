@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: cache (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: cache (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: cache (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-cache.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: cache (mtls)** (`SE077`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-cache.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cache-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-cache.yaml`
+- **Expected baseline:** **`name: cache-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-cache.yaml` without replacing the entire file with a stub.
+- Restore **`name: cache-strict`** and confirm the configuration parses cleanly.

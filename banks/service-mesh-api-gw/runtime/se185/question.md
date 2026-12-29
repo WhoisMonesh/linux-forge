@@ -1,7 +1,10 @@
-# Envoy Cluster Config: mesh (envoy)
+# [Compliance Audit Finding] Envoy Cluster Config: mesh (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: mesh (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/mesh.yaml`**.
+Internal security & reliability review raised finding **AUD-3926** for **Envoy Cluster Config: mesh (envoy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: mesh_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/envoy/clusters/mesh.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: mesh_cluster`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/envoy/clusters/mesh.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

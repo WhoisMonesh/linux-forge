@@ -1,7 +1,10 @@
-# udev Device Rule: meta (udev)
+# [Change Request] udev Device Rule: meta (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: meta (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-meta.rules`**.
+Production change ticket **CR-7269** requires bringing **`udev Device Rule: meta (udev)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-meta.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="meta"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/udev/rules.d/99-meta.rules`
+- **Required state:** Must enforce **`ID_SERIAL}=="meta"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/udev/rules.d/99-meta.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

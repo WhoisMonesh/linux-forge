@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: app (tmpfiles)
+# [On-Call Handoff] tmpfiles.d Cleanup Spec: app (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: app (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/app.conf`**.
+Previous on-call escalated **tmpfiles.d Cleanup Spec: app (tmpfiles)** (`RH191`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/app.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/tmpfiles.d/app.conf`
+- **Goal:** Ensure **`/run/app`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/tmpfiles.d/app.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: kiosk (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: kiosk (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: kiosk (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-kiosk.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: kiosk (mtls)** (`SE119`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-kiosk.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kiosk-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-kiosk.yaml`
+- **Expected baseline:** **`name: kiosk-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-kiosk.yaml` without replacing the entire file with a stub.
+- Restore **`name: kiosk-strict`** and confirm the configuration parses cleanly.

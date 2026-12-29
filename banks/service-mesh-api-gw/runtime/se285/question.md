@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: fin (apisix)
+# [On-Call Handoff] APISIX Upstream Spec: fin (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: fin (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/fin.yaml`**.
+Previous on-call escalated **APISIX Upstream Spec: fin (apisix)** (`SE285`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/fin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: fin-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/apisix/upstreams/fin.yaml`
+- **Goal:** Ensure **`id: fin-up`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/apisix/upstreams/fin.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

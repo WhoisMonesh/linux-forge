@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: geo (mtls)
+# [SEV-2 Alert] Istio mTLS PeerAuth: geo (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: geo (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-geo.yaml`**.
+Automated health checks flagged **Istio mTLS PeerAuth: geo (mtls)** (`SE104`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-geo.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: geo-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/mesh/mtls/pa-geo.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: geo-strict`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/mesh/mtls/pa-geo.yaml` and remediate the faulty directive so **`name: geo-strict`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Istio VirtualService: cms (istio)
+# [Staging Promotion Blocker] Istio VirtualService: cms (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: cms (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-cms.yaml`**.
+Release automation paused promotion for **Istio VirtualService: cms (istio)** (`SE023`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-cms.yaml` and remediate the misconfigured/drifted setting so that it enforces **`cms.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/istio/vs-cms.yaml`
+- **Validation check:** Expects **`cms.svc.cluster.local`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/istio/vs-cms.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

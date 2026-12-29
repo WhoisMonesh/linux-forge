@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: acct (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: acct (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: acct (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/acct.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: acct (tmpfiles)** (`RH187`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/acct.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/acct`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/acct.conf`
+- **Expected baseline:** **`/run/acct`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/acct.conf` without replacing the entire file with a stub.
+- Restore **`/run/acct`** and confirm the configuration parses cleanly.

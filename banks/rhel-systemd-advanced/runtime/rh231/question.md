@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: grpc (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: grpc (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: grpc (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/grpc.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: grpc (tmpfiles)** (`RH231`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/grpc.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/grpc.conf`
+- **Expected baseline:** **`/run/grpc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/grpc.conf` without replacing the entire file with a stub.
+- Restore **`/run/grpc`** and confirm the configuration parses cleanly.

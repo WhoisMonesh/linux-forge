@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: helm-release
+# [Compliance Audit Finding] GitHub Actions Workflow: helm-release
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: helm-release`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/helm-release.yml`**.
+Internal security & reliability review raised finding **AUD-7333** for **GitHub Actions Workflow: helm-release**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/helm-release.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: helm-release`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cicd/.github/workflows/helm-release.yml`
+- **Control requirement:** Configuration must explicitly enforce **`name: helm-release`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cicd/.github/workflows/helm-release.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

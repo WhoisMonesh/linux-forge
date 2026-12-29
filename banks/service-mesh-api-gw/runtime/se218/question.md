@@ -1,7 +1,10 @@
-# Kong Declarative Route: etl (kong)
+# [Compliance Audit Finding] Kong Declarative Route: etl (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: etl (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/etl.yaml`**.
+Internal security & reliability review raised finding **AUD-7818** for **Kong Declarative Route: etl (kong)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: etl-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/kong/routes/etl.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: etl-svc`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/kong/routes/etl.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

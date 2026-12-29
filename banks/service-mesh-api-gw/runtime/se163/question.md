@@ -1,7 +1,10 @@
-# Envoy Cluster Config: flow (envoy)
+# [Compliance Audit Finding] Envoy Cluster Config: flow (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: flow (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/flow.yaml`**.
+Internal security & reliability review raised finding **AUD-4520** for **Envoy Cluster Config: flow (envoy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/flow.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: flow_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/envoy/clusters/flow.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: flow_cluster`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/envoy/clusters/flow.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

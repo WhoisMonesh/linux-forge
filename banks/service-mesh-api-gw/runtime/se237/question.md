@@ -1,7 +1,10 @@
-# Kong Declarative Route: idx (kong)
+# [SEV-2 Alert] Kong Declarative Route: idx (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: idx (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/idx.yaml`**.
+Automated health checks flagged **Kong Declarative Route: idx (kong)** (`SE237`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/idx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: idx-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/kong/routes/idx.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: idx-svc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/kong/routes/idx.yaml` and remediate the faulty directive so **`name: idx-svc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

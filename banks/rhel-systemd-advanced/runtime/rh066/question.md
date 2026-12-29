@@ -1,7 +1,10 @@
-# Systemd .path Unit: api (path)
+# [Post-Deploy Regression] Systemd .path Unit: api (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: api (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-api.path`**.
+Following the latest release window, canary verification caught a regression on **Systemd .path Unit: api (path)** (`RH066`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-api.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/api`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/watch-api.path`
+- **Expected baseline:** **`PathChanged=/opt/watch/api`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/watch-api.path` without replacing the entire file with a stub.
+- Restore **`PathChanged=/opt/watch/api`** and confirm the configuration parses cleanly.

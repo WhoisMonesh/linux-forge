@@ -1,7 +1,10 @@
-# Envoy Cluster Config: api (envoy)
+# [SEV-2 Alert] Envoy Cluster Config: api (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: api (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/api.yaml`**.
+Automated health checks flagged **Envoy Cluster Config: api (envoy)** (`SE128`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/api.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: api_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/envoy/clusters/api.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: api_cluster`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/envoy/clusters/api.yaml` and remediate the faulty directive so **`name: api_cluster`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

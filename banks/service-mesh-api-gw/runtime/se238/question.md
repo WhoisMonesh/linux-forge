@@ -1,7 +1,10 @@
-# Kong Declarative Route: img (kong)
+# [SEV-2 Alert] Kong Declarative Route: img (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: img (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/img.yaml`**.
+Automated health checks flagged **Kong Declarative Route: img (kong)** (`SE238`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/img.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: img-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/kong/routes/img.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: img-svc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/kong/routes/img.yaml` and remediate the faulty directive so **`name: img-svc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

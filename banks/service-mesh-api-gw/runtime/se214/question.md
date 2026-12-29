@@ -1,7 +1,10 @@
-# Kong Declarative Route: db (kong)
+# [Change Request] Kong Declarative Route: db (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: db (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/db.yaml`**.
+Production change ticket **CR-6214** requires bringing **`Kong Declarative Route: db (kong)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/db.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: db-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kong/routes/db.yaml`
+- **Required state:** Must enforce **`name: db-svc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kong/routes/db.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

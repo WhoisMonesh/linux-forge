@@ -1,7 +1,10 @@
-# Istio VirtualService: calc (istio)
+# [Change Request] Istio VirtualService: calc (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: calc (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-calc.yaml`**.
+Production change ticket **CR-7260** requires bringing **`Istio VirtualService: calc (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-calc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`calc.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-calc.yaml`
+- **Required state:** Must enforce **`calc.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-calc.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

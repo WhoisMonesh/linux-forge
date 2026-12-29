@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: core (tmpfiles)
+# [SEV-2 Alert] tmpfiles.d Cleanup Spec: core (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: core (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/core.conf`**.
+Automated health checks flagged **tmpfiles.d Cleanup Spec: core (tmpfiles)** (`RH210`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/core.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/tmpfiles.d/core.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/run/core`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/tmpfiles.d/core.conf` and remediate the faulty directive so **`/run/core`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

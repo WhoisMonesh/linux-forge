@@ -1,7 +1,10 @@
-# Systemd .path Unit: meta (path)
+# [Post-Deploy Regression] Systemd .path Unit: meta (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: meta (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-meta.path`**.
+Following the latest release window, canary verification caught a regression on **Systemd .path Unit: meta (path)** (`RH124`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-meta.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/watch-meta.path`
+- **Expected baseline:** **`PathChanged=/opt/watch/meta`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/watch-meta.path` without replacing the entire file with a stub.
+- Restore **`PathChanged=/opt/watch/meta`** and confirm the configuration parses cleanly.

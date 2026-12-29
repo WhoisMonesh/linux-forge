@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: blob (tmpfiles)
+# [On-Call Handoff] tmpfiles.d Cleanup Spec: blob (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: blob (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/blob.conf`**.
+Previous on-call escalated **tmpfiles.d Cleanup Spec: blob (tmpfiles)** (`RH198`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/blob.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/tmpfiles.d/blob.conf`
+- **Goal:** Ensure **`/run/blob`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/tmpfiles.d/blob.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

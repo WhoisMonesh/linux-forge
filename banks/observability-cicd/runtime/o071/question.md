@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: docs-publish
+# [Compliance Audit Finding] GitHub Actions Workflow: docs-publish
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: docs-publish`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/docs-publish.yml`**.
+Internal security & reliability review raised finding **AUD-9312** for **GitHub Actions Workflow: docs-publish**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/docs-publish.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: docs-publish`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cicd/.github/workflows/docs-publish.yml`
+- **Control requirement:** Configuration must explicitly enforce **`name: docs-publish`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cicd/.github/workflows/docs-publish.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

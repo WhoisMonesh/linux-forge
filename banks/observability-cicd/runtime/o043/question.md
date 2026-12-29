@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: backup-logs
+# [Post-Deploy Regression] Loki Log Shipper Pipeline: backup-logs
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: backup-logs`**. A full configuration file is already staged at **`/opt/logging/backup-logs.yml`**.
+Following the latest release window, canary verification caught a regression on **Loki Log Shipper Pipeline: backup-logs** (`O043`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/backup-logs.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: backup-logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/logging/backup-logs.yml`
+- **Expected baseline:** **`name: backup-logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/logging/backup-logs.yml` without replacing the entire file with a stub.
+- Restore **`name: backup-logs`** and confirm the configuration parses cleanly.

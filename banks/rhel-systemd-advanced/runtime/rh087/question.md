@@ -1,7 +1,10 @@
-# Systemd .path Unit: crm (path)
+# [Change Request] Systemd .path Unit: crm (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: crm (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-crm.path`**.
+Production change ticket **CR-6617** requires bringing **`Systemd .path Unit: crm (path)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-crm.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/watch-crm.path`
+- **Required state:** Must enforce **`PathChanged=/opt/watch/crm`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/watch-crm.path` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

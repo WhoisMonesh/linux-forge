@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: flag (slice)
+# [On-Call Handoff] Systemd .slice Cgroup: flag (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: flag (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-flag.slice`**.
+Previous on-call escalated **Systemd .slice Cgroup: flag (slice)** (`RH162`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-flag.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice flag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/systemd/system/app-flag.slice`
+- **Goal:** Ensure **`Description=Slice flag`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/systemd/system/app-flag.slice` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: hook (tmpfiles)
+# [On-Call Handoff] tmpfiles.d Cleanup Spec: hook (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: hook (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/hook.conf`**.
+Previous on-call escalated **tmpfiles.d Cleanup Spec: hook (tmpfiles)** (`RH234`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/hook.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/tmpfiles.d/hook.conf`
+- **Goal:** Ensure **`/run/hook`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/tmpfiles.d/hook.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

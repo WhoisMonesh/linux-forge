@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: img (slice)
+# [Change Request] Systemd .slice Cgroup: img (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: img (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-img.slice`**.
+Production change ticket **CR-5551** requires bringing **`Systemd .slice Cgroup: img (slice)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-img.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/app-img.slice`
+- **Required state:** Must enforce **`Description=Slice img`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/app-img.slice` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

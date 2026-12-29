@@ -1,7 +1,10 @@
-# Envoy Cluster Config: hr (envoy)
+# [Change Request] Envoy Cluster Config: hr (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: hr (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/hr.yaml`**.
+Production change ticket **CR-6977** requires bringing **`Envoy Cluster Config: hr (envoy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/hr.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: hr_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/envoy/clusters/hr.yaml`
+- **Required state:** Must enforce **`name: hr_cluster`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/envoy/clusters/hr.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

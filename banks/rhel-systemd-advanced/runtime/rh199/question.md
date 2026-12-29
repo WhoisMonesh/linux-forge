@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: boot (tmpfiles)
+# [On-Call Handoff] tmpfiles.d Cleanup Spec: boot (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: boot (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/boot.conf`**.
+Previous on-call escalated **tmpfiles.d Cleanup Spec: boot (tmpfiles)** (`RH199`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/boot.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/tmpfiles.d/boot.conf`
+- **Goal:** Ensure **`/run/boot`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/tmpfiles.d/boot.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

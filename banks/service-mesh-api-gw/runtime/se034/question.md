@@ -1,7 +1,10 @@
-# Istio VirtualService: exp (istio)
+# [Post-Deploy Regression] Istio VirtualService: exp (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: exp (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-exp.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: exp (istio)** (`SE034`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`exp.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-exp.yaml`
+- **Expected baseline:** **`exp.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-exp.yaml` without replacing the entire file with a stub.
+- Restore **`exp.svc.cluster.local`** and confirm the configuration parses cleanly.

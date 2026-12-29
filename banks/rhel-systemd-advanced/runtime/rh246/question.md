@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: map (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: map (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: map (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/map.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: map (tmpfiles)** (`RH246`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/map.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/map.conf`
+- **Expected baseline:** **`/run/map`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/map.conf` without replacing the entire file with a stub.
+- Restore **`/run/map`** and confirm the configuration parses cleanly.

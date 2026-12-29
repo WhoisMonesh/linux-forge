@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: crm (apisix)
+# [SEV-2 Alert] APISIX Upstream Spec: crm (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: crm (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/crm.yaml`**.
+Automated health checks flagged **APISIX Upstream Spec: crm (apisix)** (`SE273`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/crm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: crm-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/apisix/upstreams/crm.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`id: crm-up`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/apisix/upstreams/crm.yaml` and remediate the faulty directive so **`id: crm-up`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

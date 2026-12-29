@@ -1,7 +1,10 @@
-# Systemd .path Unit: acct (path)
+# [SEV-2 Alert] Systemd .path Unit: acct (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: acct (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-acct.path`**.
+Automated health checks flagged **Systemd .path Unit: acct (path)** (`RH063`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-acct.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/acct`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/systemd/system/watch-acct.path`
+- **Symptom:** Service compliance verification failed because the expected setting **`PathChanged=/opt/watch/acct`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/systemd/system/watch-acct.path` and remediate the faulty directive so **`PathChanged=/opt/watch/acct`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

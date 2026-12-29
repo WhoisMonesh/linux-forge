@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: file (tmpfiles)
+# [On-Call Handoff] tmpfiles.d Cleanup Spec: file (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: file (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/file.conf`**.
+Previous on-call escalated **tmpfiles.d Cleanup Spec: file (tmpfiles)** (`RH222`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/file.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/tmpfiles.d/file.conf`
+- **Goal:** Ensure **`/run/file`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/tmpfiles.d/file.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

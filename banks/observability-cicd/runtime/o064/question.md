@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: blue-green-cutover
+# [SEV-2 Alert] GitHub Actions Workflow: blue-green-cutover
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: blue-green-cutover`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/blue-green-cutover.yml`**.
+Automated health checks flagged **GitHub Actions Workflow: blue-green-cutover** (`O064`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/blue-green-cutover.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: blue-green-cutover`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cicd/.github/workflows/blue-green-cutover.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: blue-green-cutover`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cicd/.github/workflows/blue-green-cutover.yml` and remediate the faulty directive so **`name: blue-green-cutover`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

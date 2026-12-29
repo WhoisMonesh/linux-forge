@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: job (slice)
+# [Change Request] Systemd .slice Cgroup: job (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: job (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-job.slice`**.
+Production change ticket **CR-1607** requires bringing **`Systemd .slice Cgroup: job (slice)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-job.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice job`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/app-job.slice`
+- **Required state:** Must enforce **`Description=Slice job`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/app-job.slice` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

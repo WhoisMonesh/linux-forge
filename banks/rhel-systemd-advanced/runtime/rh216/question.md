@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: docs (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: docs (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: docs (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/docs.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: docs (tmpfiles)** (`RH216`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/docs.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/docs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/docs.conf`
+- **Expected baseline:** **`/run/docs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/docs.conf` without replacing the entire file with a stub.
+- Restore **`/run/docs`** and confirm the configuration parses cleanly.

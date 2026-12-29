@@ -1,7 +1,10 @@
-# Envoy Cluster Config: bak (envoy)
+# [Change Request] Envoy Cluster Config: bak (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: bak (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/bak.yaml`**.
+Production change ticket **CR-9529** requires bringing **`Envoy Cluster Config: bak (envoy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bak_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/envoy/clusters/bak.yaml`
+- **Required state:** Must enforce **`name: bak_cluster`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/envoy/clusters/bak.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

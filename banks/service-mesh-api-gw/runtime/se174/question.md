@@ -1,7 +1,10 @@
-# Envoy Cluster Config: iam (envoy)
+# [SEV-2 Alert] Envoy Cluster Config: iam (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: iam (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/iam.yaml`**.
+Automated health checks flagged **Envoy Cluster Config: iam (envoy)** (`SE174`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/iam.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: iam_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/envoy/clusters/iam.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: iam_cluster`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/envoy/clusters/iam.yaml` and remediate the faulty directive so **`name: iam_cluster`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

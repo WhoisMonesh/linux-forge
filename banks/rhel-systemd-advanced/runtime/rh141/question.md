@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: cart (slice)
+# [SEV-2 Alert] Systemd .slice Cgroup: cart (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: cart (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-cart.slice`**.
+Automated health checks flagged **Systemd .slice Cgroup: cart (slice)** (`RH141`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-cart.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice cart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/systemd/system/app-cart.slice`
+- **Symptom:** Service compliance verification failed because the expected setting **`Description=Slice cart`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/systemd/system/app-cart.slice` and remediate the faulty directive so **`Description=Slice cart`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.
