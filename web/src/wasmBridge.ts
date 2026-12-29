@@ -110,7 +110,9 @@ function baseUrl(): string {
 }
 
 async function fetchJSON<T>(rel: string): Promise<T> {
-  const res = await fetch(`${baseUrl()}${rel}`);
+  const v = typeof __LF_COMMIT__ !== "undefined" ? __LF_COMMIT__ : "dev";
+  const sep = rel.includes("?") ? "&" : "?";
+  const res = await fetch(`${baseUrl()}${rel}${sep}v=${encodeURIComponent(v)}`, { cache: "no-store" });
   if (!res.ok) throw new Error(`HTTP ${res.status} loading ${rel}`);
   return (await res.json()) as T;
 }
