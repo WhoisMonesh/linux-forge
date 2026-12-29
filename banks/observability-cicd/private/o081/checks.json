@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/slos/etl-freshness.md",
-    "contains": "LEGACY_DRIFT_O081",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

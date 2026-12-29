@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-img.path
 [Unit]
 Description=Watch img
 [Path]
-LEGACY_DRIFT_RH114
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

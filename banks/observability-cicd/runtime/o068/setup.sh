@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/backup-verify.yml
 ---
 # Production YAML configuration (github-actions-workflow-back | observability-cicd/o068)
-LEGACY_DRIFT_O068
+deprecated_alert_val
 on: [push]
 jobs:
   run:

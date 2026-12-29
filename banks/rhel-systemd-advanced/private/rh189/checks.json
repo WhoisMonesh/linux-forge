@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/alert.conf",
-    "contains": "LEGACY_DRIFT_RH189",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

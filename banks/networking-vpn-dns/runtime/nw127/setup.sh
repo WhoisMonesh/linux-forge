@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/wireguard/wg-theta.conf
 # Track: networking-vpn-dns | Environment: production
 [Interface]
 Address = 10.80.7.1/24
-LEGACY_DRIFT_NW127
+deprecated_net_rule
 PrivateKey = SIMULATED_WG_KEY
 # End of managed configuration (nw127)
 EOF

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-crm.path
 [Unit]
 Description=Watch crm
 [Path]
-LEGACY_DRIFT_RH087
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

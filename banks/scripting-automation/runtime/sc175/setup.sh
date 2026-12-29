@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting oasis.sh"
 set -euo pipefail
 # task: oasis
-LEGACY_DRIFT_SC175
+deprecated_script_val
 log "Completed oasis.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/oasis.sh

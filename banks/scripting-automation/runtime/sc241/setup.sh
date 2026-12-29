@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting alpha.py"
 # task: alpha
-LEGACY_DRIFT_SC241
+deprecated_script_val
 log "Completed alpha.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/alpha.py

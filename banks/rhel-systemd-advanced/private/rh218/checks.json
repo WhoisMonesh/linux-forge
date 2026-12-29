@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/etl.conf",
-    "contains": "LEGACY_DRIFT_RH218",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

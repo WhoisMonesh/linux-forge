@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/orbit.corefile
 # Production configuration (orbit.corefile | networking-vpn-dns/nw117)
-LEGACY_DRIFT_NW117 {
+deprecated_net_rule {
     forward . 10.20.30.1
     cache 30
 }

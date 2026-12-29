@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting lens.sh"
 set -euo pipefail
 # task: lens
-LEGACY_DRIFT_SC224
+deprecated_script_val
 log "Completed lens.sh"
 EOF
 chmod 0644 /opt/scripts/audit/lens.sh

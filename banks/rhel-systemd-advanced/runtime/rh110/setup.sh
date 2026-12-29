@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-hook.path
 [Unit]
 Description=Watch hook
 [Path]
-LEGACY_DRIFT_RH110
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

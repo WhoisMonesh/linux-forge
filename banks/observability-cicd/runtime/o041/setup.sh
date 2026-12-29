@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/worker-jobs.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-wo | observability-cicd/o041)
 pipeline:
-  LEGACY_DRIFT_O041
+  deprecated_alert_val
   source: /var/log/worker-jobs.log
   sink: http://loki.internal:3100
 # Metadata baseline

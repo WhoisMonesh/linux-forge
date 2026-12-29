@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/cdn-edge.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-cd | observability-cicd/o038)
 pipeline:
-  LEGACY_DRIFT_O038
+  deprecated_alert_val
   source: /var/log/cdn-edge.log
   sink: http://loki.internal:3100
 # Metadata baseline

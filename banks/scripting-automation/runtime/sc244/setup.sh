@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting delta.py"
 # task: delta
-LEGACY_DRIFT_SC244
+deprecated_script_val
 log "Completed delta.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/delta.py

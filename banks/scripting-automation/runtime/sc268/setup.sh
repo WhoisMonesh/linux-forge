@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting forge.py"
 # task: forge
-LEGACY_DRIFT_SC268
+deprecated_script_val
 log "Completed forge.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/forge.py

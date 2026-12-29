@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/cdn-cache-hit.md
 <!-- Operational runbook: cdn-cache-hit.md | o085 -->
 # SLO: cdn-cache-hit
 
-- Target: **LEGACY_DRIFT_O085**
+- Target: **deprecated_alert_val**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

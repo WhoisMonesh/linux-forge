@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/omega.corefile",
-    "contains": "LEGACY_DRIFT_NW068",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

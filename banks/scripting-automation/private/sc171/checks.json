@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/logscan/nexus.sh",
-    "contains": "LEGACY_DRIFT_SC171",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

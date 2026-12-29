@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting helix.py"
 # task: helix
-LEGACY_DRIFT_SC274
+deprecated_script_val
 log "Completed helix.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/helix.py

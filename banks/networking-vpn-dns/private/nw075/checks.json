@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/cipher.corefile",
-    "contains": "LEGACY_DRIFT_NW075",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

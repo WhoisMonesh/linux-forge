@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/gamma.corefile
 # Production configuration (gamma.corefile | networking-vpn-dns/nw063)
-LEGACY_DRIFT_NW063 {
+deprecated_net_rule {
     forward . 10.20.30.1
     cache 30
 }

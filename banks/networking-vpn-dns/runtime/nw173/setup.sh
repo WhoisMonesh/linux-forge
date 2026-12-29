@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/wireguard/wg-node.conf
 # Track: networking-vpn-dns | Environment: production
 [Interface]
 Address = 10.80.53.1/24
-LEGACY_DRIFT_NW173
+deprecated_net_rule
 PrivateKey = SIMULATED_WG_KEY
 # End of managed configuration (nw173)
 EOF

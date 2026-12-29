@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/auto.conf",
-    "contains": "LEGACY_DRIFT_RH194",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/system/watch-ha.path",
-    "contains": "LEGACY_DRIFT_RH109",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

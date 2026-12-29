@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting atlas.sh"
 set -euo pipefail
 # task: atlas
-LEGACY_DRIFT_SC190
+deprecated_script_val
 log "Completed atlas.sh"
 EOF
 chmod 0644 /opt/scripts/audit/atlas.sh

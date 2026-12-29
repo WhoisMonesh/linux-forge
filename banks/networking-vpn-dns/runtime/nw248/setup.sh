@@ -3,7 +3,7 @@ mkdir -p /etc/nftables.d
 cat <<'EOF' > /etc/nftables.d/omega.nft
 # Security policy rules (omega.nft | nw248)
 # Compliance baseline: CIS / SOC2
-LEGACY_DRIFT_NW248 {
+table inet old_filter {
     chain input {
         type filter hook input priority 0; policy drop;
         tcp dport 443 accept

@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-crm.slice
 # Systemd unit: app-crm.slice (rh149)
 [Unit]
-LEGACY_DRIFT_RH149
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

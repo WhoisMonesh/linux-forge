@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting cipher.py"
 # task: cipher
-LEGACY_DRIFT_SC255
+deprecated_script_val
 log "Completed cipher.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/cipher.py

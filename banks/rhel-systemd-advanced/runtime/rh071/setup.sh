@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-bak.path
 [Unit]
 Description=Watch bak
 [Path]
-LEGACY_DRIFT_RH071
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

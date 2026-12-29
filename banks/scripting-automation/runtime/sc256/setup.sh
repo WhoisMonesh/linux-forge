@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting cloud.py"
 # task: cloud
-LEGACY_DRIFT_SC256
+deprecated_script_val
 log "Completed cloud.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/cloud.py

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/checkout-trace.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-ch | observability-cicd/o035)
 pipeline:
-  LEGACY_DRIFT_O035
+  deprecated_alert_val
   source: /var/log/checkout-trace.log
   sink: http://loki.internal:3100
 # Metadata baseline

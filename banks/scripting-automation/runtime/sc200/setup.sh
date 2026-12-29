@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting crown.sh"
 set -euo pipefail
 # task: crown
-LEGACY_DRIFT_SC200
+deprecated_script_val
 log "Completed crown.sh"
 EOF
 chmod 0644 /opt/scripts/audit/crown.sh

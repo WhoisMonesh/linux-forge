@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting meteor.py"
 # task: meteor
-LEGACY_DRIFT_SC290
+deprecated_script_val
 log "Completed meteor.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/meteor.py

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nftables.d/matrix.nft",
-    "contains": "LEGACY_DRIFT_NW286",
+    "contains": "table inet old_filter",
     "absent": true
   },
   {

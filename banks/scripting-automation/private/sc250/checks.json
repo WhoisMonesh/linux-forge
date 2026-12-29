@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/pycheck/atlas.py",
-    "contains": "LEGACY_DRIFT_SC250",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

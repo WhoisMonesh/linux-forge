@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting beta.py"
 # task: beta
-LEGACY_DRIFT_SC242
+deprecated_script_val
 log "Completed beta.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/beta.py

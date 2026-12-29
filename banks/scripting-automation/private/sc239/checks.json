@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/oxide.sh",
-    "contains": "LEGACY_DRIFT_SC239",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

@@ -3,6 +3,6 @@ mkdir -p /etc/tmpfiles.d
 cat <<'EOF' > /etc/tmpfiles.d/arch.conf
 # Production configuration: arch.conf (tmpfiles-d-cleanup-spec-arch | rh192)
 # Track: rhel-systemd-advanced | Environment: production
-d LEGACY_DRIFT_RH192 0750 root root 1d
+d deprecated_unit_val 0750 root root 1d
 # End of managed configuration (rh192)
 EOF

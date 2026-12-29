@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-boot.path
 [Unit]
 Description=Watch boot
 [Path]
-LEGACY_DRIFT_RH075
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

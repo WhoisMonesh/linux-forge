@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-comet.conf",
-    "contains": "LEGACY_DRIFT_NW138",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

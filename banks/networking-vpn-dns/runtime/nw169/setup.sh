@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/wireguard/wg-mesh.conf
 # Track: networking-vpn-dns | Environment: production
 [Interface]
 Address = 10.80.49.1/24
-LEGACY_DRIFT_NW169
+deprecated_net_rule
 PrivateKey = SIMULATED_WG_KEY
 # End of managed configuration (nw169)
 EOF

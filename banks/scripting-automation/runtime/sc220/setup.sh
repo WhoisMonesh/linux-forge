@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting kite.sh"
 set -euo pipefail
 # task: kite
-LEGACY_DRIFT_SC220
+deprecated_script_val
 log "Completed kite.sh"
 EOF
 chmod 0644 /opt/scripts/audit/kite.sh

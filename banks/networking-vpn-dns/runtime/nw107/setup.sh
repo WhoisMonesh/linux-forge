@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/meadow.corefile
 # Production configuration (meadow.corefile | networking-vpn-dns/nw107)
-LEGACY_DRIFT_NW107 {
+deprecated_net_rule {
     forward . 10.20.30.1
     cache 30
 }

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting echo.sh"
 set -euo pipefail
 # task: echo
-LEGACY_DRIFT_SC082
+deprecated_script_val
 log "Completed echo.sh"
 EOF
 chmod 0644 /opt/scripts/backup/echo.sh

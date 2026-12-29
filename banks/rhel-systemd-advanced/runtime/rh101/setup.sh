@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-flow.path
 [Unit]
 Description=Watch flow
 [Path]
-LEGACY_DRIFT_RH101
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

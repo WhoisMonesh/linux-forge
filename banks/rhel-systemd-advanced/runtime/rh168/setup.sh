@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-gql.slice
 # Systemd unit: app-gql.slice (rh168)
 [Unit]
-LEGACY_DRIFT_RH168
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

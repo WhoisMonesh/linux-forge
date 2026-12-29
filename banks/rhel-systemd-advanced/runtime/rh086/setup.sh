@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-core.path
 [Unit]
 Description=Watch core
 [Path]
-LEGACY_DRIFT_RH086
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

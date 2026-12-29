@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-fin.path
 [Unit]
 Description=Watch fin
 [Path]
-LEGACY_DRIFT_RH099
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

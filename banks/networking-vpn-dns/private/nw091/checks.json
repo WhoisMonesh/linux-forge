@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/glide.corefile",
-    "contains": "LEGACY_DRIFT_NW091",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-gamma.conf",
-    "contains": "LEGACY_DRIFT_NW123",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

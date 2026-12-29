@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-hr.slice
 # Systemd unit: app-hr.slice (rh173)
 [Unit]
-LEGACY_DRIFT_RH173
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

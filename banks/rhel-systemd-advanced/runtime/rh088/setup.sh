@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-cron.path
 [Unit]
 Description=Watch cron
 [Path]
-LEGACY_DRIFT_RH088
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

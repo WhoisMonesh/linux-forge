@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting iron.py"
 # task: iron
-LEGACY_DRIFT_SC276
+deprecated_script_val
 log "Completed iron.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/iron.py

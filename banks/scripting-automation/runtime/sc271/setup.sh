@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting glide.py"
 # task: glide
-LEGACY_DRIFT_SC271
+deprecated_script_val
 log "Completed glide.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/glide.py

@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-peak.conf",
-    "contains": "LEGACY_DRIFT_NW180",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

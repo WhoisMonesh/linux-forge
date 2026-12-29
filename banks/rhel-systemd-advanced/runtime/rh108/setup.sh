@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-gw.path
 [Unit]
 Description=Watch gw
 [Path]
-LEGACY_DRIFT_RH108
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-edge.path
 [Unit]
 Description=Watch edge
 [Path]
-LEGACY_DRIFT_RH093
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

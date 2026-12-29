@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/billing-trace.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-bi | observability-cicd/o034)
 pipeline:
-  LEGACY_DRIFT_O034
+  deprecated_alert_val
   source: /var/log/billing-trace.log
   sink: http://loki.internal:3100
 # Metadata baseline

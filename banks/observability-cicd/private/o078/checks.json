@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/slos/webhook-delivery.md",
-    "contains": "LEGACY_DRIFT_O078",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

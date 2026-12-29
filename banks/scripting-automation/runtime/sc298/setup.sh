@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting origin.py"
 # task: origin
-LEGACY_DRIFT_SC298
+deprecated_script_val
 log "Completed origin.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/origin.py

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/kite.corefile",
-    "contains": "LEGACY_DRIFT_NW100",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

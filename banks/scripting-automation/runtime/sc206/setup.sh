@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting fiber.sh"
 set -euo pipefail
 # task: fiber
-LEGACY_DRIFT_SC206
+deprecated_script_val
 log "Completed fiber.sh"
 EOF
 chmod 0644 /opt/scripts/audit/fiber.sh

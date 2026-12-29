@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/node.corefile
 # Production configuration (node.corefile | networking-vpn-dns/nw113)
-LEGACY_DRIFT_NW113 {
+deprecated_net_rule {
     forward . 10.20.30.1
     cache 30
 }

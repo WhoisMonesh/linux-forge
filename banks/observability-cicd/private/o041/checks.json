@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/logging/worker-jobs.yml",
-    "contains": "LEGACY_DRIFT_O041",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

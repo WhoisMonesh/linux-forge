@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/kernel-dmesg.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-ke | observability-cicd/o028)
 pipeline:
-  LEGACY_DRIFT_O028
+  deprecated_alert_val
   source: /var/log/kernel-dmesg.log
   sink: http://loki.internal:3100
 # Metadata baseline

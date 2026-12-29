@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-kiosk.path
 [Unit]
 Description=Watch kiosk
 [Path]
-LEGACY_DRIFT_RH119
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

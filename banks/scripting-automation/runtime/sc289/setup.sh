@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting mesh.py"
 # task: mesh
-LEGACY_DRIFT_SC289
+deprecated_script_val
 log "Completed mesh.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/mesh.py

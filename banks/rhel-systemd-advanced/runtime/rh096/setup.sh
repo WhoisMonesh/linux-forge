@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-exp.path
 [Unit]
 Description=Watch exp
 [Path]
-LEGACY_DRIFT_RH096
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

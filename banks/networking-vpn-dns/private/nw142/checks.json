@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-echo.conf",
-    "contains": "LEGACY_DRIFT_NW142",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

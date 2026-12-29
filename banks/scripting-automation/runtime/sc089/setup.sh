@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting frost.sh"
 set -euo pipefail
 # task: frost
-LEGACY_DRIFT_SC089
+deprecated_script_val
 log "Completed frost.sh"
 EOF
 chmod 0644 /opt/scripts/backup/frost.sh

@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/pr-preview.yml
 ---
 # Production YAML configuration (github-actions-workflow-pr-p | observability-cicd/o070)
-LEGACY_DRIFT_O070
+deprecated_alert_val
 on: [push]
 jobs:
   run:

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/terraform-apply.yml",
-    "contains": "LEGACY_DRIFT_O054",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

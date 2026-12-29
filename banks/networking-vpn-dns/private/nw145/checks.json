@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-falcon.conf",
-    "contains": "LEGACY_DRIFT_NW145",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

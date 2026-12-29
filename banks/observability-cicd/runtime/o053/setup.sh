@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/terraform-plan.yml
 ---
 # Production YAML configuration (github-actions-workflow-terr | observability-cicd/o053)
-LEGACY_DRIFT_O053
+deprecated_alert_val
 on: [push]
 jobs:
   run:

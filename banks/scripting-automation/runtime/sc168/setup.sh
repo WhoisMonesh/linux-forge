@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting mercury.sh"
 set -euo pipefail
 # task: mercury
-LEGACY_DRIFT_SC168
+deprecated_script_val
 log "Completed mercury.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/mercury.sh

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting forge.sh"
 set -euo pipefail
 # task: forge
-LEGACY_DRIFT_SC208
+deprecated_script_val
 log "Completed forge.sh"
 EOF
 chmod 0644 /opt/scripts/audit/forge.sh

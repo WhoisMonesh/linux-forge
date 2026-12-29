@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting legacy.sh"
 set -euo pipefail
 # task: legacy
-LEGACY_DRIFT_SC223
+deprecated_script_val
 log "Completed legacy.sh"
 EOF
 chmod 0644 /opt/scripts/audit/legacy.sh

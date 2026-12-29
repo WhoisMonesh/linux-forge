@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/slos/db-write-durability.md",
-    "contains": "LEGACY_DRIFT_O077",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

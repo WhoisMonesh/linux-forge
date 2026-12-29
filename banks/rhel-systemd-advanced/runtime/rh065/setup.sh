@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-alert.path
 [Unit]
 Description=Watch alert
 [Path]
-LEGACY_DRIFT_RH065
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

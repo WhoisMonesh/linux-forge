@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting nexus.py"
 # task: nexus
-LEGACY_DRIFT_SC291
+deprecated_script_val
 log "Completed nexus.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/nexus.py

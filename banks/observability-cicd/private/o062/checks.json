@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/perf-k6.yml",
-    "contains": "LEGACY_DRIFT_O062",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

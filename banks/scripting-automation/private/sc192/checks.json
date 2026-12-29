@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/bridge.sh",
-    "contains": "LEGACY_DRIFT_SC192",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

@@ -1,8 +1,8 @@
 ```bash
-grep -n 'LEGACY_DRIFT_SC298' /opt/scripts/pycheck/origin.py
-sed -i "s|LEGACY_DRIFT_SC298|import sys; print('ok:origin')|g" /opt/scripts/pycheck/origin.py
+grep -n 'deprecated_script_val' /opt/scripts/pycheck/origin.py
+sed -i "s|deprecated_script_val|import sys; print('ok:origin')|g" /opt/scripts/pycheck/origin.py
 chmod +x /opt/scripts/pycheck/origin.py
 ls -l /opt/scripts/pycheck/origin.py && head -n 25 /opt/scripts/pycheck/origin.py
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/scripts/pycheck/origin.py` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC298`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.
+**Root cause & fix:** The pre-staged file `/opt/scripts/pycheck/origin.py` contained a drifted/misconfigured value (`deprecated_script_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

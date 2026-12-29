@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-blob.slice
 # Systemd unit: app-blob.slice (rh136)
 [Unit]
-LEGACY_DRIFT_RH136
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

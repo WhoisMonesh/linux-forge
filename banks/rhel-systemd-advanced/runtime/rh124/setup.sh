@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-meta.path
 [Unit]
 Description=Watch meta
 [Path]
-LEGACY_DRIFT_RH124
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

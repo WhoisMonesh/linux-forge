@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-cms.path
 [Unit]
 Description=Watch cms
 [Path]
-LEGACY_DRIFT_RH085
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

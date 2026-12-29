@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting ember.py"
 # task: ember
-LEGACY_DRIFT_SC264
+deprecated_script_val
 log "Completed ember.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/ember.py

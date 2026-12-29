@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-bridge.conf",
-    "contains": "LEGACY_DRIFT_NW132",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

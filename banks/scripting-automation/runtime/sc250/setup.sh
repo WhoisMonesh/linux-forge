@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting atlas.py"
 # task: atlas
-LEGACY_DRIFT_SC250
+deprecated_script_val
 log "Completed atlas.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/atlas.py

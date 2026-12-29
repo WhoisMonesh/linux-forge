@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting harbor.sh"
 set -euo pipefail
 # task: harbor
-LEGACY_DRIFT_SC153
+deprecated_script_val
 log "Completed harbor.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/harbor.sh

@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-kiosk.slice
 # Systemd unit: app-kiosk.slice (rh181)
 [Unit]
-LEGACY_DRIFT_RH181
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting lantern.py"
 # task: lantern
-LEGACY_DRIFT_SC281
+deprecated_script_val
 log "Completed lantern.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/lantern.py

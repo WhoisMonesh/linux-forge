@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/omega.sh",
-    "contains": "LEGACY_DRIFT_SC188",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

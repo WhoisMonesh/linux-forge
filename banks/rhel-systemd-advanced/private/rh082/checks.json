@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/system/watch-chat.path",
-    "contains": "LEGACY_DRIFT_RH082",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

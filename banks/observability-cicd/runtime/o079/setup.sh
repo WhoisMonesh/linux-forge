@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/email-dispatch.md
 <!-- Operational runbook: email-dispatch.md | o079 -->
 # SLO: email-dispatch
 
-- Target: **LEGACY_DRIFT_O079**
+- Target: **deprecated_alert_val**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

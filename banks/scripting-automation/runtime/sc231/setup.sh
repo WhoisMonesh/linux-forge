@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting nexus.sh"
 set -euo pipefail
 # task: nexus
-LEGACY_DRIFT_SC231
+deprecated_script_val
 log "Completed nexus.sh"
 EOF
 chmod 0644 /opt/scripts/audit/nexus.sh

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting cedar.py"
 # task: cedar
-LEGACY_DRIFT_SC254
+deprecated_script_val
 log "Completed cedar.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/cedar.py

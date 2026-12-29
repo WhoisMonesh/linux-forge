@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/python-pytest.yml
 ---
 # Production YAML configuration (github-actions-workflow-pyth | observability-cicd/o048)
-LEGACY_DRIFT_O048
+deprecated_alert_val
 on: [push]
 jobs:
   run:

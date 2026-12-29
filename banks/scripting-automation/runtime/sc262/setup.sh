@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting echo.py"
 # task: echo
-LEGACY_DRIFT_SC262
+deprecated_script_val
 log "Completed echo.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/echo.py

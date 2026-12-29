@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-auto.path
 [Unit]
 Description=Watch auto
 [Path]
-LEGACY_DRIFT_RH070
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

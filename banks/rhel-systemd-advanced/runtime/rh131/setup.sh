@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-auth.slice
 # Systemd unit: app-auth.slice (rh131)
 [Unit]
-LEGACY_DRIFT_RH131
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

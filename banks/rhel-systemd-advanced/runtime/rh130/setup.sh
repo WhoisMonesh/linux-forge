@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-arch.slice
 # Systemd unit: app-arch.slice (rh130)
 [Unit]
-LEGACY_DRIFT_RH130
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

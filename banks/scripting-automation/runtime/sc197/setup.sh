@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting cobalt.sh"
 set -euo pipefail
 # task: cobalt
-LEGACY_DRIFT_SC197
+deprecated_script_val
 log "Completed cobalt.sh"
 EOF
 chmod 0644 /opt/scripts/audit/cobalt.sh

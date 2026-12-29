@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting harbor.py"
 # task: harbor
-LEGACY_DRIFT_SC273
+deprecated_script_val
 log "Completed harbor.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/harbor.py

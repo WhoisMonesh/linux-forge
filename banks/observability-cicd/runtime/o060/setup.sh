@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/sbom-syft.yml
 ---
 # Production YAML configuration (github-actions-workflow-sbom | observability-cicd/o060)
-LEGACY_DRIFT_O060
+deprecated_alert_val
 on: [push]
 jobs:
   run:

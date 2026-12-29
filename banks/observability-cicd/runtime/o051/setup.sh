@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/docker-buildx.yml
 ---
 # Production YAML configuration (github-actions-workflow-dock | observability-cicd/o051)
-LEGACY_DRIFT_O051
+deprecated_alert_val
 on: [push]
 jobs:
   run:

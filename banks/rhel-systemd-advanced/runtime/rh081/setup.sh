@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-cert.path
 [Unit]
 Description=Watch cert
 [Path]
-LEGACY_DRIFT_RH081
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

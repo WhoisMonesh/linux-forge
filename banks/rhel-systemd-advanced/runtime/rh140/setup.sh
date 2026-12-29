@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-calc.slice
 # Systemd unit: app-calc.slice (rh140)
 [Unit]
-LEGACY_DRIFT_RH140
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/system/watch-iam.path",
-    "contains": "LEGACY_DRIFT_RH112",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

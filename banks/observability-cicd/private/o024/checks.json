@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/logging/nginx-access.yml",
-    "contains": "LEGACY_DRIFT_O024",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

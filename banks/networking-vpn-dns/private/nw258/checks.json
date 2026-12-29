@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nftables.d/comet.nft",
-    "contains": "LEGACY_DRIFT_NW258",
+    "contains": "table inet old_filter",
     "absent": true
   },
   {

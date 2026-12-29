@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/wireguard/wg-granite.conf
 # Track: networking-vpn-dns | Environment: production
 [Interface]
 Address = 10.80.32.1/24
-LEGACY_DRIFT_NW152
+deprecated_net_rule
 PrivateKey = SIMULATED_WG_KEY
 # End of managed configuration (nw152)
 EOF

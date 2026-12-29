@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting crown.py"
 # task: crown
-LEGACY_DRIFT_SC260
+deprecated_script_val
 log "Completed crown.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/crown.py

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-fw.path
 [Unit]
 Description=Watch fw
 [Path]
-LEGACY_DRIFT_RH103
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

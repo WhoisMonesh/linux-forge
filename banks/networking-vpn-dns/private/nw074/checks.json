@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/cedar.corefile",
-    "contains": "LEGACY_DRIFT_NW074",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

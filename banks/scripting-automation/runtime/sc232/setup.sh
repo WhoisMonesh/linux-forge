@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting nimbus.sh"
 set -euo pipefail
 # task: nimbus
-LEGACY_DRIFT_SC232
+deprecated_script_val
 log "Completed nimbus.sh"
 EOF
 chmod 0644 /opt/scripts/audit/nimbus.sh

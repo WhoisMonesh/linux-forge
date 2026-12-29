@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-docs.slice
 # Systemd unit: app-docs.slice (rh154)
 [Unit]
-LEGACY_DRIFT_RH154
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

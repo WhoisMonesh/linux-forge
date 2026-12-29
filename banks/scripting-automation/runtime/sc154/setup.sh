@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting helix.sh"
 set -euo pipefail
 # task: helix
-LEGACY_DRIFT_SC154
+deprecated_script_val
 log "Completed helix.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/helix.sh

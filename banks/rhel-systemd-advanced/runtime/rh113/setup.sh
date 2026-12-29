@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-idx.path
 [Unit]
 Description=Watch idx
 [Path]
-LEGACY_DRIFT_RH113
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

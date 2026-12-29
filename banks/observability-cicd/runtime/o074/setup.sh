@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/checkout-availability.md
 <!-- Operational runbook: checkout-availability.md | o074 -->
 # SLO: checkout-availability
 
-- Target: **LEGACY_DRIFT_O074**
+- Target: **deprecated_alert_val**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

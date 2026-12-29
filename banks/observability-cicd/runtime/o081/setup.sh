@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/etl-freshness.md
 <!-- Operational runbook: etl-freshness.md | o081 -->
 # SLO: etl-freshness
 
-- Target: **LEGACY_DRIFT_O081**
+- Target: **deprecated_alert_val**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

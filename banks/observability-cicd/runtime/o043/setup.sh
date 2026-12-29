@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/backup-logs.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-ba | observability-cicd/o043)
 pipeline:
-  LEGACY_DRIFT_O043
+  deprecated_alert_val
   source: /var/log/backup-logs.log
   sink: http://loki.internal:3100
 # Metadata baseline

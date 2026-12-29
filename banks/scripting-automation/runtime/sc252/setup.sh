@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting bridge.py"
 # task: bridge
-LEGACY_DRIFT_SC252
+deprecated_script_val
 log "Completed bridge.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/bridge.py

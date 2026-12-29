@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting beacon.py"
 # task: beacon
-LEGACY_DRIFT_SC251
+deprecated_script_val
 log "Completed beacon.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/beacon.py

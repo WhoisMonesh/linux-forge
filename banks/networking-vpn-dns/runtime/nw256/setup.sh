@@ -3,7 +3,7 @@ mkdir -p /etc/nftables.d
 cat <<'EOF' > /etc/nftables.d/cloud.nft
 # Security policy rules (cloud.nft | nw256)
 # Compliance baseline: CIS / SOC2
-LEGACY_DRIFT_NW256 {
+table inet old_filter {
     chain input {
         type filter hook input priority 0; policy drop;
         tcp dport 443 accept

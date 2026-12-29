@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting peak.sh"
 set -euo pipefail
 # task: peak
-LEGACY_DRIFT_SC120
+deprecated_script_val
 log "Completed peak.sh"
 EOF
 chmod 0644 /opt/scripts/backup/peak.sh

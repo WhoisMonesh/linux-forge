@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/wireguard/wg-meadow.conf
 # Track: networking-vpn-dns | Environment: production
 [Interface]
 Address = 10.80.47.1/24
-LEGACY_DRIFT_NW167
+deprecated_net_rule
 PrivateKey = SIMULATED_WG_KEY
 # End of managed configuration (nw167)
 EOF

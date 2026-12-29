@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting horizon.sh"
 set -euo pipefail
 # task: horizon
-LEGACY_DRIFT_SC215
+deprecated_script_val
 log "Completed horizon.sh"
 EOF
 chmod 0644 /opt/scripts/audit/horizon.sh

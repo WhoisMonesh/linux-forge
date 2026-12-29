@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-grpc.path
 [Unit]
 Description=Watch grpc
 [Path]
-LEGACY_DRIFT_RH107
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

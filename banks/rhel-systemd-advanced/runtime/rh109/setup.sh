@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-ha.path
 [Unit]
 Description=Watch ha
 [Path]
-LEGACY_DRIFT_RH109
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

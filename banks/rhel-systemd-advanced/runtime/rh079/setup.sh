@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-cart.path
 [Unit]
 Description=Watch cart
 [Path]
-LEGACY_DRIFT_RH079
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

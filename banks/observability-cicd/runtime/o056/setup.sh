@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/helm-release.yml
 ---
 # Production YAML configuration (github-actions-workflow-helm | observability-cicd/o056)
-LEGACY_DRIFT_O056
+deprecated_alert_val
 on: [push]
 jobs:
   run:

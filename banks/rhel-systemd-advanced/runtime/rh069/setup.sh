@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-auth.path
 [Unit]
 Description=Watch auth
 [Path]
-LEGACY_DRIFT_RH069
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

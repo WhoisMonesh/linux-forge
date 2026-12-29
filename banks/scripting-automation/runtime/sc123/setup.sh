@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting gamma.sh"
 set -euo pipefail
 # task: gamma
-LEGACY_DRIFT_SC123
+deprecated_script_val
 log "Completed gamma.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/gamma.sh

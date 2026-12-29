@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting mesh.sh"
 set -euo pipefail
 # task: mesh
-LEGACY_DRIFT_SC169
+deprecated_script_val
 log "Completed mesh.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/mesh.sh

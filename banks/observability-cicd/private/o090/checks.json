@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/slos/change-fail-rate.md",
-    "contains": "LEGACY_DRIFT_O090",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting node.sh"
 set -euo pipefail
 # task: node
-LEGACY_DRIFT_SC233
+deprecated_script_val
 log "Completed node.sh"
 EOF
 chmod 0644 /opt/scripts/audit/node.sh

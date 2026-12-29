@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting nova.py"
 # task: nova
-LEGACY_DRIFT_SC294
+deprecated_script_val
 log "Completed nova.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/nova.py

@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-legacy.conf",
-    "contains": "LEGACY_DRIFT_NW163",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {
