@@ -9,7 +9,6 @@ import (
 	"path/filepath"
 	"strings"
 	"sync"
-	"syscall"
 	"time"
 )
 
@@ -289,7 +288,7 @@ func (m *Manager) Apply() ApplyResult {
 	}
 	go func() {
 		time.Sleep(600 * time.Millisecond)
-		_ = syscall.Exec(bin, os.Args, os.Environ())
+		restartSelf(bin)
 	}()
 	return ApplyResult{
 		OK:           true,
