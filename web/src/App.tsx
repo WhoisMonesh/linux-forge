@@ -1057,6 +1057,29 @@ export function App() {
             </div>
           </div>
         )}
+
+        {fileModal && (
+          <FileEditorModal
+            file={fileModal}
+            onClose={() => setFileModal(null)}
+            onToast={setToast}
+            onSaved={(p, content, lines) => {
+              setFileModal({ path: p, content, lines });
+              api.systemFiles().then((r) => setLabFiles(r.files || [])).catch(() => {});
+            }}
+            onRecheck={
+              qDetail
+                ? () => {
+                    api.checkOne(qDetail.id).then((r) => {
+                      setLiveCheck(r);
+                      setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
+                      setToast(`Re-checked ${qDetail.id}: ${r.verdict.toUpperCase()} (${r.earned}/${r.total})`);
+                    });
+                  }
+                : undefined
+            }
+          />
+        )}
       </div>
     );
   }
