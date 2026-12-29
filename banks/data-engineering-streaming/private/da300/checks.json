@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/debezium/img.json",
-    "contains": "LEGACY_DRIFT_DA300",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

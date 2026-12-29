@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_DA053' /opt/data/airflow/dags/ing_dag.py
-sed -i 's|LEGACY_DRIFT_DA053|ing_pipeline|g' /opt/data/airflow/dags/ing_dag.py
+grep -n 'old_pipeline_dag' /opt/data/airflow/dags/ing_dag.py
+sed -i 's|old_pipeline_dag|ing_pipeline|g' /opt/data/airflow/dags/ing_dag.py
 head -n 30 /opt/data/airflow/dags/ing_dag.py
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/data/airflow/dags/ing_dag.py` contained a drifted/misconfigured value (`LEGACY_DRIFT_DA053`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/data/airflow/dags/ing_dag.py` contained a drifted/misconfigured value (`old_pipeline_dag`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

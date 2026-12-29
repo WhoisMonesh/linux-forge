@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/flag.json
 {
-  "name": "LEGACY_DRIFT_DA286",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "flag",
     "table.include.list": "public.flag"

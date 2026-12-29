@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/finops/git.yaml",
-    "contains": "LEGACY_DRIFT_FI291",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

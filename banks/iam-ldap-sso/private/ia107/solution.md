@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_IA107' /etc/krb5.conf.d/grpc.conf
-sed -i 's|LEGACY_DRIFT_IA107|GRPC.INTERNAL|g' /etc/krb5.conf.d/grpc.conf
+grep -n 'cn=old_entry' /etc/krb5.conf.d/grpc.conf
+sed -i 's|cn=old_entry|GRPC.INTERNAL|g' /etc/krb5.conf.d/grpc.conf
 cat /etc/krb5.conf.d/grpc.conf
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/krb5.conf.d/grpc.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_IA107`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/krb5.conf.d/grpc.conf` contained a drifted/misconfigured value (`cn=old_entry`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

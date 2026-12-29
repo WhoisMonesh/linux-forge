@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/crossplane/edge.yaml",
-    "contains": "LEGACY_DRIFT_FI093",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/acct.conf",
-    "contains": "legacy_group_ia125",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

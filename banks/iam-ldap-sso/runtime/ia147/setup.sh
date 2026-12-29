@@ -3,7 +3,7 @@ mkdir -p /etc/sssd/conf.d
 cat <<'EOF' > /etc/sssd/conf.d/cms.conf
 # Production configuration: cms.conf (sssd-domain-profile-cms-sssd | ia147)
 # Track: iam-ldap-sso | Environment: production
-legacy_group_ia147
+unassigned_inv_group
 id_provider = ldap
 auth_provider = krb5
 # End of managed configuration (ia147)

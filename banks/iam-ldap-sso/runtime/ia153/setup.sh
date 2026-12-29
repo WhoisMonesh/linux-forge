@@ -3,7 +3,7 @@ mkdir -p /etc/sssd/conf.d
 cat <<'EOF' > /etc/sssd/conf.d/dns.conf
 # Production configuration: dns.conf (sssd-domain-profile-dns-sssd | ia153)
 # Track: iam-ldap-sso | Environment: production
-legacy_group_ia153
+unassigned_inv_group
 id_provider = ldap
 auth_provider = krb5
 # End of managed configuration (ia153)

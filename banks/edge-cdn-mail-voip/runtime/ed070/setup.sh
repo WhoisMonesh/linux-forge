@@ -3,7 +3,7 @@ mkdir -p /etc/dovecot/conf.d
 cat <<'EOF' > /etc/dovecot/conf.d/90-auto.conf
 # Production configuration: 90-auto.conf (dovecot-mailbox-config-auto- | ed070)
 # Track: edge-cdn-mail-voip | Environment: production
-LEGACY_DRIFT_ED070 {
+old_relay_target {
   prefix = auto/
   mailbox Sent { auto = subscribe }
 }

@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/hook.json
 {
-  "name": "LEGACY_DRIFT_DA296",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "hook",
     "table.include.list": "public.hook"

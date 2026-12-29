@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/mesh.json
 {
-  "name": "LEGACY_DRIFT_DA309",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "mesh",
     "table.include.list": "public.mesh"

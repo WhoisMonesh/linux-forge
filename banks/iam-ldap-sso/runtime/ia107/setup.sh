@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/grpc.conf
 # Production configuration: grpc.conf (kerberos-realm-config-grpc-k | ia107)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA107 = {
+  cn=old_entry = {
     kdc = kdc.grpc.internal
   }
 # End of managed configuration (ia107)

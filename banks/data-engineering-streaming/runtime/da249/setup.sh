@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/acct.json
 {
-  "name": "LEGACY_DRIFT_DA249",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "acct",
     "table.include.list": "public.acct"

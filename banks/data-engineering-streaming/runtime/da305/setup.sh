@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/kiosk.json
 {
-  "name": "LEGACY_DRIFT_DA305",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "kiosk",
     "table.include.list": "public.kiosk"

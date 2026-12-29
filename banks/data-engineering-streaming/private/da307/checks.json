@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/debezium/mail.json",
-    "contains": "LEGACY_DRIFT_DA307",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/dbt/models/acct.sql",
-    "contains": "LEGACY_DRIFT_DA125",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

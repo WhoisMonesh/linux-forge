@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_FI284' /opt/idp/finops/file.yaml
-sed -i 's|LEGACY_DRIFT_FI284|team: file|g' /opt/idp/finops/file.yaml
+grep -n 'deprecated_policy_val' /opt/idp/finops/file.yaml
+sed -i 's|deprecated_policy_val|team: file|g' /opt/idp/finops/file.yaml
 cat /opt/idp/finops/file.yaml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/idp/finops/file.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_FI284`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/idp/finops/file.yaml` contained a drifted/misconfigured value (`deprecated_policy_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

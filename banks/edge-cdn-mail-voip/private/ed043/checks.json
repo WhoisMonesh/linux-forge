@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/postfix/maps/git.cf",
-    "contains": "LEGACY_DRIFT_ED043",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

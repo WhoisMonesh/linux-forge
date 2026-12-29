@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/cms.json
 {
-  "name": "LEGACY_DRIFT_DA271",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "cms",
     "table.include.list": "public.cms"

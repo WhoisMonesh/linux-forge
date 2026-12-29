@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/cloudflared/conf.d/geo.yml",
-    "contains": "LEGACY_DRIFT_ED228",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

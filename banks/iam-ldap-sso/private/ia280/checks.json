@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/pam.d/custom-etl",
-    "contains": "LEGACY_DRIFT_IA280",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/flow.conf
 # Production configuration: flow.conf (kerberos-realm-config-flow-k | ia101)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA101 = {
+  cn=old_entry = {
     kdc = kdc.flow.internal
   }
 # End of managed configuration (ia101)

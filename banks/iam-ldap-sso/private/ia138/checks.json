@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/bus.conf",
-    "contains": "legacy_group_ia138",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

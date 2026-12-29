@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/hr.json
 {
-  "name": "LEGACY_DRIFT_DA297",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "hr",
     "table.include.list": "public.hr"

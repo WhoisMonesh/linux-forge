@@ -5,6 +5,6 @@ cat <<'EOF' > /opt/data/dbt/models/crm.sql
 -- Environment: production
 BEGIN;
 {{ config(materialized='table') }}
-SELECT * FROM LEGACY_DRIFT_DA149;
+SELECT * FROM old_pipeline_dag;
 COMMIT;
 EOF

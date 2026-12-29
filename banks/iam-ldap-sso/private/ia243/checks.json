@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/keycloak/clients/kiosk.json",
-    "contains": "LEGACY_DRIFT_IA243",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

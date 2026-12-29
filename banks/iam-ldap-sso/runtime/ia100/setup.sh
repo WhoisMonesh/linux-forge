@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/flag.conf
 # Production configuration: flag.conf (kerberos-realm-config-flag-k | ia100)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA100 = {
+  cn=old_entry = {
     kdc = kdc.flag.internal
   }
 # End of managed configuration (ia100)

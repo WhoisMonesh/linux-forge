@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting run-mail.sh"
-echo spark-submit LEGACY_DRIFT_DA121 /opt/jobs/mail.py
+echo spark-submit old_pipeline_dag /opt/jobs/mail.py
 log "Completed run-mail.sh"
 EOF
 chmod 0644 /opt/data/spark/run-mail.sh

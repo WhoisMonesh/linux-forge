@@ -3,7 +3,7 @@ mkdir -p /opt/idp/finops
 cat <<'EOF' > /opt/idp/finops/geo.yaml
 ---
 # Production YAML configuration (finops-budget-policy-geo-fin | finops-platform-idp/fi290)
-LEGACY_DRIFT_FI290
+deprecated_policy_val
 monthly_budget_usd: 21000
 alert_threshold_pct: 80
 # Metadata baseline

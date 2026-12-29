@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/airflow/dags/meta_dag.py",
-    "contains": "LEGACY_DRIFT_DA062",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/ldap/ldif/geo.ldif",
-    "contains": "LEGACY_DRIFT_IA042",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

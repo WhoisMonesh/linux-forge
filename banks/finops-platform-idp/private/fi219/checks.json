@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/karpenter/evt.yaml",
-    "contains": "LEGACY_DRIFT_FI219",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

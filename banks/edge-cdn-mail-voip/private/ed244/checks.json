@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/cloudflared/conf.d/log.yml",
-    "contains": "LEGACY_DRIFT_ED244",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

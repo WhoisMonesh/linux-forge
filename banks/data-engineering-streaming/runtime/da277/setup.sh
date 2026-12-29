@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/dns.json
 {
-  "name": "LEGACY_DRIFT_DA277",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "dns",
     "table.include.list": "public.dns"

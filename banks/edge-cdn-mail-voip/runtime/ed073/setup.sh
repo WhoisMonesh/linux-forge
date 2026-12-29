@@ -3,7 +3,7 @@ mkdir -p /etc/dovecot/conf.d
 cat <<'EOF' > /etc/dovecot/conf.d/90-bill.conf
 # Production configuration: 90-bill.conf (dovecot-mailbox-config-bill- | ed073)
 # Track: edge-cdn-mail-voip | Environment: production
-LEGACY_DRIFT_ED073 {
+old_relay_target {
   prefix = bill/
   mailbox Sent { auto = subscribe }
 }

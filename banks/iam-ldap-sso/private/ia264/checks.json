@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/pam.d/custom-calc",
-    "contains": "LEGACY_DRIFT_IA264",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

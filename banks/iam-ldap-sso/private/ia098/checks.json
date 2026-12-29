@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/krb5.conf.d/file.conf",
-    "contains": "LEGACY_DRIFT_IA098",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

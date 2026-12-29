@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/pam.d/custom-img",
-    "contains": "LEGACY_DRIFT_IA300",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

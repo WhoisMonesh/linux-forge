@@ -3,7 +3,7 @@ mkdir -p /etc/sssd/conf.d
 cat <<'EOF' > /etc/sssd/conf.d/calc.conf
 # Production configuration: calc.conf (sssd-domain-profile-calc-sss | ia140)
 # Track: iam-ldap-sso | Environment: production
-legacy_group_ia140
+unassigned_inv_group
 id_provider = ldap
 auth_provider = krb5
 # End of managed configuration (ia140)

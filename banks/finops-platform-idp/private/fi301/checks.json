@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/finops/ing.yaml",
-    "contains": "LEGACY_DRIFT_FI301",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

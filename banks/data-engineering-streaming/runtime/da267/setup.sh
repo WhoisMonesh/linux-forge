@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/cert.json
 {
-  "name": "LEGACY_DRIFT_DA267",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "cert",
     "table.include.list": "public.cert"

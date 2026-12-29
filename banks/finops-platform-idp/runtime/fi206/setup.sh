@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/karpenter/chat.yaml
 apiVersion: karpenter.sh/v1
 kind: NodePool
 metadata:
-  LEGACY_DRIFT_FI206
+  deprecated_policy_val
 spec:
   limits:
     cpu: "100"

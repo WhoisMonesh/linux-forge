@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/squid/conf.d/bus.conf",
-    "contains": "LEGACY_DRIFT_ED138",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

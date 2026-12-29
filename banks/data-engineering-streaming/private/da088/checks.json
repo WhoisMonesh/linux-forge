@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/spark/run-cron.sh",
-    "contains": "LEGACY_DRIFT_DA088",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

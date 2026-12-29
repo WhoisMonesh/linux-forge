@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/postfix/maps/bus.cf",
-    "contains": "LEGACY_DRIFT_ED014",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

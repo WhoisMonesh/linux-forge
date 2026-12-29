@@ -1,8 +1,8 @@
 ```bash
-grep -n 'LEGACY_DRIFT_DA109' /opt/data/spark/run-ha.sh
-sed -i 's|LEGACY_DRIFT_DA109|--name ha-job|g' /opt/data/spark/run-ha.sh
+grep -n 'old_pipeline_dag' /opt/data/spark/run-ha.sh
+sed -i 's|old_pipeline_dag|--name ha-job|g' /opt/data/spark/run-ha.sh
 chmod +x /opt/data/spark/run-ha.sh
 ls -l /opt/data/spark/run-ha.sh && head -n 25 /opt/data/spark/run-ha.sh
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/data/spark/run-ha.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_DA109`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.
+**Root cause & fix:** The pre-staged file `/opt/data/spark/run-ha.sh` contained a drifted/misconfigured value (`old_pipeline_dag`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

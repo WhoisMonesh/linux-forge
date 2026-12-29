@@ -4,6 +4,6 @@ cat <<'EOF' > /opt/data/clickhouse/iam.sql
 -- Managed SQL migration / policy (iam.sql | da236)
 -- Environment: production
 BEGIN;
-CREATE TABLE IF NOT EXISTS LEGACY_DRIFT_DA236 (ts DateTime, msg String) ENGINE = MergeTree() ORDER BY ts;
+CREATE TABLE IF NOT EXISTS old_pipeline_dag (ts DateTime, msg String) ENGINE = MergeTree() ORDER BY ts;
 COMMIT;
 EOF

@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/gql.json
 {
-  "name": "LEGACY_DRIFT_DA292",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "gql",
     "table.include.list": "public.gql"

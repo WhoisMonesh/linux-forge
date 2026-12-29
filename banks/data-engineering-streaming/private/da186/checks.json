@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/dbt/models/meta.sql",
-    "contains": "LEGACY_DRIFT_DA186",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

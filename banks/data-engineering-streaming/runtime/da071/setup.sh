@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting run-bak.sh"
-echo spark-submit LEGACY_DRIFT_DA071 /opt/jobs/bak.py
+echo spark-submit old_pipeline_dag /opt/jobs/bak.py
 log "Completed run-bak.sh"
 EOF
 chmod 0644 /opt/data/spark/run-bak.sh

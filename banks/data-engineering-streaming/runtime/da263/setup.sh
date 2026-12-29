@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/cache.json
 {
-  "name": "LEGACY_DRIFT_DA263",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "cache",
     "table.include.list": "public.cache"

@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/arch.json
 {
-  "name": "LEGACY_DRIFT_DA254",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "arch",
     "table.include.list": "public.arch"

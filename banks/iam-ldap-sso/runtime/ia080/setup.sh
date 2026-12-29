@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/cdn.conf
 # Production configuration: cdn.conf (kerberos-realm-config-cdn-kr | ia080)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA080 = {
+  cn=old_entry = {
     kdc = kdc.cdn.internal
   }
 # End of managed configuration (ia080)

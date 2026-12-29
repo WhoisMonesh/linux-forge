@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/fed.conf
 # Production configuration: fed.conf (kerberos-realm-config-fed-kr | ia097)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA097 = {
+  cn=old_entry = {
     kdc = kdc.fed.internal
   }
 # End of managed configuration (ia097)

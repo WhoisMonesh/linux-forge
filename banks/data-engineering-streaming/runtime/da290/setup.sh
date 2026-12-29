@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/geo.json
 {
-  "name": "LEGACY_DRIFT_DA290",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "geo",
     "table.include.list": "public.geo"

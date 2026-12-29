@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/auth.conf
 # Production configuration: auth.conf (kerberos-realm-config-auth-k | ia069)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA069 = {
+  cn=old_entry = {
     kdc = kdc.auth.internal
   }
 # End of managed configuration (ia069)

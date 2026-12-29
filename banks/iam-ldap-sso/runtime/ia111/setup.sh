@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/hr.conf
 # Production configuration: hr.conf (kerberos-realm-config-hr-krb | ia111)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA111 = {
+  cn=old_entry = {
     kdc = kdc.hr.internal
   }
 # End of managed configuration (ia111)

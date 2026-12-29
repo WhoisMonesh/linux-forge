@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_ED208' /etc/cloudflared/conf.d/cli.yml
-sed -i 's|LEGACY_DRIFT_ED208|cli.edge.example.com|g' /etc/cloudflared/conf.d/cli.yml
+grep -n 'old_relay_target' /etc/cloudflared/conf.d/cli.yml
+sed -i 's|old_relay_target|cli.edge.example.com|g' /etc/cloudflared/conf.d/cli.yml
 cat /etc/cloudflared/conf.d/cli.yml
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/cloudflared/conf.d/cli.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED208`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/cloudflared/conf.d/cli.yml` contained a drifted/misconfigured value (`old_relay_target`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/pam.d/custom-acct",
-    "contains": "LEGACY_DRIFT_IA249",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

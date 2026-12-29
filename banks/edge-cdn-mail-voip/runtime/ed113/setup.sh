@@ -3,7 +3,7 @@ mkdir -p /etc/dovecot/conf.d
 cat <<'EOF' > /etc/dovecot/conf.d/90-idx.conf
 # Production configuration: 90-idx.conf (dovecot-mailbox-config-idx-d | ed113)
 # Track: edge-cdn-mail-voip | Environment: production
-LEGACY_DRIFT_ED113 {
+old_relay_target {
   prefix = idx/
   mailbox Sent { auto = subscribe }
 }

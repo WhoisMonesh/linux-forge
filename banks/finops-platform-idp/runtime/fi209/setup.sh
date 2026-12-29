@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/karpenter/cms.yaml
 apiVersion: karpenter.sh/v1
 kind: NodePool
 metadata:
-  LEGACY_DRIFT_FI209
+  deprecated_policy_val
 spec:
   limits:
     cpu: "100"

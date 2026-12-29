@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting run-hr.sh"
-echo spark-submit LEGACY_DRIFT_DA111 /opt/jobs/hr.py
+echo spark-submit old_pipeline_dag /opt/jobs/hr.py
 log "Completed run-hr.sh"
 EOF
 chmod 0644 /opt/data/spark/run-hr.sh

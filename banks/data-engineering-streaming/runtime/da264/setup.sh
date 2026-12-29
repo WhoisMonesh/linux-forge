@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/calc.json
 {
-  "name": "LEGACY_DRIFT_DA264",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "calc",
     "table.include.list": "public.calc"

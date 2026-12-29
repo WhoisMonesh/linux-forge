@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/log.json
 {
-  "name": "LEGACY_DRIFT_DA306",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "log",
     "table.include.list": "public.log"
