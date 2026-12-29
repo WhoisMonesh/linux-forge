@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T077 {
+module "deprecated_mod" {
   source = "./modules/sqs_queue"
   env    = var.environment
 }

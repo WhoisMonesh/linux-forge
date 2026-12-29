@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-oauth.service
 # Systemd unit: tomcat-oauth.service (tc298)
 [Unit]
-LEGACY_DRIFT_TC298
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

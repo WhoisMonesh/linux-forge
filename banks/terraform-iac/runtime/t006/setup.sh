@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t006 {
+resource "aws_route_table" "deprecated_old" {
   vpc_id = aws_vpc.main.id
 }
 EOF

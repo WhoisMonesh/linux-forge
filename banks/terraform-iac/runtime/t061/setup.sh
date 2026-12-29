@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T061 {
+module "deprecated_mod" {
   source = "./modules/vpc"
   env    = var.environment
 }

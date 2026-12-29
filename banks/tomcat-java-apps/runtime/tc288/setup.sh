@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-legal.service
 # Systemd unit: tomcat-legal.service (tc288)
 [Unit]
-LEGACY_DRIFT_TC288
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

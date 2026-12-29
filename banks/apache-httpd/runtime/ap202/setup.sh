@@ -8,7 +8,7 @@ cat <<'EOF' > /etc/apache2/conf-available/rewrite-downloads.conf
     # Managed config for apache-rewrite-http-to-https
     RewriteEngine On
     RewriteCond %{HTTP_HOST} ^downloads\.corp\.internal$
-    RewriteRule ^/(.*)$ LEGACY_DRIFT_AP202$1 [R=301,L]
+    RewriteRule ^/(.*)$ old_apache_directive$1 [R=301,L]
 </VirtualHost>
 
 # Security headers & access logging baseline

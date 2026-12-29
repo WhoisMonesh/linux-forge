@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-events.service
 # Systemd unit: tomcat-events.service (tc265)
 [Unit]
-LEGACY_DRIFT_TC265
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

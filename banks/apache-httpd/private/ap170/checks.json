@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apache2/sites-available/loyalty-ssl.conf",
-    "contains": "LEGACY_DRIFT_AP170",
+    "contains": "SSLProtocol TLSv1 SSLv3",
     "absent": true
   },
   {

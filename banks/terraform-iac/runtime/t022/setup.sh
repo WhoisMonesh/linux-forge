@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t022 {
+resource "aws_iam_role" "deprecated_old" {
   name = "ci-deploy-role"
 }
 EOF

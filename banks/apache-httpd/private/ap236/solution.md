@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_AP236' /etc/apache2/conf-available/rewrite-mobile.conf
-sed -i 's|LEGACY_DRIFT_AP236|https://mobile.corp.internal/|g' /etc/apache2/conf-available/rewrite-mobile.conf
+grep -n 'old_apache_directive' /etc/apache2/conf-available/rewrite-mobile.conf
+sed -i 's|old_apache_directive|https://mobile.corp.internal/|g' /etc/apache2/conf-available/rewrite-mobile.conf
 apachectl configtest
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/rewrite-mobile.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_AP236`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/apache2/conf-available/rewrite-mobile.conf` contained a drifted/misconfigured value (`old_apache_directive`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

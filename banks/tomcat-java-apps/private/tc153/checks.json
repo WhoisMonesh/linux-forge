@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/tomcat-fraud/conf/context.xml",
-    "contains": "LEGACY_DRIFT_TC153",
+    "contains": "old_tomcat_opt",
     "absent": true
   }
 ]

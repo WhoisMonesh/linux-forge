@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t020 {
+resource "aws_kms_key" "deprecated_old" {
   description = "Data KMS key"
 }
 EOF

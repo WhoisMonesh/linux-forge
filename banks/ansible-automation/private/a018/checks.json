@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/inventories/edge-nyc/hosts.ini",
-    "contains": "legacy_group_a018",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

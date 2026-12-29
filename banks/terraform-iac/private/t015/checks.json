@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_eks_cluster_core.tf",
-    "contains": "LEGACY_RESOURCE_t015",
+    "contains": "resource \"aws_eks_cluster\" \"deprecated_old\"",
     "absent": true
   },
   {

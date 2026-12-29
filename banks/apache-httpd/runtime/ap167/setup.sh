@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/ledger-ssl.conf
 <VirtualHost *:443>
     ServerName ledger.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP167
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/ledger.crt
     SSLCertificateKeyFile /etc/ssl/private/ledger.key
 </VirtualHost>

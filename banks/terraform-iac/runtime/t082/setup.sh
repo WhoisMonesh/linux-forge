@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T082 {
+module "deprecated_mod" {
   source = "./modules/opensearch"
   env    = var.environment
 }

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apache2/conf-available/rewrite-cdn.conf",
-    "contains": "LEGACY_DRIFT_AP193",
+    "contains": "old_apache_directive",
     "absent": true
   },
   {

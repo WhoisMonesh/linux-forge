@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T047 {
+variable "deprecated_var" {
   type    = string
   default = "app.example.com"
 }

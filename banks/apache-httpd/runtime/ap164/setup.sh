@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/invoice-ssl.conf
 <VirtualHost *:443>
     ServerName invoice.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP164
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/invoice.crt
     SSLCertificateKeyFile /etc/ssl/private/invoice.key
 </VirtualHost>

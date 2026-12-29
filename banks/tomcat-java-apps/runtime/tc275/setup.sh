@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-geo.service
 # Systemd unit: tomcat-geo.service (tc275)
 [Unit]
-LEGACY_DRIFT_TC275
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

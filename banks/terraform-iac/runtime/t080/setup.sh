@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T080 {
+module "deprecated_mod" {
   source = "./modules/api_gateway"
   env    = var.environment
 }

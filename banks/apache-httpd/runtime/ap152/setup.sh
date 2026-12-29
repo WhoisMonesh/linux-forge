@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/forum-ssl.conf
 <VirtualHost *:443>
     ServerName forum.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP152
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/forum.crt
     SSLCertificateKeyFile /etc/ssl/private/forum.key
 </VirtualHost>

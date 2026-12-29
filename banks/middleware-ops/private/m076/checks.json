@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/security/limits.d/www.conf",
-    "contains": "LEGACY_DRIFT_M076",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

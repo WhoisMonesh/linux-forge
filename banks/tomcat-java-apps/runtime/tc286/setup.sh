@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-kiosk.service
 # Systemd unit: tomcat-kiosk.service (tc286)
 [Unit]
-LEGACY_DRIFT_TC286
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

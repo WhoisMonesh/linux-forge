@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T076 {
+module "deprecated_mod" {
   source = "./modules/cloudfront"
   env    = var.environment
 }

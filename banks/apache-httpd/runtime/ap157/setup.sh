@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/grpc-ssl.conf
 <VirtualHost *:443>
     ServerName grpc.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP157
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/grpc.crt
     SSLCertificateKeyFile /etc/ssl/private/grpc.key
 </VirtualHost>

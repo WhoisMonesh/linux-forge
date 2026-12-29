@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T074 {
+module "deprecated_mod" {
   source = "./modules/acm_cert"
   env    = var.environment
 }

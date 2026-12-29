@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T066 {
+module "deprecated_mod" {
   source = "./modules/s3_bucket"
   env    = var.environment
 }

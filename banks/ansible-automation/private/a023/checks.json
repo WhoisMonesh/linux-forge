@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/inventories/edge-syd/hosts.ini",
-    "contains": "legacy_group_a023",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

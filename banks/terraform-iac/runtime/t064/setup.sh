@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T064 {
+module "deprecated_mod" {
   source = "./modules/redis"
   env    = var.environment
 }

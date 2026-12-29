@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t001 {
+resource "aws_vpc" "deprecated_old" {
   cidr_block = "10.0.0.0/16"
 }
 EOF

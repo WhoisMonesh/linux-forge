@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-maps.service
 # Systemd unit: tomcat-maps.service (tc292)
 [Unit]
-LEGACY_DRIFT_TC292
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

@@ -44,7 +44,9 @@ func (sb *Sandbox) cmdMiddlewareExtra(c *cmdCtx, args []string, name string) {
 					fp := dir + "/" + n
 					raw, _ := sb.readFileLocked(fp)
 					if strings.Contains(raw, "BROKEN_DIRECTIVE") || strings.Contains(raw, "InvalidCommand") ||
-						strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "legacy-") {
+						strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "legacy-") ||
+						strings.Contains(raw, "old_apache_directive") || strings.Contains(raw, "deprecated_vhost_opt") ||
+						strings.Contains(raw, "SSLProtocol TLSv1 SSLv3") {
 						fmt.Fprintf(c.stderr, "AH00526: Syntax/config error in %s\n", fp)
 						bad = true
 					}
@@ -143,6 +145,7 @@ func (sb *Sandbox) cmdMiddlewareExtra(c *cmdCtx, args []string, name string) {
 					}
 					found++
 					if strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "port=\"19999\"") ||
+						strings.Contains(raw, "old_tomcat_opt") || strings.Contains(raw, "deprecated_catalina_opt") ||
 						strings.Count(raw, "<Server") != strings.Count(raw, "</Server>") {
 						fmt.Fprintf(c.stderr, "SEVERE: Invalid server.xml configuration in %s\n", fp)
 						bad = true
@@ -185,7 +188,7 @@ func (sb *Sandbox) cmdMiddlewareExtra(c *cmdCtx, args []string, name string) {
 				c.exit = 1
 				return
 			}
-			if strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "19999") {
+			if strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "19999") || strings.Contains(raw, "deprecated_mw_val") {
 				fmt.Fprintf(c.stderr, "[ALERT] parsing [%s]: unresolved/invalid directive detected.\n", cfg)
 				c.exit = 1
 				return
@@ -201,7 +204,7 @@ func (sb *Sandbox) cmdMiddlewareExtra(c *cmdCtx, args []string, name string) {
 				if args[i] == "--config" || args[i] == "-c" {
 					fp := c.session.resolveVPath(args[i+1])
 					raw, err := sb.readFileLocked(fp)
-					if err != nil || strings.Contains(raw, "LEGACY_DRIFT_") {
+					if err != nil || strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "deprecated_net_rule") {
 						fmt.Fprintf(c.stderr, "Error: invalid Caddyfile %s\n", fp)
 						c.exit = 1
 						return
@@ -237,7 +240,7 @@ func (sb *Sandbox) cmdMiddlewareExtra(c *cmdCtx, args []string, name string) {
 				if args[i] == "-f" {
 					fp := c.session.resolveVPath(args[i+1])
 					raw, err := sb.readFileLocked(fp)
-					if err != nil || strings.Contains(raw, "LEGACY_DRIFT_") {
+					if err != nil || strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "deprecated_net_rule") {
 						fmt.Fprintf(c.stderr, "%s: Error: syntax/drift error in ruleset\n", path.Base(fp))
 						c.exit = 1
 						return

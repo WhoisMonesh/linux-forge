@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/system/tomcat-assets.service",
-    "contains": "LEGACY_DRIFT_TC245",
+    "contains": "old_tomcat_opt",
     "absent": true
   },
   {

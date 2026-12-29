@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-chat.service
 # Systemd unit: tomcat-chat.service (tc254)
 [Unit]
-LEGACY_DRIFT_TC254
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

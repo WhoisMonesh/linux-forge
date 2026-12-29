@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_subnet_public_a.tf",
-    "contains": "LEGACY_RESOURCE_t002",
+    "contains": "resource \"aws_subnet\" \"deprecated_old\"",
     "absent": true
   },
   {

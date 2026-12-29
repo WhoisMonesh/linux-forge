@@ -2,6 +2,6 @@
 mkdir -p /etc/cron.d
 cat <<'EOF' > /etc/cron.d/cache-warm
 # Production configuration (cache-warm | middleware-ops/m089)
-LEGACY_DRIFT_M089
+deprecated_mw_val
 # End managed section (m089)
 EOF

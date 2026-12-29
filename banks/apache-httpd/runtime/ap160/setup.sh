@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/identity-ssl.conf
 <VirtualHost *:443>
     ServerName identity.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP160
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/identity.crt
     SSLCertificateKeyFile /etc/ssl/private/identity.key
 </VirtualHost>

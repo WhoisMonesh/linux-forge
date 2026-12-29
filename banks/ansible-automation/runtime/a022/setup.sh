@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/inventories/edge-tok
 cat <<'EOF' > /opt/ansible/inventories/edge-tok/hosts.ini
 # Production configuration: hosts.ini (build-ansible-inventory-for- | a022)
 # Track: ansible-automation | Environment: production
-legacy_group_a022
+unassigned_inv_group
 edge-tok-web-01 ansible_host=10.10.1.10
 edge-tok-web-02 ansible_host=10.10.1.11
 

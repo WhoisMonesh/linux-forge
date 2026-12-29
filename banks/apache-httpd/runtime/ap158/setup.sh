@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/helpdesk-ssl.conf
 <VirtualHost *:443>
     ServerName helpdesk.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP158
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/helpdesk.crt
     SSLCertificateKeyFile /etc/ssl/private/helpdesk.key
 </VirtualHost>

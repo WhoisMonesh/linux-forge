@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/audit-ssl.conf
 <VirtualHost *:443>
     ServerName audit.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP126
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/audit.crt
     SSLCertificateKeyFile /etc/ssl/private/audit.key
 </VirtualHost>

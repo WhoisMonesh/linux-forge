@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T049 {
+variable "deprecated_var" {
   type    = string
   default = "eng-core"
 }

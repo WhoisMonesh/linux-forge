@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T062 {
+module "deprecated_mod" {
   source = "./modules/eks"
   env    = var.environment
 }

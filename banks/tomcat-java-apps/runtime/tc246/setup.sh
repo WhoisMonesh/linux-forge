@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-audit.service
 # Systemd unit: tomcat-audit.service (tc246)
 [Unit]
-LEGACY_DRIFT_TC246
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

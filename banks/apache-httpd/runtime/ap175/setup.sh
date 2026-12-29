@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/metrics-ssl.conf
 <VirtualHost *:443>
     ServerName metrics.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP175
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/metrics.crt
     SSLCertificateKeyFile /etc/ssl/private/metrics.key
 </VirtualHost>

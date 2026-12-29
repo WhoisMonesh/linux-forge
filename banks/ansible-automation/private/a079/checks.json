@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/logrotate_app.yml",
-    "contains": "LEGACY_DRIFT_A079",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

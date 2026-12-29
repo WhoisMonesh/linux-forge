@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-billing.service
 # Systemd unit: tomcat-billing.service (tc248)
 [Unit]
-LEGACY_DRIFT_TC248
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

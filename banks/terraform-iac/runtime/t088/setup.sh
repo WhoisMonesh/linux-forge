@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T088 {
+module "deprecated_mod" {
   source = "./modules/argocd_addon"
   env    = var.environment
 }

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/grafana_dash.yml",
-    "contains": "LEGACY_DRIFT_A068",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

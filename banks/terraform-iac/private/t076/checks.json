@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/cloudfront/main.tf",
-    "contains": "LEGACY_DRIFT_T076",
+    "contains": "module \"deprecated_mod\"",
     "absent": true
   },
   {

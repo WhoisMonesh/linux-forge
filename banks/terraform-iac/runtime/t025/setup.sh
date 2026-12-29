@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t025 {
+resource "aws_autoscaling_group" "deprecated_old" {
   min_size = 2
 }
 EOF

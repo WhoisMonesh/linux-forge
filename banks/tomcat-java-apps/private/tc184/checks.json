@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/tomcat-api/conf/tomcat-users.xml",
-    "contains": "LEGACY_DRIFT_TC184",
+    "contains": "old_tomcat_opt",
     "absent": true
   },
   {

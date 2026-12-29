@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting setenv.sh"
-export CATALINA_OPTS="-Xms1792m LEGACY_DRIFT_TC098 -XX:+UseG1GC -XX:+HeapDumpOnOutOfMemoryError"
+export CATALINA_OPTS="-Xms1792m -Xmx128m -XX:+UseG1GC -XX:+HeapDumpOnOutOfMemoryError"
 log "Completed setenv.sh"
 EOF
 chmod 0644 /opt/tomcat-helpdesk/bin/setenv.sh

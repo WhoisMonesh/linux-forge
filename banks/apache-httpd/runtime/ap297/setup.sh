@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-notify.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/notify>
-        LEGACY_DRIFT_AP297 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

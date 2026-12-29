@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/handlers
 cat <<'EOF' > /opt/ansible/handlers/restart_kafka.yml
 ---
 # Production YAML configuration (idempotent-ansible-handler-r | ansible-automation/a106)
-- name: LEGACY_DRIFT_A106
+- name: deprecated_pkg
   ansible.builtin.service:
     name: kafka
     state: restarted

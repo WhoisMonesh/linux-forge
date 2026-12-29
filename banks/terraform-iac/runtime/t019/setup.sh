@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t019 {
+resource "aws_route53_zone" "deprecated_old" {
   name = "corp.internal"
 }
 EOF

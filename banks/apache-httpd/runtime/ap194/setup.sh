@@ -8,7 +8,7 @@ cat <<'EOF' > /etc/apache2/conf-available/rewrite-chat.conf
     # Managed config for apache-rewrite-http-to-https
     RewriteEngine On
     RewriteCond %{HTTP_HOST} ^chat\.corp\.internal$
-    RewriteRule ^/(.*)$ LEGACY_DRIFT_AP194$1 [R=301,L]
+    RewriteRule ^/(.*)$ old_apache_directive$1 [R=301,L]
 </VirtualHost>
 
 # Security headers & access logging baseline

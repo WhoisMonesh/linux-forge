@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-gateway.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/gateway>
-        LEGACY_DRIFT_AP274 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

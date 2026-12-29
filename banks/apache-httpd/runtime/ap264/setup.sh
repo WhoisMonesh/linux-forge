@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-erp.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/erp>
-        LEGACY_DRIFT_AP264 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

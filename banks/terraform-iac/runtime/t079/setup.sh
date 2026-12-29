@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T079 {
+module "deprecated_mod" {
   source = "./modules/lambda_fn"
   env    = var.environment
 }

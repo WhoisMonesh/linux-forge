@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/catalog-ssl.conf
 <VirtualHost *:443>
     ServerName catalog.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP132
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/catalog.crt
     SSLCertificateKeyFile /etc/ssl/private/catalog.key
 </VirtualHost>

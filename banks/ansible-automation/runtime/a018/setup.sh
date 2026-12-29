@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/inventories/edge-nyc
 cat <<'EOF' > /opt/ansible/inventories/edge-nyc/hosts.ini
 # Production configuration: hosts.ini (build-ansible-inventory-for- | a018)
 # Track: ansible-automation | Environment: production
-legacy_group_a018
+unassigned_inv_group
 edge-nyc-web-01 ansible_host=10.10.1.10
 edge-nyc-web-02 ansible_host=10.10.1.11
 

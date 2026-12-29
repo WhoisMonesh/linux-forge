@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/handlers/restart_redis.yml",
-    "contains": "LEGACY_DRIFT_A093",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

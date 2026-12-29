@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-helpdesk.service
 # Systemd unit: tomcat-helpdesk.service (tc278)
 [Unit]
-LEGACY_DRIFT_TC278
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

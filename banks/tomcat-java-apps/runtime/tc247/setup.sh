@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-auth.service
 # Systemd unit: tomcat-auth.service (tc247)
 [Unit]
-LEGACY_DRIFT_TC247
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

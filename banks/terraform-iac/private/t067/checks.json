@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/iam_role/main.tf",
-    "contains": "LEGACY_DRIFT_T067",
+    "contains": "module \"deprecated_mod\"",
     "absent": true
   },
   {

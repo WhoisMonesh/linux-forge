@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/configure-sudoers.yml
   tasks:
     - name: Execute configure-sudoers
       ansible.builtin.debug:
-        msg: "Applying LEGACY_DRIFT_A050"
+        msg: "Applying deprecated_pkg"
 EOF

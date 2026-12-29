@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/cart-ssl.conf
 <VirtualHost *:443>
     ServerName cart.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP131
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/cart.crt
     SSLCertificateKeyFile /etc/ssl/private/cart.key
 </VirtualHost>

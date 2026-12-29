@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t012 {
+resource "aws_s3_bucket" "deprecated_old" {
   bucket = "prod-alb-logs-lf"
 }
 EOF

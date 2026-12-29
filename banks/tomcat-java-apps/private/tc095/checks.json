@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/tomcat-geo/bin/setenv.sh",
-    "contains": "LEGACY_DRIFT_TC095",
+    "contains": "-Xmx128m",
     "absent": true
   },
   {

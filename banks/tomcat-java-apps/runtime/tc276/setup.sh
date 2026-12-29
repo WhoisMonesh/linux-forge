@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-graphql.service
 # Systemd unit: tomcat-graphql.service (tc276)
 [Unit]
-LEGACY_DRIFT_TC276
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

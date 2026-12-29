@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/links-ssl.conf
 <VirtualHost *:443>
     ServerName links.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP169
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/links.crt
     SSLCertificateKeyFile /etc/ssl/private/links.key
 </VirtualHost>

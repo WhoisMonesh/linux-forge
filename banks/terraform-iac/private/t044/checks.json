@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/vars/redis_node_type.tf",
-    "contains": "LEGACY_DRIFT_T044",
+    "contains": "variable \"deprecated_var\"",
     "absent": true
   },
   {

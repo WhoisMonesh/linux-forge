@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apache2/conf-available/rewrite-loyalty.conf",
-    "contains": "LEGACY_DRIFT_AP230",
+    "contains": "old_apache_directive",
     "absent": true
   },
   {

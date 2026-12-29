@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T037 {
+variable "deprecated_var" {
   type    = string
   default = "t3.medium"
 }

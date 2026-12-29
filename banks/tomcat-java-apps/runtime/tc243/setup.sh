@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-analytics.service
 # Systemd unit: tomcat-analytics.service (tc243)
 [Unit]
-LEGACY_DRIFT_TC243
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

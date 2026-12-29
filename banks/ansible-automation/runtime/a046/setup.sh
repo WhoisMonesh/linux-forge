@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/configure-ntp.yml
   tasks:
     - name: Execute configure-ntp
       ansible.builtin.debug:
-        msg: "Applying LEGACY_DRIFT_A046"
+        msg: "Applying deprecated_pkg"
 EOF

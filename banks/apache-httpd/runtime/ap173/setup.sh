@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/media-ssl.conf
 <VirtualHost *:443>
     ServerName media.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP173
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/media.crt
     SSLCertificateKeyFile /etc/ssl/private/media.key
 </VirtualHost>

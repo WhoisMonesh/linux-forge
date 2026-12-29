@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/loyalty-ssl.conf
 <VirtualHost *:443>
     ServerName loyalty.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP170
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/loyalty.crt
     SSLCertificateKeyFile /etc/ssl/private/loyalty.key
 </VirtualHost>

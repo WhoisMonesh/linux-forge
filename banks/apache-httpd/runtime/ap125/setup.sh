@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/assets-ssl.conf
 <VirtualHost *:443>
     ServerName assets.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP125
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/assets.crt
     SSLCertificateKeyFile /etc/ssl/private/assets.key
 </VirtualHost>

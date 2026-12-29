@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apache2/sites-available/inventory-ssl.conf",
-    "contains": "LEGACY_DRIFT_AP163",
+    "contains": "SSLProtocol TLSv1 SSLv3",
     "absent": true
   },
   {

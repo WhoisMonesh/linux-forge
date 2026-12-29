@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-links.service
 # Systemd unit: tomcat-links.service (tc289)
 [Unit]
-LEGACY_DRIFT_TC289
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

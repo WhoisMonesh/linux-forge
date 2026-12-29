@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/install-docker.yml",
-    "contains": "LEGACY_DRIFT_A029",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

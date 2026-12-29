@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/forms-ssl.conf
 <VirtualHost *:443>
     ServerName forms.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP151
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/forms.crt
     SSLCertificateKeyFile /etc/ssl/private/forms.key
 </VirtualHost>

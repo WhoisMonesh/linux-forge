@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-files.service
 # Systemd unit: tomcat-files.service (tc268)
 [Unit]
-LEGACY_DRIFT_TC268
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

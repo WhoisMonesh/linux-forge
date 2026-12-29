@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/handlers
 cat <<'EOF' > /opt/ansible/handlers/restart_traefik.yml
 ---
 # Production YAML configuration (idempotent-ansible-handler-r | ansible-automation/a105)
-- name: LEGACY_DRIFT_A105
+- name: deprecated_pkg
   ansible.builtin.service:
     name: traefik
     state: restarted

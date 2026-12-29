@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-assets.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/assets>
-        LEGACY_DRIFT_AP245 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

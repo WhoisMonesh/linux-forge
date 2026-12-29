@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T053 {
+variable "deprecated_var" {
   type    = string
   default = "02:00-03:00"
 }

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t008 {
+resource "aws_instance" "deprecated_old" {
   instance_type = "t3.micro"
 }
 EOF

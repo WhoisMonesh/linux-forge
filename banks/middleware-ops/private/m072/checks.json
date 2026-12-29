@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nginx/conf.d/limitreq.conf",
-    "contains": "LEGACY_DRIFT_M072",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

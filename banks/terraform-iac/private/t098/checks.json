@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/security/sg_grafana_ui.tf",
-    "contains": "LEGACY_DRIFT_T098",
+    "contains": "deprecated_tf_block",
     "absent": true
   },
   {

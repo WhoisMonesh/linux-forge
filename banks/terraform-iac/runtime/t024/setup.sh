@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t024 {
+resource "aws_cloudwatch_log_group" "deprecated_old" {
   name = "/app/prod"
 }
 EOF

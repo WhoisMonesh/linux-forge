@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/security/sg_eks_api.tf",
-    "contains": "LEGACY_DRIFT_T096",
+    "contains": "deprecated_tf_block",
     "absent": true
   },
   {

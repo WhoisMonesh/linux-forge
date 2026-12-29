@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/orders-ssl.conf
 <VirtualHost *:443>
     ServerName orders.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP179
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/orders.crt
     SSLCertificateKeyFile /etc/ssl/private/orders.key
 </VirtualHost>

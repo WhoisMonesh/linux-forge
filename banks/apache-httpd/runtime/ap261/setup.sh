@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-docs.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/docs>
-        LEGACY_DRIFT_AP261 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

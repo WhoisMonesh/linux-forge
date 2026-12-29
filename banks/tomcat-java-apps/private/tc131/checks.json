@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/tomcat-cart/conf/context.xml",
-    "contains": "LEGACY_DRIFT_TC131",
+    "contains": "old_tomcat_opt",
     "absent": true
   }
 ]

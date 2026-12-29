@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/blue_green.yml",
-    "contains": "LEGACY_DRIFT_A085",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

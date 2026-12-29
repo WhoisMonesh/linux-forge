@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apache2/conf-available/sec-kiosk.conf",
-    "contains": "LEGACY_DRIFT_AP286",
+    "contains": "old_apache_directive",
     "absent": true
   },
   {

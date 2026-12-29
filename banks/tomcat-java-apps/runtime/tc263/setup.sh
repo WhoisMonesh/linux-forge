@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-email.service
 # Systemd unit: tomcat-email.service (tc263)
 [Unit]
-LEGACY_DRIFT_TC263
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

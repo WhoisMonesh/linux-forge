@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-cdn.service
 # Systemd unit: tomcat-cdn.service (tc253)
 [Unit]
-LEGACY_DRIFT_TC253
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

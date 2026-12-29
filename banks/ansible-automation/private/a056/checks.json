@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/backup-db.yml",
-    "contains": "LEGACY_DRIFT_A056",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

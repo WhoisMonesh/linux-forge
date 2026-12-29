@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T085 {
+module "deprecated_mod" {
   source = "./modules/prometheus_amp"
   env    = var.environment
 }

@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/inventory-ssl.conf
 <VirtualHost *:443>
     ServerName inventory.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP163
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/inventory.crt
     SSLCertificateKeyFile /etc/ssl/private/inventory.key
 </VirtualHost>

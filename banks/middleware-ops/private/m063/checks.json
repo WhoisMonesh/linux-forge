@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nginx/conf.d/keepalive.conf",
-    "contains": "LEGACY_DRIFT_M063",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

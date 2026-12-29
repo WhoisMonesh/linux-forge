@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/loki_agent.yml",
-    "contains": "LEGACY_DRIFT_A069",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

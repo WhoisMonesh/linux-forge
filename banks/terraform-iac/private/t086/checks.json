@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/grafana_amg/main.tf",
-    "contains": "LEGACY_DRIFT_T086",
+    "contains": "module \"deprecated_mod\"",
     "absent": true
   },
   {

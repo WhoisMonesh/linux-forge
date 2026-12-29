@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-jobs.service
 # Systemd unit: tomcat-jobs.service (tc285)
 [Unit]
-LEGACY_DRIFT_TC285
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

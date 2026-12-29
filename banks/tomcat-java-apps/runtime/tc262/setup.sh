@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-downloads.service
 # Systemd unit: tomcat-downloads.service (tc262)
 [Unit]
-LEGACY_DRIFT_TC262
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

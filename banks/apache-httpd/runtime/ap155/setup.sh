@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/geo-ssl.conf
 <VirtualHost *:443>
     ServerName geo.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP155
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/geo.crt
     SSLCertificateKeyFile /etc/ssl/private/geo.key
 </VirtualHost>

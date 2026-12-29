@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/handlers/reload_systemd.yml",
-    "contains": "LEGACY_DRIFT_A103",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

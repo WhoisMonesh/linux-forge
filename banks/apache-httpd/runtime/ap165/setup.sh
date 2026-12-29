@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/jobs-ssl.conf
 <VirtualHost *:443>
     ServerName jobs.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP165
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/jobs.crt
     SSLCertificateKeyFile /etc/ssl/private/jobs.key
 </VirtualHost>

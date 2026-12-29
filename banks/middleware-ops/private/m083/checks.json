@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/cron.d/nginx-rotate",
-    "contains": "LEGACY_DRIFT_M083",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

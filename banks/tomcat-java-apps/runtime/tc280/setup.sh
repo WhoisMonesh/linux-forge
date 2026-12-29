@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-identity.service
 # Systemd unit: tomcat-identity.service (tc280)
 [Unit]
-LEGACY_DRIFT_TC280
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

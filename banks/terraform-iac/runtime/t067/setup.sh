@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T067 {
+module "deprecated_mod" {
   source = "./modules/iam_role"
   env    = var.environment
 }

@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-feed.service
 # Systemd unit: tomcat-feed.service (tc267)
 [Unit]
-LEGACY_DRIFT_TC267
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

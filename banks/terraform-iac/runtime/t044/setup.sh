@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T044 {
+variable "deprecated_var" {
   type    = string
   default = "cache.t4g.small"
 }

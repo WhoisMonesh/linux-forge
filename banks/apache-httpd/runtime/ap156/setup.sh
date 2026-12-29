@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/graphql-ssl.conf
 <VirtualHost *:443>
     ServerName graphql.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP156
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/graphql.crt
     SSLCertificateKeyFile /etc/ssl/private/graphql.key
 </VirtualHost>

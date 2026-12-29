@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/members-ssl.conf
 <VirtualHost *:443>
     ServerName members.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP174
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/members.crt
     SSLCertificateKeyFile /etc/ssl/private/members.key
 </VirtualHost>

@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/legal-ssl.conf
 <VirtualHost *:443>
     ServerName legal.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP168
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/legal.crt
     SSLCertificateKeyFile /etc/ssl/private/legal.key
 </VirtualHost>

@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/booking-ssl.conf
 <VirtualHost *:443>
     ServerName booking.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP130
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/booking.crt
     SSLCertificateKeyFile /etc/ssl/private/booking.key
 </VirtualHost>

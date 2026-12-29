@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/handlers/reload_sshd.yml",
-    "contains": "LEGACY_DRIFT_A091",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

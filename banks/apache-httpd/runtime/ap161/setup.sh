@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/images-ssl.conf
 <VirtualHost *:443>
     ServerName images.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP161
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/images.crt
     SSLCertificateKeyFile /etc/ssl/private/images.key
 </VirtualHost>

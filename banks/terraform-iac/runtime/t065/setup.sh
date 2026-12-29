@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T065 {
+module "deprecated_mod" {
   source = "./modules/alb"
   env    = var.environment
 }

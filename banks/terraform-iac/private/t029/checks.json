@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_dynamodb_table_locks.tf",
-    "contains": "LEGACY_RESOURCE_t029",
+    "contains": "resource \"aws_dynamodb_table\" \"deprecated_old\"",
     "absent": true
   },
   {

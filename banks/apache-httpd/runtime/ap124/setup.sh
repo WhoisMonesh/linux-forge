@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/api-ssl.conf
 <VirtualHost *:443>
     ServerName api.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP124
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/api.crt
     SSLCertificateKeyFile /etc/ssl/private/api.key
 </VirtualHost>

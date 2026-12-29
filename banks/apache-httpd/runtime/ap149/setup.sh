@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/finance-ssl.conf
 <VirtualHost *:443>
     ServerName finance.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP149
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/finance.crt
     SSLCertificateKeyFile /etc/ssl/private/finance.key
 </VirtualHost>

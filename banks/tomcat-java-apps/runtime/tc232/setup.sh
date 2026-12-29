@@ -11,7 +11,7 @@ cat <<'EOF' > /opt/tomcat-maps/conf/tomcat-users.xml
   <settings>
     <tomcat-users>
       <role rolename="manager-script"/>
-      <user LEGACY_DRIFT_TC232 password="CHANGE_ME" roles="manager-script"/>
+      <user old_tomcat_opt password="CHANGE_ME" roles="manager-script"/>
     </tomcat-users>
   </settings>
 </configuration>

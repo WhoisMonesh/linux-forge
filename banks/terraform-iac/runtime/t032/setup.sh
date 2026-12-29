@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t032 {
+resource "google_container_cluster" "deprecated_old" {
   name = "prod-gke"
 }
 EOF

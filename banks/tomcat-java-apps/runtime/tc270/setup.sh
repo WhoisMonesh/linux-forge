@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-flags.service
 # Systemd unit: tomcat-flags.service (tc270)
 [Unit]
-LEGACY_DRIFT_TC270
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

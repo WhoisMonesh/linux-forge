@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/install-postgres.yml",
-    "contains": "LEGACY_DRIFT_A030",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

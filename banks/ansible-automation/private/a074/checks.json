@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/user_mgmt.yml",
-    "contains": "LEGACY_DRIFT_A074",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

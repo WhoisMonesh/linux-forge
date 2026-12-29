@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-metrics.service
 # Systemd unit: tomcat-metrics.service (tc295)
 [Unit]
-LEGACY_DRIFT_TC295
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

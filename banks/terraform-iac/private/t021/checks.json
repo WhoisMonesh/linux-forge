@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_iam_role_eks_node.tf",
-    "contains": "LEGACY_RESOURCE_t021",
+    "contains": "resource \"aws_iam_role\" \"deprecated_old\"",
     "absent": true
   },
   {

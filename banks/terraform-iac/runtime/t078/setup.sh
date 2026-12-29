@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T078 {
+module "deprecated_mod" {
   source = "./modules/sns_topic"
   env    = var.environment
 }

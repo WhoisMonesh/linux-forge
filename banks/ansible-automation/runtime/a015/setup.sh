@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/inventories/ap-south
 cat <<'EOF' > /opt/ansible/inventories/ap-south/hosts.ini
 # Production configuration: hosts.ini (build-ansible-inventory-for- | a015)
 # Track: ansible-automation | Environment: production
-legacy_group_a015
+unassigned_inv_group
 ap-south-web-01 ansible_host=10.10.1.10
 ap-south-web-02 ansible_host=10.10.1.11
 

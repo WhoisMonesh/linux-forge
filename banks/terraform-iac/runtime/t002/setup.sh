@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t002 {
+resource "aws_subnet" "deprecated_old" {
   cidr_block = "10.0.1.0/24"
 }
 EOF

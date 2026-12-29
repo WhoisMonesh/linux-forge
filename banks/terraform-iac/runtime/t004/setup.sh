@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t004 {
+resource "aws_internet_gateway" "deprecated_old" {
   vpc_id = aws_vpc.main.id
 }
 EOF

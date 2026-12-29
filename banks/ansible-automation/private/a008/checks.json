@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/inventories/sandbox/hosts.ini",
-    "contains": "legacy_group_a008",
+    "contains": "sandbox_web_old",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t026 {
+resource "aws_launch_template" "deprecated_old" {
   instance_type = "t3.small"
 }
 EOF

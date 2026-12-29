@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/patch-os.yml",
-    "contains": "LEGACY_DRIFT_A057",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

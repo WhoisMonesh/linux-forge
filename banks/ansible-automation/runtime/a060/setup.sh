@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/setup-swap.yml
   tasks:
     - name: Execute setup-swap
       ansible.builtin.debug:
-        msg: "Applying LEGACY_DRIFT_A060"
+        msg: "Applying deprecated_pkg"
 EOF

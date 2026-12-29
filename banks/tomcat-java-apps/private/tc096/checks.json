@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/tomcat-graphql/bin/setenv.sh",
-    "contains": "LEGACY_DRIFT_TC096",
+    "contains": "-Xmx128m",
     "absent": true
   },
   {

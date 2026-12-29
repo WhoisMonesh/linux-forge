@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/vars/ssh_cidr.tf",
-    "contains": "LEGACY_DRIFT_T050",
+    "contains": "variable \"deprecated_var\"",
     "absent": true
   },
   {
