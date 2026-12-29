@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet lens_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/lens.nft",
-    "contains": "table inet lens_filter"
+    "regex": "table\\s+inet\\s+lens_filter"
   },
   {
     "id": "drift_fixed",

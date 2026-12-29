@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM mcr.microsoft.com/dotnet/aspnet:8.0",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/dotnet-api/Dockerfile",
-    "contains": "FROM mcr.microsoft.com/dotnet/aspnet:8.0"
+    "regex": "FROM\\s+mcr\\.microsoft\\.com/dotnet/aspnet:8\\.0"
   },
   {
     "id": "drift_fixed",

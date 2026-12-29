@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Options -Indexes",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/sec-geo.conf",
-    "contains": "Options -Indexes"
+    "regex": "Options\\s+\\-Indexes"
   },
   {
     "id": "drift_fixed",

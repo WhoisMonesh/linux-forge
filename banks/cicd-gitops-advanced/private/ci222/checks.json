@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: lattice",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/lattice.yaml",
-    "contains": "name: lattice"
+    "regex": "name:\\s+lattice"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kite",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/kite.yaml",
-    "contains": "name: kite"
+    "regex": "name:\\s+kite"
   },
   {
     "id": "drift_fixed",

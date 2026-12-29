@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName email.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/email.conf",
-    "contains": "ServerName email.corp.internal"
+    "regex": "ServerName\\s+email\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

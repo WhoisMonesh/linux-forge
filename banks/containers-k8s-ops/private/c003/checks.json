@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM python:3.12-slim",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/python-api/Dockerfile",
-    "contains": "FROM python:3.12-slim"
+    "regex": "FROM\\s+python:3\\.12\\-slim"
   },
   {
     "id": "drift_fixed",

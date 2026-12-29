@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/gw",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/gw.conf",
-    "contains": "path = /srv/smb/gw"
+    "key": "path",
+    "equals": "/srv/smb/gw"
   },
   {
     "id": "drift_fixed",

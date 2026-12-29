@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: NodeLoadTooHigh",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/NodeLoadTooHigh.yml",
-    "contains": "alert: NodeLoadTooHigh"
+    "regex": "alert:\\s+NodeLoadTooHigh"
   },
   {
     "id": "drift_fixed",

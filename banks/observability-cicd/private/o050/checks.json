@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: java-maven-ci",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/java-maven-ci.yml",
-    "contains": "name: java-maven-ci"
+    "regex": "name:\\s+java\\-maven\\-ci"
   },
   {
     "id": "drift_fixed",

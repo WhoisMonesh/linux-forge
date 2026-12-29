@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: ember",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/ember.yaml",
-    "contains": "name: ember"
+    "regex": "name:\\s+ember"
   },
   {
     "id": "drift_fixed",

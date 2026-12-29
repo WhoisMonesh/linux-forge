@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"log_retention_days\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/log_retention_days.tf",
-    "contains": "variable \"log_retention_days\""
+    "regex": "variable\\s+\"log_retention_days\""
   },
   {
     "id": "drift_fixed",

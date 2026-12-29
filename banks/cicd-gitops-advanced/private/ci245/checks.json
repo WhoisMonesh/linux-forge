@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: epsilon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/epsilon.yaml",
-    "contains": "scan target: epsilon"
+    "regex": "scan\\s+target:\\s+epsilon"
   },
   {
     "id": "drift_fixed",

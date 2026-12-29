@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: runner-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/runner-chart/Chart.yaml",
-    "contains": "name: runner-chart"
+    "regex": "name:\\s+runner\\-chart"
   },
   {
     "id": "drift_fixed",

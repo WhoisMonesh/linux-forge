@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains kind: Job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/k8s/job-db-migrate.yaml",
-    "contains": "kind: Job"
+    "regex": "kind:\\s+Job"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_s3_bucket\" \"assets\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_s3_bucket_assets.tf",
-    "contains": "resource \"aws_s3_bucket\" \"assets\""
+    "regex": "resource\\s+\"aws_s3_bucket\"\\s+\"assets\""
   },
   {
     "id": "drift_fixed",

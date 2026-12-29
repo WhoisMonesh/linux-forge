@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart elasticsearch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_elasticsearch.yml",
-    "contains": "restart elasticsearch"
+    "regex": "restart\\s+elasticsearch"
   },
   {
     "id": "drift_fixed",

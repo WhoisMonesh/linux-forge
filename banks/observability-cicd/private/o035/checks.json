@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: checkout-trace",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/checkout-trace.yml",
-    "contains": "name: checkout-trace"
+    "regex": "name:\\s+checkout\\-trace"
   },
   {
     "id": "drift_fixed",

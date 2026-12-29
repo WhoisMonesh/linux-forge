@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: InstanceDown",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/InstanceDown.yml",
-    "contains": "alert: InstanceDown"
+    "regex": "alert:\\s+InstanceDown"
   },
   {
     "id": "drift_fixed",

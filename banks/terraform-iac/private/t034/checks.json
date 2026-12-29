@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"aws_region\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/aws_region.tf",
-    "contains": "variable \"aws_region\""
+    "regex": "variable\\s+\"aws_region\""
   },
   {
     "id": "drift_fixed",

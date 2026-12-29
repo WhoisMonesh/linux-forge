@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: terraform-plan",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/terraform-plan.yml",
-    "contains": "name: terraform-plan"
+    "regex": "name:\\s+terraform\\-plan"
   },
   {
     "id": "drift_fixed",

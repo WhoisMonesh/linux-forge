@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: jet",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/jet.yaml",
-    "contains": "scan target: jet"
+    "regex": "scan\\s+target:\\s+jet"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM nats:2.10-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/nats-broker/Dockerfile",
-    "contains": "FROM nats:2.10-alpine"
+    "regex": "FROM\\s+nats:2\\.10\\-alpine"
   },
   {
     "id": "drift_fixed",

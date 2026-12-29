@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM timberio/vector:0.41",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/vector-log/Dockerfile",
-    "contains": "FROM timberio/vector:0.41"
+    "regex": "FROM\\s+timberio/vector:0\\.41"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51825",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-zeta.conf",
-    "contains": "ListenPort = 51825"
+    "key": "ListenPort",
+    "equals": "51825"
   },
   {
     "id": "mode",

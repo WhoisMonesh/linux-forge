@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: changelog-gen",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/changelog-gen.yml",
-    "contains": "name: changelog-gen"
+    "regex": "name:\\s+changelog\\-gen"
   },
   {
     "id": "drift_fixed",

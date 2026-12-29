@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"db_engine_version\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/db_engine_version.tf",
-    "contains": "variable \"db_engine_version\""
+    "regex": "variable\\s+\"db_engine_version\""
   },
   {
     "id": "drift_fixed",

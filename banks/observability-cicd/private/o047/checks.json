@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: node-lint-build",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/node-lint-build.yml",
-    "contains": "name: node-lint-build"
+    "regex": "name:\\s+node\\-lint\\-build"
   },
   {
     "id": "drift_fixed",

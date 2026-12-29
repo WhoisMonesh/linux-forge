@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"backup_window\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/backup_window.tf",
-    "contains": "variable \"backup_window\""
+    "regex": "variable\\s+\"backup_window\""
   },
   {
     "id": "drift_fixed",

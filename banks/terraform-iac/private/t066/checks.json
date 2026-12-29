@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"s3_bucket\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/s3_bucket/main.tf",
-    "contains": "module \"s3_bucket\""
+    "regex": "module\\s+\"s3_bucket\""
   },
   {
     "id": "drift_fixed",

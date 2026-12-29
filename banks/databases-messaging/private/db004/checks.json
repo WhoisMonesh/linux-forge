@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains max_connections = 200",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/postgresql/16/main/conf.d/api.conf",
-    "contains": "max_connections = 200"
+    "key": "max_connections",
+    "equals": "200"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"alb\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/alb/main.tf",
-    "contains": "module \"alb\""
+    "regex": "module\\s+\"alb\""
   },
   {
     "id": "drift_fixed",

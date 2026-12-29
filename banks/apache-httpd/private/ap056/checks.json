@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName mobile.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/mobile.conf",
-    "contains": "ServerName mobile.corp.internal"
+    "regex": "ServerName\\s+mobile\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

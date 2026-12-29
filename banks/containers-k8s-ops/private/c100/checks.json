@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: gateway-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/gateway-chart/Chart.yaml",
-    "contains": "name: gateway-chart"
+    "regex": "name:\\s+gateway\\-chart"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: swap_setup",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/swap_setup.yml",
-    "contains": "role_name: swap_setup"
+    "regex": "role_name:\\s+swap_setup"
   },
   {
     "id": "drift_fixed",

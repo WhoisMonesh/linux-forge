@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: theta",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/theta.yaml",
-    "contains": "name: theta"
+    "regex": "name:\\s+theta"
   },
   {
     "id": "drift_fixed",

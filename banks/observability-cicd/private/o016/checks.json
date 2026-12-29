@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: RabbitMQQueueBacklog",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/RabbitMQQueueBacklog.yml",
-    "contains": "alert: RabbitMQQueueBacklog"
+    "regex": "alert:\\s+RabbitMQQueueBacklog"
   },
   {
     "id": "drift_fixed",

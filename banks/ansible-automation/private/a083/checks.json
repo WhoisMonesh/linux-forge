@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: lvm_storage",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/lvm_storage.yml",
-    "contains": "role_name: lvm_storage"
+    "regex": "role_name:\\s+lvm_storage"
   },
   {
     "id": "drift_fixed",

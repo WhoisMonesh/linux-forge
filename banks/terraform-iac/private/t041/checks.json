@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"enable_https\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/enable_https.tf",
-    "contains": "variable \"enable_https\""
+    "regex": "variable\\s+\"enable_https\""
   },
   {
     "id": "drift_fixed",

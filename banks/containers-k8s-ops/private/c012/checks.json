@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM grafana/grafana:11.2.0",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/grafana-custom/Dockerfile",
-    "contains": "FROM grafana/grafana:11.2.0"
+    "regex": "FROM\\s+grafana/grafana:11\\.2\\.0"
   },
   {
     "id": "drift_fixed",

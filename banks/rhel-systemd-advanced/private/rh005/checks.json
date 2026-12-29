@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenStream=9404",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/sock-app.socket",
-    "contains": "ListenStream=9404"
+    "key": "ListenStream",
+    "equals": "9404"
   },
   {
     "id": "drift_fixed",

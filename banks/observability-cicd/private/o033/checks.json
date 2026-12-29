@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: app-json",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/app-json.yml",
-    "contains": "name: app-json"
+    "regex": "name:\\s+app\\-json"
   },
   {
     "id": "drift_fixed",

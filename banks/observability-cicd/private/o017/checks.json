@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: SystemdUnitFailed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/SystemdUnitFailed.yml",
-    "contains": "alert: SystemdUnitFailed"
+    "regex": "alert:\\s+SystemdUnitFailed"
   },
   {
     "id": "drift_fixed",

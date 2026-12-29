@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: auth-events",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/auth-events.yml",
-    "contains": "name: auth-events"
+    "regex": "name:\\s+auth\\-events"
   },
   {
     "id": "drift_fixed",

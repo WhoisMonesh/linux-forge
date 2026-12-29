@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for kiosk",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-kiosk.service",
-    "contains": "Description=Apache Tomcat for kiosk"
+    "key": "Description",
+    "equals": "Apache Tomcat for kiosk"
   },
   {
     "id": "drift_fixed",

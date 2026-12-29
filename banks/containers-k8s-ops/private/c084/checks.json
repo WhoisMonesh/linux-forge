@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: cron-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/cron-chart/Chart.yaml",
-    "contains": "name: cron-chart"
+    "regex": "name:\\s+cron\\-chart"
   },
   {
     "id": "drift_fixed",

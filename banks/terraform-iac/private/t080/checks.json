@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"api_gateway\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/api_gateway/main.tf",
-    "contains": "module \"api_gateway\""
+    "regex": "module\\s+\"api_gateway\""
   },
   {
     "id": "drift_fixed",

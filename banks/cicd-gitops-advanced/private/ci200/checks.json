@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: crown",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/crown.yaml",
-    "contains": "name: crown"
+    "regex": "name:\\s+crown"
   },
   {
     "id": "drift_fixed",

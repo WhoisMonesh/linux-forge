@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart kibana",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_kibana.yml",
-    "contains": "restart kibana"
+    "regex": "restart\\s+kibana"
   },
   {
     "id": "drift_fixed",

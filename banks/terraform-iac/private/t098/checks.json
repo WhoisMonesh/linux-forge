@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains from_port = 3000",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/security/sg_grafana_ui.tf",
-    "contains": "from_port = 3000"
+    "regex": "from_port\\s+=\\s+3000"
   },
   {
     "id": "drift_fixed",

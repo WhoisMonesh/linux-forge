@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: backup-verify",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/backup-verify.yml",
-    "contains": "name: backup-verify"
+    "regex": "name:\\s+backup\\-verify"
   },
   {
     "id": "drift_fixed",

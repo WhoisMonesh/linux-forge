@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: go-test-build",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/go-test-build.yml",
-    "contains": "name: go-test-build"
+    "regex": "name:\\s+go\\-test\\-build"
   },
   {
     "id": "drift_fixed",

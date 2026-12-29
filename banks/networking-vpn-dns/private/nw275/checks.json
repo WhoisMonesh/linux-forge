@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet horizon_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/horizon.nft",
-    "contains": "table inet horizon_filter"
+    "regex": "table\\s+inet\\s+horizon_filter"
   },
   {
     "id": "drift_fixed",

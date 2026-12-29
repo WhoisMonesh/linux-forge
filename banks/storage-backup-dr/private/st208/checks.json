@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/cli",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/cli.conf",
-    "contains": "path = /srv/smb/cli"
+    "key": "path",
+    "equals": "/srv/smb/cli"
   },
   {
     "id": "drift_fixed",

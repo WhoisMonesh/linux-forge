@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: canary-rollout",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/canary-rollout.yml",
-    "contains": "name: canary-rollout"
+    "regex": "name:\\s+canary\\-rollout"
   },
   {
     "id": "drift_fixed",

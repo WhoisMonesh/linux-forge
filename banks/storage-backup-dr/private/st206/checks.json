@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/chat",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/chat.conf",
-    "contains": "path = /srv/smb/chat"
+    "key": "path",
+    "equals": "/srv/smb/chat"
   },
   {
     "id": "drift_fixed",

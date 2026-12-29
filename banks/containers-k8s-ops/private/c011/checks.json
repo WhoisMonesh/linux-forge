@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM prom/prometheus:v2.54.0",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/prom-custom/Dockerfile",
-    "contains": "FROM prom/prometheus:v2.54.0"
+    "regex": "FROM\\s+prom/prometheus:v2\\.54\\.0"
   },
   {
     "id": "drift_fixed",

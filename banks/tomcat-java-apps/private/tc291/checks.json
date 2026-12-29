@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for mail",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-mail.service",
-    "contains": "Description=Apache Tomcat for mail"
+    "key": "Description",
+    "equals": "Apache Tomcat for mail"
   },
   {
     "id": "drift_fixed",

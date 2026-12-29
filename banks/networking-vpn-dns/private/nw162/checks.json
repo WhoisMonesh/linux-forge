@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51861",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-lattice.conf",
-    "contains": "ListenPort = 51861"
+    "key": "ListenPort",
+    "equals": "51861"
   },
   {
     "id": "mode",

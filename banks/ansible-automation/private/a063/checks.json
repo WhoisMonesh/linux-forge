@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: postgres_ha",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/postgres_ha.yml",
-    "contains": "role_name: postgres_ha"
+    "regex": "role_name:\\s+postgres_ha"
   },
   {
     "id": "drift_fixed",

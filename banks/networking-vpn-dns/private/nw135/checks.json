@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51834",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-cipher.conf",
-    "contains": "ListenPort = 51834"
+    "key": "ListenPort",
+    "equals": "51834"
   },
   {
     "id": "mode",

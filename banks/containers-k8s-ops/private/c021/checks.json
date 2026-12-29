@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM busybox:1.37",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/busybox-init/Dockerfile",
-    "contains": "FROM busybox:1.37"
+    "regex": "FROM\\s+busybox:1\\.37"
   },
   {
     "id": "drift_fixed",

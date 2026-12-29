@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName ledger.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/ledger.conf",
-    "contains": "ServerName ledger.corp.internal"
+    "regex": "ServerName\\s+ledger\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

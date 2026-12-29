@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for graphql",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-graphql.service",
-    "contains": "Description=Apache Tomcat for graphql"
+    "key": "Description",
+    "equals": "Apache Tomcat for graphql"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"app_port\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/app_port.tf",
-    "contains": "variable \"app_port\""
+    "regex": "variable\\s+\"app_port\""
   },
   {
     "id": "drift_fixed",

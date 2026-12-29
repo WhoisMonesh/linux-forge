@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet harbor_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/harbor.nft",
-    "contains": "table inet harbor_filter"
+    "regex": "table\\s+inet\\s+harbor_filter"
   },
   {
     "id": "drift_fixed",

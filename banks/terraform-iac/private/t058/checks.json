@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"waf_enabled\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/waf_enabled.tf",
-    "contains": "variable \"waf_enabled\""
+    "regex": "variable\\s+\"waf_enabled\""
   },
   {
     "id": "drift_fixed",

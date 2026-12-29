@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: zeta",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/zeta.yaml",
-    "contains": "scan target: zeta"
+    "regex": "scan\\s+target:\\s+zeta"
   },
   {
     "id": "drift_fixed",

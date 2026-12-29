@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51845",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-fiber.conf",
-    "contains": "ListenPort = 51845"
+    "key": "ListenPort",
+    "equals": "51845"
   },
   {
     "id": "mode",

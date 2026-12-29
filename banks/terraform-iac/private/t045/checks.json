@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"eks_version\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/eks_version.tf",
-    "contains": "variable \"eks_version\""
+    "regex": "variable\\s+\"eks_version\""
   },
   {
     "id": "drift_fixed",

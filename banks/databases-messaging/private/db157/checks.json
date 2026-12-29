@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains listeners.tcp.default = 5672",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/rabbitmq/conf.d/auth.conf",
-    "contains": "listeners.tcp.default = 5672"
+    "key": "listeners.tcp.default",
+    "equals": "5672"
   },
   {
     "id": "drift_fixed",

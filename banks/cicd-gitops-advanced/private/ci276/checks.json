@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: iron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/iron.yaml",
-    "contains": "scan target: iron"
+    "regex": "scan\\s+target:\\s+iron"
   },
   {
     "id": "drift_fixed",

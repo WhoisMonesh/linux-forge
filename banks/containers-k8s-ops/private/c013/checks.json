@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM redis:7-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/redis-custom/Dockerfile",
-    "contains": "FROM redis:7-alpine"
+    "regex": "FROM\\s+redis:7\\-alpine"
   },
   {
     "id": "drift_fixed",

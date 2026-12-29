@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for members",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-members.service",
-    "contains": "Description=Apache Tomcat for members"
+    "key": "Description",
+    "equals": "Apache Tomcat for members"
   },
   {
     "id": "drift_fixed",

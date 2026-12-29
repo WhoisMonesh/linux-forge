@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51844",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-falcon.conf",
-    "contains": "ListenPort = 51844"
+    "key": "ListenPort",
+    "equals": "51844"
   },
   {
     "id": "mode",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains SystemMaxUse=500M",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/systemd/journald.conf.d/size.conf",
-    "contains": "SystemMaxUse=500M"
+    "key": "SystemMaxUse",
+    "equals": "500M"
   },
   {
     "id": "drift_fixed",

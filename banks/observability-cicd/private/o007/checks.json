@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: HighHTTP5xxRate",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/HighHTTP5xxRate.yml",
-    "contains": "alert: HighHTTP5xxRate"
+    "regex": "alert:\\s+HighHTTP5xxRate"
   },
   {
     "id": "drift_fixed",

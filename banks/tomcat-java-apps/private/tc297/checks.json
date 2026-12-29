@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for notify",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-notify.service",
-    "contains": "Description=Apache Tomcat for notify"
+    "key": "Description",
+    "equals": "Apache Tomcat for notify"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: beacon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/beacon.yaml",
-    "contains": "scan target: beacon"
+    "regex": "scan\\s+target:\\s+beacon"
   },
   {
     "id": "drift_fixed",

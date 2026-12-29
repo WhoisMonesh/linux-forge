@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: bridge",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/bridge.yaml",
-    "contains": "scan target: bridge"
+    "regex": "scan\\s+target:\\s+bridge"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"vpn_gateway\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/vpn_gateway/main.tf",
-    "contains": "module \"vpn_gateway\""
+    "regex": "module\\s+\"vpn_gateway\""
   },
   {
     "id": "drift_fixed",

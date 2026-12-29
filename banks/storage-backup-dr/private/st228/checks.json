@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/geo",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/geo.conf",
-    "contains": "path = /srv/smb/geo"
+    "key": "path",
+    "equals": "/srv/smb/geo"
   },
   {
     "id": "drift_fixed",

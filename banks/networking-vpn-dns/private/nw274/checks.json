@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet helix_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/helix.nft",
-    "contains": "table inet helix_filter"
+    "regex": "table\\s+inet\\s+helix_filter"
   },
   {
     "id": "drift_fixed",

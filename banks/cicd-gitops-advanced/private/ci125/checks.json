@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: epsilon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/epsilon.yaml",
-    "contains": "name: epsilon"
+    "regex": "name:\\s+epsilon"
   },
   {
     "id": "drift_fixed",

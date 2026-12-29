@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: fiber",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/fiber.yaml",
-    "contains": "name: fiber"
+    "regex": "name:\\s+fiber"
   },
   {
     "id": "drift_fixed",

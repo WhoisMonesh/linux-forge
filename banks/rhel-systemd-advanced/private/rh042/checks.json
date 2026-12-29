@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenStream=9441",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/sock-geo.socket",
-    "contains": "ListenStream=9441"
+    "key": "ListenStream",
+    "equals": "9441"
   },
   {
     "id": "drift_fixed",

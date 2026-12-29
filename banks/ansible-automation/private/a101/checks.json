@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart rsyslog",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_rsyslog.yml",
-    "contains": "restart rsyslog"
+    "regex": "restart\\s+rsyslog"
   },
   {
     "id": "drift_fixed",

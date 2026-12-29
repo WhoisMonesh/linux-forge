@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM caddy:2.8-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/caddy-edge/Dockerfile",
-    "contains": "FROM caddy:2.8-alpine"
+    "regex": "FROM\\s+caddy:2\\.8\\-alpine"
   },
   {
     "id": "drift_fixed",

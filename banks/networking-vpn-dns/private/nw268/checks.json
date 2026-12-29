@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet forge_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/forge.nft",
-    "contains": "table inet forge_filter"
+    "regex": "table\\s+inet\\s+forge_filter"
   },
   {
     "id": "drift_fixed",

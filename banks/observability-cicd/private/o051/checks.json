@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: docker-buildx",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/docker-buildx.yml",
-    "contains": "name: docker-buildx"
+    "regex": "name:\\s+docker\\-buildx"
   },
   {
     "id": "drift_fixed",

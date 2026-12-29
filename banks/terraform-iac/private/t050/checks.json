@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"ssh_cidr\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/ssh_cidr.tf",
-    "contains": "variable \"ssh_cidr\""
+    "regex": "variable\\s+\"ssh_cidr\""
   },
   {
     "id": "drift_fixed",

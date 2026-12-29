@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: pr-preview",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/pr-preview.yml",
-    "contains": "name: pr-preview"
+    "regex": "name:\\s+pr\\-preview"
   },
   {
     "id": "drift_fixed",

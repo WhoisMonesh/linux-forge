@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_ecr_repository\" \"api\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_ecr_repository_api.tf",
-    "contains": "resource \"aws_ecr_repository\" \"api\""
+    "regex": "resource\\s+\"aws_ecr_repository\"\\s+\"api\""
   },
   {
     "id": "drift_fixed",

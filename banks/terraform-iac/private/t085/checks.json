@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"prometheus_amp\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/prometheus_amp/main.tf",
-    "contains": "module \"prometheus_amp\""
+    "regex": "module\\s+\"prometheus_amp\""
   },
   {
     "id": "drift_fixed",

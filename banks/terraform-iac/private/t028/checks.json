@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_sns_topic\" \"alerts\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_sns_topic_alerts.tf",
-    "contains": "resource \"aws_sns_topic\" \"alerts\""
+    "regex": "resource\\s+\"aws_sns_topic\"\\s+\"alerts\""
   },
   {
     "id": "drift_fixed",

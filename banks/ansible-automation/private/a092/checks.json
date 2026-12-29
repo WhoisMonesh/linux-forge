@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart postgresql",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_postgresql.yml",
-    "contains": "restart postgresql"
+    "regex": "restart\\s+postgresql"
   },
   {
     "id": "drift_fixed",

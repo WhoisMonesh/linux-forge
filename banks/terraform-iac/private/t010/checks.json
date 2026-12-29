@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_s3_bucket\" \"backups\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_s3_bucket_backups.tf",
-    "contains": "resource \"aws_s3_bucket\" \"backups\""
+    "regex": "resource\\s+\"aws_s3_bucket\"\\s+\"backups\""
   },
   {
     "id": "drift_fixed",

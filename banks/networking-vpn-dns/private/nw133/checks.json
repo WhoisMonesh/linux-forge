@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51832",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-carbon.conf",
-    "contains": "ListenPort = 51832"
+    "key": "ListenPort",
+    "equals": "51832"
   },
   {
     "id": "mode",

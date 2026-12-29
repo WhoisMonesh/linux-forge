@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for booking",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-booking.service",
-    "contains": "Description=Apache Tomcat for booking"
+    "key": "Description",
+    "equals": "Apache Tomcat for booking"
   },
   {
     "id": "drift_fixed",

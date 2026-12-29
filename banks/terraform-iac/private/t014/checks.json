@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_elasticache_cluster\" \"redi",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_elasticache_cluster_redis.tf",
-    "contains": "resource \"aws_elasticache_cluster\" \"redis\""
+    "regex": "resource\\s+\"aws_elasticache_cluster\"\\s+\"redis\""
   },
   {
     "id": "drift_fixed",

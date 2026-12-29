@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"grafana_amg\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/grafana_amg/main.tf",
-    "contains": "module \"grafana_amg\""
+    "regex": "module\\s+\"grafana_amg\""
   },
   {
     "id": "drift_fixed",

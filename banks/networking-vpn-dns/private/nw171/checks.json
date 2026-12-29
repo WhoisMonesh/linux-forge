@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51870",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-nexus.conf",
-    "contains": "ListenPort = 51870"
+    "key": "ListenPort",
+    "equals": "51870"
   },
   {
     "id": "mode",

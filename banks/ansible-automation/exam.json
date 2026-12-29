@@ -28,7 +28,7 @@
       "title": "Build Ansible Inventory for DEV",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -36,7 +36,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -84,7 +84,7 @@
       "title": "Build Ansible Inventory for QA",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -92,7 +92,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -140,7 +140,7 @@
       "title": "Build Ansible Inventory for STAGE",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -148,7 +148,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -196,7 +196,7 @@
       "title": "Build Ansible Inventory for UAT",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -204,7 +204,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -252,7 +252,7 @@
       "title": "Build Ansible Inventory for PREPROD",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -260,7 +260,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -308,7 +308,7 @@
       "title": "Build Ansible Inventory for PROD",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -316,7 +316,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -364,7 +364,7 @@
       "title": "Build Ansible Inventory for DR",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -372,7 +372,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -420,7 +420,7 @@
       "title": "Build Ansible Inventory for SANDBOX",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -428,7 +428,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -476,7 +476,7 @@
       "title": "Build Ansible Inventory for PERF",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -484,7 +484,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",
@@ -532,7 +532,7 @@
       "title": "Build Ansible Inventory for CANARY",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -540,7 +540,7 @@
           "url": "https://docs.ansible.com/ansible/latest/index.html"
         }
       ],
-      "points": 9,
+      "points": 10,
       "params": {
         "env": {
           "type": "choice",

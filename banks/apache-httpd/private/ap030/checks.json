@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName flags.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/flags.conf",
-    "contains": "ServerName flags.corp.internal"
+    "regex": "ServerName\\s+flags\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: web-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/web-chart/Chart.yaml",
-    "contains": "name: web-chart"
+    "regex": "name:\\s+web\\-chart"
   },
   {
     "id": "drift_fixed",

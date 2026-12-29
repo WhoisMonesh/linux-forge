@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: flare",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/flare.yaml",
-    "contains": "name: flare"
+    "regex": "name:\\s+flare"
   },
   {
     "id": "drift_fixed",

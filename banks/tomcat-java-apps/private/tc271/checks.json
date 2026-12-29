@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for forms",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-forms.service",
-    "contains": "Description=Apache Tomcat for forms"
+    "key": "Description",
+    "equals": "Apache Tomcat for forms"
   },
   {
     "id": "drift_fixed",

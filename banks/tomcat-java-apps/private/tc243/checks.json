@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for analytics",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-analytics.service",
-    "contains": "Description=Apache Tomcat for analytics"
+    "key": "Description",
+    "equals": "Apache Tomcat for analytics"
   },
   {
     "id": "drift_fixed",

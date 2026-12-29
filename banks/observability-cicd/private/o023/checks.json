@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: DNSResolutionSlow",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/DNSResolutionSlow.yml",
-    "contains": "alert: DNSResolutionSlow"
+    "regex": "alert:\\s+DNSResolutionSlow"
   },
   {
     "id": "drift_fixed",

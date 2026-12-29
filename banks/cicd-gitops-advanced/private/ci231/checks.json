@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: nexus",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/nexus.yaml",
-    "contains": "name: nexus"
+    "regex": "name:\\s+nexus"
   },
   {
     "id": "drift_fixed",

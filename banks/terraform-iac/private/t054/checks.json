@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"multi_az\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/multi_az.tf",
-    "contains": "variable \"multi_az\""
+    "regex": "variable\\s+\"multi_az\""
   },
   {
     "id": "drift_fixed",

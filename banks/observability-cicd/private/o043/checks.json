@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: backup-logs",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/backup-logs.yml",
-    "contains": "name: backup-logs"
+    "regex": "name:\\s+backup\\-logs"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName cdn.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/cdn.conf",
-    "contains": "ServerName cdn.corp.internal"
+    "regex": "ServerName\\s+cdn\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

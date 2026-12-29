@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: orbit",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/orbit.yaml",
-    "contains": "scan target: orbit"
+    "regex": "scan\\s+target:\\s+orbit"
   },
   {
     "id": "drift_fixed",

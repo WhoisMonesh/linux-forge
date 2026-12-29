@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kafka-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/kafka-chart/Chart.yaml",
-    "contains": "name: kafka-chart"
+    "regex": "name:\\s+kafka\\-chart"
   },
   {
     "id": "drift_fixed",

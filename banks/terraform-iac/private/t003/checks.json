@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_subnet\" \"private_a\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_subnet_private_a.tf",
-    "contains": "resource \"aws_subnet\" \"private_a\""
+    "regex": "resource\\s+\"aws_subnet\"\\s+\"private_a\""
   },
   {
     "id": "drift_fixed",

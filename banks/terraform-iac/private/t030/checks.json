@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_secretsmanager_secret\" \"db",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_secretsmanager_secret_db.tf",
-    "contains": "resource \"aws_secretsmanager_secret\" \"db\""
+    "regex": "resource\\s+\"aws_secretsmanager_secret\"\\s+\"db\""
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName geo.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/geo.conf",
-    "contains": "ServerName geo.corp.internal"
+    "regex": "ServerName\\s+geo\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

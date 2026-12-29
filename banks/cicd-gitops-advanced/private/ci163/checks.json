@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: legacy",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/legacy.yaml",
-    "contains": "name: legacy"
+    "regex": "name:\\s+legacy"
   },
   {
     "id": "drift_fixed",

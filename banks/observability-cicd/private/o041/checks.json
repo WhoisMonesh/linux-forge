@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: worker-jobs",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/worker-jobs.yml",
-    "contains": "name: worker-jobs"
+    "regex": "name:\\s+worker\\-jobs"
   },
   {
     "id": "drift_fixed",

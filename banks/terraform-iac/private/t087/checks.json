@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"secrets_mgr\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/secrets_mgr/main.tf",
-    "contains": "module \"secrets_mgr\""
+    "regex": "module\\s+\"secrets_mgr\""
   },
   {
     "id": "drift_fixed",

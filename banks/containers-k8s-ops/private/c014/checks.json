@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM postgres:16-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/postgres-ext/Dockerfile",
-    "contains": "FROM postgres:16-alpine"
+    "regex": "FROM\\s+postgres:16\\-alpine"
   },
   {
     "id": "drift_fixed",

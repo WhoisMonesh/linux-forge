@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51877",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-origin.conf",
-    "contains": "ListenPort = 51877"
+    "key": "ListenPort",
+    "equals": "51877"
   },
   {
     "id": "mode",

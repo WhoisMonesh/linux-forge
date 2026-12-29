@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM alpine:3.20",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/alpine-tools/Dockerfile",
-    "contains": "FROM alpine:3.20"
+    "regex": "FROM\\s+alpine:3\\.20"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM nginx:1.27-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/nginx-static/Dockerfile",
-    "contains": "FROM nginx:1.27-alpine"
+    "regex": "FROM\\s+nginx:1\\.27\\-alpine"
   },
   {
     "id": "drift_fixed",

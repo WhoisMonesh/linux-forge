@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: NginxReloadFailed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/NginxReloadFailed.yml",
-    "contains": "alert: NginxReloadFailed"
+    "regex": "alert:\\s+NginxReloadFailed"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51873",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-nova.conf",
-    "contains": "ListenPort = 51873"
+    "key": "ListenPort",
+    "equals": "51873"
   },
   {
     "id": "mode",

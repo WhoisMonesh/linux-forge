@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"sqs_queue\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/sqs_queue/main.tf",
-    "contains": "module \"sqs_queue\""
+    "regex": "module\\s+\"sqs_queue\""
   },
   {
     "id": "drift_fixed",

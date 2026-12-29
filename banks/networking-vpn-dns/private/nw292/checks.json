@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet nimbus_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/nimbus.nft",
-    "contains": "table inet nimbus_filter"
+    "regex": "table\\s+inet\\s+nimbus_filter"
   },
   {
     "id": "drift_fixed",

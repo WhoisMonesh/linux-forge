@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"google_container_cluster\" \"gke",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/google_container_cluster_gke.tf",
-    "contains": "resource \"google_container_cluster\" \"gke\""
+    "regex": "resource\\s+\"google_container_cluster\"\\s+\"gke\""
   },
   {
     "id": "drift_fixed",

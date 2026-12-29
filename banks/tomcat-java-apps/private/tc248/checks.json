@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for billing",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-billing.service",
-    "contains": "Description=Apache Tomcat for billing"
+    "key": "Description",
+    "equals": "Apache Tomcat for billing"
   },
   {
     "id": "drift_fixed",

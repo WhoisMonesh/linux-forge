@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: nimbus",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/nimbus.yaml",
-    "contains": "name: nimbus"
+    "regex": "name:\\s+nimbus"
   },
   {
     "id": "drift_fixed",

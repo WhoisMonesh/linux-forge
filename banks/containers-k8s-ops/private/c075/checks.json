@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains kind: ServiceAccount",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/k8s/serviceaccount-ci-bot.yaml",
-    "contains": "kind: ServiceAccount"
+    "regex": "kind:\\s+ServiceAccount"
   },
   {
     "id": "drift_fixed",

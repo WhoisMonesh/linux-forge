@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: apex",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/apex.yaml",
-    "contains": "name: apex"
+    "regex": "name:\\s+apex"
   },
   {
     "id": "drift_fixed",

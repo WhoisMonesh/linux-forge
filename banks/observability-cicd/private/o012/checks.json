@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: RedisDown",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/RedisDown.yml",
-    "contains": "alert: RedisDown"
+    "regex": "alert:\\s+RedisDown"
   },
   {
     "id": "drift_fixed",

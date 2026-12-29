@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: fusion",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/fusion.yaml",
-    "contains": "scan target: fusion"
+    "regex": "scan\\s+target:\\s+fusion"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"kms_key\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/kms_key/main.tf",
-    "contains": "module \"kms_key\""
+    "regex": "module\\s+\"kms_key\""
   },
   {
     "id": "drift_fixed",

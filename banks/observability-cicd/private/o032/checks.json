@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: k8s-audit",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/k8s-audit.yml",
-    "contains": "name: k8s-audit"
+    "regex": "name:\\s+k8s\\-audit"
   },
   {
     "id": "drift_fixed",

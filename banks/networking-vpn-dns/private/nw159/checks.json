@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51858",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-kernel.conf",
-    "contains": "ListenPort = 51858"
+    "key": "ListenPort",
+    "equals": "51858"
   },
   {
     "id": "mode",

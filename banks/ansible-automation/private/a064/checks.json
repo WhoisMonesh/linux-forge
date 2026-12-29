@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: redis_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/redis_cluster.yml",
-    "contains": "role_name: redis_cluster"
+    "regex": "role_name:\\s+redis_cluster"
   },
   {
     "id": "drift_fixed",

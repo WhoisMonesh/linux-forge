@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: tls_certbot",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/tls_certbot.yml",
-    "contains": "role_name: tls_certbot"
+    "regex": "role_name:\\s+tls_certbot"
   },
   {
     "id": "drift_fixed",

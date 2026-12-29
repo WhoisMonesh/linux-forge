@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: ssh_hardening",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/ssh_hardening.yml",
-    "contains": "role_name: ssh_hardening"
+    "regex": "role_name:\\s+ssh_hardening"
   },
   {
     "id": "drift_fixed",

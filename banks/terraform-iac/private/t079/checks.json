@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"lambda_fn\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/lambda_fn/main.tf",
-    "contains": "module \"lambda_fn\""
+    "regex": "module\\s+\"lambda_fn\""
   },
   {
     "id": "drift_fixed",

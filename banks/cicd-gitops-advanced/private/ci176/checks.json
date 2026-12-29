@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: onyx",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/onyx.yaml",
-    "contains": "name: onyx"
+    "regex": "name:\\s+onyx"
   },
   {
     "id": "drift_fixed",

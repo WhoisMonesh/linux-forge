@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: oxide",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/oxide.yaml",
-    "contains": "scan target: oxide"
+    "regex": "scan\\s+target:\\s+oxide"
   },
   {
     "id": "drift_fixed",

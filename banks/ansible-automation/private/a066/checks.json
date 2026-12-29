@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: elk_shipper",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/elk_shipper.yml",
-    "contains": "role_name: elk_shipper"
+    "regex": "role_name:\\s+elk_shipper"
   },
   {
     "id": "drift_fixed",

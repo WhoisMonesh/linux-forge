@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains from_port = 22",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/security/sg_ssh_bastion.tf",
-    "contains": "from_port = 22"
+    "regex": "from_port\\s+=\\s+22"
   },
   {
     "id": "drift_fixed",

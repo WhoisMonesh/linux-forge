@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51853",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-helix.conf",
-    "contains": "ListenPort = 51853"
+    "key": "ListenPort",
+    "equals": "51853"
   },
   {
     "id": "mode",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: meteor",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/meteor.yaml",
-    "contains": "scan target: meteor"
+    "regex": "scan\\s+target:\\s+meteor"
   },
   {
     "id": "drift_fixed",

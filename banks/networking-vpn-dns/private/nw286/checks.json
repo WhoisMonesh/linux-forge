@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet matrix_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/matrix.nft",
-    "contains": "table inet matrix_filter"
+    "regex": "table\\s+inet\\s+matrix_filter"
   },
   {
     "id": "drift_fixed",

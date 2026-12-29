@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName members.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/members.conf",
-    "contains": "ServerName members.corp.internal"
+    "regex": "ServerName\\s+members\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

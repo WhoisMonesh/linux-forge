@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: SSLCertExpiringSoon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/SSLCertExpiringSoon.yml",
-    "contains": "alert: SSLCertExpiringSoon"
+    "regex": "alert:\\s+SSLCertExpiringSoon"
   },
   {
     "id": "drift_fixed",

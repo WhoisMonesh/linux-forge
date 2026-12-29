@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"google_compute_network\" \"vpc\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/google_compute_network_vpc.tf",
-    "contains": "resource \"google_compute_network\" \"vpc\""
+    "regex": "resource\\s+\"google_compute_network\"\\s+\"vpc\""
   },
   {
     "id": "drift_fixed",

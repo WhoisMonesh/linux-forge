@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains kind: CronJob",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/k8s/cronjob-nightly-bkp.yaml",
-    "contains": "kind: CronJob"
+    "regex": "kind:\\s+CronJob"
   },
   {
     "id": "drift_fixed",

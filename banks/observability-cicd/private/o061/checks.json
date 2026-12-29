@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: nightly-e2e",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/nightly-e2e.yml",
-    "contains": "name: nightly-e2e"
+    "regex": "name:\\s+nightly\\-e2e"
   },
   {
     "id": "drift_fixed",

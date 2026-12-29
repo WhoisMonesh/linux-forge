@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: OOMKillDetected",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/OOMKillDetected.yml",
-    "contains": "alert: OOMKillDetected"
+    "regex": "alert:\\s+OOMKillDetected"
   },
   {
     "id": "drift_fixed",

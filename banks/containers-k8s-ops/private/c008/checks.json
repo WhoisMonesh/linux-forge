@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM php:8.3-fpm-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/php-fpm/Dockerfile",
-    "contains": "FROM php:8.3-fpm-alpine"
+    "regex": "FROM\\s+php:8\\.3\\-fpm\\-alpine"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: ansible-runs",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/ansible-runs.yml",
-    "contains": "name: ansible-runs"
+    "regex": "name:\\s+ansible\\-runs"
   },
   {
     "id": "drift_fixed",

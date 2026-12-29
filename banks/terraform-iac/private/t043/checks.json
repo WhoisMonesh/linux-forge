@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"db_allocated_gb\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/db_allocated_gb.tf",
-    "contains": "variable \"db_allocated_gb\""
+    "regex": "variable\\s+\"db_allocated_gb\""
   },
   {
     "id": "drift_fixed",

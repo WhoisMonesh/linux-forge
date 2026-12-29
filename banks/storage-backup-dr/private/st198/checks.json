@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/blob",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/blob.conf",
-    "contains": "path = /srv/smb/blob"
+    "key": "path",
+    "equals": "/srv/smb/blob"
   },
   {
     "id": "drift_fixed",

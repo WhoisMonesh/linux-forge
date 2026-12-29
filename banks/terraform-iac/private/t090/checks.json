@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains from_port = 80",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/security/sg_http_redirect.tf",
-    "contains": "from_port = 80"
+    "regex": "from_port\\s+=\\s+80"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains from_port = 4318",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/security/sg_otel_4318.tf",
-    "contains": "from_port = 4318"
+    "regex": "from_port\\s+=\\s+4318"
   },
   {
     "id": "drift_fixed",

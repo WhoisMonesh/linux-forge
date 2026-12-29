@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: ntp_chrony",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/ntp_chrony.yml",
-    "contains": "role_name: ntp_chrony"
+    "regex": "role_name:\\s+ntp_chrony"
   },
   {
     "id": "drift_fixed",

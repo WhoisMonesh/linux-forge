@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: helix",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/helix.yaml",
-    "contains": "scan target: helix"
+    "regex": "scan\\s+target:\\s+helix"
   },
   {
     "id": "drift_fixed",

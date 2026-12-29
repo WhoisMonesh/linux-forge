@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for downloads",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-downloads.service",
-    "contains": "Description=Apache Tomcat for downloads"
+    "key": "Description",
+    "equals": "Apache Tomcat for downloads"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: cloud",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/cloud.yaml",
-    "contains": "scan target: cloud"
+    "regex": "scan\\s+target:\\s+cloud"
   },
   {
     "id": "drift_fixed",

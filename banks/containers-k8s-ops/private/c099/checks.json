@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: canary-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/canary-chart/Chart.yaml",
-    "contains": "name: canary-chart"
+    "regex": "name:\\s+canary\\-chart"
   },
   {
     "id": "drift_fixed",

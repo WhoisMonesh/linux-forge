@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: cron_jobs",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/cron_jobs.yml",
-    "contains": "role_name: cron_jobs"
+    "regex": "role_name:\\s+cron_jobs"
   },
   {
     "id": "drift_fixed",

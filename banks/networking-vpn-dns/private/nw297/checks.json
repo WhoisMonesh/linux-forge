@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet orbit_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/orbit.nft",
-    "contains": "table inet orbit_filter"
+    "regex": "table\\s+inet\\s+orbit_filter"
   },
   {
     "id": "drift_fixed",

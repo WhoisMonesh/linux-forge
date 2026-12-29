@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: beacon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/beacon.yaml",
-    "contains": "name: beacon"
+    "regex": "name:\\s+beacon"
   },
   {
     "id": "drift_fixed",

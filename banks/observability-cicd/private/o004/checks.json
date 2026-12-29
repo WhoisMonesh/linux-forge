@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: InodeExhaustion",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/InodeExhaustion.yml",
-    "contains": "alert: InodeExhaustion"
+    "regex": "alert:\\s+InodeExhaustion"
   },
   {
     "id": "drift_fixed",
