@@ -597,6 +597,9 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 		return fail(fmt.Sprintf("mode=%04o is not executable", m.Mode), fmt.Sprintf("%04o", m.Mode), "+x")
 
 	default:
+		if res, handled := runBehavioralCheck(c, sb, pass, fail); handled {
+			return res
+		}
 		return fail(fmt.Sprintf("unknown check kind %q", c.Kind), "", "")
 	}
 }

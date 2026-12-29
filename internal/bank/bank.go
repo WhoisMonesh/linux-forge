@@ -105,6 +105,9 @@ type CheckSpec struct {
 	Proto    string            `json:"proto,omitempty"`
 	Action   string            `json:"action,omitempty"`
 	Key      string            `json:"key,omitempty"`
+	Section  string            `json:"section,omitempty"`
+	URL      string            `json:"url,omitempty"`
+	Status   int               `json:"status,omitempty"`
 	Why      string            `json:"why,omitempty"`
 	Params   map[string]string `json:"-"`
 }
