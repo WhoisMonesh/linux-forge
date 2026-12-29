@@ -7,6 +7,14 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+      args:
+        LF_VERSION: "${LF_VERSION:-0.5.0}"
+        LF_COMMIT: "${LF_COMMIT:-dev}"
+        LF_CHANNEL: "${LF_CHANNEL:-main}"
+        LF_BUILT_AT: "${LF_BUILT_AT:-}"
+        HTTP_PROXY: "${HTTP_PROXY:-}"
+        HTTPS_PROXY: "${HTTPS_PROXY:-}"
+        LF_CURL_INSECURE: "${LF_CURL_INSECURE:-0}"
     hostname: srv-real-01
     labels:
       com.linux-forge.managed: "true"

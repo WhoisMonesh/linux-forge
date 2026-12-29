@@ -25,13 +25,65 @@ detect_runtime() {
   fi
 }
 
+build_server() {
+  local ver commit chan built_at ldflags
+  ver="$(cat VERSION 2>/dev/null || echo '0.5.0')"
+  commit="$(git rev-parse --short HEAD 2>/dev/null || echo 'dev')"
+  chan="${LF_CHANNEL:-$(git rev-parse --abbrev-ref HEAD 2>/dev/null || echo 'main')}"
+  built_at="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+  ldflags="-X linux-forge/internal/updater.DefaultVersion=${ver} -X linux-forge/internal/updater.DefaultCommit=${commit} -X linux-forge/internal/updater.DefaultChannel=${chan} -X linux-forge/internal/updater.DefaultBuiltAt=${built_at}"
+  mkdir -p bin
+  go build -ldflags "$ldflags" -o bin/lf-server ./cmd/lf-server
+}
+
+ensure_root_web_dist() {
+  if [ ! -f web/dist/index.html ]; then
+    echo "==> Building web/dist for root base path (/)..."
+    (cd web && [ -d node_modules ] || npm install --no-audit --no-fund && VITE_BASE=/ npm run build)
+    return 0
+  fi
+  if grep -q '/linux-forge/' web/dist/index.html 2>/dev/null; then
+    echo "==> Detected non-root base (/linux-forge/) in web/dist/index.html — rebuilding for /..."
+    (cd web && VITE_BASE=/ npm run build)
+  fi
+}
+
+pick_free_port() {
+  local p
+  for p in 8091 8095 8096 8097 8098 8099; do
+    if ! python3 -c "import socket,sys; s=socket.socket(); rc=s.connect_ex(('127.0.0.1',int(sys.argv[1]))); s.close(); sys.exit(0 if rc!=0 else 1)" "$p" 2>/dev/null; then
+      continue
+    fi
+    echo "$p"
+    return 0
+  done
+  echo "8091"
+}
+
+copy_extra_ca() {
+  if [ -n "${LF_EXTRA_CA_CERT:-}" ] && [ -f "${LF_EXTRA_CA_CERT}" ]; then
+    mkdir -p deploy/certs
+    cp "${LF_EXTRA_CA_CERT}" deploy/certs/extra-ca.crt
+    echo "  ✓ Copied extra CA cert into deploy/certs/extra-ca.crt (gitignored)"
+  fi
+}
+
 cmd="${1:-help}"
 shift || true
 
 PROFILE="sandbox"
-for arg in "$@"; do
-  case "$arg" in
-    --profile=*) PROFILE="${arg#--profile=}" ;;
+TEST_OTA=0
+CHECK_ONLY=0
+BRANCH=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --profile=*) PROFILE="${1#--profile=}"; shift ;;
+    --profile) PROFILE="${2:-sandbox}"; shift 2 ;;
+    --branch=*) BRANCH="${1#--branch=}"; shift ;;
+    --branch) BRANCH="${2:-main}"; shift 2 ;;
+    --test-ota) TEST_OTA=1; shift ;;
+    --check) CHECK_ONLY=1; shift ;;
+    *) break ;;
   esac
 done
 
@@ -39,6 +91,7 @@ case "$cmd" in
   doctor)
     echo "linux-forge prerequisite & runtime check"
     echo "────────────────────────────────────────"
+    printf "  %-14s : %s\n" "version" "$(cat VERSION 2>/dev/null || echo '0.5.0') ($(git rev-parse --short HEAD 2>/dev/null || echo 'dev'))"
     printf "  %-14s : %s\n" "os/arch" "$(uname -s)/$(uname -m)"
     chk() {
       local label="$1" req="$2" cmd_out="$3"
@@ -55,7 +108,7 @@ case "$cmd" in
     chk "python3" "validate" "$(python3 --version 2>/dev/null || true)"
     chk "curl"    "required" "$(curl --version 2>/dev/null | head -n1 || true)"
     rt="$(detect_runtime)"
-    echo "  ── container runtimes (optional for --profile=docker) ──"
+    echo "  ── container runtimes (optional for --profile docker|lite|apple) ──"
     if command -v orbctl >/dev/null 2>&1; then
       printf "  [OK] %-9s : installed (%s)\n" "orbstack" "$(orbctl version 2>/dev/null | head -n1 || echo ready)"
     else
@@ -85,33 +138,67 @@ case "$cmd" in
     go test -count=1 ./...
     ;;
   build)
-    mkdir -p bin
-    go build -o bin/lf-server ./cmd/lf-server
-    (cd web && npm run build)
-    echo "Built bin/lf-server and web/dist"
+    build_server
+    (cd web && VITE_BASE=/ npm run build)
+    echo "Built bin/lf-server (v$(cat VERSION 2>/dev/null || echo '0.5.0')) and web/dist"
     ;;
   up|dev)
-    if [ ! -f bin/lf-server ]; then
-      mkdir -p bin
-      go build -o bin/lf-server ./cmd/lf-server
+    copy_extra_ca
+    [ -f bin/lf-server ] || build_server
+    ensure_root_web_dist
+    PORT="$(pick_free_port)"
+    if [ "$PORT" != "8091" ]; then
+      echo "==> Port 8091 is busy — using free port ${PORT}"
     fi
-    if [ ! -d web/dist ]; then
-      (cd web && npm install && npm run build)
+    if [ "$TEST_OTA" -eq 1 ]; then
+      export LF_COMMIT="0000000"
+      echo "==> --test-ota enabled (LF_COMMIT=0000000 to preview New Version modal)"
     fi
-    if [ "$PROFILE" = "docker" ]; then
+    if [ "$PROFILE" = "apple" ]; then
+      ./deploy/apple/up.sh
+    elif [ "$PROFILE" = "docker" ] || [ "$PROFILE" = "lite" ]; then
       rt="$(detect_runtime)"
-      echo "Starting linux-forge (--profile=docker, detected=$rt) at http://localhost:8091 ..."
+      echo "Starting linux-forge (--profile=${PROFILE}, detected=${rt}) at http://localhost:${PORT} ..."
       if [ "$rt" = "orbstack" ] || [ "$rt" = "docker" ]; then
-        docker compose -f deploy/linux/compose.yaml up -d --build
+        LF_VERSION="$(cat VERSION 2>/dev/null || echo '0.5.0')" LF_COMMIT="$(git rev-parse --short HEAD 2>/dev/null || echo 'dev')" \
+          docker compose -f deploy/linux/compose.yaml up -d --build
       elif [ "$rt" = "podman" ]; then
         podman compose -f deploy/linux/compose.yaml up -d --build 2>/dev/null || podman-compose -f deploy/linux/compose.yaml up -d --build
       fi
     else
-      echo "Starting linux-forge (--profile=sandbox) at http://localhost:8091 ..."
+      echo "Starting linux-forge (--profile=sandbox) at http://localhost:${PORT} ..."
     fi
-    exec ./bin/lf-server -addr :8091 -profile "$PROFILE"
+    exec ./bin/lf-server -addr ":${PORT}" -profile "$PROFILE"
+    ;;
+  update)
+    target_branch="${BRANCH:-$(git rev-parse --abbrev-ref HEAD 2>/dev/null || echo 'main')}"
+    if [ "$CHECK_ONLY" -eq 1 ]; then
+      git fetch origin "$target_branch" --quiet
+      local_sha="$(git rev-parse --short HEAD)"
+      remote_sha="$(git rev-parse --short "origin/${target_branch}")"
+      echo "local=${local_sha} remote=${remote_sha} branch=${target_branch}"
+      if [ "$local_sha" != "$remote_sha" ]; then
+        echo "Update available:"
+        git log --oneline "${local_sha}..${remote_sha}"
+        exit 10
+      fi
+      echo "Up to date!"
+      exit 0
+    fi
+    echo "==> Updating linux-forge (${target_branch})..."
+    git pull --ff-only origin "$target_branch"
+    copy_extra_ca
+    build_server
+    (cd web && VITE_BASE=/ npm run build)
+    if [ "$PROFILE" = "apple" ]; then
+      ./deploy/apple/up.sh
+    elif [ "$PROFILE" = "lite" ] || [ "$PROFILE" = "docker" ] || [ "$PROFILE" = "full" ]; then
+      docker compose -f deploy/linux/compose.yaml up -d --build || true
+    fi
+    echo "✓ Updated to v$(cat VERSION 2>/dev/null || echo '0.5.0') ($(git rev-parse --short HEAD))."
     ;;
   docker-up)
+    copy_extra_ca
     rt="$(detect_runtime)"
     if [ "$rt" = "podman" ]; then
       podman compose -f deploy/linux/compose.yaml up -d --build 2>/dev/null || podman-compose -f deploy/linux/compose.yaml up -d --build
@@ -184,7 +271,7 @@ case "$cmd" in
     echo "Cleared .data sandbox and history state"
     ;;
   *)
-    echo "usage: ./lf {doctor|validate|test|build|up [--profile=sandbox|docker]|dev|docker-up|docker-down|docker-reset|lab-shell [id]|k3s-up|k3s-down|k3s-status|reset-state}"
+    echo "usage: ./lf {doctor|validate|test|build|up|dev [--profile sandbox|docker|lite|apple] [--test-ota]|update [--check|--profile lite|apple|full|--branch main|dev]|docker-up|docker-down|docker-reset|lab-shell [id]|k3s-up|k3s-down|k3s-status|reset-state}"
     exit 1
     ;;
 esac
