@@ -1,7 +1,10 @@
-# Squid ACL Policy: file (squid)
+# [Change Request] Squid ACL Policy: file (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: file (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/file.conf`**.
+Production change ticket **CR-8249** requires bringing **`Squid ACL Policy: file (squid)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/file.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/squid/conf.d/file.conf`
+- **Required state:** Must enforce **`allow_file`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/squid/conf.d/file.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

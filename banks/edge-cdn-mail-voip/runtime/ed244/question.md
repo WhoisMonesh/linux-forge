@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: log (cf)
+# [On-Call Handoff] Cloudflare Tunnel Ingress: log (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: log (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/log.yml`**.
+Previous on-call escalated **Cloudflare Tunnel Ingress: log (cf)** (`ED244`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/log.yml` and remediate the misconfigured/drifted setting so that it enforces **`log.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/cloudflared/conf.d/log.yml`
+- **Goal:** Ensure **`log.edge.example.com`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/cloudflared/conf.d/log.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

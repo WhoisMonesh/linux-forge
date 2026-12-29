@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: cart (xplane)
+# [Post-Deploy Regression] Crossplane Resource Claim: cart (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: cart (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/cart.yaml`**.
+Following the latest release window, canary verification caught a regression on **Crossplane Resource Claim: cart (xplane)** (`FI079`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/cart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cart-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/crossplane/cart.yaml`
+- **Expected baseline:** **`name: cart-db`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/crossplane/cart.yaml` without replacing the entire file with a stub.
+- Restore **`name: cart-db`** and confirm the configuration parses cleanly.

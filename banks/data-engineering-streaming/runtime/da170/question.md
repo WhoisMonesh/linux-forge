@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: gw (dbt)
+# [Post-Deploy Regression] dbt Analytics SQL Model: gw (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: gw (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/gw.sql`**.
+Following the latest release window, canary verification caught a regression on **dbt Analytics SQL Model: gw (dbt)** (`DA170`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/gw.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.gw_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/dbt/models/gw.sql`
+- **Expected baseline:** **`raw.gw_events`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/dbt/models/gw.sql` without replacing the entire file with a stub.
+- Restore **`raw.gw_events`** and confirm the configuration parses cleanly.

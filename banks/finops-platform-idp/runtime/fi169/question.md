@@ -1,7 +1,10 @@
-# KEDA ScaledObject: grpc (keda)
+# [Compliance Audit Finding] KEDA ScaledObject: grpc (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: grpc (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/grpc.yaml`**.
+Internal security & reliability review raised finding **AUD-5139** for **KEDA ScaledObject: grpc (keda)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/grpc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: grpc-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/keda/grpc.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: grpc-scale`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/keda/grpc.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

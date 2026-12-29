@@ -1,7 +1,10 @@
-# FinOps Budget Policy: cart (finops)
+# [Compliance Audit Finding] FinOps Budget Policy: cart (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: cart (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/cart.yaml`**.
+Internal security & reliability review raised finding **AUD-4801** for **FinOps Budget Policy: cart (finops)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/cart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: cart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/finops/cart.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`team: cart`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/finops/cart.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

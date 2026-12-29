@@ -1,7 +1,10 @@
-# Suricata Alert Rule: auth (suricata)
+# [Staging Promotion Blocker] Suricata Alert Rule: auth (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: auth (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/auth.rules`**.
+Release automation paused promotion for **Suricata Alert Rule: auth (suricata)** (`ED255`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/auth.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe auth`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/suricata/rules/auth.rules`
+- **Validation check:** Expects **`Probe auth`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/suricata/rules/auth.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: etl (xplane)
+# [Compliance Audit Finding] Crossplane Resource Claim: etl (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: etl (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/etl.yaml`**.
+Internal security & reliability review raised finding **AUD-6764** for **Crossplane Resource Claim: etl (xplane)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: etl-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/crossplane/etl.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: etl-db`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/crossplane/etl.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

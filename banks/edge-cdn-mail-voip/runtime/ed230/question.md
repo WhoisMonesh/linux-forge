@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: gql (cf)
+# [Post-Deploy Regression] Cloudflare Tunnel Ingress: gql (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: gql (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/gql.yml`**.
+Following the latest release window, canary verification caught a regression on **Cloudflare Tunnel Ingress: gql (cf)** (`ED230`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/gql.yml` and remediate the misconfigured/drifted setting so that it enforces **`gql.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cloudflared/conf.d/gql.yml`
+- **Expected baseline:** **`gql.edge.example.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cloudflared/conf.d/gql.yml` without replacing the entire file with a stub.
+- Restore **`gql.edge.example.com`** and confirm the configuration parses cleanly.

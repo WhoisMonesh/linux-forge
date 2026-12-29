@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: flow (dovecot)
+# [Change Request] Dovecot Mailbox Config: flow (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: flow (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-flow.conf`**.
+Production change ticket **CR-6043** requires bringing **`Dovecot Mailbox Config: flow (dovecot)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-flow.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace flow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/dovecot/conf.d/90-flow.conf`
+- **Required state:** Must enforce **`namespace flow`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/dovecot/conf.d/90-flow.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

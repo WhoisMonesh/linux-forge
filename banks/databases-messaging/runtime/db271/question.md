@@ -1,7 +1,10 @@
-# Elasticsearch Config: docs (elastic)
+# [SEV-2 Alert] Elasticsearch Config: docs (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: docs (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/docs.yml`**.
+Automated health checks flagged **Elasticsearch Config: docs (elastic)** (`DB271`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/docs.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/elasticsearch/conf.d/docs.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`network.host: 127.0.0.1`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/elasticsearch/conf.d/docs.yml` and remediate the faulty directive so **`network.host: 127.0.0.1`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

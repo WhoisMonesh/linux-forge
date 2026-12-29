@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: idx (ch)
+# [Compliance Audit Finding] ClickHouse Table DDL: idx (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: idx (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/idx.sql`**.
+Internal security & reliability review raised finding **AUD-6261** for **ClickHouse Table DDL: idx (ch)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/idx.sql` and remediate the misconfigured/drifted setting so that it enforces **`idx_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/clickhouse/idx.sql`
+- **Control requirement:** Configuration must explicitly enforce **`idx_logs`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/clickhouse/idx.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

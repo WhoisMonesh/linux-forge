@@ -1,7 +1,10 @@
-# KEDA ScaledObject: bus (keda)
+# [SEV-2 Alert] KEDA ScaledObject: bus (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: bus (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/bus.yaml`**.
+Automated health checks flagged **KEDA ScaledObject: bus (keda)** (`FI138`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/bus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bus-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/keda/bus.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: bus-scale`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/keda/bus.yaml` and remediate the faulty directive so **`name: bus-scale`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Debezium Connector JSON: fed (cdc)
+# [On-Call Handoff] Debezium Connector JSON: fed (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: fed (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/fed.json`**.
+Previous on-call escalated **Debezium Connector JSON: fed (cdc)** (`DA283`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/fed.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/data/debezium/fed.json`
+- **Goal:** Ensure **`cdc-fed`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/data/debezium/fed.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

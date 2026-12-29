@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: data (xplane)
+# [Compliance Audit Finding] Crossplane Resource Claim: data (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: data (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/data.yaml`**.
+Internal security & reliability review raised finding **AUD-9712** for **Crossplane Resource Claim: data (xplane)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: data-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/crossplane/data.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: data-db`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/crossplane/data.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

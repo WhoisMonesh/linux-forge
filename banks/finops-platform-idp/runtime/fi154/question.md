@@ -1,7 +1,10 @@
-# KEDA ScaledObject: docs (keda)
+# [Change Request] KEDA ScaledObject: docs (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: docs (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/docs.yaml`**.
+Production change ticket **CR-7715** requires bringing **`KEDA ScaledObject: docs (keda)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/docs.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: docs-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/keda/docs.yaml`
+- **Required state:** Must enforce **`name: docs-scale`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/keda/docs.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Karpenter NodePool: gw (karpenter)
+# [Compliance Audit Finding] Karpenter NodePool: gw (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: gw (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/gw.yaml`**.
+Internal security & reliability review raised finding **AUD-6311** for **Karpenter NodePool: gw (karpenter)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/gw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/karpenter/gw.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: pool-gw`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/karpenter/gw.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

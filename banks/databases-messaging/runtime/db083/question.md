@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: fraud (mysql)
+# [Post-Deploy Regression] MySQL/MariaDB Tuning: fraud (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: fraud (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/fraud.cnf`**.
+Following the latest release window, canary verification caught a regression on **MySQL/MariaDB Tuning: fraud (mysql)** (`DB083`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/fraud.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# fraud`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mysql/mysql.conf.d/fraud.cnf`
+- **Expected baseline:** **`# fraud`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mysql/mysql.conf.d/fraud.cnf` without replacing the entire file with a stub.
+- Restore **`# fraud`** and confirm the configuration parses cleanly.

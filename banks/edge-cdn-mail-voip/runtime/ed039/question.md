@@ -1,7 +1,10 @@
-# Postfix Transport Map: flow (postfix)
+# [Post-Deploy Regression] Postfix Transport Map: flow (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: flow (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/flow.cf`**.
+Following the latest release window, canary verification caught a regression on **Postfix Transport Map: flow (postfix)** (`ED039`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/flow.cf` and remediate the misconfigured/drifted setting so that it enforces **`flow.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/postfix/maps/flow.cf`
+- **Expected baseline:** **`flow.corp.internal`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/postfix/maps/flow.cf` without replacing the entire file with a stub.
+- Restore **`flow.corp.internal`** and confirm the configuration parses cleanly.

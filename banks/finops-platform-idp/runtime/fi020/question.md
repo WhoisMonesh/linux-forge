@@ -1,7 +1,10 @@
-# Backstage Component YAML: chat (backstage)
+# [Change Request] Backstage Component YAML: chat (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: chat (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/chat.yaml`**.
+Production change ticket **CR-1832** requires bringing **`Backstage Component YAML: chat (backstage)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/chat.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-chat`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/backstage/chat.yaml`
+- **Required state:** Must enforce **`owner: team-chat`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/backstage/chat.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

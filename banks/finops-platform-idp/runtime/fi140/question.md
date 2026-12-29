@@ -1,7 +1,10 @@
-# KEDA ScaledObject: calc (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: calc (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: calc (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/calc.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: calc (keda)** (`FI140`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/calc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: calc-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/calc.yaml`
+- **Expected baseline:** **`name: calc-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/calc.yaml` without replacing the entire file with a stub.
+- Restore **`name: calc-scale`** and confirm the configuration parses cleanly.

@@ -1,5 +1,9 @@
-Run `groupadd mlops` first.
+**Where to look:** Start by inspecting `/bin/bash` on the target host (or check **Staged Lab Files** in the System Inspector).
 
 ---
 
-Then `useradd -m -s /bin/bash -G mlops,docker grace-ml`.
+**How to inspect:** Use `grep -n` or `cat` to inspect the existing file and spot the misconfigured or stale line.
+
+---
+
+**Fix strategy:** Run `groupadd mlops` first.

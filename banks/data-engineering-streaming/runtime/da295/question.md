@@ -1,7 +1,10 @@
-# Debezium Connector JSON: ha (cdc)
+# [Change Request] Debezium Connector JSON: ha (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: ha (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/ha.json`**.
+Production change ticket **CR-7457** requires bringing **`Debezium Connector JSON: ha (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/ha.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-ha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/ha.json`
+- **Required state:** Must enforce **`cdc-ha`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/ha.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: cache (ch)
+# [Staging Promotion Blocker] ClickHouse Table DDL: cache (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: cache (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/cache.sql`**.
+Release automation paused promotion for **ClickHouse Table DDL: cache (ch)** (`DA201`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/cache.sql` and remediate the misconfigured/drifted setting so that it enforces **`cache_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/clickhouse/cache.sql`
+- **Validation check:** Expects **`cache_logs`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/clickhouse/cache.sql` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Squid ACL Policy: batch (squid)
+# [Staging Promotion Blocker] Squid ACL Policy: batch (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: batch (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/batch.conf`**.
+Release automation paused promotion for **Squid ACL Policy: batch (squid)** (`ED134`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/batch.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/squid/conf.d/batch.conf`
+- **Validation check:** Expects **`allow_batch`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/squid/conf.d/batch.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

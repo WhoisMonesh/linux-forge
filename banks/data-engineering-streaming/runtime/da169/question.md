@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: grpc (dbt)
+# [Post-Deploy Regression] dbt Analytics SQL Model: grpc (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: grpc (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/grpc.sql`**.
+Following the latest release window, canary verification caught a regression on **dbt Analytics SQL Model: grpc (dbt)** (`DA169`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/grpc.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.grpc_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/dbt/models/grpc.sql`
+- **Expected baseline:** **`raw.grpc_events`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/dbt/models/grpc.sql` without replacing the entire file with a stub.
+- Restore **`raw.grpc_events`** and confirm the configuration parses cleanly.

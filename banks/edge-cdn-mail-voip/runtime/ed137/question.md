@@ -1,7 +1,10 @@
-# Squid ACL Policy: boot (squid)
+# [Change Request] Squid ACL Policy: boot (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: boot (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/boot.conf`**.
+Production change ticket **CR-3514** requires bringing **`Squid ACL Policy: boot (squid)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/boot.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/squid/conf.d/boot.conf`
+- **Required state:** Must enforce **`allow_boot`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/squid/conf.d/boot.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Postfix Transport Map: file (postfix)
+# [Post-Deploy Regression] Postfix Transport Map: file (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: file (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/file.cf`**.
+Following the latest release window, canary verification caught a regression on **Postfix Transport Map: file (postfix)** (`ED036`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/file.cf` and remediate the misconfigured/drifted setting so that it enforces **`file.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/postfix/maps/file.cf`
+- **Expected baseline:** **`file.corp.internal`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/postfix/maps/file.cf` without replacing the entire file with a stub.
+- Restore **`file.corp.internal`** and confirm the configuration parses cleanly.

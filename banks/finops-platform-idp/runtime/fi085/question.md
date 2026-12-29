@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: cms (xplane)
+# [Staging Promotion Blocker] Crossplane Resource Claim: cms (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: cms (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/cms.yaml`**.
+Release automation paused promotion for **Crossplane Resource Claim: cms (xplane)** (`FI085`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/cms.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cms-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/crossplane/cms.yaml`
+- **Validation check:** Expects **`name: cms-db`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/crossplane/cms.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Backstage Component YAML: evt (backstage)
+# [SEV-2 Alert] Backstage Component YAML: evt (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: evt (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/evt.yaml`**.
+Automated health checks flagged **Backstage Component YAML: evt (backstage)** (`FI033`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/evt.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-evt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/backstage/evt.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`owner: team-evt`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/backstage/evt.yaml` and remediate the faulty directive so **`owner: team-evt`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

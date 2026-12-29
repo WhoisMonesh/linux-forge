@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: batch (ch)
+# [SEV-2 Alert] ClickHouse Table DDL: batch (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: batch (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/batch.sql`**.
+Automated health checks flagged **ClickHouse Table DDL: batch (ch)** (`DA196`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/batch.sql` and remediate the misconfigured/drifted setting so that it enforces **`batch_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/clickhouse/batch.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`batch_logs`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/clickhouse/batch.sql` and remediate the faulty directive so **`batch_logs`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

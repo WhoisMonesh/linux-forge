@@ -1,7 +1,10 @@
-# Karpenter NodePool: crm (karpenter)
+# [Staging Promotion Blocker] Karpenter NodePool: crm (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: crm (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/crm.yaml`**.
+Release automation paused promotion for **Karpenter NodePool: crm (karpenter)** (`FI211`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/crm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/karpenter/crm.yaml`
+- **Validation check:** Expects **`name: pool-crm`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/karpenter/crm.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

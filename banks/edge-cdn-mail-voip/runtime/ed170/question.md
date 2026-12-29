@@ -1,7 +1,10 @@
-# Squid ACL Policy: gw (squid)
+# [On-Call Handoff] Squid ACL Policy: gw (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: gw (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/gw.conf`**.
+Previous on-call escalated **Squid ACL Policy: gw (squid)** (`ED170`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/gw.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/squid/conf.d/gw.conf`
+- **Goal:** Ensure **`allow_gw`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/squid/conf.d/gw.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

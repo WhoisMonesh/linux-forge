@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: geo (ch)
+# [Compliance Audit Finding] ClickHouse Table DDL: geo (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: geo (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/geo.sql`**.
+Internal security & reliability review raised finding **AUD-2417** for **ClickHouse Table DDL: geo (ch)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/geo.sql` and remediate the misconfigured/drifted setting so that it enforces **`geo_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/clickhouse/geo.sql`
+- **Control requirement:** Configuration must explicitly enforce **`geo_logs`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/clickhouse/geo.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

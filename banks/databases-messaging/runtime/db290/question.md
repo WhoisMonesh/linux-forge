@@ -1,7 +1,10 @@
-# Elasticsearch Config: identity (elastic)
+# [Change Request] Elasticsearch Config: identity (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: identity (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/identity.yml`**.
+Production change ticket **CR-4116** requires bringing **`Elasticsearch Config: identity (elastic)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/identity.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/elasticsearch/conf.d/identity.yml`
+- **Required state:** Must enforce **`network.host: 127.0.0.1`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/elasticsearch/conf.d/identity.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

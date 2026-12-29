@@ -1,7 +1,10 @@
-# Suricata Alert Rule: fed (suricata)
+# [Post-Deploy Regression] Suricata Alert Rule: fed (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: fed (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/fed.rules`**.
+Following the latest release window, canary verification caught a regression on **Suricata Alert Rule: fed (suricata)** (`ED283`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/fed.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/suricata/rules/fed.rules`
+- **Expected baseline:** **`Probe fed`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/suricata/rules/fed.rules` without replacing the entire file with a stub.
+- Restore **`Probe fed`** and confirm the configuration parses cleanly.

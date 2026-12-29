@@ -1,7 +1,10 @@
-# KEDA ScaledObject: adm (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: adm (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: adm (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/adm.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: adm (keda)** (`FI126`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/adm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: adm-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/adm.yaml`
+- **Expected baseline:** **`name: adm-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/adm.yaml` without replacing the entire file with a stub.
+- Restore **`name: adm-scale`** and confirm the configuration parses cleanly.

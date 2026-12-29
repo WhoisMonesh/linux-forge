@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: fed (xplane)
+# [Staging Promotion Blocker] Crossplane Resource Claim: fed (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: fed (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/fed.yaml`**.
+Release automation paused promotion for **Crossplane Resource Claim: fed (xplane)** (`FI097`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/fed.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fed-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/crossplane/fed.yaml`
+- **Validation check:** Expects **`name: fed-db`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/crossplane/fed.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

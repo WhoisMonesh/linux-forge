@@ -1,7 +1,10 @@
-# Elasticsearch Config: admin (elastic)
+# [Change Request] Elasticsearch Config: admin (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: admin (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/admin.yml`**.
+Production change ticket **CR-4228** requires bringing **`Elasticsearch Config: admin (elastic)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/admin.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/elasticsearch/conf.d/admin.yml`
+- **Required state:** Must enforce **`network.host: 127.0.0.1`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/elasticsearch/conf.d/admin.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

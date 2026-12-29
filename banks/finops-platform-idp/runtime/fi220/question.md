@@ -1,7 +1,10 @@
-# Karpenter NodePool: exp (karpenter)
+# [SEV-2 Alert] Karpenter NodePool: exp (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: exp (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/exp.yaml`**.
+Automated health checks flagged **Karpenter NodePool: exp (karpenter)** (`FI220`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/karpenter/exp.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: pool-exp`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/karpenter/exp.yaml` and remediate the faulty directive so **`name: pool-exp`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

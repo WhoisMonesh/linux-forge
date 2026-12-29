@@ -1,7 +1,10 @@
-# Backstage Component YAML: fw (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: fw (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: fw (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/fw.yaml`**.
+Internal security & reliability review raised finding **AUD-7963** for **Backstage Component YAML: fw (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/fw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/fw.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-fw`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/fw.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

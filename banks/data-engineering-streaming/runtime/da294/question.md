@@ -1,7 +1,10 @@
-# Debezium Connector JSON: gw (cdc)
+# [Staging Promotion Blocker] Debezium Connector JSON: gw (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: gw (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/gw.json`**.
+Release automation paused promotion for **Debezium Connector JSON: gw (cdc)** (`DA294`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/gw.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/debezium/gw.json`
+- **Validation check:** Expects **`cdc-gw`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/debezium/gw.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Kafka Broker Config: checkout (kafka)
+# [Staging Promotion Blocker] Kafka Broker Config: checkout (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: checkout (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/checkout.properties`**.
+Release automation paused promotion for **Kafka Broker Config: checkout (kafka)** (`DB215`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/checkout.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kafka/configs/checkout.properties`
+- **Validation check:** Expects **`log.retention.hours=168`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kafka/configs/checkout.properties` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

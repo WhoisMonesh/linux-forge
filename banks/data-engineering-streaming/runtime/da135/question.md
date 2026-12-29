@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: bill (dbt)
+# [SEV-2 Alert] dbt Analytics SQL Model: bill (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: bill (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/bill.sql`**.
+Automated health checks flagged **dbt Analytics SQL Model: bill (dbt)** (`DA135`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/bill.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.bill_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/dbt/models/bill.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`raw.bill_events`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/dbt/models/bill.sql` and remediate the faulty directive so **`raw.bill_events`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

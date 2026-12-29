@@ -1,7 +1,10 @@
-# Redis Hardening: links (redis)
+# [On-Call Handoff] Redis Hardening: links (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: links (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/links.conf`**.
+Previous on-call escalated **Redis Hardening: links (redis)** (`DB149`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/links.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/redis/conf.d/links.conf`
+- **Goal:** Ensure **`bind 127.0.0.1`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/redis/conf.d/links.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

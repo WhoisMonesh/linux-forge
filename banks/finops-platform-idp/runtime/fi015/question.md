@@ -1,7 +1,10 @@
-# Backstage Component YAML: cache (backstage)
+# [Post-Deploy Regression] Backstage Component YAML: cache (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: cache (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/cache.yaml`**.
+Following the latest release window, canary verification caught a regression on **Backstage Component YAML: cache (backstage)** (`FI015`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/cache.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/backstage/cache.yaml`
+- **Expected baseline:** **`owner: team-cache`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/backstage/cache.yaml` without replacing the entire file with a stub.
+- Restore **`owner: team-cache`** and confirm the configuration parses cleanly.

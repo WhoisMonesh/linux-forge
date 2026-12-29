@@ -1,7 +1,10 @@
-# Suricata Alert Rule: file (suricata)
+# [Compliance Audit Finding] Suricata Alert Rule: file (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: file (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/file.rules`**.
+Internal security & reliability review raised finding **AUD-2947** for **Suricata Alert Rule: file (suricata)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/file.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/suricata/rules/file.rules`
+- **Control requirement:** Configuration must explicitly enforce **`Probe file`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/suricata/rules/file.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

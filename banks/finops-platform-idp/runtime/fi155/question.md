@@ -1,7 +1,10 @@
-# KEDA ScaledObject: edge (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: edge (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: edge (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/edge.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: edge (keda)** (`FI155`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: edge-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/edge.yaml`
+- **Expected baseline:** **`name: edge-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/edge.yaml` without replacing the entire file with a stub.
+- Restore **`name: edge-scale`** and confirm the configuration parses cleanly.

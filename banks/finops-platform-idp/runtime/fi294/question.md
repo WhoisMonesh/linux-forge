@@ -1,7 +1,10 @@
-# FinOps Budget Policy: gw (finops)
+# [Post-Deploy Regression] FinOps Budget Policy: gw (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: gw (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/gw.yaml`**.
+Following the latest release window, canary verification caught a regression on **FinOps Budget Policy: gw (finops)** (`FI294`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/gw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/finops/gw.yaml`
+- **Expected baseline:** **`team: gw`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/finops/gw.yaml` without replacing the entire file with a stub.
+- Restore **`team: gw`** and confirm the configuration parses cleanly.

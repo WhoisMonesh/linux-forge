@@ -1,7 +1,10 @@
-# Squid ACL Policy: blob (squid)
+# [Change Request] Squid ACL Policy: blob (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: blob (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/blob.conf`**.
+Production change ticket **CR-4881** requires bringing **`Squid ACL Policy: blob (squid)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/blob.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/squid/conf.d/blob.conf`
+- **Required state:** Must enforce **`allow_blob`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/squid/conf.d/blob.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

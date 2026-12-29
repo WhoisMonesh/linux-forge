@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: key (dbt)
+# [Change Request] dbt Analytics SQL Model: key (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: key (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/key.sql`**.
+Production change ticket **CR-9816** requires bringing **`dbt Analytics SQL Model: key (dbt)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/key.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.key_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/dbt/models/key.sql`
+- **Required state:** Must enforce **`raw.key_events`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/dbt/models/key.sql` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

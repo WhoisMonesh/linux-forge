@@ -1,7 +1,10 @@
-# Postfix Transport Map: log (postfix)
+# [Staging Promotion Blocker] Postfix Transport Map: log (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: log (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/log.cf`**.
+Release automation paused promotion for **Postfix Transport Map: log (postfix)** (`ED058`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/log.cf` and remediate the misconfigured/drifted setting so that it enforces **`log.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/postfix/maps/log.cf`
+- **Validation check:** Expects **`log.corp.internal`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/postfix/maps/log.cf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

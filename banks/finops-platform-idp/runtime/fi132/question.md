@@ -1,7 +1,10 @@
-# KEDA ScaledObject: auto (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: auto (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: auto (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/auto.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: auto (keda)** (`FI132`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/auto.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: auto-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/auto.yaml`
+- **Expected baseline:** **`name: auto-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/auto.yaml` without replacing the entire file with a stub.
+- Restore **`name: auto-scale`** and confirm the configuration parses cleanly.

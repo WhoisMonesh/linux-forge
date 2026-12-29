@@ -1,7 +1,10 @@
-# Postfix Transport Map: app (postfix)
+# [Compliance Audit Finding] Postfix Transport Map: app (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: app (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/app.cf`**.
+Internal security & reliability review raised finding **AUD-7320** for **Postfix Transport Map: app (postfix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/app.cf` and remediate the misconfigured/drifted setting so that it enforces **`app.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/postfix/maps/app.cf`
+- **Control requirement:** Configuration must explicitly enforce **`app.corp.internal`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/postfix/maps/app.cf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

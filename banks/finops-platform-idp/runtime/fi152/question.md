@@ -1,7 +1,10 @@
-# KEDA ScaledObject: db (keda)
+# [Compliance Audit Finding] KEDA ScaledObject: db (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: db (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/db.yaml`**.
+Internal security & reliability review raised finding **AUD-5847** for **KEDA ScaledObject: db (keda)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/db.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: db-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/keda/db.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: db-scale`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/keda/db.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

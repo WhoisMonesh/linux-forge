@@ -1,7 +1,10 @@
-# Postfix Transport Map: evt (postfix)
+# [SEV-2 Alert] Postfix Transport Map: evt (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: evt (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/evt.cf`**.
+Automated health checks flagged **Postfix Transport Map: evt (postfix)** (`ED033`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/evt.cf` and remediate the misconfigured/drifted setting so that it enforces **`evt.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/evt.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`evt.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/evt.cf` and remediate the faulty directive so **`evt.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

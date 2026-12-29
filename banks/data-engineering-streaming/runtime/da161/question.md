@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: fin (dbt)
+# [Post-Deploy Regression] dbt Analytics SQL Model: fin (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: fin (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/fin.sql`**.
+Following the latest release window, canary verification caught a regression on **dbt Analytics SQL Model: fin (dbt)** (`DA161`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/fin.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.fin_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/dbt/models/fin.sql`
+- **Expected baseline:** **`raw.fin_events`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/dbt/models/fin.sql` without replacing the entire file with a stub.
+- Restore **`raw.fin_events`** and confirm the configuration parses cleanly.

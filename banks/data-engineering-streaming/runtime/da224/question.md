@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: flag (ch)
+# [Compliance Audit Finding] ClickHouse Table DDL: flag (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: flag (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/flag.sql`**.
+Internal security & reliability review raised finding **AUD-9766** for **ClickHouse Table DDL: flag (ch)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/flag.sql` and remediate the misconfigured/drifted setting so that it enforces **`flag_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/clickhouse/flag.sql`
+- **Control requirement:** Configuration must explicitly enforce **`flag_logs`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/clickhouse/flag.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

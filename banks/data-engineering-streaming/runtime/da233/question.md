@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: ha (ch)
+# [Change Request] ClickHouse Table DDL: ha (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: ha (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/ha.sql`**.
+Production change ticket **CR-1022** requires bringing **`ClickHouse Table DDL: ha (ch)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/ha.sql` and remediate the misconfigured/drifted setting so that it enforces **`ha_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/clickhouse/ha.sql`
+- **Required state:** Must enforce **`ha_logs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/clickhouse/ha.sql` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

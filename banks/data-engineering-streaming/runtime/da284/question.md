@@ -1,7 +1,10 @@
-# Debezium Connector JSON: file (cdc)
+# [Compliance Audit Finding] Debezium Connector JSON: file (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: file (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/file.json`**.
+Internal security & reliability review raised finding **AUD-1077** for **Debezium Connector JSON: file (cdc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/file.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/debezium/file.json`
+- **Control requirement:** Configuration must explicitly enforce **`cdc-file`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/debezium/file.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

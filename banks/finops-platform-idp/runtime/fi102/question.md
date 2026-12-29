@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: form (xplane)
+# [SEV-2 Alert] Crossplane Resource Claim: form (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: form (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/form.yaml`**.
+Automated health checks flagged **Crossplane Resource Claim: form (xplane)** (`FI102`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/form.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: form-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/crossplane/form.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: form-db`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/crossplane/form.yaml` and remediate the faulty directive so **`name: form-db`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

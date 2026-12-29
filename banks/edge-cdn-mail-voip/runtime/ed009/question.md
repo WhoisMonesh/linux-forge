@@ -1,7 +1,10 @@
-# Postfix Transport Map: bak (postfix)
+# [Post-Deploy Regression] Postfix Transport Map: bak (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: bak (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/bak.cf`**.
+Following the latest release window, canary verification caught a regression on **Postfix Transport Map: bak (postfix)** (`ED009`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/bak.cf` and remediate the misconfigured/drifted setting so that it enforces **`bak.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/postfix/maps/bak.cf`
+- **Expected baseline:** **`bak.corp.internal`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/postfix/maps/bak.cf` without replacing the entire file with a stub.
+- Restore **`bak.corp.internal`** and confirm the configuration parses cleanly.

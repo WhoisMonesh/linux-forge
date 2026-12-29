@@ -1,7 +1,10 @@
-# Suricata Alert Rule: evt (suricata)
+# [Post-Deploy Regression] Suricata Alert Rule: evt (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: evt (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/evt.rules`**.
+Following the latest release window, canary verification caught a regression on **Suricata Alert Rule: evt (suricata)** (`ED281`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/evt.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe evt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/suricata/rules/evt.rules`
+- **Expected baseline:** **`Probe evt`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/suricata/rules/evt.rules` without replacing the entire file with a stub.
+- Restore **`Probe evt`** and confirm the configuration parses cleanly.

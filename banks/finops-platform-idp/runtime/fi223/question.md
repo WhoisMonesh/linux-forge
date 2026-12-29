@@ -1,7 +1,10 @@
-# Karpenter NodePool: fin (karpenter)
+# [Change Request] Karpenter NodePool: fin (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: fin (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/fin.yaml`**.
+Production change ticket **CR-1058** requires bringing **`Karpenter NodePool: fin (karpenter)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/fin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/karpenter/fin.yaml`
+- **Required state:** Must enforce **`name: pool-fin`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/karpenter/fin.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

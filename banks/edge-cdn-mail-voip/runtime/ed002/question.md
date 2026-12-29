@@ -1,7 +1,10 @@
-# Postfix Transport Map: adm (postfix)
+# [Compliance Audit Finding] Postfix Transport Map: adm (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: adm (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/adm.cf`**.
+Internal security & reliability review raised finding **AUD-2155** for **Postfix Transport Map: adm (postfix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/adm.cf` and remediate the misconfigured/drifted setting so that it enforces **`adm.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/postfix/maps/adm.cf`
+- **Control requirement:** Configuration must explicitly enforce **`adm.corp.internal`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/postfix/maps/adm.cf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

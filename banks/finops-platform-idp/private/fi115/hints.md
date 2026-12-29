@@ -1,1 +1,9 @@
-Inspect `/opt/idp/crossplane/ing.yaml` first to locate the drifted setting. Update the line so it enforces `name: ing-db` without deleting the rest of the file.
+**Where to look:** Start by inspecting `/opt/idp/crossplane/ing.yaml` on the target host (or check **Staged Lab Files** in the System Inspector).
+
+---
+
+**How to inspect:** Use `grep -n` or `cat` to inspect the existing file and spot the misconfigured or stale line.
+
+---
+
+**Fix strategy:** Inspect `/opt/idp/crossplane/ing.yaml` first to locate the drifted setting. Update the line so it enforces `name: ing-db` without deleting the rest of the file.

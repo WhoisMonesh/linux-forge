@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: cdn (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: cdn (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: cdn (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/cdn.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: cdn (ch)** (`DA204`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/cdn.sql` and remediate the misconfigured/drifted setting so that it enforces **`cdn_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/cdn.sql`
+- **Expected baseline:** **`cdn_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/cdn.sql` without replacing the entire file with a stub.
+- Restore **`cdn_logs`** and confirm the configuration parses cleanly.

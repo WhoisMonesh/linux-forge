@@ -1,7 +1,10 @@
-# Karpenter NodePool: map (karpenter)
+# [Compliance Audit Finding] Karpenter NodePool: map (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: map (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/map.yaml`**.
+Internal security & reliability review raised finding **AUD-7299** for **Karpenter NodePool: map (karpenter)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/karpenter/map.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: pool-map`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/karpenter/map.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

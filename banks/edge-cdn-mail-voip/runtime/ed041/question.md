@@ -1,7 +1,10 @@
-# Postfix Transport Map: fw (postfix)
+# [SEV-2 Alert] Postfix Transport Map: fw (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: fw (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/fw.cf`**.
+Automated health checks flagged **Postfix Transport Map: fw (postfix)** (`ED041`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/fw.cf` and remediate the misconfigured/drifted setting so that it enforces **`fw.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/fw.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`fw.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/fw.cf` and remediate the faulty directive so **`fw.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

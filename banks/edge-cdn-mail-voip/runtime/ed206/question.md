@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: chat (cf)
+# [SEV-2 Alert] Cloudflare Tunnel Ingress: chat (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: chat (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/chat.yml`**.
+Automated health checks flagged **Cloudflare Tunnel Ingress: chat (cf)** (`ED206`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/chat.yml` and remediate the misconfigured/drifted setting so that it enforces **`chat.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/cloudflared/conf.d/chat.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`chat.edge.example.com`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/cloudflared/conf.d/chat.yml` and remediate the faulty directive so **`chat.edge.example.com`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

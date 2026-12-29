@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: map (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: map (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: map (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/map.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: map (ch)** (`DA246`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/map.sql` and remediate the misconfigured/drifted setting so that it enforces **`map_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/map.sql`
+- **Expected baseline:** **`map_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/map.sql` without replacing the entire file with a stub.
+- Restore **`map_logs`** and confirm the configuration parses cleanly.

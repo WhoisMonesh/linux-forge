@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: crm (ch)
+# [On-Call Handoff] ClickHouse Table DDL: crm (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: crm (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/crm.sql`**.
+Previous on-call escalated **ClickHouse Table DDL: crm (ch)** (`DA211`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/crm.sql` and remediate the misconfigured/drifted setting so that it enforces **`crm_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/data/clickhouse/crm.sql`
+- **Goal:** Ensure **`crm_logs`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/data/clickhouse/crm.sql` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Backstage Component YAML: cert (backstage)
+# [Staging Promotion Blocker] Backstage Component YAML: cert (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: cert (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/cert.yaml`**.
+Release automation paused promotion for **Backstage Component YAML: cert (backstage)** (`FI019`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/cert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-cert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/backstage/cert.yaml`
+- **Validation check:** Expects **`owner: team-cert`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/backstage/cert.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

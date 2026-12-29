@@ -1,7 +1,10 @@
-# PostgreSQL Tuning: data (postgres)
+# [On-Call Handoff] PostgreSQL Tuning: data (postgres)
 
-Configuration drift was detected during routine verification for **`PostgreSQL Tuning: data (postgres)`**. A full configuration file is already staged at **`/etc/postgresql/16/main/conf.d/data.conf`**.
+Previous on-call escalated **PostgreSQL Tuning: data (postgres)** (`DB020`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postgresql/16/main/conf.d/data.conf` and remediate the misconfigured/drifted setting so that it enforces **`max_connections = 200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/postgresql/16/main/conf.d/data.conf`
+- **Goal:** Ensure **`max_connections = 200`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/postgresql/16/main/conf.d/data.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

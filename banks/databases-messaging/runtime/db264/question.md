@@ -1,7 +1,10 @@
-# Elasticsearch Config: chat (elastic)
+# [Post-Deploy Regression] Elasticsearch Config: chat (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: chat (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/chat.yml`**.
+Following the latest release window, canary verification caught a regression on **Elasticsearch Config: chat (elastic)** (`DB264`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/chat.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/elasticsearch/conf.d/chat.yml`
+- **Expected baseline:** **`network.host: 127.0.0.1`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/elasticsearch/conf.d/chat.yml` without replacing the entire file with a stub.
+- Restore **`network.host: 127.0.0.1`** and confirm the configuration parses cleanly.

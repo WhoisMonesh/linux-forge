@@ -1,7 +1,10 @@
-# Postfix Transport Map: alert (postfix)
+# [Post-Deploy Regression] Postfix Transport Map: alert (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: alert (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/alert.cf`**.
+Following the latest release window, canary verification caught a regression on **Postfix Transport Map: alert (postfix)** (`ED003`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/alert.cf` and remediate the misconfigured/drifted setting so that it enforces **`alert.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/postfix/maps/alert.cf`
+- **Expected baseline:** **`alert.corp.internal`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/postfix/maps/alert.cf` without replacing the entire file with a stub.
+- Restore **`alert.corp.internal`** and confirm the configuration parses cleanly.

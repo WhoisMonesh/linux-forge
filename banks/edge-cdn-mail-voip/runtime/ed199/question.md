@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: boot (cf)
+# [Compliance Audit Finding] Cloudflare Tunnel Ingress: boot (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: boot (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/boot.yml`**.
+Internal security & reliability review raised finding **AUD-3711** for **Cloudflare Tunnel Ingress: boot (cf)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/boot.yml` and remediate the misconfigured/drifted setting so that it enforces **`boot.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/cloudflared/conf.d/boot.yml`
+- **Control requirement:** Configuration must explicitly enforce **`boot.edge.example.com`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/cloudflared/conf.d/boot.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

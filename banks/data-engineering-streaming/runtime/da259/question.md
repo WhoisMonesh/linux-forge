@@ -1,7 +1,10 @@
-# Debezium Connector JSON: bill (cdc)
+# [Post-Deploy Regression] Debezium Connector JSON: bill (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: bill (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/bill.json`**.
+Following the latest release window, canary verification caught a regression on **Debezium Connector JSON: bill (cdc)** (`DA259`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/bill.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-bill`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/debezium/bill.json`
+- **Expected baseline:** **`cdc-bill`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/debezium/bill.json` without replacing the entire file with a stub.
+- Restore **`cdc-bill`** and confirm the configuration parses cleanly.

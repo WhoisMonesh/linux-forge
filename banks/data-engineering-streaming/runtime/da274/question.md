@@ -1,7 +1,10 @@
-# Debezium Connector JSON: cron (cdc)
+# [Compliance Audit Finding] Debezium Connector JSON: cron (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: cron (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/cron.json`**.
+Internal security & reliability review raised finding **AUD-6418** for **Debezium Connector JSON: cron (cdc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/cron.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/debezium/cron.json`
+- **Control requirement:** Configuration must explicitly enforce **`cdc-cron`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/debezium/cron.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

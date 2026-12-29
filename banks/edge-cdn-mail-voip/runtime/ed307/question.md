@@ -1,7 +1,10 @@
-# Suricata Alert Rule: mail (suricata)
+# [SEV-2 Alert] Suricata Alert Rule: mail (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: mail (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/mail.rules`**.
+Automated health checks flagged **Suricata Alert Rule: mail (suricata)** (`ED307`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/mail.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe mail`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/suricata/rules/mail.rules`
+- **Symptom:** Service compliance verification failed because the expected setting **`Probe mail`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/suricata/rules/mail.rules` and remediate the faulty directive so **`Probe mail`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

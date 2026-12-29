@@ -1,7 +1,10 @@
-# Karpenter NodePool: app (karpenter)
+# [Post-Deploy Regression] Karpenter NodePool: app (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: app (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/app.yaml`**.
+Following the latest release window, canary verification caught a regression on **Karpenter NodePool: app (karpenter)** (`FI191`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/app.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/karpenter/app.yaml`
+- **Expected baseline:** **`name: pool-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/karpenter/app.yaml` without replacing the entire file with a stub.
+- Restore **`name: pool-app`** and confirm the configuration parses cleanly.

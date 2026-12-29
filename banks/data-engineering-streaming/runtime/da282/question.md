@@ -1,7 +1,10 @@
-# Debezium Connector JSON: exp (cdc)
+# [Post-Deploy Regression] Debezium Connector JSON: exp (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: exp (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/exp.json`**.
+Following the latest release window, canary verification caught a regression on **Debezium Connector JSON: exp (cdc)** (`DA282`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/exp.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/debezium/exp.json`
+- **Expected baseline:** **`cdc-exp`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/debezium/exp.json` without replacing the entire file with a stub.
+- Restore **`cdc-exp`** and confirm the configuration parses cleanly.

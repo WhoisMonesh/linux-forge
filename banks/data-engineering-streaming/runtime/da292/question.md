@@ -1,7 +1,10 @@
-# Debezium Connector JSON: gql (cdc)
+# [Change Request] Debezium Connector JSON: gql (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: gql (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/gql.json`**.
+Production change ticket **CR-6909** requires bringing **`Debezium Connector JSON: gql (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/gql.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-gql`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/gql.json`
+- **Required state:** Must enforce **`cdc-gql`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/gql.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

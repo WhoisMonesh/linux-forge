@@ -1,7 +1,10 @@
-# Postfix Transport Map: mesh (postfix)
+# [Change Request] Postfix Transport Map: mesh (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: mesh (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/mesh.cf`**.
+Production change ticket **CR-8990** requires bringing **`Postfix Transport Map: mesh (postfix)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/mesh.cf` and remediate the misconfigured/drifted setting so that it enforces **`mesh.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/postfix/maps/mesh.cf`
+- **Required state:** Must enforce **`mesh.corp.internal`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/postfix/maps/mesh.cf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

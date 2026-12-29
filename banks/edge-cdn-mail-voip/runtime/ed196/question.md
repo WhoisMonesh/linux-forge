@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: batch (cf)
+# [Compliance Audit Finding] Cloudflare Tunnel Ingress: batch (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: batch (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/batch.yml`**.
+Internal security & reliability review raised finding **AUD-4766** for **Cloudflare Tunnel Ingress: batch (cf)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/batch.yml` and remediate the misconfigured/drifted setting so that it enforces **`batch.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/cloudflared/conf.d/batch.yml`
+- **Control requirement:** Configuration must explicitly enforce **`batch.edge.example.com`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/cloudflared/conf.d/batch.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: edge (dbt)
+# [SEV-2 Alert] dbt Analytics SQL Model: edge (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: edge (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/edge.sql`**.
+Automated health checks flagged **dbt Analytics SQL Model: edge (dbt)** (`DA155`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/edge.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.edge_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/dbt/models/edge.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`raw.edge_events`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/dbt/models/edge.sql` and remediate the faulty directive so **`raw.edge_events`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

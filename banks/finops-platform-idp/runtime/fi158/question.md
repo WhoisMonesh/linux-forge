@@ -1,7 +1,10 @@
-# KEDA ScaledObject: exp (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: exp (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: exp (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/exp.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: exp (keda)** (`FI158`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: exp-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/exp.yaml`
+- **Expected baseline:** **`name: exp-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/exp.yaml` without replacing the entire file with a stub.
+- Restore **`name: exp-scale`** and confirm the configuration parses cleanly.

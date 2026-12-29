@@ -1,7 +1,10 @@
-# Postfix Transport Map: api (postfix)
+# [SEV-2 Alert] Postfix Transport Map: api (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: api (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/api.cf`**.
+Automated health checks flagged **Postfix Transport Map: api (postfix)** (`ED004`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/api.cf` and remediate the misconfigured/drifted setting so that it enforces **`api.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/api.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`api.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/api.cf` and remediate the faulty directive so **`api.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

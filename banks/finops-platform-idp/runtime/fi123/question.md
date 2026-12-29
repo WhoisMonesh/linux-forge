@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: mesh (xplane)
+# [Change Request] Crossplane Resource Claim: mesh (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: mesh (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/mesh.yaml`**.
+Production change ticket **CR-3734** requires bringing **`Crossplane Resource Claim: mesh (xplane)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: mesh-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/crossplane/mesh.yaml`
+- **Required state:** Must enforce **`name: mesh-db`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/crossplane/mesh.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

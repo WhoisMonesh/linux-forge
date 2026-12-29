@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: images (mysql)
+# [Post-Deploy Regression] MySQL/MariaDB Tuning: images (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: images (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/images.cnf`**.
+Following the latest release window, canary verification caught a regression on **MySQL/MariaDB Tuning: images (mysql)** (`DB091`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/images.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# images`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mysql/mysql.conf.d/images.cnf`
+- **Expected baseline:** **`# images`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mysql/mysql.conf.d/images.cnf` without replacing the entire file with a stub.
+- Restore **`# images`** and confirm the configuration parses cleanly.

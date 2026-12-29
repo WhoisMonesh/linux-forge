@@ -1,7 +1,10 @@
-# Suricata Alert Rule: alert (suricata)
+# [SEV-2 Alert] Suricata Alert Rule: alert (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: alert (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/alert.rules`**.
+Automated health checks flagged **Suricata Alert Rule: alert (suricata)** (`ED251`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/alert.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe alert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/suricata/rules/alert.rules`
+- **Symptom:** Service compliance verification failed because the expected setting **`Probe alert`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/suricata/rules/alert.rules` and remediate the faulty directive so **`Probe alert`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

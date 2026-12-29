@@ -1,7 +1,10 @@
-# RabbitMQ Config: docs (rabbitmq)
+# [Compliance Audit Finding] RabbitMQ Config: docs (rabbitmq)
 
-Configuration drift was detected during routine verification for **`RabbitMQ Config: docs (rabbitmq)`**. A full configuration file is already staged at **`/etc/rabbitmq/conf.d/docs.conf`**.
+Internal security & reliability review raised finding **AUD-7254** for **RabbitMQ Config: docs (rabbitmq)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/rabbitmq/conf.d/docs.conf` and remediate the misconfigured/drifted setting so that it enforces **`listeners.tcp.default = 5672`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/rabbitmq/conf.d/docs.conf`
+- **Control requirement:** Configuration must explicitly enforce **`listeners.tcp.default = 5672`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/rabbitmq/conf.d/docs.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

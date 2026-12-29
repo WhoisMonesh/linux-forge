@@ -1,7 +1,10 @@
-# KEDA ScaledObject: map (keda)
+# [Change Request] KEDA ScaledObject: map (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: map (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/map.yaml`**.
+Production change ticket **CR-2395** requires bringing **`KEDA ScaledObject: map (keda)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: map-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/keda/map.yaml`
+- **Required state:** Must enforce **`name: map-scale`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/keda/map.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

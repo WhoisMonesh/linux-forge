@@ -1,7 +1,10 @@
-# Postfix Transport Map: boot (postfix)
+# [SEV-2 Alert] Postfix Transport Map: boot (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: boot (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/boot.cf`**.
+Automated health checks flagged **Postfix Transport Map: boot (postfix)** (`ED013`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/boot.cf` and remediate the misconfigured/drifted setting so that it enforces **`boot.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/boot.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`boot.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/boot.cf` and remediate the faulty directive so **`boot.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

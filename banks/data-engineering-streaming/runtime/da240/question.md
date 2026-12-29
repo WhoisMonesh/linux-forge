@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: inv (ch)
+# [On-Call Handoff] ClickHouse Table DDL: inv (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: inv (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/inv.sql`**.
+Previous on-call escalated **ClickHouse Table DDL: inv (ch)** (`DA240`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/inv.sql` and remediate the misconfigured/drifted setting so that it enforces **`inv_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/data/clickhouse/inv.sql`
+- **Goal:** Ensure **`inv_logs`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/data/clickhouse/inv.sql` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

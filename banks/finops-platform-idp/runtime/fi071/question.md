@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: bak (xplane)
+# [Post-Deploy Regression] Crossplane Resource Claim: bak (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: bak (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/bak.yaml`**.
+Following the latest release window, canary verification caught a regression on **Crossplane Resource Claim: bak (xplane)** (`FI071`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bak-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/crossplane/bak.yaml`
+- **Expected baseline:** **`name: bak-db`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/crossplane/bak.yaml` without replacing the entire file with a stub.
+- Restore **`name: bak-db`** and confirm the configuration parses cleanly.

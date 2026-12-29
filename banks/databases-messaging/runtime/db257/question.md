@@ -1,7 +1,10 @@
-# Elasticsearch Config: auth (elastic)
+# [Post-Deploy Regression] Elasticsearch Config: auth (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: auth (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/auth.yml`**.
+Following the latest release window, canary verification caught a regression on **Elasticsearch Config: auth (elastic)** (`DB257`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/auth.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/elasticsearch/conf.d/auth.yml`
+- **Expected baseline:** **`network.host: 127.0.0.1`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/elasticsearch/conf.d/auth.yml` without replacing the entire file with a stub.
+- Restore **`network.host: 127.0.0.1`** and confirm the configuration parses cleanly.

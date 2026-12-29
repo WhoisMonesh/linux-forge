@@ -1,7 +1,10 @@
-# KEDA ScaledObject: fed (keda)
+# [Change Request] KEDA ScaledObject: fed (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: fed (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/fed.yaml`**.
+Production change ticket **CR-5373** requires bringing **`KEDA ScaledObject: fed (keda)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/fed.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fed-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/keda/fed.yaml`
+- **Required state:** Must enforce **`name: fed-scale`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/keda/fed.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

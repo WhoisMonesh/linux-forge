@@ -1,7 +1,10 @@
-# Redis Hardening: feed (redis)
+# [Change Request] Redis Hardening: feed (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: feed (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/feed.conf`**.
+Production change ticket **CR-2348** requires bringing **`Redis Hardening: feed (redis)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/feed.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/redis/conf.d/feed.conf`
+- **Required state:** Must enforce **`bind 127.0.0.1`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/redis/conf.d/feed.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

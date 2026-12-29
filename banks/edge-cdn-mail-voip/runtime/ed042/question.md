@@ -1,7 +1,10 @@
-# Postfix Transport Map: geo (postfix)
+# [Staging Promotion Blocker] Postfix Transport Map: geo (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: geo (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/geo.cf`**.
+Release automation paused promotion for **Postfix Transport Map: geo (postfix)** (`ED042`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/geo.cf` and remediate the misconfigured/drifted setting so that it enforces **`geo.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/postfix/maps/geo.cf`
+- **Validation check:** Expects **`geo.corp.internal`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/postfix/maps/geo.cf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

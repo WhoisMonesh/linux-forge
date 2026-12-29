@@ -1,7 +1,10 @@
-# FinOps Budget Policy: boot (finops)
+# [Compliance Audit Finding] FinOps Budget Policy: boot (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: boot (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/boot.yaml`**.
+Internal security & reliability review raised finding **AUD-8059** for **FinOps Budget Policy: boot (finops)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/boot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/finops/boot.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`team: boot`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/finops/boot.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

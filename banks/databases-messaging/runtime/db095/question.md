@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: jobs (mysql)
+# [Change Request] MySQL/MariaDB Tuning: jobs (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: jobs (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/jobs.cnf`**.
+Production change ticket **CR-1834** requires bringing **`MySQL/MariaDB Tuning: jobs (mysql)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/jobs.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# jobs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/mysql/mysql.conf.d/jobs.cnf`
+- **Required state:** Must enforce **`# jobs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/mysql/mysql.conf.d/jobs.cnf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

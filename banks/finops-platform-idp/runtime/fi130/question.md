@@ -1,7 +1,10 @@
-# KEDA ScaledObject: arch (keda)
+# [Compliance Audit Finding] KEDA ScaledObject: arch (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: arch (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/arch.yaml`**.
+Internal security & reliability review raised finding **AUD-1686** for **KEDA ScaledObject: arch (keda)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/arch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: arch-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/keda/arch.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: arch-scale`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/keda/arch.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

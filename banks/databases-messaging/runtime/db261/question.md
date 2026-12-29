@@ -1,7 +1,10 @@
-# Elasticsearch Config: cart (elastic)
+# [Compliance Audit Finding] Elasticsearch Config: cart (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: cart (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/cart.yml`**.
+Internal security & reliability review raised finding **AUD-6742** for **Elasticsearch Config: cart (elastic)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/cart.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/elasticsearch/conf.d/cart.yml`
+- **Control requirement:** Configuration must explicitly enforce **`network.host: 127.0.0.1`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/elasticsearch/conf.d/cart.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

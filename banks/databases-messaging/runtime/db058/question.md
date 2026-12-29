@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: billing (mysql)
+# [Change Request] MySQL/MariaDB Tuning: billing (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: billing (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/billing.cnf`**.
+Production change ticket **CR-1131** requires bringing **`MySQL/MariaDB Tuning: billing (mysql)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/billing.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# billing`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/mysql/mysql.conf.d/billing.cnf`
+- **Required state:** Must enforce **`# billing`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/mysql/mysql.conf.d/billing.cnf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

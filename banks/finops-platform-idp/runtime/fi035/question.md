@@ -1,7 +1,10 @@
-# Backstage Component YAML: fed (backstage)
+# [Change Request] Backstage Component YAML: fed (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: fed (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/fed.yaml`**.
+Production change ticket **CR-7110** requires bringing **`Backstage Component YAML: fed (backstage)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/fed.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/backstage/fed.yaml`
+- **Required state:** Must enforce **`owner: team-fed`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/backstage/fed.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

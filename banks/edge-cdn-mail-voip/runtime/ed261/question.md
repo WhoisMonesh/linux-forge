@@ -1,7 +1,10 @@
-# Suricata Alert Rule: boot (suricata)
+# [On-Call Handoff] Suricata Alert Rule: boot (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: boot (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/boot.rules`**.
+Previous on-call escalated **Suricata Alert Rule: boot (suricata)** (`ED261`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/boot.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/suricata/rules/boot.rules`
+- **Goal:** Ensure **`Probe boot`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/suricata/rules/boot.rules` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

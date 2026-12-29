@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: loyalty (mysql)
+# [Compliance Audit Finding] MySQL/MariaDB Tuning: loyalty (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: loyalty (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/loyalty.cnf`**.
+Internal security & reliability review raised finding **AUD-7982** for **MySQL/MariaDB Tuning: loyalty (mysql)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/loyalty.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# loyalty`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mysql/mysql.conf.d/loyalty.cnf`
+- **Control requirement:** Configuration must explicitly enforce **`# loyalty`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mysql/mysql.conf.d/loyalty.cnf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

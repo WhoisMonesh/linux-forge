@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: batch (dbt)
+# [Post-Deploy Regression] dbt Analytics SQL Model: batch (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: batch (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/batch.sql`**.
+Following the latest release window, canary verification caught a regression on **dbt Analytics SQL Model: batch (dbt)** (`DA134`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/batch.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.batch_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/dbt/models/batch.sql`
+- **Expected baseline:** **`raw.batch_events`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/dbt/models/batch.sql` without replacing the entire file with a stub.
+- Restore **`raw.batch_events`** and confirm the configuration parses cleanly.

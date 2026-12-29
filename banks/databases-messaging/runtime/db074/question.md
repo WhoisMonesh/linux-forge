@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: erp (mysql)
+# [On-Call Handoff] MySQL/MariaDB Tuning: erp (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: erp (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/erp.cnf`**.
+Previous on-call escalated **MySQL/MariaDB Tuning: erp (mysql)** (`DB074`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/erp.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# erp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/mysql/mysql.conf.d/erp.cnf`
+- **Goal:** Ensure **`# erp`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/mysql/mysql.conf.d/erp.cnf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

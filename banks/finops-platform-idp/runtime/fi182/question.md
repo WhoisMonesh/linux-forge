@@ -1,7 +1,10 @@
-# KEDA ScaledObject: log (keda)
+# [Staging Promotion Blocker] KEDA ScaledObject: log (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: log (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/log.yaml`**.
+Release automation paused promotion for **KEDA ScaledObject: log (keda)** (`FI182`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/log.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: log-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/keda/log.yaml`
+- **Validation check:** Expects **`name: log-scale`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/keda/log.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

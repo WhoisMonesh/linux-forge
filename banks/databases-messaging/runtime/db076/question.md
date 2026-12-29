@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: export (mysql)
+# [Compliance Audit Finding] MySQL/MariaDB Tuning: export (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: export (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/export.cnf`**.
+Internal security & reliability review raised finding **AUD-5210** for **MySQL/MariaDB Tuning: export (mysql)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/export.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# export`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mysql/mysql.conf.d/export.cnf`
+- **Control requirement:** Configuration must explicitly enforce **`# export`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mysql/mysql.conf.d/export.cnf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

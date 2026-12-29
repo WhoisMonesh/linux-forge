@@ -1,7 +1,10 @@
-# Karpenter NodePool: meta (karpenter)
+# [Post-Deploy Regression] Karpenter NodePool: meta (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: meta (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/meta.yaml`**.
+Following the latest release window, canary verification caught a regression on **Karpenter NodePool: meta (karpenter)** (`FI248`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/meta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/karpenter/meta.yaml`
+- **Expected baseline:** **`name: pool-meta`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/karpenter/meta.yaml` without replacing the entire file with a stub.
+- Restore **`name: pool-meta`** and confirm the configuration parses cleanly.

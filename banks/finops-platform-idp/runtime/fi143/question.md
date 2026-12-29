@@ -1,7 +1,10 @@
-# KEDA ScaledObject: cert (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: cert (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: cert (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/cert.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: cert (keda)** (`FI143`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/cert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cert-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/cert.yaml`
+- **Expected baseline:** **`name: cert-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/cert.yaml` without replacing the entire file with a stub.
+- Restore **`name: cert-scale`** and confirm the configuration parses cleanly.

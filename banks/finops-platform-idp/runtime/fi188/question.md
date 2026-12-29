@@ -1,7 +1,10 @@
-# Karpenter NodePool: adm (karpenter)
+# [Post-Deploy Regression] Karpenter NodePool: adm (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: adm (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/adm.yaml`**.
+Following the latest release window, canary verification caught a regression on **Karpenter NodePool: adm (karpenter)** (`FI188`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/adm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/karpenter/adm.yaml`
+- **Expected baseline:** **`name: pool-adm`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/karpenter/adm.yaml` without replacing the entire file with a stub.
+- Restore **`name: pool-adm`** and confirm the configuration parses cleanly.

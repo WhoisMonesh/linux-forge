@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: hr (mysql)
+# [Staging Promotion Blocker] MySQL/MariaDB Tuning: hr (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: hr (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/hr.cnf`**.
+Release automation paused promotion for **MySQL/MariaDB Tuning: hr (mysql)** (`DB089`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/hr.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# hr`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/mysql/mysql.conf.d/hr.cnf`
+- **Validation check:** Expects **`# hr`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/mysql/mysql.conf.d/hr.cnf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

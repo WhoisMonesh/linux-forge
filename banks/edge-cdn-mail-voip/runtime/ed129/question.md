@@ -1,7 +1,10 @@
-# Squid ACL Policy: app (squid)
+# [SEV-2 Alert] Squid ACL Policy: app (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: app (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/app.conf`**.
+Automated health checks flagged **Squid ACL Policy: app (squid)** (`ED129`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/app.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/squid/conf.d/app.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`allow_app`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/squid/conf.d/app.conf` and remediate the faulty directive so **`allow_app`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

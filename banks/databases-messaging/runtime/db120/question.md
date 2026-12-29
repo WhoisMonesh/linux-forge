@@ -1,7 +1,10 @@
-# Redis Hardening: data (redis)
+# [Compliance Audit Finding] Redis Hardening: data (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: data (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/data.conf`**.
+Internal security & reliability review raised finding **AUD-3953** for **Redis Hardening: data (redis)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/data.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/redis/conf.d/data.conf`
+- **Control requirement:** Configuration must explicitly enforce **`bind 127.0.0.1`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/redis/conf.d/data.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

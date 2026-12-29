@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: flow (dbt)
+# [Compliance Audit Finding] dbt Analytics SQL Model: flow (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: flow (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/flow.sql`**.
+Internal security & reliability review raised finding **AUD-6750** for **dbt Analytics SQL Model: flow (dbt)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/flow.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.flow_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/dbt/models/flow.sql`
+- **Control requirement:** Configuration must explicitly enforce **`raw.flow_events`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/dbt/models/flow.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

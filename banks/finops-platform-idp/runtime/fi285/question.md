@@ -1,7 +1,10 @@
-# FinOps Budget Policy: fin (finops)
+# [Staging Promotion Blocker] FinOps Budget Policy: fin (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: fin (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/fin.yaml`**.
+Release automation paused promotion for **FinOps Budget Policy: fin (finops)** (`FI285`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/fin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/finops/fin.yaml`
+- **Validation check:** Expects **`team: fin`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/finops/fin.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

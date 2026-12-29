@@ -1,7 +1,10 @@
-# Redis Hardening: auth (redis)
+# [SEV-2 Alert] Redis Hardening: auth (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: auth (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/auth.conf`**.
+Automated health checks flagged **Redis Hardening: auth (redis)** (`DB107`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/auth.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/redis/conf.d/auth.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`bind 127.0.0.1`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/redis/conf.d/auth.conf` and remediate the faulty directive so **`bind 127.0.0.1`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

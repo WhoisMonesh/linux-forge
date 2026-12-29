@@ -1,7 +1,10 @@
-# PostgreSQL Tuning: config (postgres)
+# [Staging Promotion Blocker] PostgreSQL Tuning: config (postgres)
 
-Configuration drift was detected during routine verification for **`PostgreSQL Tuning: config (postgres)`**. A full configuration file is already staged at **`/etc/postgresql/16/main/conf.d/config.conf`**.
+Release automation paused promotion for **PostgreSQL Tuning: config (postgres)** (`DB017`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postgresql/16/main/conf.d/config.conf` and remediate the misconfigured/drifted setting so that it enforces **`max_connections = 200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/postgresql/16/main/conf.d/config.conf`
+- **Validation check:** Expects **`max_connections = 200`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/postgresql/16/main/conf.d/config.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

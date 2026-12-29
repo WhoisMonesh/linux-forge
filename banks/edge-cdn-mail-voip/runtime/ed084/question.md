@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: cli (dovecot)
+# [Change Request] Dovecot Mailbox Config: cli (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: cli (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-cli.conf`**.
+Production change ticket **CR-5772** requires bringing **`Dovecot Mailbox Config: cli (dovecot)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-cli.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/dovecot/conf.d/90-cli.conf`
+- **Required state:** Must enforce **`namespace cli`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/dovecot/conf.d/90-cli.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

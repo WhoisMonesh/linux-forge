@@ -1,7 +1,10 @@
-# Airflow DAG Python: bak (airflow)
+# [Post-Deploy Regression] Airflow DAG Python: bak (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: bak (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/bak_dag.py`**.
+Following the latest release window, canary verification caught a regression on **Airflow DAG Python: bak (airflow)** (`DA009`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/bak_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`bak_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/airflow/dags/bak_dag.py`
+- **Expected baseline:** **`bak_pipeline`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/airflow/dags/bak_dag.py` without replacing the entire file with a stub.
+- Restore **`bak_pipeline`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Suricata Alert Rule: cert (suricata)
+# [Post-Deploy Regression] Suricata Alert Rule: cert (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: cert (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/cert.rules`**.
+Following the latest release window, canary verification caught a regression on **Suricata Alert Rule: cert (suricata)** (`ED267`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/cert.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe cert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/suricata/rules/cert.rules`
+- **Expected baseline:** **`Probe cert`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/suricata/rules/cert.rules` without replacing the entire file with a stub.
+- Restore **`Probe cert`** and confirm the configuration parses cleanly.

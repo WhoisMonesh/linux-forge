@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: inv (dbt)
+# [Change Request] dbt Analytics SQL Model: inv (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: inv (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/inv.sql`**.
+Production change ticket **CR-4658** requires bringing **`dbt Analytics SQL Model: inv (dbt)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/inv.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.inv_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/dbt/models/inv.sql`
+- **Required state:** Must enforce **`raw.inv_events`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/dbt/models/inv.sql` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

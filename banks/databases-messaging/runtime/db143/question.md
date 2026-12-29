@@ -1,7 +1,10 @@
-# Redis Hardening: inventory (redis)
+# [SEV-2 Alert] Redis Hardening: inventory (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: inventory (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/inventory.conf`**.
+Automated health checks flagged **Redis Hardening: inventory (redis)** (`DB143`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/inventory.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/redis/conf.d/inventory.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`bind 127.0.0.1`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/redis/conf.d/inventory.conf` and remediate the faulty directive so **`bind 127.0.0.1`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: docs (mysql)
+# [On-Call Handoff] MySQL/MariaDB Tuning: docs (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: docs (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/docs.cnf`**.
+Previous on-call escalated **MySQL/MariaDB Tuning: docs (mysql)** (`DB071`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/docs.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# docs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/mysql/mysql.conf.d/docs.cnf`
+- **Goal:** Ensure **`# docs`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/mysql/mysql.conf.d/docs.cnf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

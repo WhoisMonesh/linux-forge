@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: cli (cf)
+# [Post-Deploy Regression] Cloudflare Tunnel Ingress: cli (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: cli (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/cli.yml`**.
+Following the latest release window, canary verification caught a regression on **Cloudflare Tunnel Ingress: cli (cf)** (`ED208`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/cli.yml` and remediate the misconfigured/drifted setting so that it enforces **`cli.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cloudflared/conf.d/cli.yml`
+- **Expected baseline:** **`cli.edge.example.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cloudflared/conf.d/cli.yml` without replacing the entire file with a stub.
+- Restore **`cli.edge.example.com`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Squid ACL Policy: log (squid)
+# [Change Request] Squid ACL Policy: log (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: log (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/log.conf`**.
+Production change ticket **CR-9723** requires bringing **`Squid ACL Policy: log (squid)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/log.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/squid/conf.d/log.conf`
+- **Required state:** Must enforce **`allow_log`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/squid/conf.d/log.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

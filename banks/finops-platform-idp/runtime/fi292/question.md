@@ -1,7 +1,10 @@
-# FinOps Budget Policy: gql (finops)
+# [Staging Promotion Blocker] FinOps Budget Policy: gql (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: gql (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/gql.yaml`**.
+Release automation paused promotion for **FinOps Budget Policy: gql (finops)** (`FI292`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/gql.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: gql`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/finops/gql.yaml`
+- **Validation check:** Expects **`team: gql`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/finops/gql.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

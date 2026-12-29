@@ -1,7 +1,10 @@
-# KEDA ScaledObject: blob (keda)
+# [Change Request] KEDA ScaledObject: blob (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: blob (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/blob.yaml`**.
+Production change ticket **CR-1927** requires bringing **`KEDA ScaledObject: blob (keda)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/blob.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: blob-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/keda/blob.yaml`
+- **Required state:** Must enforce **`name: blob-scale`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/keda/blob.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

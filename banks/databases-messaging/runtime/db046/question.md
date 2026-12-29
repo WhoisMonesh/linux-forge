@@ -1,7 +1,10 @@
-# PostgreSQL Tuning: kiosk (postgres)
+# [SEV-2 Alert] PostgreSQL Tuning: kiosk (postgres)
 
-Configuration drift was detected during routine verification for **`PostgreSQL Tuning: kiosk (postgres)`**. A full configuration file is already staged at **`/etc/postgresql/16/main/conf.d/kiosk.conf`**.
+Automated health checks flagged **PostgreSQL Tuning: kiosk (postgres)** (`DB046`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postgresql/16/main/conf.d/kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`max_connections = 200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postgresql/16/main/conf.d/kiosk.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`max_connections = 200`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postgresql/16/main/conf.d/kiosk.conf` and remediate the faulty directive so **`max_connections = 200`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

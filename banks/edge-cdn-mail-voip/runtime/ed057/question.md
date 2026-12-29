@@ -1,7 +1,10 @@
-# Postfix Transport Map: kiosk (postfix)
+# [SEV-2 Alert] Postfix Transport Map: kiosk (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: kiosk (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/kiosk.cf`**.
+Automated health checks flagged **Postfix Transport Map: kiosk (postfix)** (`ED057`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/kiosk.cf` and remediate the misconfigured/drifted setting so that it enforces **`kiosk.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/kiosk.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`kiosk.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/kiosk.cf` and remediate the faulty directive so **`kiosk.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

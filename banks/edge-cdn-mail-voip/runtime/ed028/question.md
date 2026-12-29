@@ -1,7 +1,10 @@
-# Postfix Transport Map: db (postfix)
+# [Staging Promotion Blocker] Postfix Transport Map: db (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: db (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/db.cf`**.
+Release automation paused promotion for **Postfix Transport Map: db (postfix)** (`ED028`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/db.cf` and remediate the misconfigured/drifted setting so that it enforces **`db.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/postfix/maps/db.cf`
+- **Validation check:** Expects **`db.corp.internal`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/postfix/maps/db.cf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

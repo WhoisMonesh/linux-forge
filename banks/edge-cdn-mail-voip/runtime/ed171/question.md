@@ -1,7 +1,10 @@
-# Squid ACL Policy: ha (squid)
+# [Compliance Audit Finding] Squid ACL Policy: ha (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: ha (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/ha.conf`**.
+Internal security & reliability review raised finding **AUD-9973** for **Squid ACL Policy: ha (squid)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/ha.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_ha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/squid/conf.d/ha.conf`
+- **Control requirement:** Configuration must explicitly enforce **`allow_ha`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/squid/conf.d/ha.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

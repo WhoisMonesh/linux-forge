@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: ledger (mysql)
+# [Staging Promotion Blocker] MySQL/MariaDB Tuning: ledger (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: ledger (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/ledger.cnf`**.
+Release automation paused promotion for **MySQL/MariaDB Tuning: ledger (mysql)** (`DB097`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/ledger.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# ledger`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/mysql/mysql.conf.d/ledger.cnf`
+- **Validation check:** Expects **`# ledger`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/mysql/mysql.conf.d/ledger.cnf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

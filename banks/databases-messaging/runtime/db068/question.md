@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: crm (mysql)
+# [Change Request] MySQL/MariaDB Tuning: crm (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: crm (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/crm.cnf`**.
+Production change ticket **CR-5975** requires bringing **`MySQL/MariaDB Tuning: crm (mysql)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/crm.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/mysql/mysql.conf.d/crm.cnf`
+- **Required state:** Must enforce **`# crm`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/mysql/mysql.conf.d/crm.cnf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

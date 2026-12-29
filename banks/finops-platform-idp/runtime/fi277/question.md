@@ -1,7 +1,10 @@
-# FinOps Budget Policy: dns (finops)
+# [Change Request] FinOps Budget Policy: dns (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: dns (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/dns.yaml`**.
+Production change ticket **CR-2519** requires bringing **`FinOps Budget Policy: dns (finops)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/dns.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: dns`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/finops/dns.yaml`
+- **Required state:** Must enforce **`team: dns`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/finops/dns.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

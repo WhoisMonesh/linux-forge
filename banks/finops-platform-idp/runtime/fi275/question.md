@@ -1,7 +1,10 @@
-# FinOps Budget Policy: data (finops)
+# [SEV-2 Alert] FinOps Budget Policy: data (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: data (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/data.yaml`**.
+Automated health checks flagged **FinOps Budget Policy: data (finops)** (`FI275`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/finops/data.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`team: data`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/finops/data.yaml` and remediate the faulty directive so **`team: data`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

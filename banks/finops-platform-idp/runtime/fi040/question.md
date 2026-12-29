@@ -1,7 +1,10 @@
-# Backstage Component YAML: form (backstage)
+# [Staging Promotion Blocker] Backstage Component YAML: form (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: form (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/form.yaml`**.
+Release automation paused promotion for **Backstage Component YAML: form (backstage)** (`FI040`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/form.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-form`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/backstage/form.yaml`
+- **Validation check:** Expects **`owner: team-form`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/backstage/form.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

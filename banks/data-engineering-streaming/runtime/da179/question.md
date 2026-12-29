@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: job (dbt)
+# [SEV-2 Alert] dbt Analytics SQL Model: job (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: job (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/job.sql`**.
+Automated health checks flagged **dbt Analytics SQL Model: job (dbt)** (`DA179`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/job.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.job_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/dbt/models/job.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`raw.job_events`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/dbt/models/job.sql` and remediate the faulty directive so **`raw.job_events`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

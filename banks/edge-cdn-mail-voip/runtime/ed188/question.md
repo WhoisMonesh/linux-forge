@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: adm (cf)
+# [SEV-2 Alert] Cloudflare Tunnel Ingress: adm (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: adm (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/adm.yml`**.
+Automated health checks flagged **Cloudflare Tunnel Ingress: adm (cf)** (`ED188`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/adm.yml` and remediate the misconfigured/drifted setting so that it enforces **`adm.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/cloudflared/conf.d/adm.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`adm.edge.example.com`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/cloudflared/conf.d/adm.yml` and remediate the faulty directive so **`adm.edge.example.com`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

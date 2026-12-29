@@ -1,7 +1,10 @@
-# Redis Hardening: legal (redis)
+# [Compliance Audit Finding] Redis Hardening: legal (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: legal (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/legal.conf`**.
+Internal security & reliability review raised finding **AUD-4973** for **Redis Hardening: legal (redis)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/legal.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/redis/conf.d/legal.conf`
+- **Control requirement:** Configuration must explicitly enforce **`bind 127.0.0.1`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/redis/conf.d/legal.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

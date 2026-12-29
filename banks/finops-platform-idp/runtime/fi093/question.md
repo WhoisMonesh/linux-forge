@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: edge (xplane)
+# [Compliance Audit Finding] Crossplane Resource Claim: edge (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: edge (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/edge.yaml`**.
+Internal security & reliability review raised finding **AUD-2510** for **Crossplane Resource Claim: edge (xplane)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: edge-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/crossplane/edge.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: edge-db`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/crossplane/edge.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

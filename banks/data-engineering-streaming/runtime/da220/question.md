@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: exp (ch)
+# [SEV-2 Alert] ClickHouse Table DDL: exp (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: exp (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/exp.sql`**.
+Automated health checks flagged **ClickHouse Table DDL: exp (ch)** (`DA220`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/exp.sql` and remediate the misconfigured/drifted setting so that it enforces **`exp_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/clickhouse/exp.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`exp_logs`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/clickhouse/exp.sql` and remediate the faulty directive so **`exp_logs`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

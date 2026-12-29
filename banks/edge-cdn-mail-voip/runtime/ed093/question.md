@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: edge (dovecot)
+# [SEV-2 Alert] Dovecot Mailbox Config: edge (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: edge (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-edge.conf`**.
+Automated health checks flagged **Dovecot Mailbox Config: edge (dovecot)** (`ED093`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-edge.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/dovecot/conf.d/90-edge.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`namespace edge`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/dovecot/conf.d/90-edge.conf` and remediate the faulty directive so **`namespace edge`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

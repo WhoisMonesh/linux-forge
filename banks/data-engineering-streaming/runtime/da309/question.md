@@ -1,7 +1,10 @@
-# Debezium Connector JSON: mesh (cdc)
+# [Compliance Audit Finding] Debezium Connector JSON: mesh (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: mesh (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/mesh.json`**.
+Internal security & reliability review raised finding **AUD-4816** for **Debezium Connector JSON: mesh (cdc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/mesh.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/debezium/mesh.json`
+- **Control requirement:** Configuration must explicitly enforce **`cdc-mesh`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/debezium/mesh.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

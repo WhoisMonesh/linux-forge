@@ -1,7 +1,10 @@
-# Redis Hardening: ledger (redis)
+# [On-Call Handoff] Redis Hardening: ledger (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: ledger (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/ledger.conf`**.
+Previous on-call escalated **Redis Hardening: ledger (redis)** (`DB147`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/ledger.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/redis/conf.d/ledger.conf`
+- **Goal:** Ensure **`bind 127.0.0.1`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/redis/conf.d/ledger.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: fw (xplane)
+# [Post-Deploy Regression] Crossplane Resource Claim: fw (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: fw (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/fw.yaml`**.
+Following the latest release window, canary verification caught a regression on **Crossplane Resource Claim: fw (xplane)** (`FI103`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/fw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fw-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/crossplane/fw.yaml`
+- **Expected baseline:** **`name: fw-db`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/crossplane/fw.yaml` without replacing the entire file with a stub.
+- Restore **`name: fw-db`** and confirm the configuration parses cleanly.

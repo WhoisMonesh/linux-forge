@@ -1,7 +1,10 @@
-# Karpenter NodePool: cms (karpenter)
+# [Change Request] Karpenter NodePool: cms (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: cms (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/cms.yaml`**.
+Production change ticket **CR-9829** requires bringing **`Karpenter NodePool: cms (karpenter)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/cms.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-cms`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/karpenter/cms.yaml`
+- **Required state:** Must enforce **`name: pool-cms`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/karpenter/cms.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

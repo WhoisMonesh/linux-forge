@@ -1,7 +1,10 @@
-# Redis Hardening: api (redis)
+# [Staging Promotion Blocker] Redis Hardening: api (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: api (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/api.conf`**.
+Release automation paused promotion for **Redis Hardening: api (redis)** (`DB104`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/api.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/redis/conf.d/api.conf`
+- **Validation check:** Expects **`bind 127.0.0.1`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/redis/conf.d/api.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

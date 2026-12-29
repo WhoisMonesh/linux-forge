@@ -1,7 +1,10 @@
-# FinOps Budget Policy: hook (finops)
+# [Compliance Audit Finding] FinOps Budget Policy: hook (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: hook (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/hook.yaml`**.
+Internal security & reliability review raised finding **AUD-3466** for **FinOps Budget Policy: hook (finops)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/hook.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/finops/hook.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`team: hook`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/finops/hook.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

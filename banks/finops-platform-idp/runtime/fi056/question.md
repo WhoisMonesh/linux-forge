@@ -1,7 +1,10 @@
-# Backstage Component YAML: key (backstage)
+# [Change Request] Backstage Component YAML: key (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: key (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/key.yaml`**.
+Production change ticket **CR-6788** requires bringing **`Backstage Component YAML: key (backstage)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/key.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/backstage/key.yaml`
+- **Required state:** Must enforce **`owner: team-key`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/backstage/key.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

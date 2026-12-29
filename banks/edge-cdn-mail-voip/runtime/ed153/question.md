@@ -1,7 +1,10 @@
-# Squid ACL Policy: dns (squid)
+# [Staging Promotion Blocker] Squid ACL Policy: dns (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: dns (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/dns.conf`**.
+Release automation paused promotion for **Squid ACL Policy: dns (squid)** (`ED153`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/dns.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_dns`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/squid/conf.d/dns.conf`
+- **Validation check:** Expects **`allow_dns`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/squid/conf.d/dns.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

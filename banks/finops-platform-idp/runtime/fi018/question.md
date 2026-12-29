@@ -1,7 +1,10 @@
-# Backstage Component YAML: cdn (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: cdn (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: cdn (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/cdn.yaml`**.
+Internal security & reliability review raised finding **AUD-1063** for **Backstage Component YAML: cdn (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/cdn.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-cdn`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/cdn.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-cdn`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/cdn.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

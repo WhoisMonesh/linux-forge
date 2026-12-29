@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: identity (mysql)
+# [Staging Promotion Blocker] MySQL/MariaDB Tuning: identity (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: identity (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/identity.cnf`**.
+Release automation paused promotion for **MySQL/MariaDB Tuning: identity (mysql)** (`DB090`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/identity.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# identity`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/mysql/mysql.conf.d/identity.cnf`
+- **Validation check:** Expects **`# identity`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/mysql/mysql.conf.d/identity.cnf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

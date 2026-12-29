@@ -1,7 +1,10 @@
-# Karpenter NodePool: calc (karpenter)
+# [SEV-2 Alert] Karpenter NodePool: calc (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: calc (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/calc.yaml`**.
+Automated health checks flagged **Karpenter NodePool: calc (karpenter)** (`FI202`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/calc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/karpenter/calc.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: pool-calc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/karpenter/calc.yaml` and remediate the faulty directive so **`name: pool-calc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

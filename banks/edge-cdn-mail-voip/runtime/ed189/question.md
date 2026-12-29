@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: alert (cf)
+# [On-Call Handoff] Cloudflare Tunnel Ingress: alert (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: alert (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/alert.yml`**.
+Previous on-call escalated **Cloudflare Tunnel Ingress: alert (cf)** (`ED189`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/alert.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/cloudflared/conf.d/alert.yml`
+- **Goal:** Ensure **`alert.edge.example.com`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/cloudflared/conf.d/alert.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

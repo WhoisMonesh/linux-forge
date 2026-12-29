@@ -1,7 +1,10 @@
-# Elasticsearch Config: ingest (elastic)
+# [Compliance Audit Finding] Elasticsearch Config: ingest (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: ingest (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/ingest.yml`**.
+Internal security & reliability review raised finding **AUD-3764** for **Elasticsearch Config: ingest (elastic)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/ingest.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/elasticsearch/conf.d/ingest.yml`
+- **Control requirement:** Configuration must explicitly enforce **`network.host: 127.0.0.1`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/elasticsearch/conf.d/ingest.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

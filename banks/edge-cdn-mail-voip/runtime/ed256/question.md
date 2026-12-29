@@ -1,7 +1,10 @@
-# Suricata Alert Rule: auto (suricata)
+# [SEV-2 Alert] Suricata Alert Rule: auto (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: auto (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/auto.rules`**.
+Automated health checks flagged **Suricata Alert Rule: auto (suricata)** (`ED256`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/auto.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/suricata/rules/auto.rules`
+- **Symptom:** Service compliance verification failed because the expected setting **`Probe auto`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/suricata/rules/auto.rules` and remediate the faulty directive so **`Probe auto`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

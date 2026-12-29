@@ -1,7 +1,10 @@
-# Airflow DAG Python: idx (airflow)
+# [Compliance Audit Finding] Airflow DAG Python: idx (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: idx (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/idx_dag.py`**.
+Internal security & reliability review raised finding **AUD-7999** for **Airflow DAG Python: idx (airflow)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/idx_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`idx_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/airflow/dags/idx_dag.py`
+- **Control requirement:** Configuration must explicitly enforce **`idx_pipeline`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/airflow/dags/idx_dag.py`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

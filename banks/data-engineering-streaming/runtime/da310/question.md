@@ -1,7 +1,10 @@
-# Debezium Connector JSON: meta (cdc)
+# [Staging Promotion Blocker] Debezium Connector JSON: meta (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: meta (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/meta.json`**.
+Release automation paused promotion for **Debezium Connector JSON: meta (cdc)** (`DA310`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/meta.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/debezium/meta.json`
+- **Validation check:** Expects **`cdc-meta`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/debezium/meta.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

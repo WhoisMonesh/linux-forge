@@ -1,7 +1,10 @@
-# FinOps Budget Policy: kiosk (finops)
+# [Change Request] FinOps Budget Policy: kiosk (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: kiosk (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/kiosk.yaml`**.
+Production change ticket **CR-2021** requires bringing **`FinOps Budget Policy: kiosk (finops)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/kiosk.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/finops/kiosk.yaml`
+- **Required state:** Must enforce **`team: kiosk`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/finops/kiosk.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

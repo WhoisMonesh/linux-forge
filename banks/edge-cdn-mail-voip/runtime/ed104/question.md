@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: geo (dovecot)
+# [Compliance Audit Finding] Dovecot Mailbox Config: geo (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: geo (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-geo.conf`**.
+Internal security & reliability review raised finding **AUD-5948** for **Dovecot Mailbox Config: geo (dovecot)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-geo.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/dovecot/conf.d/90-geo.conf`
+- **Control requirement:** Configuration must explicitly enforce **`namespace geo`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/dovecot/conf.d/90-geo.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

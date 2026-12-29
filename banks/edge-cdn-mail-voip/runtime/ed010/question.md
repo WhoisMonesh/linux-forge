@@ -1,7 +1,10 @@
-# Postfix Transport Map: batch (postfix)
+# [Compliance Audit Finding] Postfix Transport Map: batch (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: batch (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/batch.cf`**.
+Internal security & reliability review raised finding **AUD-2527** for **Postfix Transport Map: batch (postfix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/batch.cf` and remediate the misconfigured/drifted setting so that it enforces **`batch.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/postfix/maps/batch.cf`
+- **Control requirement:** Configuration must explicitly enforce **`batch.corp.internal`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/postfix/maps/batch.cf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

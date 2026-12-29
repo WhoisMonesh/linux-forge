@@ -1,7 +1,10 @@
-# Suricata Alert Rule: kiosk (suricata)
+# [Staging Promotion Blocker] Suricata Alert Rule: kiosk (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: kiosk (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/kiosk.rules`**.
+Release automation paused promotion for **Suricata Alert Rule: kiosk (suricata)** (`ED305`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/kiosk.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/suricata/rules/kiosk.rules`
+- **Validation check:** Expects **`Probe kiosk`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/suricata/rules/kiosk.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

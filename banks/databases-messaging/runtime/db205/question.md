@@ -1,7 +1,10 @@
-# Kafka Broker Config: assets (kafka)
+# [Compliance Audit Finding] Kafka Broker Config: assets (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: assets (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/assets.properties`**.
+Internal security & reliability review raised finding **AUD-1242** for **Kafka Broker Config: assets (kafka)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/assets.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/kafka/configs/assets.properties`
+- **Control requirement:** Configuration must explicitly enforce **`log.retention.hours=168`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/kafka/configs/assets.properties`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

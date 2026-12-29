@@ -1,7 +1,10 @@
-# Airflow DAG Python: fed (airflow)
+# [SEV-2 Alert] Airflow DAG Python: fed (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: fed (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/fed_dag.py`**.
+Automated health checks flagged **Airflow DAG Python: fed (airflow)** (`DA035`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/fed_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`fed_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/airflow/dags/fed_dag.py`
+- **Symptom:** Service compliance verification failed because the expected setting **`fed_pipeline`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/airflow/dags/fed_dag.py` and remediate the faulty directive so **`fed_pipeline`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

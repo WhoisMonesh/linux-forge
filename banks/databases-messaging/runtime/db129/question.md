@@ -1,7 +1,10 @@
-# Redis Hardening: finance (redis)
+# [Change Request] Redis Hardening: finance (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: finance (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/finance.conf`**.
+Production change ticket **CR-8765** requires bringing **`Redis Hardening: finance (redis)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/finance.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/redis/conf.d/finance.conf`
+- **Required state:** Must enforce **`bind 127.0.0.1`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/redis/conf.d/finance.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

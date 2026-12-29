@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: fw (cf)
+# [On-Call Handoff] Cloudflare Tunnel Ingress: fw (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: fw (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/fw.yml`**.
+Previous on-call escalated **Cloudflare Tunnel Ingress: fw (cf)** (`ED227`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/fw.yml` and remediate the misconfigured/drifted setting so that it enforces **`fw.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/cloudflared/conf.d/fw.yml`
+- **Goal:** Ensure **`fw.edge.example.com`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/cloudflared/conf.d/fw.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

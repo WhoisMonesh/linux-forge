@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: ci (xplane)
+# [SEV-2 Alert] Crossplane Resource Claim: ci (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: ci (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/ci.yaml`**.
+Automated health checks flagged **Crossplane Resource Claim: ci (xplane)** (`FI083`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/ci.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: ci-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/crossplane/ci.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: ci-db`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/crossplane/ci.yaml` and remediate the faulty directive so **`name: ci-db`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

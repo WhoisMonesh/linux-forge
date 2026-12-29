@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: cart (dbt)
+# [Post-Deploy Regression] dbt Analytics SQL Model: cart (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: cart (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/cart.sql`**.
+Following the latest release window, canary verification caught a regression on **dbt Analytics SQL Model: cart (dbt)** (`DA141`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/cart.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.cart_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/dbt/models/cart.sql`
+- **Expected baseline:** **`raw.cart_events`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/dbt/models/cart.sql` without replacing the entire file with a stub.
+- Restore **`raw.cart_events`** and confirm the configuration parses cleanly.

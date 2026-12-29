@@ -1,7 +1,10 @@
-# Suricata Alert Rule: bill (suricata)
+# [Staging Promotion Blocker] Suricata Alert Rule: bill (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: bill (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/bill.rules`**.
+Release automation paused promotion for **Suricata Alert Rule: bill (suricata)** (`ED259`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/bill.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe bill`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/suricata/rules/bill.rules`
+- **Validation check:** Expects **`Probe bill`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/suricata/rules/bill.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

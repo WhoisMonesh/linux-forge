@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: calc (dovecot)
+# [SEV-2 Alert] Dovecot Mailbox Config: calc (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: calc (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-calc.conf`**.
+Automated health checks flagged **Dovecot Mailbox Config: calc (dovecot)** (`ED078`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-calc.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/dovecot/conf.d/90-calc.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`namespace calc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/dovecot/conf.d/90-calc.conf` and remediate the faulty directive so **`namespace calc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

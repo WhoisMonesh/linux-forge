@@ -1,7 +1,10 @@
-# Debezium Connector JSON: inv (cdc)
+# [SEV-2 Alert] Debezium Connector JSON: inv (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: inv (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/inv.json`**.
+Automated health checks flagged **Debezium Connector JSON: inv (cdc)** (`DA302`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/inv.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-inv`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/debezium/inv.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`cdc-inv`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/debezium/inv.json` and remediate the faulty directive so **`cdc-inv`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

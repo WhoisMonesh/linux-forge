@@ -1,7 +1,10 @@
-# Backstage Component YAML: gw (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: gw (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: gw (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/gw.yaml`**.
+Internal security & reliability review raised finding **AUD-5431** for **Backstage Component YAML: gw (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/gw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/gw.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-gw`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/gw.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

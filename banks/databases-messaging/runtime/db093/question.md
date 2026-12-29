@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: inventory (mysql)
+# [SEV-2 Alert] MySQL/MariaDB Tuning: inventory (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: inventory (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/inventory.cnf`**.
+Automated health checks flagged **MySQL/MariaDB Tuning: inventory (mysql)** (`DB093`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/inventory.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# inventory`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/mysql/mysql.conf.d/inventory.cnf`
+- **Symptom:** Service compliance verification failed because the expected setting **`# inventory`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/mysql/mysql.conf.d/inventory.cnf` and remediate the faulty directive so **`# inventory`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

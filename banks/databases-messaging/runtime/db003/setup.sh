@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /etc/postgresql/16/main/conf.d
 cat <<'EOF' > /etc/postgresql/16/main/conf.d/analytics.conf
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # PostgreSQL 16 drop-in configuration (analytics.conf | db003)
 # Track: databases-messaging | Environment: production
 # tuning for analytics

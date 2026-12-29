@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: analytics (mysql)
+# [On-Call Handoff] MySQL/MariaDB Tuning: analytics (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: analytics (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/analytics.cnf`**.
+Previous on-call escalated **MySQL/MariaDB Tuning: analytics (mysql)** (`DB053`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/analytics.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# analytics`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/mysql/mysql.conf.d/analytics.cnf`
+- **Goal:** Ensure **`# analytics`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/mysql/mysql.conf.d/analytics.cnf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

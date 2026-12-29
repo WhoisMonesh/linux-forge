@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: bus (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: bus (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: bus (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/bus.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: bus (ch)** (`DA200`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/bus.sql` and remediate the misconfigured/drifted setting so that it enforces **`bus_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/bus.sql`
+- **Expected baseline:** **`bus_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/bus.sql` without replacing the entire file with a stub.
+- Restore **`bus_logs`** and confirm the configuration parses cleanly.

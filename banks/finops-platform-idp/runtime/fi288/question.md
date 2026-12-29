@@ -1,7 +1,10 @@
-# FinOps Budget Policy: form (finops)
+# [Post-Deploy Regression] FinOps Budget Policy: form (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: form (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/form.yaml`**.
+Following the latest release window, canary verification caught a regression on **FinOps Budget Policy: form (finops)** (`FI288`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/form.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: form`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/finops/form.yaml`
+- **Expected baseline:** **`team: form`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/finops/form.yaml` without replacing the entire file with a stub.
+- Restore **`team: form`** and confirm the configuration parses cleanly.

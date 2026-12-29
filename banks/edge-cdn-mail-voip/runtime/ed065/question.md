@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: alert (dovecot)
+# [Change Request] Dovecot Mailbox Config: alert (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: alert (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-alert.conf`**.
+Production change ticket **CR-1969** requires bringing **`Dovecot Mailbox Config: alert (dovecot)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-alert.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace alert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/dovecot/conf.d/90-alert.conf`
+- **Required state:** Must enforce **`namespace alert`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/dovecot/conf.d/90-alert.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

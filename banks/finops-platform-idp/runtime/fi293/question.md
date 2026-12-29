@@ -1,7 +1,10 @@
-# FinOps Budget Policy: grpc (finops)
+# [Post-Deploy Regression] FinOps Budget Policy: grpc (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: grpc (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/grpc.yaml`**.
+Following the latest release window, canary verification caught a regression on **FinOps Budget Policy: grpc (finops)** (`FI293`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/grpc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/finops/grpc.yaml`
+- **Expected baseline:** **`team: grpc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/finops/grpc.yaml` without replacing the entire file with a stub.
+- Restore **`team: grpc`** and confirm the configuration parses cleanly.
