@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { Terminal } from "@xterm/xterm";
 import { FitAddon } from "@xterm/addon-fit";
 import { isWasmMode } from "./otaWasm";
+import { execWasmScript, getVState } from "./wasmRuntime";
 
 interface Props {
   sessionSeed?: string;
@@ -19,101 +20,6 @@ const QUICK_CHIPS = [
   { label: "nginx -t", cmd: "nginx -t" },
   { label: "clear", cmd: "clear" },
 ];
-
-const WASM_FILES: Record<string, string> = {
-  "/root/README.txt":
-    "Welcome to linux-forge WASM Nightly (in-browser shell)!\nRun 'help' or 'man <cmd>'.\nFor full 7,082-lab live grading & real Ubuntu/Docker containers, install locally:\n  curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up\n",
-  "/etc/os-release": 'PRETTY_NAME="Ubuntu 24.04.2 LTS (Browser WASM Preview)"\nNAME="Ubuntu"\nVERSION_ID="24.04"\n',
-  "/etc/hostname": "browser-wasm-01\n",
-};
-
-const WASM_MAN: Record<string, string> = {
-  "ansible-playbook": "ANSIBLE-PLAYBOOK(1)\n  ansible-playbook --syntax-check playbook.yml\n  ansible-playbook --check playbook.yml\n  ansible-playbook -i localhost, -c local playbook.yml",
-  terraform: "TERRAFORM(1)\n  terraform init | validate | plan | apply | state list | destroy",
-  kubectl: "KUBECTL(1)\n  kubectl get pods -A | get svc -A | describe pod <name> | logs <name>",
-  apachectl: "APACHECTL(8)\n  apachectl configtest | -S | -M | reload",
-  nginx: "NGINX(8)\n  nginx -t | -T | -s reload",
-  sed: "SED(1)\n  sed -i 's|OLD|NEW|g' <file>",
-  grep: "GREP(1)\n  grep -n 'pattern' <file> | grep -nE 'a|b' <file>",
-  chmod: "CHMOD(1)\n  chmod 0640 file | chmod +x script.sh | chmod 2770 /shared",
-  systemctl: "SYSTEMCTL(1)\n  systemctl daemon-reload | enable --now <unit> | status <unit>",
-};
-
-function runWasmCmd(raw: string, cwd: string, history: string[]): { out: string; clear?: boolean; nextCwd?: string } {
-  const line = raw.trim();
-  if (!line) return { out: "" };
-  const parts = line.split(/\s+/);
-  const cmd = parts[0];
-  const args = parts.slice(1);
-  switch (cmd) {
-    case "clear":
-      return { out: "", clear: true };
-    case "help":
-      return {
-        out: [
-          "linux-forge WASM Nightly — In-Browser Preview Shell",
-          "───────────────────────────────────────────────────",
-          "Built-ins : help  man <cmd>  ls  pwd  cd  cat  echo  date",
-          "            whoami  id  hostname  uname  history  clear  exit",
-          "Inspect   : Try 'cat /root/README.txt' or 'man ansible-playbook'",
-          "Note      : Live root sandbox & Docker/Apple container grading require local install:",
-          "            curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up",
-        ].join("\r\n"),
-      };
-    case "man":
-      if (!args[0]) return { out: "Usage: man <cmd> (try: ansible-playbook, terraform, kubectl, apachectl, nginx, sed, grep, chmod, systemctl)" };
-      return { out: (WASM_MAN[args[0]] || `No preview man entry for ${args[0]}. Run 'help'.`).replace(/\n/g, "\r\n") };
-    case "whoami":
-      return { out: "root" };
-    case "id":
-      return { out: "uid=0(root) gid=0(root) groups=0(root)" };
-    case "hostname":
-      return { out: "browser-wasm-01" };
-    case "uname":
-      return { out: args.includes("-a") ? "Linux browser-wasm-01 6.8.0-wasm #1 SMP wasm32 GNU/Linux" : "Linux" };
-    case "date":
-      return { out: new Date().toUTCString() };
-    case "pwd":
-      return { out: cwd };
-    case "cd": {
-      const target = !args[0] || args[0] === "~" ? "/root" : args[0].startsWith("/") ? args[0] : `${cwd.replace(/\/$/, "")}/${args[0]}`;
-      return { out: "", nextCwd: target };
-    }
-    case "ls":
-      if (args.includes("-la") || args.includes("-l")) {
-        return {
-          out: [
-            "total 8",
-            "drwxr-xr-x 2 root root 4096 Dec 29 10:00 .",
-            "drwxr-xr-x 9 root root 4096 Dec 29 10:00 ..",
-            "-rw-r--r-- 1 root root  248 Dec 29 10:00 README.txt",
-          ].join("\r\n"),
-        };
-      }
-      return { out: "README.txt" };
-    case "cat": {
-      const fp = args[0] ? (args[0].startsWith("/") ? args[0] : `${cwd.replace(/\/$/, "")}/${args[0]}`) : "";
-      if (fp && WASM_FILES[fp]) return { out: WASM_FILES[fp].replace(/\n/g, "\r\n").trimEnd() };
-      return { out: `cat: ${args[0] || ""}: preview shell only holds /root/README.txt & /etc/os-release (install locally for full live lab filesystem)` };
-    }
-    case "echo":
-      return { out: args.join(" ") };
-    case "history":
-      return { out: history.map((h, i) => `  ${i + 1}  ${h}`).join("\r\n") };
-    case "kubectl":
-    case "apachectl":
-    case "nginx":
-    case "ansible-playbook":
-    case "terraform":
-      return {
-        out: `[WASM preview] '${line}' runs live against real staged configs in local linux-forge:\r\n  curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up`,
-      };
-    case "exit":
-      return { out: "Session stays active in browser preview." };
-    default:
-      return { out: `bash: ${cmd}: not in WASM preview shell (run 'help' or install linux-forge locally for all 100+ tools)` };
-  }
-}
 
 export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuickChips = true }: Props) {
   const hostRef = useRef<HTMLDivElement>(null);
@@ -158,25 +64,26 @@ export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuick
     ro.observe(el);
 
     if (isWasmMode()) {
-      let cwd = "/root";
       let line = "";
-      const history: string[] = [];
-      let histIdx = -1;
-      const prompt = () => `\x1b[1;31mroot@browser-wasm-01\x1b[0m:\x1b[1;34m${cwd === "/root" ? "~" : cwd}\x1b[0m# `;
+      let histIdx = getVState().history.length;
+      const prompt = () => {
+        const st = getVState();
+        const cwd = st.cwd === "/root" ? "~" : st.cwd;
+        return `\x1b[1;31mroot@${st.hostname}\x1b[0m:\x1b[1;34m${cwd}\x1b[0m# `;
+      };
 
-      term.write("\x1b[1;36mlinux-forge WASM Nightly\x1b[0m — in-browser preview terminal (no server required)\r\n");
-      term.write("Type \x1b[1mhelp\x1b[0m or \x1b[1mman <cmd>\x1b[0m. Install locally for live root sandbox & real Docker/Apple containers.\r\n\r\n");
+      term.write("\x1b[1;36mlinux-forge WASM Nightly\x1b[0m — Ubuntu 24.04.2 LTS (live in-browser root lab)\r\n");
+      term.write("All staged files, edits, checks & audit logs run live in your browser! Type \x1b[1mhelp\x1b[0m or \x1b[1mman <cmd>\x1b[0m.\r\n\r\n");
       term.write(prompt());
 
       const execLine = (cmd: string) => {
-        if (cmd.trim()) history.push(cmd.trim());
-        histIdx = history.length;
-        const res = runWasmCmd(cmd, cwd, history);
-        if (res.nextCwd) cwd = res.nextCwd;
+        const res = execWasmScript(cmd, true);
+        histIdx = getVState().history.length;
         if (res.clear) {
           term.clear();
-        } else if (res.out) {
-          term.write(res.out + "\r\n");
+        } else {
+          if (res.stdout) term.write(res.stdout.replace(/\n/g, "\r\n"));
+          if (res.stderr) term.write(`\x1b[31m${res.stderr.replace(/\n/g, "\r\n")}\x1b[0m`);
         }
         term.write(prompt());
       };
@@ -187,6 +94,7 @@ export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuick
       };
 
       const sub = term.onData((data) => {
+        const hist = getVState().history;
         if (data === "\r") {
           term.write("\r\n");
           const cur = line;
@@ -198,18 +106,18 @@ export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuick
             term.write("\b \b");
           }
         } else if (data === "\u001b[A") {
-          if (history.length > 0 && histIdx > 0) {
+          if (hist.length > 0 && histIdx > 0) {
             histIdx--;
-            term.write("\r\x1b[2K" + prompt() + history[histIdx]);
-            line = history[histIdx];
+            term.write("\r\x1b[2K" + prompt() + hist[histIdx]);
+            line = hist[histIdx];
           }
         } else if (data === "\u001b[B") {
-          if (histIdx < history.length - 1) {
+          if (histIdx < hist.length - 1) {
             histIdx++;
-            term.write("\r\x1b[2K" + prompt() + history[histIdx]);
-            line = history[histIdx];
+            term.write("\r\x1b[2K" + prompt() + hist[histIdx]);
+            line = hist[histIdx];
           } else {
-            histIdx = history.length;
+            histIdx = hist.length;
             term.write("\r\x1b[2K" + prompt());
             line = "";
           }

@@ -68,6 +68,7 @@ def main() -> int:
         for q in questions:
             qid = q["id"]
             qf = bdir / "runtime" / qid / "question.md"
+            spf = bdir / "runtime" / qid / "setup.sh"
             hf = bdir / "private" / qid / "hints.md"
             sf = bdir / "private" / qid / "solution.md"
             cf = bdir / "private" / qid / "checks.json"
@@ -81,6 +82,7 @@ def main() -> int:
                 "weight": q.get("weight", 1),
                 "targetSeconds": q.get("targetSeconds", 180),
                 "markdown": qf.read_text() if qf.exists() else "",
+                "setup": spf.read_text() if spf.exists() else "",
                 "docs": q.get("docs", []),
                 "hints": hints,
                 "solution": sf.read_text() if sf.exists() else "",

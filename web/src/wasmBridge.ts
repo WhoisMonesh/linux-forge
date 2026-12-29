@@ -9,6 +9,18 @@ import type {
   SessionSnapshot,
   StudyGuide,
 } from "./api";
+import {
+  applySetupScript,
+  clearWasmAudit,
+  execWasmScript,
+  getVState,
+  getWasmOverview,
+  gradeWasmCheck,
+  listWasmLabFiles,
+  readWasmFile,
+  resetVState,
+  type WasmCheckSpec,
+} from "./wasmRuntime";
 
 export interface WasmHandle {
   version: string;
@@ -27,13 +39,14 @@ interface TrackQuestion {
   weight: number;
   targetSeconds?: number;
   markdown: string;
+  setup?: string;
   docs?: { label: string; url: string }[];
   hints?: string[];
   solution?: string;
   options?: string[];
   correct?: number[];
   multi?: boolean;
-  checks?: { id: string; desc: string; kind: string; points: number }[];
+  checks?: WasmCheckSpec[];
 }
 
 interface TrackData {
@@ -216,6 +229,12 @@ export const wasmApi = {
     }
     const maxLen = extra?.questionIds?.length ? pool.length : Math.min(pool.length, b.examLength || 16);
     const chosen = pool.slice(0, maxLen);
+    if (b.examType === "hands-on") {
+      resetVState("browser-wasm-01");
+      for (const q of chosen) {
+        if (q.setup) applySetupScript(q.setup);
+      }
+    }
     const finalSeed =
       extra?.retryOfSeed && (!seed || seed === extra.retryOfSeed)
         ? freshRetrySeed(extra.retryOfSeed)
@@ -283,7 +302,15 @@ export const wasmApi = {
     return { ok: true };
   },
   focus: async () => ({ ok: true }),
-  resetOne: async () => ({ ok: true }),
+  resetOne: async (id: string) => {
+    const sess = readSession();
+    if (sess.bankId) {
+      const td = await loadTrack(sess.bankId);
+      const q = td.questions.find((x) => x.id === id);
+      if (q?.setup) applySetupScript(q.setup);
+    }
+    return { ok: true };
+  },
   reset: async () => {
     localStorage.removeItem(SESSION_KEY);
     return { ok: true };
@@ -311,32 +338,33 @@ export const wasmApi = {
         solution: q.solution,
       };
     }
+    const results = (q.checks || []).map((c) => gradeWasmCheck(c));
+    const earned = results.reduce((s, r) => s + r.earned, 0);
+    const total = results.reduce((s, r) => s + r.points, 0);
     return {
       id: q.id,
       title: q.title,
       domain: q.domain,
-      earned: 0,
-      total: (q.checks || []).reduce((a, c) => a + c.points, 0) || q.weight,
-      verdict: "partial",
-      checks: (q.checks || []).map((c) => ({
-        id: c.id,
-        desc: c.desc,
-        kind: c.kind,
-        points: c.points,
-        earned: 0,
-        passed: false,
-        message: "Live hands-on grading requires local linux-forge server or container runtime.",
-      })),
+      earned,
+      total,
+      verdict: total > 0 && earned >= total ? "correct" : earned > 0 ? "partial" : "failed",
+      checks: results,
       solution: q.solution,
     };
   },
   runSolution: async (id: string) => {
+    const sess = readSession();
+    const td = await loadTrack(sess.bankId || "");
+    const q = td.questions.find((x) => x.id === id);
+    const m = (q?.solution || "").match(/```bash\s*\n([\s\S]*?)```/);
+    const cmd = m ? m[1].trim() : "";
+    const execRes = cmd ? execWasmScript(cmd, true) : { stdout: "", stderr: "No bash block found", exitCode: 1 };
     const qr = await wasmApi.checkOne(id);
     return {
-      command: "(browser WASM preview)",
-      stdout: "WASM Nightly runs MCQs & full lab reference in-browser. Install locally for live root terminal grading:\ncurl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up",
-      stderr: "",
-      exitCode: 0,
+      command: cmd,
+      stdout: execRes.stdout,
+      stderr: execRes.stderr,
+      exitCode: execRes.exitCode,
       result: qr,
     };
   },
@@ -441,29 +469,28 @@ export const wasmApi = {
     }
     return { query: q, count: hits.length, hits };
   },
-  systemOverview: async () => ({
-    hostname: "browser-wasm-01",
-    distro: "linux-forge WASM Nightly",
-    kernel: "wasm32",
-    uptime: "0m",
-    users: [{ name: "root", uid: 0, gid: 0, shell: "/bin/bash", home: "/root", locked: false }],
-    groups: [{ name: "root", gid: 0, members: ["root"] }],
-    units: [],
-    processes: [],
-    ufwEnabled: false,
-    ufwDefault: "deny",
-    ufwRules: [],
-    disks: [],
-    vgs: [],
-    lvs: [],
-    mounts: [],
-    containers: [],
-    crontabs: {},
-    journal: [{ time: new Date().toISOString().slice(11, 19), unit: "wasm", level: "info", message: "Browser WASM runtime ready. Install locally for live root sandbox & Docker." }],
-  }),
-  systemFiles: async () => ({ files: [] }),
-  systemFile: async (path: string) => ({ path, lines: 0, content: "Install linux-forge locally for live container filesystem access." }),
-  systemAudit: async () => ({ entries: [] }),
-  clearAudit: async () => ({ ok: true }),
-  systemReset: async () => ({ ok: true }),
+  systemOverview: async () => getWasmOverview(),
+  systemFiles: async () => ({ files: listWasmLabFiles() }),
+  systemFile: async (path: string) => {
+    const f = readWasmFile(path);
+    if (!f) throw new Error(`${path}: No such file`);
+    return f;
+  },
+  systemAudit: async () => ({ entries: getVState().audit }),
+  clearAudit: async () => {
+    clearWasmAudit();
+    return { ok: true };
+  },
+  systemReset: async () => {
+    const sess = readSession();
+    resetVState("browser-wasm-01");
+    if (sess.bankId && sess.examType === "hands-on") {
+      const td = await loadTrack(sess.bankId);
+      const qids = new Set(sess.questionIds || []);
+      for (const q of td.questions) {
+        if (qids.has(q.id) && q.setup) applySetupScript(q.setup);
+      }
+    }
+    return { ok: true };
+  },
 };
