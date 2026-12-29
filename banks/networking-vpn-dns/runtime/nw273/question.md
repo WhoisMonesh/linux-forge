@@ -1,7 +1,10 @@
-# nftables Firewall Table for harbor
+# [Staging Promotion Blocker] nftables Firewall Table for harbor
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for harbor`**. A full configuration file is already staged at **`/etc/nftables.d/harbor.nft`**.
+Release automation paused promotion for **nftables Firewall Table for harbor** (`NW273`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/harbor.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet harbor_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/nftables.d/harbor.nft`
+- **Validation check:** Expects **`table inet harbor_filter`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/nftables.d/harbor.nft` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

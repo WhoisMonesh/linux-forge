@@ -1,8 +1,10 @@
-# SSSD Domain Profile: job (sssd)
+# [SEV-2 Alert] SSSD Domain Profile: job (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: job (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/job.conf`**.
+Automated health checks flagged **SSSD Domain Profile: job (sssd)** (`IA179`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/job.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/job.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/job.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/sssd/conf.d/job.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`[domain/job.internal]`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/sssd/conf.d/job.conf` and remediate the faulty directive so **`[domain/job.internal]`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

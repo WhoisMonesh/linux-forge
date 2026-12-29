@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for cedar
+# [Staging Promotion Blocker] WireGuard VPN Tunnel Config for cedar
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for cedar`**. A full configuration file is already staged at **`/etc/wireguard/wg-cedar.conf`**.
+Release automation paused promotion for **WireGuard VPN Tunnel Config for cedar** (`NW134`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-cedar.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51833`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-cedar.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/wireguard/wg-cedar.conf`
+- **Validation check:** Expects **`ListenPort = 51833`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/wireguard/wg-cedar.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

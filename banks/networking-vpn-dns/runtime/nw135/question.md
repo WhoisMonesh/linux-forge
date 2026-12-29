@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for cipher
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for cipher
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for cipher`**. A full configuration file is already staged at **`/etc/wireguard/wg-cipher.conf`**.
+Internal security & reliability review raised finding **AUD-5859** for **WireGuard VPN Tunnel Config for cipher**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-cipher.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51834`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-cipher.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-cipher.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51834`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-cipher.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

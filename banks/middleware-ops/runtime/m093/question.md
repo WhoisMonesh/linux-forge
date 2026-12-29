@@ -1,7 +1,10 @@
-# Weekly Patch Report Cron
+# [Staging Promotion Blocker] Weekly Patch Report Cron
 
-Configuration drift was detected during routine verification for **`Weekly Patch Report Cron`**. A full configuration file is already staged at **`/etc/cron.d/apt-report`**.
+Release automation paused promotion for **Weekly Patch Report Cron** (`M093`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/apt-report` and remediate the misconfigured/drifted setting so that it enforces **`0 3 * * 1 root /usr/local/bin/apt-report.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/cron.d/apt-report`
+- **Validation check:** Expects **`0 3 * * 1 root /usr/local/bin/apt-report.sh`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/cron.d/apt-report` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

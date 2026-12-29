@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: map (pam)
+# [Compliance Audit Finding] PAM Policy Drop-In: map (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: map (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-map`**.
+Internal security & reliability review raised finding **AUD-9552** for **PAM Policy Drop-In: map (pam)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-map` and remediate the misconfigured/drifted setting so that it enforces **`service: map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/pam.d/custom-map`
+- **Control requirement:** Configuration must explicitly enforce **`service: map`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/pam.d/custom-map`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

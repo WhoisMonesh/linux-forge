@@ -1,7 +1,10 @@
-# nftables Firewall Table for matrix
+# [Staging Promotion Blocker] nftables Firewall Table for matrix
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for matrix`**. A full configuration file is already staged at **`/etc/nftables.d/matrix.nft`**.
+Release automation paused promotion for **nftables Firewall Table for matrix** (`NW286`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/matrix.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet matrix_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/nftables.d/matrix.nft`
+- **Validation check:** Expects **`table inet matrix_filter`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/nftables.d/matrix.nft` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

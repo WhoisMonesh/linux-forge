@@ -1,8 +1,10 @@
-# SSSD Domain Profile: form (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: form (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: form (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/form.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: form (sssd)** (`IA164`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/form.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/form.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/form.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/form.conf`
+- **Expected baseline:** **`[domain/form.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/form.conf` without replacing the entire file with a stub.
+- Restore **`[domain/form.internal]`** and confirm the configuration parses cleanly.

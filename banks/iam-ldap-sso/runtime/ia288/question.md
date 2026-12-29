@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: form (pam)
+# [On-Call Handoff] PAM Policy Drop-In: form (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: form (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-form`**.
+Previous on-call escalated **PAM Policy Drop-In: form (pam)** (`IA288`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-form` and remediate the misconfigured/drifted setting so that it enforces **`service: form`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/pam.d/custom-form`
+- **Goal:** Ensure **`service: form`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/pam.d/custom-form` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

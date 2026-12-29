@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: evt (ldap)
+# [Post-Deploy Regression] LDAP OU/User LDIF: evt (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: evt (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/evt.ldif`**.
+Following the latest release window, canary verification caught a regression on **LDAP OU/User LDIF: evt (ldap)** (`IA033`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/evt.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=evt,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/ldap/ldif/evt.ldif`
+- **Expected baseline:** **`uid=evt,ou=users`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/ldap/ldif/evt.ldif` without replacing the entire file with a stub.
+- Restore **`uid=evt,ou=users`** and confirm the configuration parses cleanly.

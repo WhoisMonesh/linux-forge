@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for cobalt
+# [Staging Promotion Blocker] WireGuard VPN Tunnel Config for cobalt
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for cobalt`**. A full configuration file is already staged at **`/etc/wireguard/wg-cobalt.conf`**.
+Release automation paused promotion for **WireGuard VPN Tunnel Config for cobalt** (`NW137`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-cobalt.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51836`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-cobalt.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/wireguard/wg-cobalt.conf`
+- **Validation check:** Expects **`ListenPort = 51836`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/wireguard/wg-cobalt.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

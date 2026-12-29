@@ -1,7 +1,10 @@
-# OIDC Client Spec: geo (oidc)
+# [Compliance Audit Finding] OIDC Client Spec: geo (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: geo (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/geo.json`**.
+Internal security & reliability review raised finding **AUD-8960** for **OIDC Client Spec: geo (oidc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/geo.json` and remediate the misconfigured/drifted setting so that it enforces **`geo-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/keycloak/clients/geo.json`
+- **Control requirement:** Configuration must explicitly enforce **`geo-app`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/keycloak/clients/geo.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

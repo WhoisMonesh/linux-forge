@@ -1,7 +1,10 @@
-# OIDC Client Spec: kiosk (oidc)
+# [Staging Promotion Blocker] OIDC Client Spec: kiosk (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: kiosk (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/kiosk.json`**.
+Release automation paused promotion for **OIDC Client Spec: kiosk (oidc)** (`IA243`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/kiosk.json` and remediate the misconfigured/drifted setting so that it enforces **`kiosk-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keycloak/clients/kiosk.json`
+- **Validation check:** Expects **`kiosk-app`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keycloak/clients/kiosk.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

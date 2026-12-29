@@ -1,8 +1,10 @@
-# SSSD Domain Profile: boot (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: boot (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: boot (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/boot.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: boot (sssd)** (`IA137`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/boot.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/boot.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/boot.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/boot.conf`
+- **Expected baseline:** **`[domain/boot.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/boot.conf` without replacing the entire file with a stub.
+- Restore **`[domain/boot.internal]`** and confirm the configuration parses cleanly.

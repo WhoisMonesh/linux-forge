@@ -1,7 +1,10 @@
-# nftables Firewall Table for lantern
+# [Compliance Audit Finding] nftables Firewall Table for lantern
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for lantern`**. A full configuration file is already staged at **`/etc/nftables.d/lantern.nft`**.
+Internal security & reliability review raised finding **AUD-5396** for **nftables Firewall Table for lantern**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/lantern.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet lantern_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/lantern.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet lantern_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/lantern.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

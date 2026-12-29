@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for gamma.local
+# [SEV-2 Alert] CoreDNS Corefile Block for gamma.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for gamma.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/gamma.corefile`**.
+Automated health checks flagged **CoreDNS Corefile Block for gamma.local** (`NW063`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/gamma.corefile` and remediate the misconfigured/drifted setting so that it enforces **`gamma.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/coredns/conf.d/gamma.corefile`
+- **Symptom:** Service compliance verification failed because the expected setting **`gamma.local:53`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/coredns/conf.d/gamma.corefile` and remediate the faulty directive so **`gamma.local:53`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

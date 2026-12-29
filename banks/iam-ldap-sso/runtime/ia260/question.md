@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: blob (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: blob (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: blob (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-blob`**.
+Automated health checks flagged **PAM Policy Drop-In: blob (pam)** (`IA260`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-blob` and remediate the misconfigured/drifted setting so that it enforces **`service: blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-blob`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: blob`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-blob` and remediate the faulty directive so **`service: blob`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,8 +1,10 @@
-# SSSD Domain Profile: cart (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: cart (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: cart (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/cart.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: cart (sssd)** (`IA141`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/cart.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/cart.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/cart.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/cart.conf`
+- **Expected baseline:** **`[domain/cart.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/cart.conf` without replacing the entire file with a stub.
+- Restore **`[domain/cart.internal]`** and confirm the configuration parses cleanly.

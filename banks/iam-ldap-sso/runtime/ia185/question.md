@@ -1,8 +1,10 @@
-# SSSD Domain Profile: mesh (sssd)
+# [Change Request] SSSD Domain Profile: mesh (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: mesh (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/mesh.conf`**.
+Production change ticket **CR-2142** requires bringing **`SSSD Domain Profile: mesh (sssd)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/mesh.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/mesh.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/mesh.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/sssd/conf.d/mesh.conf`
+- **Required state:** Must enforce **`[domain/mesh.internal]`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/sssd/conf.d/mesh.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

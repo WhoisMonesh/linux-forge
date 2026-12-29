@@ -1,7 +1,10 @@
-# nftables Firewall Table for kernel
+# [Compliance Audit Finding] nftables Firewall Table for kernel
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for kernel`**. A full configuration file is already staged at **`/etc/nftables.d/kernel.nft`**.
+Internal security & reliability review raised finding **AUD-3607** for **nftables Firewall Table for kernel**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/kernel.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet kernel_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/kernel.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet kernel_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/kernel.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Kerberos Realm Config: cli (krb5)
+# [Change Request] Kerberos Realm Config: cli (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: cli (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/cli.conf`**.
+Production change ticket **CR-5628** requires bringing **`Kerberos Realm Config: cli (krb5)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/cli.conf` and remediate the misconfigured/drifted setting so that it enforces **`CLI.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/krb5.conf.d/cli.conf`
+- **Required state:** Must enforce **`CLI.INTERNAL`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/krb5.conf.d/cli.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

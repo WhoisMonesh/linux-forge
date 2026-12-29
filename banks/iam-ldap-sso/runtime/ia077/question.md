@@ -1,7 +1,10 @@
-# Kerberos Realm Config: cache (krb5)
+# [Compliance Audit Finding] Kerberos Realm Config: cache (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: cache (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/cache.conf`**.
+Internal security & reliability review raised finding **AUD-4089** for **Kerberos Realm Config: cache (krb5)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/cache.conf` and remediate the misconfigured/drifted setting so that it enforces **`CACHE.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/krb5.conf.d/cache.conf`
+- **Control requirement:** Configuration must explicitly enforce **`CACHE.INTERNAL`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/krb5.conf.d/cache.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

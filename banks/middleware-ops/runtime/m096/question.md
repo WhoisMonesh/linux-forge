@@ -1,7 +1,10 @@
-# Nightly LDAP Directory Sync Cron
+# [Staging Promotion Blocker] Nightly LDAP Directory Sync Cron
 
-Configuration drift was detected during routine verification for **`Nightly LDAP Directory Sync Cron`**. A full configuration file is already staged at **`/etc/cron.d/ldap-sync`**.
+Release automation paused promotion for **Nightly LDAP Directory Sync Cron** (`M096`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/ldap-sync` and remediate the misconfigured/drifted setting so that it enforces **`15 2 * * * root /usr/local/bin/ldap-sync.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/cron.d/ldap-sync`
+- **Validation check:** Expects **`15 2 * * * root /usr/local/bin/ldap-sync.sh`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/cron.d/ldap-sync` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

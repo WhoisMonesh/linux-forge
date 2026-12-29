@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: kiosk (pam)
+# [Post-Deploy Regression] PAM Policy Drop-In: kiosk (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: kiosk (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-kiosk`**.
+Following the latest release window, canary verification caught a regression on **PAM Policy Drop-In: kiosk (pam)** (`IA305`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-kiosk` and remediate the misconfigured/drifted setting so that it enforces **`service: kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/pam.d/custom-kiosk`
+- **Expected baseline:** **`service: kiosk`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/pam.d/custom-kiosk` without replacing the entire file with a stub.
+- Restore **`service: kiosk`** and confirm the configuration parses cleanly.

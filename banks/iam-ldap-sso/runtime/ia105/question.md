@@ -1,7 +1,10 @@
-# Kerberos Realm Config: git (krb5)
+# [Post-Deploy Regression] Kerberos Realm Config: git (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: git (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/git.conf`**.
+Following the latest release window, canary verification caught a regression on **Kerberos Realm Config: git (krb5)** (`IA105`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/git.conf` and remediate the misconfigured/drifted setting so that it enforces **`GIT.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/krb5.conf.d/git.conf`
+- **Expected baseline:** **`GIT.INTERNAL`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/krb5.conf.d/git.conf` without replacing the entire file with a stub.
+- Restore **`GIT.INTERNAL`** and confirm the configuration parses cleanly.

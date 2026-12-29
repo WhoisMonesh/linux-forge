@@ -1,7 +1,10 @@
-# 5-Minute API Health Probe Cron
+# [On-Call Handoff] 5-Minute API Health Probe Cron
 
-Configuration drift was detected during routine verification for **`5-Minute API Health Probe Cron`**. A full configuration file is already staged at **`/etc/cron.d/api-probe`**.
+Previous on-call escalated **5-Minute API Health Probe Cron** (`M086`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/api-probe` and remediate the misconfigured/drifted setting so that it enforces **`*/5 * * * * root /usr/local/bin/api-probe.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/cron.d/api-probe`
+- **Goal:** Ensure **`*/5 * * * * root /usr/local/bin/api-probe.sh`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/cron.d/api-probe` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

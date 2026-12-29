@@ -1,7 +1,10 @@
-# Kerberos Realm Config: fin (krb5)
+# [SEV-2 Alert] Kerberos Realm Config: fin (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: fin (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/fin.conf`**.
+Automated health checks flagged **Kerberos Realm Config: fin (krb5)** (`IA099`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/fin.conf` and remediate the misconfigured/drifted setting so that it enforces **`FIN.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/krb5.conf.d/fin.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`FIN.INTERNAL`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/krb5.conf.d/fin.conf` and remediate the faulty directive so **`FIN.INTERNAL`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,8 +1,10 @@
-# SSSD Domain Profile: grpc (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: grpc (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: grpc (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/grpc.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: grpc (sssd)** (`IA169`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/grpc.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/grpc.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/grpc.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/grpc.conf`
+- **Expected baseline:** **`[domain/grpc.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/grpc.conf` without replacing the entire file with a stub.
+- Restore **`[domain/grpc.internal]`** and confirm the configuration parses cleanly.

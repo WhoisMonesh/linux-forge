@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for nimbus.local
+# [SEV-2 Alert] CoreDNS Corefile Block for nimbus.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for nimbus.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/nimbus.corefile`**.
+Automated health checks flagged **CoreDNS Corefile Block for nimbus.local** (`NW112`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/nimbus.corefile` and remediate the misconfigured/drifted setting so that it enforces **`nimbus.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/coredns/conf.d/nimbus.corefile`
+- **Symptom:** Service compliance verification failed because the expected setting **`nimbus.local:53`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/coredns/conf.d/nimbus.corefile` and remediate the faulty directive so **`nimbus.local:53`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

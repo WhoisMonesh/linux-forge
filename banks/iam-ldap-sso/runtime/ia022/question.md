@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: cli (ldap)
+# [On-Call Handoff] LDAP OU/User LDIF: cli (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: cli (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/cli.ldif`**.
+Previous on-call escalated **LDAP OU/User LDIF: cli (ldap)** (`IA022`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/cli.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=cli,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/ldap/ldif/cli.ldif`
+- **Goal:** Ensure **`uid=cli,ou=users`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/ldap/ldif/cli.ldif` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

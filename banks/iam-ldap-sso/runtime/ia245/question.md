@@ -1,7 +1,10 @@
-# OIDC Client Spec: mail (oidc)
+# [Post-Deploy Regression] OIDC Client Spec: mail (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: mail (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/mail.json`**.
+Following the latest release window, canary verification caught a regression on **OIDC Client Spec: mail (oidc)** (`IA245`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/mail.json` and remediate the misconfigured/drifted setting so that it enforces **`mail-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keycloak/clients/mail.json`
+- **Expected baseline:** **`mail-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keycloak/clients/mail.json` without replacing the entire file with a stub.
+- Restore **`mail-app`** and confirm the configuration parses cleanly.

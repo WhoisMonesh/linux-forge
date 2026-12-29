@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for lantern.local
+# [Post-Deploy Regression] CoreDNS Corefile Block for lantern.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for lantern.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/lantern.corefile`**.
+Following the latest release window, canary verification caught a regression on **CoreDNS Corefile Block for lantern.local** (`NW101`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/lantern.corefile` and remediate the misconfigured/drifted setting so that it enforces **`lantern.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/coredns/conf.d/lantern.corefile`
+- **Expected baseline:** **`lantern.local:53`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/coredns/conf.d/lantern.corefile` without replacing the entire file with a stub.
+- Restore **`lantern.local:53`** and confirm the configuration parses cleanly.

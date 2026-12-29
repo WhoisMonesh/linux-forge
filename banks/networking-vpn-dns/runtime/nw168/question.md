@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for mercury
+# [Post-Deploy Regression] WireGuard VPN Tunnel Config for mercury
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for mercury`**. A full configuration file is already staged at **`/etc/wireguard/wg-mercury.conf`**.
+Following the latest release window, canary verification caught a regression on **WireGuard VPN Tunnel Config for mercury** (`NW168`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-mercury.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51867`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-mercury.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/wireguard/wg-mercury.conf`
+- **Expected baseline:** **`ListenPort = 51867`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/wireguard/wg-mercury.conf` without replacing the entire file with a stub.
+- Restore **`ListenPort = 51867`** and confirm the configuration parses cleanly.

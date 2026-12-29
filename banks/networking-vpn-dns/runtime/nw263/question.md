@@ -1,7 +1,10 @@
-# nftables Firewall Table for edge
+# [On-Call Handoff] nftables Firewall Table for edge
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for edge`**. A full configuration file is already staged at **`/etc/nftables.d/edge.nft`**.
+Previous on-call escalated **nftables Firewall Table for edge** (`NW263`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/edge.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet edge_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/nftables.d/edge.nft`
+- **Goal:** Ensure **`table inet edge_filter`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/nftables.d/edge.nft` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

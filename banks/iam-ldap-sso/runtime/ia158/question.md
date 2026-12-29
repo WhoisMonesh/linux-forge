@@ -1,8 +1,10 @@
-# SSSD Domain Profile: exp (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: exp (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: exp (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/exp.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: exp (sssd)** (`IA158`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/exp.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/exp.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/exp.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/exp.conf`
+- **Expected baseline:** **`[domain/exp.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/exp.conf` without replacing the entire file with a stub.
+- Restore **`[domain/exp.internal]`** and confirm the configuration parses cleanly.

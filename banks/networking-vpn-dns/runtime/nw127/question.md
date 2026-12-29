@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for theta
+# [Staging Promotion Blocker] WireGuard VPN Tunnel Config for theta
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for theta`**. A full configuration file is already staged at **`/etc/wireguard/wg-theta.conf`**.
+Release automation paused promotion for **WireGuard VPN Tunnel Config for theta** (`NW127`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-theta.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51826`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-theta.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/wireguard/wg-theta.conf`
+- **Validation check:** Expects **`ListenPort = 51826`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/wireguard/wg-theta.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

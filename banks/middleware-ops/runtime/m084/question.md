@@ -1,7 +1,10 @@
-# Daily TLS Expiry Check Cron
+# [Compliance Audit Finding] Daily TLS Expiry Check Cron
 
-Configuration drift was detected during routine verification for **`Daily TLS Expiry Check Cron`**. A full configuration file is already staged at **`/etc/cron.d/cert-check`**.
+Internal security & reliability review raised finding **AUD-2459** for **Daily TLS Expiry Check Cron**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/cert-check` and remediate the misconfigured/drifted setting so that it enforces **`0 4 * * * root /usr/local/bin/cert-check.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/cron.d/cert-check`
+- **Control requirement:** Configuration must explicitly enforce **`0 4 * * * root /usr/local/bin/cert-check.sh`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/cron.d/cert-check`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

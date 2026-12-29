@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: etl (ldap)
+# [Compliance Audit Finding] LDAP OU/User LDIF: etl (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: etl (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/etl.ldif`**.
+Internal security & reliability review raised finding **AUD-4978** for **LDAP OU/User LDIF: etl (ldap)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/etl.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=etl,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/ldap/ldif/etl.ldif`
+- **Control requirement:** Configuration must explicitly enforce **`uid=etl,ou=users`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/ldap/ldif/etl.ldif`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

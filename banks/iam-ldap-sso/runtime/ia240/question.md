@@ -1,7 +1,10 @@
-# OIDC Client Spec: inv (oidc)
+# [SEV-2 Alert] OIDC Client Spec: inv (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: inv (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/inv.json`**.
+Automated health checks flagged **OIDC Client Spec: inv (oidc)** (`IA240`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/inv.json` and remediate the misconfigured/drifted setting so that it enforces **`inv-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/keycloak/clients/inv.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`inv-app`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/keycloak/clients/inv.json` and remediate the faulty directive so **`inv-app`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

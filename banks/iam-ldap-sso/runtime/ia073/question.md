@@ -1,7 +1,10 @@
-# Kerberos Realm Config: bill (krb5)
+# [Post-Deploy Regression] Kerberos Realm Config: bill (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: bill (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/bill.conf`**.
+Following the latest release window, canary verification caught a regression on **Kerberos Realm Config: bill (krb5)** (`IA073`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/bill.conf` and remediate the misconfigured/drifted setting so that it enforces **`BILL.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/krb5.conf.d/bill.conf`
+- **Expected baseline:** **`BILL.INTERNAL`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/krb5.conf.d/bill.conf` without replacing the entire file with a stub.
+- Restore **`BILL.INTERNAL`** and confirm the configuration parses cleanly.

@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for comet
+# [Post-Deploy Regression] WireGuard VPN Tunnel Config for comet
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for comet`**. A full configuration file is already staged at **`/etc/wireguard/wg-comet.conf`**.
+Following the latest release window, canary verification caught a regression on **WireGuard VPN Tunnel Config for comet** (`NW138`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-comet.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51837`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-comet.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/wireguard/wg-comet.conf`
+- **Expected baseline:** **`ListenPort = 51837`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/wireguard/wg-comet.conf` without replacing the entire file with a stub.
+- Restore **`ListenPort = 51837`** and confirm the configuration parses cleanly.

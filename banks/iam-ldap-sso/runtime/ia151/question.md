@@ -1,8 +1,10 @@
-# SSSD Domain Profile: data (sssd)
+# [Staging Promotion Blocker] SSSD Domain Profile: data (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: data (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/data.conf`**.
+Release automation paused promotion for **SSSD Domain Profile: data (sssd)** (`IA151`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/data.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/data.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/data.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/sssd/conf.d/data.conf`
+- **Validation check:** Expects **`[domain/data.internal]`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/sssd/conf.d/data.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

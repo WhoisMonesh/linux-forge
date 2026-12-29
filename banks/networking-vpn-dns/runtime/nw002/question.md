@@ -1,7 +1,12 @@
-# BIND9 DNS Zone File for beta.internal
+# [Change Request] BIND9 DNS Zone File for beta.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for beta.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.beta.internal`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.beta.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.2.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Production change ticket **CR-3378** requires bringing **`BIND9 DNS Zone File for beta.internal`** back into baseline compliance.
+
+- **Target config:** `/etc/bind/zones/db.beta.internal`
+- **Required state:** Must enforce **`10.50.2.10`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/bind/zones/db.beta.internal` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

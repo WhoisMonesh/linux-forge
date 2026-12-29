@@ -1,8 +1,10 @@
-# SSSD Domain Profile: batch (sssd)
+# [On-Call Handoff] SSSD Domain Profile: batch (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: batch (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/batch.conf`**.
+Previous on-call escalated **SSSD Domain Profile: batch (sssd)** (`IA134`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/batch.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/batch.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/batch.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/sssd/conf.d/batch.conf`
+- **Goal:** Ensure **`[domain/batch.internal]`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/sssd/conf.d/batch.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

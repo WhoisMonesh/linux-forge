@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: acct (ldap)
+# [SEV-2 Alert] LDAP OU/User LDIF: acct (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: acct (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/acct.ldif`**.
+Automated health checks flagged **LDAP OU/User LDIF: acct (ldap)** (`IA001`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/acct.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=acct,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/ldap/ldif/acct.ldif`
+- **Symptom:** Service compliance verification failed because the expected setting **`uid=acct,ou=users`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/ldap/ldif/acct.ldif` and remediate the faulty directive so **`uid=acct,ou=users`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

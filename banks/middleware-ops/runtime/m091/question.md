@@ -1,7 +1,10 @@
-# Weekly /tmp Cleanup Cron
+# [On-Call Handoff] Weekly /tmp Cleanup Cron
 
-Configuration drift was detected during routine verification for **`Weekly /tmp Cleanup Cron`**. A full configuration file is already staged at **`/etc/cron.d/tmp-prune`**.
+Previous on-call escalated **Weekly /tmp Cleanup Cron** (`M091`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/tmp-prune` and remediate the misconfigured/drifted setting so that it enforces **`0 0 * * 0 root /usr/local/bin/tmp-prune.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/cron.d/tmp-prune`
+- **Goal:** Ensure **`0 0 * * 0 root /usr/local/bin/tmp-prune.sh`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/cron.d/tmp-prune` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

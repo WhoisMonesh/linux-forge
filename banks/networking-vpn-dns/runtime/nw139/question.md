@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for core
+# [Change Request] WireGuard VPN Tunnel Config for core
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for core`**. A full configuration file is already staged at **`/etc/wireguard/wg-core.conf`**.
+Production change ticket **CR-5435** requires bringing **`WireGuard VPN Tunnel Config for core`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-core.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51838`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-core.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/wireguard/wg-core.conf`
+- **Required state:** Must enforce **`ListenPort = 51838`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/wireguard/wg-core.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for horizon.local
+# [Change Request] CoreDNS Corefile Block for horizon.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for horizon.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/horizon.corefile`**.
+Production change ticket **CR-9180** requires bringing **`CoreDNS Corefile Block for horizon.local`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/horizon.corefile` and remediate the misconfigured/drifted setting so that it enforces **`horizon.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/coredns/conf.d/horizon.corefile`
+- **Required state:** Must enforce **`horizon.local:53`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/coredns/conf.d/horizon.corefile` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

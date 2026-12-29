@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for horizon
+# [Post-Deploy Regression] WireGuard VPN Tunnel Config for horizon
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for horizon`**. A full configuration file is already staged at **`/etc/wireguard/wg-horizon.conf`**.
+Following the latest release window, canary verification caught a regression on **WireGuard VPN Tunnel Config for horizon** (`NW155`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-horizon.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51854`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-horizon.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/wireguard/wg-horizon.conf`
+- **Expected baseline:** **`ListenPort = 51854`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/wireguard/wg-horizon.conf` without replacing the entire file with a stub.
+- Restore **`ListenPort = 51854`** and confirm the configuration parses cleanly.

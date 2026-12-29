@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for frost
+# [Post-Deploy Regression] WireGuard VPN Tunnel Config for frost
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for frost`**. A full configuration file is already staged at **`/etc/wireguard/wg-frost.conf`**.
+Following the latest release window, canary verification caught a regression on **WireGuard VPN Tunnel Config for frost** (`NW149`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-frost.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51848`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-frost.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/wireguard/wg-frost.conf`
+- **Expected baseline:** **`ListenPort = 51848`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/wireguard/wg-frost.conf` without replacing the entire file with a stub.
+- Restore **`ListenPort = 51848`** and confirm the configuration parses cleanly.

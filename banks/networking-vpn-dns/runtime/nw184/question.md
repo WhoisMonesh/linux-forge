@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for delta
+# [On-Call Handoff] Keepalived VRRP HA Block for delta
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for delta`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/delta.conf`**.
+Previous on-call escalated **Keepalived VRRP HA Block for delta** (`NW184`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/delta.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.4.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/keepalived/conf.d/delta.conf`
+- **Goal:** Ensure **`10.60.4.254`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/keepalived/conf.d/delta.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

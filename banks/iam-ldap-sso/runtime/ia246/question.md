@@ -1,7 +1,10 @@
-# OIDC Client Spec: map (oidc)
+# [SEV-2 Alert] OIDC Client Spec: map (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: map (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/map.json`**.
+Automated health checks flagged **OIDC Client Spec: map (oidc)** (`IA246`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/map.json` and remediate the misconfigured/drifted setting so that it enforces **`map-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/keycloak/clients/map.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`map-app`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/keycloak/clients/map.json` and remediate the faulty directive so **`map-app`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

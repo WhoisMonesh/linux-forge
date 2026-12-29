@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for mesh
+# [Staging Promotion Blocker] WireGuard VPN Tunnel Config for mesh
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for mesh`**. A full configuration file is already staged at **`/etc/wireguard/wg-mesh.conf`**.
+Release automation paused promotion for **WireGuard VPN Tunnel Config for mesh** (`NW169`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-mesh.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51868`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-mesh.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/wireguard/wg-mesh.conf`
+- **Validation check:** Expects **`ListenPort = 51868`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/wireguard/wg-mesh.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

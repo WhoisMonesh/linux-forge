@@ -1,7 +1,10 @@
-# OIDC Client Spec: fed (oidc)
+# [Post-Deploy Regression] OIDC Client Spec: fed (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: fed (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/fed.json`**.
+Following the latest release window, canary verification caught a regression on **OIDC Client Spec: fed (oidc)** (`IA221`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/fed.json` and remediate the misconfigured/drifted setting so that it enforces **`fed-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keycloak/clients/fed.json`
+- **Expected baseline:** **`fed-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keycloak/clients/fed.json` without replacing the entire file with a stub.
+- Restore **`fed-app`** and confirm the configuration parses cleanly.

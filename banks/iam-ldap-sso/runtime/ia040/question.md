@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: form (ldap)
+# [SEV-2 Alert] LDAP OU/User LDIF: form (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: form (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/form.ldif`**.
+Automated health checks flagged **LDAP OU/User LDIF: form (ldap)** (`IA040`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/form.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=form,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/ldap/ldif/form.ldif`
+- **Symptom:** Service compliance verification failed because the expected setting **`uid=form,ou=users`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/ldap/ldif/form.ldif` and remediate the faulty directive so **`uid=form,ou=users`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

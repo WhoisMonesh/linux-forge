@@ -1,7 +1,10 @@
-# nftables Firewall Table for lens
+# [SEV-2 Alert] nftables Firewall Table for lens
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for lens`**. A full configuration file is already staged at **`/etc/nftables.d/lens.nft`**.
+Automated health checks flagged **nftables Firewall Table for lens** (`NW284`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/lens.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet lens_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/nftables.d/lens.nft`
+- **Symptom:** Service compliance verification failed because the expected setting **`table inet lens_filter`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/nftables.d/lens.nft` and remediate the faulty directive so **`table inet lens_filter`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

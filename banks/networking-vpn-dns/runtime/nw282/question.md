@@ -1,7 +1,10 @@
-# nftables Firewall Table for lattice
+# [Compliance Audit Finding] nftables Firewall Table for lattice
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for lattice`**. A full configuration file is already staged at **`/etc/nftables.d/lattice.nft`**.
+Internal security & reliability review raised finding **AUD-4028** for **nftables Firewall Table for lattice**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/lattice.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet lattice_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/lattice.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet lattice_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/lattice.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

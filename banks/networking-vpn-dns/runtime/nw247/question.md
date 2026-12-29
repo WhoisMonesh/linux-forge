@@ -1,7 +1,10 @@
-# nftables Firewall Table for theta
+# [Compliance Audit Finding] nftables Firewall Table for theta
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for theta`**. A full configuration file is already staged at **`/etc/nftables.d/theta.nft`**.
+Internal security & reliability review raised finding **AUD-6357** for **nftables Firewall Table for theta**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/theta.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet theta_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/theta.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet theta_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/theta.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

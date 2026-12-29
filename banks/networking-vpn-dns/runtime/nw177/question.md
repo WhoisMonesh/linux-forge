@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for orbit
+# [Post-Deploy Regression] WireGuard VPN Tunnel Config for orbit
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for orbit`**. A full configuration file is already staged at **`/etc/wireguard/wg-orbit.conf`**.
+Following the latest release window, canary verification caught a regression on **WireGuard VPN Tunnel Config for orbit** (`NW177`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-orbit.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51876`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-orbit.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/wireguard/wg-orbit.conf`
+- **Expected baseline:** **`ListenPort = 51876`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/wireguard/wg-orbit.conf` without replacing the entire file with a stub.
+- Restore **`ListenPort = 51876`** and confirm the configuration parses cleanly.

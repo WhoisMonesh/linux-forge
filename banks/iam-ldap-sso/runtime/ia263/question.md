@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: cache (pam)
+# [Compliance Audit Finding] PAM Policy Drop-In: cache (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: cache (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-cache`**.
+Internal security & reliability review raised finding **AUD-6104** for **PAM Policy Drop-In: cache (pam)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-cache` and remediate the misconfigured/drifted setting so that it enforces **`service: cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/pam.d/custom-cache`
+- **Control requirement:** Configuration must explicitly enforce **`service: cache`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/pam.d/custom-cache`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

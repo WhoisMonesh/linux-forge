@@ -1,7 +1,10 @@
-# nftables Firewall Table for meteor
+# [Compliance Audit Finding] nftables Firewall Table for meteor
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for meteor`**. A full configuration file is already staged at **`/etc/nftables.d/meteor.nft`**.
+Internal security & reliability review raised finding **AUD-6188** for **nftables Firewall Table for meteor**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/meteor.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet meteor_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/meteor.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet meteor_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/meteor.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

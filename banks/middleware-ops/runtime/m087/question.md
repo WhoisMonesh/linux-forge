@@ -1,7 +1,10 @@
-# 10-Minute Disk Threshold Cron
+# [Staging Promotion Blocker] 10-Minute Disk Threshold Cron
 
-Configuration drift was detected during routine verification for **`10-Minute Disk Threshold Cron`**. A full configuration file is already staged at **`/etc/cron.d/disk-watch`**.
+Release automation paused promotion for **10-Minute Disk Threshold Cron** (`M087`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/disk-watch` and remediate the misconfigured/drifted setting so that it enforces **`*/10 * * * * root /usr/local/bin/disk-watch.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/cron.d/disk-watch`
+- **Validation check:** Expects **`*/10 * * * * root /usr/local/bin/disk-watch.sh`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/cron.d/disk-watch` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

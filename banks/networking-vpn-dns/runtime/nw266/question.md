@@ -1,7 +1,10 @@
-# nftables Firewall Table for fiber
+# [Post-Deploy Regression] nftables Firewall Table for fiber
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for fiber`**. A full configuration file is already staged at **`/etc/nftables.d/fiber.nft`**.
+Following the latest release window, canary verification caught a regression on **nftables Firewall Table for fiber** (`NW266`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/fiber.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet fiber_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/nftables.d/fiber.nft`
+- **Expected baseline:** **`table inet fiber_filter`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/nftables.d/fiber.nft` without replacing the entire file with a stub.
+- Restore **`table inet fiber_filter`** and confirm the configuration parses cleanly.

@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for beacon
+# [Post-Deploy Regression] WireGuard VPN Tunnel Config for beacon
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for beacon`**. A full configuration file is already staged at **`/etc/wireguard/wg-beacon.conf`**.
+Following the latest release window, canary verification caught a regression on **WireGuard VPN Tunnel Config for beacon** (`NW131`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-beacon.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51830`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-beacon.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/wireguard/wg-beacon.conf`
+- **Expected baseline:** **`ListenPort = 51830`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/wireguard/wg-beacon.conf` without replacing the entire file with a stub.
+- Restore **`ListenPort = 51830`** and confirm the configuration parses cleanly.

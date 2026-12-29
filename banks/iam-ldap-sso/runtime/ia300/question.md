@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: img (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: img (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: img (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-img`**.
+Automated health checks flagged **PAM Policy Drop-In: img (pam)** (`IA300`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-img` and remediate the misconfigured/drifted setting so that it enforces **`service: img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-img`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: img`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-img` and remediate the faulty directive so **`service: img`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

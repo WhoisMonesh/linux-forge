@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for mesh.internal
+# [Staging Promotion Blocker] BIND9 DNS Zone File for mesh.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for mesh.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.mesh.internal`**.
+Release automation paused promotion for **BIND9 DNS Zone File for mesh.internal** (`NW049`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.mesh.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.49.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/bind/zones/db.mesh.internal`
+- **Validation check:** Expects **`10.50.49.10`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/bind/zones/db.mesh.internal` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

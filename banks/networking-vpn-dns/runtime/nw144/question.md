@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for ember
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for ember
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for ember`**. A full configuration file is already staged at **`/etc/wireguard/wg-ember.conf`**.
+Internal security & reliability review raised finding **AUD-1961** for **WireGuard VPN Tunnel Config for ember**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-ember.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51843`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-ember.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-ember.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51843`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-ember.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

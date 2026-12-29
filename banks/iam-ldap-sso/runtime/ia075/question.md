@@ -1,7 +1,10 @@
-# Kerberos Realm Config: boot (krb5)
+# [Change Request] Kerberos Realm Config: boot (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: boot (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/boot.conf`**.
+Production change ticket **CR-6530** requires bringing **`Kerberos Realm Config: boot (krb5)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/boot.conf` and remediate the misconfigured/drifted setting so that it enforces **`BOOT.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/krb5.conf.d/boot.conf`
+- **Required state:** Must enforce **`BOOT.INTERNAL`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/krb5.conf.d/boot.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

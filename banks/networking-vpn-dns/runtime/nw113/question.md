@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for node.local
+# [Staging Promotion Blocker] CoreDNS Corefile Block for node.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for node.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/node.corefile`**.
+Release automation paused promotion for **CoreDNS Corefile Block for node.local** (`NW113`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/node.corefile` and remediate the misconfigured/drifted setting so that it enforces **`node.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/coredns/conf.d/node.corefile`
+- **Validation check:** Expects **`node.local:53`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/coredns/conf.d/node.corefile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

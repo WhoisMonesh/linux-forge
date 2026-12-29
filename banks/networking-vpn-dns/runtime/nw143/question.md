@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for edge
+# [SEV-2 Alert] WireGuard VPN Tunnel Config for edge
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for edge`**. A full configuration file is already staged at **`/etc/wireguard/wg-edge.conf`**.
+Automated health checks flagged **WireGuard VPN Tunnel Config for edge** (`NW143`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-edge.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51842`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-edge.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/wireguard/wg-edge.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`ListenPort = 51842`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/wireguard/wg-edge.conf` and remediate the faulty directive so **`ListenPort = 51842`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

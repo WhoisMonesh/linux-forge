@@ -1,7 +1,10 @@
-# Kerberos Realm Config: cdn (krb5)
+# [On-Call Handoff] Kerberos Realm Config: cdn (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: cdn (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/cdn.conf`**.
+Previous on-call escalated **Kerberos Realm Config: cdn (krb5)** (`IA080`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/cdn.conf` and remediate the misconfigured/drifted setting so that it enforces **`CDN.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/krb5.conf.d/cdn.conf`
+- **Goal:** Ensure **`CDN.INTERNAL`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/krb5.conf.d/cdn.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

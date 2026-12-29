@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for peak
+# [Change Request] Keepalived VRRP HA Block for peak
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for peak`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/peak.conf`**.
+Production change ticket **CR-7172** requires bringing **`Keepalived VRRP HA Block for peak`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/peak.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.60.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keepalived/conf.d/peak.conf`
+- **Required state:** Must enforce **`10.60.60.254`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keepalived/conf.d/peak.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

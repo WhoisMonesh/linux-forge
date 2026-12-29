@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: mesh (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: mesh (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: mesh (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-mesh`**.
+Automated health checks flagged **PAM Policy Drop-In: mesh (pam)** (`IA309`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-mesh` and remediate the misconfigured/drifted setting so that it enforces **`service: mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-mesh`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: mesh`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-mesh` and remediate the faulty directive so **`service: mesh`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

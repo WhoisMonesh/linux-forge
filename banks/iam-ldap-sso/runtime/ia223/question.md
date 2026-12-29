@@ -1,7 +1,10 @@
-# OIDC Client Spec: fin (oidc)
+# [Compliance Audit Finding] OIDC Client Spec: fin (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: fin (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/fin.json`**.
+Internal security & reliability review raised finding **AUD-7063** for **OIDC Client Spec: fin (oidc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/fin.json` and remediate the misconfigured/drifted setting so that it enforces **`fin-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/keycloak/clients/fin.json`
+- **Control requirement:** Configuration must explicitly enforce **`fin-app`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/keycloak/clients/fin.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

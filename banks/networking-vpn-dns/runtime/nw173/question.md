@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for node
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for node
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for node`**. A full configuration file is already staged at **`/etc/wireguard/wg-node.conf`**.
+Internal security & reliability review raised finding **AUD-9958** for **WireGuard VPN Tunnel Config for node**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-node.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51872`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-node.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-node.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51872`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-node.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

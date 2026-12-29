@@ -1,7 +1,10 @@
-# OIDC Client Spec: auto (oidc)
+# [Change Request] OIDC Client Spec: auto (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: auto (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/auto.json`**.
+Production change ticket **CR-7851** requires bringing **`OIDC Client Spec: auto (oidc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/auto.json` and remediate the misconfigured/drifted setting so that it enforces **`auto-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keycloak/clients/auto.json`
+- **Required state:** Must enforce **`auto-app`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keycloak/clients/auto.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

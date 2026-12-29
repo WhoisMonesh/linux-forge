@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for cobalt
+# [Post-Deploy Regression] Keepalived VRRP HA Block for cobalt
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for cobalt`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/cobalt.conf`**.
+Following the latest release window, canary verification caught a regression on **Keepalived VRRP HA Block for cobalt** (`NW197`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/cobalt.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.17.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keepalived/conf.d/cobalt.conf`
+- **Expected baseline:** **`10.60.17.254`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keepalived/conf.d/cobalt.conf` without replacing the entire file with a stub.
+- Restore **`10.60.17.254`** and confirm the configuration parses cleanly.

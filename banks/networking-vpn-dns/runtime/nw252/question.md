@@ -1,7 +1,10 @@
-# nftables Firewall Table for bridge
+# [Post-Deploy Regression] nftables Firewall Table for bridge
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for bridge`**. A full configuration file is already staged at **`/etc/nftables.d/bridge.nft`**.
+Following the latest release window, canary verification caught a regression on **nftables Firewall Table for bridge** (`NW252`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/bridge.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet bridge_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/nftables.d/bridge.nft`
+- **Expected baseline:** **`table inet bridge_filter`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/nftables.d/bridge.nft` without replacing the entire file with a stub.
+- Restore **`table inet bridge_filter`** and confirm the configuration parses cleanly.

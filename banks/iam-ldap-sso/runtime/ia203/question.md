@@ -1,7 +1,10 @@
-# OIDC Client Spec: cart (oidc)
+# [Staging Promotion Blocker] OIDC Client Spec: cart (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: cart (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/cart.json`**.
+Release automation paused promotion for **OIDC Client Spec: cart (oidc)** (`IA203`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/cart.json` and remediate the misconfigured/drifted setting so that it enforces **`cart-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keycloak/clients/cart.json`
+- **Validation check:** Expects **`cart-app`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keycloak/clients/cart.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

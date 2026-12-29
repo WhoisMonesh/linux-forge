@@ -1,8 +1,10 @@
-# SSSD Domain Profile: kiosk (sssd)
+# [SEV-2 Alert] SSSD Domain Profile: kiosk (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: kiosk (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/kiosk.conf`**.
+Automated health checks flagged **SSSD Domain Profile: kiosk (sssd)** (`IA181`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/kiosk.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/kiosk.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/sssd/conf.d/kiosk.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`[domain/kiosk.internal]`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/sssd/conf.d/kiosk.conf` and remediate the faulty directive so **`[domain/kiosk.internal]`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

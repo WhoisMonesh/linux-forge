@@ -1,7 +1,10 @@
-# nftables Firewall Table for granite
+# [Compliance Audit Finding] nftables Firewall Table for granite
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for granite`**. A full configuration file is already staged at **`/etc/nftables.d/granite.nft`**.
+Internal security & reliability review raised finding **AUD-7476** for **nftables Firewall Table for granite**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/granite.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet granite_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/granite.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet granite_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/granite.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

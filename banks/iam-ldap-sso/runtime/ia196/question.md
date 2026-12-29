@@ -1,7 +1,10 @@
-# OIDC Client Spec: batch (oidc)
+# [Change Request] OIDC Client Spec: batch (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: batch (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/batch.json`**.
+Production change ticket **CR-6908** requires bringing **`OIDC Client Spec: batch (oidc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/batch.json` and remediate the misconfigured/drifted setting so that it enforces **`batch-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keycloak/clients/batch.json`
+- **Required state:** Must enforce **`batch-app`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keycloak/clients/batch.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

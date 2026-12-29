@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for fiber
+# [Staging Promotion Blocker] WireGuard VPN Tunnel Config for fiber
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for fiber`**. A full configuration file is already staged at **`/etc/wireguard/wg-fiber.conf`**.
+Release automation paused promotion for **WireGuard VPN Tunnel Config for fiber** (`NW146`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-fiber.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51845`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-fiber.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/wireguard/wg-fiber.conf`
+- **Validation check:** Expects **`ListenPort = 51845`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/wireguard/wg-fiber.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

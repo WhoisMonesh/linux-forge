@@ -1,7 +1,10 @@
-# Kerberos Realm Config: docs (krb5)
+# [Staging Promotion Blocker] Kerberos Realm Config: docs (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: docs (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/docs.conf`**.
+Release automation paused promotion for **Kerberos Realm Config: docs (krb5)** (`IA092`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/docs.conf` and remediate the misconfigured/drifted setting so that it enforces **`DOCS.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/krb5.conf.d/docs.conf`
+- **Validation check:** Expects **`DOCS.INTERNAL`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/krb5.conf.d/docs.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

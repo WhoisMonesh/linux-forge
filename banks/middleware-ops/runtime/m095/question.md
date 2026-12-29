@@ -1,7 +1,10 @@
-# Weekday Ops Digest Cron
+# [Post-Deploy Regression] Weekday Ops Digest Cron
 
-Configuration drift was detected during routine verification for **`Weekday Ops Digest Cron`**. A full configuration file is already staged at **`/etc/cron.d/standup-digest`**.
+Following the latest release window, canary verification caught a regression on **Weekday Ops Digest Cron** (`M095`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/standup-digest` and remediate the misconfigured/drifted setting so that it enforces **`0 6 * * 1-5 root /usr/local/bin/standup-digest.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cron.d/standup-digest`
+- **Expected baseline:** **`0 6 * * 1-5 root /usr/local/bin/standup-digest.sh`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cron.d/standup-digest` without replacing the entire file with a stub.
+- Restore **`0 6 * * 1-5 root /usr/local/bin/standup-digest.sh`** and confirm the configuration parses cleanly.

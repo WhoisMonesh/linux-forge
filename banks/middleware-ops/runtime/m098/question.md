@@ -1,7 +1,10 @@
-# Daily GeoIP DB Update Cron
+# [SEV-2 Alert] Daily GeoIP DB Update Cron
 
-Configuration drift was detected during routine verification for **`Daily GeoIP DB Update Cron`**. A full configuration file is already staged at **`/etc/cron.d/geoip-update`**.
+Automated health checks flagged **Daily GeoIP DB Update Cron** (`M098`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/geoip-update` and remediate the misconfigured/drifted setting so that it enforces **`45 3 * * * root /usr/local/bin/geoip-update.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/cron.d/geoip-update`
+- **Symptom:** Service compliance verification failed because the expected setting **`45 3 * * * root /usr/local/bin/geoip-update.sh`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/cron.d/geoip-update` and remediate the faulty directive so **`45 3 * * * root /usr/local/bin/geoip-update.sh`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

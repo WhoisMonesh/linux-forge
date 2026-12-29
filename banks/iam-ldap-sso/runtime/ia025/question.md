@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: crm (ldap)
+# [Change Request] LDAP OU/User LDIF: crm (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: crm (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/crm.ldif`**.
+Production change ticket **CR-8906** requires bringing **`LDAP OU/User LDIF: crm (ldap)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/crm.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=crm,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/ldap/ldif/crm.ldif`
+- **Required state:** Must enforce **`uid=crm,ou=users`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/ldap/ldif/crm.ldif` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

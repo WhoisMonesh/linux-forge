@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for echo
+# [Post-Deploy Regression] Keepalived VRRP HA Block for echo
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for echo`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/echo.conf`**.
+Following the latest release window, canary verification caught a regression on **Keepalived VRRP HA Block for echo** (`NW202`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/echo.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.22.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keepalived/conf.d/echo.conf`
+- **Expected baseline:** **`10.60.22.254`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keepalived/conf.d/echo.conf` without replacing the entire file with a stub.
+- Restore **`10.60.22.254`** and confirm the configuration parses cleanly.

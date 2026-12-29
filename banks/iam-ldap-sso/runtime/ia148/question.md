@@ -1,8 +1,10 @@
-# SSSD Domain Profile: core (sssd)
+# [Staging Promotion Blocker] SSSD Domain Profile: core (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: core (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/core.conf`**.
+Release automation paused promotion for **SSSD Domain Profile: core (sssd)** (`IA148`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/core.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/core.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/core.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/sssd/conf.d/core.conf`
+- **Validation check:** Expects **`[domain/core.internal]`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/sssd/conf.d/core.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

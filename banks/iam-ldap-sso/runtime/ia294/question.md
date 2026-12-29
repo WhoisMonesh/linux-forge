@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: gw (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: gw (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: gw (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-gw`**.
+Automated health checks flagged **PAM Policy Drop-In: gw (pam)** (`IA294`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-gw` and remediate the misconfigured/drifted setting so that it enforces **`service: gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-gw`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: gw`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-gw` and remediate the faulty directive so **`service: gw`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

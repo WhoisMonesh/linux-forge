@@ -1,8 +1,10 @@
-# SSSD Domain Profile: bak (sssd)
+# [On-Call Handoff] SSSD Domain Profile: bak (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: bak (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/bak.conf`**.
+Previous on-call escalated **SSSD Domain Profile: bak (sssd)** (`IA133`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/bak.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/bak.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/bak.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/sssd/conf.d/bak.conf`
+- **Goal:** Ensure **`[domain/bak.internal]`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/sssd/conf.d/bak.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

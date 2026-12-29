@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for nova.local
+# [Compliance Audit Finding] CoreDNS Corefile Block for nova.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for nova.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/nova.corefile`**.
+Internal security & reliability review raised finding **AUD-4365** for **CoreDNS Corefile Block for nova.local**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/nova.corefile` and remediate the misconfigured/drifted setting so that it enforces **`nova.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/coredns/conf.d/nova.corefile`
+- **Control requirement:** Configuration must explicitly enforce **`nova.local:53`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/coredns/conf.d/nova.corefile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

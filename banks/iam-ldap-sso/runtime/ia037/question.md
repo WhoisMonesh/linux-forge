@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: fin (ldap)
+# [Change Request] LDAP OU/User LDIF: fin (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: fin (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/fin.ldif`**.
+Production change ticket **CR-6381** requires bringing **`LDAP OU/User LDIF: fin (ldap)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/fin.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=fin,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/ldap/ldif/fin.ldif`
+- **Required state:** Must enforce **`uid=fin,ou=users`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/ldap/ldif/fin.ldif` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

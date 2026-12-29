@@ -1,7 +1,10 @@
-# Kerberos Realm Config: form (krb5)
+# [Compliance Audit Finding] Kerberos Realm Config: form (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: form (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/form.conf`**.
+Internal security & reliability review raised finding **AUD-1868** for **Kerberos Realm Config: form (krb5)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/form.conf` and remediate the misconfigured/drifted setting so that it enforces **`FORM.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/krb5.conf.d/form.conf`
+- **Control requirement:** Configuration must explicitly enforce **`FORM.INTERNAL`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/krb5.conf.d/form.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

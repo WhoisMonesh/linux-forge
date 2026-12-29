@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for meadow
+# [Change Request] Keepalived VRRP HA Block for meadow
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for meadow`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/meadow.conf`**.
+Production change ticket **CR-7672** requires bringing **`Keepalived VRRP HA Block for meadow`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/meadow.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.47.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keepalived/conf.d/meadow.conf`
+- **Required state:** Must enforce **`10.60.47.254`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keepalived/conf.d/meadow.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

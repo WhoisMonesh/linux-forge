@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for comet.internal
+# [SEV-2 Alert] BIND9 DNS Zone File for comet.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for comet.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.comet.internal`**.
+Automated health checks flagged **BIND9 DNS Zone File for comet.internal** (`NW018`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.comet.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.18.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/bind/zones/db.comet.internal`
+- **Symptom:** Service compliance verification failed because the expected setting **`10.50.18.10`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/bind/zones/db.comet.internal` and remediate the faulty directive so **`10.50.18.10`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

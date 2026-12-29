@@ -1,7 +1,10 @@
-# nftables Firewall Table for node
+# [Post-Deploy Regression] nftables Firewall Table for node
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for node`**. A full configuration file is already staged at **`/etc/nftables.d/node.nft`**.
+Following the latest release window, canary verification caught a regression on **nftables Firewall Table for node** (`NW293`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/node.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet node_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/nftables.d/node.nft`
+- **Expected baseline:** **`table inet node_filter`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/nftables.d/node.nft` without replacing the entire file with a stub.
+- Restore **`table inet node_filter`** and confirm the configuration parses cleanly.

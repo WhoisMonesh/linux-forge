@@ -1,7 +1,10 @@
-# nftables Firewall Table for comet
+# [Post-Deploy Regression] nftables Firewall Table for comet
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for comet`**. A full configuration file is already staged at **`/etc/nftables.d/comet.nft`**.
+Following the latest release window, canary verification caught a regression on **nftables Firewall Table for comet** (`NW258`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/comet.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet comet_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/nftables.d/comet.nft`
+- **Expected baseline:** **`table inet comet_filter`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/nftables.d/comet.nft` without replacing the entire file with a stub.
+- Restore **`table inet comet_filter`** and confirm the configuration parses cleanly.

@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for falcon
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for falcon
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for falcon`**. A full configuration file is already staged at **`/etc/wireguard/wg-falcon.conf`**.
+Internal security & reliability review raised finding **AUD-3833** for **WireGuard VPN Tunnel Config for falcon**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-falcon.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51844`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-falcon.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-falcon.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51844`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-falcon.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

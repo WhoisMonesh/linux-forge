@@ -1,7 +1,10 @@
-# OIDC Client Spec: arch (oidc)
+# [Post-Deploy Regression] OIDC Client Spec: arch (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: arch (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/arch.json`**.
+Following the latest release window, canary verification caught a regression on **OIDC Client Spec: arch (oidc)** (`IA192`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/arch.json` and remediate the misconfigured/drifted setting so that it enforces **`arch-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keycloak/clients/arch.json`
+- **Expected baseline:** **`arch-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keycloak/clients/arch.json` without replacing the entire file with a stub.
+- Restore **`arch-app`** and confirm the configuration parses cleanly.

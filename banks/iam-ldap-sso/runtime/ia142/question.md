@@ -1,8 +1,10 @@
-# SSSD Domain Profile: cdn (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: cdn (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: cdn (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/cdn.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: cdn (sssd)** (`IA142`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/cdn.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/cdn.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/cdn.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/cdn.conf`
+- **Expected baseline:** **`[domain/cdn.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/cdn.conf` without replacing the entire file with a stub.
+- Restore **`[domain/cdn.internal]`** and confirm the configuration parses cleanly.

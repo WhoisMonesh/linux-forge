@@ -1,7 +1,10 @@
-# OIDC Client Spec: iam (oidc)
+# [Staging Promotion Blocker] OIDC Client Spec: iam (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: iam (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/iam.json`**.
+Release automation paused promotion for **OIDC Client Spec: iam (oidc)** (`IA236`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/iam.json` and remediate the misconfigured/drifted setting so that it enforces **`iam-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keycloak/clients/iam.json`
+- **Validation check:** Expects **`iam-app`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keycloak/clients/iam.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.
