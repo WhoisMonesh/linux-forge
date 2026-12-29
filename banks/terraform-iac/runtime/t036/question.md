@@ -1,7 +1,10 @@
-# Terraform Variable: environment (string)
+# [Change Request] Terraform Variable: environment (string)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: environment (string)`**. A full configuration file is already staged at **`/opt/terraform/vars/environment.tf`**.
+Production change ticket **CR-5770** requires bringing **`Terraform Variable: environment (string)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/environment.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "environment"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/terraform/vars/environment.tf`
+- **Required state:** Must enforce **`variable "environment"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/vars/environment.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

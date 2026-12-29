@@ -1,7 +1,10 @@
-# Error Budget Policy: fin (slo)
+# [Staging Promotion Blocker] Error Budget Policy: fin (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: fin (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/fin.yaml`**.
+Release automation paused promotion for **Error Budget Policy: fin (slo)** (`SR161`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/fin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/budgets/fin.yaml`
+- **Validation check:** Expects **`service: fin`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/budgets/fin.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

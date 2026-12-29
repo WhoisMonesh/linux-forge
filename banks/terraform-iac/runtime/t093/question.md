@@ -1,7 +1,10 @@
-# TF Security Group: Private MySQL SG
+# [Post-Deploy Regression] TF Security Group: Private MySQL SG
 
-Configuration drift was detected during routine verification for **`TF Security Group: Private MySQL SG`**. A full configuration file is already staged at **`/opt/terraform/security/sg_mysql_priv.tf`**.
+Following the latest release window, canary verification caught a regression on **TF Security Group: Private MySQL SG** (`T093`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/security/sg_mysql_priv.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 3306`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/security/sg_mysql_priv.tf`
+- **Expected baseline:** **`from_port = 3306`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/security/sg_mysql_priv.tf` without replacing the entire file with a stub.
+- Restore **`from_port = 3306`** and confirm the configuration parses cleanly.

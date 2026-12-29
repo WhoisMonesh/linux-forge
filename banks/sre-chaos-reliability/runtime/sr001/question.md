@@ -1,7 +1,10 @@
-# PodChaos Experiment: acct (chaos)
+# [Post-Deploy Regression] PodChaos Experiment: acct (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: acct (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/acct.yaml`**.
+Following the latest release window, canary verification caught a regression on **PodChaos Experiment: acct (chaos)** (`SR001`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/acct.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-acct`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/chaos/pod/acct.yaml`
+- **Expected baseline:** **`name: kill-acct`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/chaos/pod/acct.yaml` without replacing the entire file with a stub.
+- Restore **`name: kill-acct`** and confirm the configuration parses cleanly.

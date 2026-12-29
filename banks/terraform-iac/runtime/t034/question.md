@@ -1,7 +1,10 @@
-# Terraform Variable: aws_region (string)
+# [Compliance Audit Finding] Terraform Variable: aws_region (string)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: aws_region (string)`**. A full configuration file is already staged at **`/opt/terraform/vars/aws_region.tf`**.
+Internal security & reliability review raised finding **AUD-6817** for **Terraform Variable: aws_region (string)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/aws_region.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "aws_region"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/vars/aws_region.tf`
+- **Control requirement:** Configuration must explicitly enforce **`variable "aws_region"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/vars/aws_region.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

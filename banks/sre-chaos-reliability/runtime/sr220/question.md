@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: exp (runbook)
+# [Post-Deploy Regression] On-Call Incident Runbook: exp (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: exp (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/exp.md`**.
+Following the latest release window, canary verification caught a regression on **On-Call Incident Runbook: exp (runbook)** (`SR220`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/exp.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/runbooks/exp.md`
+- **Expected baseline:** **`Runbook: exp`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/runbooks/exp.md` without replacing the entire file with a stub.
+- Restore **`Runbook: exp`** and confirm the configuration parses cleanly.

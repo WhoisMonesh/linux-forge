@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: grpc (runbook)
+# [SEV-2 Alert] On-Call Incident Runbook: grpc (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: grpc (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/grpc.md`**.
+Automated health checks flagged **On-Call Incident Runbook: grpc (runbook)** (`SR231`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/grpc.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/runbooks/grpc.md`
+- **Symptom:** Service compliance verification failed because the expected setting **`Runbook: grpc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/runbooks/grpc.md` and remediate the faulty directive so **`Runbook: grpc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

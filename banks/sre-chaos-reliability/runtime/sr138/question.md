@@ -1,7 +1,10 @@
-# Error Budget Policy: bus (slo)
+# [Compliance Audit Finding] Error Budget Policy: bus (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: bus (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/bus.yaml`**.
+Internal security & reliability review raised finding **AUD-4505** for **Error Budget Policy: bus (slo)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/bus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: bus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/budgets/bus.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`service: bus`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/budgets/bus.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

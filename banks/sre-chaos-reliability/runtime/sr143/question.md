@@ -1,7 +1,10 @@
-# Error Budget Policy: cert (slo)
+# [Post-Deploy Regression] Error Budget Policy: cert (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: cert (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/cert.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: cert (slo)** (`SR143`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/cert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: cert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/cert.yaml`
+- **Expected baseline:** **`service: cert`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/cert.yaml` without replacing the entire file with a stub.
+- Restore **`service: cert`** and confirm the configuration parses cleanly.

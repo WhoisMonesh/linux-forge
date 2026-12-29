@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: cache (zfs)
+# [SEV-2 Alert] ZFS Dataset Policy: cache (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: cache (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/cache.conf`**.
+Automated health checks flagged **ZFS Dataset Policy: cache (zfs)** (`ST015`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/cache.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/zfs/conf.d/cache.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`tank/cache`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/zfs/conf.d/cache.conf` and remediate the faulty directive so **`tank/cache`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

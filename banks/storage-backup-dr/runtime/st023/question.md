@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: cms (zfs)
+# [On-Call Handoff] ZFS Dataset Policy: cms (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: cms (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/cms.conf`**.
+Previous on-call escalated **ZFS Dataset Policy: cms (zfs)** (`ST023`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/cms.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/cms`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/zfs/conf.d/cms.conf`
+- **Goal:** Ensure **`tank/cms`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/zfs/conf.d/cms.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

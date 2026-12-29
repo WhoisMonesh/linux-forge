@@ -1,7 +1,10 @@
-# NFS Export Definition: boot (nfs)
+# [Post-Deploy Regression] NFS Export Definition: boot (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: boot (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/boot.exports`**.
+Following the latest release window, canary verification caught a regression on **NFS Export Definition: boot (nfs)** (`ST137`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/boot.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/exports.d/boot.exports`
+- **Expected baseline:** **`/srv/nfs/boot`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/exports.d/boot.exports` without replacing the entire file with a stub.
+- Restore **`/srv/nfs/boot`** and confirm the configuration parses cleanly.

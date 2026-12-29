@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: cli (mdadm)
+# [Compliance Audit Finding] mdadm RAID Array Config: cli (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: cli (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/cli.conf`**.
+Internal security & reliability review raised finding **AUD-4112** for **mdadm RAID Array Config: cli (mdadm)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/cli.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mdadm/conf.d/cli.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/dev/md/cli`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mdadm/conf.d/cli.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

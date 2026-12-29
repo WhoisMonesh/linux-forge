@@ -1,7 +1,10 @@
-# k6 Performance Script: fin (k6)
+# [Staging Promotion Blocker] k6 Performance Script: fin (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: fin (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/fin.js`**.
+Release automation paused promotion for **k6 Performance Script: fin (k6)** (`SR099`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/fin.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/loadtest/k6/fin.js`
+- **Validation check:** Expects **`http://localhost/fin`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/loadtest/k6/fin.js` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

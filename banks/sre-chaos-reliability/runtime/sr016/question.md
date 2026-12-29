@@ -1,7 +1,10 @@
-# PodChaos Experiment: calc (chaos)
+# [Change Request] PodChaos Experiment: calc (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: calc (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/calc.yaml`**.
+Production change ticket **CR-4432** requires bringing **`PodChaos Experiment: calc (chaos)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/calc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/chaos/pod/calc.yaml`
+- **Required state:** Must enforce **`name: kill-calc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/chaos/pod/calc.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

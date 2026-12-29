@@ -1,7 +1,10 @@
-# NFS Export Definition: crm (nfs)
+# [Staging Promotion Blocker] NFS Export Definition: crm (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: crm (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/crm.exports`**.
+Release automation paused promotion for **NFS Export Definition: crm (nfs)** (`ST149`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/crm.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/exports.d/crm.exports`
+- **Validation check:** Expects **`/srv/nfs/crm`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/exports.d/crm.exports` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

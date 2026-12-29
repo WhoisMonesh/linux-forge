@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: gql (runbook)
+# [SEV-2 Alert] On-Call Incident Runbook: gql (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: gql (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/gql.md`**.
+Automated health checks flagged **On-Call Incident Runbook: gql (runbook)** (`SR230`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/gql.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: gql`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/runbooks/gql.md`
+- **Symptom:** Service compliance verification failed because the expected setting **`Runbook: gql`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/runbooks/gql.md` and remediate the faulty directive so **`Runbook: gql`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

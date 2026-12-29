@@ -1,7 +1,10 @@
-# Error Budget Policy: chat (slo)
+# [Change Request] Error Budget Policy: chat (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: chat (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/chat.yaml`**.
+Production change ticket **CR-2426** requires bringing **`Error Budget Policy: chat (slo)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/chat.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: chat`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/budgets/chat.yaml`
+- **Required state:** Must enforce **`service: chat`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/budgets/chat.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

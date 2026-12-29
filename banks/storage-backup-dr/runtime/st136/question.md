@@ -1,7 +1,10 @@
-# NFS Export Definition: blob (nfs)
+# [Change Request] NFS Export Definition: blob (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: blob (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/blob.exports`**.
+Production change ticket **CR-4847** requires bringing **`NFS Export Definition: blob (nfs)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/blob.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/exports.d/blob.exports`
+- **Required state:** Must enforce **`/srv/nfs/blob`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/exports.d/blob.exports` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

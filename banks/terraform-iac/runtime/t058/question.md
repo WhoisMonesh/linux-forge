@@ -1,7 +1,10 @@
-# Terraform Variable: waf_enabled (bool)
+# [On-Call Handoff] Terraform Variable: waf_enabled (bool)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: waf_enabled (bool)`**. A full configuration file is already staged at **`/opt/terraform/vars/waf_enabled.tf`**.
+Previous on-call escalated **Terraform Variable: waf_enabled (bool)** (`T058`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/waf_enabled.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "waf_enabled"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/terraform/vars/waf_enabled.tf`
+- **Goal:** Ensure **`variable "waf_enabled"`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/terraform/vars/waf_enabled.tf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

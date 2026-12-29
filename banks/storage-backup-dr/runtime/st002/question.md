@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: adm (zfs)
+# [SEV-2 Alert] ZFS Dataset Policy: adm (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: adm (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/adm.conf`**.
+Automated health checks flagged **ZFS Dataset Policy: adm (zfs)** (`ST002`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/adm.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/zfs/conf.d/adm.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`tank/adm`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/zfs/conf.d/adm.conf` and remediate the faulty directive so **`tank/adm`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

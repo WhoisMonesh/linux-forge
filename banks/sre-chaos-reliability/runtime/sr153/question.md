@@ -1,7 +1,10 @@
-# Error Budget Policy: dns (slo)
+# [Post-Deploy Regression] Error Budget Policy: dns (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: dns (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/dns.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: dns (slo)** (`SR153`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/dns.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: dns`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/dns.yaml`
+- **Expected baseline:** **`service: dns`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/dns.yaml` without replacing the entire file with a stub.
+- Restore **`service: dns`** and confirm the configuration parses cleanly.

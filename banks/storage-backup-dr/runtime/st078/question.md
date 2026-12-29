@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: calc (mdadm)
+# [Post-Deploy Regression] mdadm RAID Array Config: calc (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: calc (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/calc.conf`**.
+Following the latest release window, canary verification caught a regression on **mdadm RAID Array Config: calc (mdadm)** (`ST078`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/calc.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mdadm/conf.d/calc.conf`
+- **Expected baseline:** **`/dev/md/calc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mdadm/conf.d/calc.conf` without replacing the entire file with a stub.
+- Restore **`/dev/md/calc`** and confirm the configuration parses cleanly.

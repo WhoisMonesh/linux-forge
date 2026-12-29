@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: cdn (gameday)
+# [Staging Promotion Blocker] DR Game-Day Checklist: cdn (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: cdn (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/cdn.md`**.
+Release automation paused promotion for **DR Game-Day Checklist: cdn (gameday)** (`SR266`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/cdn.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: cdn`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/gameday/cdn.md`
+- **Validation check:** Expects **`Game Day: cdn`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/gameday/cdn.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

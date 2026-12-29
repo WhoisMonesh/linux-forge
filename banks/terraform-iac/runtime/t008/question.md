@@ -1,7 +1,12 @@
-# Terraform Resource: aws_instance.bastion
+# [Staging Promotion Blocker] Terraform Resource: aws_instance.bastion
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_instance.bastion`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_instance_bastion.tf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_instance_bastion.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_instance" "bastion"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Release automation paused promotion for **Terraform Resource: aws_instance.bastion** (`T008`) due to a configuration mismatch.
+
+- **Blocked artifact:** `/opt/terraform/resources/aws_instance_bastion.tf`
+- **Validation check:** Expects **`resource "aws_instance" "bastion"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/resources/aws_instance_bastion.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

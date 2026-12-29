@@ -1,7 +1,10 @@
-# Samba Share Block: log (smb)
+# [Change Request] Samba Share Block: log (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: log (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/log.conf`**.
+Production change ticket **CR-6672** requires bringing **`Samba Share Block: log (smb)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/log.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/samba/conf.d/log.conf`
+- **Required state:** Must enforce **`path = /srv/smb/log`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/samba/conf.d/log.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

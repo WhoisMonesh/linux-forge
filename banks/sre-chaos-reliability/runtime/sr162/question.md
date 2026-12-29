@@ -1,7 +1,10 @@
-# Error Budget Policy: flag (slo)
+# [Change Request] Error Budget Policy: flag (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: flag (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/flag.yaml`**.
+Production change ticket **CR-5586** requires bringing **`Error Budget Policy: flag (slo)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/flag.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: flag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/budgets/flag.yaml`
+- **Required state:** Must enforce **`service: flag`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/budgets/flag.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

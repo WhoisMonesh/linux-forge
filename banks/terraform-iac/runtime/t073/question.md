@@ -1,7 +1,10 @@
-# Terraform Module Call: route53_zone
+# [Compliance Audit Finding] Terraform Module Call: route53_zone
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: route53_zone`**. A full configuration file is already staged at **`/opt/terraform/modules/route53_zone/main.tf`**.
+Internal security & reliability review raised finding **AUD-6062** for **Terraform Module Call: route53_zone**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/route53_zone/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "route53_zone"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/modules/route53_zone/main.tf`
+- **Control requirement:** Configuration must explicitly enforce **`module "route53_zone"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/modules/route53_zone/main.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: exp (gameday)
+# [Compliance Audit Finding] DR Game-Day Checklist: exp (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: exp (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/exp.md`**.
+Internal security & reliability review raised finding **AUD-1303** for **DR Game-Day Checklist: exp (gameday)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/exp.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/gameday/exp.md`
+- **Control requirement:** Configuration must explicitly enforce **`Game Day: exp`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/gameday/exp.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

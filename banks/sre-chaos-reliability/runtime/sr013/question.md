@@ -1,7 +1,10 @@
-# PodChaos Experiment: boot (chaos)
+# [Post-Deploy Regression] PodChaos Experiment: boot (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: boot (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/boot.yaml`**.
+Following the latest release window, canary verification caught a regression on **PodChaos Experiment: boot (chaos)** (`SR013`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/boot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/chaos/pod/boot.yaml`
+- **Expected baseline:** **`name: kill-boot`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/chaos/pod/boot.yaml` without replacing the entire file with a stub.
+- Restore **`name: kill-boot`** and confirm the configuration parses cleanly.

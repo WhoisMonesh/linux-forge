@@ -1,7 +1,10 @@
-# k6 Performance Script: hook (k6)
+# [SEV-2 Alert] k6 Performance Script: hook (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: hook (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/hook.js`**.
+Automated health checks flagged **k6 Performance Script: hook (k6)** (`SR110`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/hook.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/loadtest/k6/hook.js`
+- **Symptom:** Service compliance verification failed because the expected setting **`http://localhost/hook`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/loadtest/k6/hook.js` and remediate the faulty directive so **`http://localhost/hook`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

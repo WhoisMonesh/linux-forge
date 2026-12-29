@@ -1,7 +1,10 @@
-# Terraform Resource: aws_elasticache_cluster.redis
+# [Post-Deploy Regression] Terraform Resource: aws_elasticache_cluster.redis
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_elasticache_cluster.redis`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_elasticache_cluster_redis.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_elasticache_cluster.redis** (`T014`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_elasticache_cluster_redis.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_elasticache_cluster" "redis"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/aws_elasticache_cluster_redis.tf`
+- **Expected baseline:** **`resource "aws_elasticache_cluster" "redis"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/aws_elasticache_cluster_redis.tf` without replacing the entire file with a stub.
+- Restore **`resource "aws_elasticache_cluster" "redis"`** and confirm the configuration parses cleanly.

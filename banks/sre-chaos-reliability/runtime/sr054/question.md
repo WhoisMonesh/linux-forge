@@ -1,7 +1,10 @@
-# PodChaos Experiment: inv (chaos)
+# [Change Request] PodChaos Experiment: inv (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: inv (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/inv.yaml`**.
+Production change ticket **CR-7538** requires bringing **`PodChaos Experiment: inv (chaos)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/inv.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-inv`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/chaos/pod/inv.yaml`
+- **Required state:** Must enforce **`name: kill-inv`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/chaos/pod/inv.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: mesh (runbook)
+# [Compliance Audit Finding] On-Call Incident Runbook: mesh (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: mesh (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/mesh.md`**.
+Internal security & reliability review raised finding **AUD-3670** for **On-Call Incident Runbook: mesh (runbook)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/mesh.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/runbooks/mesh.md`
+- **Control requirement:** Configuration must explicitly enforce **`Runbook: mesh`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/runbooks/mesh.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

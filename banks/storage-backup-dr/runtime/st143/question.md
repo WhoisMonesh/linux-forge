@@ -1,7 +1,10 @@
-# NFS Export Definition: cert (nfs)
+# [Change Request] NFS Export Definition: cert (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: cert (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/cert.exports`**.
+Production change ticket **CR-6773** requires bringing **`NFS Export Definition: cert (nfs)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/cert.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/cert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/exports.d/cert.exports`
+- **Required state:** Must enforce **`/srv/nfs/cert`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/exports.d/cert.exports` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

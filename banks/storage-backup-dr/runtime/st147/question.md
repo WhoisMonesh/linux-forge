@@ -1,7 +1,10 @@
-# NFS Export Definition: cms (nfs)
+# [Compliance Audit Finding] NFS Export Definition: cms (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: cms (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/cms.exports`**.
+Internal security & reliability review raised finding **AUD-9699** for **NFS Export Definition: cms (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/cms.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/cms`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/cms.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/cms`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/cms.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: boot (gameday)
+# [Change Request] DR Game-Day Checklist: boot (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: boot (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/boot.md`**.
+Production change ticket **CR-8350** requires bringing **`DR Game-Day Checklist: boot (gameday)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/boot.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/gameday/boot.md`
+- **Required state:** Must enforce **`Game Day: boot`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/gameday/boot.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

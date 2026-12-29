@@ -1,7 +1,10 @@
-# Error Budget Policy: hook (slo)
+# [Change Request] Error Budget Policy: hook (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: hook (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/hook.yaml`**.
+Production change ticket **CR-1820** requires bringing **`Error Budget Policy: hook (slo)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/hook.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/budgets/hook.yaml`
+- **Required state:** Must enforce **`service: hook`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/budgets/hook.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

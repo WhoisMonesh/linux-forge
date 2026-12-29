@@ -1,7 +1,10 @@
-# NFS Export Definition: gw (nfs)
+# [Compliance Audit Finding] NFS Export Definition: gw (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: gw (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/gw.exports`**.
+Internal security & reliability review raised finding **AUD-3949** for **NFS Export Definition: gw (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/gw.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/gw.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/gw`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/gw.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

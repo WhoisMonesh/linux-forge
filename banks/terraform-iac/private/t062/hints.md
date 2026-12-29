@@ -1,1 +1,9 @@
-Inspect `/opt/terraform/modules/eks/main.tf` first to locate the drifted setting. Update the line so it enforces `module "eks"` without deleting the rest of the file.
+**Where to look:** Start by inspecting `/opt/terraform/modules/eks/main.tf` on the target host (or check **Staged Lab Files** in the System Inspector).
+
+---
+
+**How to inspect:** Inspect the `.tf` block with `grep -nE 'resource|variable|module|output'` and run `terraform validate`.
+
+---
+
+**Fix strategy:** Inspect `/opt/terraform/modules/eks/main.tf` first to locate the drifted setting. Update the line so it enforces `module "eks"` without deleting the rest of the file.

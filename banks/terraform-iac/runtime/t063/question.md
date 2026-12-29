@@ -1,7 +1,10 @@
-# Terraform Module Call: rds
+# [Staging Promotion Blocker] Terraform Module Call: rds
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: rds`**. A full configuration file is already staged at **`/opt/terraform/modules/rds/main.tf`**.
+Release automation paused promotion for **Terraform Module Call: rds** (`T063`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/rds/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "rds"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/modules/rds/main.tf`
+- **Validation check:** Expects **`module "rds"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/modules/rds/main.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Error Budget Policy: db (slo)
+# [Post-Deploy Regression] Error Budget Policy: db (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: db (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/db.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: db (slo)** (`SR152`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/db.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/db.yaml`
+- **Expected baseline:** **`service: db`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/db.yaml` without replacing the entire file with a stub.
+- Restore **`service: db`** and confirm the configuration parses cleanly.

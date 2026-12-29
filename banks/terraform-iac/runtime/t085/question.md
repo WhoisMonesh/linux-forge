@@ -1,7 +1,10 @@
-# Terraform Module Call: prometheus_amp
+# [Change Request] Terraform Module Call: prometheus_amp
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: prometheus_amp`**. A full configuration file is already staged at **`/opt/terraform/modules/prometheus_amp/main.tf`**.
+Production change ticket **CR-7503** requires bringing **`Terraform Module Call: prometheus_amp`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/prometheus_amp/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "prometheus_amp"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/terraform/modules/prometheus_amp/main.tf`
+- **Required state:** Must enforce **`module "prometheus_amp"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/modules/prometheus_amp/main.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

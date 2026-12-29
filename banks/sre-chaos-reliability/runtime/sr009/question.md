@@ -1,7 +1,10 @@
-# PodChaos Experiment: bak (chaos)
+# [Staging Promotion Blocker] PodChaos Experiment: bak (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: bak (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/bak.yaml`**.
+Release automation paused promotion for **PodChaos Experiment: bak (chaos)** (`SR009`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/chaos/pod/bak.yaml`
+- **Validation check:** Expects **`name: kill-bak`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/chaos/pod/bak.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

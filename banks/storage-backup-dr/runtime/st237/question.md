@@ -1,7 +1,10 @@
-# Samba Share Block: idx (smb)
+# [Compliance Audit Finding] Samba Share Block: idx (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: idx (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/idx.conf`**.
+Internal security & reliability review raised finding **AUD-2152** for **Samba Share Block: idx (smb)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/idx.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/idx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/samba/conf.d/idx.conf`
+- **Control requirement:** Configuration must explicitly enforce **`path = /srv/smb/idx`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/samba/conf.d/idx.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

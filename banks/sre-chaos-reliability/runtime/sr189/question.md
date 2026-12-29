@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: alert (runbook)
+# [Change Request] On-Call Incident Runbook: alert (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: alert (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/alert.md`**.
+Production change ticket **CR-8292** requires bringing **`On-Call Incident Runbook: alert (runbook)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/alert.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: alert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/runbooks/alert.md`
+- **Required state:** Must enforce **`Runbook: alert`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/runbooks/alert.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: data (gameday)
+# [Post-Deploy Regression] DR Game-Day Checklist: data (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: data (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/data.md`**.
+Following the latest release window, canary verification caught a regression on **DR Game-Day Checklist: data (gameday)** (`SR275`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/data.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/gameday/data.md`
+- **Expected baseline:** **`Game Day: data`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/gameday/data.md` without replacing the entire file with a stub.
+- Restore **`Game Day: data`** and confirm the configuration parses cleanly.

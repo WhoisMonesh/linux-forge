@@ -1,7 +1,10 @@
-# Terraform Resource: aws_sqs_queue.jobs
+# [Post-Deploy Regression] Terraform Resource: aws_sqs_queue.jobs
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_sqs_queue.jobs`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_sqs_queue_jobs.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_sqs_queue.jobs** (`T027`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_sqs_queue_jobs.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_sqs_queue" "jobs"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/aws_sqs_queue_jobs.tf`
+- **Expected baseline:** **`resource "aws_sqs_queue" "jobs"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/aws_sqs_queue_jobs.tf` without replacing the entire file with a stub.
+- Restore **`resource "aws_sqs_queue" "jobs"`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# k6 Performance Script: cart (k6)
+# [Post-Deploy Regression] k6 Performance Script: cart (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: cart (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/cart.js`**.
+Following the latest release window, canary verification caught a regression on **k6 Performance Script: cart (k6)** (`SR079`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/cart.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/cart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/loadtest/k6/cart.js`
+- **Expected baseline:** **`http://localhost/cart`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/loadtest/k6/cart.js` without replacing the entire file with a stub.
+- Restore **`http://localhost/cart`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Terraform Module Call: waf_acl
+# [Compliance Audit Finding] Terraform Module Call: waf_acl
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: waf_acl`**. A full configuration file is already staged at **`/opt/terraform/modules/waf_acl/main.tf`**.
+Internal security & reliability review raised finding **AUD-2718** for **Terraform Module Call: waf_acl**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/waf_acl/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "waf_acl"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/modules/waf_acl/main.tf`
+- **Control requirement:** Configuration must explicitly enforce **`module "waf_acl"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/modules/waf_acl/main.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

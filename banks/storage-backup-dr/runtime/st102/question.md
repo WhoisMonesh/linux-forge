@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: form (mdadm)
+# [SEV-2 Alert] mdadm RAID Array Config: form (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: form (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/form.conf`**.
+Automated health checks flagged **mdadm RAID Array Config: form (mdadm)** (`ST102`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/form.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/form`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/mdadm/conf.d/form.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/dev/md/form`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/mdadm/conf.d/form.conf` and remediate the faulty directive so **`/dev/md/form`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

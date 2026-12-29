@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: mesh (zfs)
+# [Post-Deploy Regression] ZFS Dataset Policy: mesh (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: mesh (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/mesh.conf`**.
+Following the latest release window, canary verification caught a regression on **ZFS Dataset Policy: mesh (zfs)** (`ST061`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/mesh.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/zfs/conf.d/mesh.conf`
+- **Expected baseline:** **`tank/mesh`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/zfs/conf.d/mesh.conf` without replacing the entire file with a stub.
+- Restore **`tank/mesh`** and confirm the configuration parses cleanly.

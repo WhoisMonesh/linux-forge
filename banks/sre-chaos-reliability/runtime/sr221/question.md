@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: fed (runbook)
+# [Change Request] On-Call Incident Runbook: fed (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: fed (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/fed.md`**.
+Production change ticket **CR-6184** requires bringing **`On-Call Incident Runbook: fed (runbook)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/fed.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/runbooks/fed.md`
+- **Required state:** Must enforce **`Runbook: fed`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/runbooks/fed.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

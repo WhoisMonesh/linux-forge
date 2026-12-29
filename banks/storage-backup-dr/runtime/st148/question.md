@@ -1,7 +1,10 @@
-# NFS Export Definition: core (nfs)
+# [Change Request] NFS Export Definition: core (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: core (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/core.exports`**.
+Production change ticket **CR-3142** requires bringing **`NFS Export Definition: core (nfs)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/core.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/exports.d/core.exports`
+- **Required state:** Must enforce **`/srv/nfs/core`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/exports.d/core.exports` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

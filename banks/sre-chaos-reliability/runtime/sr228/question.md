@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: geo (runbook)
+# [Staging Promotion Blocker] On-Call Incident Runbook: geo (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: geo (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/geo.md`**.
+Release automation paused promotion for **On-Call Incident Runbook: geo (runbook)** (`SR228`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/geo.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/runbooks/geo.md`
+- **Validation check:** Expects **`Runbook: geo`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/runbooks/geo.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

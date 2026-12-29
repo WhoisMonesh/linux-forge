@@ -1,7 +1,10 @@
-# Terraform Variable: backup_window (string)
+# [Change Request] Terraform Variable: backup_window (string)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: backup_window (string)`**. A full configuration file is already staged at **`/opt/terraform/vars/backup_window.tf`**.
+Production change ticket **CR-2428** requires bringing **`Terraform Variable: backup_window (string)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/backup_window.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "backup_window"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/terraform/vars/backup_window.tf`
+- **Required state:** Must enforce **`variable "backup_window"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/vars/backup_window.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

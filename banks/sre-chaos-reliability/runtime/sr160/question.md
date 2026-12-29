@@ -1,7 +1,10 @@
-# Error Budget Policy: file (slo)
+# [Post-Deploy Regression] Error Budget Policy: file (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: file (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/file.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: file (slo)** (`SR160`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/file.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/file.yaml`
+- **Expected baseline:** **`service: file`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/file.yaml` without replacing the entire file with a stub.
+- Restore **`service: file`** and confirm the configuration parses cleanly.

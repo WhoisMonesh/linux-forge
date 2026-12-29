@@ -1,7 +1,10 @@
-# PodChaos Experiment: auto (chaos)
+# [Change Request] PodChaos Experiment: auto (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: auto (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/auto.yaml`**.
+Production change ticket **CR-9378** requires bringing **`PodChaos Experiment: auto (chaos)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/auto.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/chaos/pod/auto.yaml`
+- **Required state:** Must enforce **`name: kill-auto`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/chaos/pod/auto.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

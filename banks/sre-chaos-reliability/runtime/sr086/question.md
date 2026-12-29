@@ -1,7 +1,10 @@
-# k6 Performance Script: core (k6)
+# [SEV-2 Alert] k6 Performance Script: core (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: core (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/core.js`**.
+Automated health checks flagged **k6 Performance Script: core (k6)** (`SR086`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/core.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/loadtest/k6/core.js`
+- **Symptom:** Service compliance verification failed because the expected setting **`http://localhost/core`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/loadtest/k6/core.js` and remediate the faulty directive so **`http://localhost/core`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Terraform Variable: kms_rotation (bool)
+# [SEV-2 Alert] Terraform Variable: kms_rotation (bool)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: kms_rotation (bool)`**. A full configuration file is already staged at **`/opt/terraform/vars/kms_rotation.tf`**.
+Automated health checks flagged **Terraform Variable: kms_rotation (bool)** (`T055`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/kms_rotation.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "kms_rotation"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/terraform/vars/kms_rotation.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`variable "kms_rotation"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/vars/kms_rotation.tf` and remediate the faulty directive so **`variable "kms_rotation"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: adm (gameday)
+# [Compliance Audit Finding] DR Game-Day Checklist: adm (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: adm (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/adm.md`**.
+Internal security & reliability review raised finding **AUD-6307** for **DR Game-Day Checklist: adm (gameday)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/adm.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/gameday/adm.md`
+- **Control requirement:** Configuration must explicitly enforce **`Game Day: adm`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/gameday/adm.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

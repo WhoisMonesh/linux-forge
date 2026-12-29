@@ -1,7 +1,12 @@
-# Terraform Resource: aws_vpc.main
+# [Change Request] Terraform Resource: aws_vpc.main
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_vpc.main`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_vpc_main.tf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_vpc_main.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_vpc" "main"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Production change ticket **CR-8558** requires bringing **`Terraform Resource: aws_vpc.main`** back into baseline compliance.
+
+- **Target config:** `/opt/terraform/resources/aws_vpc_main.tf`
+- **Required state:** Must enforce **`resource "aws_vpc" "main"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/resources/aws_vpc_main.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

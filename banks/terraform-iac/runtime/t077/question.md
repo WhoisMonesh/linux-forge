@@ -1,7 +1,10 @@
-# Terraform Module Call: sqs_queue
+# [SEV-2 Alert] Terraform Module Call: sqs_queue
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: sqs_queue`**. A full configuration file is already staged at **`/opt/terraform/modules/sqs_queue/main.tf`**.
+Automated health checks flagged **Terraform Module Call: sqs_queue** (`T077`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/sqs_queue/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "sqs_queue"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/terraform/modules/sqs_queue/main.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`module "sqs_queue"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/modules/sqs_queue/main.tf` and remediate the faulty directive so **`module "sqs_queue"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# PodChaos Experiment: map (chaos)
+# [Compliance Audit Finding] PodChaos Experiment: map (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: map (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/map.yaml`**.
+Internal security & reliability review raised finding **AUD-5406** for **PodChaos Experiment: map (chaos)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/chaos/pod/map.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: kill-map`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/chaos/pod/map.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

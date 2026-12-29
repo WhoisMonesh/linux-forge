@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: ha (runbook)
+# [Compliance Audit Finding] On-Call Incident Runbook: ha (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: ha (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/ha.md`**.
+Internal security & reliability review raised finding **AUD-8536** for **On-Call Incident Runbook: ha (runbook)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/ha.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: ha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/runbooks/ha.md`
+- **Control requirement:** Configuration must explicitly enforce **`Runbook: ha`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/runbooks/ha.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

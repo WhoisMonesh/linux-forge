@@ -1,7 +1,10 @@
-# PodChaos Experiment: fin (chaos)
+# [On-Call Handoff] PodChaos Experiment: fin (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: fin (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/fin.yaml`**.
+Previous on-call escalated **PodChaos Experiment: fin (chaos)** (`SR037`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/fin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/chaos/pod/fin.yaml`
+- **Goal:** Ensure **`name: kill-fin`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/chaos/pod/fin.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

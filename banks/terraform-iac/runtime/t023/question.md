@@ -1,7 +1,10 @@
-# Terraform Resource: aws_ecr_repository.api
+# [Compliance Audit Finding] Terraform Resource: aws_ecr_repository.api
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_ecr_repository.api`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_ecr_repository_api.tf`**.
+Internal security & reliability review raised finding **AUD-4853** for **Terraform Resource: aws_ecr_repository.api**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_ecr_repository_api.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_ecr_repository" "api"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/resources/aws_ecr_repository_api.tf`
+- **Control requirement:** Configuration must explicitly enforce **`resource "aws_ecr_repository" "api"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/resources/aws_ecr_repository_api.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: auto (runbook)
+# [Compliance Audit Finding] On-Call Incident Runbook: auto (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: auto (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/auto.md`**.
+Internal security & reliability review raised finding **AUD-5789** for **On-Call Incident Runbook: auto (runbook)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/auto.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/runbooks/auto.md`
+- **Control requirement:** Configuration must explicitly enforce **`Runbook: auto`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/runbooks/auto.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

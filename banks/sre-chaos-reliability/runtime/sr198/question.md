@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: blob (runbook)
+# [Post-Deploy Regression] On-Call Incident Runbook: blob (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: blob (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/blob.md`**.
+Following the latest release window, canary verification caught a regression on **On-Call Incident Runbook: blob (runbook)** (`SR198`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/blob.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/runbooks/blob.md`
+- **Expected baseline:** **`Runbook: blob`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/runbooks/blob.md` without replacing the entire file with a stub.
+- Restore **`Runbook: blob`** and confirm the configuration parses cleanly.

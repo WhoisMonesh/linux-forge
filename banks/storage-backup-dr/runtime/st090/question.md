@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: db (mdadm)
+# [Compliance Audit Finding] mdadm RAID Array Config: db (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: db (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/db.conf`**.
+Internal security & reliability review raised finding **AUD-3484** for **mdadm RAID Array Config: db (mdadm)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/db.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mdadm/conf.d/db.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/dev/md/db`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mdadm/conf.d/db.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

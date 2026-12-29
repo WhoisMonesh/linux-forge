@@ -1,7 +1,10 @@
-# k6 Performance Script: fw (k6)
+# [Post-Deploy Regression] k6 Performance Script: fw (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: fw (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/fw.js`**.
+Following the latest release window, canary verification caught a regression on **k6 Performance Script: fw (k6)** (`SR103`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/fw.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/loadtest/k6/fw.js`
+- **Expected baseline:** **`http://localhost/fw`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/loadtest/k6/fw.js` without replacing the entire file with a stub.
+- Restore **`http://localhost/fw`** and confirm the configuration parses cleanly.

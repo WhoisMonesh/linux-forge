@@ -1,7 +1,10 @@
-# Terraform Variable: enable_nat (bool)
+# [Staging Promotion Blocker] Terraform Variable: enable_nat (bool)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: enable_nat (bool)`**. A full configuration file is already staged at **`/opt/terraform/vars/enable_nat.tf`**.
+Release automation paused promotion for **Terraform Variable: enable_nat (bool)** (`T040`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/enable_nat.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "enable_nat"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/vars/enable_nat.tf`
+- **Validation check:** Expects **`variable "enable_nat"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/vars/enable_nat.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

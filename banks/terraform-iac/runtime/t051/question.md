@@ -1,7 +1,10 @@
-# Terraform Variable: app_port (number)
+# [Change Request] Terraform Variable: app_port (number)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: app_port (number)`**. A full configuration file is already staged at **`/opt/terraform/vars/app_port.tf`**.
+Production change ticket **CR-5548** requires bringing **`Terraform Variable: app_port (number)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/app_port.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "app_port"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/terraform/vars/app_port.tf`
+- **Required state:** Must enforce **`variable "app_port"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/vars/app_port.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

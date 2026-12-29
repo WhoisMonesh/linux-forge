@@ -1,7 +1,10 @@
-# Error Budget Policy: cron (slo)
+# [SEV-2 Alert] Error Budget Policy: cron (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: cron (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/cron.yaml`**.
+Automated health checks flagged **Error Budget Policy: cron (slo)** (`SR150`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/cron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/budgets/cron.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: cron`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/budgets/cron.yaml` and remediate the faulty directive so **`service: cron`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

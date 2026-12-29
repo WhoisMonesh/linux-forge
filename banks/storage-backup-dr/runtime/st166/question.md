@@ -1,7 +1,10 @@
-# NFS Export Definition: geo (nfs)
+# [Compliance Audit Finding] NFS Export Definition: geo (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: geo (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/geo.exports`**.
+Internal security & reliability review raised finding **AUD-7630** for **NFS Export Definition: geo (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/geo.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/geo.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/geo`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/geo.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

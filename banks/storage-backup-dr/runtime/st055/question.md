@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: job (zfs)
+# [Staging Promotion Blocker] ZFS Dataset Policy: job (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: job (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/job.conf`**.
+Release automation paused promotion for **ZFS Dataset Policy: job (zfs)** (`ST055`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/job.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/job`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/zfs/conf.d/job.conf`
+- **Validation check:** Expects **`tank/job`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/zfs/conf.d/job.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# NFS Export Definition: cdn (nfs)
+# [SEV-2 Alert] NFS Export Definition: cdn (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: cdn (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/cdn.exports`**.
+Automated health checks flagged **NFS Export Definition: cdn (nfs)** (`ST142`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/cdn.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/cdn`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/exports.d/cdn.exports`
+- **Symptom:** Service compliance verification failed because the expected setting **`/srv/nfs/cdn`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/exports.d/cdn.exports` and remediate the faulty directive so **`/srv/nfs/cdn`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Error Budget Policy: map (slo)
+# [SEV-2 Alert] Error Budget Policy: map (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: map (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/map.yaml`**.
+Automated health checks flagged **Error Budget Policy: map (slo)** (`SR184`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/budgets/map.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: map`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/budgets/map.yaml` and remediate the faulty directive so **`service: map`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

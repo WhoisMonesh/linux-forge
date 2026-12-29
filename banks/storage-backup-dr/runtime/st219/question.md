@@ -1,7 +1,10 @@
-# Samba Share Block: evt (smb)
+# [Post-Deploy Regression] Samba Share Block: evt (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: evt (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/evt.conf`**.
+Following the latest release window, canary verification caught a regression on **Samba Share Block: evt (smb)** (`ST219`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/evt.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/evt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/samba/conf.d/evt.conf`
+- **Expected baseline:** **`path = /srv/smb/evt`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/samba/conf.d/evt.conf` without replacing the entire file with a stub.
+- Restore **`path = /srv/smb/evt`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Terraform Resource: aws_lb_target_group.api
+# [Post-Deploy Regression] Terraform Resource: aws_lb_target_group.api
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_lb_target_group.api`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_lb_target_group_api.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_lb_target_group.api** (`T018`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_lb_target_group_api.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_lb_target_group" "api"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/aws_lb_target_group_api.tf`
+- **Expected baseline:** **`resource "aws_lb_target_group" "api"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/aws_lb_target_group_api.tf` without replacing the entire file with a stub.
+- Restore **`resource "aws_lb_target_group" "api"`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# NFS Export Definition: flow (nfs)
+# [Post-Deploy Regression] NFS Export Definition: flow (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: flow (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/flow.exports`**.
+Following the latest release window, canary verification caught a regression on **NFS Export Definition: flow (nfs)** (`ST163`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/flow.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/flow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/exports.d/flow.exports`
+- **Expected baseline:** **`/srv/nfs/flow`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/exports.d/flow.exports` without replacing the entire file with a stub.
+- Restore **`/srv/nfs/flow`** and confirm the configuration parses cleanly.

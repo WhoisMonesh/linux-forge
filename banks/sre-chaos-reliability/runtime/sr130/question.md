@@ -1,7 +1,10 @@
-# Error Budget Policy: arch (slo)
+# [Post-Deploy Regression] Error Budget Policy: arch (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: arch (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/arch.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: arch (slo)** (`SR130`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/arch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/arch.yaml`
+- **Expected baseline:** **`service: arch`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/arch.yaml` without replacing the entire file with a stub.
+- Restore **`service: arch`** and confirm the configuration parses cleanly.

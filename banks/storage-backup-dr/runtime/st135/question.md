@@ -1,7 +1,10 @@
-# NFS Export Definition: bill (nfs)
+# [SEV-2 Alert] NFS Export Definition: bill (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: bill (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/bill.exports`**.
+Automated health checks flagged **NFS Export Definition: bill (nfs)** (`ST135`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/bill.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/bill`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/exports.d/bill.exports`
+- **Symptom:** Service compliance verification failed because the expected setting **`/srv/nfs/bill`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/exports.d/bill.exports` and remediate the faulty directive so **`/srv/nfs/bill`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

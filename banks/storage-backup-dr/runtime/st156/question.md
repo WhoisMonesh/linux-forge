@@ -1,7 +1,10 @@
-# NFS Export Definition: etl (nfs)
+# [Compliance Audit Finding] NFS Export Definition: etl (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: etl (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/etl.exports`**.
+Internal security & reliability review raised finding **AUD-8851** for **NFS Export Definition: etl (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/etl.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/etl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/etl.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/etl`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/etl.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

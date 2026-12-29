@@ -1,7 +1,10 @@
-# Terraform Variable: cost_center (string)
+# [SEV-2 Alert] Terraform Variable: cost_center (string)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: cost_center (string)`**. A full configuration file is already staged at **`/opt/terraform/vars/cost_center.tf`**.
+Automated health checks flagged **Terraform Variable: cost_center (string)** (`T049`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/cost_center.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "cost_center"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/terraform/vars/cost_center.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`variable "cost_center"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/vars/cost_center.tf` and remediate the faulty directive so **`variable "cost_center"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

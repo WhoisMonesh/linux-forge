@@ -1,7 +1,10 @@
-# Error Budget Policy: meta (slo)
+# [Compliance Audit Finding] Error Budget Policy: meta (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: meta (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/meta.yaml`**.
+Internal security & reliability review raised finding **AUD-1798** for **Error Budget Policy: meta (slo)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/meta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/budgets/meta.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`service: meta`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/budgets/meta.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

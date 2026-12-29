@@ -1,7 +1,10 @@
-# Terraform Resource: aws_s3_bucket.tfstate
+# [Change Request] Terraform Resource: aws_s3_bucket.tfstate
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_s3_bucket.tfstate`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_s3_bucket_tfstate.tf`**.
+Production change ticket **CR-7740** requires bringing **`Terraform Resource: aws_s3_bucket.tfstate`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_s3_bucket_tfstate.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_s3_bucket" "tfstate"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/terraform/resources/aws_s3_bucket_tfstate.tf`
+- **Required state:** Must enforce **`resource "aws_s3_bucket" "tfstate"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/resources/aws_s3_bucket_tfstate.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

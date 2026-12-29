@@ -1,7 +1,10 @@
-# k6 Performance Script: key (k6)
+# [Post-Deploy Regression] k6 Performance Script: key (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: key (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/key.js`**.
+Following the latest release window, canary verification caught a regression on **k6 Performance Script: key (k6)** (`SR118`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/key.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/loadtest/k6/key.js`
+- **Expected baseline:** **`http://localhost/key`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/loadtest/k6/key.js` without replacing the entire file with a stub.
+- Restore **`http://localhost/key`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Samba Share Block: cron (smb)
+# [Staging Promotion Blocker] Samba Share Block: cron (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: cron (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/cron.conf`**.
+Release automation paused promotion for **Samba Share Block: cron (smb)** (`ST212`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/cron.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/samba/conf.d/cron.conf`
+- **Validation check:** Expects **`path = /srv/smb/cron`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/samba/conf.d/cron.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

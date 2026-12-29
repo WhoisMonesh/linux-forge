@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: batch (gameday)
+# [Post-Deploy Regression] DR Game-Day Checklist: batch (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: batch (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/batch.md`**.
+Following the latest release window, canary verification caught a regression on **DR Game-Day Checklist: batch (gameday)** (`SR258`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/batch.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/gameday/batch.md`
+- **Expected baseline:** **`Game Day: batch`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/gameday/batch.md` without replacing the entire file with a stub.
+- Restore **`Game Day: batch`** and confirm the configuration parses cleanly.

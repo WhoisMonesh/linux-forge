@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: geo (gameday)
+# [SEV-2 Alert] DR Game-Day Checklist: geo (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: geo (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/geo.md`**.
+Automated health checks flagged **DR Game-Day Checklist: geo (gameday)** (`SR290`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/geo.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/gameday/geo.md`
+- **Symptom:** Service compliance verification failed because the expected setting **`Game Day: geo`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/gameday/geo.md` and remediate the faulty directive so **`Game Day: geo`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

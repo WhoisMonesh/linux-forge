@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: cms (gameday)
+# [Compliance Audit Finding] DR Game-Day Checklist: cms (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: cms (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/cms.md`**.
+Internal security & reliability review raised finding **AUD-8425** for **DR Game-Day Checklist: cms (gameday)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/cms.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: cms`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/gameday/cms.md`
+- **Control requirement:** Configuration must explicitly enforce **`Game Day: cms`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/gameday/cms.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

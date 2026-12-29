@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: cli (runbook)
+# [SEV-2 Alert] On-Call Incident Runbook: cli (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: cli (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/cli.md`**.
+Automated health checks flagged **On-Call Incident Runbook: cli (runbook)** (`SR208`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/cli.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/runbooks/cli.md`
+- **Symptom:** Service compliance verification failed because the expected setting **`Runbook: cli`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/runbooks/cli.md` and remediate the faulty directive so **`Runbook: cli`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

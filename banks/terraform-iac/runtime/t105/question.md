@@ -1,7 +1,10 @@
-# TF Security Group: OpenTelemetry OTLP HTTP SG
+# [Post-Deploy Regression] TF Security Group: OpenTelemetry OTLP HTTP SG
 
-Configuration drift was detected during routine verification for **`TF Security Group: OpenTelemetry OTLP HTTP SG`**. A full configuration file is already staged at **`/opt/terraform/security/sg_otel_4318.tf`**.
+Following the latest release window, canary verification caught a regression on **TF Security Group: OpenTelemetry OTLP HTTP SG** (`T105`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/security/sg_otel_4318.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 4318`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/security/sg_otel_4318.tf`
+- **Expected baseline:** **`from_port = 4318`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/security/sg_otel_4318.tf` without replacing the entire file with a stub.
+- Restore **`from_port = 4318`** and confirm the configuration parses cleanly.

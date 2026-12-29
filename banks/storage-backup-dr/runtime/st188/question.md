@@ -1,7 +1,10 @@
-# Samba Share Block: adm (smb)
+# [Post-Deploy Regression] Samba Share Block: adm (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: adm (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/adm.conf`**.
+Following the latest release window, canary verification caught a regression on **Samba Share Block: adm (smb)** (`ST188`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/adm.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/samba/conf.d/adm.conf`
+- **Expected baseline:** **`path = /srv/smb/adm`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/samba/conf.d/adm.conf` without replacing the entire file with a stub.
+- Restore **`path = /srv/smb/adm`** and confirm the configuration parses cleanly.

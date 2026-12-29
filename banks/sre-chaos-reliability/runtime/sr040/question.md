@@ -1,7 +1,10 @@
-# PodChaos Experiment: form (chaos)
+# [Compliance Audit Finding] PodChaos Experiment: form (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: form (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/form.yaml`**.
+Internal security & reliability review raised finding **AUD-3997** for **PodChaos Experiment: form (chaos)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/form.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-form`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/chaos/pod/form.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: kill-form`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/chaos/pod/form.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

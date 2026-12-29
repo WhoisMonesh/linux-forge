@@ -1,7 +1,10 @@
-# TF Security Group: Internal NTP SG
+# [Staging Promotion Blocker] TF Security Group: Internal NTP SG
 
-Configuration drift was detected during routine verification for **`TF Security Group: Internal NTP SG`**. A full configuration file is already staged at **`/opt/terraform/security/sg_ntp_123.tf`**.
+Release automation paused promotion for **TF Security Group: Internal NTP SG** (`T110`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/security/sg_ntp_123.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 123`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/security/sg_ntp_123.tf`
+- **Validation check:** Expects **`from_port = 123`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/security/sg_ntp_123.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# NFS Export Definition: cache (nfs)
+# [Change Request] NFS Export Definition: cache (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: cache (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/cache.exports`**.
+Production change ticket **CR-3097** requires bringing **`NFS Export Definition: cache (nfs)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/cache.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/exports.d/cache.exports`
+- **Required state:** Must enforce **`/srv/nfs/cache`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/exports.d/cache.exports` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

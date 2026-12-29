@@ -1,7 +1,10 @@
-# Error Budget Policy: idx (slo)
+# [Staging Promotion Blocker] Error Budget Policy: idx (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: idx (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/idx.yaml`**.
+Release automation paused promotion for **Error Budget Policy: idx (slo)** (`SR175`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/idx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: idx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/budgets/idx.yaml`
+- **Validation check:** Expects **`service: idx`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/budgets/idx.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

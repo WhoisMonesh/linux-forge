@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: db (zfs)
+# [Compliance Audit Finding] ZFS Dataset Policy: db (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: db (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/db.conf`**.
+Internal security & reliability review raised finding **AUD-3730** for **ZFS Dataset Policy: db (zfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/db.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/zfs/conf.d/db.conf`
+- **Control requirement:** Configuration must explicitly enforce **`tank/db`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/zfs/conf.d/db.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

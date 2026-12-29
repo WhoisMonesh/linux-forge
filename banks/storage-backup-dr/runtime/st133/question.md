@@ -1,7 +1,10 @@
-# NFS Export Definition: bak (nfs)
+# [SEV-2 Alert] NFS Export Definition: bak (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: bak (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/bak.exports`**.
+Automated health checks flagged **NFS Export Definition: bak (nfs)** (`ST133`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/bak.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/exports.d/bak.exports`
+- **Symptom:** Service compliance verification failed because the expected setting **`/srv/nfs/bak`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/exports.d/bak.exports` and remediate the faulty directive so **`/srv/nfs/bak`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

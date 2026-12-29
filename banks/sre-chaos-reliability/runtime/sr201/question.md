@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: cache (runbook)
+# [Post-Deploy Regression] On-Call Incident Runbook: cache (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: cache (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/cache.md`**.
+Following the latest release window, canary verification caught a regression on **On-Call Incident Runbook: cache (runbook)** (`SR201`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/cache.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/runbooks/cache.md`
+- **Expected baseline:** **`Runbook: cache`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/runbooks/cache.md` without replacing the entire file with a stub.
+- Restore **`Runbook: cache`** and confirm the configuration parses cleanly.

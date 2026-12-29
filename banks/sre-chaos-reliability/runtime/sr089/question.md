@@ -1,7 +1,10 @@
-# k6 Performance Script: data (k6)
+# [On-Call Handoff] k6 Performance Script: data (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: data (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/data.js`**.
+Previous on-call escalated **k6 Performance Script: data (k6)** (`SR089`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/data.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/loadtest/k6/data.js`
+- **Goal:** Ensure **`http://localhost/data`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/loadtest/k6/data.js` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

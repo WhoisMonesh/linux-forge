@@ -1,7 +1,10 @@
-# Samba Share Block: bus (smb)
+# [Post-Deploy Regression] Samba Share Block: bus (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: bus (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/bus.conf`**.
+Following the latest release window, canary verification caught a regression on **Samba Share Block: bus (smb)** (`ST200`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/bus.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/bus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/samba/conf.d/bus.conf`
+- **Expected baseline:** **`path = /srv/smb/bus`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/samba/conf.d/bus.conf` without replacing the entire file with a stub.
+- Restore **`path = /srv/smb/bus`** and confirm the configuration parses cleanly.

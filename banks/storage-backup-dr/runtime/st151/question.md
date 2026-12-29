@@ -1,7 +1,10 @@
-# NFS Export Definition: data (nfs)
+# [SEV-2 Alert] NFS Export Definition: data (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: data (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/data.exports`**.
+Automated health checks flagged **NFS Export Definition: data (nfs)** (`ST151`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/data.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/exports.d/data.exports`
+- **Symptom:** Service compliance verification failed because the expected setting **`/srv/nfs/data`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/exports.d/data.exports` and remediate the faulty directive so **`/srv/nfs/data`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

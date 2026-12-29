@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: iam (mdadm)
+# [Staging Promotion Blocker] mdadm RAID Array Config: iam (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: iam (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/iam.conf`**.
+Release automation paused promotion for **mdadm RAID Array Config: iam (mdadm)** (`ST112`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/iam.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/iam`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/mdadm/conf.d/iam.conf`
+- **Validation check:** Expects **`/dev/md/iam`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/mdadm/conf.d/iam.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Terraform Variable: replica_count (number)
+# [Staging Promotion Blocker] Terraform Variable: replica_count (number)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: replica_count (number)`**. A full configuration file is already staged at **`/opt/terraform/vars/replica_count.tf`**.
+Release automation paused promotion for **Terraform Variable: replica_count (number)** (`T052`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/replica_count.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "replica_count"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/vars/replica_count.tf`
+- **Validation check:** Expects **`variable "replica_count"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/vars/replica_count.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

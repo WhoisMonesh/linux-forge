@@ -1,5 +1,7 @@
 # Tomcat HTTP Connector Port 8403 for api
 
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
+
 Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8403 for api`**. A full configuration file is already staged at **`/opt/tomcat-api/conf/server.xml`**.
 
 **Requirements:**

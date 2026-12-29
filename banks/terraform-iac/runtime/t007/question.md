@@ -1,7 +1,12 @@
-# Terraform Resource: aws_instance.web
+# [SEV-2 Alert] Terraform Resource: aws_instance.web
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_instance.web`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_instance_web.tf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_instance_web.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_instance" "web"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Automated health checks flagged **Terraform Resource: aws_instance.web** (`T007`) after a routine config audit.
+
+- **Affected file:** `/opt/terraform/resources/aws_instance_web.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`resource "aws_instance" "web"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/resources/aws_instance_web.tf` and remediate the faulty directive so **`resource "aws_instance" "web"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

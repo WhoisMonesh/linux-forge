@@ -1,7 +1,10 @@
-# Terraform Variable: spot_enabled (bool)
+# [Compliance Audit Finding] Terraform Variable: spot_enabled (bool)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: spot_enabled (bool)`**. A full configuration file is already staged at **`/opt/terraform/vars/spot_enabled.tf`**.
+Internal security & reliability review raised finding **AUD-5636** for **Terraform Variable: spot_enabled (bool)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/spot_enabled.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "spot_enabled"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/vars/spot_enabled.tf`
+- **Control requirement:** Configuration must explicitly enforce **`variable "spot_enabled"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/vars/spot_enabled.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

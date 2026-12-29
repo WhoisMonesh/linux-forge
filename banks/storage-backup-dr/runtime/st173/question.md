@@ -1,7 +1,10 @@
-# NFS Export Definition: hr (nfs)
+# [Post-Deploy Regression] NFS Export Definition: hr (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: hr (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/hr.exports`**.
+Following the latest release window, canary verification caught a regression on **NFS Export Definition: hr (nfs)** (`ST173`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/hr.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/hr`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/exports.d/hr.exports`
+- **Expected baseline:** **`/srv/nfs/hr`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/exports.d/hr.exports` without replacing the entire file with a stub.
+- Restore **`/srv/nfs/hr`** and confirm the configuration parses cleanly.

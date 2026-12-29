@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: edge (mdadm)
+# [SEV-2 Alert] mdadm RAID Array Config: edge (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: edge (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/edge.conf`**.
+Automated health checks flagged **mdadm RAID Array Config: edge (mdadm)** (`ST093`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/edge.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/mdadm/conf.d/edge.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/dev/md/edge`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/mdadm/conf.d/edge.conf` and remediate the faulty directive so **`/dev/md/edge`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

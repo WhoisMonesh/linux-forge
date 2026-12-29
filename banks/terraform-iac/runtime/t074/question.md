@@ -1,7 +1,10 @@
-# Terraform Module Call: acm_cert
+# [Staging Promotion Blocker] Terraform Module Call: acm_cert
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: acm_cert`**. A full configuration file is already staged at **`/opt/terraform/modules/acm_cert/main.tf`**.
+Release automation paused promotion for **Terraform Module Call: acm_cert** (`T074`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/acm_cert/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "acm_cert"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/modules/acm_cert/main.tf`
+- **Validation check:** Expects **`module "acm_cert"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/modules/acm_cert/main.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.
