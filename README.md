@@ -10,7 +10,7 @@
 
 <p align="center">
   <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/WhoisMonesh/linux-forge/ci.yml?branch=main&style=flat-square&label=CI" />
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.7.0-10b981?style=flat-square" />
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.7.1-10b981?style=flat-square" />
   <img alt="WASM Nightly" src="https://img.shields.io/badge/WASM%20Nightly-dev%20branch-a78bfa?style=flat-square" />
   <img alt="Tasks" src="https://img.shields.io/badge/tasks-7%2C242%20(7%2C102%20labs%20%2B%20140%20MCQs)-10b981?style=flat-square" />
   <img alt="Tracks" src="https://img.shields.io/badge/tracks-31-06b6d4?style=flat-square" />
@@ -59,6 +59,10 @@
 | **Python 3** | Recommended | Run `./lf validate` (`scripts/validate_banks.py`) |
 | **curl** | Required | Fetch installer & health checks |
 | **OrbStack / Docker / Podman / Apple `container`** | **Optional** | Real Ubuntu 24.04 container (`--profile docker\|lite\|apple`) & k3s+KEDA |
+
+> **macOS Gatekeeper note for manual GitHub Release downloads:**  
+> Prebuilt release binaries are not Apple Developer ID signed. The recommended install script (`install.sh`) builds locally with zero Gatekeeper prompt; if you download `lf-server-darwin-arm64` directly, verify `SHA256SUMS.txt` and run:  
+> `xattr -d com.apple.quarantine ./lf-server-darwin-arm64 && chmod +x ./lf-server-darwin-arm64 && codesign --force --sign - ./lf-server-darwin-arm64`
 
 ## One-Command Install &amp; Launch
 
