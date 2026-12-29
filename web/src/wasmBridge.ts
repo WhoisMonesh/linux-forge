@@ -17,6 +17,7 @@ import {
   getWasmOverview,
   gradeWasmCheck,
   listWasmLabFiles,
+  markVStateStaged,
   readWasmFile,
   resetVState,
   type WasmCheckSpec,
@@ -192,6 +193,43 @@ function buildAnalytics(attempts: Attempt[]): Analytics {
   };
 }
 
+let stagingPromise: Promise<void> | null = null;
+
+function sessionKeyOf(s: StoredSession): string {
+  return `${s.bankId || ""}:${s.seed || ""}:${s.startedAt || ""}`;
+}
+
+async function ensureSessionStaged(sess: StoredSession): Promise<void> {
+  if (sess.state !== "running" || sess.examType !== "hands-on" || !sess.bankId) return;
+  const key = sessionKeyOf(sess);
+  const st = getVState();
+  if (st.hostname === "browser-wasm-01" && st.stagedFor === key) return;
+  if (st.hostname === "browser-wasm-01" && !st.stagedFor && listWasmLabFiles().length > 1) {
+    markVStateStaged(key);
+    return;
+  }
+  if (stagingPromise) {
+    await stagingPromise;
+    return;
+  }
+  stagingPromise = (async () => {
+    try {
+      const td = await loadTrack(sess.bankId!);
+      const wantedIds = new Set(sess.questionIds || sess.questions?.map((q) => q.id) || []);
+      resetVState("browser-wasm-01");
+      for (const q of td.questions) {
+        if ((wantedIds.size === 0 || wantedIds.has(q.id)) && q.setup) {
+          applySetupScript(q.setup);
+        }
+      }
+      markVStateStaged(key);
+    } finally {
+      stagingPromise = null;
+    }
+  })();
+  await stagingPromise;
+}
+
 export const wasmApi = {
   info: async () => {
     const b = await loadBanks();
@@ -208,7 +246,11 @@ export const wasmApi = {
   },
   banks: async () => ({ banks: (await loadBanks()).banks }),
   bankDetail: async (id: string) => ({ tips: (await loadTrack(id)).tips || "" }),
-  session: async () => readSession(),
+  session: async () => {
+    const s = readSession();
+    await ensureSessionStaged(s);
+    return s;
+  },
   start: async (
     bankId: string,
     mode: string,
@@ -242,6 +284,10 @@ export const wasmApi = {
         ? freshRetrySeed(extra.retryOfSeed)
         : seed || freshRetrySeed("");
     const durSec = mode === "exam" ? b.durationSec : mode === "mastery" ? b.masterySec : 0;
+    const startedAt = new Date().toISOString();
+    if (b.examType === "hands-on") {
+      markVStateStaged(`${b.id}:${finalSeed}:${startedAt}`);
+    }
     const sess: StoredSession = {
       state: "running",
       bankId: b.id,
@@ -250,7 +296,7 @@ export const wasmApi = {
       mode: (mode as "training" | "mastery" | "exam") || "training",
       seed: finalSeed,
       retryOfSeed: extra?.retryOfSeed,
-      startedAt: new Date().toISOString(),
+      startedAt,
       durationSeconds: durSec,
       helpAllowed: mode === "training" || !mode,
       answers: {},
@@ -270,6 +316,7 @@ export const wasmApi = {
   },
   question: async (id: string): Promise<QuestionDetail> => {
     const sess = readSession();
+    await ensureSessionStaged(sess);
     const td = await loadTrack(sess.bankId || "");
     const q = td.questions.find((x) => x.id === id);
     if (!q) throw new Error("question not found");
@@ -319,6 +366,7 @@ export const wasmApi = {
   },
   checkOne: async (id: string): Promise<QuestionResult> => {
     const sess = readSession();
+    await ensureSessionStaged(sess);
     const td = await loadTrack(sess.bankId || "");
     const q = td.questions.find((x) => x.id === id);
     if (!q) throw new Error("question not found");
@@ -356,6 +404,7 @@ export const wasmApi = {
   },
   runSolution: async (id: string) => {
     const sess = readSession();
+    await ensureSessionStaged(sess);
     const td = await loadTrack(sess.bankId || "");
     const q = td.questions.find((x) => x.id === id);
     const m = (q?.solution || "").match(/```bash\s*\n([\s\S]*?)```/);
@@ -471,9 +520,16 @@ export const wasmApi = {
     }
     return { query: q, count: hits.length, hits };
   },
-  systemOverview: async () => getWasmOverview(),
-  systemFiles: async () => ({ files: listWasmLabFiles() }),
+  systemOverview: async () => {
+    await ensureSessionStaged(readSession());
+    return getWasmOverview();
+  },
+  systemFiles: async () => {
+    await ensureSessionStaged(readSession());
+    return { files: listWasmLabFiles() };
+  },
   systemFile: async (path: string) => {
+    await ensureSessionStaged(readSession());
     const f = readWasmFile(path);
     if (!f) throw new Error(`${path}: No such file`);
     return f;
@@ -492,6 +548,7 @@ export const wasmApi = {
       for (const q of td.questions) {
         if (qids.has(q.id) && q.setup) applySetupScript(q.setup);
       }
+      markVStateStaged(sessionKeyOf(sess));
     }
     return { ok: true };
   },

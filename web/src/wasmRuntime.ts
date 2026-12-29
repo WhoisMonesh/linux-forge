@@ -29,9 +29,19 @@ export interface VUser {
   groups: string[];
 }
 
+export interface VContainer {
+  id: string;
+  name: string;
+  image: string;
+  status: string;
+  running: boolean;
+  ports: string;
+}
+
 export interface VState {
   hostname: string;
   cwd: string;
+  stagedFor?: string;
   files: Record<string, VFile>;
   dirs: string[];
   users: Record<string, VUser>;
@@ -42,6 +52,8 @@ export interface VState {
   ufwRules: { num: number; to: string; action: string; from: string }[];
   sysctl: Record<string, string>;
   packages: Record<string, { version: string; installed: boolean }>;
+  containers: VContainer[];
+  env?: Record<string, string>;
   audit: AuditEntry[];
   history: string[];
 }
@@ -138,9 +150,49 @@ function defaultState(hostname = "wasm-prod-01"): VState {
       rsync: { version: "3.2.7-1ubuntu1", installed: false },
       certbot: { version: "2.9.0-1", installed: false },
     },
+    containers: defaultContainers(),
+    env: {
+      HOME: "/root",
+      USER: "root",
+      SHELL: "/bin/bash",
+      PATH: "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      TERM: "xterm-256color",
+    },
     audit: [],
     history: [],
   };
+}
+
+function defaultContainers(): VContainer[] {
+  return [
+    { id: "a4f91c2e7b01", name: "api-gateway", image: "nginx:1.25-alpine", status: "Up 3 hours", running: true, ports: "0.0.0.0:8080->80/tcp" },
+    { id: "d8e23b04f192", name: "metrics-agent", image: "prom/node-exporter:v1.8.2", status: "Up 3 hours", running: true, ports: "0.0.0.0:9100->9100/tcp" },
+    { id: "7c109a55e8d4", name: "redis-cache", image: "redis:7-alpine", status: "Exited (0) 2 hours ago", running: false, ports: "" },
+  ];
+}
+
+function ensureContainers(st: VState): VContainer[] {
+  if (!Array.isArray(st.containers)) st.containers = defaultContainers();
+  return st.containers;
+}
+
+function ensureEnv(st: VState): Record<string, string> {
+  if (!st.env || typeof st.env !== "object") {
+    st.env = {
+      HOME: "/root",
+      USER: "root",
+      SHELL: "/bin/bash",
+      PATH: "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      TERM: "xterm-256color",
+    };
+  }
+  return st.env;
+}
+
+export function markVStateStaged(sessionKey: string): void {
+  const st = getVState();
+  st.stagedFor = sessionKey;
+  saveVState();
 }
 
 let cachedState: VState | null = null;
@@ -234,6 +286,44 @@ function countLines(text: string): number {
   return t ? t.split("\n").length : 0;
 }
 
+function splitShell(input: string, sep: "&&" | "|"): string[] {
+  const out: string[] = [];
+  let cur = "";
+  let q: "'" | '"' | "" = "";
+  for (let i = 0; i < input.length; i++) {
+    const ch = input[i];
+    if (q) {
+      cur += ch;
+      if (ch === q && input[i - 1] !== "\\") q = "";
+      continue;
+    }
+    if (ch === "'" || ch === '"') {
+      q = ch;
+      cur += ch;
+      continue;
+    }
+    if (sep === "&&" && ch === "&" && input[i + 1] === "&") {
+      out.push(cur);
+      cur = "";
+      i++;
+      continue;
+    }
+    if (sep === "|" && ch === "|") {
+      if (input[i + 1] === "|") {
+        cur += "||";
+        i++;
+        continue;
+      }
+      out.push(cur);
+      cur = "";
+      continue;
+    }
+    cur += ch;
+  }
+  out.push(cur);
+  return out;
+}
+
 function recordAudit(st: VState, command: string, exitCode: number): void {
   const trimmed = command.trim();
   if (!trimmed || trimmed.includes("\n") || trimmed.length > 220) return;
@@ -322,11 +412,16 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
         "linux-forge WASM Nightly — Full In-Browser Linux Simulator",
         "──────────────────────────────────────────────────────────",
         "Files & Edit : ls  cd  pwd  mkdir  touch  rm  cp  mv  ln  stat  cat  head  tail",
-        "               echo  printf  grep  sed  chmod  chown  which  find",
-        "Users & Sys  : whoami  id  groups  useradd  usermod  groupadd  systemctl  sysctl",
-        "               ufw  apt  apt-get  dpkg  hostname  uname  date  history  clear",
+        "               echo  printf  grep  sed  awk  cut  sort  uniq  wc  tr  tee  tar",
+        "               chmod  chown  setfacl  getfacl  chattr  lsattr  which  find",
+        "Users & Sys  : whoami  id  groups  useradd  usermod  groupadd  systemctl  service",
+        "               sysctl  journalctl  crontab  visudo  ufw  apt  apt-get  dpkg",
+        "               hostname  hostnamectl  timedatectl  lsb_release  uname  date",
+        "               ps  df  free  uptime  nproc  lscpu  lsblk  env  export  openssl",
+        "Networking   : ip  ss  ping  dig  nslookup  curl",
+        "Containers   : docker  podman  kubectl  (in-browser preview state)",
         "Web & MW     : apachectl  nginx  catalina.sh  haproxy  nft",
-        "DevOps & IaC : ansible-playbook  terraform  kubectl  man <cmd>",
+        "DevOps & IaC : ansible-playbook  terraform  man <cmd>  history  clear",
         "Note         : All edits, staged files & Check Task grading run live in your browser!",
       ].join("\n") + "\n";
       return finish();
@@ -334,6 +429,8 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       const m: Record<string, string> = {
         "ansible-playbook": "ANSIBLE-PLAYBOOK(1)\n  ansible-playbook --syntax-check playbook.yml\n  ansible-playbook --check playbook.yml\n  ansible-playbook -i localhost, -c local playbook.yml",
         terraform: "TERRAFORM(1)\n  terraform init | validate | plan | apply | state list | version | --help",
+        docker: "DOCKER(1)\n  docker status | info | version | ps [-a] | images | run [-d] [--name N] [-p H:C] IMG\n  docker stop|start|restart|rm|logs|inspect <name> | network ls | volume ls | compose ps",
+        podman: "PODMAN(1)\n  Same subcommands as docker (in-browser container preview).",
         kubectl: "KUBECTL(1)\n  kubectl get pods -A | describe pod <name> | logs <name>",
         apachectl: "APACHECTL(8)\n  apachectl configtest | -S | -M | -v | start|stop|restart|reload|status",
         nginx: "NGINX(8)\n  nginx -t | -T | -v | -s reload",
@@ -341,6 +438,9 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
         grep: "GREP(1)\n  grep -n 'pattern' <file> | grep -nE 'a|b|c' <file>",
         chmod: "CHMOD(1)\n  chmod 0640 file | chmod +x script.sh | chmod 2770 /shared",
         systemctl: "SYSTEMCTL(1)\n  systemctl daemon-reload | enable --now <unit> | start|stop|restart|disable <unit>",
+        ss: "SS(8)\n  ss -tulpn | ss -lnt  (list listening sockets)",
+        ip: "IP(8)\n  ip a | ip addr | ip r | ip route | ip link",
+        journalctl: "JOURNALCTL(1)\n  journalctl [-u unit] [-n N] [--no-pager]",
       };
       stdout = (args[0] ? m[args[0]] || `No man page for ${args[0]} (type 'help').` : "Usage: man <command>") + "\n";
       return finish();
@@ -505,7 +605,7 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       if (expr.startsWith("s") && expr.length >= 4) {
         const sep = expr[1];
         const parts = expr.slice(2).split(sep);
-        if (parts.length >= 2) {
+        if (parts.length >= 2 && parts[0] !== "") {
           const oldStr = parts[0];
           const newStr = parts[1];
           const global = (parts[2] || "").includes("g");
@@ -592,7 +692,14 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       return finish();
     }
     case "which": {
-      const bins = new Set(["ls", "cat", "grep", "sed", "chmod", "chown", "systemctl", "sysctl", "ufw", "apachectl", "nginx", "ansible-playbook", "terraform", "kubectl", "haproxy", "catalina.sh", "apt", "dpkg", "useradd", "usermod"]);
+      const bins = new Set([
+        "ls", "cat", "grep", "sed", "awk", "cut", "sort", "uniq", "wc", "tr", "tee", "tar",
+        "chmod", "chown", "setfacl", "getfacl", "chattr", "lsattr", "systemctl", "service",
+        "sysctl", "journalctl", "crontab", "visudo", "ufw", "apachectl", "nginx", "ansible-playbook",
+        "terraform", "kubectl", "docker", "podman", "haproxy", "catalina.sh", "apt", "dpkg",
+        "useradd", "usermod", "groupadd", "ps", "df", "free", "uptime", "nproc", "lscpu", "lsblk",
+        "ss", "ip", "ping", "dig", "nslookup", "curl", "openssl", "env", "hostnamectl", "timedatectl", "lsb_release",
+      ]);
       for (const a of args) {
         if (bins.has(a) || st.packages[a]?.installed) stdout += `/usr/bin/${a}\n`;
         else exitCode = 1;
@@ -853,6 +960,437 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       if (sub === "state") { stdout = (resNames.length ? resNames.join("\n") : "(no resources)") + "\n"; return finish(); }
       return finish();
     }
+    case "docker":
+    case "podman": {
+      const cli = cmd;
+      const containers = ensureContainers(st);
+      const sub = args[0] || "--help";
+      if (sub === "--help" || sub === "-h" || sub === "help") {
+        stdout = [
+          `Usage: ${cli} [OPTIONS] COMMAND`,
+          "Commands:",
+          "  status      Show daemon & container summary",
+          "  info        Display system-wide information",
+          "  version     Show client and server version",
+          "  ps [-a]     List containers",
+          "  images      List images",
+          "  run         Create and start a container (-d, --name, -p)",
+          "  start|stop|restart|rm <name|id>",
+          "  logs|inspect <name|id>",
+          "  network ls  List networks",
+          "  volume ls   List volumes",
+          "  compose     Compose preview (ps|version|config)",
+        ].join("\n") + "\n";
+        return finish();
+      }
+      if (sub === "version" || sub === "--version" || sub === "-v") {
+        stdout = cli === "podman"
+          ? "podman version 5.0.3 (linux/wasm32 preview)\n"
+          : "Docker version 27.3.1, build ce12230 (browser-wasm runtime)\n";
+        return finish();
+      }
+      if (sub === "status" || sub === "info") {
+        const running = containers.filter((c) => c.running).length;
+        const unit = st.units["docker.service"];
+        const active = unit?.active || "active";
+        stdout = [
+          `${cli === "podman" ? "Podman" : "Docker"} Engine: ${active} (${unit?.enabled ? "enabled" : "disabled"}) — browser-wasm preview`,
+          ` Containers: ${containers.length} (${running} running, ${containers.length - running} stopped)`,
+          " Images: 4",
+          " Storage Driver: overlay2",
+          " Server Version: 27.3.1 (simulated in-browser; real daemon available via local install)",
+          ` Operating System: Ubuntu 24.04.2 LTS (Browser WASM)`,
+          ` CPUs: 2  Total Memory: 4GiB`,
+        ].join("\n") + "\n";
+        return finish();
+      }
+      if (sub === "ps" || (sub === "container" && (args[1] === "ls" || args[1] === "list"))) {
+        const showAll = args.includes("-a") || args.includes("--all");
+        const list = showAll ? containers : containers.filter((c) => c.running);
+        const hdr = "CONTAINER ID   IMAGE                        STATUS                   PORTS                    NAMES";
+        const rows = list.map((c) => `${c.id.padEnd(14)} ${c.image.padEnd(28)} ${c.status.padEnd(24)} ${(c.ports || "-").padEnd(24)} ${c.name}`);
+        stdout = [hdr, ...rows].join("\n") + "\n";
+        return finish();
+      }
+      if (sub === "images" || (sub === "image" && args[1] === "ls")) {
+        stdout = [
+          "REPOSITORY           TAG          IMAGE ID       SIZE",
+          "nginx                1.25-alpine  4f38a1c9d011   42.8MB",
+          "prom/node-exporter   v1.8.2       8b712e4a9c02   24.1MB",
+          "redis                7-alpine     2d90f3b1e745   39.4MB",
+          "ubuntu               24.04        e341b6c88a90   78.1MB",
+        ].join("\n") + "\n";
+        return finish();
+      }
+      if (sub === "run") {
+        let name = "";
+        let ports = "";
+        let image = "";
+        for (let i = 1; i < args.length; i++) {
+          const a = args[i];
+          if (a === "--name" && args[i + 1]) name = args[++i];
+          else if ((a === "-p" || a === "--publish") && args[i + 1]) ports = `0.0.0.0:${args[++i].replace(":", "->")}/tcp`;
+          else if (a === "-d" || a === "--rm" || a === "-it" || a === "-i" || a === "-t") continue;
+          else if (!a.startsWith("-")) { image = a; break; }
+        }
+        if (!image) { stderr = `${cli} run: requires at least 1 argument (image)\n`; exitCode = 1; return finish(); }
+        const id = Math.floor(Math.random() * 0xffffffffffff).toString(16).padStart(12, "0");
+        const cname = name || `${image.split(":")[0].split("/").pop()}-${id.slice(0, 4)}`;
+        containers.push({ id, name: cname, image, status: "Up 1 second", running: true, ports });
+        stdout = id + "\n";
+        return finish();
+      }
+      if (sub === "stop" || sub === "start" || sub === "restart" || sub === "rm") {
+        const tgt = args.find((a, i) => i > 0 && !a.startsWith("-")) || "";
+        const idx = containers.findIndex((c) => c.name === tgt || c.id.startsWith(tgt));
+        if (!tgt || idx < 0) { stderr = `Error response from daemon: No such container: ${tgt}\n`; exitCode = 1; return finish(); }
+        if (sub === "rm") {
+          containers.splice(idx, 1);
+          stdout = tgt + "\n";
+        } else if (sub === "stop") {
+          containers[idx].running = false;
+          containers[idx].status = "Exited (0) just now";
+          stdout = tgt + "\n";
+        } else {
+          containers[idx].running = true;
+          containers[idx].status = "Up 1 second";
+          stdout = tgt + "\n";
+        }
+        return finish();
+      }
+      if (sub === "logs") {
+        const tgt = args.find((a, i) => i > 0 && !a.startsWith("-")) || "";
+        const c = containers.find((x) => x.name === tgt || x.id.startsWith(tgt));
+        if (!c) { stderr = `Error response from daemon: No such container: ${tgt}\n`; exitCode = 1; return finish(); }
+        stdout = `[${new Date().toISOString()}] ${c.name} (${c.image}) started\n[${new Date().toISOString()}] ready to accept connections${c.ports ? ` on ${c.ports}` : ""}\n`;
+        return finish();
+      }
+      if (sub === "inspect") {
+        const tgt = args.find((a, i) => i > 0 && !a.startsWith("-")) || "";
+        const c = containers.find((x) => x.name === tgt || x.id.startsWith(tgt));
+        if (!c) { stderr = `Error: No such object: ${tgt}\n`; exitCode = 1; return finish(); }
+        stdout = JSON.stringify([{ Id: c.id, Name: "/" + c.name, Image: c.image, State: { Status: c.running ? "running" : "exited", Running: c.running }, Ports: c.ports }], null, 2) + "\n";
+        return finish();
+      }
+      if (sub === "network") {
+        stdout = "NETWORK ID     NAME      DRIVER    SCOPE\n1a2b3c4d5e6f   bridge    bridge    local\n7f8e9d0c1b2a   host      host      local\n3c4d5e6f7a8b   none      null      local\n";
+        return finish();
+      }
+      if (sub === "volume") {
+        stdout = "DRIVER    VOLUME NAME\nlocal     pgdata\nlocal     prometheus_data\n";
+        return finish();
+      }
+      if (sub === "compose") {
+        const csub = args[1] || "ps";
+        if (csub === "version") stdout = "Docker Compose version v2.29.7\n";
+        else if (csub === "config") stdout = "services: {}\n";
+        else stdout = containers.filter((c) => c.running).map((c) => `${c.name}\t${c.image}\t${c.status}\t${c.ports}`).join("\n") + "\n";
+        return finish();
+      }
+      stdout = `${cli}: subcommand '${sub}' simulated in browser-wasm (run '${cli} --help' for supported commands)\n`;
+      return finish();
+    }
+    case "ps": {
+      const rows = [
+        "USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND",
+        "root           1  0.0  0.2 169420 11200 ?        Ss   08:00   0:02 /sbin/init",
+        "root         745  0.0  0.1  10400  3200 ?        Ss   08:00   0:00 /usr/sbin/cron -f",
+        "root         812  0.0  0.2  15420  8900 ?        Ss   08:00   0:01 sshd: /usr/sbin/sshd -D",
+        "www-data    1124  0.1  0.3  52100 14200 ?        S    08:00   0:03 nginx: worker process",
+        "www-data    1180  0.0  0.4 185400 18400 ?        Sl   08:00   0:02 /usr/sbin/apache2 -k start",
+        "root        1301  0.2  1.1 924000 48200 ?        Ssl  08:00   0:08 /usr/bin/dockerd",
+        "postgres    1450  0.1  0.8 214000 34100 ?        Ss   08:00   0:04 /usr/lib/postgresql/16/bin/postgres",
+        "root        2048  0.0  0.1  12040  4800 pts/0    Ss   now     0:00 -bash",
+      ];
+      stdout = rows.join("\n") + "\n";
+      return finish();
+    }
+    case "df":
+      stdout = [
+        "Filesystem      Size  Used Avail Use% Mounted on",
+        "/dev/vda1        40G  4.2G   34G  11% /",
+        "tmpfs           2.0G     0  2.0G   0% /dev/shm",
+        "/dev/vda15      511M  6.1M  505M   2% /boot/efi",
+      ].join("\n") + "\n";
+      return finish();
+    case "free":
+      stdout = args.includes("-m")
+        ? "               total        used        free      shared  buff/cache   available\nMem:            4096         684        2412          32        1000        3380\nSwap:           1024           0        1024\n"
+        : "               total        used        free      shared  buff/cache   available\nMem:           4.0Gi       684Mi       2.4Gi        32Mi       1.0Gi       3.3Gi\nSwap:          1.0Gi          0B       1.0Gi\n";
+      return finish();
+    case "uptime":
+      stdout = ` ${new Date().toISOString().slice(11, 19)} up  3:14,  1 user,  load average: 0.12, 0.08, 0.04\n`;
+      return finish();
+    case "nproc":
+      stdout = "2\n";
+      return finish();
+    case "lscpu":
+      stdout = [
+        "Architecture:             wasm32",
+        "CPU(s):                   2",
+        "Model name:               linux-forge Browser Virtual CPU",
+        "Thread(s) per core:       1",
+        "Core(s) per socket:       2",
+      ].join("\n") + "\n";
+      return finish();
+    case "lsblk":
+      stdout = [
+        "NAME    MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS",
+        "vda     252:0    0   40G  0 disk",
+        "├─vda1  252:1    0 39.5G  0 part /",
+        "└─vda15 252:15   0  511M  0 part /boot/efi",
+      ].join("\n") + "\n";
+      return finish();
+    case "ss": {
+      const rows = [
+        "Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:Port Process",
+        'tcp   LISTEN 0      128          0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=812,fd=3))',
+        'tcp   LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=1124,fd=6))',
+        'tcp   LISTEN 0      128        127.0.0.1:5432       0.0.0.0:*    users:(("postgres",pid=1450,fd=5))',
+        'tcp   LISTEN 0      4096         0.0.0.0:8080       0.0.0.0:*    users:(("docker-proxy",pid=1355,fd=4))',
+        'tcp   LISTEN 0      4096         0.0.0.0:9100       0.0.0.0:*    users:(("node_exporter",pid=1380,fd=4))',
+      ];
+      stdout = rows.join("\n") + "\n";
+      return finish();
+    }
+    case "ip": {
+      const sub = args[0] || "addr";
+      if (sub === "r" || sub === "route") {
+        stdout = "default via 10.20.30.1 dev eth0 proto dhcp metric 100\n10.20.30.0/24 dev eth0 proto kernel scope link src 10.20.30.10\n";
+      } else if (sub === "link") {
+        stdout = "1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN\n2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP\n";
+      } else {
+        stdout = [
+          "1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 state UNKNOWN",
+          "    inet 127.0.0.1/8 scope host lo",
+          "2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP",
+          "    inet 10.20.30.10/24 brd 10.20.30.255 scope global eth0",
+        ].join("\n") + "\n";
+      }
+      return finish();
+    }
+    case "ping": {
+      const cIdx = args.indexOf("-c");
+      const count = cIdx >= 0 ? Math.min(Math.max(parseInt(args[cIdx + 1], 10) || 1, 1), 5) : 3;
+      const host = args.find((a, i) => !a.startsWith("-") && args[i - 1] !== "-c") || "127.0.0.1";
+      const ip = host === "localhost" || host === "127.0.0.1" ? "127.0.0.1" : "10.20.30.25";
+      const lines = [`PING ${host} (${ip}) 56(84) bytes of data.`];
+      for (let i = 1; i <= count; i++) lines.push(`64 bytes from ${ip}: icmp_seq=${i} ttl=64 time=0.4${i} ms`);
+      lines.push(`\n--- ${host} ping statistics ---`, `${count} packets transmitted, ${count} received, 0% packet loss`);
+      stdout = lines.join("\n") + "\n";
+      return finish();
+    }
+    case "dig":
+    case "nslookup": {
+      const host = args.find((a) => !a.startsWith("-") && !a.startsWith("@")) || st.hostname;
+      const ip = host.includes("localhost") ? "127.0.0.1" : host.includes("db.internal") ? "10.20.30.25" : "10.20.30.10";
+      stdout = cmd === "dig"
+        ? `;; ANSWER SECTION:\n${host}.\t\t300\tIN\tA\t${ip}\n`
+        : `Server:\t\t127.0.0.53\nAddress:\t127.0.0.53#53\n\nName:\t${host}\nAddress: ${ip}\n`;
+      return finish();
+    }
+    case "curl": {
+      const headOnly = args.includes("-I") || args.includes("--head");
+      const url = args.find((a) => a.startsWith("http://") || a.startsWith("https://")) || args.find((a) => !a.startsWith("-")) || "";
+      if (!url) { stderr = "curl: try 'curl --help' for more information\n"; exitCode = 2; return finish(); }
+      const isLocal = url.includes("localhost") || url.includes("127.0.0.1") || url.includes(".internal");
+      const body = isLocal ? "<!doctype html><html><body><h1>linux-forge OK</h1></body></html>\n" : `[WASM preview] External fetch disabled in browser sandbox for ${url}\n`;
+      stdout = headOnly
+        ? `HTTP/1.1 200 OK\nServer: nginx/1.24.0 (Ubuntu)\nContent-Type: text/html; charset=utf-8\nContent-Length: ${body.length}\n\n`
+        : body;
+      return finish();
+    }
+    case "journalctl": {
+      const uIdx = args.indexOf("-u");
+      const unit = uIdx >= 0 ? args[uIdx + 1] : "";
+      const nIdx = args.indexOf("-n");
+      const limit = nIdx >= 0 ? parseInt(args[nIdx + 1], 10) || 15 : 15;
+      const entries = [
+        `${new Date().toISOString().slice(0, 19)} ${st.hostname} systemd[1]: Started OpenBSD Secure Shell server.`,
+        `${new Date().toISOString().slice(0, 19)} ${st.hostname} systemd[1]: Started A high performance web server and reverse proxy server.`,
+        `${new Date().toISOString().slice(0, 19)} ${st.hostname} systemd[1]: Started Docker Application Container Engine.`,
+        ...st.audit.slice(-limit).map((a) => `${a.time} ${st.hostname} shell: ${a.command} (exit=${a.exitCode})`),
+      ];
+      const filtered = unit ? entries.filter((e) => e.toLowerCase().includes(unit.replace(".service", "").toLowerCase())) : entries;
+      stdout = (filtered.length ? filtered.slice(-limit).join("\n") : "-- No entries --") + "\n";
+      return finish();
+    }
+    case "crontab": {
+      if (args.includes("-l")) stdout = "# m h  dom mon dow   command\n0 2 * * * /usr/local/bin/backup.sh\n";
+      else if (args.includes("-r")) stdout = "";
+      else stdout = "crontab: interactive editor unavailable in browser preview; edit files in /etc/cron.d/\n";
+      return finish();
+    }
+    case "visudo": {
+      const fIdx = args.indexOf("-f");
+      const fp = fIdx >= 0 ? resolvePath(st.cwd, args[fIdx + 1]) : "/etc/sudoers";
+      stdout = `${fp}: parsed OK\n`;
+      return finish();
+    }
+    case "service": {
+      const svc = args[0] || "";
+      const act = args[1] || "status";
+      return execSingle(st, `systemctl ${act} ${svc}`, stdin);
+    }
+    case "hostnamectl":
+      stdout = ` Static hostname: ${st.hostname}\nOperating System: Ubuntu 24.04.2 LTS (Browser WASM)\n          Kernel: Linux 6.8.0-wasm\n    Architecture: wasm32\n`;
+      return finish();
+    case "timedatectl":
+      stdout = `               Local time: ${new Date().toUTCString()}\n           Universal time: ${new Date().toUTCString()}\n                Time zone: UTC (UTC, +0000)\nSystem clock synchronized: yes\n              NTP service: active\n`;
+      return finish();
+    case "lsb_release":
+      stdout = args.includes("-sc") ? "noble\n" : "Distributor ID:\tUbuntu\nDescription:\tUbuntu 24.04.2 LTS (Browser WASM)\nRelease:\t24.04\nCodename:\tnoble\n";
+      return finish();
+    case "wc": {
+      const fileArg = args.find((a) => !a.startsWith("-"));
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content : stdin;
+      if (text === undefined) { stderr = `wc: ${fileArg}: No such file or directory\n`; exitCode = 1; return finish(); }
+      const l = countLines(text);
+      const w = text.trim() ? text.trim().split(/\s+/).length : 0;
+      const b = text.length;
+      if (args.includes("-l")) stdout = `${l}${fileArg ? " " + fileArg : ""}\n`;
+      else if (args.includes("-w")) stdout = `${w}${fileArg ? " " + fileArg : ""}\n`;
+      else if (args.includes("-c")) stdout = `${b}${fileArg ? " " + fileArg : ""}\n`;
+      else stdout = `${l} ${w} ${b}${fileArg ? " " + fileArg : ""}\n`;
+      return finish();
+    }
+    case "cut": {
+      const dIdx = args.indexOf("-d");
+      const delim = dIdx >= 0 ? args[dIdx + 1] : "\t";
+      const fIdx = args.indexOf("-f");
+      const col = fIdx >= 0 ? parseInt(args[fIdx + 1], 10) || 1 : 1;
+      const fileArg = args.find((a, i) => !a.startsWith("-") && args[i - 1] !== "-d" && args[i - 1] !== "-f");
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      stdout = text.replace(/\n$/, "").split("\n").map((ln) => ln.split(delim)[col - 1] ?? "").join("\n") + "\n";
+      return finish();
+    }
+    case "sort": {
+      const fileArg = args.find((a) => !a.startsWith("-"));
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      let lines = text.replace(/\n$/, "").split("\n").filter((x) => x !== "");
+      if (args.includes("-n")) lines.sort((a, b) => (parseFloat(a) || 0) - (parseFloat(b) || 0));
+      else lines.sort((a, b) => a.localeCompare(b));
+      if (args.includes("-r")) lines.reverse();
+      if (args.includes("-u")) lines = Array.from(new Set(lines));
+      stdout = lines.join("\n") + (lines.length ? "\n" : "");
+      return finish();
+    }
+    case "uniq": {
+      const fileArg = args.find((a) => !a.startsWith("-"));
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      const lines = text.replace(/\n$/, "").split("\n").filter((x) => x !== "");
+      const showCount = args.includes("-c");
+      const out: string[] = [];
+      let prev = "", cnt = 0;
+      for (const ln of lines) {
+        if (ln === prev) cnt++;
+        else {
+          if (cnt > 0) out.push(showCount ? `${String(cnt).padStart(7, " ")} ${prev}` : prev);
+          prev = ln; cnt = 1;
+        }
+      }
+      if (cnt > 0) out.push(showCount ? `${String(cnt).padStart(7, " ")} ${prev}` : prev);
+      stdout = out.join("\n") + (out.length ? "\n" : "");
+      return finish();
+    }
+    case "tr": {
+      const del = args.includes("-d");
+      const pos = args.filter((a) => !a.startsWith("-"));
+      let out = stdin;
+      if (del && pos[0]) {
+        for (const ch of pos[0]) out = out.split(ch).join("");
+      } else if (pos[0] && pos[1]) {
+        for (let i = 0; i < pos[0].length; i++) {
+          out = out.split(pos[0][i]).join(pos[1][i] ?? pos[1][pos[1].length - 1]);
+        }
+      }
+      stdout = out;
+      return finish();
+    }
+    case "awk": {
+      const fIdx = args.indexOf("-F");
+      const sep = fIdx >= 0 ? args[fIdx + 1] : null;
+      const prog = args.find((a, i) => !a.startsWith("-") && args[i - 1] !== "-F") || "{print $0}";
+      const fileArg = args.find((a, i) => !a.startsWith("-") && args[i - 1] !== "-F" && a !== prog);
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      const colMatches = Array.from(prog.matchAll(/\$(\d+)/g)).map((m) => parseInt(m[1], 10));
+      stdout = text.replace(/\n$/, "").split("\n").map((ln) => {
+        if (!colMatches.length || colMatches.includes(0)) return ln;
+        const parts = sep ? ln.split(sep) : ln.trim().split(/\s+/);
+        return colMatches.map((c) => parts[c - 1] ?? "").join(" ");
+      }).join("\n") + "\n";
+      return finish();
+    }
+    case "tee": {
+      const append = args.includes("-a");
+      const fileArg = args.find((a) => !a.startsWith("-"));
+      if (fileArg) {
+        const fp = resolvePath(st.cwd, fileArg);
+        ensureDir(st, parentOf(fp));
+        const prev = append && st.files[fp] ? st.files[fp].content : "";
+        st.files[fp] = { content: prev + stdin, mode: st.files[fp]?.mode ?? 0o644, owner: "root", group: "root" };
+      }
+      stdout = stdin;
+      return finish();
+    }
+    case "tar": {
+      const flags = args[0] || "";
+      if (flags.includes("t")) stdout = "etc/\netc/hosts\nopt/app/config.yaml\n";
+      else if (flags.includes("c")) {
+        const archive = args[1] || "archive.tar.gz";
+        const fp = resolvePath(st.cwd, archive);
+        ensureDir(st, parentOf(fp));
+        st.files[fp] = { content: `[tar archive created for ${args.slice(2).join(" ")}]\n`, mode: 0o644, owner: "root", group: "root" };
+      } else if (flags.includes("x")) stdout = "";
+      else stdout = "tar: usage: tar -czf archive.tar.gz <paths> | tar -tf archive.tar.gz | tar -xzf archive.tar.gz\n";
+      return finish();
+    }
+    case "openssl": {
+      const sub = args[0] || "version";
+      if (sub === "version") stdout = "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13)\n";
+      else if (sub === "rand") {
+        const bytes = Math.min(parseInt(args[args.length - 1], 10) || 16, 64);
+        const raw = Array.from({ length: bytes }, () => Math.floor(Math.random() * 256).toString(16).padStart(2, "0")).join("");
+        stdout = (args.includes("-base64") ? btoa(raw.slice(0, bytes)) : raw) + "\n";
+      } else if (sub === "x509") {
+        stdout = "notBefore=Jan  1 00:00:00 2026 GMT\nnotAfter=Dec 31 23:59:59 2027 GMT\nsubject=CN = linux-forge.local\n";
+      } else {
+        stdout = `openssl ${sub}: completed in browser preview\n`;
+      }
+      return finish();
+    }
+    case "env": {
+      const env = ensureEnv(st);
+      stdout = Object.entries({ ...env, HOSTNAME: st.hostname, PWD: st.cwd }).map(([k, v]) => `${k}=${v}`).join("\n") + "\n";
+      return finish();
+    }
+    case "export": {
+      const env = ensureEnv(st);
+      for (const a of args) {
+        const eq = a.indexOf("=");
+        if (eq > 0) env[a.slice(0, eq)] = a.slice(eq + 1);
+      }
+      return finish();
+    }
+    case "setfacl":
+      stdout = "";
+      return finish();
+    case "getfacl": {
+      const fp = resolvePath(st.cwd, args.find((a) => !a.startsWith("-")) || "");
+      const f = st.files[fp];
+      stdout = f
+        ? `# file: ${fp.replace(/^\//, "")}\n# owner: ${f.owner}\n# group: ${f.group}\nuser::rw-\ngroup::r--\nother::r--\n`
+        : `getfacl: ${fp}: No such file or directory\n`;
+      if (!f) exitCode = 1;
+      return finish();
+    }
+    case "chattr":
+      return finish();
+    case "lsattr": {
+      const target = args.find((a) => !a.startsWith("-")) || st.cwd;
+      stdout = `--------------e------- ${target}\n`;
+      return finish();
+    }
     case "history":
       stdout = st.history.map((h, i) => `  ${i + 1}  ${h}`).join("\n") + "\n";
       return finish();
@@ -909,16 +1447,22 @@ export function execWasmScript(input: string, record = true): { stdout: string; 
       continue;
     }
 
-    // Handle && chaining on one line
-    const parts = raw.split(/\s*&&\s*/);
+    // Handle && chaining and | pipelines outside quotes
+    const parts = splitShell(raw, "&&");
     for (const part of parts) {
-      const res = execSingle(st, part);
-      stdout += res.stdout;
-      stderr += res.stderr;
-      exitCode = res.exitCode;
-      if (res.clear) clear = true;
-      if (record) recordAudit(st, part, res.exitCode);
-      if (res.exitCode !== 0) break;
+      const stages = splitShell(part, "|");
+      let pipeData = "";
+      let lastRes: { stdout: string; stderr: string; exitCode: number; clear?: boolean } = { stdout: "", stderr: "", exitCode: 0 };
+      for (const stage of stages) {
+        lastRes = execSingle(st, stage, pipeData);
+        pipeData = lastRes.stdout;
+        stderr += lastRes.stderr;
+        if (lastRes.clear) clear = true;
+      }
+      stdout += lastRes.stdout;
+      exitCode = lastRes.exitCode;
+      if (record) recordAudit(st, part, lastRes.exitCode);
+      if (lastRes.exitCode !== 0) break;
     }
   }
   if (record && input.trim() && !input.includes("\n")) {
@@ -956,7 +1500,7 @@ export function getWasmOverview(): SystemOverview {
     vgs: [],
     lvs: [],
     mounts: [{ source: "/dev/vda1", target: "/", fsType: "ext4", sizeGb: 40, usedGb: 4 }],
-    containers: [],
+    containers: ensureContainers(st).map((c) => ({ name: c.name, image: c.image, status: c.status, running: c.running, ports: c.ports })),
     crontabs: {},
     journal: st.audit.slice(-10).map((a) => ({ time: a.time, unit: "shell", level: a.exitCode === 0 ? "info" : "warning", message: `${a.command} (exit ${a.exitCode})` })),
   };
