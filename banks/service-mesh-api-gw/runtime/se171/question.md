@@ -1,7 +1,10 @@
-# Envoy Cluster Config: ha (envoy)
+# [Staging Promotion Blocker] Envoy Cluster Config: ha (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: ha (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/ha.yaml`**.
+Release automation paused promotion for **Envoy Cluster Config: ha (envoy)** (`SE171`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/ha.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: ha_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/envoy/clusters/ha.yaml`
+- **Validation check:** Expects **`name: ha_cluster`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/envoy/clusters/ha.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for cobalt
+# [Compliance Audit Finding] Trivy Security Gate Config for cobalt
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for cobalt`**. A full configuration file is already staged at **`/opt/gitops/trivy/cobalt.yaml`**.
+Internal security & reliability review raised finding **AUD-3219** for **Trivy Security Gate Config for cobalt**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/cobalt.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: cobalt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/trivy/cobalt.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`scan target: cobalt`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/trivy/cobalt.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

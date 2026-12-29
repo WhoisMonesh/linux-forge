@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: bill (tmpfiles)
+# [Post-Deploy Regression] tmpfiles.d Cleanup Spec: bill (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: bill (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/bill.conf`**.
+Following the latest release window, canary verification caught a regression on **tmpfiles.d Cleanup Spec: bill (tmpfiles)** (`RH197`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/bill.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/bill`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/tmpfiles.d/bill.conf`
+- **Expected baseline:** **`/run/bill`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/tmpfiles.d/bill.conf` without replacing the entire file with a stub.
+- Restore **`/run/bill`** and confirm the configuration parses cleanly.

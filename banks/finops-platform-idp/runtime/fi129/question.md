@@ -1,7 +1,10 @@
-# KEDA ScaledObject: app (keda)
+# [Change Request] KEDA ScaledObject: app (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: app (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/app.yaml`**.
+Production change ticket **CR-4700** requires bringing **`KEDA ScaledObject: app (keda)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/app.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: app-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/keda/app.yaml`
+- **Required state:** Must enforce **`name: app-scale`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/keda/app.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

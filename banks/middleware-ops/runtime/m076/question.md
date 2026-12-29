@@ -1,7 +1,10 @@
-# Raise Open File Limits for www-data
+# [SEV-2 Alert] Raise Open File Limits for www-data
 
-Configuration drift was detected during routine verification for **`Raise Open File Limits for www-data`**. A full configuration file is already staged at **`/etc/security/limits.d/www.conf`**.
+Automated health checks flagged **Raise Open File Limits for www-data** (`M076`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/security/limits.d/www.conf` and remediate the misconfigured/drifted setting so that it enforces **`www-data soft nofile 65536`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/security/limits.d/www.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`www-data soft nofile 65536`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/security/limits.d/www.conf` and remediate the faulty directive so **`www-data soft nofile 65536`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

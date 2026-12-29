@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: python-pytest
+# [On-Call Handoff] GitHub Actions Workflow: python-pytest
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: python-pytest`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/python-pytest.yml`**.
+Previous on-call escalated **GitHub Actions Workflow: python-pytest** (`O048`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/python-pytest.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: python-pytest`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cicd/.github/workflows/python-pytest.yml`
+- **Goal:** Ensure **`name: python-pytest`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cicd/.github/workflows/python-pytest.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

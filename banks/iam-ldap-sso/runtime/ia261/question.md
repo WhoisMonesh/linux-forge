@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: boot (pam)
+# [Staging Promotion Blocker] PAM Policy Drop-In: boot (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: boot (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-boot`**.
+Release automation paused promotion for **PAM Policy Drop-In: boot (pam)** (`IA261`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-boot` and remediate the misconfigured/drifted setting so that it enforces **`service: boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/pam.d/custom-boot`
+- **Validation check:** Expects **`service: boot`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/pam.d/custom-boot` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

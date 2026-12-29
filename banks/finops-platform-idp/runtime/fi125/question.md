@@ -1,7 +1,10 @@
-# KEDA ScaledObject: acct (keda)
+# [SEV-2 Alert] KEDA ScaledObject: acct (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: acct (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/acct.yaml`**.
+Automated health checks flagged **KEDA ScaledObject: acct (keda)** (`FI125`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/acct.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: acct-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/keda/acct.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: acct-scale`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/keda/acct.yaml` and remediate the faulty directive so **`name: acct-scale`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

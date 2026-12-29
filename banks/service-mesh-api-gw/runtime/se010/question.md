@@ -1,7 +1,10 @@
-# Istio VirtualService: batch (istio)
+# [Change Request] Istio VirtualService: batch (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: batch (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-batch.yaml`**.
+Production change ticket **CR-3655** requires bringing **`Istio VirtualService: batch (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-batch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`batch.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-batch.yaml`
+- **Required state:** Must enforce **`batch.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-batch.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

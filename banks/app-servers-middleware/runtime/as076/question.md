@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: graphql (traefik)
+# [Compliance Audit Finding] Traefik Dynamic Router: graphql (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: graphql (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/graphql.yml`**.
+Internal security & reliability review raised finding **AUD-6458** for **Traefik Dynamic Router: graphql (traefik)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/graphql.yml` and remediate the misconfigured/drifted setting so that it enforces **`8576`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/traefik/dynamic/graphql.yml`
+- **Control requirement:** Configuration must explicitly enforce **`8576`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/traefik/dynamic/graphql.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

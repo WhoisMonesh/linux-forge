@@ -1,7 +1,10 @@
-# Istio VirtualService: meta (istio)
+# [Staging Promotion Blocker] Istio VirtualService: meta (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: meta (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-meta.yaml`**.
+Release automation paused promotion for **Istio VirtualService: meta (istio)** (`SE062`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-meta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`meta.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/istio/vs-meta.yaml`
+- **Validation check:** Expects **`meta.svc.cluster.local`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/istio/vs-meta.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

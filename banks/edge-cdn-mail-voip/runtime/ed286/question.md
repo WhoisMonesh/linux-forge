@@ -1,7 +1,10 @@
-# Suricata Alert Rule: flag (suricata)
+# [Change Request] Suricata Alert Rule: flag (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: flag (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/flag.rules`**.
+Production change ticket **CR-6974** requires bringing **`Suricata Alert Rule: flag (suricata)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/flag.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe flag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/suricata/rules/flag.rules`
+- **Required state:** Must enforce **`Probe flag`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/suricata/rules/flag.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

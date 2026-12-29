@@ -1,7 +1,10 @@
-# OIDC Client Spec: etl (oidc)
+# [On-Call Handoff] OIDC Client Spec: etl (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: etl (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/etl.json`**.
+Previous on-call escalated **OIDC Client Spec: etl (oidc)** (`IA218`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/etl.json` and remediate the misconfigured/drifted setting so that it enforces **`etl-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/keycloak/clients/etl.json`
+- **Goal:** Ensure **`etl-app`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/keycloak/clients/etl.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

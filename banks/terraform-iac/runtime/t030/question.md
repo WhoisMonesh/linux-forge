@@ -1,7 +1,10 @@
-# Terraform Resource: aws_secretsmanager_secret.db
+# [Staging Promotion Blocker] Terraform Resource: aws_secretsmanager_secret.db
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_secretsmanager_secret.db`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_secretsmanager_secret_db.tf`**.
+Release automation paused promotion for **Terraform Resource: aws_secretsmanager_secret.db** (`T030`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_secretsmanager_secret_db.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_secretsmanager_secret" "db"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/resources/aws_secretsmanager_secret_db.tf`
+- **Validation check:** Expects **`resource "aws_secretsmanager_secret" "db"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/resources/aws_secretsmanager_secret_db.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

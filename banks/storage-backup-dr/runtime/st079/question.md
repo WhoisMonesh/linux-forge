@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: cart (mdadm)
+# [Post-Deploy Regression] mdadm RAID Array Config: cart (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: cart (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/cart.conf`**.
+Following the latest release window, canary verification caught a regression on **mdadm RAID Array Config: cart (mdadm)** (`ST079`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/cart.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/cart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mdadm/conf.d/cart.conf`
+- **Expected baseline:** **`/dev/md/cart`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mdadm/conf.d/cart.conf` without replacing the entire file with a stub.
+- Restore **`/dev/md/cart`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Kerberos Realm Config: cms (krb5)
+# [Change Request] Kerberos Realm Config: cms (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: cms (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/cms.conf`**.
+Production change ticket **CR-1017** requires bringing **`Kerberos Realm Config: cms (krb5)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/cms.conf` and remediate the misconfigured/drifted setting so that it enforces **`CMS.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/krb5.conf.d/cms.conf`
+- **Required state:** Must enforce **`CMS.INTERNAL`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/krb5.conf.d/cms.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

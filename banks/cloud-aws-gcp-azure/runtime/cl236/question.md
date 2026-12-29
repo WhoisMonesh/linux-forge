@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for onyx
+# [Staging Promotion Blocker] Azure ARM/Bicep Storage Spec for onyx
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for onyx`**. A full configuration file is already staged at **`/opt/cloud/azure/onyx.bicep`**.
+Release automation paused promotion for **Azure ARM/Bicep Storage Spec for onyx** (`CL236`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/onyx.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgonyxlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/azure/onyx.bicep`
+- **Validation check:** Expects **`stgonyxlf`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/azure/onyx.bicep` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

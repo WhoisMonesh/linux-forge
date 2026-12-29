@@ -1,7 +1,10 @@
-# Systemd .path Unit: alert (path)
+# [Change Request] Systemd .path Unit: alert (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: alert (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-alert.path`**.
+Production change ticket **CR-1151** requires bringing **`Systemd .path Unit: alert (path)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-alert.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/alert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/watch-alert.path`
+- **Required state:** Must enforce **`PathChanged=/opt/watch/alert`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/watch-alert.path` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

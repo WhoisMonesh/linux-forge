@@ -1,7 +1,10 @@
-# Backstage Component YAML: core (backstage)
+# [SEV-2 Alert] Backstage Component YAML: core (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: core (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/core.yaml`**.
+Automated health checks flagged **Backstage Component YAML: core (backstage)** (`FI024`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/core.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/backstage/core.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`owner: team-core`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/backstage/core.yaml` and remediate the faulty directive so **`owner: team-core`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

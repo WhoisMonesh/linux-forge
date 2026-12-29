@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: accounts (mysql)
+# [Post-Deploy Regression] MySQL/MariaDB Tuning: accounts (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: accounts (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/accounts.cnf`**.
+Following the latest release window, canary verification caught a regression on **MySQL/MariaDB Tuning: accounts (mysql)** (`DB051`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/accounts.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# accounts`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mysql/mysql.conf.d/accounts.cnf`
+- **Expected baseline:** **`# accounts`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mysql/mysql.conf.d/accounts.cnf` without replacing the entire file with a stub.
+- Restore **`# accounts`** and confirm the configuration parses cleanly.

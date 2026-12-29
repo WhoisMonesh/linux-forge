@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for meadow
+# [Post-Deploy Regression] Jenkinsfile Pipeline for meadow
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for meadow`**. A full configuration file is already staged at **`/opt/gitops/jenkins/meadow/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for meadow** (`CI107`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/meadow/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-meadow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/meadow/Jenkinsfile`
+- **Expected baseline:** **`Build-meadow`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/meadow/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-meadow`** and confirm the configuration parses cleanly.

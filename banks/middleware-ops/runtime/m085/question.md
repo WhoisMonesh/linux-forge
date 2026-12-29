@@ -1,7 +1,10 @@
-# Daily S3 Backup Sync Cron
+# [Staging Promotion Blocker] Daily S3 Backup Sync Cron
 
-Configuration drift was detected during routine verification for **`Daily S3 Backup Sync Cron`**. A full configuration file is already staged at **`/etc/cron.d/s3-sync`**.
+Release automation paused promotion for **Daily S3 Backup Sync Cron** (`M085`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/s3-sync` and remediate the misconfigured/drifted setting so that it enforces **`0 5 * * * root /usr/local/bin/s3-sync.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/cron.d/s3-sync`
+- **Validation check:** Expects **`0 5 * * * root /usr/local/bin/s3-sync.sh`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/cron.d/s3-sync` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

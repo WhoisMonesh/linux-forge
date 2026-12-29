@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for jet
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for jet
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for jet`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/jet.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for jet** (`CL278`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/jet.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: jet-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/jet.yaml`
+- **Expected baseline:** **`hostname: jet-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/jet.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: jet-node`** and confirm the configuration parses cleanly.

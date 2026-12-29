@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: idx (mdadm)
+# [Post-Deploy Regression] mdadm RAID Array Config: idx (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: idx (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/idx.conf`**.
+Following the latest release window, canary verification caught a regression on **mdadm RAID Array Config: idx (mdadm)** (`ST113`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/idx.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/idx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mdadm/conf.d/idx.conf`
+- **Expected baseline:** **`/dev/md/idx`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mdadm/conf.d/idx.conf` without replacing the entire file with a stub.
+- Restore **`/dev/md/idx`** and confirm the configuration parses cleanly.

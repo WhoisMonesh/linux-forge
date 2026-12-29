@@ -1,7 +1,10 @@
-# Kong Declarative Route: evt (kong)
+# [Staging Promotion Blocker] Kong Declarative Route: evt (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: evt (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/evt.yaml`**.
+Release automation paused promotion for **Kong Declarative Route: evt (kong)** (`SE219`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/evt.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: evt-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kong/routes/evt.yaml`
+- **Validation check:** Expects **`name: evt-svc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kong/routes/evt.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

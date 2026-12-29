@@ -1,7 +1,10 @@
-# Helm Chart Metadata: gateway-chart
+# [Post-Deploy Regression] Helm Chart Metadata: gateway-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: gateway-chart`**. A full configuration file is already staged at **`/opt/helm/gateway-chart/Chart.yaml`**.
+Following the latest release window, canary verification caught a regression on **Helm Chart Metadata: gateway-chart** (`C100`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/gateway-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gateway-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/helm/gateway-chart/Chart.yaml`
+- **Expected baseline:** **`name: gateway-chart`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/helm/gateway-chart/Chart.yaml` without replacing the entire file with a stub.
+- Restore **`name: gateway-chart`** and confirm the configuration parses cleanly.

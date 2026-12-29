@@ -1,7 +1,10 @@
-# udev Device Rule: map (udev)
+# [SEV-2 Alert] udev Device Rule: map (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: map (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-map.rules`**.
+Automated health checks flagged **udev Device Rule: map (udev)** (`RH308`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-map.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="map"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/udev/rules.d/99-map.rules`
+- **Symptom:** Service compliance verification failed because the expected setting **`ID_SERIAL}=="map"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/udev/rules.d/99-map.rules` and remediate the faulty directive so **`ID_SERIAL}=="map"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

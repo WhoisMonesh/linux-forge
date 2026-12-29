@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for core
+# [Compliance Audit Finding] Jenkinsfile Pipeline for core
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for core`**. A full configuration file is already staged at **`/opt/gitops/jenkins/core/Jenkinsfile`**.
+Internal security & reliability review raised finding **AUD-5558** for **Jenkinsfile Pipeline for core**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/core/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/jenkins/core/Jenkinsfile`
+- **Control requirement:** Configuration must explicitly enforce **`Build-core`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/jenkins/core/Jenkinsfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

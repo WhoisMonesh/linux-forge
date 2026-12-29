@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: SystemdUnitFailed
+# [Staging Promotion Blocker] Prometheus Alert Rule: SystemdUnitFailed
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: SystemdUnitFailed`**. A full configuration file is already staged at **`/opt/prometheus/alerts/SystemdUnitFailed.yml`**.
+Release automation paused promotion for **Prometheus Alert Rule: SystemdUnitFailed** (`O017`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/SystemdUnitFailed.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: SystemdUnitFailed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/prometheus/alerts/SystemdUnitFailed.yml`
+- **Validation check:** Expects **`alert: SystemdUnitFailed`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/prometheus/alerts/SystemdUnitFailed.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

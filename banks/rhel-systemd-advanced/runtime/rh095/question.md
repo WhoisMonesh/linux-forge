@@ -1,7 +1,10 @@
-# Systemd .path Unit: evt (path)
+# [On-Call Handoff] Systemd .path Unit: evt (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: evt (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-evt.path`**.
+Previous on-call escalated **Systemd .path Unit: evt (path)** (`RH095`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-evt.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/evt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/systemd/system/watch-evt.path`
+- **Goal:** Ensure **`PathChanged=/opt/watch/evt`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/systemd/system/watch-evt.path` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

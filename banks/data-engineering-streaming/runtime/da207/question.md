@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: ci (ch)
+# [Compliance Audit Finding] ClickHouse Table DDL: ci (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: ci (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/ci.sql`**.
+Internal security & reliability review raised finding **AUD-4194** for **ClickHouse Table DDL: ci (ch)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/ci.sql` and remediate the misconfigured/drifted setting so that it enforces **`ci_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/clickhouse/ci.sql`
+- **Control requirement:** Configuration must explicitly enforce **`ci_logs`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/clickhouse/ci.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

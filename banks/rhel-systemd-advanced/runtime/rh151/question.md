@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: data (slice)
+# [Compliance Audit Finding] Systemd .slice Cgroup: data (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: data (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-data.slice`**.
+Internal security & reliability review raised finding **AUD-2477** for **Systemd .slice Cgroup: data (slice)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-data.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/app-data.slice`
+- **Control requirement:** Configuration must explicitly enforce **`Description=Slice data`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/app-data.slice`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for nimbus-logs
+# [On-Call Handoff] AWS S3 Lifecycle Policy for nimbus-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for nimbus-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/nimbus-lifecycle.json`**.
+Previous on-call escalated **AWS S3 Lifecycle Policy for nimbus-logs** (`CL112`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/nimbus-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-nimbus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/aws/s3/nimbus-lifecycle.json`
+- **Goal:** Ensure **`expire-nimbus`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/aws/s3/nimbus-lifecycle.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

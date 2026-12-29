@@ -1,7 +1,10 @@
-# Terraform Module Call: bastion
+# [Post-Deploy Regression] Terraform Module Call: bastion
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: bastion`**. A full configuration file is already staged at **`/opt/terraform/modules/bastion/main.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Module Call: bastion** (`T070`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/bastion/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "bastion"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/modules/bastion/main.tf`
+- **Expected baseline:** **`module "bastion"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/modules/bastion/main.tf` without replacing the entire file with a stub.
+- Restore **`module "bastion"`** and confirm the configuration parses cleanly.

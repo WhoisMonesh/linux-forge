@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: waf-blocks
+# [Compliance Audit Finding] Loki Log Shipper Pipeline: waf-blocks
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: waf-blocks`**. A full configuration file is already staged at **`/opt/logging/waf-blocks.yml`**.
+Internal security & reliability review raised finding **AUD-9633** for **Loki Log Shipper Pipeline: waf-blocks**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/waf-blocks.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: waf-blocks`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/logging/waf-blocks.yml`
+- **Control requirement:** Configuration must explicitly enforce **`name: waf-blocks`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/logging/waf-blocks.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

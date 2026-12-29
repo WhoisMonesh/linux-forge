@@ -1,7 +1,10 @@
-# Backstage Component YAML: log (backstage)
+# [Change Request] Backstage Component YAML: log (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: log (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/log.yaml`**.
+Production change ticket **CR-9410** requires bringing **`Backstage Component YAML: log (backstage)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/log.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/backstage/log.yaml`
+- **Required state:** Must enforce **`owner: team-log`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/backstage/log.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

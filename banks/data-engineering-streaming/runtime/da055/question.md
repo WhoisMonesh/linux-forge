@@ -1,7 +1,10 @@
-# Airflow DAG Python: job (airflow)
+# [Post-Deploy Regression] Airflow DAG Python: job (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: job (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/job_dag.py`**.
+Following the latest release window, canary verification caught a regression on **Airflow DAG Python: job (airflow)** (`DA055`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/job_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`job_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/airflow/dags/job_dag.py`
+- **Expected baseline:** **`job_pipeline`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/airflow/dags/job_dag.py` without replacing the entire file with a stub.
+- Restore **`job_pipeline`** and confirm the configuration parses cleanly.

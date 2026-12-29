@@ -1,7 +1,10 @@
-# Postfix Transport Map: inv (postfix)
+# [Post-Deploy Regression] Postfix Transport Map: inv (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: inv (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/inv.cf`**.
+Following the latest release window, canary verification caught a regression on **Postfix Transport Map: inv (postfix)** (`ED054`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/inv.cf` and remediate the misconfigured/drifted setting so that it enforces **`inv.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/postfix/maps/inv.cf`
+- **Expected baseline:** **`inv.corp.internal`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/postfix/maps/inv.cf` without replacing the entire file with a stub.
+- Restore **`inv.corp.internal`** and confirm the configuration parses cleanly.

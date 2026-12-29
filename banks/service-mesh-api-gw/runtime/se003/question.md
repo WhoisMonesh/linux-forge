@@ -1,7 +1,10 @@
-# Istio VirtualService: alert (istio)
+# [Post-Deploy Regression] Istio VirtualService: alert (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: alert (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-alert.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: alert (istio)** (`SE003`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-alert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`alert.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-alert.yaml`
+- **Expected baseline:** **`alert.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-alert.yaml` without replacing the entire file with a stub.
+- Restore **`alert.svc.cluster.local`** and confirm the configuration parses cleanly.

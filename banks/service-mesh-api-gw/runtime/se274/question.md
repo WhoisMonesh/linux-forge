@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: cron (apisix)
+# [SEV-2 Alert] APISIX Upstream Spec: cron (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: cron (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/cron.yaml`**.
+Automated health checks flagged **APISIX Upstream Spec: cron (apisix)** (`SE274`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/cron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: cron-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/apisix/upstreams/cron.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`id: cron-up`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/apisix/upstreams/cron.yaml` and remediate the faulty directive so **`id: cron-up`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

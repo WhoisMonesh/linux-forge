@@ -1,8 +1,10 @@
-# SSSD Domain Profile: gw (sssd)
+# [On-Call Handoff] SSSD Domain Profile: gw (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: gw (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/gw.conf`**.
+Previous on-call escalated **SSSD Domain Profile: gw (sssd)** (`IA170`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/gw.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/gw.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/gw.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/sssd/conf.d/gw.conf`
+- **Goal:** Ensure **`[domain/gw.internal]`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/sssd/conf.d/gw.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

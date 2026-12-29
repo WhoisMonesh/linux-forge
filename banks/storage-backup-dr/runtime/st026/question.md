@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: cron (zfs)
+# [Post-Deploy Regression] ZFS Dataset Policy: cron (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: cron (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/cron.conf`**.
+Following the latest release window, canary verification caught a regression on **ZFS Dataset Policy: cron (zfs)** (`ST026`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/cron.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/zfs/conf.d/cron.conf`
+- **Expected baseline:** **`tank/cron`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/zfs/conf.d/cron.conf` without replacing the entire file with a stub.
+- Restore **`tank/cron`** and confirm the configuration parses cleanly.

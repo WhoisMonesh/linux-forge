@@ -1,7 +1,10 @@
-# Varnish Cache Backend: graphql (varnish)
+# [Staging Promotion Blocker] Varnish Cache Backend: graphql (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: graphql (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/graphql.vcl`**.
+Release automation paused promotion for **Varnish Cache Backend: graphql (varnish)** (`AS316`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/graphql.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8816`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/varnish/vcl.d/graphql.vcl`
+- **Validation check:** Expects **`8816`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/varnish/vcl.d/graphql.vcl` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

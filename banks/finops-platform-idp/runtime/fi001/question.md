@@ -1,7 +1,10 @@
-# Backstage Component YAML: acct (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: acct (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: acct (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/acct.yaml`**.
+Internal security & reliability review raised finding **AUD-5096** for **Backstage Component YAML: acct (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/acct.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-acct`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/acct.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-acct`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/acct.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: mail (xplane)
+# [Compliance Audit Finding] Crossplane Resource Claim: mail (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: mail (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/mail.yaml`**.
+Internal security & reliability review raised finding **AUD-1509** for **Crossplane Resource Claim: mail (xplane)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/mail.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: mail-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/crossplane/mail.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: mail-db`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/crossplane/mail.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# OIDC Client Spec: adm (oidc)
+# [Post-Deploy Regression] OIDC Client Spec: adm (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: adm (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/adm.json`**.
+Following the latest release window, canary verification caught a regression on **OIDC Client Spec: adm (oidc)** (`IA188`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/adm.json` and remediate the misconfigured/drifted setting so that it enforces **`adm-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keycloak/clients/adm.json`
+- **Expected baseline:** **`adm-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keycloak/clients/adm.json` without replacing the entire file with a stub.
+- Restore **`adm-app`** and confirm the configuration parses cleanly.

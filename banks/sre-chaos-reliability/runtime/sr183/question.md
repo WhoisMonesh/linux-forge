@@ -1,7 +1,10 @@
-# Error Budget Policy: mail (slo)
+# [Post-Deploy Regression] Error Budget Policy: mail (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: mail (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/mail.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: mail (slo)** (`SR183`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/mail.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: mail`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/mail.yaml`
+- **Expected baseline:** **`service: mail`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/mail.yaml` without replacing the entire file with a stub.
+- Restore **`service: mail`** and confirm the configuration parses cleanly.

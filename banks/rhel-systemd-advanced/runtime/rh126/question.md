@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: adm (slice)
+# [Staging Promotion Blocker] Systemd .slice Cgroup: adm (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: adm (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-adm.slice`**.
+Release automation paused promotion for **Systemd .slice Cgroup: adm (slice)** (`RH126`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-adm.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/app-adm.slice`
+- **Validation check:** Expects **`Description=Slice adm`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/app-adm.slice` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

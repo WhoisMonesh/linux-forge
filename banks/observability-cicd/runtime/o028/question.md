@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: kernel-dmesg
+# [SEV-2 Alert] Loki Log Shipper Pipeline: kernel-dmesg
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: kernel-dmesg`**. A full configuration file is already staged at **`/opt/logging/kernel-dmesg.yml`**.
+Automated health checks flagged **Loki Log Shipper Pipeline: kernel-dmesg** (`O028`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/kernel-dmesg.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: kernel-dmesg`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/logging/kernel-dmesg.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: kernel-dmesg`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/logging/kernel-dmesg.yml` and remediate the faulty directive so **`name: kernel-dmesg`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: flag (mdadm)
+# [Change Request] mdadm RAID Array Config: flag (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: flag (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/flag.conf`**.
+Production change ticket **CR-9048** requires bringing **`mdadm RAID Array Config: flag (mdadm)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/flag.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/flag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/mdadm/conf.d/flag.conf`
+- **Required state:** Must enforce **`/dev/md/flag`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/mdadm/conf.d/flag.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

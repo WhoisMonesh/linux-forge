@@ -1,7 +1,10 @@
-# Backstage Component YAML: bill (backstage)
+# [Change Request] Backstage Component YAML: bill (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: bill (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/bill.yaml`**.
+Production change ticket **CR-7582** requires bringing **`Backstage Component YAML: bill (backstage)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/bill.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-bill`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/backstage/bill.yaml`
+- **Required state:** Must enforce **`owner: team-bill`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/backstage/bill.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

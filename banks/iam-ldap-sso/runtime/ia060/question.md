@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: map (ldap)
+# [SEV-2 Alert] LDAP OU/User LDIF: map (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: map (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/map.ldif`**.
+Automated health checks flagged **LDAP OU/User LDIF: map (ldap)** (`IA060`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/map.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=map,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/ldap/ldif/map.ldif`
+- **Symptom:** Service compliance verification failed because the expected setting **`uid=map,ou=users`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/ldap/ldif/map.ldif` and remediate the faulty directive so **`uid=map,ou=users`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

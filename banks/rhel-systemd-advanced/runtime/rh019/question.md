@@ -1,7 +1,10 @@
-# Systemd .socket Unit: cert (socket)
+# [Post-Deploy Regression] Systemd .socket Unit: cert (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: cert (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-cert.socket`**.
+Following the latest release window, canary verification caught a regression on **Systemd .socket Unit: cert (socket)** (`RH019`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-cert.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9418`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/sock-cert.socket`
+- **Expected baseline:** **`ListenStream=9418`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/sock-cert.socket` without replacing the entire file with a stub.
+- Restore **`ListenStream=9418`** and confirm the configuration parses cleanly.

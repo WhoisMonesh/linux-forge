@@ -1,7 +1,10 @@
-# Debezium Connector JSON: boot (cdc)
+# [Post-Deploy Regression] Debezium Connector JSON: boot (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: boot (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/boot.json`**.
+Following the latest release window, canary verification caught a regression on **Debezium Connector JSON: boot (cdc)** (`DA261`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/boot.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/debezium/boot.json`
+- **Expected baseline:** **`cdc-boot`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/debezium/boot.json` without replacing the entire file with a stub.
+- Restore **`cdc-boot`** and confirm the configuration parses cleanly.

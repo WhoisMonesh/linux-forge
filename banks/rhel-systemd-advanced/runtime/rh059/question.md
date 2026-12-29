@@ -1,7 +1,10 @@
-# Systemd .socket Unit: mail (socket)
+# [Compliance Audit Finding] Systemd .socket Unit: mail (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: mail (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-mail.socket`**.
+Internal security & reliability review raised finding **AUD-8143** for **Systemd .socket Unit: mail (socket)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-mail.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9458`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/sock-mail.socket`
+- **Control requirement:** Configuration must explicitly enforce **`ListenStream=9458`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/sock-mail.socket`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role k3s_server
+# [SEV-2 Alert] Vault/Vars Config for Role k3s_server
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role k3s_server`**. A full configuration file is already staged at **`/opt/ansible/group_vars/k3s_server.yml`**.
+Automated health checks flagged **Vault/Vars Config for Role k3s_server** (`A086`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/k3s_server.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: k3s_server`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/ansible/group_vars/k3s_server.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`role_name: k3s_server`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/ansible/group_vars/k3s_server.yml` and remediate the faulty directive so **`role_name: k3s_server`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

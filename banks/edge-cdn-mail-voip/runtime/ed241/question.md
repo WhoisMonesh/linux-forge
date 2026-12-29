@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: job (cf)
+# [Post-Deploy Regression] Cloudflare Tunnel Ingress: job (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: job (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/job.yml`**.
+Following the latest release window, canary verification caught a regression on **Cloudflare Tunnel Ingress: job (cf)** (`ED241`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/job.yml` and remediate the misconfigured/drifted setting so that it enforces **`job.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cloudflared/conf.d/job.yml`
+- **Expected baseline:** **`job.edge.example.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cloudflared/conf.d/job.yml` without replacing the entire file with a stub.
+- Restore **`job.edge.example.com`** and confirm the configuration parses cleanly.

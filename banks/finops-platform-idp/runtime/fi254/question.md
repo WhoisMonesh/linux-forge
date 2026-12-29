@@ -1,7 +1,10 @@
-# FinOps Budget Policy: arch (finops)
+# [On-Call Handoff] FinOps Budget Policy: arch (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: arch (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/arch.yaml`**.
+Previous on-call escalated **FinOps Budget Policy: arch (finops)** (`FI254`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/arch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/idp/finops/arch.yaml`
+- **Goal:** Ensure **`team: arch`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/idp/finops/arch.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

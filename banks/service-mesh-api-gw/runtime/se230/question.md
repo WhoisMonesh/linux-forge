@@ -1,7 +1,10 @@
-# Kong Declarative Route: gql (kong)
+# [Staging Promotion Blocker] Kong Declarative Route: gql (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: gql (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/gql.yaml`**.
+Release automation paused promotion for **Kong Declarative Route: gql (kong)** (`SE230`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/gql.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gql-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kong/routes/gql.yaml`
+- **Validation check:** Expects **`name: gql-svc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kong/routes/gql.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

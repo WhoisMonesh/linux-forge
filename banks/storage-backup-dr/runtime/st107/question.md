@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: grpc (mdadm)
+# [Post-Deploy Regression] mdadm RAID Array Config: grpc (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: grpc (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/grpc.conf`**.
+Following the latest release window, canary verification caught a regression on **mdadm RAID Array Config: grpc (mdadm)** (`ST107`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/grpc.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mdadm/conf.d/grpc.conf`
+- **Expected baseline:** **`/dev/md/grpc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mdadm/conf.d/grpc.conf` without replacing the entire file with a stub.
+- Restore **`/dev/md/grpc`** and confirm the configuration parses cleanly.

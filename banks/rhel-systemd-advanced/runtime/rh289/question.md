@@ -1,7 +1,10 @@
-# udev Device Rule: fw (udev)
+# [Change Request] udev Device Rule: fw (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: fw (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-fw.rules`**.
+Production change ticket **CR-5725** requires bringing **`udev Device Rule: fw (udev)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-fw.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="fw"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/udev/rules.d/99-fw.rules`
+- **Required state:** Must enforce **`ID_SERIAL}=="fw"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/udev/rules.d/99-fw.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

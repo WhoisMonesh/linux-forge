@@ -1,7 +1,10 @@
-# RabbitMQ Config: invoice (rabbitmq)
+# [SEV-2 Alert] RabbitMQ Config: invoice (rabbitmq)
 
-Configuration drift was detected during routine verification for **`RabbitMQ Config: invoice (rabbitmq)`**. A full configuration file is already staged at **`/etc/rabbitmq/conf.d/invoice.conf`**.
+Automated health checks flagged **RabbitMQ Config: invoice (rabbitmq)** (`DB194`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/rabbitmq/conf.d/invoice.conf` and remediate the misconfigured/drifted setting so that it enforces **`listeners.tcp.default = 5672`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/rabbitmq/conf.d/invoice.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`listeners.tcp.default = 5672`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/rabbitmq/conf.d/invoice.conf` and remediate the faulty directive so **`listeners.tcp.default = 5672`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

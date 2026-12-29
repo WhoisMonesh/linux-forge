@@ -1,7 +1,12 @@
-# BIND9 DNS Zone File for apex.internal
+# [On-Call Handoff] BIND9 DNS Zone File for apex.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for apex.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.apex.internal`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.apex.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.9.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Previous on-call escalated **BIND9 DNS Zone File for apex.internal** (`NW009`) after overnight drift alerts fired repeatedly.
+
+- **Config location:** `/etc/bind/zones/db.apex.internal`
+- **Goal:** Ensure **`10.50.9.10`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/bind/zones/db.apex.internal` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

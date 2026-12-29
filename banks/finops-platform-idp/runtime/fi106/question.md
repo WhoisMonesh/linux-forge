@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: gql (xplane)
+# [Staging Promotion Blocker] Crossplane Resource Claim: gql (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: gql (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/gql.yaml`**.
+Release automation paused promotion for **Crossplane Resource Claim: gql (xplane)** (`FI106`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/gql.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gql-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/crossplane/gql.yaml`
+- **Validation check:** Expects **`name: gql-db`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/crossplane/gql.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

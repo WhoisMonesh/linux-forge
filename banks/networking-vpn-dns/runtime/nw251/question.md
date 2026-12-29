@@ -1,7 +1,10 @@
-# nftables Firewall Table for beacon
+# [Compliance Audit Finding] nftables Firewall Table for beacon
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for beacon`**. A full configuration file is already staged at **`/etc/nftables.d/beacon.nft`**.
+Internal security & reliability review raised finding **AUD-7853** for **nftables Firewall Table for beacon**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/beacon.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet beacon_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/beacon.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet beacon_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/beacon.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Varnish Cache Backend: erp (varnish)
+# [Post-Deploy Regression] Varnish Cache Backend: erp (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: erp (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/erp.vcl`**.
+Following the latest release window, canary verification caught a regression on **Varnish Cache Backend: erp (varnish)** (`AS304`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/erp.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8804`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/varnish/vcl.d/erp.vcl`
+- **Expected baseline:** **`8804`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/varnish/vcl.d/erp.vcl` without replacing the entire file with a stub.
+- Restore **`8804`** and confirm the configuration parses cleanly.

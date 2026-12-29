@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for lens
+# [SEV-2 Alert] Trivy Security Gate Config for lens
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for lens`**. A full configuration file is already staged at **`/opt/gitops/trivy/lens.yaml`**.
+Automated health checks flagged **Trivy Security Gate Config for lens** (`CI284`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/lens.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: lens`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/trivy/lens.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`scan target: lens`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/trivy/lens.yaml` and remediate the faulty directive so **`scan target: lens`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

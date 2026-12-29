@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: exp (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: exp (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: exp (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-exp`**.
+Automated health checks flagged **PAM Policy Drop-In: exp (pam)** (`IA282`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-exp` and remediate the misconfigured/drifted setting so that it enforces **`service: exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-exp`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: exp`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-exp` and remediate the faulty directive so **`service: exp`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

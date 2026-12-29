@@ -1,7 +1,10 @@
-# FinOps Budget Policy: blob (finops)
+# [Staging Promotion Blocker] FinOps Budget Policy: blob (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: blob (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/blob.yaml`**.
+Release automation paused promotion for **FinOps Budget Policy: blob (finops)** (`FI260`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/blob.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/finops/blob.yaml`
+- **Validation check:** Expects **`team: blob`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/finops/blob.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

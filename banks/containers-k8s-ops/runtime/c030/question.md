@@ -1,7 +1,10 @@
-# Compose Stack Definition: loki-promtail
+# [Compliance Audit Finding] Compose Stack Definition: loki-promtail
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: loki-promtail`**. A full configuration file is already staged at **`/opt/compose/loki-promtail/docker-compose.yml`**.
+Internal security & reliability review raised finding **AUD-3144** for **Compose Stack Definition: loki-promtail**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/loki-promtail/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`loki-promtail:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/compose/loki-promtail/docker-compose.yml`
+- **Control requirement:** Configuration must explicitly enforce **`loki-promtail:`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/compose/loki-promtail/docker-compose.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

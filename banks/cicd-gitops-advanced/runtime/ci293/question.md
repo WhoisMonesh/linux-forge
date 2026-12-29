@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for node
+# [SEV-2 Alert] Trivy Security Gate Config for node
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for node`**. A full configuration file is already staged at **`/opt/gitops/trivy/node.yaml`**.
+Automated health checks flagged **Trivy Security Gate Config for node** (`CI293`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/node.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/trivy/node.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`scan target: node`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/trivy/node.yaml` and remediate the faulty directive so **`scan target: node`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

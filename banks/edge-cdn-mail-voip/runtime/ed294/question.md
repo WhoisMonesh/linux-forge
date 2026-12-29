@@ -1,7 +1,10 @@
-# Suricata Alert Rule: gw (suricata)
+# [Compliance Audit Finding] Suricata Alert Rule: gw (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: gw (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/gw.rules`**.
+Internal security & reliability review raised finding **AUD-6303** for **Suricata Alert Rule: gw (suricata)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/gw.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/suricata/rules/gw.rules`
+- **Control requirement:** Configuration must explicitly enforce **`Probe gw`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/suricata/rules/gw.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

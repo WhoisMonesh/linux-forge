@@ -1,7 +1,10 @@
-# Error Budget Policy: log (slo)
+# [Change Request] Error Budget Policy: log (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: log (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/log.yaml`**.
+Production change ticket **CR-7971** requires bringing **`Error Budget Policy: log (slo)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/log.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/budgets/log.yaml`
+- **Required state:** Must enforce **`service: log`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/budgets/log.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

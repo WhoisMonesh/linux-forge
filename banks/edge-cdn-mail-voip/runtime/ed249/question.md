@@ -1,7 +1,10 @@
-# Suricata Alert Rule: acct (suricata)
+# [Post-Deploy Regression] Suricata Alert Rule: acct (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: acct (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/acct.rules`**.
+Following the latest release window, canary verification caught a regression on **Suricata Alert Rule: acct (suricata)** (`ED249`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/acct.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe acct`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/suricata/rules/acct.rules`
+- **Expected baseline:** **`Probe acct`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/suricata/rules/acct.rules` without replacing the entire file with a stub.
+- Restore **`Probe acct`** and confirm the configuration parses cleanly.

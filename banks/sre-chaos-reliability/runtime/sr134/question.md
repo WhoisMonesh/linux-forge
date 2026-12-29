@@ -1,7 +1,10 @@
-# Error Budget Policy: batch (slo)
+# [Compliance Audit Finding] Error Budget Policy: batch (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: batch (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/batch.yaml`**.
+Internal security & reliability review raised finding **AUD-2910** for **Error Budget Policy: batch (slo)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/batch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/budgets/batch.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`service: batch`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/budgets/batch.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

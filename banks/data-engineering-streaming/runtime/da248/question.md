@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: meta (ch)
+# [Compliance Audit Finding] ClickHouse Table DDL: meta (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: meta (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/meta.sql`**.
+Internal security & reliability review raised finding **AUD-5403** for **ClickHouse Table DDL: meta (ch)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/meta.sql` and remediate the misconfigured/drifted setting so that it enforces **`meta_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/clickhouse/meta.sql`
+- **Control requirement:** Configuration must explicitly enforce **`meta_logs`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/clickhouse/meta.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

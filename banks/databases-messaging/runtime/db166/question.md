@@ -1,7 +1,10 @@
-# RabbitMQ Config: cms (rabbitmq)
+# [Staging Promotion Blocker] RabbitMQ Config: cms (rabbitmq)
 
-Configuration drift was detected during routine verification for **`RabbitMQ Config: cms (rabbitmq)`**. A full configuration file is already staged at **`/etc/rabbitmq/conf.d/cms.conf`**.
+Release automation paused promotion for **RabbitMQ Config: cms (rabbitmq)** (`DB166`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/rabbitmq/conf.d/cms.conf` and remediate the misconfigured/drifted setting so that it enforces **`listeners.tcp.default = 5672`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/rabbitmq/conf.d/cms.conf`
+- **Validation check:** Expects **`listeners.tcp.default = 5672`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/rabbitmq/conf.d/cms.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

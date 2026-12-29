@@ -1,7 +1,10 @@
-# Kafka Broker Config: forum (kafka)
+# [SEV-2 Alert] Kafka Broker Config: forum (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: forum (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/forum.properties`**.
+Automated health checks flagged **Kafka Broker Config: forum (kafka)** (`DB232`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/forum.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/kafka/configs/forum.properties`
+- **Symptom:** Service compliance verification failed because the expected setting **`log.retention.hours=168`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/kafka/configs/forum.properties` and remediate the faulty directive so **`log.retention.hours=168`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: bus (dovecot)
+# [Post-Deploy Regression] Dovecot Mailbox Config: bus (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: bus (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-bus.conf`**.
+Following the latest release window, canary verification caught a regression on **Dovecot Mailbox Config: bus (dovecot)** (`ED076`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-bus.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace bus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/dovecot/conf.d/90-bus.conf`
+- **Expected baseline:** **`namespace bus`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/dovecot/conf.d/90-bus.conf` without replacing the entire file with a stub.
+- Restore **`namespace bus`** and confirm the configuration parses cleanly.

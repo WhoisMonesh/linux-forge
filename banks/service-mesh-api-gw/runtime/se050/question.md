@@ -1,7 +1,10 @@
-# Istio VirtualService: iam (istio)
+# [Change Request] Istio VirtualService: iam (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: iam (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-iam.yaml`**.
+Production change ticket **CR-3242** requires bringing **`Istio VirtualService: iam (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-iam.yaml` and remediate the misconfigured/drifted setting so that it enforces **`iam.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-iam.yaml`
+- **Required state:** Must enforce **`iam.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-iam.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,12 @@
-# PostgreSQL Tuning: api (postgres)
+# [Compliance Audit Finding] PostgreSQL Tuning: api (postgres)
 
-Configuration drift was detected during routine verification for **`PostgreSQL Tuning: api (postgres)`**. A full configuration file is already staged at **`/etc/postgresql/16/main/conf.d/api.conf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postgresql/16/main/conf.d/api.conf` and remediate the misconfigured/drifted setting so that it enforces **`max_connections = 200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Internal security & reliability review raised finding **AUD-1542** for **PostgreSQL Tuning: api (postgres)**.
+
+- **Evidence path:** `/etc/postgresql/16/main/conf.d/api.conf`
+- **Control requirement:** Configuration must explicitly enforce **`max_connections = 200`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/postgresql/16/main/conf.d/api.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

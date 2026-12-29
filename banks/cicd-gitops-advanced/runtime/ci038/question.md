@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for jet
+# [On-Call Handoff] GitLab CI Pipeline for jet
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for jet`**. A full configuration file is already staged at **`/opt/gitops/gitlab/jet/.gitlab-ci.yml`**.
+Previous on-call escalated **GitLab CI Pipeline for jet** (`CI038`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/jet/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_jet:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/gitlab/jet/.gitlab-ci.yml`
+- **Goal:** Ensure **`test_jet:`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/gitlab/jet/.gitlab-ci.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

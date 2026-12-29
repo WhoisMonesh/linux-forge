@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for harbor
+# [Post-Deploy Regression] Azure ARM/Bicep Storage Spec for harbor
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for harbor`**. A full configuration file is already staged at **`/opt/cloud/azure/harbor.bicep`**.
+Following the latest release window, canary verification caught a regression on **Azure ARM/Bicep Storage Spec for harbor** (`CL213`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/harbor.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgharborlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/azure/harbor.bicep`
+- **Expected baseline:** **`stgharborlf`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/azure/harbor.bicep` without replacing the entire file with a stub.
+- Restore **`stgharborlf`** and confirm the configuration parses cleanly.

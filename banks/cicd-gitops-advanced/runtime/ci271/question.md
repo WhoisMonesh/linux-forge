@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for glide
+# [Compliance Audit Finding] Trivy Security Gate Config for glide
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for glide`**. A full configuration file is already staged at **`/opt/gitops/trivy/glide.yaml`**.
+Internal security & reliability review raised finding **AUD-7257** for **Trivy Security Gate Config for glide**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/glide.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: glide`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/trivy/glide.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`scan target: glide`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/trivy/glide.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

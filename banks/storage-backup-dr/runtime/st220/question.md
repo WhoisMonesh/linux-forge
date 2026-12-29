@@ -1,7 +1,10 @@
-# Samba Share Block: exp (smb)
+# [Staging Promotion Blocker] Samba Share Block: exp (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: exp (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/exp.conf`**.
+Release automation paused promotion for **Samba Share Block: exp (smb)** (`ST220`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/exp.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/samba/conf.d/exp.conf`
+- **Validation check:** Expects **`path = /srv/smb/exp`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/samba/conf.d/exp.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

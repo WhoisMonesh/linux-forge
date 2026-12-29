@@ -1,7 +1,10 @@
-# PostgreSQL Tuning: gateway (postgres)
+# [Post-Deploy Regression] PostgreSQL Tuning: gateway (postgres)
 
-Configuration drift was detected during routine verification for **`PostgreSQL Tuning: gateway (postgres)`**. A full configuration file is already staged at **`/etc/postgresql/16/main/conf.d/gateway.conf`**.
+Following the latest release window, canary verification caught a regression on **PostgreSQL Tuning: gateway (postgres)** (`DB034`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postgresql/16/main/conf.d/gateway.conf` and remediate the misconfigured/drifted setting so that it enforces **`max_connections = 200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/postgresql/16/main/conf.d/gateway.conf`
+- **Expected baseline:** **`max_connections = 200`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/postgresql/16/main/conf.d/gateway.conf` without replacing the entire file with a stub.
+- Restore **`max_connections = 200`** and confirm the configuration parses cleanly.

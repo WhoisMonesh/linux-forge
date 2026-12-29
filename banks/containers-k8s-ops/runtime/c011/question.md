@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for prom-custom
+# [SEV-2 Alert] Non-Root Dockerfile for prom-custom
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for prom-custom`**. A full configuration file is already staged at **`/opt/dockerfiles/prom-custom/Dockerfile`**.
+Automated health checks flagged **Non-Root Dockerfile for prom-custom** (`C011`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/prom-custom/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM prom/prometheus:v2.54.0`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/dockerfiles/prom-custom/Dockerfile`
+- **Symptom:** Service compliance verification failed because the expected setting **`FROM prom/prometheus:v2.54.0`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/dockerfiles/prom-custom/Dockerfile` and remediate the faulty directive so **`FROM prom/prometheus:v2.54.0`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

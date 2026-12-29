@@ -1,7 +1,10 @@
-# OIDC Client Spec: data (oidc)
+# [Compliance Audit Finding] OIDC Client Spec: data (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: data (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/data.json`**.
+Internal security & reliability review raised finding **AUD-4156** for **OIDC Client Spec: data (oidc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/data.json` and remediate the misconfigured/drifted setting so that it enforces **`data-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/keycloak/clients/data.json`
+- **Control requirement:** Configuration must explicitly enforce **`data-app`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/keycloak/clients/data.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

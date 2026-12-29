@@ -1,7 +1,10 @@
-# Kafka Broker Config: crm (kafka)
+# [Compliance Audit Finding] Kafka Broker Config: crm (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: crm (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/crm.properties`**.
+Internal security & reliability review raised finding **AUD-5472** for **Kafka Broker Config: crm (kafka)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/crm.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/kafka/configs/crm.properties`
+- **Control requirement:** Configuration must explicitly enforce **`log.retention.hours=168`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/kafka/configs/crm.properties`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

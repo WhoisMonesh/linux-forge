@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: boot (runbook)
+# [Post-Deploy Regression] On-Call Incident Runbook: boot (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: boot (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/boot.md`**.
+Following the latest release window, canary verification caught a regression on **On-Call Incident Runbook: boot (runbook)** (`SR199`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/boot.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/runbooks/boot.md`
+- **Expected baseline:** **`Runbook: boot`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/runbooks/boot.md` without replacing the entire file with a stub.
+- Restore **`Runbook: boot`** and confirm the configuration parses cleanly.

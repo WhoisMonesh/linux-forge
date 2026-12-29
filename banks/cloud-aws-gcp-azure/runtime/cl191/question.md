@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for beacon
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for beacon
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for beacon`**. A full configuration file is already staged at **`/opt/cloud/azure/beacon.bicep`**.
+Internal security & reliability review raised finding **AUD-6914** for **Azure ARM/Bicep Storage Spec for beacon**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/beacon.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgbeaconlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/beacon.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stgbeaconlf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/beacon.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

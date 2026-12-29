@@ -1,7 +1,10 @@
-# nftables Firewall Table for nimbus
+# [Compliance Audit Finding] nftables Firewall Table for nimbus
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for nimbus`**. A full configuration file is already staged at **`/etc/nftables.d/nimbus.nft`**.
+Internal security & reliability review raised finding **AUD-1694** for **nftables Firewall Table for nimbus**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/nimbus.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet nimbus_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/nimbus.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet nimbus_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/nimbus.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

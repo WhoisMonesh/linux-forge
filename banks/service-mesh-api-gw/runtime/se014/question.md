@@ -1,7 +1,10 @@
-# Istio VirtualService: bus (istio)
+# [Staging Promotion Blocker] Istio VirtualService: bus (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: bus (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-bus.yaml`**.
+Release automation paused promotion for **Istio VirtualService: bus (istio)** (`SE014`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-bus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`bus.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/istio/vs-bus.yaml`
+- **Validation check:** Expects **`bus.svc.cluster.local`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/istio/vs-bus.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

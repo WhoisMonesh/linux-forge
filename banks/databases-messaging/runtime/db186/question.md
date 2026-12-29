@@ -1,7 +1,10 @@
-# RabbitMQ Config: graphql (rabbitmq)
+# [Change Request] RabbitMQ Config: graphql (rabbitmq)
 
-Configuration drift was detected during routine verification for **`RabbitMQ Config: graphql (rabbitmq)`**. A full configuration file is already staged at **`/etc/rabbitmq/conf.d/graphql.conf`**.
+Production change ticket **CR-1072** requires bringing **`RabbitMQ Config: graphql (rabbitmq)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/rabbitmq/conf.d/graphql.conf` and remediate the misconfigured/drifted setting so that it enforces **`listeners.tcp.default = 5672`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/rabbitmq/conf.d/graphql.conf`
+- **Required state:** Must enforce **`listeners.tcp.default = 5672`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/rabbitmq/conf.d/graphql.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: map (gameday)
+# [Staging Promotion Blocker] DR Game-Day Checklist: map (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: map (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/map.md`**.
+Release automation paused promotion for **DR Game-Day Checklist: map (gameday)** (`SR308`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/map.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/gameday/map.md`
+- **Validation check:** Expects **`Game Day: map`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/gameday/map.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

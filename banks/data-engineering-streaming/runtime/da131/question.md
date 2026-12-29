@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: auth (dbt)
+# [Staging Promotion Blocker] dbt Analytics SQL Model: auth (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: auth (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/auth.sql`**.
+Release automation paused promotion for **dbt Analytics SQL Model: auth (dbt)** (`DA131`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/auth.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.auth_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/dbt/models/auth.sql`
+- **Validation check:** Expects **`raw.auth_events`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/dbt/models/auth.sql` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

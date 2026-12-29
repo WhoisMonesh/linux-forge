@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: git (tmpfiles)
+# [Compliance Audit Finding] tmpfiles.d Cleanup Spec: git (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: git (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/git.conf`**.
+Internal security & reliability review raised finding **AUD-7520** for **tmpfiles.d Cleanup Spec: git (tmpfiles)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/git.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/tmpfiles.d/git.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/run/git`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/tmpfiles.d/git.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

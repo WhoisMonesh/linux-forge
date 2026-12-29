@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: terraform-apply
+# [On-Call Handoff] GitHub Actions Workflow: terraform-apply
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: terraform-apply`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/terraform-apply.yml`**.
+Previous on-call escalated **GitHub Actions Workflow: terraform-apply** (`O054`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/terraform-apply.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: terraform-apply`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cicd/.github/workflows/terraform-apply.yml`
+- **Goal:** Ensure **`name: terraform-apply`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cicd/.github/workflows/terraform-apply.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

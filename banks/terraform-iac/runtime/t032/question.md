@@ -1,7 +1,10 @@
-# Terraform Resource: google_container_cluster.gke
+# [Post-Deploy Regression] Terraform Resource: google_container_cluster.gke
 
-Configuration drift was detected during routine verification for **`Terraform Resource: google_container_cluster.gke`**. A full configuration file is already staged at **`/opt/terraform/resources/google_container_cluster_gke.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: google_container_cluster.gke** (`T032`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/google_container_cluster_gke.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "google_container_cluster" "gke"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/google_container_cluster_gke.tf`
+- **Expected baseline:** **`resource "google_container_cluster" "gke"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/google_container_cluster_gke.tf` without replacing the entire file with a stub.
+- Restore **`resource "google_container_cluster" "gke"`** and confirm the configuration parses cleanly.

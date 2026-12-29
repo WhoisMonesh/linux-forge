@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for alpha
+# [On-Call Handoff] WireGuard VPN Tunnel Config for alpha
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for alpha`**. A full configuration file is already staged at **`/etc/wireguard/wg-alpha.conf`**.
+Previous on-call escalated **WireGuard VPN Tunnel Config for alpha** (`NW121`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-alpha.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51820`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-alpha.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/wireguard/wg-alpha.conf`
+- **Goal:** Ensure **`ListenPort = 51820`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/wireguard/wg-alpha.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

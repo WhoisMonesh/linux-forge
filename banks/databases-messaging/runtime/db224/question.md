@@ -1,7 +1,10 @@
-# Kafka Broker Config: erp (kafka)
+# [Change Request] Kafka Broker Config: erp (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: erp (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/erp.properties`**.
+Production change ticket **CR-8142** requires bringing **`Kafka Broker Config: erp (kafka)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/erp.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kafka/configs/erp.properties`
+- **Required state:** Must enforce **`log.retention.hours=168`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kafka/configs/erp.properties` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: arch (zfs)
+# [Staging Promotion Blocker] ZFS Dataset Policy: arch (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: arch (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/arch.conf`**.
+Release automation paused promotion for **ZFS Dataset Policy: arch (zfs)** (`ST006`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/arch.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/zfs/conf.d/arch.conf`
+- **Validation check:** Expects **`tank/arch`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/zfs/conf.d/arch.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

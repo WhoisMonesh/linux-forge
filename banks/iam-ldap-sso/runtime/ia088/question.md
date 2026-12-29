@@ -1,7 +1,10 @@
-# Kerberos Realm Config: cron (krb5)
+# [SEV-2 Alert] Kerberos Realm Config: cron (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: cron (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/cron.conf`**.
+Automated health checks flagged **Kerberos Realm Config: cron (krb5)** (`IA088`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/cron.conf` and remediate the misconfigured/drifted setting so that it enforces **`CRON.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/krb5.conf.d/cron.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`CRON.INTERNAL`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/krb5.conf.d/cron.conf` and remediate the faulty directive so **`CRON.INTERNAL`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

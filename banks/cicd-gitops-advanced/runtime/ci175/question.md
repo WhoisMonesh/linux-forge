@@ -1,7 +1,10 @@
-# Argo CD Application CR for oasis
+# [Compliance Audit Finding] Argo CD Application CR for oasis
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for oasis`**. A full configuration file is already staged at **`/opt/gitops/argocd/oasis.yaml`**.
+Internal security & reliability review raised finding **AUD-3539** for **Argo CD Application CR for oasis**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/oasis.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: oasis`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/argocd/oasis.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: oasis`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/argocd/oasis.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

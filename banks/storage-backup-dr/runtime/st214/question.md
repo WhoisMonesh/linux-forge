@@ -1,7 +1,10 @@
-# Samba Share Block: db (smb)
+# [Change Request] Samba Share Block: db (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: db (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/db.conf`**.
+Production change ticket **CR-4659** requires bringing **`Samba Share Block: db (smb)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/db.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/samba/conf.d/db.conf`
+- **Required state:** Must enforce **`path = /srv/smb/db`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/samba/conf.d/db.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: cert (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: cert (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: cert (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/cert.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: cert (ch)** (`DA205`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/cert.sql` and remediate the misconfigured/drifted setting so that it enforces **`cert_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/cert.sql`
+- **Expected baseline:** **`cert_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/cert.sql` without replacing the entire file with a stub.
+- Restore **`cert_logs`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Kong Declarative Route: auto (kong)
+# [SEV-2 Alert] Kong Declarative Route: auto (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: auto (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/auto.yaml`**.
+Automated health checks flagged **Kong Declarative Route: auto (kong)** (`SE194`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/auto.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: auto-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/kong/routes/auto.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: auto-svc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/kong/routes/auto.yaml` and remediate the faulty directive so **`name: auto-svc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

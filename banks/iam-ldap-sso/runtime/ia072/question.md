@@ -1,7 +1,10 @@
-# Kerberos Realm Config: batch (krb5)
+# [Change Request] Kerberos Realm Config: batch (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: batch (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/batch.conf`**.
+Production change ticket **CR-6389** requires bringing **`Kerberos Realm Config: batch (krb5)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/batch.conf` and remediate the misconfigured/drifted setting so that it enforces **`BATCH.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/krb5.conf.d/batch.conf`
+- **Required state:** Must enforce **`BATCH.INTERNAL`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/krb5.conf.d/batch.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

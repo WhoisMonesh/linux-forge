@@ -1,7 +1,10 @@
-# Backstage Component YAML: calc (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: calc (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: calc (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/calc.yaml`**.
+Internal security & reliability review raised finding **AUD-5048** for **Backstage Component YAML: calc (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/calc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/calc.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-calc`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/calc.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

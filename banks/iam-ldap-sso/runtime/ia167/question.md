@@ -1,8 +1,10 @@
-# SSSD Domain Profile: git (sssd)
+# [Staging Promotion Blocker] SSSD Domain Profile: git (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: git (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/git.conf`**.
+Release automation paused promotion for **SSSD Domain Profile: git (sssd)** (`IA167`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/git.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/git.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/git.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/sssd/conf.d/git.conf`
+- **Validation check:** Expects **`[domain/git.internal]`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/sssd/conf.d/git.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

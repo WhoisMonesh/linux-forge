@@ -1,7 +1,10 @@
-# Ansible: Provision Swapfile Playbook
+# [SEV-2 Alert] Ansible: Provision Swapfile Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Provision Swapfile Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/setup-swap.yml`**.
+Automated health checks flagged **Ansible: Provision Swapfile Playbook** (`A060`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/setup-swap.yml` and remediate the misconfigured/drifted setting so that it enforces **`mkswap`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/ansible/playbooks/setup-swap.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`mkswap`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/ansible/playbooks/setup-swap.yml` and remediate the faulty directive so **`mkswap`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

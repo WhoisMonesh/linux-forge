@@ -1,7 +1,10 @@
-# TF Security Group: Vault API SG
+# [Staging Promotion Blocker] TF Security Group: Vault API SG
 
-Configuration drift was detected during routine verification for **`TF Security Group: Vault API SG`**. A full configuration file is already staged at **`/opt/terraform/security/sg_vault_api.tf`**.
+Release automation paused promotion for **TF Security Group: Vault API SG** (`T100`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/security/sg_vault_api.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 8200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/security/sg_vault_api.tf`
+- **Validation check:** Expects **`from_port = 8200`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/security/sg_vault_api.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

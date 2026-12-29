@@ -1,7 +1,10 @@
-# Flux Kustomization CR for granite
+# [On-Call Handoff] Flux Kustomization CR for granite
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for granite`**. A full configuration file is already staged at **`/opt/gitops/flux/granite.yaml`**.
+Previous on-call escalated **Flux Kustomization CR for granite** (`CI212`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/granite.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: granite`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/flux/granite.yaml`
+- **Goal:** Ensure **`name: granite`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/flux/granite.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

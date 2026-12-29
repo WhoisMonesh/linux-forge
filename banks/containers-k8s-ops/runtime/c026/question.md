@@ -1,7 +1,10 @@
-# Compose Stack Definition: api-redis
+# [SEV-2 Alert] Compose Stack Definition: api-redis
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: api-redis`**. A full configuration file is already staged at **`/opt/compose/api-redis/docker-compose.yml`**.
+Automated health checks flagged **Compose Stack Definition: api-redis** (`C026`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/api-redis/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`api-redis:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/compose/api-redis/docker-compose.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`api-redis:`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/compose/api-redis/docker-compose.yml` and remediate the faulty directive so **`api-redis:`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

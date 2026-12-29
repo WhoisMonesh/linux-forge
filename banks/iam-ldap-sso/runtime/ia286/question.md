@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: flag (pam)
+# [Change Request] PAM Policy Drop-In: flag (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: flag (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-flag`**.
+Production change ticket **CR-1569** requires bringing **`PAM Policy Drop-In: flag (pam)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-flag` and remediate the misconfigured/drifted setting so that it enforces **`service: flag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pam.d/custom-flag`
+- **Required state:** Must enforce **`service: flag`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pam.d/custom-flag` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

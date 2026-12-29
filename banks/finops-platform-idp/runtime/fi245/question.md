@@ -1,7 +1,10 @@
-# Karpenter NodePool: mail (karpenter)
+# [Post-Deploy Regression] Karpenter NodePool: mail (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: mail (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/mail.yaml`**.
+Following the latest release window, canary verification caught a regression on **Karpenter NodePool: mail (karpenter)** (`FI245`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/mail.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-mail`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/karpenter/mail.yaml`
+- **Expected baseline:** **`name: pool-mail`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/karpenter/mail.yaml` without replacing the entire file with a stub.
+- Restore **`name: pool-mail`** and confirm the configuration parses cleanly.

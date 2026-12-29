@@ -1,7 +1,10 @@
-# K8s Deployment: orders
+# [Staging Promotion Blocker] K8s Deployment: orders
 
-Configuration drift was detected during routine verification for **`K8s Deployment: orders`**. A full configuration file is already staged at **`/opt/k8s/deployment-orders.yaml`**.
+Release automation paused promotion for **K8s Deployment: orders** (`C052`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/deployment-orders.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Deployment`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/k8s/deployment-orders.yaml`
+- **Validation check:** Expects **`kind: Deployment`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/k8s/deployment-orders.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

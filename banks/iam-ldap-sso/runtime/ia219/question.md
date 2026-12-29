@@ -1,7 +1,10 @@
-# OIDC Client Spec: evt (oidc)
+# [Post-Deploy Regression] OIDC Client Spec: evt (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: evt (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/evt.json`**.
+Following the latest release window, canary verification caught a regression on **OIDC Client Spec: evt (oidc)** (`IA219`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/evt.json` and remediate the misconfigured/drifted setting so that it enforces **`evt-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keycloak/clients/evt.json`
+- **Expected baseline:** **`evt-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keycloak/clients/evt.json` without replacing the entire file with a stub.
+- Restore **`evt-app`** and confirm the configuration parses cleanly.

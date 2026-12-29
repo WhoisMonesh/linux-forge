@@ -1,7 +1,10 @@
-# Compose Stack Definition: keycloak-pg
+# [Post-Deploy Regression] Compose Stack Definition: keycloak-pg
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: keycloak-pg`**. A full configuration file is already staged at **`/opt/compose/keycloak-pg/docker-compose.yml`**.
+Following the latest release window, canary verification caught a regression on **Compose Stack Definition: keycloak-pg** (`C040`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/keycloak-pg/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`keycloak-pg:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/compose/keycloak-pg/docker-compose.yml`
+- **Expected baseline:** **`keycloak-pg:`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/compose/keycloak-pg/docker-compose.yml` without replacing the entire file with a stub.
+- Restore **`keycloak-pg:`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: file (gameday)
+# [Staging Promotion Blocker] DR Game-Day Checklist: file (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: file (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/file.md`**.
+Release automation paused promotion for **DR Game-Day Checklist: file (gameday)** (`SR284`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/file.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/gameday/file.md`
+- **Validation check:** Expects **`Game Day: file`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/gameday/file.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

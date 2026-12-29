@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: booking (mysql)
+# [Compliance Audit Finding] MySQL/MariaDB Tuning: booking (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: booking (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/booking.cnf`**.
+Internal security & reliability review raised finding **AUD-4198** for **MySQL/MariaDB Tuning: booking (mysql)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/booking.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# booking`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mysql/mysql.conf.d/booking.cnf`
+- **Control requirement:** Configuration must explicitly enforce **`# booking`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mysql/mysql.conf.d/booking.cnf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

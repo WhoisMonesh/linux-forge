@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for kernel
+# [SEV-2 Alert] WireGuard VPN Tunnel Config for kernel
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for kernel`**. A full configuration file is already staged at **`/etc/wireguard/wg-kernel.conf`**.
+Automated health checks flagged **WireGuard VPN Tunnel Config for kernel** (`NW159`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-kernel.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51858`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-kernel.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/wireguard/wg-kernel.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`ListenPort = 51858`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/wireguard/wg-kernel.conf` and remediate the faulty directive so **`ListenPort = 51858`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

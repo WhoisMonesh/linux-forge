@@ -1,7 +1,10 @@
-# nftables Firewall Table for oasis
+# [Change Request] nftables Firewall Table for oasis
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for oasis`**. A full configuration file is already staged at **`/etc/nftables.d/oasis.nft`**.
+Production change ticket **CR-6259** requires bringing **`nftables Firewall Table for oasis`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/oasis.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet oasis_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/nftables.d/oasis.nft`
+- **Required state:** Must enforce **`table inet oasis_filter`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/nftables.d/oasis.nft` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

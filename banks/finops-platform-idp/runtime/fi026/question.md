@@ -1,7 +1,10 @@
-# Backstage Component YAML: cron (backstage)
+# [SEV-2 Alert] Backstage Component YAML: cron (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: cron (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/cron.yaml`**.
+Automated health checks flagged **Backstage Component YAML: cron (backstage)** (`FI026`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/cron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/backstage/cron.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`owner: team-cron`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/backstage/cron.yaml` and remediate the faulty directive so **`owner: team-cron`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

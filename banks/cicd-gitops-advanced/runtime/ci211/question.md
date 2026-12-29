@@ -1,7 +1,10 @@
-# Flux Kustomization CR for glide
+# [Post-Deploy Regression] Flux Kustomization CR for glide
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for glide`**. A full configuration file is already staged at **`/opt/gitops/flux/glide.yaml`**.
+Following the latest release window, canary verification caught a regression on **Flux Kustomization CR for glide** (`CI211`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/glide.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: glide`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/flux/glide.yaml`
+- **Expected baseline:** **`name: glide`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/flux/glide.yaml` without replacing the entire file with a stub.
+- Restore **`name: glide`** and confirm the configuration parses cleanly.

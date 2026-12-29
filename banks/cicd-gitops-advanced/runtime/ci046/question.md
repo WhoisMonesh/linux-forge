@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for matrix
+# [Post-Deploy Regression] GitLab CI Pipeline for matrix
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for matrix`**. A full configuration file is already staged at **`/opt/gitops/gitlab/matrix/.gitlab-ci.yml`**.
+Following the latest release window, canary verification caught a regression on **GitLab CI Pipeline for matrix** (`CI046`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/matrix/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_matrix:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/gitlab/matrix/.gitlab-ci.yml`
+- **Expected baseline:** **`test_matrix:`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/gitlab/matrix/.gitlab-ci.yml` without replacing the entire file with a stub.
+- Restore **`test_matrix:`** and confirm the configuration parses cleanly.

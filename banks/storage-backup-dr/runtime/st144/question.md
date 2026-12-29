@@ -1,7 +1,10 @@
-# NFS Export Definition: chat (nfs)
+# [Staging Promotion Blocker] NFS Export Definition: chat (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: chat (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/chat.exports`**.
+Release automation paused promotion for **NFS Export Definition: chat (nfs)** (`ST144`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/chat.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/chat`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/exports.d/chat.exports`
+- **Validation check:** Expects **`/srv/nfs/chat`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/exports.d/chat.exports` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

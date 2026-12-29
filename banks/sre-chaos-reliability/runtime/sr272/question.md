@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: core (gameday)
+# [Change Request] DR Game-Day Checklist: core (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: core (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/core.md`**.
+Production change ticket **CR-3532** requires bringing **`DR Game-Day Checklist: core (gameday)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/core.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/gameday/core.md`
+- **Required state:** Must enforce **`Game Day: core`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/gameday/core.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for nexus.internal
+# [Compliance Audit Finding] BIND9 DNS Zone File for nexus.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for nexus.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.nexus.internal`**.
+Internal security & reliability review raised finding **AUD-8743** for **BIND9 DNS Zone File for nexus.internal**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.nexus.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.51.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/bind/zones/db.nexus.internal`
+- **Control requirement:** Configuration must explicitly enforce **`10.50.51.10`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/bind/zones/db.nexus.internal`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: files (pm2)
+# [Change Request] PM2 Node Cluster Config: files (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: files (pm2)`**. A full configuration file is already staged at **`/etc/pm2/files.json`**.
+Production change ticket **CR-9941** requires bringing **`PM2 Node Cluster Config: files (pm2)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/files.json` and remediate the misconfigured/drifted setting so that it enforces **`8728`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pm2/files.json`
+- **Required state:** Must enforce **`8728`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pm2/files.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

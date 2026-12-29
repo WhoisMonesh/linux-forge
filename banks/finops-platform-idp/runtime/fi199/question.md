@@ -1,7 +1,10 @@
-# Karpenter NodePool: boot (karpenter)
+# [Change Request] Karpenter NodePool: boot (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: boot (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/boot.yaml`**.
+Production change ticket **CR-5377** requires bringing **`Karpenter NodePool: boot (karpenter)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/boot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/karpenter/boot.yaml`
+- **Required state:** Must enforce **`name: pool-boot`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/karpenter/boot.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

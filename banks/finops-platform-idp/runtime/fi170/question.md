@@ -1,7 +1,10 @@
-# KEDA ScaledObject: gw (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: gw (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: gw (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/gw.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: gw (keda)** (`FI170`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/gw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gw-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/gw.yaml`
+- **Expected baseline:** **`name: gw-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/gw.yaml` without replacing the entire file with a stub.
+- Restore **`name: gw-scale`** and confirm the configuration parses cleanly.

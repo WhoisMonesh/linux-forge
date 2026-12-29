@@ -1,7 +1,10 @@
-# FinOps Budget Policy: edge (finops)
+# [Staging Promotion Blocker] FinOps Budget Policy: edge (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: edge (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/edge.yaml`**.
+Release automation paused promotion for **FinOps Budget Policy: edge (finops)** (`FI279`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/finops/edge.yaml`
+- **Validation check:** Expects **`team: edge`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/finops/edge.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

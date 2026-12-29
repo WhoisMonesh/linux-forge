@@ -1,7 +1,10 @@
-# nftables Firewall Table for atlas
+# [Change Request] nftables Firewall Table for atlas
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for atlas`**. A full configuration file is already staged at **`/etc/nftables.d/atlas.nft`**.
+Production change ticket **CR-4549** requires bringing **`nftables Firewall Table for atlas`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/atlas.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet atlas_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/nftables.d/atlas.nft`
+- **Required state:** Must enforce **`table inet atlas_filter`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/nftables.d/atlas.nft` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

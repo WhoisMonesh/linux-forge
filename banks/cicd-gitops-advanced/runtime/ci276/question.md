@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for iron
+# [Staging Promotion Blocker] Trivy Security Gate Config for iron
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for iron`**. A full configuration file is already staged at **`/opt/gitops/trivy/iron.yaml`**.
+Release automation paused promotion for **Trivy Security Gate Config for iron** (`CI276`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/iron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: iron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/trivy/iron.yaml`
+- **Validation check:** Expects **`scan target: iron`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/trivy/iron.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

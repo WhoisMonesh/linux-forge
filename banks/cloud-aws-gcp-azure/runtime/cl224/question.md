@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for lens
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for lens
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for lens`**. A full configuration file is already staged at **`/opt/cloud/azure/lens.bicep`**.
+Internal security & reliability review raised finding **AUD-4176** for **Azure ARM/Bicep Storage Spec for lens**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/lens.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stglenslf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/lens.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stglenslf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/lens.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

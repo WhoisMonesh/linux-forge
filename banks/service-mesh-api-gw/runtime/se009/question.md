@@ -1,7 +1,10 @@
-# Istio VirtualService: bak (istio)
+# [SEV-2 Alert] Istio VirtualService: bak (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: bak (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-bak.yaml`**.
+Automated health checks flagged **Istio VirtualService: bak (istio)** (`SE009`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`bak.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/mesh/istio/vs-bak.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`bak.svc.cluster.local`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/mesh/istio/vs-bak.yaml` and remediate the faulty directive so **`bak.svc.cluster.local`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

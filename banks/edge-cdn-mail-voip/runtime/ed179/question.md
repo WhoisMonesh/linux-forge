@@ -1,7 +1,10 @@
-# Squid ACL Policy: job (squid)
+# [Post-Deploy Regression] Squid ACL Policy: job (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: job (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/job.conf`**.
+Following the latest release window, canary verification caught a regression on **Squid ACL Policy: job (squid)** (`ED179`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/job.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_job`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/squid/conf.d/job.conf`
+- **Expected baseline:** **`allow_job`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/squid/conf.d/job.conf` without replacing the entire file with a stub.
+- Restore **`allow_job`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for beta.local
+# [SEV-2 Alert] CoreDNS Corefile Block for beta.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for beta.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/beta.corefile`**.
+Automated health checks flagged **CoreDNS Corefile Block for beta.local** (`NW062`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/beta.corefile` and remediate the misconfigured/drifted setting so that it enforces **`beta.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/coredns/conf.d/beta.corefile`
+- **Symptom:** Service compliance verification failed because the expected setting **`beta.local:53`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/coredns/conf.d/beta.corefile` and remediate the faulty directive so **`beta.local:53`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

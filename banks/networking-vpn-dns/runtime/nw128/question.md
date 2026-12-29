@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for omega
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for omega
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for omega`**. A full configuration file is already staged at **`/etc/wireguard/wg-omega.conf`**.
+Internal security & reliability review raised finding **AUD-4436** for **WireGuard VPN Tunnel Config for omega**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-omega.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51827`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-omega.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-omega.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51827`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-omega.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

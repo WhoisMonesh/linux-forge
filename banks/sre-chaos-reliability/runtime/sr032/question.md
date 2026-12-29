@@ -1,7 +1,10 @@
-# PodChaos Experiment: etl (chaos)
+# [SEV-2 Alert] PodChaos Experiment: etl (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: etl (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/etl.yaml`**.
+Automated health checks flagged **PodChaos Experiment: etl (chaos)** (`SR032`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-etl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/chaos/pod/etl.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: kill-etl`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/chaos/pod/etl.yaml` and remediate the faulty directive so **`name: kill-etl`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

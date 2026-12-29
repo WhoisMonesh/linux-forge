@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: fw (ldap)
+# [Compliance Audit Finding] LDAP OU/User LDIF: fw (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: fw (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/fw.ldif`**.
+Internal security & reliability review raised finding **AUD-4960** for **LDAP OU/User LDIF: fw (ldap)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/fw.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=fw,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/ldap/ldif/fw.ldif`
+- **Control requirement:** Configuration must explicitly enforce **`uid=fw,ou=users`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/ldap/ldif/fw.ldif`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

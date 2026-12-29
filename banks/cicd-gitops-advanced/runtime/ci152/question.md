@@ -1,7 +1,10 @@
-# Argo CD Application CR for granite
+# [Post-Deploy Regression] Argo CD Application CR for granite
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for granite`**. A full configuration file is already staged at **`/opt/gitops/argocd/granite.yaml`**.
+Following the latest release window, canary verification caught a regression on **Argo CD Application CR for granite** (`CI152`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/granite.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: granite`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/argocd/granite.yaml`
+- **Expected baseline:** **`name: granite`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/argocd/granite.yaml` without replacing the entire file with a stub.
+- Restore **`name: granite`** and confirm the configuration parses cleanly.

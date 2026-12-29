@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for cloud-logs
+# [Staging Promotion Blocker] AWS S3 Lifecycle Policy for cloud-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for cloud-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/cloud-lifecycle.json`**.
+Release automation paused promotion for **AWS S3 Lifecycle Policy for cloud-logs** (`CL076`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/cloud-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-cloud`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/aws/s3/cloud-lifecycle.json`
+- **Validation check:** Expects **`expire-cloud`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/aws/s3/cloud-lifecycle.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for bridge
+# [Staging Promotion Blocker] WireGuard VPN Tunnel Config for bridge
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for bridge`**. A full configuration file is already staged at **`/etc/wireguard/wg-bridge.conf`**.
+Release automation paused promotion for **WireGuard VPN Tunnel Config for bridge** (`NW132`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-bridge.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51831`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-bridge.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/wireguard/wg-bridge.conf`
+- **Validation check:** Expects **`ListenPort = 51831`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/wireguard/wg-bridge.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

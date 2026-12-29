@@ -1,7 +1,10 @@
-# NFS Export Definition: app (nfs)
+# [Compliance Audit Finding] NFS Export Definition: app (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: app (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/app.exports`**.
+Internal security & reliability review raised finding **AUD-1577** for **NFS Export Definition: app (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/app.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/app.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/app`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/app.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

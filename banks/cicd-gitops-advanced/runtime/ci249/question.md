@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for apex
+# [SEV-2 Alert] Trivy Security Gate Config for apex
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for apex`**. A full configuration file is already staged at **`/opt/gitops/trivy/apex.yaml`**.
+Automated health checks flagged **Trivy Security Gate Config for apex** (`CI249`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/apex.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: apex`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/trivy/apex.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`scan target: apex`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/trivy/apex.yaml` and remediate the faulty directive so **`scan target: apex`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

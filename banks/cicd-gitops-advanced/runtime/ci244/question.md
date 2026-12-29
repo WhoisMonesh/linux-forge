@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for delta
+# [Compliance Audit Finding] Trivy Security Gate Config for delta
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for delta`**. A full configuration file is already staged at **`/opt/gitops/trivy/delta.yaml`**.
+Internal security & reliability review raised finding **AUD-9085** for **Trivy Security Gate Config for delta**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/delta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: delta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/trivy/delta.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`scan target: delta`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/trivy/delta.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: cart (pam)
+# [Change Request] PAM Policy Drop-In: cart (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: cart (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-cart`**.
+Production change ticket **CR-6034** requires bringing **`PAM Policy Drop-In: cart (pam)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-cart` and remediate the misconfigured/drifted setting so that it enforces **`service: cart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pam.d/custom-cart`
+- **Required state:** Must enforce **`service: cart`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pam.d/custom-cart` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

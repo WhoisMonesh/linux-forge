@@ -1,7 +1,10 @@
-# Argo CD Application CR for legacy
+# [SEV-2 Alert] Argo CD Application CR for legacy
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for legacy`**. A full configuration file is already staged at **`/opt/gitops/argocd/legacy.yaml`**.
+Automated health checks flagged **Argo CD Application CR for legacy** (`CI163`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/legacy.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: legacy`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/argocd/legacy.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: legacy`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/argocd/legacy.yaml` and remediate the faulty directive so **`name: legacy`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

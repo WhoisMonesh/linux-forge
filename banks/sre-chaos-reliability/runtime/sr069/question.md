@@ -1,7 +1,10 @@
-# k6 Performance Script: auth (k6)
+# [Compliance Audit Finding] k6 Performance Script: auth (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: auth (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/auth.js`**.
+Internal security & reliability review raised finding **AUD-2999** for **k6 Performance Script: auth (k6)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/auth.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/auth`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/loadtest/k6/auth.js`
+- **Control requirement:** Configuration must explicitly enforce **`http://localhost/auth`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/loadtest/k6/auth.js`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

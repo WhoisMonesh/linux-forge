@@ -1,8 +1,10 @@
-# SSSD Domain Profile: ci (sssd)
+# [Change Request] SSSD Domain Profile: ci (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: ci (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/ci.conf`**.
+Production change ticket **CR-2103** requires bringing **`SSSD Domain Profile: ci (sssd)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/ci.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/ci.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/ci.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/sssd/conf.d/ci.conf`
+- **Required state:** Must enforce **`[domain/ci.internal]`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/sssd/conf.d/ci.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

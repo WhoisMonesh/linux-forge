@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: adm (dovecot)
+# [Compliance Audit Finding] Dovecot Mailbox Config: adm (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: adm (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-adm.conf`**.
+Internal security & reliability review raised finding **AUD-6764** for **Dovecot Mailbox Config: adm (dovecot)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-adm.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/dovecot/conf.d/90-adm.conf`
+- **Control requirement:** Configuration must explicitly enforce **`namespace adm`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/dovecot/conf.d/90-adm.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Envoy Cluster Config: inv (envoy)
+# [Staging Promotion Blocker] Envoy Cluster Config: inv (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: inv (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/inv.yaml`**.
+Release automation paused promotion for **Envoy Cluster Config: inv (envoy)** (`SE178`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/inv.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: inv_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/envoy/clusters/inv.yaml`
+- **Validation check:** Expects **`name: inv_cluster`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/envoy/clusters/inv.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

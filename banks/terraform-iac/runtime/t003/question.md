@@ -1,7 +1,12 @@
-# Terraform Resource: aws_subnet.private_a
+# [Compliance Audit Finding] Terraform Resource: aws_subnet.private_a
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_subnet.private_a`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_subnet_private_a.tf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_subnet_private_a.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_subnet" "private_a"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Internal security & reliability review raised finding **AUD-4255** for **Terraform Resource: aws_subnet.private_a**.
+
+- **Evidence path:** `/opt/terraform/resources/aws_subnet_private_a.tf`
+- **Control requirement:** Configuration must explicitly enforce **`resource "aws_subnet" "private_a"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/resources/aws_subnet_private_a.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

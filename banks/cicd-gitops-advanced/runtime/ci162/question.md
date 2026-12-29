@@ -1,7 +1,10 @@
-# Argo CD Application CR for lattice
+# [Post-Deploy Regression] Argo CD Application CR for lattice
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for lattice`**. A full configuration file is already staged at **`/opt/gitops/argocd/lattice.yaml`**.
+Following the latest release window, canary verification caught a regression on **Argo CD Application CR for lattice** (`CI162`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/lattice.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: lattice`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/argocd/lattice.yaml`
+- **Expected baseline:** **`name: lattice`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/argocd/lattice.yaml` without replacing the entire file with a stub.
+- Restore **`name: lattice`** and confirm the configuration parses cleanly.

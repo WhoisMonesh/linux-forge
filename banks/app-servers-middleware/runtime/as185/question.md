@@ -1,7 +1,10 @@
-# uWSGI App Config: events (uwsgi)
+# [Post-Deploy Regression] uWSGI App Config: events (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: events (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/events.ini`**.
+Following the latest release window, canary verification caught a regression on **uWSGI App Config: events (uwsgi)** (`AS185`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/events.ini` and remediate the misconfigured/drifted setting so that it enforces **`8685`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/uwsgi/apps-available/events.ini`
+- **Expected baseline:** **`8685`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/uwsgi/apps-available/events.ini` without replacing the entire file with a stub.
+- Restore **`8685`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Envoy Cluster Config: geo (envoy)
+# [Change Request] Envoy Cluster Config: geo (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: geo (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/geo.yaml`**.
+Production change ticket **CR-4083** requires bringing **`Envoy Cluster Config: geo (envoy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/geo.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: geo_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/envoy/clusters/geo.yaml`
+- **Required state:** Must enforce **`name: geo_cluster`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/envoy/clusters/geo.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

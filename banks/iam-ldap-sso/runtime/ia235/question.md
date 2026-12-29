@@ -1,7 +1,10 @@
-# OIDC Client Spec: hr (oidc)
+# [Change Request] OIDC Client Spec: hr (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: hr (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/hr.json`**.
+Production change ticket **CR-3147** requires bringing **`OIDC Client Spec: hr (oidc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/hr.json` and remediate the misconfigured/drifted setting so that it enforces **`hr-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keycloak/clients/hr.json`
+- **Required state:** Must enforce **`hr-app`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keycloak/clients/hr.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

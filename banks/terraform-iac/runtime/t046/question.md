@@ -1,7 +1,10 @@
-# Terraform Variable: log_retention_days (number)
+# [SEV-2 Alert] Terraform Variable: log_retention_days (number)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: log_retention_days (number)`**. A full configuration file is already staged at **`/opt/terraform/vars/log_retention_days.tf`**.
+Automated health checks flagged **Terraform Variable: log_retention_days (number)** (`T046`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/log_retention_days.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "log_retention_days"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/terraform/vars/log_retention_days.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`variable "log_retention_days"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/vars/log_retention_days.tf` and remediate the faulty directive so **`variable "log_retention_days"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

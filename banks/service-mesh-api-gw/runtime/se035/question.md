@@ -1,7 +1,10 @@
-# Istio VirtualService: fed (istio)
+# [Post-Deploy Regression] Istio VirtualService: fed (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: fed (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-fed.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: fed (istio)** (`SE035`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-fed.yaml` and remediate the misconfigured/drifted setting so that it enforces **`fed.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-fed.yaml`
+- **Expected baseline:** **`fed.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-fed.yaml` without replacing the entire file with a stub.
+- Restore **`fed.svc.cluster.local`** and confirm the configuration parses cleanly.

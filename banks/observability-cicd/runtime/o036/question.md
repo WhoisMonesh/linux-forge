@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: auth-events
+# [Change Request] Loki Log Shipper Pipeline: auth-events
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: auth-events`**. A full configuration file is already staged at **`/opt/logging/auth-events.yml`**.
+Production change ticket **CR-8879** requires bringing **`Loki Log Shipper Pipeline: auth-events`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/auth-events.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: auth-events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/logging/auth-events.yml`
+- **Required state:** Must enforce **`name: auth-events`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/logging/auth-events.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

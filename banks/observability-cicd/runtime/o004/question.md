@@ -1,7 +1,12 @@
-# Prometheus Alert Rule: InodeExhaustion
+# [Staging Promotion Blocker] Prometheus Alert Rule: InodeExhaustion
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: InodeExhaustion`**. A full configuration file is already staged at **`/opt/prometheus/alerts/InodeExhaustion.yml`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/InodeExhaustion.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: InodeExhaustion`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Release automation paused promotion for **Prometheus Alert Rule: InodeExhaustion** (`O004`) due to a configuration mismatch.
+
+- **Blocked artifact:** `/opt/prometheus/alerts/InodeExhaustion.yml`
+- **Validation check:** Expects **`alert: InodeExhaustion`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/prometheus/alerts/InodeExhaustion.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

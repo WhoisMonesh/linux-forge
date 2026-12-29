@@ -1,7 +1,10 @@
-# Debezium Connector JSON: grpc (cdc)
+# [SEV-2 Alert] Debezium Connector JSON: grpc (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: grpc (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/grpc.json`**.
+Automated health checks flagged **Debezium Connector JSON: grpc (cdc)** (`DA293`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/grpc.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/debezium/grpc.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`cdc-grpc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/debezium/grpc.json` and remediate the faulty directive so **`cdc-grpc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

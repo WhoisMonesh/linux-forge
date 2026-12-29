@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: reload ufw
+# [SEV-2 Alert] Idempotent Ansible Handler: reload ufw
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: reload ufw`**. A full configuration file is already staged at **`/opt/ansible/handlers/reload_ufw.yml`**.
+Automated health checks flagged **Idempotent Ansible Handler: reload ufw** (`A102`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/reload_ufw.yml` and remediate the misconfigured/drifted setting so that it enforces **`reload ufw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/ansible/handlers/reload_ufw.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`reload ufw`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/ansible/handlers/reload_ufw.yml` and remediate the faulty directive so **`reload ufw`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

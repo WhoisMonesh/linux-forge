@@ -1,7 +1,10 @@
-# Flux Kustomization CR for cloud
+# [Change Request] Flux Kustomization CR for cloud
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for cloud`**. A full configuration file is already staged at **`/opt/gitops/flux/cloud.yaml`**.
+Production change ticket **CR-1383** requires bringing **`Flux Kustomization CR for cloud`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/cloud.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cloud`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/flux/cloud.yaml`
+- **Required state:** Must enforce **`name: cloud`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/flux/cloud.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

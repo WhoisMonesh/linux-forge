@@ -1,7 +1,10 @@
-# FinOps Budget Policy: map (finops)
+# [Change Request] FinOps Budget Policy: map (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: map (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/map.yaml`**.
+Production change ticket **CR-9892** requires bringing **`FinOps Budget Policy: map (finops)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/finops/map.yaml`
+- **Required state:** Must enforce **`team: map`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/finops/map.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

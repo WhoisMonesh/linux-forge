@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for beta
+# [Change Request] WireGuard VPN Tunnel Config for beta
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for beta`**. A full configuration file is already staged at **`/etc/wireguard/wg-beta.conf`**.
+Production change ticket **CR-6226** requires bringing **`WireGuard VPN Tunnel Config for beta`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-beta.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51821`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-beta.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/wireguard/wg-beta.conf`
+- **Required state:** Must enforce **`ListenPort = 51821`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/wireguard/wg-beta.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

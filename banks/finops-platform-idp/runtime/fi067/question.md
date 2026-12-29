@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: app (xplane)
+# [Compliance Audit Finding] Crossplane Resource Claim: app (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: app (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/app.yaml`**.
+Internal security & reliability review raised finding **AUD-7256** for **Crossplane Resource Claim: app (xplane)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/app.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: app-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/crossplane/app.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: app-db`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/crossplane/app.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

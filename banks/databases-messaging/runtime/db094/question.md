@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: invoice (mysql)
+# [Compliance Audit Finding] MySQL/MariaDB Tuning: invoice (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: invoice (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/invoice.cnf`**.
+Internal security & reliability review raised finding **AUD-7597** for **MySQL/MariaDB Tuning: invoice (mysql)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/invoice.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# invoice`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mysql/mysql.conf.d/invoice.cnf`
+- **Control requirement:** Configuration must explicitly enforce **`# invoice`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mysql/mysql.conf.d/invoice.cnf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

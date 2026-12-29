@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: perf-k6
+# [Staging Promotion Blocker] GitHub Actions Workflow: perf-k6
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: perf-k6`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/perf-k6.yml`**.
+Release automation paused promotion for **GitHub Actions Workflow: perf-k6** (`O062`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/perf-k6.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: perf-k6`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cicd/.github/workflows/perf-k6.yml`
+- **Validation check:** Expects **`name: perf-k6`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cicd/.github/workflows/perf-k6.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: catalog (mysql)
+# [Post-Deploy Regression] MySQL/MariaDB Tuning: catalog (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: catalog (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/catalog.cnf`**.
+Following the latest release window, canary verification caught a regression on **MySQL/MariaDB Tuning: catalog (mysql)** (`DB062`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/catalog.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# catalog`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mysql/mysql.conf.d/catalog.cnf`
+- **Expected baseline:** **`# catalog`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mysql/mysql.conf.d/catalog.cnf` without replacing the entire file with a stub.
+- Restore **`# catalog`** and confirm the configuration parses cleanly.

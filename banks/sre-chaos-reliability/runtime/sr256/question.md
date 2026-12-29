@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: auto (gameday)
+# [Post-Deploy Regression] DR Game-Day Checklist: auto (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: auto (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/auto.md`**.
+Following the latest release window, canary verification caught a regression on **DR Game-Day Checklist: auto (gameday)** (`SR256`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/auto.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/gameday/auto.md`
+- **Expected baseline:** **`Game Day: auto`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/gameday/auto.md` without replacing the entire file with a stub.
+- Restore **`Game Day: auto`** and confirm the configuration parses cleanly.

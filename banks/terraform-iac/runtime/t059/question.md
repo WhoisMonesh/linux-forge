@@ -1,7 +1,10 @@
-# Terraform Variable: dns_ttl (number)
+# [Compliance Audit Finding] Terraform Variable: dns_ttl (number)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: dns_ttl (number)`**. A full configuration file is already staged at **`/opt/terraform/vars/dns_ttl.tf`**.
+Internal security & reliability review raised finding **AUD-8586** for **Terraform Variable: dns_ttl (number)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/dns_ttl.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "dns_ttl"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/vars/dns_ttl.tf`
+- **Control requirement:** Configuration must explicitly enforce **`variable "dns_ttl"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/vars/dns_ttl.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

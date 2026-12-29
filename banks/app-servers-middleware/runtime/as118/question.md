@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: helpdesk (caddy)
+# [Post-Deploy Regression] Caddy Reverse Proxy: helpdesk (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: helpdesk (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/helpdesk.caddy`**.
+Following the latest release window, canary verification caught a regression on **Caddy Reverse Proxy: helpdesk (caddy)** (`AS118`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/helpdesk.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8618`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/caddy/sites/helpdesk.caddy`
+- **Expected baseline:** **`8618`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/caddy/sites/helpdesk.caddy` without replacing the entire file with a stub.
+- Restore **`8618`** and confirm the configuration parses cleanly.

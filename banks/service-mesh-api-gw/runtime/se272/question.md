@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: core (apisix)
+# [Change Request] APISIX Upstream Spec: core (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: core (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/core.yaml`**.
+Production change ticket **CR-7679** requires bringing **`APISIX Upstream Spec: core (apisix)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/core.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: core-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/apisix/upstreams/core.yaml`
+- **Required state:** Must enforce **`id: core-up`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/apisix/upstreams/core.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

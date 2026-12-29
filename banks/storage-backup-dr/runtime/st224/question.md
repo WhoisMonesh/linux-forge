@@ -1,7 +1,10 @@
-# Samba Share Block: flag (smb)
+# [Change Request] Samba Share Block: flag (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: flag (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/flag.conf`**.
+Production change ticket **CR-8322** requires bringing **`Samba Share Block: flag (smb)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/flag.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/flag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/samba/conf.d/flag.conf`
+- **Required state:** Must enforce **`path = /srv/smb/flag`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/samba/conf.d/flag.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

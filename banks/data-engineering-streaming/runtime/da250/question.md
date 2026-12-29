@@ -1,7 +1,10 @@
-# Debezium Connector JSON: adm (cdc)
+# [Change Request] Debezium Connector JSON: adm (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: adm (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/adm.json`**.
+Production change ticket **CR-4777** requires bringing **`Debezium Connector JSON: adm (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/adm.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/adm.json`
+- **Required state:** Must enforce **`cdc-adm`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/adm.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

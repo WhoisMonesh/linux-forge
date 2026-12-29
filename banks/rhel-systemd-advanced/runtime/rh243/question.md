@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: kiosk (tmpfiles)
+# [Staging Promotion Blocker] tmpfiles.d Cleanup Spec: kiosk (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: kiosk (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/kiosk.conf`**.
+Release automation paused promotion for **tmpfiles.d Cleanup Spec: kiosk (tmpfiles)** (`RH243`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/tmpfiles.d/kiosk.conf`
+- **Validation check:** Expects **`/run/kiosk`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/tmpfiles.d/kiosk.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

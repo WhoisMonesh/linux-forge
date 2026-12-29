@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: fed (dovecot)
+# [Post-Deploy Regression] Dovecot Mailbox Config: fed (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: fed (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-fed.conf`**.
+Following the latest release window, canary verification caught a regression on **Dovecot Mailbox Config: fed (dovecot)** (`ED097`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-fed.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/dovecot/conf.d/90-fed.conf`
+- **Expected baseline:** **`namespace fed`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/dovecot/conf.d/90-fed.conf` without replacing the entire file with a stub.
+- Restore **`namespace fed`** and confirm the configuration parses cleanly.

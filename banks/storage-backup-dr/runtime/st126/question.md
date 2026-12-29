@@ -1,7 +1,10 @@
-# NFS Export Definition: adm (nfs)
+# [Post-Deploy Regression] NFS Export Definition: adm (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: adm (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/adm.exports`**.
+Following the latest release window, canary verification caught a regression on **NFS Export Definition: adm (nfs)** (`ST126`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/adm.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/adm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/exports.d/adm.exports`
+- **Expected baseline:** **`/srv/nfs/adm`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/exports.d/adm.exports` without replacing the entire file with a stub.
+- Restore **`/srv/nfs/adm`** and confirm the configuration parses cleanly.

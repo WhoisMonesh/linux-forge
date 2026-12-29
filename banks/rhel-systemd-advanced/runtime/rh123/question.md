@@ -1,7 +1,10 @@
-# Systemd .path Unit: mesh (path)
+# [Compliance Audit Finding] Systemd .path Unit: mesh (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: mesh (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-mesh.path`**.
+Internal security & reliability review raised finding **AUD-6218** for **Systemd .path Unit: mesh (path)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-mesh.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/watch-mesh.path`
+- **Control requirement:** Configuration must explicitly enforce **`PathChanged=/opt/watch/mesh`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/watch-mesh.path`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

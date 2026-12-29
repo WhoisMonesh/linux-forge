@@ -1,7 +1,10 @@
-# Postfix Transport Map: exp (postfix)
+# [Post-Deploy Regression] Postfix Transport Map: exp (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: exp (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/exp.cf`**.
+Following the latest release window, canary verification caught a regression on **Postfix Transport Map: exp (postfix)** (`ED034`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/exp.cf` and remediate the misconfigured/drifted setting so that it enforces **`exp.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/postfix/maps/exp.cf`
+- **Expected baseline:** **`exp.corp.internal`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/postfix/maps/exp.cf` without replacing the entire file with a stub.
+- Restore **`exp.corp.internal`** and confirm the configuration parses cleanly.

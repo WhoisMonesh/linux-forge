@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: cdn (traefik)
+# [Change Request] Traefik Dynamic Router: cdn (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: cdn (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/cdn.yml`**.
+Production change ticket **CR-9738** requires bringing **`Traefik Dynamic Router: cdn (traefik)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/cdn.yml` and remediate the misconfigured/drifted setting so that it enforces **`8553`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/traefik/dynamic/cdn.yml`
+- **Required state:** Must enforce **`8553`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/traefik/dynamic/cdn.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

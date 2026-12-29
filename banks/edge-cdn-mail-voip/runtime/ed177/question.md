@@ -1,7 +1,10 @@
-# Squid ACL Policy: ing (squid)
+# [Staging Promotion Blocker] Squid ACL Policy: ing (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: ing (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/ing.conf`**.
+Release automation paused promotion for **Squid ACL Policy: ing (squid)** (`ED177`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/ing.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_ing`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/squid/conf.d/ing.conf`
+- **Validation check:** Expects **`allow_ing`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/squid/conf.d/ing.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

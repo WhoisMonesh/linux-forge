@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: img (zfs)
+# [SEV-2 Alert] ZFS Dataset Policy: img (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: img (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/img.conf`**.
+Automated health checks flagged **ZFS Dataset Policy: img (zfs)** (`ST052`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/img.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/zfs/conf.d/img.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`tank/img`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/zfs/conf.d/img.conf` and remediate the faulty directive so **`tank/img`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

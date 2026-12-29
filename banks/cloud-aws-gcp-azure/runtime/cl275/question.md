@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for horizon
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for horizon
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for horizon`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/horizon.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for horizon** (`CL275`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/horizon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: horizon-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/horizon.yaml`
+- **Expected baseline:** **`hostname: horizon-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/horizon.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: horizon-node`** and confirm the configuration parses cleanly.

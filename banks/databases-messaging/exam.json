@@ -36,7 +36,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db002",
@@ -51,7 +92,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db003",
@@ -66,7 +148,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db004",
@@ -81,7 +204,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db005",
@@ -96,7 +260,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db006",
@@ -111,7 +316,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db007",
@@ -126,7 +372,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db008",
@@ -141,7 +428,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db009",
@@ -156,7 +484,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db010",
@@ -171,7 +540,48 @@
           "url": "https://www.postgresql.org/docs/current/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "db011",

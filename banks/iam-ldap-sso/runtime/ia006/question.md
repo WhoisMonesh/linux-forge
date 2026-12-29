@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: arch (ldap)
+# [Change Request] LDAP OU/User LDIF: arch (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: arch (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/arch.ldif`**.
+Production change ticket **CR-4075** requires bringing **`LDAP OU/User LDIF: arch (ldap)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/arch.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=arch,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/ldap/ldif/arch.ldif`
+- **Required state:** Must enforce **`uid=arch,ou=users`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/ldap/ldif/arch.ldif` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

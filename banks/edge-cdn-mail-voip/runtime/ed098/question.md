@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: file (dovecot)
+# [SEV-2 Alert] Dovecot Mailbox Config: file (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: file (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-file.conf`**.
+Automated health checks flagged **Dovecot Mailbox Config: file (dovecot)** (`ED098`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-file.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/dovecot/conf.d/90-file.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`namespace file`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/dovecot/conf.d/90-file.conf` and remediate the faulty directive so **`namespace file`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for glide
+# [Compliance Audit Finding] Jenkinsfile Pipeline for glide
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for glide`**. A full configuration file is already staged at **`/opt/gitops/jenkins/glide/Jenkinsfile`**.
+Internal security & reliability review raised finding **AUD-2181** for **Jenkinsfile Pipeline for glide**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/glide/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-glide`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/jenkins/glide/Jenkinsfile`
+- **Control requirement:** Configuration must explicitly enforce **`Build-glide`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/jenkins/glide/Jenkinsfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

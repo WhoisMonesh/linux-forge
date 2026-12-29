@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: assets (pm2)
+# [Post-Deploy Regression] PM2 Node Cluster Config: assets (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: assets (pm2)`**. A full configuration file is already staged at **`/etc/pm2/assets.json`**.
+Following the latest release window, canary verification caught a regression on **PM2 Node Cluster Config: assets (pm2)** (`AS205`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/assets.json` and remediate the misconfigured/drifted setting so that it enforces **`8705`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/pm2/assets.json`
+- **Expected baseline:** **`8705`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/pm2/assets.json` without replacing the entire file with a stub.
+- Restore **`8705`** and confirm the configuration parses cleanly.

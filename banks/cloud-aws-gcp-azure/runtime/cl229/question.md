@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for mesh
+# [Post-Deploy Regression] Azure ARM/Bicep Storage Spec for mesh
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for mesh`**. A full configuration file is already staged at **`/opt/cloud/azure/mesh.bicep`**.
+Following the latest release window, canary verification caught a regression on **Azure ARM/Bicep Storage Spec for mesh** (`CL229`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/mesh.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgmeshlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/azure/mesh.bicep`
+- **Expected baseline:** **`stgmeshlf`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/azure/mesh.bicep` without replacing the entire file with a stub.
+- Restore **`stgmeshlf`** and confirm the configuration parses cleanly.

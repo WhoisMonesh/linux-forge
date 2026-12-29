@@ -1,7 +1,10 @@
-# NFS Export Definition: ing (nfs)
+# [Post-Deploy Regression] NFS Export Definition: ing (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: ing (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/ing.exports`**.
+Following the latest release window, canary verification caught a regression on **NFS Export Definition: ing (nfs)** (`ST177`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/ing.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/ing`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/exports.d/ing.exports`
+- **Expected baseline:** **`/srv/nfs/ing`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/exports.d/ing.exports` without replacing the entire file with a stub.
+- Restore **`/srv/nfs/ing`** and confirm the configuration parses cleanly.

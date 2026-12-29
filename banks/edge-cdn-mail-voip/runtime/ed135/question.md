@@ -1,7 +1,10 @@
-# Squid ACL Policy: bill (squid)
+# [Compliance Audit Finding] Squid ACL Policy: bill (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: bill (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/bill.conf`**.
+Internal security & reliability review raised finding **AUD-9570** for **Squid ACL Policy: bill (squid)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/bill.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_bill`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/squid/conf.d/bill.conf`
+- **Control requirement:** Configuration must explicitly enforce **`allow_bill`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/squid/conf.d/bill.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

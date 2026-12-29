@@ -1,7 +1,10 @@
-# Cap Systemd Journal Disk Usage
+# [Compliance Audit Finding] Cap Systemd Journal Disk Usage
 
-Configuration drift was detected during routine verification for **`Cap Systemd Journal Disk Usage`**. A full configuration file is already staged at **`/etc/systemd/journald.conf.d/size.conf`**.
+Internal security & reliability review raised finding **AUD-1052** for **Cap Systemd Journal Disk Usage**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/journald.conf.d/size.conf` and remediate the misconfigured/drifted setting so that it enforces **`SystemMaxUse=500M`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/journald.conf.d/size.conf`
+- **Control requirement:** Configuration must explicitly enforce **`SystemMaxUse=500M`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/journald.conf.d/size.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

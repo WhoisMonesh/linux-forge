@@ -1,7 +1,10 @@
-# OIDC Client Spec: dns (oidc)
+# [Staging Promotion Blocker] OIDC Client Spec: dns (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: dns (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/dns.json`**.
+Release automation paused promotion for **OIDC Client Spec: dns (oidc)** (`IA215`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/dns.json` and remediate the misconfigured/drifted setting so that it enforces **`dns-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keycloak/clients/dns.json`
+- **Validation check:** Expects **`dns-app`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keycloak/clients/dns.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

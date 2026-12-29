@@ -1,7 +1,10 @@
-# Argo CD Application CR for nexus
+# [Compliance Audit Finding] Argo CD Application CR for nexus
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for nexus`**. A full configuration file is already staged at **`/opt/gitops/argocd/nexus.yaml`**.
+Internal security & reliability review raised finding **AUD-7542** for **Argo CD Application CR for nexus**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/nexus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: nexus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/argocd/nexus.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: nexus`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/argocd/nexus.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

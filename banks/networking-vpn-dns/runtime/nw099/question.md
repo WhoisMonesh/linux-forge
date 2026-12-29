@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for kernel.local
+# [SEV-2 Alert] CoreDNS Corefile Block for kernel.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for kernel.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/kernel.corefile`**.
+Automated health checks flagged **CoreDNS Corefile Block for kernel.local** (`NW099`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/kernel.corefile` and remediate the misconfigured/drifted setting so that it enforces **`kernel.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/coredns/conf.d/kernel.corefile`
+- **Symptom:** Service compliance verification failed because the expected setting **`kernel.local:53`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/coredns/conf.d/kernel.corefile` and remediate the faulty directive so **`kernel.local:53`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

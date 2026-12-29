@@ -1,7 +1,10 @@
-# Terraform Module Call: opensearch
+# [Staging Promotion Blocker] Terraform Module Call: opensearch
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: opensearch`**. A full configuration file is already staged at **`/opt/terraform/modules/opensearch/main.tf`**.
+Release automation paused promotion for **Terraform Module Call: opensearch** (`T082`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/opensearch/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "opensearch"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/modules/opensearch/main.tf`
+- **Validation check:** Expects **`module "opensearch"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/modules/opensearch/main.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

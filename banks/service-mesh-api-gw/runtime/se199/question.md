@@ -1,7 +1,10 @@
-# Kong Declarative Route: boot (kong)
+# [On-Call Handoff] Kong Declarative Route: boot (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: boot (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/boot.yaml`**.
+Previous on-call escalated **Kong Declarative Route: boot (kong)** (`SE199`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/boot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: boot-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/kong/routes/boot.yaml`
+- **Goal:** Ensure **`name: boot-svc`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/kong/routes/boot.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

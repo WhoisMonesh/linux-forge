@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: blob (dovecot)
+# [Staging Promotion Blocker] Dovecot Mailbox Config: blob (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: blob (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-blob.conf`**.
+Release automation paused promotion for **Dovecot Mailbox Config: blob (dovecot)** (`ED074`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-blob.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/dovecot/conf.d/90-blob.conf`
+- **Validation check:** Expects **`namespace blob`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/dovecot/conf.d/90-blob.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

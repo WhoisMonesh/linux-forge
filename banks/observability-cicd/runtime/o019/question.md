@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: OOMKillDetected
+# [Compliance Audit Finding] Prometheus Alert Rule: OOMKillDetected
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: OOMKillDetected`**. A full configuration file is already staged at **`/opt/prometheus/alerts/OOMKillDetected.yml`**.
+Internal security & reliability review raised finding **AUD-7785** for **Prometheus Alert Rule: OOMKillDetected**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/OOMKillDetected.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: OOMKillDetected`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/prometheus/alerts/OOMKillDetected.yml`
+- **Control requirement:** Configuration must explicitly enforce **`alert: OOMKillDetected`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/prometheus/alerts/OOMKillDetected.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

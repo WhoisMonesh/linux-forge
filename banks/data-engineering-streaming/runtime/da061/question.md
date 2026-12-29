@@ -1,7 +1,10 @@
-# Airflow DAG Python: mesh (airflow)
+# [SEV-2 Alert] Airflow DAG Python: mesh (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: mesh (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/mesh_dag.py`**.
+Automated health checks flagged **Airflow DAG Python: mesh (airflow)** (`DA061`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/mesh_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`mesh_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/airflow/dags/mesh_dag.py`
+- **Symptom:** Service compliance verification failed because the expected setting **`mesh_pipeline`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/airflow/dags/mesh_dag.py` and remediate the faulty directive so **`mesh_pipeline`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

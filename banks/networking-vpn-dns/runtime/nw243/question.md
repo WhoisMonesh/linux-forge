@@ -1,7 +1,10 @@
-# nftables Firewall Table for gamma
+# [SEV-2 Alert] nftables Firewall Table for gamma
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for gamma`**. A full configuration file is already staged at **`/etc/nftables.d/gamma.nft`**.
+Automated health checks flagged **nftables Firewall Table for gamma** (`NW243`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/gamma.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet gamma_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/nftables.d/gamma.nft`
+- **Symptom:** Service compliance verification failed because the expected setting **`table inet gamma_filter`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/nftables.d/gamma.nft` and remediate the faulty directive so **`table inet gamma_filter`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: ci (slice)
+# [Staging Promotion Blocker] Systemd .slice Cgroup: ci (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: ci (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-ci.slice`**.
+Release automation paused promotion for **Systemd .slice Cgroup: ci (slice)** (`RH145`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-ci.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice ci`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/app-ci.slice`
+- **Validation check:** Expects **`Description=Slice ci`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/app-ci.slice` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

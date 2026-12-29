@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role docker_app
+# [Compliance Audit Finding] Vault/Vars Config for Role docker_app
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role docker_app`**. A full configuration file is already staged at **`/opt/ansible/group_vars/docker_app.yml`**.
+Internal security & reliability review raised finding **AUD-7553** for **Vault/Vars Config for Role docker_app**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/docker_app.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: docker_app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/group_vars/docker_app.yml`
+- **Control requirement:** Configuration must explicitly enforce **`role_name: docker_app`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/group_vars/docker_app.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

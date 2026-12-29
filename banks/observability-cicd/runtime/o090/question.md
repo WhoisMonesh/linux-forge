@@ -1,7 +1,10 @@
-# Define SRE SLO Document: change-fail-rate
+# [SEV-2 Alert] Define SRE SLO Document: change-fail-rate
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: change-fail-rate`**. A full configuration file is already staged at **`/opt/sre/slos/change-fail-rate.md`**.
+Automated health checks flagged **Define SRE SLO Document: change-fail-rate** (`O090`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/change-fail-rate.md` and remediate the misconfigured/drifted setting so that it enforces **`5%`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/slos/change-fail-rate.md`
+- **Symptom:** Service compliance verification failed because the expected setting **`5%`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/slos/change-fail-rate.md` and remediate the faulty directive so **`5%`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: git (zfs)
+# [Change Request] ZFS Dataset Policy: git (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: git (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/git.conf`**.
+Production change ticket **CR-2268** requires bringing **`ZFS Dataset Policy: git (zfs)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/git.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/zfs/conf.d/git.conf`
+- **Required state:** Must enforce **`tank/git`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/zfs/conf.d/git.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

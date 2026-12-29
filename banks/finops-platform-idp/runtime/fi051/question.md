@@ -1,7 +1,10 @@
-# Backstage Component YAML: idx (backstage)
+# [Change Request] Backstage Component YAML: idx (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: idx (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/idx.yaml`**.
+Production change ticket **CR-3319** requires bringing **`Backstage Component YAML: idx (backstage)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/idx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-idx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/backstage/idx.yaml`
+- **Required state:** Must enforce **`owner: team-idx`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/backstage/idx.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

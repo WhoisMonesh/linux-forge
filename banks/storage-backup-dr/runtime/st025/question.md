@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: crm (zfs)
+# [Compliance Audit Finding] ZFS Dataset Policy: crm (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: crm (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/crm.conf`**.
+Internal security & reliability review raised finding **AUD-3799** for **ZFS Dataset Policy: crm (zfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/crm.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/zfs/conf.d/crm.conf`
+- **Control requirement:** Configuration must explicitly enforce **`tank/crm`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/zfs/conf.d/crm.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

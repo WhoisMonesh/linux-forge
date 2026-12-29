@@ -1,7 +1,10 @@
-# Suricata Alert Rule: db (suricata)
+# [Staging Promotion Blocker] Suricata Alert Rule: db (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: db (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/db.rules`**.
+Release automation paused promotion for **Suricata Alert Rule: db (suricata)** (`ED276`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/db.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/suricata/rules/db.rules`
+- **Validation check:** Expects **`Probe db`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/suricata/rules/db.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

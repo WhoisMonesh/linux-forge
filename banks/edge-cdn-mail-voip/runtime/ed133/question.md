@@ -1,7 +1,10 @@
-# Squid ACL Policy: bak (squid)
+# [Staging Promotion Blocker] Squid ACL Policy: bak (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: bak (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/bak.conf`**.
+Release automation paused promotion for **Squid ACL Policy: bak (squid)** (`ED133`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/bak.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/squid/conf.d/bak.conf`
+- **Validation check:** Expects **`allow_bak`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/squid/conf.d/bak.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

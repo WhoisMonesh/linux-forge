@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: canary-rollout
+# [Change Request] GitHub Actions Workflow: canary-rollout
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: canary-rollout`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/canary-rollout.yml`**.
+Production change ticket **CR-4632** requires bringing **`GitHub Actions Workflow: canary-rollout`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/canary-rollout.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: canary-rollout`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cicd/.github/workflows/canary-rollout.yml`
+- **Required state:** Must enforce **`name: canary-rollout`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cicd/.github/workflows/canary-rollout.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

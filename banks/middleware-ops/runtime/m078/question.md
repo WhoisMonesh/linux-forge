@@ -1,7 +1,10 @@
-# Raise Open File Limits for redis
+# [Change Request] Raise Open File Limits for redis
 
-Configuration drift was detected during routine verification for **`Raise Open File Limits for redis`**. A full configuration file is already staged at **`/etc/security/limits.d/redis.conf`**.
+Production change ticket **CR-9401** requires bringing **`Raise Open File Limits for redis`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/security/limits.d/redis.conf` and remediate the misconfigured/drifted setting so that it enforces **`redis soft nofile 32768`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/security/limits.d/redis.conf`
+- **Required state:** Must enforce **`redis soft nofile 32768`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/security/limits.d/redis.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

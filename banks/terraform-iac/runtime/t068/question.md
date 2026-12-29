@@ -1,7 +1,10 @@
-# Terraform Module Call: kms_key
+# [On-Call Handoff] Terraform Module Call: kms_key
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: kms_key`**. A full configuration file is already staged at **`/opt/terraform/modules/kms_key/main.tf`**.
+Previous on-call escalated **Terraform Module Call: kms_key** (`T068`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/kms_key/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "kms_key"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/terraform/modules/kms_key/main.tf`
+- **Goal:** Ensure **`module "kms_key"`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/terraform/modules/kms_key/main.tf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

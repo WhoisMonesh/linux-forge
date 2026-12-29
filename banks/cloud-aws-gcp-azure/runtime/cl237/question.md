@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for orbit
+# [SEV-2 Alert] Azure ARM/Bicep Storage Spec for orbit
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for orbit`**. A full configuration file is already staged at **`/opt/cloud/azure/orbit.bicep`**.
+Automated health checks flagged **Azure ARM/Bicep Storage Spec for orbit** (`CL237`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/orbit.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgorbitlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/azure/orbit.bicep`
+- **Symptom:** Service compliance verification failed because the expected setting **`stgorbitlf`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/azure/orbit.bicep` and remediate the faulty directive so **`stgorbitlf`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

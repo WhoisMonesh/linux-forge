@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: restart kibana
+# [Post-Deploy Regression] Idempotent Ansible Handler: restart kibana
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: restart kibana`**. A full configuration file is already staged at **`/opt/ansible/handlers/restart_kibana.yml`**.
+Following the latest release window, canary verification caught a regression on **Idempotent Ansible Handler: restart kibana** (`A108`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/restart_kibana.yml` and remediate the misconfigured/drifted setting so that it enforces **`restart kibana`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/handlers/restart_kibana.yml`
+- **Expected baseline:** **`restart kibana`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/handlers/restart_kibana.yml` without replacing the entire file with a stub.
+- Restore **`restart kibana`** and confirm the configuration parses cleanly.

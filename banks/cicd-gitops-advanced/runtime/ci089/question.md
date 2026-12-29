@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for frost
+# [SEV-2 Alert] Jenkinsfile Pipeline for frost
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for frost`**. A full configuration file is already staged at **`/opt/gitops/jenkins/frost/Jenkinsfile`**.
+Automated health checks flagged **Jenkinsfile Pipeline for frost** (`CI089`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/frost/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-frost`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/jenkins/frost/Jenkinsfile`
+- **Symptom:** Service compliance verification failed because the expected setting **`Build-frost`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/jenkins/frost/Jenkinsfile` and remediate the faulty directive so **`Build-frost`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

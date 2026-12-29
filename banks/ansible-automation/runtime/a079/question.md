@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role logrotate_app
+# [Staging Promotion Blocker] Vault/Vars Config for Role logrotate_app
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role logrotate_app`**. A full configuration file is already staged at **`/opt/ansible/group_vars/logrotate_app.yml`**.
+Release automation paused promotion for **Vault/Vars Config for Role logrotate_app** (`A079`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/logrotate_app.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: logrotate_app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/group_vars/logrotate_app.yml`
+- **Validation check:** Expects **`role_name: logrotate_app`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/group_vars/logrotate_app.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

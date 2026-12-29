@@ -1,7 +1,10 @@
-# Squid ACL Policy: cron (squid)
+# [On-Call Handoff] Squid ACL Policy: cron (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: cron (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/cron.conf`**.
+Previous on-call escalated **Squid ACL Policy: cron (squid)** (`ED150`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/cron.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/squid/conf.d/cron.conf`
+- **Goal:** Ensure **`allow_cron`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/squid/conf.d/cron.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

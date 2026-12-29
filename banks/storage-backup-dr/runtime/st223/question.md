@@ -1,7 +1,10 @@
-# Samba Share Block: fin (smb)
+# [SEV-2 Alert] Samba Share Block: fin (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: fin (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/fin.conf`**.
+Automated health checks flagged **Samba Share Block: fin (smb)** (`ST223`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/fin.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/samba/conf.d/fin.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`path = /srv/smb/fin`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/samba/conf.d/fin.conf` and remediate the faulty directive so **`path = /srv/smb/fin`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

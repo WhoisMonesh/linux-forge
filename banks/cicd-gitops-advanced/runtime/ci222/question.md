@@ -1,7 +1,10 @@
-# Flux Kustomization CR for lattice
+# [SEV-2 Alert] Flux Kustomization CR for lattice
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for lattice`**. A full configuration file is already staged at **`/opt/gitops/flux/lattice.yaml`**.
+Automated health checks flagged **Flux Kustomization CR for lattice** (`CI222`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/lattice.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: lattice`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/flux/lattice.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: lattice`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/flux/lattice.yaml` and remediate the faulty directive so **`name: lattice`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

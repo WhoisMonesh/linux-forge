@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: arch (dovecot)
+# [Staging Promotion Blocker] Dovecot Mailbox Config: arch (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: arch (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-arch.conf`**.
+Release automation paused promotion for **Dovecot Mailbox Config: arch (dovecot)** (`ED068`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-arch.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/dovecot/conf.d/90-arch.conf`
+- **Validation check:** Expects **`namespace arch`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/dovecot/conf.d/90-arch.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

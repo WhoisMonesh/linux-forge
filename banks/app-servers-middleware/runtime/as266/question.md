@@ -1,7 +1,10 @@
-# PHP-FPM Pool Config: export (php-fpm)
+# [Staging Promotion Blocker] PHP-FPM Pool Config: export (php-fpm)
 
-Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: export (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/export.conf`**.
+Release automation paused promotion for **PHP-FPM Pool Config: export (php-fpm)** (`AS266`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/export.conf` and remediate the misconfigured/drifted setting so that it enforces **`8766`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/php/8.3/fpm/pool.d/export.conf`
+- **Validation check:** Expects **`8766`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/php/8.3/fpm/pool.d/export.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

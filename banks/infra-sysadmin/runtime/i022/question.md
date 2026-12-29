@@ -1,7 +1,10 @@
-# Add fstab XFS Mount Entry #02
+# [Post-Deploy Regression] Add fstab XFS Mount Entry #02
 
-Configuration drift was detected during routine verification for **`Add fstab XFS Mount Entry #02`**. A full configuration file is already staged at **`/etc/fstab.d/mount-02.conf`**.
+Following the latest release window, canary verification caught a regression on **Add fstab XFS Mount Entry #02** (`I022`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/fstab.d/mount-02.conf` and remediate the misconfigured/drifted setting so that it enforces **`/mnt/store-02`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/fstab.d/mount-02.conf`
+- **Expected baseline:** **`/mnt/store-02`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/fstab.d/mount-02.conf` without replacing the entire file with a stub.
+- Restore **`/mnt/store-02`** and confirm the configuration parses cleanly.

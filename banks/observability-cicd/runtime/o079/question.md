@@ -1,7 +1,10 @@
-# Define SRE SLO Document: email-dispatch
+# [On-Call Handoff] Define SRE SLO Document: email-dispatch
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: email-dispatch`**. A full configuration file is already staged at **`/opt/sre/slos/email-dispatch.md`**.
+Previous on-call escalated **Define SRE SLO Document: email-dispatch** (`O079`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/email-dispatch.md` and remediate the misconfigured/drifted setting so that it enforces **`99.5%`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/sre/slos/email-dispatch.md`
+- **Goal:** Ensure **`99.5%`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/sre/slos/email-dispatch.md` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

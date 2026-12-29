@@ -1,7 +1,10 @@
-# Istio VirtualService: docs (istio)
+# [Change Request] Istio VirtualService: docs (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: docs (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-docs.yaml`**.
+Production change ticket **CR-8361** requires bringing **`Istio VirtualService: docs (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-docs.yaml` and remediate the misconfigured/drifted setting so that it enforces **`docs.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-docs.yaml`
+- **Required state:** Must enforce **`docs.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-docs.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

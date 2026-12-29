@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: fin (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: fin (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: fin (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-fin`**.
+Automated health checks flagged **PAM Policy Drop-In: fin (pam)** (`IA285`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-fin` and remediate the misconfigured/drifted setting so that it enforces **`service: fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-fin`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: fin`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-fin` and remediate the faulty directive so **`service: fin`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

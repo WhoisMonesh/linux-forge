@@ -1,7 +1,10 @@
-# Terraform Resource: aws_iam_role.ci_deploy
+# [Post-Deploy Regression] Terraform Resource: aws_iam_role.ci_deploy
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_iam_role.ci_deploy`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_iam_role_ci_deploy.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_iam_role.ci_deploy** (`T022`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_iam_role_ci_deploy.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_iam_role" "ci_deploy"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/aws_iam_role_ci_deploy.tf`
+- **Expected baseline:** **`resource "aws_iam_role" "ci_deploy"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/aws_iam_role_ci_deploy.tf` without replacing the entire file with a stub.
+- Restore **`resource "aws_iam_role" "ci_deploy"`** and confirm the configuration parses cleanly.

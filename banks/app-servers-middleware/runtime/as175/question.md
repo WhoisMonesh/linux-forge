@@ -1,7 +1,10 @@
-# uWSGI App Config: checkout (uwsgi)
+# [Change Request] uWSGI App Config: checkout (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: checkout (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/checkout.ini`**.
+Production change ticket **CR-4366** requires bringing **`uWSGI App Config: checkout (uwsgi)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/checkout.ini` and remediate the misconfigured/drifted setting so that it enforces **`8675`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/uwsgi/apps-available/checkout.ini`
+- **Required state:** Must enforce **`8675`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/uwsgi/apps-available/checkout.ini` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

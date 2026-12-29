@@ -1,7 +1,10 @@
-# Karpenter NodePool: cert (karpenter)
+# [SEV-2 Alert] Karpenter NodePool: cert (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: cert (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/cert.yaml`**.
+Automated health checks flagged **Karpenter NodePool: cert (karpenter)** (`FI205`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/cert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-cert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/karpenter/cert.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: pool-cert`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/karpenter/cert.yaml` and remediate the faulty directive so **`name: pool-cert`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

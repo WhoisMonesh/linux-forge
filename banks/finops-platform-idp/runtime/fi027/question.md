@@ -1,7 +1,10 @@
-# Backstage Component YAML: data (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: data (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: data (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/data.yaml`**.
+Internal security & reliability review raised finding **AUD-4493** for **Backstage Component YAML: data (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/data.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-data`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/data.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

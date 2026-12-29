@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /opt/terraform/resources
 cat <<'EOF' > /opt/terraform/resources/aws_subnet_public_a.tf
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # Terraform production configuration (terraform-resource-aws-subne / t002)
 terraform {
   required_version = ">= 1.7.0"

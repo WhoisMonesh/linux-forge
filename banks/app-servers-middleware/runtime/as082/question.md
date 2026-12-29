@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: admin (caddy)
+# [Compliance Audit Finding] Caddy Reverse Proxy: admin (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: admin (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/admin.caddy`**.
+Internal security & reliability review raised finding **AUD-5594** for **Caddy Reverse Proxy: admin (caddy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/admin.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8582`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/caddy/sites/admin.caddy`
+- **Control requirement:** Configuration must explicitly enforce **`8582`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/caddy/sites/admin.caddy`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

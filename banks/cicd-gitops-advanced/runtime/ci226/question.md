@@ -1,7 +1,10 @@
-# Flux Kustomization CR for matrix
+# [Post-Deploy Regression] Flux Kustomization CR for matrix
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for matrix`**. A full configuration file is already staged at **`/opt/gitops/flux/matrix.yaml`**.
+Following the latest release window, canary verification caught a regression on **Flux Kustomization CR for matrix** (`CI226`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/matrix.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: matrix`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/flux/matrix.yaml`
+- **Expected baseline:** **`name: matrix`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/flux/matrix.yaml` without replacing the entire file with a stub.
+- Restore **`name: matrix`** and confirm the configuration parses cleanly.

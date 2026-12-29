@@ -1,7 +1,12 @@
-# BIND9 DNS Zone File for atlas.internal
+# [On-Call Handoff] BIND9 DNS Zone File for atlas.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for atlas.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.atlas.internal`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.atlas.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.10.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Previous on-call escalated **BIND9 DNS Zone File for atlas.internal** (`NW010`) after overnight drift alerts fired repeatedly.
+
+- **Config location:** `/etc/bind/zones/db.atlas.internal`
+- **Goal:** Ensure **`10.50.10.10`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/bind/zones/db.atlas.internal` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

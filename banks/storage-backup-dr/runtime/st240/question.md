@@ -1,7 +1,10 @@
-# Samba Share Block: inv (smb)
+# [Staging Promotion Blocker] Samba Share Block: inv (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: inv (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/inv.conf`**.
+Release automation paused promotion for **Samba Share Block: inv (smb)** (`ST240`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/inv.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/inv`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/samba/conf.d/inv.conf`
+- **Validation check:** Expects **`path = /srv/smb/inv`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/samba/conf.d/inv.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

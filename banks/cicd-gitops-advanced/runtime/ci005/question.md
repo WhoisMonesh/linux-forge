@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for epsilon
+# [SEV-2 Alert] GitLab CI Pipeline for epsilon
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for epsilon`**. A full configuration file is already staged at **`/opt/gitops/gitlab/epsilon/.gitlab-ci.yml`**.
+Automated health checks flagged **GitLab CI Pipeline for epsilon** (`CI005`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/epsilon/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_epsilon:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/gitlab/epsilon/.gitlab-ci.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`test_epsilon:`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/gitlab/epsilon/.gitlab-ci.yml` and remediate the faulty directive so **`test_epsilon:`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

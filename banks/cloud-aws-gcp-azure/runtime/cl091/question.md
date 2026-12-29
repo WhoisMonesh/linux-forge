@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for glide-logs
+# [Staging Promotion Blocker] AWS S3 Lifecycle Policy for glide-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for glide-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/glide-lifecycle.json`**.
+Release automation paused promotion for **AWS S3 Lifecycle Policy for glide-logs** (`CL091`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/glide-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-glide`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/aws/s3/glide-lifecycle.json`
+- **Validation check:** Expects **`expire-glide`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/aws/s3/glide-lifecycle.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

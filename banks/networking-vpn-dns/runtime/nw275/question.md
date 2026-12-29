@@ -1,7 +1,10 @@
-# nftables Firewall Table for horizon
+# [Change Request] nftables Firewall Table for horizon
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for horizon`**. A full configuration file is already staged at **`/etc/nftables.d/horizon.nft`**.
+Production change ticket **CR-4069** requires bringing **`nftables Firewall Table for horizon`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/horizon.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet horizon_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/nftables.d/horizon.nft`
+- **Required state:** Must enforce **`table inet horizon_filter`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/nftables.d/horizon.nft` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

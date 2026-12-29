@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: inv (tmpfiles)
+# [Compliance Audit Finding] tmpfiles.d Cleanup Spec: inv (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: inv (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/inv.conf`**.
+Internal security & reliability review raised finding **AUD-9027** for **tmpfiles.d Cleanup Spec: inv (tmpfiles)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/inv.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/inv`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/tmpfiles.d/inv.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/run/inv`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/tmpfiles.d/inv.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

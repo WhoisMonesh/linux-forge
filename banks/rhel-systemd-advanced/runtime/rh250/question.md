@@ -1,7 +1,10 @@
-# udev Device Rule: adm (udev)
+# [Post-Deploy Regression] udev Device Rule: adm (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: adm (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-adm.rules`**.
+Following the latest release window, canary verification caught a regression on **udev Device Rule: adm (udev)** (`RH250`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-adm.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="adm"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/udev/rules.d/99-adm.rules`
+- **Expected baseline:** **`ID_SERIAL}=="adm"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/udev/rules.d/99-adm.rules` without replacing the entire file with a stub.
+- Restore **`ID_SERIAL}=="adm"`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: booking (traefik)
+# [Post-Deploy Regression] Traefik Dynamic Router: booking (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: booking (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/booking.yml`**.
+Following the latest release window, canary verification caught a regression on **Traefik Dynamic Router: booking (traefik)** (`AS050`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/booking.yml` and remediate the misconfigured/drifted setting so that it enforces **`8550`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/traefik/dynamic/booking.yml`
+- **Expected baseline:** **`8550`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/traefik/dynamic/booking.yml` without replacing the entire file with a stub.
+- Restore **`8550`** and confirm the configuration parses cleanly.

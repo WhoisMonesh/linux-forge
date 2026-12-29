@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: map (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: map (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: map (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-map.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: map (mtls)** (`SE122`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: map-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-map.yaml`
+- **Expected baseline:** **`name: map-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-map.yaml` without replacing the entire file with a stub.
+- Restore **`name: map-strict`** and confirm the configuration parses cleanly.

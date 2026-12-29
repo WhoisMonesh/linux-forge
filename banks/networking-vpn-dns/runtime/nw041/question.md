@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for lantern.internal
+# [SEV-2 Alert] BIND9 DNS Zone File for lantern.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for lantern.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.lantern.internal`**.
+Automated health checks flagged **BIND9 DNS Zone File for lantern.internal** (`NW041`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.lantern.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.41.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/bind/zones/db.lantern.internal`
+- **Symptom:** Service compliance verification failed because the expected setting **`10.50.41.10`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/bind/zones/db.lantern.internal` and remediate the faulty directive so **`10.50.41.10`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

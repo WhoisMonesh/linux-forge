@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for oxide
+# [Post-Deploy Regression] Azure ARM/Bicep Storage Spec for oxide
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for oxide`**. A full configuration file is already staged at **`/opt/cloud/azure/oxide.bicep`**.
+Following the latest release window, canary verification caught a regression on **Azure ARM/Bicep Storage Spec for oxide** (`CL239`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/oxide.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgoxidelf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/azure/oxide.bicep`
+- **Expected baseline:** **`stgoxidelf`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/azure/oxide.bicep` without replacing the entire file with a stub.
+- Restore **`stgoxidelf`** and confirm the configuration parses cleanly.

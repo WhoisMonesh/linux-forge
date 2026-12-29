@@ -1,7 +1,10 @@
-# Istio VirtualService: arch (istio)
+# [Post-Deploy Regression] Istio VirtualService: arch (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: arch (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-arch.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio VirtualService: arch (istio)** (`SE006`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-arch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`arch.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/istio/vs-arch.yaml`
+- **Expected baseline:** **`arch.svc.cluster.local`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/istio/vs-arch.yaml` without replacing the entire file with a stub.
+- Restore **`arch.svc.cluster.local`** and confirm the configuration parses cleanly.

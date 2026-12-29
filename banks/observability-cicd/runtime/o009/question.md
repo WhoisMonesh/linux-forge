@@ -1,7 +1,12 @@
-# Prometheus Alert Rule: PostgresDown
+# [Compliance Audit Finding] Prometheus Alert Rule: PostgresDown
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: PostgresDown`**. A full configuration file is already staged at **`/opt/prometheus/alerts/PostgresDown.yml`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/PostgresDown.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: PostgresDown`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Internal security & reliability review raised finding **AUD-7942** for **Prometheus Alert Rule: PostgresDown**.
+
+- **Evidence path:** `/opt/prometheus/alerts/PostgresDown.yml`
+- **Control requirement:** Configuration must explicitly enforce **`alert: PostgresDown`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/prometheus/alerts/PostgresDown.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

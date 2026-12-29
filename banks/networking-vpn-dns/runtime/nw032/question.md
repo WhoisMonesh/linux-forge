@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for granite.internal
+# [Compliance Audit Finding] BIND9 DNS Zone File for granite.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for granite.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.granite.internal`**.
+Internal security & reliability review raised finding **AUD-6726** for **BIND9 DNS Zone File for granite.internal**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.granite.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.32.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/bind/zones/db.granite.internal`
+- **Control requirement:** Configuration must explicitly enforce **`10.50.32.10`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/bind/zones/db.granite.internal`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

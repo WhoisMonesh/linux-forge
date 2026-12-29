@@ -1,7 +1,10 @@
-# KEDA ScaledObject: key (keda)
+# [Staging Promotion Blocker] KEDA ScaledObject: key (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: key (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/key.yaml`**.
+Release automation paused promotion for **KEDA ScaledObject: key (keda)** (`FI180`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/key.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: key-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/keda/key.yaml`
+- **Validation check:** Expects **`name: key-scale`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/keda/key.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

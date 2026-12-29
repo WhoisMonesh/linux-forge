@@ -1,7 +1,10 @@
-# Debezium Connector JSON: cli (cdc)
+# [Change Request] Debezium Connector JSON: cli (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: cli (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/cli.json`**.
+Production change ticket **CR-1530** requires bringing **`Debezium Connector JSON: cli (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/cli.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/cli.json`
+- **Required state:** Must enforce **`cdc-cli`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/cli.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: dns (ch)
+# [SEV-2 Alert] ClickHouse Table DDL: dns (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: dns (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/dns.sql`**.
+Automated health checks flagged **ClickHouse Table DDL: dns (ch)** (`DA215`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/dns.sql` and remediate the misconfigured/drifted setting so that it enforces **`dns_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/clickhouse/dns.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`dns_logs`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/clickhouse/dns.sql` and remediate the faulty directive so **`dns_logs`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

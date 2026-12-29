@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: cron (dovecot)
+# [Change Request] Dovecot Mailbox Config: cron (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: cron (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-cron.conf`**.
+Production change ticket **CR-6186** requires bringing **`Dovecot Mailbox Config: cron (dovecot)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-cron.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/dovecot/conf.d/90-cron.conf`
+- **Required state:** Must enforce **`namespace cron`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/dovecot/conf.d/90-cron.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

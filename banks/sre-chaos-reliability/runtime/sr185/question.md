@@ -1,7 +1,10 @@
-# Error Budget Policy: mesh (slo)
+# [SEV-2 Alert] Error Budget Policy: mesh (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: mesh (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/mesh.yaml`**.
+Automated health checks flagged **Error Budget Policy: mesh (slo)** (`SR185`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/budgets/mesh.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: mesh`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/budgets/mesh.yaml` and remediate the faulty directive so **`service: mesh`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

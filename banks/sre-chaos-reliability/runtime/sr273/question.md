@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: crm (gameday)
+# [Change Request] DR Game-Day Checklist: crm (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: crm (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/crm.md`**.
+Production change ticket **CR-7200** requires bringing **`DR Game-Day Checklist: crm (gameday)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/crm.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/gameday/crm.md`
+- **Required state:** Must enforce **`Game Day: crm`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/gameday/crm.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

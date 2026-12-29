@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: docs (pam)
+# [Change Request] PAM Policy Drop-In: docs (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: docs (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-docs`**.
+Production change ticket **CR-8891** requires bringing **`PAM Policy Drop-In: docs (pam)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-docs` and remediate the misconfigured/drifted setting so that it enforces **`service: docs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pam.d/custom-docs`
+- **Required state:** Must enforce **`service: docs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pam.d/custom-docs` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

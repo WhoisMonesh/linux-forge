@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for fusion
+# [Staging Promotion Blocker] Jenkinsfile Pipeline for fusion
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for fusion`**. A full configuration file is already staged at **`/opt/gitops/jenkins/fusion/Jenkinsfile`**.
+Release automation paused promotion for **Jenkinsfile Pipeline for fusion** (`CI090`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/fusion/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-fusion`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/jenkins/fusion/Jenkinsfile`
+- **Validation check:** Expects **`Build-fusion`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/jenkins/fusion/Jenkinsfile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# FinOps Budget Policy: hr (finops)
+# [Compliance Audit Finding] FinOps Budget Policy: hr (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: hr (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/hr.yaml`**.
+Internal security & reliability review raised finding **AUD-4556** for **FinOps Budget Policy: hr (finops)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/hr.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: hr`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/finops/hr.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`team: hr`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/finops/hr.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

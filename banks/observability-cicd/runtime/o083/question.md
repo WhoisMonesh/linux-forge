@@ -1,7 +1,10 @@
-# Define SRE SLO Document: backup-rto
+# [SEV-2 Alert] Define SRE SLO Document: backup-rto
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: backup-rto`**. A full configuration file is already staged at **`/opt/sre/slos/backup-rto.md`**.
+Automated health checks flagged **Define SRE SLO Document: backup-rto** (`O083`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/backup-rto.md` and remediate the misconfigured/drifted setting so that it enforces **`30m`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/slos/backup-rto.md`
+- **Symptom:** Service compliance verification failed because the expected setting **`30m`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/slos/backup-rto.md` and remediate the faulty directive so **`30m`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

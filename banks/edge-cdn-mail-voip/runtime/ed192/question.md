@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: arch (cf)
+# [Staging Promotion Blocker] Cloudflare Tunnel Ingress: arch (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: arch (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/arch.yml`**.
+Release automation paused promotion for **Cloudflare Tunnel Ingress: arch (cf)** (`ED192`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/arch.yml` and remediate the misconfigured/drifted setting so that it enforces **`arch.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/cloudflared/conf.d/arch.yml`
+- **Validation check:** Expects **`arch.edge.example.com`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/cloudflared/conf.d/arch.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

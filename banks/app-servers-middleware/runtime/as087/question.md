@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: auth (caddy)
+# [Post-Deploy Regression] Caddy Reverse Proxy: auth (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: auth (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/auth.caddy`**.
+Following the latest release window, canary verification caught a regression on **Caddy Reverse Proxy: auth (caddy)** (`AS087`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/auth.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8587`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/caddy/sites/auth.caddy`
+- **Expected baseline:** **`8587`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/caddy/sites/auth.caddy` without replacing the entire file with a stub.
+- Restore **`8587`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for harbor
+# [On-Call Handoff] Trivy Security Gate Config for harbor
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for harbor`**. A full configuration file is already staged at **`/opt/gitops/trivy/harbor.yaml`**.
+Previous on-call escalated **Trivy Security Gate Config for harbor** (`CI273`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/harbor.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: harbor`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/trivy/harbor.yaml`
+- **Goal:** Ensure **`scan target: harbor`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/trivy/harbor.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

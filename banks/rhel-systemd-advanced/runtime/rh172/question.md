@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: hook (slice)
+# [On-Call Handoff] Systemd .slice Cgroup: hook (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: hook (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-hook.slice`**.
+Previous on-call escalated **Systemd .slice Cgroup: hook (slice)** (`RH172`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-hook.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/systemd/system/app-hook.slice`
+- **Goal:** Ensure **`Description=Slice hook`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/systemd/system/app-hook.slice` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

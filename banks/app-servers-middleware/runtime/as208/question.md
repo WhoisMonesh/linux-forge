@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: billing (pm2)
+# [Staging Promotion Blocker] PM2 Node Cluster Config: billing (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: billing (pm2)`**. A full configuration file is already staged at **`/etc/pm2/billing.json`**.
+Release automation paused promotion for **PM2 Node Cluster Config: billing (pm2)** (`AS208`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/billing.json` and remediate the misconfigured/drifted setting so that it enforces **`8708`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/pm2/billing.json`
+- **Validation check:** Expects **`8708`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/pm2/billing.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: KafkaConsumerLag
+# [Post-Deploy Regression] Prometheus Alert Rule: KafkaConsumerLag
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: KafkaConsumerLag`**. A full configuration file is already staged at **`/opt/prometheus/alerts/KafkaConsumerLag.yml`**.
+Following the latest release window, canary verification caught a regression on **Prometheus Alert Rule: KafkaConsumerLag** (`O015`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/KafkaConsumerLag.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: KafkaConsumerLag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/prometheus/alerts/KafkaConsumerLag.yml`
+- **Expected baseline:** **`alert: KafkaConsumerLag`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/prometheus/alerts/KafkaConsumerLag.yml` without replacing the entire file with a stub.
+- Restore **`alert: KafkaConsumerLag`** and confirm the configuration parses cleanly.

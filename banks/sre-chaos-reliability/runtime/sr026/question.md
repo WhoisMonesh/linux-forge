@@ -1,7 +1,10 @@
-# PodChaos Experiment: cron (chaos)
+# [Staging Promotion Blocker] PodChaos Experiment: cron (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: cron (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/cron.yaml`**.
+Release automation paused promotion for **PodChaos Experiment: cron (chaos)** (`SR026`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/cron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/chaos/pod/cron.yaml`
+- **Validation check:** Expects **`name: kill-cron`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/chaos/pod/cron.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

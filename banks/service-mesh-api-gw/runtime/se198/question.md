@@ -1,7 +1,10 @@
-# Kong Declarative Route: blob (kong)
+# [Staging Promotion Blocker] Kong Declarative Route: blob (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: blob (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/blob.yaml`**.
+Release automation paused promotion for **Kong Declarative Route: blob (kong)** (`SE198`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/blob.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: blob-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kong/routes/blob.yaml`
+- **Validation check:** Expects **`name: blob-svc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kong/routes/blob.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

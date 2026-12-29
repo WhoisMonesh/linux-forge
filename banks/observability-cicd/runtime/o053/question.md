@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: terraform-plan
+# [On-Call Handoff] GitHub Actions Workflow: terraform-plan
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: terraform-plan`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/terraform-plan.yml`**.
+Previous on-call escalated **GitHub Actions Workflow: terraform-plan** (`O053`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/terraform-plan.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: terraform-plan`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cicd/.github/workflows/terraform-plan.yml`
+- **Goal:** Ensure **`name: terraform-plan`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cicd/.github/workflows/terraform-plan.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

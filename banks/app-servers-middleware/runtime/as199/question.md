@@ -1,7 +1,10 @@
-# uWSGI App Config: hr (uwsgi)
+# [Compliance Audit Finding] uWSGI App Config: hr (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: hr (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/hr.ini`**.
+Internal security & reliability review raised finding **AUD-8135** for **uWSGI App Config: hr (uwsgi)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/hr.ini` and remediate the misconfigured/drifted setting so that it enforces **`8699`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/uwsgi/apps-available/hr.ini`
+- **Control requirement:** Configuration must explicitly enforce **`8699`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/uwsgi/apps-available/hr.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

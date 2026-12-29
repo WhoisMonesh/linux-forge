@@ -1,7 +1,12 @@
-# BIND9 DNS Zone File for omega.internal
+# [Staging Promotion Blocker] BIND9 DNS Zone File for omega.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for omega.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.omega.internal`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.omega.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.8.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Release automation paused promotion for **BIND9 DNS Zone File for omega.internal** (`NW008`) due to a configuration mismatch.
+
+- **Blocked artifact:** `/etc/bind/zones/db.omega.internal`
+- **Validation check:** Expects **`10.50.8.10`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/bind/zones/db.omega.internal` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

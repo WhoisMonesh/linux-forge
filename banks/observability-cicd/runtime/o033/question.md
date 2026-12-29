@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: app-json
+# [SEV-2 Alert] Loki Log Shipper Pipeline: app-json
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: app-json`**. A full configuration file is already staged at **`/opt/logging/app-json.yml`**.
+Automated health checks flagged **Loki Log Shipper Pipeline: app-json** (`O033`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/app-json.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: app-json`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/logging/app-json.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: app-json`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/logging/app-json.yml` and remediate the faulty directive so **`name: app-json`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

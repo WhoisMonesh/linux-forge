@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: flow (ch)
+# [SEV-2 Alert] ClickHouse Table DDL: flow (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: flow (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/flow.sql`**.
+Automated health checks flagged **ClickHouse Table DDL: flow (ch)** (`DA225`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/flow.sql` and remediate the misconfigured/drifted setting so that it enforces **`flow_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/clickhouse/flow.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`flow_logs`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/clickhouse/flow.sql` and remediate the faulty directive so **`flow_logs`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

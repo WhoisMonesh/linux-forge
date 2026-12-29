@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: boot (xplane)
+# [Post-Deploy Regression] Crossplane Resource Claim: boot (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: boot (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/boot.yaml`**.
+Following the latest release window, canary verification caught a regression on **Crossplane Resource Claim: boot (xplane)** (`FI075`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/boot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: boot-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/crossplane/boot.yaml`
+- **Expected baseline:** **`name: boot-db`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/crossplane/boot.yaml` without replacing the entire file with a stub.
+- Restore **`name: boot-db`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: ha (pam)
+# [Compliance Audit Finding] PAM Policy Drop-In: ha (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: ha (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-ha`**.
+Internal security & reliability review raised finding **AUD-3178** for **PAM Policy Drop-In: ha (pam)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-ha` and remediate the misconfigured/drifted setting so that it enforces **`service: ha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/pam.d/custom-ha`
+- **Control requirement:** Configuration must explicitly enforce **`service: ha`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/pam.d/custom-ha`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

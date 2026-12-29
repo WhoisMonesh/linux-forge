@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: kiosk (ldap)
+# [Post-Deploy Regression] LDAP OU/User LDIF: kiosk (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: kiosk (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/kiosk.ldif`**.
+Following the latest release window, canary verification caught a regression on **LDAP OU/User LDIF: kiosk (ldap)** (`IA057`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/kiosk.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=kiosk,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/ldap/ldif/kiosk.ldif`
+- **Expected baseline:** **`uid=kiosk,ou=users`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/ldap/ldif/kiosk.ldif` without replacing the entire file with a stub.
+- Restore **`uid=kiosk,ou=users`** and confirm the configuration parses cleanly.

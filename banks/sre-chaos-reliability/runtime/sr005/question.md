@@ -1,7 +1,10 @@
-# PodChaos Experiment: app (chaos)
+# [Post-Deploy Regression] PodChaos Experiment: app (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: app (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/app.yaml`**.
+Following the latest release window, canary verification caught a regression on **PodChaos Experiment: app (chaos)** (`SR005`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/app.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/chaos/pod/app.yaml`
+- **Expected baseline:** **`name: kill-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/chaos/pod/app.yaml` without replacing the entire file with a stub.
+- Restore **`name: kill-app`** and confirm the configuration parses cleanly.

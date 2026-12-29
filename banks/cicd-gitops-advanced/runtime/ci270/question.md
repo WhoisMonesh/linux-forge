@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for fusion
+# [Compliance Audit Finding] Trivy Security Gate Config for fusion
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for fusion`**. A full configuration file is already staged at **`/opt/gitops/trivy/fusion.yaml`**.
+Internal security & reliability review raised finding **AUD-9077** for **Trivy Security Gate Config for fusion**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/fusion.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: fusion`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/trivy/fusion.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`scan target: fusion`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/trivy/fusion.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Argo CD Application CR for node
+# [Staging Promotion Blocker] Argo CD Application CR for node
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for node`**. A full configuration file is already staged at **`/opt/gitops/argocd/node.yaml`**.
+Release automation paused promotion for **Argo CD Application CR for node** (`CI173`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/node.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/argocd/node.yaml`
+- **Validation check:** Expects **`name: node`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/argocd/node.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

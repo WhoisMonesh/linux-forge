@@ -1,7 +1,10 @@
-# Suricata Alert Rule: fw (suricata)
+# [Compliance Audit Finding] Suricata Alert Rule: fw (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: fw (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/fw.rules`**.
+Internal security & reliability review raised finding **AUD-8030** for **Suricata Alert Rule: fw (suricata)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/fw.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/suricata/rules/fw.rules`
+- **Control requirement:** Configuration must explicitly enforce **`Probe fw`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/suricata/rules/fw.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

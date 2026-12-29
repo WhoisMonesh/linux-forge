@@ -1,7 +1,10 @@
-# Squid ACL Policy: cdn (squid)
+# [Staging Promotion Blocker] Squid ACL Policy: cdn (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: cdn (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/cdn.conf`**.
+Release automation paused promotion for **Squid ACL Policy: cdn (squid)** (`ED142`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/cdn.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_cdn`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/squid/conf.d/cdn.conf`
+- **Validation check:** Expects **`allow_cdn`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/squid/conf.d/cdn.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

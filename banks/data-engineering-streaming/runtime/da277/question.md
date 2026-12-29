@@ -1,7 +1,10 @@
-# Debezium Connector JSON: dns (cdc)
+# [Post-Deploy Regression] Debezium Connector JSON: dns (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: dns (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/dns.json`**.
+Following the latest release window, canary verification caught a regression on **Debezium Connector JSON: dns (cdc)** (`DA277`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/dns.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-dns`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/debezium/dns.json`
+- **Expected baseline:** **`cdc-dns`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/debezium/dns.json` without replacing the entire file with a stub.
+- Restore **`cdc-dns`** and confirm the configuration parses cleanly.

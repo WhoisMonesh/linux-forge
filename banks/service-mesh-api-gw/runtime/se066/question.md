@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: api (mtls)
+# [Staging Promotion Blocker] Istio mTLS PeerAuth: api (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: api (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-api.yaml`**.
+Release automation paused promotion for **Istio mTLS PeerAuth: api (mtls)** (`SE066`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-api.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: api-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/mtls/pa-api.yaml`
+- **Validation check:** Expects **`name: api-strict`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/mtls/pa-api.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

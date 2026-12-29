@@ -1,7 +1,10 @@
-# Compose Stack Definition: traefik-whoami
+# [Change Request] Compose Stack Definition: traefik-whoami
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: traefik-whoami`**. A full configuration file is already staged at **`/opt/compose/traefik-whoami/docker-compose.yml`**.
+Production change ticket **CR-4390** requires bringing **`Compose Stack Definition: traefik-whoami`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/traefik-whoami/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`traefik-whoami:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/compose/traefik-whoami/docker-compose.yml`
+- **Required state:** Must enforce **`traefik-whoami:`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/compose/traefik-whoami/docker-compose.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

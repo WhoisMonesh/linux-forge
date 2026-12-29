@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for granite
+# [Post-Deploy Regression] Jenkinsfile Pipeline for granite
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for granite`**. A full configuration file is already staged at **`/opt/gitops/jenkins/granite/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for granite** (`CI092`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/granite/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-granite`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/granite/Jenkinsfile`
+- **Expected baseline:** **`Build-granite`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/granite/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-granite`** and confirm the configuration parses cleanly.

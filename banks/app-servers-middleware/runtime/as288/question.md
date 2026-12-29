@@ -1,7 +1,10 @@
-# Varnish Cache Backend: billing (varnish)
+# [Staging Promotion Blocker] Varnish Cache Backend: billing (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: billing (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/billing.vcl`**.
+Release automation paused promotion for **Varnish Cache Backend: billing (varnish)** (`AS288`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/billing.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8788`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/varnish/vcl.d/billing.vcl`
+- **Validation check:** Expects **`8788`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/varnish/vcl.d/billing.vcl` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

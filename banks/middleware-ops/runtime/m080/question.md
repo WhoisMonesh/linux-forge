@@ -1,7 +1,10 @@
-# Set 14-Day Journald Retention
+# [Staging Promotion Blocker] Set 14-Day Journald Retention
 
-Configuration drift was detected during routine verification for **`Set 14-Day Journald Retention`**. A full configuration file is already staged at **`/etc/systemd/journald.conf.d/retention.conf`**.
+Release automation paused promotion for **Set 14-Day Journald Retention** (`M080`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/journald.conf.d/retention.conf` and remediate the misconfigured/drifted setting so that it enforces **`MaxRetentionSec=14day`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/journald.conf.d/retention.conf`
+- **Validation check:** Expects **`MaxRetentionSec=14day`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/journald.conf.d/retention.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

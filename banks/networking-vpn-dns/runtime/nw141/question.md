@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for drift
+# [Change Request] WireGuard VPN Tunnel Config for drift
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for drift`**. A full configuration file is already staged at **`/etc/wireguard/wg-drift.conf`**.
+Production change ticket **CR-9336** requires bringing **`WireGuard VPN Tunnel Config for drift`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-drift.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51840`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-drift.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/wireguard/wg-drift.conf`
+- **Required state:** Must enforce **`ListenPort = 51840`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/wireguard/wg-drift.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

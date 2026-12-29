@@ -1,7 +1,10 @@
-# Terraform Module Call: cloudwatch
+# [Compliance Audit Finding] Terraform Module Call: cloudwatch
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: cloudwatch`**. A full configuration file is already staged at **`/opt/terraform/modules/cloudwatch/main.tf`**.
+Internal security & reliability review raised finding **AUD-3441** for **Terraform Module Call: cloudwatch**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/cloudwatch/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "cloudwatch"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/modules/cloudwatch/main.tf`
+- **Control requirement:** Configuration must explicitly enforce **`module "cloudwatch"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/modules/cloudwatch/main.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

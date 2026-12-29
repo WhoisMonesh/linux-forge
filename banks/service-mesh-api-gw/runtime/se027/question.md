@@ -1,7 +1,10 @@
-# Istio VirtualService: data (istio)
+# [Change Request] Istio VirtualService: data (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: data (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-data.yaml`**.
+Production change ticket **CR-5541** requires bringing **`Istio VirtualService: data (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`data.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-data.yaml`
+- **Required state:** Must enforce **`data.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-data.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

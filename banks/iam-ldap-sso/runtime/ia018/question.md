@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: cdn (ldap)
+# [On-Call Handoff] LDAP OU/User LDIF: cdn (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: cdn (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/cdn.ldif`**.
+Previous on-call escalated **LDAP OU/User LDIF: cdn (ldap)** (`IA018`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/cdn.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=cdn,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/ldap/ldif/cdn.ldif`
+- **Goal:** Ensure **`uid=cdn,ou=users`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/ldap/ldif/cdn.ldif` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

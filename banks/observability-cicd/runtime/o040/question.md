@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: grpc-access
+# [Post-Deploy Regression] Loki Log Shipper Pipeline: grpc-access
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: grpc-access`**. A full configuration file is already staged at **`/opt/logging/grpc-access.yml`**.
+Following the latest release window, canary verification caught a regression on **Loki Log Shipper Pipeline: grpc-access** (`O040`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/grpc-access.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: grpc-access`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/logging/grpc-access.yml`
+- **Expected baseline:** **`name: grpc-access`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/logging/grpc-access.yml` without replacing the entire file with a stub.
+- Restore **`name: grpc-access`** and confirm the configuration parses cleanly.

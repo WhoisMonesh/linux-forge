@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: kiosk (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: kiosk (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: kiosk (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/kiosk.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: kiosk (ch)** (`DA243`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/kiosk.sql` and remediate the misconfigured/drifted setting so that it enforces **`kiosk_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/kiosk.sql`
+- **Expected baseline:** **`kiosk_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/kiosk.sql` without replacing the entire file with a stub.
+- Restore **`kiosk_logs`** and confirm the configuration parses cleanly.

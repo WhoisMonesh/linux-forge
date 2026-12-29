@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for crown
+# [Post-Deploy Regression] WireGuard VPN Tunnel Config for crown
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for crown`**. A full configuration file is already staged at **`/etc/wireguard/wg-crown.conf`**.
+Following the latest release window, canary verification caught a regression on **WireGuard VPN Tunnel Config for crown** (`NW140`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-crown.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51839`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-crown.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/wireguard/wg-crown.conf`
+- **Expected baseline:** **`ListenPort = 51839`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/wireguard/wg-crown.conf` without replacing the entire file with a stub.
+- Restore **`ListenPort = 51839`** and confirm the configuration parses cleanly.

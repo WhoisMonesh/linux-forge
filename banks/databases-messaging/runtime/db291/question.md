@@ -1,7 +1,10 @@
-# Elasticsearch Config: images (elastic)
+# [Post-Deploy Regression] Elasticsearch Config: images (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: images (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/images.yml`**.
+Following the latest release window, canary verification caught a regression on **Elasticsearch Config: images (elastic)** (`DB291`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/images.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/elasticsearch/conf.d/images.yml`
+- **Expected baseline:** **`network.host: 127.0.0.1`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/elasticsearch/conf.d/images.yml` without replacing the entire file with a stub.
+- Restore **`network.host: 127.0.0.1`** and confirm the configuration parses cleanly.

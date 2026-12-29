@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: blog (traefik)
+# [Change Request] Traefik Dynamic Router: blog (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: blog (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/blog.yml`**.
+Production change ticket **CR-6168** requires bringing **`Traefik Dynamic Router: blog (traefik)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/blog.yml` and remediate the misconfigured/drifted setting so that it enforces **`8549`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/traefik/dynamic/blog.yml`
+- **Required state:** Must enforce **`8549`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/traefik/dynamic/blog.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

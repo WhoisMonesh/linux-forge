@@ -1,7 +1,10 @@
-# Kafka Broker Config: catalog (kafka)
+# [Staging Promotion Blocker] Kafka Broker Config: catalog (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: catalog (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/catalog.properties`**.
+Release automation paused promotion for **Kafka Broker Config: catalog (kafka)** (`DB212`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/catalog.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kafka/configs/catalog.properties`
+- **Validation check:** Expects **`log.retention.hours=168`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kafka/configs/catalog.properties` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

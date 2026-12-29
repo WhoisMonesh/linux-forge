@@ -1,7 +1,10 @@
-# Argo CD Application CR for ember
+# [Staging Promotion Blocker] Argo CD Application CR for ember
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for ember`**. A full configuration file is already staged at **`/opt/gitops/argocd/ember.yaml`**.
+Release automation paused promotion for **Argo CD Application CR for ember** (`CI144`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/ember.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: ember`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/argocd/ember.yaml`
+- **Validation check:** Expects **`name: ember`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/argocd/ember.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

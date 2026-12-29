@@ -1,7 +1,10 @@
-# udev Device Rule: iam (udev)
+# [Staging Promotion Blocker] udev Device Rule: iam (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: iam (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-iam.rules`**.
+Release automation paused promotion for **udev Device Rule: iam (udev)** (`RH298`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-iam.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="iam"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/udev/rules.d/99-iam.rules`
+- **Validation check:** Expects **`ID_SERIAL}=="iam"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/udev/rules.d/99-iam.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

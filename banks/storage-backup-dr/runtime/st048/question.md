@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: hook (zfs)
+# [Post-Deploy Regression] ZFS Dataset Policy: hook (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: hook (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/hook.conf`**.
+Following the latest release window, canary verification caught a regression on **ZFS Dataset Policy: hook (zfs)** (`ST048`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/hook.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/zfs/conf.d/hook.conf`
+- **Expected baseline:** **`tank/hook`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/zfs/conf.d/hook.conf` without replacing the entire file with a stub.
+- Restore **`tank/hook`** and confirm the configuration parses cleanly.

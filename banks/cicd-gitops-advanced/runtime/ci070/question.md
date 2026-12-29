@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for atlas
+# [SEV-2 Alert] Jenkinsfile Pipeline for atlas
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for atlas`**. A full configuration file is already staged at **`/opt/gitops/jenkins/atlas/Jenkinsfile`**.
+Automated health checks flagged **Jenkinsfile Pipeline for atlas** (`CI070`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/atlas/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-atlas`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/jenkins/atlas/Jenkinsfile`
+- **Symptom:** Service compliance verification failed because the expected setting **`Build-atlas`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/jenkins/atlas/Jenkinsfile` and remediate the faulty directive so **`Build-atlas`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

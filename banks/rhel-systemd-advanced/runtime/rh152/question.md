@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: db (slice)
+# [Change Request] Systemd .slice Cgroup: db (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: db (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-db.slice`**.
+Production change ticket **CR-5435** requires bringing **`Systemd .slice Cgroup: db (slice)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-db.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/app-db.slice`
+- **Required state:** Must enforce **`Description=Slice db`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/app-db.slice` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

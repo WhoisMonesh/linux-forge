@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: cli (tmpfiles)
+# [Staging Promotion Blocker] tmpfiles.d Cleanup Spec: cli (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: cli (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/cli.conf`**.
+Release automation paused promotion for **tmpfiles.d Cleanup Spec: cli (tmpfiles)** (`RH208`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/cli.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/tmpfiles.d/cli.conf`
+- **Validation check:** Expects **`/run/cli`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/tmpfiles.d/cli.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

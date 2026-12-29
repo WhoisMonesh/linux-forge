@@ -1,7 +1,10 @@
-# 15-Minute Queue Depth Check Cron
+# [SEV-2 Alert] 15-Minute Queue Depth Check Cron
 
-Configuration drift was detected during routine verification for **`15-Minute Queue Depth Check Cron`**. A full configuration file is already staged at **`/etc/cron.d/queue-depth`**.
+Automated health checks flagged **15-Minute Queue Depth Check Cron** (`M088`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/queue-depth` and remediate the misconfigured/drifted setting so that it enforces **`*/15 * * * * root /usr/local/bin/queue-depth.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/cron.d/queue-depth`
+- **Symptom:** Service compliance verification failed because the expected setting **`*/15 * * * * root /usr/local/bin/queue-depth.sh`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/cron.d/queue-depth` and remediate the faulty directive so **`*/15 * * * * root /usr/local/bin/queue-depth.sh`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

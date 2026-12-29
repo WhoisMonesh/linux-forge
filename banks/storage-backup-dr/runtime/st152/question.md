@@ -1,7 +1,10 @@
-# NFS Export Definition: db (nfs)
+# [Compliance Audit Finding] NFS Export Definition: db (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: db (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/db.exports`**.
+Internal security & reliability review raised finding **AUD-2587** for **NFS Export Definition: db (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/db.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/db.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/db`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/db.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

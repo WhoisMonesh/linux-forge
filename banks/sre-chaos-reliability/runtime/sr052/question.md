@@ -1,7 +1,10 @@
-# PodChaos Experiment: img (chaos)
+# [Post-Deploy Regression] PodChaos Experiment: img (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: img (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/img.yaml`**.
+Following the latest release window, canary verification caught a regression on **PodChaos Experiment: img (chaos)** (`SR052`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/img.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/chaos/pod/img.yaml`
+- **Expected baseline:** **`name: kill-img`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/chaos/pod/img.yaml` without replacing the entire file with a stub.
+- Restore **`name: kill-img`** and confirm the configuration parses cleanly.

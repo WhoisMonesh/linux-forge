@@ -1,7 +1,10 @@
-# Terraform Module Call: dynamodb
+# [Change Request] Terraform Module Call: dynamodb
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: dynamodb`**. A full configuration file is already staged at **`/opt/terraform/modules/dynamodb/main.tf`**.
+Production change ticket **CR-6980** requires bringing **`Terraform Module Call: dynamodb`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/dynamodb/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "dynamodb"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/terraform/modules/dynamodb/main.tf`
+- **Required state:** Must enforce **`module "dynamodb"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/modules/dynamodb/main.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

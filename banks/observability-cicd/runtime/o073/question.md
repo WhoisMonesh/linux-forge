@@ -1,7 +1,10 @@
-# Define SRE SLO Document: api-availability
+# [Compliance Audit Finding] Define SRE SLO Document: api-availability
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: api-availability`**. A full configuration file is already staged at **`/opt/sre/slos/api-availability.md`**.
+Internal security & reliability review raised finding **AUD-7590** for **Define SRE SLO Document: api-availability**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/api-availability.md` and remediate the misconfigured/drifted setting so that it enforces **`99.95%`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/slos/api-availability.md`
+- **Control requirement:** Configuration must explicitly enforce **`99.95%`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/slos/api-availability.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

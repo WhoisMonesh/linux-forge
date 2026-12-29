@@ -1,7 +1,10 @@
-# Define SRE SLO Document: cdn-cache-hit
+# [Post-Deploy Regression] Define SRE SLO Document: cdn-cache-hit
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: cdn-cache-hit`**. A full configuration file is already staged at **`/opt/sre/slos/cdn-cache-hit.md`**.
+Following the latest release window, canary verification caught a regression on **Define SRE SLO Document: cdn-cache-hit** (`O085`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/cdn-cache-hit.md` and remediate the misconfigured/drifted setting so that it enforces **`95%`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/slos/cdn-cache-hit.md`
+- **Expected baseline:** **`95%`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/slos/cdn-cache-hit.md` without replacing the entire file with a stub.
+- Restore **`95%`** and confirm the configuration parses cleanly.

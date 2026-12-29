@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for beta
+# [Post-Deploy Regression] Jenkinsfile Pipeline for beta
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for beta`**. A full configuration file is already staged at **`/opt/gitops/jenkins/beta/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for beta** (`CI062`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/beta/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-beta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/beta/Jenkinsfile`
+- **Expected baseline:** **`Build-beta`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/beta/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-beta`** and confirm the configuration parses cleanly.

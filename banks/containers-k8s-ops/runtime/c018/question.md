@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for envoy-proxy
+# [Compliance Audit Finding] Non-Root Dockerfile for envoy-proxy
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for envoy-proxy`**. A full configuration file is already staged at **`/opt/dockerfiles/envoy-proxy/Dockerfile`**.
+Internal security & reliability review raised finding **AUD-5259** for **Non-Root Dockerfile for envoy-proxy**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/envoy-proxy/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM envoyproxy/envoy:v1.31`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/dockerfiles/envoy-proxy/Dockerfile`
+- **Control requirement:** Configuration must explicitly enforce **`FROM envoyproxy/envoy:v1.31`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/dockerfiles/envoy-proxy/Dockerfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

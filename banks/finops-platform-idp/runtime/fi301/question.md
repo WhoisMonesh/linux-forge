@@ -1,7 +1,10 @@
-# FinOps Budget Policy: ing (finops)
+# [SEV-2 Alert] FinOps Budget Policy: ing (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: ing (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/ing.yaml`**.
+Automated health checks flagged **FinOps Budget Policy: ing (finops)** (`FI301`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/ing.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: ing`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/finops/ing.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`team: ing`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/finops/ing.yaml` and remediate the faulty directive so **`team: ing`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Samba Share Block: blob (smb)
+# [Compliance Audit Finding] Samba Share Block: blob (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: blob (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/blob.conf`**.
+Internal security & reliability review raised finding **AUD-1029** for **Samba Share Block: blob (smb)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/blob.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/samba/conf.d/blob.conf`
+- **Control requirement:** Configuration must explicitly enforce **`path = /srv/smb/blob`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/samba/conf.d/blob.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

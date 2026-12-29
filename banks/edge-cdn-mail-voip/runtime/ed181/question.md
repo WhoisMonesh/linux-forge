@@ -1,7 +1,10 @@
-# Squid ACL Policy: kiosk (squid)
+# [Compliance Audit Finding] Squid ACL Policy: kiosk (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: kiosk (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/kiosk.conf`**.
+Internal security & reliability review raised finding **AUD-8381** for **Squid ACL Policy: kiosk (squid)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/squid/conf.d/kiosk.conf`
+- **Control requirement:** Configuration must explicitly enforce **`allow_kiosk`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/squid/conf.d/kiosk.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

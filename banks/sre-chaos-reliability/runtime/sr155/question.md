@@ -1,7 +1,10 @@
-# Error Budget Policy: edge (slo)
+# [Compliance Audit Finding] Error Budget Policy: edge (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: edge (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/edge.yaml`**.
+Internal security & reliability review raised finding **AUD-8455** for **Error Budget Policy: edge (slo)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/budgets/edge.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`service: edge`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/budgets/edge.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: key (ldap)
+# [Staging Promotion Blocker] LDAP OU/User LDIF: key (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: key (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/key.ldif`**.
+Release automation paused promotion for **LDAP OU/User LDIF: key (ldap)** (`IA056`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/key.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=key,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/ldap/ldif/key.ldif`
+- **Validation check:** Expects **`uid=key,ou=users`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/ldap/ldif/key.ldif` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

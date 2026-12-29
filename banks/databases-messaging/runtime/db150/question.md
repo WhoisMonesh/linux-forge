@@ -1,7 +1,10 @@
-# Redis Hardening: loyalty (redis)
+# [Post-Deploy Regression] Redis Hardening: loyalty (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: loyalty (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/loyalty.conf`**.
+Following the latest release window, canary verification caught a regression on **Redis Hardening: loyalty (redis)** (`DB150`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/loyalty.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/redis/conf.d/loyalty.conf`
+- **Expected baseline:** **`bind 127.0.0.1`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/redis/conf.d/loyalty.conf` without replacing the entire file with a stub.
+- Restore **`bind 127.0.0.1`** and confirm the configuration parses cleanly.

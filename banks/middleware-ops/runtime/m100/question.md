@@ -1,7 +1,10 @@
-# Weekday Staging Startup Cron
+# [Post-Deploy Regression] Weekday Staging Startup Cron
 
-Configuration drift was detected during routine verification for **`Weekday Staging Startup Cron`**. A full configuration file is already staged at **`/etc/cron.d/staging-start`**.
+Following the latest release window, canary verification caught a regression on **Weekday Staging Startup Cron** (`M100`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/staging-start` and remediate the misconfigured/drifted setting so that it enforces **`0 7 * * 1-5 root /usr/local/bin/staging-start.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cron.d/staging-start`
+- **Expected baseline:** **`0 7 * * 1-5 root /usr/local/bin/staging-start.sh`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cron.d/staging-start` without replacing the entire file with a stub.
+- Restore **`0 7 * * 1-5 root /usr/local/bin/staging-start.sh`** and confirm the configuration parses cleanly.

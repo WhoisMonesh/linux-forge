@@ -1,7 +1,10 @@
-# Systemd .socket Unit: blob (socket)
+# [Compliance Audit Finding] Systemd .socket Unit: blob (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: blob (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-blob.socket`**.
+Internal security & reliability review raised finding **AUD-7749** for **Systemd .socket Unit: blob (socket)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-blob.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9411`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/sock-blob.socket`
+- **Control requirement:** Configuration must explicitly enforce **`ListenStream=9411`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/sock-blob.socket`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

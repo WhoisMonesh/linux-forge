@@ -1,7 +1,10 @@
-# Karpenter NodePool: edge (karpenter)
+# [Compliance Audit Finding] Karpenter NodePool: edge (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: edge (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/edge.yaml`**.
+Internal security & reliability review raised finding **AUD-9945** for **Karpenter NodePool: edge (karpenter)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/karpenter/edge.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: pool-edge`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/karpenter/edge.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

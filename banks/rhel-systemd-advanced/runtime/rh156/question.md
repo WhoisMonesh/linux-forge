@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: etl (slice)
+# [Change Request] Systemd .slice Cgroup: etl (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: etl (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-etl.slice`**.
+Production change ticket **CR-2464** requires bringing **`Systemd .slice Cgroup: etl (slice)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-etl.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice etl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/app-etl.slice`
+- **Required state:** Must enforce **`Description=Slice etl`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/app-etl.slice` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

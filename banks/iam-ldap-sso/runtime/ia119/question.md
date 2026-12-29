@@ -1,7 +1,10 @@
-# Kerberos Realm Config: kiosk (krb5)
+# [Post-Deploy Regression] Kerberos Realm Config: kiosk (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: kiosk (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/kiosk.conf`**.
+Following the latest release window, canary verification caught a regression on **Kerberos Realm Config: kiosk (krb5)** (`IA119`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`KIOSK.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/krb5.conf.d/kiosk.conf`
+- **Expected baseline:** **`KIOSK.INTERNAL`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/krb5.conf.d/kiosk.conf` without replacing the entire file with a stub.
+- Restore **`KIOSK.INTERNAL`** and confirm the configuration parses cleanly.

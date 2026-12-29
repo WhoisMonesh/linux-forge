@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for origin
+# [Post-Deploy Regression] Azure ARM/Bicep Storage Spec for origin
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for origin`**. A full configuration file is already staged at **`/opt/cloud/azure/origin.bicep`**.
+Following the latest release window, canary verification caught a regression on **Azure ARM/Bicep Storage Spec for origin** (`CL238`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/origin.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgoriginlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/azure/origin.bicep`
+- **Expected baseline:** **`stgoriginlf`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/azure/origin.bicep` without replacing the entire file with a stub.
+- Restore **`stgoriginlf`** and confirm the configuration parses cleanly.

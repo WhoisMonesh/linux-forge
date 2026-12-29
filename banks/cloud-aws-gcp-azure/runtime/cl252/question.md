@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for bridge
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for bridge
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for bridge`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/bridge.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for bridge** (`CL252`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/bridge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: bridge-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/bridge.yaml`
+- **Expected baseline:** **`hostname: bridge-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/bridge.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: bridge-node`** and confirm the configuration parses cleanly.

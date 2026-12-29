@@ -1,7 +1,10 @@
-# Kafka Broker Config: identity (kafka)
+# [Change Request] Kafka Broker Config: identity (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: identity (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/identity.properties`**.
+Production change ticket **CR-4542** requires bringing **`Kafka Broker Config: identity (kafka)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/identity.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kafka/configs/identity.properties`
+- **Required state:** Must enforce **`log.retention.hours=168`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kafka/configs/identity.properties` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

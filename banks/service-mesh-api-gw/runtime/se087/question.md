@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: crm (mtls)
+# [On-Call Handoff] Istio mTLS PeerAuth: crm (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: crm (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-crm.yaml`**.
+Previous on-call escalated **Istio mTLS PeerAuth: crm (mtls)** (`SE087`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-crm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: crm-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/mesh/mtls/pa-crm.yaml`
+- **Goal:** Ensure **`name: crm-strict`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/mesh/mtls/pa-crm.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

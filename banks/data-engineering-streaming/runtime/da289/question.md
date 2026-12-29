@@ -1,7 +1,10 @@
-# Debezium Connector JSON: fw (cdc)
+# [Post-Deploy Regression] Debezium Connector JSON: fw (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: fw (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/fw.json`**.
+Following the latest release window, canary verification caught a regression on **Debezium Connector JSON: fw (cdc)** (`DA289`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/fw.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/debezium/fw.json`
+- **Expected baseline:** **`cdc-fw`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/debezium/fw.json` without replacing the entire file with a stub.
+- Restore **`cdc-fw`** and confirm the configuration parses cleanly.

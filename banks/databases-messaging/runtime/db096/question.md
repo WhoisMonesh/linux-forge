@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: kiosk (mysql)
+# [Compliance Audit Finding] MySQL/MariaDB Tuning: kiosk (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: kiosk (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/kiosk.cnf`**.
+Internal security & reliability review raised finding **AUD-4723** for **MySQL/MariaDB Tuning: kiosk (mysql)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/kiosk.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mysql/mysql.conf.d/kiosk.cnf`
+- **Control requirement:** Configuration must explicitly enforce **`# kiosk`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mysql/mysql.conf.d/kiosk.cnf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

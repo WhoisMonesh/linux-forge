@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for kernel
+# [Staging Promotion Blocker] Jenkinsfile Pipeline for kernel
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for kernel`**. A full configuration file is already staged at **`/opt/gitops/jenkins/kernel/Jenkinsfile`**.
+Release automation paused promotion for **Jenkinsfile Pipeline for kernel** (`CI099`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/kernel/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-kernel`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/jenkins/kernel/Jenkinsfile`
+- **Validation check:** Expects **`Build-kernel`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/jenkins/kernel/Jenkinsfile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

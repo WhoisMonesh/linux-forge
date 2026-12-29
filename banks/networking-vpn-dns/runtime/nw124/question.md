@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for delta
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for delta
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for delta`**. A full configuration file is already staged at **`/etc/wireguard/wg-delta.conf`**.
+Internal security & reliability review raised finding **AUD-6205** for **WireGuard VPN Tunnel Config for delta**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-delta.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51823`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-delta.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-delta.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51823`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-delta.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

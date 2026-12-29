@@ -1,7 +1,10 @@
-# Kong Declarative Route: flow (kong)
+# [On-Call Handoff] Kong Declarative Route: flow (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: flow (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/flow.yaml`**.
+Previous on-call escalated **Kong Declarative Route: flow (kong)** (`SE225`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/flow.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: flow-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/kong/routes/flow.yaml`
+- **Goal:** Ensure **`name: flow-svc`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/kong/routes/flow.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

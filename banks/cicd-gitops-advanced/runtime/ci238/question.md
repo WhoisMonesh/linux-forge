@@ -1,7 +1,10 @@
-# Flux Kustomization CR for origin
+# [Staging Promotion Blocker] Flux Kustomization CR for origin
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for origin`**. A full configuration file is already staged at **`/opt/gitops/flux/origin.yaml`**.
+Release automation paused promotion for **Flux Kustomization CR for origin** (`CI238`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/origin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: origin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/flux/origin.yaml`
+- **Validation check:** Expects **`name: origin`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/flux/origin.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Istio VirtualService: ha (istio)
+# [Compliance Audit Finding] Istio VirtualService: ha (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: ha (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-ha.yaml`**.
+Internal security & reliability review raised finding **AUD-7102** for **Istio VirtualService: ha (istio)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-ha.yaml` and remediate the misconfigured/drifted setting so that it enforces **`ha.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/mesh/istio/vs-ha.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`ha.svc.cluster.local`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/mesh/istio/vs-ha.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Ansible: Configure UFW Firewall Playbook
+# [Compliance Audit Finding] Ansible: Configure UFW Firewall Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Configure UFW Firewall Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-ufw.yml`**.
+Internal security & reliability review raised finding **AUD-2436** for **Ansible: Configure UFW Firewall Playbook**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/install-ufw.yml` and remediate the misconfigured/drifted setting so that it enforces **`ufw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/playbooks/install-ufw.yml`
+- **Control requirement:** Configuration must explicitly enforce **`ufw`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/playbooks/install-ufw.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

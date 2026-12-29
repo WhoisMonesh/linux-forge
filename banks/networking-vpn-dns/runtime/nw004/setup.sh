@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /etc/bind/zones
 cat <<'EOF' > /etc/bind/zones/db.delta.internal
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 ; BIND9 authoritative DNS zone (db.delta.internal | nw004)
 $TTL 300
 $TTL 300

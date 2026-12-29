@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: img (gameday)
+# [Post-Deploy Regression] DR Game-Day Checklist: img (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: img (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/img.md`**.
+Following the latest release window, canary verification caught a regression on **DR Game-Day Checklist: img (gameday)** (`SR300`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/img.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/gameday/img.md`
+- **Expected baseline:** **`Game Day: img`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/gameday/img.md` without replacing the entire file with a stub.
+- Restore **`Game Day: img`** and confirm the configuration parses cleanly.

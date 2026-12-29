@@ -1,7 +1,10 @@
-# Terraform Variable: max_nodes (number)
+# [Staging Promotion Blocker] Terraform Variable: max_nodes (number)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: max_nodes (number)`**. A full configuration file is already staged at **`/opt/terraform/vars/max_nodes.tf`**.
+Release automation paused promotion for **Terraform Variable: max_nodes (number)** (`T039`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/max_nodes.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "max_nodes"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/vars/max_nodes.tf`
+- **Validation check:** Expects **`variable "max_nodes"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/vars/max_nodes.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

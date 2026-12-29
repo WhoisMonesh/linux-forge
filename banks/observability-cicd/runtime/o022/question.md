@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: BackupFailed
+# [SEV-2 Alert] Prometheus Alert Rule: BackupFailed
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: BackupFailed`**. A full configuration file is already staged at **`/opt/prometheus/alerts/BackupFailed.yml`**.
+Automated health checks flagged **Prometheus Alert Rule: BackupFailed** (`O022`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/BackupFailed.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: BackupFailed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/prometheus/alerts/BackupFailed.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`alert: BackupFailed`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/prometheus/alerts/BackupFailed.yml` and remediate the faulty directive so **`alert: BackupFailed`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

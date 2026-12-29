@@ -1,7 +1,10 @@
-# nftables Firewall Table for cedar
+# [Compliance Audit Finding] nftables Firewall Table for cedar
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for cedar`**. A full configuration file is already staged at **`/etc/nftables.d/cedar.nft`**.
+Internal security & reliability review raised finding **AUD-9668** for **nftables Firewall Table for cedar**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/cedar.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet cedar_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/cedar.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet cedar_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/cedar.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

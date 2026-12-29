@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: flow (mtls)
+# [Compliance Audit Finding] Istio mTLS PeerAuth: flow (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: flow (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-flow.yaml`**.
+Internal security & reliability review raised finding **AUD-4785** for **Istio mTLS PeerAuth: flow (mtls)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-flow.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: flow-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/mesh/mtls/pa-flow.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: flow-strict`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/mesh/mtls/pa-flow.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: meta (dovecot)
+# [Compliance Audit Finding] Dovecot Mailbox Config: meta (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: meta (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-meta.conf`**.
+Internal security & reliability review raised finding **AUD-6885** for **Dovecot Mailbox Config: meta (dovecot)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-meta.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/dovecot/conf.d/90-meta.conf`
+- **Control requirement:** Configuration must explicitly enforce **`namespace meta`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/dovecot/conf.d/90-meta.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

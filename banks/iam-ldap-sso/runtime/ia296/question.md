@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: hook (pam)
+# [Compliance Audit Finding] PAM Policy Drop-In: hook (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: hook (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-hook`**.
+Internal security & reliability review raised finding **AUD-8608** for **PAM Policy Drop-In: hook (pam)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-hook` and remediate the misconfigured/drifted setting so that it enforces **`service: hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/pam.d/custom-hook`
+- **Control requirement:** Configuration must explicitly enforce **`service: hook`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/pam.d/custom-hook`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

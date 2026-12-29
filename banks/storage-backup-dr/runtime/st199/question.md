@@ -1,7 +1,10 @@
-# Samba Share Block: boot (smb)
+# [Change Request] Samba Share Block: boot (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: boot (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/boot.conf`**.
+Production change ticket **CR-8352** requires bringing **`Samba Share Block: boot (smb)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/boot.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/samba/conf.d/boot.conf`
+- **Required state:** Must enforce **`path = /srv/smb/boot`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/samba/conf.d/boot.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

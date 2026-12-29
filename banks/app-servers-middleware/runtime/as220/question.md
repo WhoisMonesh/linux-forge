@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: data (pm2)
+# [SEV-2 Alert] PM2 Node Cluster Config: data (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: data (pm2)`**. A full configuration file is already staged at **`/etc/pm2/data.json`**.
+Automated health checks flagged **PM2 Node Cluster Config: data (pm2)** (`AS220`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/data.json` and remediate the misconfigured/drifted setting so that it enforces **`8720`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pm2/data.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`8720`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pm2/data.json` and remediate the faulty directive so **`8720`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

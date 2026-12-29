@@ -1,7 +1,10 @@
-# Backstage Component YAML: blob (backstage)
+# [Post-Deploy Regression] Backstage Component YAML: blob (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: blob (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/blob.yaml`**.
+Following the latest release window, canary verification caught a regression on **Backstage Component YAML: blob (backstage)** (`FI012`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/blob.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/backstage/blob.yaml`
+- **Expected baseline:** **`owner: team-blob`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/backstage/blob.yaml` without replacing the entire file with a stub.
+- Restore **`owner: team-blob`** and confirm the configuration parses cleanly.

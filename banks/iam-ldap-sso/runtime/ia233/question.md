@@ -1,7 +1,10 @@
-# OIDC Client Spec: ha (oidc)
+# [Change Request] OIDC Client Spec: ha (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: ha (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/ha.json`**.
+Production change ticket **CR-8860** requires bringing **`OIDC Client Spec: ha (oidc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/ha.json` and remediate the misconfigured/drifted setting so that it enforces **`ha-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keycloak/clients/ha.json`
+- **Required state:** Must enforce **`ha-app`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keycloak/clients/ha.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

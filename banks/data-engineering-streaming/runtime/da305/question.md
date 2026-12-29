@@ -1,7 +1,10 @@
-# Debezium Connector JSON: kiosk (cdc)
+# [SEV-2 Alert] Debezium Connector JSON: kiosk (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: kiosk (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/kiosk.json`**.
+Automated health checks flagged **Debezium Connector JSON: kiosk (cdc)** (`DA305`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/kiosk.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/debezium/kiosk.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`cdc-kiosk`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/debezium/kiosk.json` and remediate the faulty directive so **`cdc-kiosk`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

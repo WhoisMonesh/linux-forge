@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for mercury
+# [Staging Promotion Blocker] Jenkinsfile Pipeline for mercury
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for mercury`**. A full configuration file is already staged at **`/opt/gitops/jenkins/mercury/Jenkinsfile`**.
+Release automation paused promotion for **Jenkinsfile Pipeline for mercury** (`CI108`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/mercury/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-mercury`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/jenkins/mercury/Jenkinsfile`
+- **Validation check:** Expects **`Build-mercury`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/jenkins/mercury/Jenkinsfile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

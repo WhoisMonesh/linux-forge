@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role k3s_agent
+# [Change Request] Vault/Vars Config for Role k3s_agent
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role k3s_agent`**. A full configuration file is already staged at **`/opt/ansible/group_vars/k3s_agent.yml`**.
+Production change ticket **CR-9441** requires bringing **`Vault/Vars Config for Role k3s_agent`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/k3s_agent.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: k3s_agent`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/ansible/group_vars/k3s_agent.yml`
+- **Required state:** Must enforce **`role_name: k3s_agent`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/ansible/group_vars/k3s_agent.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

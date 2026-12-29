@@ -1,7 +1,10 @@
-# Suricata Alert Rule: mesh (suricata)
+# [Compliance Audit Finding] Suricata Alert Rule: mesh (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: mesh (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/mesh.rules`**.
+Internal security & reliability review raised finding **AUD-7521** for **Suricata Alert Rule: mesh (suricata)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/mesh.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/suricata/rules/mesh.rules`
+- **Control requirement:** Configuration must explicitly enforce **`Probe mesh`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/suricata/rules/mesh.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

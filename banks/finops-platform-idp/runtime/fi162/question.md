@@ -1,7 +1,10 @@
-# KEDA ScaledObject: flag (keda)
+# [Staging Promotion Blocker] KEDA ScaledObject: flag (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: flag (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/flag.yaml`**.
+Release automation paused promotion for **KEDA ScaledObject: flag (keda)** (`FI162`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/flag.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: flag-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/idp/keda/flag.yaml`
+- **Validation check:** Expects **`name: flag-scale`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/idp/keda/flag.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Debezium Connector JSON: key (cdc)
+# [Compliance Audit Finding] Debezium Connector JSON: key (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: key (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/key.json`**.
+Internal security & reliability review raised finding **AUD-6713** for **Debezium Connector JSON: key (cdc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/key.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/debezium/key.json`
+- **Control requirement:** Configuration must explicitly enforce **`cdc-key`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/debezium/key.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

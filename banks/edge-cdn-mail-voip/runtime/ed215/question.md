@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: dns (cf)
+# [Change Request] Cloudflare Tunnel Ingress: dns (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: dns (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/dns.yml`**.
+Production change ticket **CR-5862** requires bringing **`Cloudflare Tunnel Ingress: dns (cf)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/dns.yml` and remediate the misconfigured/drifted setting so that it enforces **`dns.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/cloudflared/conf.d/dns.yml`
+- **Required state:** Must enforce **`dns.edge.example.com`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/cloudflared/conf.d/dns.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

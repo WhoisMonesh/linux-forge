@@ -1,7 +1,10 @@
-# Suricata Alert Rule: img (suricata)
+# [Post-Deploy Regression] Suricata Alert Rule: img (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: img (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/img.rules`**.
+Following the latest release window, canary verification caught a regression on **Suricata Alert Rule: img (suricata)** (`ED300`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/img.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/suricata/rules/img.rules`
+- **Expected baseline:** **`Probe img`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/suricata/rules/img.rules` without replacing the entire file with a stub.
+- Restore **`Probe img`** and confirm the configuration parses cleanly.

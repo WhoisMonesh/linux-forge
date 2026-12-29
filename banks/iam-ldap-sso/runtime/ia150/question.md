@@ -1,8 +1,10 @@
-# SSSD Domain Profile: cron (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: cron (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: cron (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/cron.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: cron (sssd)** (`IA150`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/cron.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/cron.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/cron.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/cron.conf`
+- **Expected baseline:** **`[domain/cron.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/cron.conf` without replacing the entire file with a stub.
+- Restore **`[domain/cron.internal]`** and confirm the configuration parses cleanly.

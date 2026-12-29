@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for fiber
+# [SEV-2 Alert] Jenkinsfile Pipeline for fiber
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for fiber`**. A full configuration file is already staged at **`/opt/gitops/jenkins/fiber/Jenkinsfile`**.
+Automated health checks flagged **Jenkinsfile Pipeline for fiber** (`CI086`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/fiber/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-fiber`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/jenkins/fiber/Jenkinsfile`
+- **Symptom:** Service compliance verification failed because the expected setting **`Build-fiber`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/jenkins/fiber/Jenkinsfile` and remediate the faulty directive so **`Build-fiber`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

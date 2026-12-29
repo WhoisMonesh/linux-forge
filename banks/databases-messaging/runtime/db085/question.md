@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: geo (mysql)
+# [Post-Deploy Regression] MySQL/MariaDB Tuning: geo (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: geo (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/geo.cnf`**.
+Following the latest release window, canary verification caught a regression on **MySQL/MariaDB Tuning: geo (mysql)** (`DB085`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/geo.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mysql/mysql.conf.d/geo.cnf`
+- **Expected baseline:** **`# geo`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mysql/mysql.conf.d/geo.cnf` without replacing the entire file with a stub.
+- Restore **`# geo`** and confirm the configuration parses cleanly.

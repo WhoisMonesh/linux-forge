@@ -1,7 +1,10 @@
-# Raise Open File Limits for postgres
+# [Post-Deploy Regression] Raise Open File Limits for postgres
 
-Configuration drift was detected during routine verification for **`Raise Open File Limits for postgres`**. A full configuration file is already staged at **`/etc/security/limits.d/pg.conf`**.
+Following the latest release window, canary verification caught a regression on **Raise Open File Limits for postgres** (`M077`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/security/limits.d/pg.conf` and remediate the misconfigured/drifted setting so that it enforces **`postgres soft nofile 65536`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/security/limits.d/pg.conf`
+- **Expected baseline:** **`postgres soft nofile 65536`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/security/limits.d/pg.conf` without replacing the entire file with a stub.
+- Restore **`postgres soft nofile 65536`** and confirm the configuration parses cleanly.

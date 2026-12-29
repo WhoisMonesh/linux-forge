@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for kite
+# [SEV-2 Alert] Azure ARM/Bicep Storage Spec for kite
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for kite`**. A full configuration file is already staged at **`/opt/cloud/azure/kite.bicep`**.
+Automated health checks flagged **Azure ARM/Bicep Storage Spec for kite** (`CL220`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/kite.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgkitelf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/azure/kite.bicep`
+- **Symptom:** Service compliance verification failed because the expected setting **`stgkitelf`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/azure/kite.bicep` and remediate the faulty directive so **`stgkitelf`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

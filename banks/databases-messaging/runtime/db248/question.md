@@ -1,7 +1,10 @@
-# Kafka Broker Config: legal (kafka)
+# [Post-Deploy Regression] Kafka Broker Config: legal (kafka)
 
-Configuration drift was detected during routine verification for **`Kafka Broker Config: legal (kafka)`**. A full configuration file is already staged at **`/etc/kafka/configs/legal.properties`**.
+Following the latest release window, canary verification caught a regression on **Kafka Broker Config: legal (kafka)** (`DB248`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kafka/configs/legal.properties` and remediate the misconfigured/drifted setting so that it enforces **`log.retention.hours=168`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/kafka/configs/legal.properties`
+- **Expected baseline:** **`log.retention.hours=168`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/kafka/configs/legal.properties` without replacing the entire file with a stub.
+- Restore **`log.retention.hours=168`** and confirm the configuration parses cleanly.

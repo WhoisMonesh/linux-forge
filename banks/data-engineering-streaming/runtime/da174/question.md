@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: iam (dbt)
+# [Staging Promotion Blocker] dbt Analytics SQL Model: iam (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: iam (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/iam.sql`**.
+Release automation paused promotion for **dbt Analytics SQL Model: iam (dbt)** (`DA174`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/iam.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.iam_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/dbt/models/iam.sql`
+- **Validation check:** Expects **`raw.iam_events`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/dbt/models/iam.sql` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

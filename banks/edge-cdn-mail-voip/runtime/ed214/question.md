@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: db (cf)
+# [Post-Deploy Regression] Cloudflare Tunnel Ingress: db (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: db (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/db.yml`**.
+Following the latest release window, canary verification caught a regression on **Cloudflare Tunnel Ingress: db (cf)** (`ED214`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/db.yml` and remediate the misconfigured/drifted setting so that it enforces **`db.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cloudflared/conf.d/db.yml`
+- **Expected baseline:** **`db.edge.example.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cloudflared/conf.d/db.yml` without replacing the entire file with a stub.
+- Restore **`db.edge.example.com`** and confirm the configuration parses cleanly.

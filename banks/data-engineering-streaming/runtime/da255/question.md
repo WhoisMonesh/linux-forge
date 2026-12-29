@@ -1,7 +1,10 @@
-# Debezium Connector JSON: auth (cdc)
+# [Staging Promotion Blocker] Debezium Connector JSON: auth (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: auth (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/auth.json`**.
+Release automation paused promotion for **Debezium Connector JSON: auth (cdc)** (`DA255`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/auth.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-auth`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/debezium/auth.json`
+- **Validation check:** Expects **`cdc-auth`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/debezium/auth.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

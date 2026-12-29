@@ -1,7 +1,10 @@
-# k6 Performance Script: edge (k6)
+# [Change Request] k6 Performance Script: edge (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: edge (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/edge.js`**.
+Production change ticket **CR-5575** requires bringing **`k6 Performance Script: edge (k6)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/edge.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/loadtest/k6/edge.js`
+- **Required state:** Must enforce **`http://localhost/edge`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/loadtest/k6/edge.js` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

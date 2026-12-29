@@ -1,7 +1,10 @@
-# Airflow DAG Python: key (airflow)
+# [Post-Deploy Regression] Airflow DAG Python: key (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: key (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/key_dag.py`**.
+Following the latest release window, canary verification caught a regression on **Airflow DAG Python: key (airflow)** (`DA056`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/key_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`key_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/airflow/dags/key_dag.py`
+- **Expected baseline:** **`key_pipeline`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/airflow/dags/key_dag.py` without replacing the entire file with a stub.
+- Restore **`key_pipeline`** and confirm the configuration parses cleanly.

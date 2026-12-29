@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for omega.local
+# [Staging Promotion Blocker] CoreDNS Corefile Block for omega.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for omega.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/omega.corefile`**.
+Release automation paused promotion for **CoreDNS Corefile Block for omega.local** (`NW068`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/omega.corefile` and remediate the misconfigured/drifted setting so that it enforces **`omega.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/coredns/conf.d/omega.corefile`
+- **Validation check:** Expects **`omega.local:53`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/coredns/conf.d/omega.corefile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

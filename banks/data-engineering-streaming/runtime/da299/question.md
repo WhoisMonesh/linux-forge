@@ -1,7 +1,10 @@
-# Debezium Connector JSON: idx (cdc)
+# [Change Request] Debezium Connector JSON: idx (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: idx (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/idx.json`**.
+Production change ticket **CR-9061** requires bringing **`Debezium Connector JSON: idx (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/idx.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-idx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/idx.json`
+- **Required state:** Must enforce **`cdc-idx`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/idx.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

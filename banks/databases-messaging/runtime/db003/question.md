@@ -1,7 +1,12 @@
-# PostgreSQL Tuning: analytics (postgres)
+# [On-Call Handoff] PostgreSQL Tuning: analytics (postgres)
 
-Configuration drift was detected during routine verification for **`PostgreSQL Tuning: analytics (postgres)`**. A full configuration file is already staged at **`/etc/postgresql/16/main/conf.d/analytics.conf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postgresql/16/main/conf.d/analytics.conf` and remediate the misconfigured/drifted setting so that it enforces **`max_connections = 200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Previous on-call escalated **PostgreSQL Tuning: analytics (postgres)** (`DB003`) after overnight drift alerts fired repeatedly.
+
+- **Config location:** `/etc/postgresql/16/main/conf.d/analytics.conf`
+- **Goal:** Ensure **`max_connections = 200`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/postgresql/16/main/conf.d/analytics.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

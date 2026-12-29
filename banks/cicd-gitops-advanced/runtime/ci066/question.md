@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for zeta
+# [Change Request] Jenkinsfile Pipeline for zeta
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for zeta`**. A full configuration file is already staged at **`/opt/gitops/jenkins/zeta/Jenkinsfile`**.
+Production change ticket **CR-5378** requires bringing **`Jenkinsfile Pipeline for zeta`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/zeta/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-zeta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/jenkins/zeta/Jenkinsfile`
+- **Required state:** Must enforce **`Build-zeta`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/jenkins/zeta/Jenkinsfile` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

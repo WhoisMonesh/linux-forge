@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for orbit
+# [Compliance Audit Finding] GitLab CI Pipeline for orbit
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for orbit`**. A full configuration file is already staged at **`/opt/gitops/gitlab/orbit/.gitlab-ci.yml`**.
+Internal security & reliability review raised finding **AUD-1104** for **GitLab CI Pipeline for orbit**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/orbit/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_orbit:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/gitlab/orbit/.gitlab-ci.yml`
+- **Control requirement:** Configuration must explicitly enforce **`test_orbit:`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/gitlab/orbit/.gitlab-ci.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

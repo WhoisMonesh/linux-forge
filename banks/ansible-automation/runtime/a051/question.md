@@ -1,7 +1,10 @@
-# Ansible: Sync /etc/hosts Entries Playbook
+# [Staging Promotion Blocker] Ansible: Sync /etc/hosts Entries Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Sync /etc/hosts Entries Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/configure-hosts.yml`**.
+Release automation paused promotion for **Ansible: Sync /etc/hosts Entries Playbook** (`A051`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/configure-hosts.yml` and remediate the misconfigured/drifted setting so that it enforces **`/etc/hosts`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/playbooks/configure-hosts.yml`
+- **Validation check:** Expects **`/etc/hosts`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/playbooks/configure-hosts.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

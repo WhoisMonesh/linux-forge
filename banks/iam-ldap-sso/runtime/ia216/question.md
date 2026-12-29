@@ -1,7 +1,10 @@
-# OIDC Client Spec: docs (oidc)
+# [SEV-2 Alert] OIDC Client Spec: docs (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: docs (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/docs.json`**.
+Automated health checks flagged **OIDC Client Spec: docs (oidc)** (`IA216`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/docs.json` and remediate the misconfigured/drifted setting so that it enforces **`docs-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/keycloak/clients/docs.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`docs-app`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/keycloak/clients/docs.json` and remediate the faulty directive so **`docs-app`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

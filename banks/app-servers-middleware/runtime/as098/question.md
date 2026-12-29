@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: crm (caddy)
+# [Compliance Audit Finding] Caddy Reverse Proxy: crm (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: crm (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/crm.caddy`**.
+Internal security & reliability review raised finding **AUD-2322** for **Caddy Reverse Proxy: crm (caddy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/crm.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8598`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/caddy/sites/crm.caddy`
+- **Control requirement:** Configuration must explicitly enforce **`8598`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/caddy/sites/crm.caddy`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

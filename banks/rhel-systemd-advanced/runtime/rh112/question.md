@@ -1,7 +1,10 @@
-# Systemd .path Unit: iam (path)
+# [Compliance Audit Finding] Systemd .path Unit: iam (path)
 
-Configuration drift was detected during routine verification for **`Systemd .path Unit: iam (path)`**. A full configuration file is already staged at **`/etc/systemd/system/watch-iam.path`**.
+Internal security & reliability review raised finding **AUD-1830** for **Systemd .path Unit: iam (path)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/watch-iam.path` and remediate the misconfigured/drifted setting so that it enforces **`PathChanged=/opt/watch/iam`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/watch-iam.path`
+- **Control requirement:** Configuration must explicitly enforce **`PathChanged=/opt/watch/iam`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/watch-iam.path`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

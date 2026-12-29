@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: CronJobMissed
+# [Change Request] Prometheus Alert Rule: CronJobMissed
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: CronJobMissed`**. A full configuration file is already staged at **`/opt/prometheus/alerts/CronJobMissed.yml`**.
+Production change ticket **CR-6847** requires bringing **`Prometheus Alert Rule: CronJobMissed`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/CronJobMissed.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: CronJobMissed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/prometheus/alerts/CronJobMissed.yml`
+- **Required state:** Must enforce **`alert: CronJobMissed`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/prometheus/alerts/CronJobMissed.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

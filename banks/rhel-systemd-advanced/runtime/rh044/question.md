@@ -1,7 +1,10 @@
-# Systemd .socket Unit: gql (socket)
+# [Staging Promotion Blocker] Systemd .socket Unit: gql (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: gql (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-gql.socket`**.
+Release automation paused promotion for **Systemd .socket Unit: gql (socket)** (`RH044`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-gql.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9443`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/sock-gql.socket`
+- **Validation check:** Expects **`ListenStream=9443`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/sock-gql.socket` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

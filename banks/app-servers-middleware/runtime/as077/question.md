@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: grpc (traefik)
+# [Change Request] Traefik Dynamic Router: grpc (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: grpc (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/grpc.yml`**.
+Production change ticket **CR-2925** requires bringing **`Traefik Dynamic Router: grpc (traefik)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/grpc.yml` and remediate the misconfigured/drifted setting so that it enforces **`8577`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/traefik/dynamic/grpc.yml`
+- **Required state:** Must enforce **`8577`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/traefik/dynamic/grpc.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

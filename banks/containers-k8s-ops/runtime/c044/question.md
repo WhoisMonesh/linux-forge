@@ -1,7 +1,10 @@
-# Compose Stack Definition: nats-box
+# [SEV-2 Alert] Compose Stack Definition: nats-box
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: nats-box`**. A full configuration file is already staged at **`/opt/compose/nats-box/docker-compose.yml`**.
+Automated health checks flagged **Compose Stack Definition: nats-box** (`C044`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/nats-box/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`nats-box:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/compose/nats-box/docker-compose.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`nats-box:`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/compose/nats-box/docker-compose.yml` and remediate the faulty directive so **`nats-box:`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

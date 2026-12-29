@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: forms (pm2)
+# [On-Call Handoff] PM2 Node Cluster Config: forms (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: forms (pm2)`**. A full configuration file is already staged at **`/etc/pm2/forms.json`**.
+Previous on-call escalated **PM2 Node Cluster Config: forms (pm2)** (`AS231`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/forms.json` and remediate the misconfigured/drifted setting so that it enforces **`8731`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/pm2/forms.json`
+- **Goal:** Ensure **`8731`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/pm2/forms.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

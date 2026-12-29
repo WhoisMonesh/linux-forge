@@ -1,7 +1,10 @@
-# PodChaos Experiment: cdn (chaos)
+# [SEV-2 Alert] PodChaos Experiment: cdn (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: cdn (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/cdn.yaml`**.
+Automated health checks flagged **PodChaos Experiment: cdn (chaos)** (`SR018`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/cdn.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-cdn`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/chaos/pod/cdn.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: kill-cdn`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/chaos/pod/cdn.yaml` and remediate the faulty directive so **`name: kill-cdn`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

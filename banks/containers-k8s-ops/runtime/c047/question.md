@@ -1,7 +1,10 @@
-# Compose Stack Definition: mysql-adminer
+# [On-Call Handoff] Compose Stack Definition: mysql-adminer
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: mysql-adminer`**. A full configuration file is already staged at **`/opt/compose/mysql-adminer/docker-compose.yml`**.
+Previous on-call escalated **Compose Stack Definition: mysql-adminer** (`C047`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/mysql-adminer/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`mysql-adminer:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/compose/mysql-adminer/docker-compose.yml`
+- **Goal:** Ensure **`mysql-adminer:`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/compose/mysql-adminer/docker-compose.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

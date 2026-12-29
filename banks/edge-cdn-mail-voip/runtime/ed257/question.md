@@ -1,7 +1,10 @@
-# Suricata Alert Rule: bak (suricata)
+# [Change Request] Suricata Alert Rule: bak (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: bak (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/bak.rules`**.
+Production change ticket **CR-3132** requires bringing **`Suricata Alert Rule: bak (suricata)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/bak.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/suricata/rules/bak.rules`
+- **Required state:** Must enforce **`Probe bak`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/suricata/rules/bak.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

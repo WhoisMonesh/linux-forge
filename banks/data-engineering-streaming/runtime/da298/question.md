@@ -1,7 +1,10 @@
-# Debezium Connector JSON: iam (cdc)
+# [Post-Deploy Regression] Debezium Connector JSON: iam (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: iam (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/iam.json`**.
+Following the latest release window, canary verification caught a regression on **Debezium Connector JSON: iam (cdc)** (`DA298`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/iam.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-iam`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/debezium/iam.json`
+- **Expected baseline:** **`cdc-iam`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/debezium/iam.json` without replacing the entire file with a stub.
+- Restore **`cdc-iam`** and confirm the configuration parses cleanly.

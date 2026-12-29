@@ -1,7 +1,10 @@
-# PostgreSQL Tuning: images (postgres)
+# [Compliance Audit Finding] PostgreSQL Tuning: images (postgres)
 
-Configuration drift was detected during routine verification for **`PostgreSQL Tuning: images (postgres)`**. A full configuration file is already staged at **`/etc/postgresql/16/main/conf.d/images.conf`**.
+Internal security & reliability review raised finding **AUD-2375** for **PostgreSQL Tuning: images (postgres)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postgresql/16/main/conf.d/images.conf` and remediate the misconfigured/drifted setting so that it enforces **`max_connections = 200`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/postgresql/16/main/conf.d/images.conf`
+- **Control requirement:** Configuration must explicitly enforce **`max_connections = 200`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/postgresql/16/main/conf.d/images.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

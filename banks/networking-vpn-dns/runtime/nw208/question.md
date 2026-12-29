@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for forge
+# [Staging Promotion Blocker] Keepalived VRRP HA Block for forge
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for forge`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/forge.conf`**.
+Release automation paused promotion for **Keepalived VRRP HA Block for forge** (`NW208`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/forge.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.28.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keepalived/conf.d/forge.conf`
+- **Validation check:** Expects **`10.60.28.254`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keepalived/conf.d/forge.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

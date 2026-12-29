@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: etl (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: etl (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: etl (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/etl.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: etl (ch)** (`DA218`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/etl.sql` and remediate the misconfigured/drifted setting so that it enforces **`etl_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/etl.sql`
+- **Expected baseline:** **`etl_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/etl.sql` without replacing the entire file with a stub.
+- Restore **`etl_logs`** and confirm the configuration parses cleanly.

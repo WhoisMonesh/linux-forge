@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for fiber
+# [Staging Promotion Blocker] GitLab CI Pipeline for fiber
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for fiber`**. A full configuration file is already staged at **`/opt/gitops/gitlab/fiber/.gitlab-ci.yml`**.
+Release automation paused promotion for **GitLab CI Pipeline for fiber** (`CI026`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/fiber/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_fiber:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/gitlab/fiber/.gitlab-ci.yml`
+- **Validation check:** Expects **`test_fiber:`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/gitlab/fiber/.gitlab-ci.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

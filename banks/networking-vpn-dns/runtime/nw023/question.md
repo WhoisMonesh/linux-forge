@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for edge.internal
+# [Change Request] BIND9 DNS Zone File for edge.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for edge.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.edge.internal`**.
+Production change ticket **CR-8247** requires bringing **`BIND9 DNS Zone File for edge.internal`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.edge.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.23.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/bind/zones/db.edge.internal`
+- **Required state:** Must enforce **`10.50.23.10`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/bind/zones/db.edge.internal` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

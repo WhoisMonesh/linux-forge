@@ -1,7 +1,10 @@
-# Debezium Connector JSON: flag (cdc)
+# [Compliance Audit Finding] Debezium Connector JSON: flag (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: flag (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/flag.json`**.
+Internal security & reliability review raised finding **AUD-1876** for **Debezium Connector JSON: flag (cdc)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/flag.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-flag`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/debezium/flag.json`
+- **Control requirement:** Configuration must explicitly enforce **`cdc-flag`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/debezium/flag.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

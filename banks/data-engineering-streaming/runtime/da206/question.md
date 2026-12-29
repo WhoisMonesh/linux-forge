@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: chat (ch)
+# [SEV-2 Alert] ClickHouse Table DDL: chat (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: chat (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/chat.sql`**.
+Automated health checks flagged **ClickHouse Table DDL: chat (ch)** (`DA206`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/chat.sql` and remediate the misconfigured/drifted setting so that it enforces **`chat_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/clickhouse/chat.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`chat_logs`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/clickhouse/chat.sql` and remediate the faulty directive so **`chat_logs`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

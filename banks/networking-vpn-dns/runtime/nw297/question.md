@@ -1,7 +1,10 @@
-# nftables Firewall Table for orbit
+# [Post-Deploy Regression] nftables Firewall Table for orbit
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for orbit`**. A full configuration file is already staged at **`/etc/nftables.d/orbit.nft`**.
+Following the latest release window, canary verification caught a regression on **nftables Firewall Table for orbit** (`NW297`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/orbit.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet orbit_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/nftables.d/orbit.nft`
+- **Expected baseline:** **`table inet orbit_filter`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/nftables.d/orbit.nft` without replacing the entire file with a stub.
+- Restore **`table inet orbit_filter`** and confirm the configuration parses cleanly.

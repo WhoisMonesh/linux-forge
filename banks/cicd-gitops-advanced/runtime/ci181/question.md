@@ -1,7 +1,10 @@
-# Flux Kustomization CR for alpha
+# [Post-Deploy Regression] Flux Kustomization CR for alpha
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for alpha`**. A full configuration file is already staged at **`/opt/gitops/flux/alpha.yaml`**.
+Following the latest release window, canary verification caught a regression on **Flux Kustomization CR for alpha** (`CI181`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/alpha.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: alpha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/flux/alpha.yaml`
+- **Expected baseline:** **`name: alpha`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/flux/alpha.yaml` without replacing the entire file with a stub.
+- Restore **`name: alpha`** and confirm the configuration parses cleanly.

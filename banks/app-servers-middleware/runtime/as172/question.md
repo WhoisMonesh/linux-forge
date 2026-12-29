@@ -1,7 +1,10 @@
-# uWSGI App Config: catalog (uwsgi)
+# [Change Request] uWSGI App Config: catalog (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: catalog (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/catalog.ini`**.
+Production change ticket **CR-6152** requires bringing **`uWSGI App Config: catalog (uwsgi)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/catalog.ini` and remediate the misconfigured/drifted setting so that it enforces **`8672`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/uwsgi/apps-available/catalog.ini`
+- **Required state:** Must enforce **`8672`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/uwsgi/apps-available/catalog.ini` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

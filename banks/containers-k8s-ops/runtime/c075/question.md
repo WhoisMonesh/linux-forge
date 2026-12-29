@@ -1,7 +1,10 @@
-# K8s ServiceAccount: ci-bot
+# [On-Call Handoff] K8s ServiceAccount: ci-bot
 
-Configuration drift was detected during routine verification for **`K8s ServiceAccount: ci-bot`**. A full configuration file is already staged at **`/opt/k8s/serviceaccount-ci-bot.yaml`**.
+Previous on-call escalated **K8s ServiceAccount: ci-bot** (`C075`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/serviceaccount-ci-bot.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: ServiceAccount`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/k8s/serviceaccount-ci-bot.yaml`
+- **Goal:** Ensure **`kind: ServiceAccount`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/k8s/serviceaccount-ci-bot.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

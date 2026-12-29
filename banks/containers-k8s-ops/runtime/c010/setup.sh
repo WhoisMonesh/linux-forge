@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /opt/dockerfiles/fluentbit
 cat <<'EOF' > /opt/dockerfiles/fluentbit/Dockerfile
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # syntax=docker/dockerfile:1.7
 # Production container image definition (non-root-dockerfile-for-flue / c010)
 FROM legacy-base:deprecated

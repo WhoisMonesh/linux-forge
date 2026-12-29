@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: assets (mysql)
+# [Staging Promotion Blocker] MySQL/MariaDB Tuning: assets (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: assets (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/assets.cnf`**.
+Release automation paused promotion for **MySQL/MariaDB Tuning: assets (mysql)** (`DB055`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/assets.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# assets`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/mysql/mysql.conf.d/assets.cnf`
+- **Validation check:** Expects **`# assets`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/mysql/mysql.conf.d/assets.cnf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

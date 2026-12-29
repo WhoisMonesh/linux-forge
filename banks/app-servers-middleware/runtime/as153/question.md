@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: fraud (gunicorn)
+# [Post-Deploy Regression] Gunicorn WSGI Worker: fraud (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: fraud (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/fraud.py`**.
+Following the latest release window, canary verification caught a regression on **Gunicorn WSGI Worker: fraud (gunicorn)** (`AS153`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/fraud.py` and remediate the misconfigured/drifted setting so that it enforces **`8653`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/gunicorn.d/fraud.py`
+- **Expected baseline:** **`8653`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/gunicorn.d/fraud.py` without replacing the entire file with a stub.
+- Restore **`8653`** and confirm the configuration parses cleanly.

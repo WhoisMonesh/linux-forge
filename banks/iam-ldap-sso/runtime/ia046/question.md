@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: gw (ldap)
+# [Change Request] LDAP OU/User LDIF: gw (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: gw (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/gw.ldif`**.
+Production change ticket **CR-9136** requires bringing **`LDAP OU/User LDIF: gw (ldap)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/gw.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=gw,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/ldap/ldif/gw.ldif`
+- **Required state:** Must enforce **`uid=gw,ou=users`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/ldap/ldif/gw.ldif` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

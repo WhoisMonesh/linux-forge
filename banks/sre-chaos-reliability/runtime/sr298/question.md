@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: iam (gameday)
+# [Post-Deploy Regression] DR Game-Day Checklist: iam (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: iam (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/iam.md`**.
+Following the latest release window, canary verification caught a regression on **DR Game-Day Checklist: iam (gameday)** (`SR298`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/iam.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: iam`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/gameday/iam.md`
+- **Expected baseline:** **`Game Day: iam`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/gameday/iam.md` without replacing the entire file with a stub.
+- Restore **`Game Day: iam`** and confirm the configuration parses cleanly.

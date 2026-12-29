@@ -1,7 +1,10 @@
-# PodChaos Experiment: auth (chaos)
+# [Compliance Audit Finding] PodChaos Experiment: auth (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: auth (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/auth.yaml`**.
+Internal security & reliability review raised finding **AUD-4008** for **PodChaos Experiment: auth (chaos)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/auth.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-auth`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/chaos/pod/auth.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: kill-auth`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/chaos/pod/auth.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

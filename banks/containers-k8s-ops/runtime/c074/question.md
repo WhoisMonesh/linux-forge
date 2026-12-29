@@ -1,7 +1,10 @@
-# K8s NetworkPolicy: allow-web
+# [Compliance Audit Finding] K8s NetworkPolicy: allow-web
 
-Configuration drift was detected during routine verification for **`K8s NetworkPolicy: allow-web`**. A full configuration file is already staged at **`/opt/k8s/networkpolicy-allow-web.yaml`**.
+Internal security & reliability review raised finding **AUD-6847** for **K8s NetworkPolicy: allow-web**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/networkpolicy-allow-web.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: NetworkPolicy`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/k8s/networkpolicy-allow-web.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`kind: NetworkPolicy`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/k8s/networkpolicy-allow-web.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

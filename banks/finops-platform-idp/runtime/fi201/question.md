@@ -1,7 +1,10 @@
-# Karpenter NodePool: cache (karpenter)
+# [Compliance Audit Finding] Karpenter NodePool: cache (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: cache (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/cache.yaml`**.
+Internal security & reliability review raised finding **AUD-8541** for **Karpenter NodePool: cache (karpenter)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/cache.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/karpenter/cache.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: pool-cache`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/karpenter/cache.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

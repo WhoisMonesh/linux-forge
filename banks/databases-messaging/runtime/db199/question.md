@@ -1,7 +1,10 @@
-# RabbitMQ Config: links (rabbitmq)
+# [Post-Deploy Regression] RabbitMQ Config: links (rabbitmq)
 
-Configuration drift was detected during routine verification for **`RabbitMQ Config: links (rabbitmq)`**. A full configuration file is already staged at **`/etc/rabbitmq/conf.d/links.conf`**.
+Following the latest release window, canary verification caught a regression on **RabbitMQ Config: links (rabbitmq)** (`DB199`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/rabbitmq/conf.d/links.conf` and remediate the misconfigured/drifted setting so that it enforces **`listeners.tcp.default = 5672`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/rabbitmq/conf.d/links.conf`
+- **Expected baseline:** **`listeners.tcp.default = 5672`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/rabbitmq/conf.d/links.conf` without replacing the entire file with a stub.
+- Restore **`listeners.tcp.default = 5672`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Karpenter NodePool: core (karpenter)
+# [Compliance Audit Finding] Karpenter NodePool: core (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: core (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/core.yaml`**.
+Internal security & reliability review raised finding **AUD-2175** for **Karpenter NodePool: core (karpenter)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/core.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/karpenter/core.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: pool-core`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/karpenter/core.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Argo CD Application CR for fusion
+# [Change Request] Argo CD Application CR for fusion
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for fusion`**. A full configuration file is already staged at **`/opt/gitops/argocd/fusion.yaml`**.
+Production change ticket **CR-2697** requires bringing **`Argo CD Application CR for fusion`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/fusion.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fusion`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/argocd/fusion.yaml`
+- **Required state:** Must enforce **`name: fusion`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/argocd/fusion.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

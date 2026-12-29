@@ -1,7 +1,10 @@
-# Helm Chart Metadata: tracing-chart
+# [On-Call Handoff] Helm Chart Metadata: tracing-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: tracing-chart`**. A full configuration file is already staged at **`/opt/helm/tracing-chart/Chart.yaml`**.
+Previous on-call escalated **Helm Chart Metadata: tracing-chart** (`C088`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/tracing-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: tracing-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/helm/tracing-chart/Chart.yaml`
+- **Goal:** Ensure **`name: tracing-chart`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/helm/tracing-chart/Chart.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

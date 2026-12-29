@@ -1,7 +1,10 @@
-# Systemd .socket Unit: map (socket)
+# [Compliance Audit Finding] Systemd .socket Unit: map (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: map (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-map.socket`**.
+Internal security & reliability review raised finding **AUD-2510** for **Systemd .socket Unit: map (socket)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-map.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9459`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/sock-map.socket`
+- **Control requirement:** Configuration must explicitly enforce **`ListenStream=9459`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/sock-map.socket`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

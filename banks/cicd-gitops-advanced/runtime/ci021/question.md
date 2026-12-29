@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for drift
+# [Compliance Audit Finding] GitLab CI Pipeline for drift
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for drift`**. A full configuration file is already staged at **`/opt/gitops/gitlab/drift/.gitlab-ci.yml`**.
+Internal security & reliability review raised finding **AUD-2393** for **GitLab CI Pipeline for drift**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/drift/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_drift:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/gitlab/drift/.gitlab-ci.yml`
+- **Control requirement:** Configuration must explicitly enforce **`test_drift:`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/gitlab/drift/.gitlab-ci.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

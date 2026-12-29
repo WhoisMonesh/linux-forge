@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: ci (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: ci (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: ci (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-ci.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: ci (mtls)** (`SE083`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-ci.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: ci-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-ci.yaml`
+- **Expected baseline:** **`name: ci-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-ci.yaml` without replacing the entire file with a stub.
+- Restore **`name: ci-strict`** and confirm the configuration parses cleanly.

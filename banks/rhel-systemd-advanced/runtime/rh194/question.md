@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: auto (tmpfiles)
+# [Staging Promotion Blocker] tmpfiles.d Cleanup Spec: auto (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: auto (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/auto.conf`**.
+Release automation paused promotion for **tmpfiles.d Cleanup Spec: auto (tmpfiles)** (`RH194`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/auto.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/tmpfiles.d/auto.conf`
+- **Validation check:** Expects **`/run/auto`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/tmpfiles.d/auto.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

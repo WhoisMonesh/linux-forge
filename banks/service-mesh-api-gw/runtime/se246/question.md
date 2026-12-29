@@ -1,7 +1,10 @@
-# Kong Declarative Route: map (kong)
+# [Compliance Audit Finding] Kong Declarative Route: map (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: map (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/map.yaml`**.
+Internal security & reliability review raised finding **AUD-7224** for **Kong Declarative Route: map (kong)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: map-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/kong/routes/map.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: map-svc`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/kong/routes/map.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

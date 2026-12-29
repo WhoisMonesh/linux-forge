@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: key (zfs)
+# [Compliance Audit Finding] ZFS Dataset Policy: key (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: key (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/key.conf`**.
+Internal security & reliability review raised finding **AUD-2183** for **ZFS Dataset Policy: key (zfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/key.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/zfs/conf.d/key.conf`
+- **Control requirement:** Configuration must explicitly enforce **`tank/key`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/zfs/conf.d/key.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

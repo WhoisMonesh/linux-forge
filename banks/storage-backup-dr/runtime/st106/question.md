@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: gql (mdadm)
+# [Post-Deploy Regression] mdadm RAID Array Config: gql (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: gql (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/gql.conf`**.
+Following the latest release window, canary verification caught a regression on **mdadm RAID Array Config: gql (mdadm)** (`ST106`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/gql.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/gql`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mdadm/conf.d/gql.conf`
+- **Expected baseline:** **`/dev/md/gql`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mdadm/conf.d/gql.conf` without replacing the entire file with a stub.
+- Restore **`/dev/md/gql`** and confirm the configuration parses cleanly.

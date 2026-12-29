@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: gw (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: gw (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: gw (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/gw.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: gw (ch)** (`DA232`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/gw.sql` and remediate the misconfigured/drifted setting so that it enforces **`gw_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/gw.sql`
+- **Expected baseline:** **`gw_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/gw.sql` without replacing the entire file with a stub.
+- Restore **`gw_logs`** and confirm the configuration parses cleanly.

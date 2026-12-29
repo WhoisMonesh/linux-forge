@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: mesh (ch)
+# [Staging Promotion Blocker] ClickHouse Table DDL: mesh (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: mesh (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/mesh.sql`**.
+Release automation paused promotion for **ClickHouse Table DDL: mesh (ch)** (`DA247`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/mesh.sql` and remediate the misconfigured/drifted setting so that it enforces **`mesh_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/clickhouse/mesh.sql`
+- **Validation check:** Expects **`mesh_logs`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/clickhouse/mesh.sql` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

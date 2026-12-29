@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for legacy
+# [Compliance Audit Finding] AWS IAM Least-Privilege Policy for legacy
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for legacy`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/legacy.json`**.
+Internal security & reliability review raised finding **AUD-9362** for **AWS IAM Least-Privilege Policy for legacy**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/legacy.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::legacy-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/aws/iam/legacy.json`
+- **Control requirement:** Configuration must explicitly enforce **`arn:aws:s3:::legacy-bucket/*`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/aws/iam/legacy.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

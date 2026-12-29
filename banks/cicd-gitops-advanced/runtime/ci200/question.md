@@ -1,7 +1,10 @@
-# Flux Kustomization CR for crown
+# [Change Request] Flux Kustomization CR for crown
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for crown`**. A full configuration file is already staged at **`/opt/gitops/flux/crown.yaml`**.
+Production change ticket **CR-3087** requires bringing **`Flux Kustomization CR for crown`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/crown.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: crown`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/flux/crown.yaml`
+- **Required state:** Must enforce **`name: crown`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/flux/crown.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

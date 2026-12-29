@@ -1,7 +1,10 @@
-# Kerberos Realm Config: cart (krb5)
+# [SEV-2 Alert] Kerberos Realm Config: cart (krb5)
 
-Configuration drift was detected during routine verification for **`Kerberos Realm Config: cart (krb5)`**. A full configuration file is already staged at **`/etc/krb5.conf.d/cart.conf`**.
+Automated health checks flagged **Kerberos Realm Config: cart (krb5)** (`IA079`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/krb5.conf.d/cart.conf` and remediate the misconfigured/drifted setting so that it enforces **`CART.INTERNAL`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/krb5.conf.d/cart.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`CART.INTERNAL`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/krb5.conf.d/cart.conf` and remediate the faulty directive so **`CART.INTERNAL`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

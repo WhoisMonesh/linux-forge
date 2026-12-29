@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: data (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: data (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: data (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-data.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: data (mtls)** (`SE089`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: data-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-data.yaml`
+- **Expected baseline:** **`name: data-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-data.yaml` without replacing the entire file with a stub.
+- Restore **`name: data-strict`** and confirm the configuration parses cleanly.

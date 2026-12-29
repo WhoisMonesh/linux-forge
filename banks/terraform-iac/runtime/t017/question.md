@@ -1,7 +1,10 @@
-# Terraform Resource: aws_lb.alb
+# [On-Call Handoff] Terraform Resource: aws_lb.alb
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_lb.alb`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_lb_alb.tf`**.
+Previous on-call escalated **Terraform Resource: aws_lb.alb** (`T017`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_lb_alb.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_lb" "alb"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/terraform/resources/aws_lb_alb.tf`
+- **Goal:** Ensure **`resource "aws_lb" "alb"`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/terraform/resources/aws_lb_alb.tf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: hr (ldap)
+# [Compliance Audit Finding] LDAP OU/User LDIF: hr (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: hr (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/hr.ldif`**.
+Internal security & reliability review raised finding **AUD-4201** for **LDAP OU/User LDIF: hr (ldap)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/hr.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=hr,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/ldap/ldif/hr.ldif`
+- **Control requirement:** Configuration must explicitly enforce **`uid=hr,ou=users`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/ldap/ldif/hr.ldif`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

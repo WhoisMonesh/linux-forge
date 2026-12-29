@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: auth (pam)
+# [Compliance Audit Finding] PAM Policy Drop-In: auth (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: auth (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-auth`**.
+Internal security & reliability review raised finding **AUD-8839** for **PAM Policy Drop-In: auth (pam)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-auth` and remediate the misconfigured/drifted setting so that it enforces **`service: auth`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/pam.d/custom-auth`
+- **Control requirement:** Configuration must explicitly enforce **`service: auth`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/pam.d/custom-auth`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

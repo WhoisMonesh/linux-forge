@@ -1,7 +1,10 @@
-# K8s Secret: api-keys
+# [Post-Deploy Regression] K8s Secret: api-keys
 
-Configuration drift was detected during routine verification for **`K8s Secret: api-keys`**. A full configuration file is already staged at **`/opt/k8s/secret-api-keys.yaml`**.
+Following the latest release window, canary verification caught a regression on **K8s Secret: api-keys** (`C064`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/secret-api-keys.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Secret`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/k8s/secret-api-keys.yaml`
+- **Expected baseline:** **`kind: Secret`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/k8s/secret-api-keys.yaml` without replacing the entire file with a stub.
+- Restore **`kind: Secret`** and confirm the configuration parses cleanly.

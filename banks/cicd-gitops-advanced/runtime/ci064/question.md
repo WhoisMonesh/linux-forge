@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for delta
+# [Post-Deploy Regression] Jenkinsfile Pipeline for delta
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for delta`**. A full configuration file is already staged at **`/opt/gitops/jenkins/delta/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for delta** (`CI064`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/delta/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-delta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/delta/Jenkinsfile`
+- **Expected baseline:** **`Build-delta`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/delta/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-delta`** and confirm the configuration parses cleanly.

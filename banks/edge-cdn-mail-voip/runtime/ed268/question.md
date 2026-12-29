@@ -1,7 +1,10 @@
-# Suricata Alert Rule: chat (suricata)
+# [SEV-2 Alert] Suricata Alert Rule: chat (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: chat (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/chat.rules`**.
+Automated health checks flagged **Suricata Alert Rule: chat (suricata)** (`ED268`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/chat.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe chat`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/suricata/rules/chat.rules`
+- **Symptom:** Service compliance verification failed because the expected setting **`Probe chat`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/suricata/rules/chat.rules` and remediate the faulty directive so **`Probe chat`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

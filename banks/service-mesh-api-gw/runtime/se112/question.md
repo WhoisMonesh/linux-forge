@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: iam (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: iam (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: iam (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-iam.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: iam (mtls)** (`SE112`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-iam.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: iam-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-iam.yaml`
+- **Expected baseline:** **`name: iam-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-iam.yaml` without replacing the entire file with a stub.
+- Restore **`name: iam-strict`** and confirm the configuration parses cleanly.

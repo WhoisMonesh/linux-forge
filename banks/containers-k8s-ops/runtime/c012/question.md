@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for grafana-custom
+# [On-Call Handoff] Non-Root Dockerfile for grafana-custom
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for grafana-custom`**. A full configuration file is already staged at **`/opt/dockerfiles/grafana-custom/Dockerfile`**.
+Previous on-call escalated **Non-Root Dockerfile for grafana-custom** (`C012`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/grafana-custom/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM grafana/grafana:11.2.0`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/dockerfiles/grafana-custom/Dockerfile`
+- **Goal:** Ensure **`FROM grafana/grafana:11.2.0`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/dockerfiles/grafana-custom/Dockerfile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# PHP-FPM Pool Config: admin (php-fpm)
+# [SEV-2 Alert] PHP-FPM Pool Config: admin (php-fpm)
 
-Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: admin (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/admin.conf`**.
+Automated health checks flagged **PHP-FPM Pool Config: admin (php-fpm)** (`AS242`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/admin.conf` and remediate the misconfigured/drifted setting so that it enforces **`8742`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/php/8.3/fpm/pool.d/admin.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`8742`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/php/8.3/fpm/pool.d/admin.conf` and remediate the faulty directive so **`8742`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

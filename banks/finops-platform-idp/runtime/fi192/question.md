@@ -1,7 +1,10 @@
-# Karpenter NodePool: arch (karpenter)
+# [Change Request] Karpenter NodePool: arch (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: arch (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/arch.yaml`**.
+Production change ticket **CR-3420** requires bringing **`Karpenter NodePool: arch (karpenter)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/arch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/karpenter/arch.yaml`
+- **Required state:** Must enforce **`name: pool-arch`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/karpenter/arch.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

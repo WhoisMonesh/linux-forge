@@ -1,7 +1,10 @@
-# Terraform Resource: aws_s3_bucket.logs
+# [Staging Promotion Blocker] Terraform Resource: aws_s3_bucket.logs
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_s3_bucket.logs`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_s3_bucket_logs.tf`**.
+Release automation paused promotion for **Terraform Resource: aws_s3_bucket.logs** (`T012`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_s3_bucket_logs.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_s3_bucket" "logs"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/resources/aws_s3_bucket_logs.tf`
+- **Validation check:** Expects **`resource "aws_s3_bucket" "logs"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/resources/aws_s3_bucket_logs.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

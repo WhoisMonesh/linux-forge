@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: checkout (traefik)
+# [Post-Deploy Regression] Traefik Dynamic Router: checkout (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: checkout (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/checkout.yml`**.
+Following the latest release window, canary verification caught a regression on **Traefik Dynamic Router: checkout (traefik)** (`AS055`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/checkout.yml` and remediate the misconfigured/drifted setting so that it enforces **`8555`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/traefik/dynamic/checkout.yml`
+- **Expected baseline:** **`8555`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/traefik/dynamic/checkout.yml` without replacing the entire file with a stub.
+- Restore **`8555`** and confirm the configuration parses cleanly.

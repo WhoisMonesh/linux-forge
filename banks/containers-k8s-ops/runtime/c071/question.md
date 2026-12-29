@@ -1,7 +1,10 @@
-# K8s Job: db-migrate
+# [Compliance Audit Finding] K8s Job: db-migrate
 
-Configuration drift was detected during routine verification for **`K8s Job: db-migrate`**. A full configuration file is already staged at **`/opt/k8s/job-db-migrate.yaml`**.
+Internal security & reliability review raised finding **AUD-4426** for **K8s Job: db-migrate**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/job-db-migrate.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Job`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/k8s/job-db-migrate.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`kind: Job`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/k8s/job-db-migrate.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

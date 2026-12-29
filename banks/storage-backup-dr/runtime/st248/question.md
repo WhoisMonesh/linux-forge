@@ -1,7 +1,10 @@
-# Samba Share Block: meta (smb)
+# [Staging Promotion Blocker] Samba Share Block: meta (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: meta (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/meta.conf`**.
+Release automation paused promotion for **Samba Share Block: meta (smb)** (`ST248`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/meta.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/samba/conf.d/meta.conf`
+- **Validation check:** Expects **`path = /srv/smb/meta`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/samba/conf.d/meta.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

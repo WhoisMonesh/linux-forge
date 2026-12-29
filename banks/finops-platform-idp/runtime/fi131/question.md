@@ -1,7 +1,10 @@
-# KEDA ScaledObject: auth (keda)
+# [SEV-2 Alert] KEDA ScaledObject: auth (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: auth (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/auth.yaml`**.
+Automated health checks flagged **KEDA ScaledObject: auth (keda)** (`FI131`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/auth.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: auth-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/keda/auth.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: auth-scale`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/keda/auth.yaml` and remediate the faulty directive so **`name: auth-scale`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

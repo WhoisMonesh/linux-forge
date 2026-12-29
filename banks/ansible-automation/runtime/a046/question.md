@@ -1,7 +1,10 @@
-# Ansible: Configure NTP Time Sync Playbook
+# [Post-Deploy Regression] Ansible: Configure NTP Time Sync Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Configure NTP Time Sync Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/configure-ntp.yml`**.
+Following the latest release window, canary verification caught a regression on **Ansible: Configure NTP Time Sync Playbook** (`A046`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/configure-ntp.yml` and remediate the misconfigured/drifted setting so that it enforces **`chrony`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/playbooks/configure-ntp.yml`
+- **Expected baseline:** **`chrony`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/playbooks/configure-ntp.yml` without replacing the entire file with a stub.
+- Restore **`chrony`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for lattice
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for lattice
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for lattice`**. A full configuration file is already staged at **`/opt/cloud/azure/lattice.bicep`**.
+Internal security & reliability review raised finding **AUD-8033** for **Azure ARM/Bicep Storage Spec for lattice**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/lattice.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stglatticelf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/lattice.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stglatticelf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/lattice.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

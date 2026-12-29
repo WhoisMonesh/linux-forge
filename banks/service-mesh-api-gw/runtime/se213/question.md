@@ -1,7 +1,10 @@
-# Kong Declarative Route: data (kong)
+# [Post-Deploy Regression] Kong Declarative Route: data (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: data (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/data.yaml`**.
+Following the latest release window, canary verification caught a regression on **Kong Declarative Route: data (kong)** (`SE213`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: data-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/kong/routes/data.yaml`
+- **Expected baseline:** **`name: data-svc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/kong/routes/data.yaml` without replacing the entire file with a stub.
+- Restore **`name: data-svc`** and confirm the configuration parses cleanly.

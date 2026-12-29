@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: bus (pam)
+# [On-Call Handoff] PAM Policy Drop-In: bus (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: bus (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-bus`**.
+Previous on-call escalated **PAM Policy Drop-In: bus (pam)** (`IA262`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-bus` and remediate the misconfigured/drifted setting so that it enforces **`service: bus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/pam.d/custom-bus`
+- **Goal:** Ensure **`service: bus`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/pam.d/custom-bus` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

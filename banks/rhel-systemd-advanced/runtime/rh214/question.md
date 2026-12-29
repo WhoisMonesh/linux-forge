@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: db (tmpfiles)
+# [Change Request] tmpfiles.d Cleanup Spec: db (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: db (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/db.conf`**.
+Production change ticket **CR-9450** requires bringing **`tmpfiles.d Cleanup Spec: db (tmpfiles)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/db.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/tmpfiles.d/db.conf`
+- **Required state:** Must enforce **`/run/db`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/tmpfiles.d/db.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

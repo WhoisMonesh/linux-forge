@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: flow (gameday)
+# [On-Call Handoff] DR Game-Day Checklist: flow (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: flow (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/flow.md`**.
+Previous on-call escalated **DR Game-Day Checklist: flow (gameday)** (`SR287`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/flow.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: flow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/sre/gameday/flow.md`
+- **Goal:** Ensure **`Game Day: flow`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/sre/gameday/flow.md` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# NFS Export Definition: kiosk (nfs)
+# [Change Request] NFS Export Definition: kiosk (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: kiosk (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/kiosk.exports`**.
+Production change ticket **CR-1839** requires bringing **`NFS Export Definition: kiosk (nfs)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/kiosk.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/exports.d/kiosk.exports`
+- **Required state:** Must enforce **`/srv/nfs/kiosk`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/exports.d/kiosk.exports` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

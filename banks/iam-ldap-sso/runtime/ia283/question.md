@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: fed (pam)
+# [Change Request] PAM Policy Drop-In: fed (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: fed (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-fed`**.
+Production change ticket **CR-7256** requires bringing **`PAM Policy Drop-In: fed (pam)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-fed` and remediate the misconfigured/drifted setting so that it enforces **`service: fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pam.d/custom-fed`
+- **Required state:** Must enforce **`service: fed`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pam.d/custom-fed` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

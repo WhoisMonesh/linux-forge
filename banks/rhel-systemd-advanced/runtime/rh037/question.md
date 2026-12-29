@@ -1,7 +1,10 @@
-# Systemd .socket Unit: fin (socket)
+# [Staging Promotion Blocker] Systemd .socket Unit: fin (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: fin (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-fin.socket`**.
+Release automation paused promotion for **Systemd .socket Unit: fin (socket)** (`RH037`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-fin.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9436`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/sock-fin.socket`
+- **Validation check:** Expects **`ListenStream=9436`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/sock-fin.socket` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

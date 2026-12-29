@@ -1,7 +1,10 @@
-# Kong Declarative Route: edge (kong)
+# [Post-Deploy Regression] Kong Declarative Route: edge (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: edge (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/edge.yaml`**.
+Following the latest release window, canary verification caught a regression on **Kong Declarative Route: edge (kong)** (`SE217`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: edge-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/kong/routes/edge.yaml`
+- **Expected baseline:** **`name: edge-svc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/kong/routes/edge.yaml` without replacing the entire file with a stub.
+- Restore **`name: edge-svc`** and confirm the configuration parses cleanly.

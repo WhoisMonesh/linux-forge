@@ -1,7 +1,10 @@
-# Ansible: Rolling OS Security Patch Playbook
+# [On-Call Handoff] Ansible: Rolling OS Security Patch Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Rolling OS Security Patch Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/patch-os.yml`**.
+Previous on-call escalated **Ansible: Rolling OS Security Patch Playbook** (`A057`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/patch-os.yml` and remediate the misconfigured/drifted setting so that it enforces **`upgrade`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/ansible/playbooks/patch-os.yml`
+- **Goal:** Ensure **`upgrade`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/ansible/playbooks/patch-os.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

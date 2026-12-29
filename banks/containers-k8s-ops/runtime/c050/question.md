@@ -1,7 +1,10 @@
-# Compose Stack Definition: next-fastapi
+# [Compliance Audit Finding] Compose Stack Definition: next-fastapi
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: next-fastapi`**. A full configuration file is already staged at **`/opt/compose/next-fastapi/docker-compose.yml`**.
+Internal security & reliability review raised finding **AUD-2982** for **Compose Stack Definition: next-fastapi**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/next-fastapi/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`next-fastapi:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/compose/next-fastapi/docker-compose.yml`
+- **Control requirement:** Configuration must explicitly enforce **`next-fastapi:`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/compose/next-fastapi/docker-compose.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

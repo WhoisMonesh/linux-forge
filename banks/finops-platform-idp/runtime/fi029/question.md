@@ -1,7 +1,10 @@
-# Backstage Component YAML: dns (backstage)
+# [Post-Deploy Regression] Backstage Component YAML: dns (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: dns (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/dns.yaml`**.
+Following the latest release window, canary verification caught a regression on **Backstage Component YAML: dns (backstage)** (`FI029`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/dns.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-dns`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/backstage/dns.yaml`
+- **Expected baseline:** **`owner: team-dns`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/backstage/dns.yaml` without replacing the entire file with a stub.
+- Restore **`owner: team-dns`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: acct (cf)
+# [Staging Promotion Blocker] Cloudflare Tunnel Ingress: acct (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: acct (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/acct.yml`**.
+Release automation paused promotion for **Cloudflare Tunnel Ingress: acct (cf)** (`ED187`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/acct.yml` and remediate the misconfigured/drifted setting so that it enforces **`acct.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/cloudflared/conf.d/acct.yml`
+- **Validation check:** Expects **`acct.edge.example.com`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/cloudflared/conf.d/acct.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for frost.internal
+# [Staging Promotion Blocker] BIND9 DNS Zone File for frost.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for frost.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.frost.internal`**.
+Release automation paused promotion for **BIND9 DNS Zone File for frost.internal** (`NW029`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.frost.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.29.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/bind/zones/db.frost.internal`
+- **Validation check:** Expects **`10.50.29.10`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/bind/zones/db.frost.internal` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

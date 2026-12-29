@@ -1,7 +1,10 @@
-# Karpenter NodePool: fw (karpenter)
+# [Compliance Audit Finding] Karpenter NodePool: fw (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: fw (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/fw.yaml`**.
+Internal security & reliability review raised finding **AUD-2774** for **Karpenter NodePool: fw (karpenter)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/fw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/karpenter/fw.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: pool-fw`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/karpenter/fw.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Terraform Module Call: vpn_gateway
+# [Post-Deploy Regression] Terraform Module Call: vpn_gateway
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: vpn_gateway`**. A full configuration file is already staged at **`/opt/terraform/modules/vpn_gateway/main.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Module Call: vpn_gateway** (`T071`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/vpn_gateway/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "vpn_gateway"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/modules/vpn_gateway/main.tf`
+- **Expected baseline:** **`module "vpn_gateway"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/modules/vpn_gateway/main.tf` without replacing the entire file with a stub.
+- Restore **`module "vpn_gateway"`** and confirm the configuration parses cleanly.

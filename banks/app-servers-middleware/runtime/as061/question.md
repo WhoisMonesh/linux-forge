@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: docs (traefik)
+# [Post-Deploy Regression] Traefik Dynamic Router: docs (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: docs (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/docs.yml`**.
+Following the latest release window, canary verification caught a regression on **Traefik Dynamic Router: docs (traefik)** (`AS061`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/docs.yml` and remediate the misconfigured/drifted setting so that it enforces **`8561`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/traefik/dynamic/docs.yml`
+- **Expected baseline:** **`8561`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/traefik/dynamic/docs.yml` without replacing the entire file with a stub.
+- Restore **`8561`** and confirm the configuration parses cleanly.

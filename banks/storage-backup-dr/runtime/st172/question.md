@@ -1,7 +1,10 @@
-# NFS Export Definition: hook (nfs)
+# [Staging Promotion Blocker] NFS Export Definition: hook (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: hook (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/hook.exports`**.
+Release automation paused promotion for **NFS Export Definition: hook (nfs)** (`ST172`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/hook.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/exports.d/hook.exports`
+- **Validation check:** Expects **`/srv/nfs/hook`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/exports.d/hook.exports` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

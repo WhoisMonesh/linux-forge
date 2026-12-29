@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for lantern
+# [Staging Promotion Blocker] GitLab CI Pipeline for lantern
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for lantern`**. A full configuration file is already staged at **`/opt/gitops/gitlab/lantern/.gitlab-ci.yml`**.
+Release automation paused promotion for **GitLab CI Pipeline for lantern** (`CI041`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/lantern/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_lantern:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/gitlab/lantern/.gitlab-ci.yml`
+- **Validation check:** Expects **`test_lantern:`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/gitlab/lantern/.gitlab-ci.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

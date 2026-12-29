@@ -1,7 +1,10 @@
-# Debezium Connector JSON: cart (cdc)
+# [SEV-2 Alert] Debezium Connector JSON: cart (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: cart (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/cart.json`**.
+Automated health checks flagged **Debezium Connector JSON: cart (cdc)** (`DA265`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/cart.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-cart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/debezium/cart.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`cdc-cart`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/debezium/cart.json` and remediate the faulty directive so **`cdc-cart`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

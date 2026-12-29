@@ -1,7 +1,10 @@
-# Terraform Resource: aws_autoscaling_group.web
+# [SEV-2 Alert] Terraform Resource: aws_autoscaling_group.web
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_autoscaling_group.web`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_autoscaling_group_web.tf`**.
+Automated health checks flagged **Terraform Resource: aws_autoscaling_group.web** (`T025`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_autoscaling_group_web.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_autoscaling_group" "web"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/terraform/resources/aws_autoscaling_group_web.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`resource "aws_autoscaling_group" "web"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/resources/aws_autoscaling_group_web.tf` and remediate the faulty directive so **`resource "aws_autoscaling_group" "web"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

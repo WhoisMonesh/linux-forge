@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: git (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: git (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: git (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-git`**.
+Automated health checks flagged **PAM Policy Drop-In: git (pam)** (`IA291`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-git` and remediate the misconfigured/drifted setting so that it enforces **`service: git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-git`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: git`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-git` and remediate the faulty directive so **`service: git`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

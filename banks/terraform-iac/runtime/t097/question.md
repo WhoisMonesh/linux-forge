@@ -1,7 +1,10 @@
-# TF Security Group: Prometheus Scrape SG
+# [Compliance Audit Finding] TF Security Group: Prometheus Scrape SG
 
-Configuration drift was detected during routine verification for **`TF Security Group: Prometheus Scrape SG`**. A full configuration file is already staged at **`/opt/terraform/security/sg_prom_scrape.tf`**.
+Internal security & reliability review raised finding **AUD-9429** for **TF Security Group: Prometheus Scrape SG**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/security/sg_prom_scrape.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 9090`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/security/sg_prom_scrape.tf`
+- **Control requirement:** Configuration must explicitly enforce **`from_port = 9090`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/security/sg_prom_scrape.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Error Budget Policy: api (slo)
+# [Post-Deploy Regression] Error Budget Policy: api (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: api (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/api.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: api (slo)** (`SR128`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/api.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: api`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/api.yaml`
+- **Expected baseline:** **`service: api`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/api.yaml` without replacing the entire file with a stub.
+- Restore **`service: api`** and confirm the configuration parses cleanly.

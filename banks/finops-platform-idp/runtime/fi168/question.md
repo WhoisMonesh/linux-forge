@@ -1,7 +1,10 @@
-# KEDA ScaledObject: gql (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: gql (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: gql (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/gql.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: gql (keda)** (`FI168`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/gql.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gql-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/gql.yaml`
+- **Expected baseline:** **`name: gql-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/gql.yaml` without replacing the entire file with a stub.
+- Restore **`name: gql-scale`** and confirm the configuration parses cleanly.

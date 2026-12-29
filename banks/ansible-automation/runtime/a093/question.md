@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: restart redis
+# [Post-Deploy Regression] Idempotent Ansible Handler: restart redis
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: restart redis`**. A full configuration file is already staged at **`/opt/ansible/handlers/restart_redis.yml`**.
+Following the latest release window, canary verification caught a regression on **Idempotent Ansible Handler: restart redis** (`A093`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/restart_redis.yml` and remediate the misconfigured/drifted setting so that it enforces **`restart redis`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/handlers/restart_redis.yml`
+- **Expected baseline:** **`restart redis`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/handlers/restart_redis.yml` without replacing the entire file with a stub.
+- Restore **`restart redis`** and confirm the configuration parses cleanly.

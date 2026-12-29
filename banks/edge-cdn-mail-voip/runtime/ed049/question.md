@@ -1,7 +1,10 @@
-# Postfix Transport Map: hr (postfix)
+# [On-Call Handoff] Postfix Transport Map: hr (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: hr (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/hr.cf`**.
+Previous on-call escalated **Postfix Transport Map: hr (postfix)** (`ED049`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/hr.cf` and remediate the misconfigured/drifted setting so that it enforces **`hr.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/postfix/maps/hr.cf`
+- **Goal:** Ensure **`hr.corp.internal`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/postfix/maps/hr.cf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

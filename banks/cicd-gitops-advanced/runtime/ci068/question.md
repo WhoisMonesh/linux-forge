@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for omega
+# [Post-Deploy Regression] Jenkinsfile Pipeline for omega
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for omega`**. A full configuration file is already staged at **`/opt/gitops/jenkins/omega/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for omega** (`CI068`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/omega/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-omega`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/omega/Jenkinsfile`
+- **Expected baseline:** **`Build-omega`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/omega/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-omega`** and confirm the configuration parses cleanly.

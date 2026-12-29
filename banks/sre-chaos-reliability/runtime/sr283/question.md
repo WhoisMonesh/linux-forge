@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: fed (gameday)
+# [Staging Promotion Blocker] DR Game-Day Checklist: fed (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: fed (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/fed.md`**.
+Release automation paused promotion for **DR Game-Day Checklist: fed (gameday)** (`SR283`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/fed.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/gameday/fed.md`
+- **Validation check:** Expects **`Game Day: fed`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/gameday/fed.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

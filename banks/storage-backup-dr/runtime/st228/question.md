@@ -1,7 +1,10 @@
-# Samba Share Block: geo (smb)
+# [SEV-2 Alert] Samba Share Block: geo (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: geo (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/geo.conf`**.
+Automated health checks flagged **Samba Share Block: geo (smb)** (`ST228`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/geo.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/samba/conf.d/geo.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`path = /srv/smb/geo`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/samba/conf.d/geo.conf` and remediate the faulty directive so **`path = /srv/smb/geo`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

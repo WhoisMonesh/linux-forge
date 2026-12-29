@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: adm (dbt)
+# [Staging Promotion Blocker] dbt Analytics SQL Model: adm (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: adm (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/adm.sql`**.
+Release automation paused promotion for **dbt Analytics SQL Model: adm (dbt)** (`DA126`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/adm.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.adm_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/dbt/models/adm.sql`
+- **Validation check:** Expects **`raw.adm_events`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/dbt/models/adm.sql` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Samba Share Block: docs (smb)
+# [Compliance Audit Finding] Samba Share Block: docs (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: docs (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/docs.conf`**.
+Internal security & reliability review raised finding **AUD-6550** for **Samba Share Block: docs (smb)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/docs.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/docs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/samba/conf.d/docs.conf`
+- **Control requirement:** Configuration must explicitly enforce **`path = /srv/smb/docs`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/samba/conf.d/docs.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

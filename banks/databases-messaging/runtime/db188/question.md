@@ -1,7 +1,10 @@
-# RabbitMQ Config: helpdesk (rabbitmq)
+# [Staging Promotion Blocker] RabbitMQ Config: helpdesk (rabbitmq)
 
-Configuration drift was detected during routine verification for **`RabbitMQ Config: helpdesk (rabbitmq)`**. A full configuration file is already staged at **`/etc/rabbitmq/conf.d/helpdesk.conf`**.
+Release automation paused promotion for **RabbitMQ Config: helpdesk (rabbitmq)** (`DB188`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/rabbitmq/conf.d/helpdesk.conf` and remediate the misconfigured/drifted setting so that it enforces **`listeners.tcp.default = 5672`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/rabbitmq/conf.d/helpdesk.conf`
+- **Validation check:** Expects **`listeners.tcp.default = 5672`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/rabbitmq/conf.d/helpdesk.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

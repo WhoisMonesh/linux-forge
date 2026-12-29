@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for core.local
+# [Compliance Audit Finding] CoreDNS Corefile Block for core.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for core.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/core.corefile`**.
+Internal security & reliability review raised finding **AUD-8872** for **CoreDNS Corefile Block for core.local**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/core.corefile` and remediate the misconfigured/drifted setting so that it enforces **`core.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/coredns/conf.d/core.corefile`
+- **Control requirement:** Configuration must explicitly enforce **`core.local:53`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/coredns/conf.d/core.corefile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

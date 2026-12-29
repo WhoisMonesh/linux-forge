@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: cart (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: cart (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: cart (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-cart.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: cart (mtls)** (`SE079`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-cart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cart-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-cart.yaml`
+- **Expected baseline:** **`name: cart-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-cart.yaml` without replacing the entire file with a stub.
+- Restore **`name: cart-strict`** and confirm the configuration parses cleanly.

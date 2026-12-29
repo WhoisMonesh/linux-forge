@@ -1,7 +1,10 @@
-# Terraform Module Call: lambda_fn
+# [Staging Promotion Blocker] Terraform Module Call: lambda_fn
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: lambda_fn`**. A full configuration file is already staged at **`/opt/terraform/modules/lambda_fn/main.tf`**.
+Release automation paused promotion for **Terraform Module Call: lambda_fn** (`T079`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/lambda_fn/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "lambda_fn"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/modules/lambda_fn/main.tf`
+- **Validation check:** Expects **`module "lambda_fn"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/modules/lambda_fn/main.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

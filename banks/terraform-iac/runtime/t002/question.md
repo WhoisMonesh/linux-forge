@@ -1,7 +1,12 @@
-# Terraform Resource: aws_subnet.public_a
+# [SEV-2 Alert] Terraform Resource: aws_subnet.public_a
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_subnet.public_a`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_subnet_public_a.tf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_subnet_public_a.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_subnet" "public_a"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Automated health checks flagged **Terraform Resource: aws_subnet.public_a** (`T002`) after a routine config audit.
+
+- **Affected file:** `/opt/terraform/resources/aws_subnet_public_a.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`resource "aws_subnet" "public_a"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/resources/aws_subnet_public_a.tf` and remediate the faulty directive so **`resource "aws_subnet" "public_a"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: grpc (xplane)
+# [Compliance Audit Finding] Crossplane Resource Claim: grpc (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: grpc (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/grpc.yaml`**.
+Internal security & reliability review raised finding **AUD-2805** for **Crossplane Resource Claim: grpc (xplane)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/grpc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: grpc-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/crossplane/grpc.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: grpc-db`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/crossplane/grpc.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

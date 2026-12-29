@@ -1,7 +1,10 @@
-# Debezium Connector JSON: db (cdc)
+# [Change Request] Debezium Connector JSON: db (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: db (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/db.json`**.
+Production change ticket **CR-3551** requires bringing **`Debezium Connector JSON: db (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/db.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/db.json`
+- **Required state:** Must enforce **`cdc-db`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/db.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

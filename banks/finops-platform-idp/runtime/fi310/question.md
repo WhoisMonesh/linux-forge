@@ -1,7 +1,10 @@
-# FinOps Budget Policy: meta (finops)
+# [On-Call Handoff] FinOps Budget Policy: meta (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: meta (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/meta.yaml`**.
+Previous on-call escalated **FinOps Budget Policy: meta (finops)** (`FI310`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/meta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/idp/finops/meta.yaml`
+- **Goal:** Ensure **`team: meta`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/idp/finops/meta.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

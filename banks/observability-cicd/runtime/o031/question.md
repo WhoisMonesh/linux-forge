@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: docker-stdout
+# [On-Call Handoff] Loki Log Shipper Pipeline: docker-stdout
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: docker-stdout`**. A full configuration file is already staged at **`/opt/logging/docker-stdout.yml`**.
+Previous on-call escalated **Loki Log Shipper Pipeline: docker-stdout** (`O031`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/docker-stdout.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: docker-stdout`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/logging/docker-stdout.yml`
+- **Goal:** Ensure **`name: docker-stdout`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/logging/docker-stdout.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

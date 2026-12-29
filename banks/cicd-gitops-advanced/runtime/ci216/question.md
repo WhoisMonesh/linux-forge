@@ -1,7 +1,10 @@
-# Flux Kustomization CR for iron
+# [Compliance Audit Finding] Flux Kustomization CR for iron
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for iron`**. A full configuration file is already staged at **`/opt/gitops/flux/iron.yaml`**.
+Internal security & reliability review raised finding **AUD-2625** for **Flux Kustomization CR for iron**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/iron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: iron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/flux/iron.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: iron`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/flux/iron.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

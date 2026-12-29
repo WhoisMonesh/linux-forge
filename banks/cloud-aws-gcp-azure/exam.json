@@ -37,7 +37,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl002",
@@ -52,7 +93,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl003",
@@ -67,7 +149,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl004",
@@ -82,7 +205,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl005",
@@ -97,7 +261,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl006",
@@ -112,7 +317,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl007",
@@ -127,7 +373,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl008",
@@ -142,7 +429,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl009",
@@ -157,7 +485,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl010",
@@ -172,7 +541,48 @@
           "url": "https://docs.aws.amazon.com/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a",
+            "edge-west"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 2100,
+          "max": 8999
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "app-01",
+            "srv-02",
+            "node-03",
+            "host-04",
+            "web-05"
+          ]
+        },
+        "octet": {
+          "type": "int",
+          "min": 11,
+          "max": 199
+        }
+      }
     },
     {
       "id": "cl011",

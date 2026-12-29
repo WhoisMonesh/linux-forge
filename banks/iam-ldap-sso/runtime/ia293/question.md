@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: grpc (pam)
+# [Compliance Audit Finding] PAM Policy Drop-In: grpc (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: grpc (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-grpc`**.
+Internal security & reliability review raised finding **AUD-1044** for **PAM Policy Drop-In: grpc (pam)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-grpc` and remediate the misconfigured/drifted setting so that it enforces **`service: grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/pam.d/custom-grpc`
+- **Control requirement:** Configuration must explicitly enforce **`service: grpc`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/pam.d/custom-grpc`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

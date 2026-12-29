@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for delta.local
+# [On-Call Handoff] CoreDNS Corefile Block for delta.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for delta.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/delta.corefile`**.
+Previous on-call escalated **CoreDNS Corefile Block for delta.local** (`NW064`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/delta.corefile` and remediate the misconfigured/drifted setting so that it enforces **`delta.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/coredns/conf.d/delta.corefile`
+- **Goal:** Ensure **`delta.local:53`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/coredns/conf.d/delta.corefile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

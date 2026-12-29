@@ -1,7 +1,10 @@
-# Kong Declarative Route: api (kong)
+# [Staging Promotion Blocker] Kong Declarative Route: api (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: api (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/api.yaml`**.
+Release automation paused promotion for **Kong Declarative Route: api (kong)** (`SE190`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/api.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: api-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/kong/routes/api.yaml`
+- **Validation check:** Expects **`name: api-svc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/kong/routes/api.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,12 @@
-# Terraform Resource: aws_nat_gateway.nat
+# [Staging Promotion Blocker] Terraform Resource: aws_nat_gateway.nat
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_nat_gateway.nat`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_nat_gateway_nat.tf`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_nat_gateway_nat.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_nat_gateway" "nat"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Release automation paused promotion for **Terraform Resource: aws_nat_gateway.nat** (`T005`) due to a configuration mismatch.
+
+- **Blocked artifact:** `/opt/terraform/resources/aws_nat_gateway_nat.tf`
+- **Validation check:** Expects **`resource "aws_nat_gateway" "nat"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/resources/aws_nat_gateway_nat.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

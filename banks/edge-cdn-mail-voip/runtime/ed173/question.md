@@ -1,7 +1,10 @@
-# Squid ACL Policy: hr (squid)
+# [Post-Deploy Regression] Squid ACL Policy: hr (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: hr (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/hr.conf`**.
+Following the latest release window, canary verification caught a regression on **Squid ACL Policy: hr (squid)** (`ED173`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/hr.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_hr`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/squid/conf.d/hr.conf`
+- **Expected baseline:** **`allow_hr`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/squid/conf.d/hr.conf` without replacing the entire file with a stub.
+- Restore **`allow_hr`** and confirm the configuration parses cleanly.

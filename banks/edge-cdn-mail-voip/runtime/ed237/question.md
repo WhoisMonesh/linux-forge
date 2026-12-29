@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: idx (cf)
+# [Post-Deploy Regression] Cloudflare Tunnel Ingress: idx (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: idx (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/idx.yml`**.
+Following the latest release window, canary verification caught a regression on **Cloudflare Tunnel Ingress: idx (cf)** (`ED237`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/idx.yml` and remediate the misconfigured/drifted setting so that it enforces **`idx.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cloudflared/conf.d/idx.yml`
+- **Expected baseline:** **`idx.edge.example.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cloudflared/conf.d/idx.yml` without replacing the entire file with a stub.
+- Restore **`idx.edge.example.com`** and confirm the configuration parses cleanly.

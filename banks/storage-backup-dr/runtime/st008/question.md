@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: auto (zfs)
+# [On-Call Handoff] ZFS Dataset Policy: auto (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: auto (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/auto.conf`**.
+Previous on-call escalated **ZFS Dataset Policy: auto (zfs)** (`ST008`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/auto.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/zfs/conf.d/auto.conf`
+- **Goal:** Ensure **`tank/auto`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/zfs/conf.d/auto.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

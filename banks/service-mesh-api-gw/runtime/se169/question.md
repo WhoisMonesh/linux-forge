@@ -1,7 +1,10 @@
-# Envoy Cluster Config: grpc (envoy)
+# [SEV-2 Alert] Envoy Cluster Config: grpc (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: grpc (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/grpc.yaml`**.
+Automated health checks flagged **Envoy Cluster Config: grpc (envoy)** (`SE169`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/grpc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: grpc_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/envoy/clusters/grpc.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: grpc_cluster`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/envoy/clusters/grpc.yaml` and remediate the faulty directive so **`name: grpc_cluster`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

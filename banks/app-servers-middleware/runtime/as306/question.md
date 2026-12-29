@@ -1,7 +1,10 @@
-# Varnish Cache Backend: export (varnish)
+# [Staging Promotion Blocker] Varnish Cache Backend: export (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: export (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/export.vcl`**.
+Release automation paused promotion for **Varnish Cache Backend: export (varnish)** (`AS306`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/export.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8806`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/varnish/vcl.d/export.vcl`
+- **Validation check:** Expects **`8806`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/varnish/vcl.d/export.vcl` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

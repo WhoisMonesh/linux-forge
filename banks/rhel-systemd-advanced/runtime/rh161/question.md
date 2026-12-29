@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: fin (slice)
+# [Change Request] Systemd .slice Cgroup: fin (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: fin (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-fin.slice`**.
+Production change ticket **CR-5742** requires bringing **`Systemd .slice Cgroup: fin (slice)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-fin.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/app-fin.slice`
+- **Required state:** Must enforce **`Description=Slice fin`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/app-fin.slice` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

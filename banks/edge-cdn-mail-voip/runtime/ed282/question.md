@@ -1,7 +1,10 @@
-# Suricata Alert Rule: exp (suricata)
+# [Compliance Audit Finding] Suricata Alert Rule: exp (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: exp (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/exp.rules`**.
+Internal security & reliability review raised finding **AUD-7647** for **Suricata Alert Rule: exp (suricata)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/exp.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/suricata/rules/exp.rules`
+- **Control requirement:** Configuration must explicitly enforce **`Probe exp`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/suricata/rules/exp.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

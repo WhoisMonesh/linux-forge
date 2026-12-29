@@ -1,7 +1,10 @@
-# Squid ACL Policy: flow (squid)
+# [Change Request] Squid ACL Policy: flow (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: flow (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/flow.conf`**.
+Production change ticket **CR-8428** requires bringing **`Squid ACL Policy: flow (squid)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/flow.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_flow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/squid/conf.d/flow.conf`
+- **Required state:** Must enforce **`allow_flow`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/squid/conf.d/flow.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /opt/ansible/inventories/sandbox
 cat <<'EOF' > /opt/ansible/inventories/sandbox/hosts.ini
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # Production configuration: hosts.ini (build-ansible-inventory-for- | a008)
 # Track: ansible-automation | Environment: production
 sandbox_web_old

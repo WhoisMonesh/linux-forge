@@ -1,7 +1,10 @@
-# PodChaos Experiment: bus (chaos)
+# [Post-Deploy Regression] PodChaos Experiment: bus (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: bus (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/bus.yaml`**.
+Following the latest release window, canary verification caught a regression on **PodChaos Experiment: bus (chaos)** (`SR014`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/bus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-bus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/chaos/pod/bus.yaml`
+- **Expected baseline:** **`name: kill-bus`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/chaos/pod/bus.yaml` without replacing the entire file with a stub.
+- Restore **`name: kill-bus`** and confirm the configuration parses cleanly.

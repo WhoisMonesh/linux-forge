@@ -1,7 +1,10 @@
-# Error Budget Policy: git (slo)
+# [Compliance Audit Finding] Error Budget Policy: git (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: git (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/git.yaml`**.
+Internal security & reliability review raised finding **AUD-7836** for **Error Budget Policy: git (slo)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/git.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/budgets/git.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`service: git`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/budgets/git.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

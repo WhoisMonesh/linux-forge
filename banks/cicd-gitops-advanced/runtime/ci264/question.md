@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for ember
+# [On-Call Handoff] Trivy Security Gate Config for ember
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for ember`**. A full configuration file is already staged at **`/opt/gitops/trivy/ember.yaml`**.
+Previous on-call escalated **Trivy Security Gate Config for ember** (`CI264`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/ember.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: ember`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/trivy/ember.yaml`
+- **Goal:** Ensure **`scan target: ember`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/trivy/ember.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

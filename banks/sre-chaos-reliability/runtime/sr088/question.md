@@ -1,7 +1,10 @@
-# k6 Performance Script: cron (k6)
+# [Staging Promotion Blocker] k6 Performance Script: cron (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: cron (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/cron.js`**.
+Release automation paused promotion for **k6 Performance Script: cron (k6)** (`SR088`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/cron.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/loadtest/k6/cron.js`
+- **Validation check:** Expects **`http://localhost/cron`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/loadtest/k6/cron.js` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

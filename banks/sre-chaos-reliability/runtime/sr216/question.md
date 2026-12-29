@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: docs (runbook)
+# [Change Request] On-Call Incident Runbook: docs (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: docs (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/docs.md`**.
+Production change ticket **CR-1327** requires bringing **`On-Call Incident Runbook: docs (runbook)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/docs.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: docs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/runbooks/docs.md`
+- **Required state:** Must enforce **`Runbook: docs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/runbooks/docs.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

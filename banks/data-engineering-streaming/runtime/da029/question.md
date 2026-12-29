@@ -1,7 +1,10 @@
-# Airflow DAG Python: dns (airflow)
+# [On-Call Handoff] Airflow DAG Python: dns (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: dns (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/dns_dag.py`**.
+Previous on-call escalated **Airflow DAG Python: dns (airflow)** (`DA029`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/dns_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`dns_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/data/airflow/dags/dns_dag.py`
+- **Goal:** Ensure **`dns_pipeline`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/data/airflow/dags/dns_dag.py` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

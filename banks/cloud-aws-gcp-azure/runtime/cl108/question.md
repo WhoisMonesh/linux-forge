@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for mercury-logs
+# [On-Call Handoff] AWS S3 Lifecycle Policy for mercury-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for mercury-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/mercury-lifecycle.json`**.
+Previous on-call escalated **AWS S3 Lifecycle Policy for mercury-logs** (`CL108`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/mercury-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-mercury`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/aws/s3/mercury-lifecycle.json`
+- **Goal:** Ensure **`expire-mercury`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/aws/s3/mercury-lifecycle.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

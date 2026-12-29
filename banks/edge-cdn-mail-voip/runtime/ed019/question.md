@@ -1,7 +1,10 @@
-# Postfix Transport Map: cert (postfix)
+# [SEV-2 Alert] Postfix Transport Map: cert (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: cert (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/cert.cf`**.
+Automated health checks flagged **Postfix Transport Map: cert (postfix)** (`ED019`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/cert.cf` and remediate the misconfigured/drifted setting so that it enforces **`cert.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/cert.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`cert.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/cert.cf` and remediate the faulty directive so **`cert.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

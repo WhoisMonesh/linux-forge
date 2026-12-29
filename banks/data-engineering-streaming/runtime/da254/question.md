@@ -1,7 +1,10 @@
-# Debezium Connector JSON: arch (cdc)
+# [Staging Promotion Blocker] Debezium Connector JSON: arch (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: arch (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/arch.json`**.
+Release automation paused promotion for **Debezium Connector JSON: arch (cdc)** (`DA254`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/arch.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/debezium/arch.json`
+- **Validation check:** Expects **`cdc-arch`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/debezium/arch.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

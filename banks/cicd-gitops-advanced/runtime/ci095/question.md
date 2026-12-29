@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for horizon
+# [On-Call Handoff] Jenkinsfile Pipeline for horizon
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for horizon`**. A full configuration file is already staged at **`/opt/gitops/jenkins/horizon/Jenkinsfile`**.
+Previous on-call escalated **Jenkinsfile Pipeline for horizon** (`CI095`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/horizon/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-horizon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/jenkins/horizon/Jenkinsfile`
+- **Goal:** Ensure **`Build-horizon`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/jenkins/horizon/Jenkinsfile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

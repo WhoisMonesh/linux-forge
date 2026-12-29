@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for zeta
+# [Staging Promotion Blocker] GitLab CI Pipeline for zeta
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for zeta`**. A full configuration file is already staged at **`/opt/gitops/gitlab/zeta/.gitlab-ci.yml`**.
+Release automation paused promotion for **GitLab CI Pipeline for zeta** (`CI006`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/zeta/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_zeta:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/gitlab/zeta/.gitlab-ci.yml`
+- **Validation check:** Expects **`test_zeta:`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/gitlab/zeta/.gitlab-ci.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

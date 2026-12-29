@@ -1,7 +1,10 @@
-# Karpenter NodePool: data (karpenter)
+# [Change Request] Karpenter NodePool: data (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: data (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/data.yaml`**.
+Production change ticket **CR-3776** requires bringing **`Karpenter NodePool: data (karpenter)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/karpenter/data.yaml`
+- **Required state:** Must enforce **`name: pool-data`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/karpenter/data.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

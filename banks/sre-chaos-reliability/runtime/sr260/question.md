@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: blob (gameday)
+# [Post-Deploy Regression] DR Game-Day Checklist: blob (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: blob (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/blob.md`**.
+Following the latest release window, canary verification caught a regression on **DR Game-Day Checklist: blob (gameday)** (`SR260`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/blob.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/gameday/blob.md`
+- **Expected baseline:** **`Game Day: blob`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/gameday/blob.md` without replacing the entire file with a stub.
+- Restore **`Game Day: blob`** and confirm the configuration parses cleanly.

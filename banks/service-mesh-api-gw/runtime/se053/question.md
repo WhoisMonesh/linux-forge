@@ -1,7 +1,10 @@
-# Istio VirtualService: ing (istio)
+# [SEV-2 Alert] Istio VirtualService: ing (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: ing (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-ing.yaml`**.
+Automated health checks flagged **Istio VirtualService: ing (istio)** (`SE053`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-ing.yaml` and remediate the misconfigured/drifted setting so that it enforces **`ing.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/mesh/istio/vs-ing.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`ing.svc.cluster.local`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/mesh/istio/vs-ing.yaml` and remediate the faulty directive so **`ing.svc.cluster.local`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

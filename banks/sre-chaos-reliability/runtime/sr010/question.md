@@ -1,7 +1,10 @@
-# PodChaos Experiment: batch (chaos)
+# [Compliance Audit Finding] PodChaos Experiment: batch (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: batch (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/batch.yaml`**.
+Internal security & reliability review raised finding **AUD-4617** for **PodChaos Experiment: batch (chaos)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/batch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/chaos/pod/batch.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: kill-batch`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/chaos/pod/batch.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for fusion-logs
+# [SEV-2 Alert] AWS S3 Lifecycle Policy for fusion-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for fusion-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/fusion-lifecycle.json`**.
+Automated health checks flagged **AWS S3 Lifecycle Policy for fusion-logs** (`CL090`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/fusion-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-fusion`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/aws/s3/fusion-lifecycle.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`expire-fusion`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/aws/s3/fusion-lifecycle.json` and remediate the faulty directive so **`expire-fusion`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

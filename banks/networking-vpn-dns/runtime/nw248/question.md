@@ -1,7 +1,10 @@
-# nftables Firewall Table for omega
+# [Compliance Audit Finding] nftables Firewall Table for omega
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for omega`**. A full configuration file is already staged at **`/etc/nftables.d/omega.nft`**.
+Internal security & reliability review raised finding **AUD-6379** for **nftables Firewall Table for omega**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/omega.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet omega_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/omega.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet omega_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/omega.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: fed (tmpfiles)
+# [SEV-2 Alert] tmpfiles.d Cleanup Spec: fed (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: fed (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/fed.conf`**.
+Automated health checks flagged **tmpfiles.d Cleanup Spec: fed (tmpfiles)** (`RH221`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/fed.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/fed`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/tmpfiles.d/fed.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/run/fed`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/tmpfiles.d/fed.conf` and remediate the faulty directive so **`/run/fed`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for mesh
+# [Change Request] Trivy Security Gate Config for mesh
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for mesh`**. A full configuration file is already staged at **`/opt/gitops/trivy/mesh.yaml`**.
+Production change ticket **CR-2593** requires bringing **`Trivy Security Gate Config for mesh`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/trivy/mesh.yaml`
+- **Required state:** Must enforce **`scan target: mesh`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/trivy/mesh.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

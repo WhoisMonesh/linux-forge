@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: dns (ldap)
+# [On-Call Handoff] LDAP OU/User LDIF: dns (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: dns (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/dns.ldif`**.
+Previous on-call escalated **LDAP OU/User LDIF: dns (ldap)** (`IA029`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/dns.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=dns,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/ldap/ldif/dns.ldif`
+- **Goal:** Ensure **`uid=dns,ou=users`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/ldap/ldif/dns.ldif` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

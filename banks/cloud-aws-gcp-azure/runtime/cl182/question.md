@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for beta
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for beta
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for beta`**. A full configuration file is already staged at **`/opt/cloud/azure/beta.bicep`**.
+Internal security & reliability review raised finding **AUD-6445** for **Azure ARM/Bicep Storage Spec for beta**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/beta.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgbetalf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/beta.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stgbetalf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/beta.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

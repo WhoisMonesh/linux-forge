@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: db (runbook)
+# [Compliance Audit Finding] On-Call Incident Runbook: db (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: db (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/db.md`**.
+Internal security & reliability review raised finding **AUD-8956** for **On-Call Incident Runbook: db (runbook)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/db.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/runbooks/db.md`
+- **Control requirement:** Configuration must explicitly enforce **`Runbook: db`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/runbooks/db.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

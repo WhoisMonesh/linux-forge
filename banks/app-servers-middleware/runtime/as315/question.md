@@ -1,7 +1,10 @@
-# Varnish Cache Backend: geo (varnish)
+# [Post-Deploy Regression] Varnish Cache Backend: geo (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: geo (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/geo.vcl`**.
+Following the latest release window, canary verification caught a regression on **Varnish Cache Backend: geo (varnish)** (`AS315`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/geo.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8815`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/varnish/vcl.d/geo.vcl`
+- **Expected baseline:** **`8815`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/varnish/vcl.d/geo.vcl` without replacing the entire file with a stub.
+- Restore **`8815`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Istio VirtualService: cache (istio)
+# [Compliance Audit Finding] Istio VirtualService: cache (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: cache (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-cache.yaml`**.
+Internal security & reliability review raised finding **AUD-6497** for **Istio VirtualService: cache (istio)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-cache.yaml` and remediate the misconfigured/drifted setting so that it enforces **`cache.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/mesh/istio/vs-cache.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`cache.svc.cluster.local`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/mesh/istio/vs-cache.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

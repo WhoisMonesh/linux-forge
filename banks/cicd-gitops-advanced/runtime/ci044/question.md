@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for lens
+# [Compliance Audit Finding] GitLab CI Pipeline for lens
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for lens`**. A full configuration file is already staged at **`/opt/gitops/gitlab/lens/.gitlab-ci.yml`**.
+Internal security & reliability review raised finding **AUD-3661** for **GitLab CI Pipeline for lens**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/lens/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_lens:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/gitlab/lens/.gitlab-ci.yml`
+- **Control requirement:** Configuration must explicitly enforce **`test_lens:`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/gitlab/lens/.gitlab-ci.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

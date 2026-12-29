@@ -1,7 +1,10 @@
-# Flux Kustomization CR for core
+# [Post-Deploy Regression] Flux Kustomization CR for core
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for core`**. A full configuration file is already staged at **`/opt/gitops/flux/core.yaml`**.
+Following the latest release window, canary verification caught a regression on **Flux Kustomization CR for core** (`CI199`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/core.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/flux/core.yaml`
+- **Expected baseline:** **`name: core`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/flux/core.yaml` without replacing the entire file with a stub.
+- Restore **`name: core`** and confirm the configuration parses cleanly.

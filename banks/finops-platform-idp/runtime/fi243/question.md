@@ -1,7 +1,10 @@
-# Karpenter NodePool: kiosk (karpenter)
+# [Post-Deploy Regression] Karpenter NodePool: kiosk (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: kiosk (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/kiosk.yaml`**.
+Following the latest release window, canary verification caught a regression on **Karpenter NodePool: kiosk (karpenter)** (`FI243`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/kiosk.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/karpenter/kiosk.yaml`
+- **Expected baseline:** **`name: pool-kiosk`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/karpenter/kiosk.yaml` without replacing the entire file with a stub.
+- Restore **`name: pool-kiosk`** and confirm the configuration parses cleanly.

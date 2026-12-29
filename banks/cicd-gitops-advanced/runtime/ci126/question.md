@@ -1,7 +1,10 @@
-# Argo CD Application CR for zeta
+# [Staging Promotion Blocker] Argo CD Application CR for zeta
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for zeta`**. A full configuration file is already staged at **`/opt/gitops/argocd/zeta.yaml`**.
+Release automation paused promotion for **Argo CD Application CR for zeta** (`CI126`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/zeta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: zeta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/argocd/zeta.yaml`
+- **Validation check:** Expects **`name: zeta`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/argocd/zeta.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

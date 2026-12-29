@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: pr-preview
+# [SEV-2 Alert] GitHub Actions Workflow: pr-preview
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: pr-preview`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/pr-preview.yml`**.
+Automated health checks flagged **GitHub Actions Workflow: pr-preview** (`O070`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/pr-preview.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: pr-preview`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cicd/.github/workflows/pr-preview.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: pr-preview`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cicd/.github/workflows/pr-preview.yml` and remediate the faulty directive so **`name: pr-preview`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

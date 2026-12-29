@@ -1,7 +1,10 @@
-# OIDC Client Spec: calc (oidc)
+# [On-Call Handoff] OIDC Client Spec: calc (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: calc (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/calc.json`**.
+Previous on-call escalated **OIDC Client Spec: calc (oidc)** (`IA202`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/calc.json` and remediate the misconfigured/drifted setting so that it enforces **`calc-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/keycloak/clients/calc.json`
+- **Goal:** Ensure **`calc-app`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/keycloak/clients/calc.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

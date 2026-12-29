@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: nightly-e2e
+# [On-Call Handoff] GitHub Actions Workflow: nightly-e2e
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: nightly-e2e`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/nightly-e2e.yml`**.
+Previous on-call escalated **GitHub Actions Workflow: nightly-e2e** (`O061`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/nightly-e2e.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: nightly-e2e`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cicd/.github/workflows/nightly-e2e.yml`
+- **Goal:** Ensure **`name: nightly-e2e`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cicd/.github/workflows/nightly-e2e.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

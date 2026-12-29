@@ -1,7 +1,10 @@
-# Error Budget Policy: fw (slo)
+# [SEV-2 Alert] Error Budget Policy: fw (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: fw (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/fw.yaml`**.
+Automated health checks flagged **Error Budget Policy: fw (slo)** (`SR165`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/fw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/budgets/fw.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: fw`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/budgets/fw.yaml` and remediate the faulty directive so **`service: fw`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

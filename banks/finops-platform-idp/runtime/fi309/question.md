@@ -1,7 +1,10 @@
-# FinOps Budget Policy: mesh (finops)
+# [SEV-2 Alert] FinOps Budget Policy: mesh (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: mesh (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/mesh.yaml`**.
+Automated health checks flagged **FinOps Budget Policy: mesh (finops)** (`FI309`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/finops/mesh.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`team: mesh`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/finops/mesh.yaml` and remediate the faulty directive so **`team: mesh`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

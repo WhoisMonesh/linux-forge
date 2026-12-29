@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: batch (zfs)
+# [Compliance Audit Finding] ZFS Dataset Policy: batch (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: batch (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/batch.conf`**.
+Internal security & reliability review raised finding **AUD-3924** for **ZFS Dataset Policy: batch (zfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/batch.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/zfs/conf.d/batch.conf`
+- **Control requirement:** Configuration must explicitly enforce **`tank/batch`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/zfs/conf.d/batch.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

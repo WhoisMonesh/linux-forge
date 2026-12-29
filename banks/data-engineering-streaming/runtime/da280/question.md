@@ -1,7 +1,10 @@
-# Debezium Connector JSON: etl (cdc)
+# [Change Request] Debezium Connector JSON: etl (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: etl (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/etl.json`**.
+Production change ticket **CR-4003** requires bringing **`Debezium Connector JSON: etl (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/etl.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-etl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/etl.json`
+- **Required state:** Must enforce **`cdc-etl`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/etl.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

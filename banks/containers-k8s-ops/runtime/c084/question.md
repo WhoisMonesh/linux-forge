@@ -1,7 +1,10 @@
-# Helm Chart Metadata: cron-chart
+# [Change Request] Helm Chart Metadata: cron-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: cron-chart`**. A full configuration file is already staged at **`/opt/helm/cron-chart/Chart.yaml`**.
+Production change ticket **CR-2107** requires bringing **`Helm Chart Metadata: cron-chart`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/cron-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cron-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/helm/cron-chart/Chart.yaml`
+- **Required state:** Must enforce **`name: cron-chart`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/helm/cron-chart/Chart.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

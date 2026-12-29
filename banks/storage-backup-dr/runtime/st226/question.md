@@ -1,7 +1,10 @@
-# Samba Share Block: form (smb)
+# [Compliance Audit Finding] Samba Share Block: form (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: form (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/form.conf`**.
+Internal security & reliability review raised finding **AUD-5678** for **Samba Share Block: form (smb)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/form.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/form`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/samba/conf.d/form.conf`
+- **Control requirement:** Configuration must explicitly enforce **`path = /srv/smb/form`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/samba/conf.d/form.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# GitHub Actions Workflow: secret-gitleaks
+# [SEV-2 Alert] GitHub Actions Workflow: secret-gitleaks
 
-Configuration drift was detected during routine verification for **`GitHub Actions Workflow: secret-gitleaks`**. A full configuration file is already staged at **`/opt/cicd/.github/workflows/secret-gitleaks.yml`**.
+Automated health checks flagged **GitHub Actions Workflow: secret-gitleaks** (`O059`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cicd/.github/workflows/secret-gitleaks.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: secret-gitleaks`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cicd/.github/workflows/secret-gitleaks.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: secret-gitleaks`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cicd/.github/workflows/secret-gitleaks.yml` and remediate the faulty directive so **`name: secret-gitleaks`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

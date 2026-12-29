@@ -1,7 +1,10 @@
-# Error Budget Policy: bak (slo)
+# [Staging Promotion Blocker] Error Budget Policy: bak (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: bak (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/bak.yaml`**.
+Release automation paused promotion for **Error Budget Policy: bak (slo)** (`SR133`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/bak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/budgets/bak.yaml`
+- **Validation check:** Expects **`service: bak`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/budgets/bak.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# udev Device Rule: arch (udev)
+# [Compliance Audit Finding] udev Device Rule: arch (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: arch (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-arch.rules`**.
+Internal security & reliability review raised finding **AUD-3822** for **udev Device Rule: arch (udev)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-arch.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="arch"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/udev/rules.d/99-arch.rules`
+- **Control requirement:** Configuration must explicitly enforce **`ID_SERIAL}=="arch"`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/udev/rules.d/99-arch.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Postfix Transport Map: cms (postfix)
+# [SEV-2 Alert] Postfix Transport Map: cms (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: cms (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/cms.cf`**.
+Automated health checks flagged **Postfix Transport Map: cms (postfix)** (`ED023`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/cms.cf` and remediate the misconfigured/drifted setting so that it enforces **`cms.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/cms.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`cms.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/cms.cf` and remediate the faulty directive so **`cms.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

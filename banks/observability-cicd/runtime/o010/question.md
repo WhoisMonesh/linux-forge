@@ -1,7 +1,12 @@
-# Prometheus Alert Rule: PostgresConnectionsHigh
+# [Post-Deploy Regression] Prometheus Alert Rule: PostgresConnectionsHigh
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: PostgresConnectionsHigh`**. A full configuration file is already staged at **`/opt/prometheus/alerts/PostgresConnectionsHigh.yml`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/PostgresConnectionsHigh.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: PostgresConnectionsHigh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Following the latest release window, canary verification caught a regression on **Prometheus Alert Rule: PostgresConnectionsHigh** (`O010`).
+
+- **Host / File:** `/opt/prometheus/alerts/PostgresConnectionsHigh.yml`
+- **Expected baseline:** **`alert: PostgresConnectionsHigh`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/prometheus/alerts/PostgresConnectionsHigh.yml` without replacing the entire file with a stub.
+- Restore **`alert: PostgresConnectionsHigh`** and confirm the configuration parses cleanly.

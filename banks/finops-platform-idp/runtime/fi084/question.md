@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: cli (xplane)
+# [SEV-2 Alert] Crossplane Resource Claim: cli (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: cli (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/cli.yaml`**.
+Automated health checks flagged **Crossplane Resource Claim: cli (xplane)** (`FI084`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/cli.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cli-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/crossplane/cli.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: cli-db`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/crossplane/cli.yaml` and remediate the faulty directive so **`name: cli-db`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

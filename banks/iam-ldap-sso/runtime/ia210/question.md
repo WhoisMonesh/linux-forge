@@ -1,7 +1,10 @@
-# OIDC Client Spec: core (oidc)
+# [Post-Deploy Regression] OIDC Client Spec: core (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: core (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/core.json`**.
+Following the latest release window, canary verification caught a regression on **OIDC Client Spec: core (oidc)** (`IA210`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/core.json` and remediate the misconfigured/drifted setting so that it enforces **`core-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/keycloak/clients/core.json`
+- **Expected baseline:** **`core-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/keycloak/clients/core.json` without replacing the entire file with a stub.
+- Restore **`core-app`** and confirm the configuration parses cleanly.

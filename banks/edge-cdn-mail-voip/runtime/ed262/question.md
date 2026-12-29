@@ -1,7 +1,10 @@
-# Suricata Alert Rule: bus (suricata)
+# [Change Request] Suricata Alert Rule: bus (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: bus (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/bus.rules`**.
+Production change ticket **CR-9441** requires bringing **`Suricata Alert Rule: bus (suricata)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/bus.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe bus`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/suricata/rules/bus.rules`
+- **Required state:** Must enforce **`Probe bus`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/suricata/rules/bus.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

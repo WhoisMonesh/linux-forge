@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: iam (ch)
+# [Change Request] ClickHouse Table DDL: iam (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: iam (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/iam.sql`**.
+Production change ticket **CR-3633** requires bringing **`ClickHouse Table DDL: iam (ch)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/iam.sql` and remediate the misconfigured/drifted setting so that it enforces **`iam_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/clickhouse/iam.sql`
+- **Required state:** Must enforce **`iam_logs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/clickhouse/iam.sql` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

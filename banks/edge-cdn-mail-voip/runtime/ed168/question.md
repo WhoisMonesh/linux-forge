@@ -1,7 +1,10 @@
-# Squid ACL Policy: gql (squid)
+# [SEV-2 Alert] Squid ACL Policy: gql (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: gql (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/gql.conf`**.
+Automated health checks flagged **Squid ACL Policy: gql (squid)** (`ED168`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/gql.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_gql`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/squid/conf.d/gql.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`allow_gql`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/squid/conf.d/gql.conf` and remediate the faulty directive so **`allow_gql`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

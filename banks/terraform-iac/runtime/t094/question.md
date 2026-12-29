@@ -1,7 +1,10 @@
-# TF Security Group: Private Redis SG
+# [Change Request] TF Security Group: Private Redis SG
 
-Configuration drift was detected during routine verification for **`TF Security Group: Private Redis SG`**. A full configuration file is already staged at **`/opt/terraform/security/sg_redis_priv.tf`**.
+Production change ticket **CR-1811** requires bringing **`TF Security Group: Private Redis SG`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/security/sg_redis_priv.tf` and remediate the misconfigured/drifted setting so that it enforces **`from_port = 6379`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/terraform/security/sg_redis_priv.tf`
+- **Required state:** Must enforce **`from_port = 6379`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/terraform/security/sg_redis_priv.tf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

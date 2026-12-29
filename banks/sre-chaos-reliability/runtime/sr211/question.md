@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: crm (runbook)
+# [Staging Promotion Blocker] On-Call Incident Runbook: crm (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: crm (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/crm.md`**.
+Release automation paused promotion for **On-Call Incident Runbook: crm (runbook)** (`SR211`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/crm.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/runbooks/crm.md`
+- **Validation check:** Expects **`Runbook: crm`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/runbooks/crm.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# KEDA ScaledObject: data (keda)
+# [Compliance Audit Finding] KEDA ScaledObject: data (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: data (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/data.yaml`**.
+Internal security & reliability review raised finding **AUD-6502** for **KEDA ScaledObject: data (keda)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: data-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/keda/data.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: data-scale`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/keda/data.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

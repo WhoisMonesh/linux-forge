@@ -1,7 +1,10 @@
-# Varnish Cache Backend: files (varnish)
+# [Staging Promotion Blocker] Varnish Cache Backend: files (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: files (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/files.vcl`**.
+Release automation paused promotion for **Varnish Cache Backend: files (varnish)** (`AS308`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/files.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8808`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/varnish/vcl.d/files.vcl`
+- **Validation check:** Expects **`8808`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/varnish/vcl.d/files.vcl` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

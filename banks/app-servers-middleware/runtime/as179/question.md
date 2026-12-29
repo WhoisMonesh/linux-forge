@@ -1,7 +1,10 @@
-# uWSGI App Config: dashboard (uwsgi)
+# [Post-Deploy Regression] uWSGI App Config: dashboard (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: dashboard (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/dashboard.ini`**.
+Following the latest release window, canary verification caught a regression on **uWSGI App Config: dashboard (uwsgi)** (`AS179`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/dashboard.ini` and remediate the misconfigured/drifted setting so that it enforces **`8679`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/uwsgi/apps-available/dashboard.ini`
+- **Expected baseline:** **`8679`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/uwsgi/apps-available/dashboard.ini` without replacing the entire file with a stub.
+- Restore **`8679`** and confirm the configuration parses cleanly.

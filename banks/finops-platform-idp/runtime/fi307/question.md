@@ -1,7 +1,10 @@
-# FinOps Budget Policy: mail (finops)
+# [On-Call Handoff] FinOps Budget Policy: mail (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: mail (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/mail.yaml`**.
+Previous on-call escalated **FinOps Budget Policy: mail (finops)** (`FI307`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/mail.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: mail`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/idp/finops/mail.yaml`
+- **Goal:** Ensure **`team: mail`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/idp/finops/mail.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

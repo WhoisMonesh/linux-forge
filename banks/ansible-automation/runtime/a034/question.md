@@ -1,7 +1,10 @@
-# Ansible: Deploy Grafana Dashboard Playbook
+# [Staging Promotion Blocker] Ansible: Deploy Grafana Dashboard Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Deploy Grafana Dashboard Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-grafana.yml`**.
+Release automation paused promotion for **Ansible: Deploy Grafana Dashboard Playbook** (`A034`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/install-grafana.yml` and remediate the misconfigured/drifted setting so that it enforces **`grafana`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/playbooks/install-grafana.yml`
+- **Validation check:** Expects **`grafana`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/playbooks/install-grafana.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

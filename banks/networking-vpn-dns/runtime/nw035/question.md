@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for horizon.internal
+# [Post-Deploy Regression] BIND9 DNS Zone File for horizon.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for horizon.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.horizon.internal`**.
+Following the latest release window, canary verification caught a regression on **BIND9 DNS Zone File for horizon.internal** (`NW035`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.horizon.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.35.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/bind/zones/db.horizon.internal`
+- **Expected baseline:** **`10.50.35.10`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/bind/zones/db.horizon.internal` without replacing the entire file with a stub.
+- Restore **`10.50.35.10`** and confirm the configuration parses cleanly.

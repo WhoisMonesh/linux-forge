@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: boot (slice)
+# [Change Request] Systemd .slice Cgroup: boot (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: boot (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-boot.slice`**.
+Production change ticket **CR-7430** requires bringing **`Systemd .slice Cgroup: boot (slice)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-boot.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/app-boot.slice`
+- **Required state:** Must enforce **`Description=Slice boot`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/app-boot.slice` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: form (zfs)
+# [SEV-2 Alert] ZFS Dataset Policy: form (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: form (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/form.conf`**.
+Automated health checks flagged **ZFS Dataset Policy: form (zfs)** (`ST040`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/form.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/form`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/zfs/conf.d/form.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`tank/form`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/zfs/conf.d/form.conf` and remediate the faulty directive so **`tank/form`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

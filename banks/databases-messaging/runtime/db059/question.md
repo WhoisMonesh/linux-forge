@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: blog (mysql)
+# [SEV-2 Alert] MySQL/MariaDB Tuning: blog (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: blog (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/blog.cnf`**.
+Automated health checks flagged **MySQL/MariaDB Tuning: blog (mysql)** (`DB059`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/blog.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# blog`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/mysql/mysql.conf.d/blog.cnf`
+- **Symptom:** Service compliance verification failed because the expected setting **`# blog`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/mysql/mysql.conf.d/blog.cnf` and remediate the faulty directive so **`# blog`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

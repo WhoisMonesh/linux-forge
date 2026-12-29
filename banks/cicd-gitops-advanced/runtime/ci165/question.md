@@ -1,7 +1,10 @@
-# Argo CD Application CR for lunar
+# [Change Request] Argo CD Application CR for lunar
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for lunar`**. A full configuration file is already staged at **`/opt/gitops/argocd/lunar.yaml`**.
+Production change ticket **CR-4652** requires bringing **`Argo CD Application CR for lunar`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/lunar.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: lunar`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/argocd/lunar.yaml`
+- **Required state:** Must enforce **`name: lunar`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/argocd/lunar.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: cron-runs
+# [Change Request] Loki Log Shipper Pipeline: cron-runs
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: cron-runs`**. A full configuration file is already staged at **`/opt/logging/cron-runs.yml`**.
+Production change ticket **CR-4024** requires bringing **`Loki Log Shipper Pipeline: cron-runs`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/cron-runs.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: cron-runs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/logging/cron-runs.yml`
+- **Required state:** Must enforce **`name: cron-runs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/logging/cron-runs.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

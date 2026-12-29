@@ -1,7 +1,10 @@
-# Squid ACL Policy: calc (squid)
+# [Post-Deploy Regression] Squid ACL Policy: calc (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: calc (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/calc.conf`**.
+Following the latest release window, canary verification caught a regression on **Squid ACL Policy: calc (squid)** (`ED140`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/calc.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/squid/conf.d/calc.conf`
+- **Expected baseline:** **`allow_calc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/squid/conf.d/calc.conf` without replacing the entire file with a stub.
+- Restore **`allow_calc`** and confirm the configuration parses cleanly.

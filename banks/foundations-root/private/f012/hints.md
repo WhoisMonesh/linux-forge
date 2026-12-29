@@ -1,5 +1,9 @@
-Run `groupadd backups` first.
+**Where to look:** Start by inspecting `/usr/sbin/nologin` on the target host (or check **Staged Lab Files** in the System Inspector).
 
 ---
 
-Then `useradd -r -s /usr/sbin/nologin -G backups liam-bkp`.
+**How to inspect:** Use `grep -n` or `cat` to inspect the existing file and spot the misconfigured or stale line.
+
+---
+
+**Fix strategy:** Run `groupadd backups` first.

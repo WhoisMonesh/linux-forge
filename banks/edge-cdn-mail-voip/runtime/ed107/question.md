@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: grpc (dovecot)
+# [Change Request] Dovecot Mailbox Config: grpc (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: grpc (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-grpc.conf`**.
+Production change ticket **CR-1712** requires bringing **`Dovecot Mailbox Config: grpc (dovecot)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-grpc.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/dovecot/conf.d/90-grpc.conf`
+- **Required state:** Must enforce **`namespace grpc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/dovecot/conf.d/90-grpc.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

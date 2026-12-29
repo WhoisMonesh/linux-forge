@@ -1,7 +1,10 @@
-# Postfix Transport Map: meta (postfix)
+# [SEV-2 Alert] Postfix Transport Map: meta (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: meta (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/meta.cf`**.
+Automated health checks flagged **Postfix Transport Map: meta (postfix)** (`ED062`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/meta.cf` and remediate the misconfigured/drifted setting so that it enforces **`meta.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/postfix/maps/meta.cf`
+- **Symptom:** Service compliance verification failed because the expected setting **`meta.corp.internal`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/postfix/maps/meta.cf` and remediate the faulty directive so **`meta.corp.internal`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

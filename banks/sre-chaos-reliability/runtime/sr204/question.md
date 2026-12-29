@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: cdn (runbook)
+# [Staging Promotion Blocker] On-Call Incident Runbook: cdn (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: cdn (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/cdn.md`**.
+Release automation paused promotion for **On-Call Incident Runbook: cdn (runbook)** (`SR204`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/cdn.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: cdn`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/runbooks/cdn.md`
+- **Validation check:** Expects **`Runbook: cdn`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/runbooks/cdn.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

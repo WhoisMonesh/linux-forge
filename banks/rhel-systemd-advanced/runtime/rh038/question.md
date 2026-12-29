@@ -1,7 +1,10 @@
-# Systemd .socket Unit: flag (socket)
+# [Staging Promotion Blocker] Systemd .socket Unit: flag (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: flag (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-flag.socket`**.
+Release automation paused promotion for **Systemd .socket Unit: flag (socket)** (`RH038`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-flag.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9437`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/sock-flag.socket`
+- **Validation check:** Expects **`ListenStream=9437`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/sock-flag.socket` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

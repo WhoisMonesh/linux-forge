@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: config (mysql)
+# [SEV-2 Alert] MySQL/MariaDB Tuning: config (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: config (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/config.cnf`**.
+Automated health checks flagged **MySQL/MariaDB Tuning: config (mysql)** (`DB067`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/config.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# config`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/mysql/mysql.conf.d/config.cnf`
+- **Symptom:** Service compliance verification failed because the expected setting **`# config`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/mysql/mysql.conf.d/config.cnf` and remediate the faulty directive so **`# config`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

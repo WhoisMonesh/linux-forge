@@ -1,7 +1,10 @@
-# K8s StatefulSet: kafka-ss
+# [Post-Deploy Regression] K8s StatefulSet: kafka-ss
 
-Configuration drift was detected during routine verification for **`K8s StatefulSet: kafka-ss`**. A full configuration file is already staged at **`/opt/k8s/statefulset-kafka-ss.yaml`**.
+Following the latest release window, canary verification caught a regression on **K8s StatefulSet: kafka-ss** (`C068`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/statefulset-kafka-ss.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: StatefulSet`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/k8s/statefulset-kafka-ss.yaml`
+- **Expected baseline:** **`kind: StatefulSet`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/k8s/statefulset-kafka-ss.yaml` without replacing the entire file with a stub.
+- Restore **`kind: StatefulSet`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Envoy Cluster Config: bus (envoy)
+# [Change Request] Envoy Cluster Config: bus (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: bus (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/bus.yaml`**.
+Production change ticket **CR-1273** requires bringing **`Envoy Cluster Config: bus (envoy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/bus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bus_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/envoy/clusters/bus.yaml`
+- **Required state:** Must enforce **`name: bus_cluster`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/envoy/clusters/bus.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

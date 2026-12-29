@@ -1,7 +1,10 @@
-# Envoy Cluster Config: map (envoy)
+# [Compliance Audit Finding] Envoy Cluster Config: map (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: map (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/map.yaml`**.
+Internal security & reliability review raised finding **AUD-1437** for **Envoy Cluster Config: map (envoy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/map.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: map_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/envoy/clusters/map.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: map_cluster`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/envoy/clusters/map.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

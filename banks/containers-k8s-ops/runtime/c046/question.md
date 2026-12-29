@@ -1,7 +1,10 @@
-# Compose Stack Definition: mongo-express
+# [Change Request] Compose Stack Definition: mongo-express
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: mongo-express`**. A full configuration file is already staged at **`/opt/compose/mongo-express/docker-compose.yml`**.
+Production change ticket **CR-2146** requires bringing **`Compose Stack Definition: mongo-express`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/mongo-express/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`mongo-express:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/compose/mongo-express/docker-compose.yml`
+- **Required state:** Must enforce **`mongo-express:`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/compose/mongo-express/docker-compose.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

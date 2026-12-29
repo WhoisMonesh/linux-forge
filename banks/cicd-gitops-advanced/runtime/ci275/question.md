@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for horizon
+# [Post-Deploy Regression] Trivy Security Gate Config for horizon
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for horizon`**. A full configuration file is already staged at **`/opt/gitops/trivy/horizon.yaml`**.
+Following the latest release window, canary verification caught a regression on **Trivy Security Gate Config for horizon** (`CI275`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/horizon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: horizon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/trivy/horizon.yaml`
+- **Expected baseline:** **`scan target: horizon`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/trivy/horizon.yaml` without replacing the entire file with a stub.
+- Restore **`scan target: horizon`** and confirm the configuration parses cleanly.

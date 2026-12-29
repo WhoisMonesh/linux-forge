@@ -1,7 +1,10 @@
-# Suricata Alert Rule: ing (suricata)
+# [Post-Deploy Regression] Suricata Alert Rule: ing (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: ing (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/ing.rules`**.
+Following the latest release window, canary verification caught a regression on **Suricata Alert Rule: ing (suricata)** (`ED301`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/ing.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe ing`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/suricata/rules/ing.rules`
+- **Expected baseline:** **`Probe ing`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/suricata/rules/ing.rules` without replacing the entire file with a stub.
+- Restore **`Probe ing`** and confirm the configuration parses cleanly.

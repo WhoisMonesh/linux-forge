@@ -1,7 +1,10 @@
-# Squid ACL Policy: fin (squid)
+# [Staging Promotion Blocker] Squid ACL Policy: fin (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: fin (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/fin.conf`**.
+Release automation paused promotion for **Squid ACL Policy: fin (squid)** (`ED161`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/fin.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_fin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/squid/conf.d/fin.conf`
+- **Validation check:** Expects **`allow_fin`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/squid/conf.d/fin.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

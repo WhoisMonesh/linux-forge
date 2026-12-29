@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: file (slice)
+# [Compliance Audit Finding] Systemd .slice Cgroup: file (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: file (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-file.slice`**.
+Internal security & reliability review raised finding **AUD-3195** for **Systemd .slice Cgroup: file (slice)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-file.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/systemd/system/app-file.slice`
+- **Control requirement:** Configuration must explicitly enforce **`Description=Slice file`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/systemd/system/app-file.slice`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

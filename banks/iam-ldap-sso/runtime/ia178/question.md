@@ -1,8 +1,10 @@
-# SSSD Domain Profile: inv (sssd)
+# [Change Request] SSSD Domain Profile: inv (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: inv (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/inv.conf`**.
+Production change ticket **CR-6866** requires bringing **`SSSD Domain Profile: inv (sssd)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/inv.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/inv.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/inv.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/sssd/conf.d/inv.conf`
+- **Required state:** Must enforce **`[domain/inv.internal]`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/sssd/conf.d/inv.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

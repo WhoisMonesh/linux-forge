@@ -1,7 +1,10 @@
-# Postfix Transport Map: cli (postfix)
+# [Compliance Audit Finding] Postfix Transport Map: cli (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: cli (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/cli.cf`**.
+Internal security & reliability review raised finding **AUD-1722** for **Postfix Transport Map: cli (postfix)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/cli.cf` and remediate the misconfigured/drifted setting so that it enforces **`cli.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/postfix/maps/cli.cf`
+- **Control requirement:** Configuration must explicitly enforce **`cli.corp.internal`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/postfix/maps/cli.cf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

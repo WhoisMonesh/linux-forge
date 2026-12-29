@@ -1,7 +1,10 @@
-# FinOps Budget Policy: etl (finops)
+# [SEV-2 Alert] FinOps Budget Policy: etl (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: etl (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/etl.yaml`**.
+Automated health checks flagged **FinOps Budget Policy: etl (finops)** (`FI280`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: etl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/finops/etl.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`team: etl`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/finops/etl.yaml` and remediate the faulty directive so **`team: etl`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

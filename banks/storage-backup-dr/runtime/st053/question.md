@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: ing (zfs)
+# [Staging Promotion Blocker] ZFS Dataset Policy: ing (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: ing (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/ing.conf`**.
+Release automation paused promotion for **ZFS Dataset Policy: ing (zfs)** (`ST053`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/ing.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/ing`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/zfs/conf.d/ing.conf`
+- **Validation check:** Expects **`tank/ing`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/zfs/conf.d/ing.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

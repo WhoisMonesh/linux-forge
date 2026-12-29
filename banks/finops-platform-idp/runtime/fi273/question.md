@@ -1,7 +1,10 @@
-# FinOps Budget Policy: crm (finops)
+# [SEV-2 Alert] FinOps Budget Policy: crm (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: crm (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/crm.yaml`**.
+Automated health checks flagged **FinOps Budget Policy: crm (finops)** (`FI273`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/crm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/finops/crm.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`team: crm`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/finops/crm.yaml` and remediate the faulty directive so **`team: crm`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

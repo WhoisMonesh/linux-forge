@@ -231,6 +231,14 @@ const serverApi = {
   systemOverview: () => req<SystemOverview>("/api/system/overview"),
   systemFiles: () => req<{ files: LabFileInfo[] }>("/api/system/files"),
   systemFile: (path: string) => req<{ path: string; lines: number; content: string }>(`/api/system/file?path=${encodeURIComponent(path)}`),
+  systemFileDiff: (path: string) => req<{ path: string; changed: boolean; diff: string }>(`/api/system/file/diff?path=${encodeURIComponent(path)}`),
+  systemFileSave: (path: string, content: string) =>
+    req<{ ok: boolean; path: string; lines: number }>("/api/system/file", { method: "PUT", body: JSON.stringify({ path, content }) }),
+  srsDue: () => req<{ items: SRSItem[] }>("/api/srs/due"),
+  roadmaps: () => req<{ roadmaps: RoadmapSummary[] }>("/api/roadmaps"),
+  topology: () => req<TopologyState>("/api/topology"),
+  chaosInject: (scenario: string) => req<{ scenario: string; title: string; hint: string }>("/api/chaos/inject", { method: "POST", body: JSON.stringify({ scenario }) }),
+  chaosHeal: () => req<{ ok: boolean }>("/api/chaos/heal", { method: "POST", body: JSON.stringify({}) }),
   systemAudit: () => req<{ entries: AuditEntry[] }>("/api/system/audit"),
   clearAudit: () => req<{ ok: boolean }>("/api/system/audit", { method: "DELETE" }),
   searchLabs: (q: string, limit = 30) => req<{ query: string; count: number; hits: SearchHit[] }>(`/api/search?q=${encodeURIComponent(q)}&limit=${limit}`),
@@ -292,4 +300,36 @@ export interface StudyGuide {
   readTime: string;
   summary: string;
   markdown: string;
+}
+
+export interface SRSItem {
+  bankId: string;
+  bankTitle: string;
+  questionId: string;
+  title: string;
+  lastSeen: string;
+  nextDue: string;
+  intervalDays: number;
+  streak: number;
+  due: boolean;
+  reason: string;
+}
+
+export interface RoadmapSummary {
+  id: string;
+  title: string;
+  level: string;
+  hours: number;
+  requires?: string[];
+  total: number;
+  done: number;
+  pct: number;
+  labs: number;
+  tracks: { id: string; title: string; labs: number; bestPct: number; passed: boolean }[];
+}
+
+export interface TopologyState {
+  profile: string;
+  nodes: { id: string; role: string; tech: string; port: number; healthy: boolean }[];
+  edges: { from: string; to: string; proto: string; ok: boolean }[];
 }

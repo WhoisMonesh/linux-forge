@@ -1,7 +1,10 @@
-# K8s Role: pod-reader
+# [Post-Deploy Regression] K8s Role: pod-reader
 
-Configuration drift was detected during routine verification for **`K8s Role: pod-reader`**. A full configuration file is already staged at **`/opt/k8s/role-pod-reader.yaml`**.
+Following the latest release window, canary verification caught a regression on **K8s Role: pod-reader** (`C076`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/role-pod-reader.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Role`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/k8s/role-pod-reader.yaml`
+- **Expected baseline:** **`kind: Role`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/k8s/role-pod-reader.yaml` without replacing the entire file with a stub.
+- Restore **`kind: Role`** and confirm the configuration parses cleanly.

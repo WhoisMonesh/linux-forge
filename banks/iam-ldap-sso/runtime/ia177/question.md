@@ -1,8 +1,10 @@
-# SSSD Domain Profile: ing (sssd)
+# [Staging Promotion Blocker] SSSD Domain Profile: ing (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: ing (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/ing.conf`**.
+Release automation paused promotion for **SSSD Domain Profile: ing (sssd)** (`IA177`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/ing.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/ing.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/ing.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/sssd/conf.d/ing.conf`
+- **Validation check:** Expects **`[domain/ing.internal]`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/sssd/conf.d/ing.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Flux Kustomization CR for oasis
+# [SEV-2 Alert] Flux Kustomization CR for oasis
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for oasis`**. A full configuration file is already staged at **`/opt/gitops/flux/oasis.yaml`**.
+Automated health checks flagged **Flux Kustomization CR for oasis** (`CI235`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/oasis.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: oasis`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/flux/oasis.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: oasis`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/flux/oasis.yaml` and remediate the faulty directive so **`name: oasis`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

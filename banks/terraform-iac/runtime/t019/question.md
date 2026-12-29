@@ -1,7 +1,10 @@
-# Terraform Resource: aws_route53_zone.corp
+# [Post-Deploy Regression] Terraform Resource: aws_route53_zone.corp
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_route53_zone.corp`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_route53_zone_corp.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_route53_zone.corp** (`T019`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_route53_zone_corp.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_route53_zone" "corp"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/aws_route53_zone_corp.tf`
+- **Expected baseline:** **`resource "aws_route53_zone" "corp"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/aws_route53_zone_corp.tf` without replacing the entire file with a stub.
+- Restore **`resource "aws_route53_zone" "corp"`** and confirm the configuration parses cleanly.

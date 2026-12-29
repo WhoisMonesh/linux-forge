@@ -1,7 +1,10 @@
-# Samba Share Block: key (smb)
+# [Compliance Audit Finding] Samba Share Block: key (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: key (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/key.conf`**.
+Internal security & reliability review raised finding **AUD-4945** for **Samba Share Block: key (smb)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/key.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/samba/conf.d/key.conf`
+- **Control requirement:** Configuration must explicitly enforce **`path = /srv/smb/key`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/samba/conf.d/key.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

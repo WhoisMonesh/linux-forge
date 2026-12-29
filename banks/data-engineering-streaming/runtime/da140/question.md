@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: calc (dbt)
+# [Compliance Audit Finding] dbt Analytics SQL Model: calc (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: calc (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/calc.sql`**.
+Internal security & reliability review raised finding **AUD-3724** for **dbt Analytics SQL Model: calc (dbt)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/calc.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.calc_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/dbt/models/calc.sql`
+- **Control requirement:** Configuration must explicitly enforce **`raw.calc_events`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/dbt/models/calc.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: fraud (caddy)
+# [On-Call Handoff] Caddy Reverse Proxy: fraud (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: fraud (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/fraud.caddy`**.
+Previous on-call escalated **Caddy Reverse Proxy: fraud (caddy)** (`AS113`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/fraud.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8613`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/caddy/sites/fraud.caddy`
+- **Goal:** Ensure **`8613`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/caddy/sites/fraud.caddy` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

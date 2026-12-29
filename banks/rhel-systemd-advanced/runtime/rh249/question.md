@@ -1,7 +1,10 @@
-# udev Device Rule: acct (udev)
+# [Change Request] udev Device Rule: acct (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: acct (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-acct.rules`**.
+Production change ticket **CR-3905** requires bringing **`udev Device Rule: acct (udev)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-acct.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="acct"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/udev/rules.d/99-acct.rules`
+- **Required state:** Must enforce **`ID_SERIAL}=="acct"`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/udev/rules.d/99-acct.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

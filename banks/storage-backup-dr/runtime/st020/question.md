@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: chat (zfs)
+# [On-Call Handoff] ZFS Dataset Policy: chat (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: chat (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/chat.conf`**.
+Previous on-call escalated **ZFS Dataset Policy: chat (zfs)** (`ST020`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/chat.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/chat`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/zfs/conf.d/chat.conf`
+- **Goal:** Ensure **`tank/chat`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/zfs/conf.d/chat.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

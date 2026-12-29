@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: cli (zfs)
+# [SEV-2 Alert] ZFS Dataset Policy: cli (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: cli (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/cli.conf`**.
+Automated health checks flagged **ZFS Dataset Policy: cli (zfs)** (`ST022`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/cli.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/zfs/conf.d/cli.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`tank/cli`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/zfs/conf.d/cli.conf` and remediate the faulty directive so **`tank/cli`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

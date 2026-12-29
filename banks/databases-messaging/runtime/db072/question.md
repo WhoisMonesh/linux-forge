@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: downloads (mysql)
+# [Change Request] MySQL/MariaDB Tuning: downloads (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: downloads (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/downloads.cnf`**.
+Production change ticket **CR-3048** requires bringing **`MySQL/MariaDB Tuning: downloads (mysql)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/downloads.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# downloads`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/mysql/mysql.conf.d/downloads.cnf`
+- **Required state:** Must enforce **`# downloads`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/mysql/mysql.conf.d/downloads.cnf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

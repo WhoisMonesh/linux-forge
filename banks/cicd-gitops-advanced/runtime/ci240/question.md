@@ -1,7 +1,10 @@
-# Flux Kustomization CR for peak
+# [Compliance Audit Finding] Flux Kustomization CR for peak
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for peak`**. A full configuration file is already staged at **`/opt/gitops/flux/peak.yaml`**.
+Internal security & reliability review raised finding **AUD-3024** for **Flux Kustomization CR for peak**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/peak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: peak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/flux/peak.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: peak`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/flux/peak.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

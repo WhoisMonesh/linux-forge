@@ -1,7 +1,10 @@
-# Define SRE SLO Document: etl-freshness
+# [Staging Promotion Blocker] Define SRE SLO Document: etl-freshness
 
-Configuration drift was detected during routine verification for **`Define SRE SLO Document: etl-freshness`**. A full configuration file is already staged at **`/opt/sre/slos/etl-freshness.md`**.
+Release automation paused promotion for **Define SRE SLO Document: etl-freshness** (`O081`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/slos/etl-freshness.md` and remediate the misconfigured/drifted setting so that it enforces **`15m`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/slos/etl-freshness.md`
+- **Validation check:** Expects **`15m`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/slos/etl-freshness.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

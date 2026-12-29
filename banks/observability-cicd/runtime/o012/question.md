@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: RedisDown
+# [SEV-2 Alert] Prometheus Alert Rule: RedisDown
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: RedisDown`**. A full configuration file is already staged at **`/opt/prometheus/alerts/RedisDown.yml`**.
+Automated health checks flagged **Prometheus Alert Rule: RedisDown** (`O012`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/RedisDown.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: RedisDown`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/prometheus/alerts/RedisDown.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`alert: RedisDown`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/prometheus/alerts/RedisDown.yml` and remediate the faulty directive so **`alert: RedisDown`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

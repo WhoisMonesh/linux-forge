@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: git (gameday)
+# [Post-Deploy Regression] DR Game-Day Checklist: git (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: git (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/git.md`**.
+Following the latest release window, canary verification caught a regression on **DR Game-Day Checklist: git (gameday)** (`SR291`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/git.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/gameday/git.md`
+- **Expected baseline:** **`Game Day: git`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/gameday/git.md` without replacing the entire file with a stub.
+- Restore **`Game Day: git`** and confirm the configuration parses cleanly.

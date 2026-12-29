@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: docs (dbt)
+# [Change Request] dbt Analytics SQL Model: docs (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: docs (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/docs.sql`**.
+Production change ticket **CR-1394** requires bringing **`dbt Analytics SQL Model: docs (dbt)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/docs.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.docs_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/dbt/models/docs.sql`
+- **Required state:** Must enforce **`raw.docs_events`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/dbt/models/docs.sql` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

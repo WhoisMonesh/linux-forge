@@ -1,7 +1,10 @@
-# nftables Firewall Table for flare
+# [Change Request] nftables Firewall Table for flare
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for flare`**. A full configuration file is already staged at **`/etc/nftables.d/flare.nft`**.
+Production change ticket **CR-9404** requires bringing **`nftables Firewall Table for flare`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/flare.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet flare_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/nftables.d/flare.nft`
+- **Required state:** Must enforce **`table inet flare_filter`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/nftables.d/flare.nft` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

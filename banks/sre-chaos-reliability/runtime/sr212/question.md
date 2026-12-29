@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: cron (runbook)
+# [Compliance Audit Finding] On-Call Incident Runbook: cron (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: cron (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/cron.md`**.
+Internal security & reliability review raised finding **AUD-3003** for **On-Call Incident Runbook: cron (runbook)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/cron.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: cron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/runbooks/cron.md`
+- **Control requirement:** Configuration must explicitly enforce **`Runbook: cron`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/runbooks/cron.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: blob (ch)
+# [Change Request] ClickHouse Table DDL: blob (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: blob (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/blob.sql`**.
+Production change ticket **CR-6948** requires bringing **`ClickHouse Table DDL: blob (ch)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/blob.sql` and remediate the misconfigured/drifted setting so that it enforces **`blob_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/clickhouse/blob.sql`
+- **Required state:** Must enforce **`blob_logs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/clickhouse/blob.sql` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for cloud
+# [Staging Promotion Blocker] Keepalived VRRP HA Block for cloud
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for cloud`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/cloud.conf`**.
+Release automation paused promotion for **Keepalived VRRP HA Block for cloud** (`NW196`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/cloud.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.16.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keepalived/conf.d/cloud.conf`
+- **Validation check:** Expects **`10.60.16.254`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keepalived/conf.d/cloud.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

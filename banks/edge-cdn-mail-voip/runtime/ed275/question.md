@@ -1,7 +1,10 @@
-# Suricata Alert Rule: data (suricata)
+# [Staging Promotion Blocker] Suricata Alert Rule: data (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: data (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/data.rules`**.
+Release automation paused promotion for **Suricata Alert Rule: data (suricata)** (`ED275`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/data.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/suricata/rules/data.rules`
+- **Validation check:** Expects **`Probe data`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/suricata/rules/data.rules` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for cobalt-logs
+# [Compliance Audit Finding] AWS S3 Lifecycle Policy for cobalt-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for cobalt-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/cobalt-lifecycle.json`**.
+Internal security & reliability review raised finding **AUD-9510** for **AWS S3 Lifecycle Policy for cobalt-logs**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/cobalt-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-cobalt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/aws/s3/cobalt-lifecycle.json`
+- **Control requirement:** Configuration must explicitly enforce **`expire-cobalt`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/aws/s3/cobalt-lifecycle.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

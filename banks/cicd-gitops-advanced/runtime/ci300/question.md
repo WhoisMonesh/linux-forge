@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for peak
+# [Post-Deploy Regression] Trivy Security Gate Config for peak
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for peak`**. A full configuration file is already staged at **`/opt/gitops/trivy/peak.yaml`**.
+Following the latest release window, canary verification caught a regression on **Trivy Security Gate Config for peak** (`CI300`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/peak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: peak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/trivy/peak.yaml`
+- **Expected baseline:** **`scan target: peak`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/trivy/peak.yaml` without replacing the entire file with a stub.
+- Restore **`scan target: peak`** and confirm the configuration parses cleanly.

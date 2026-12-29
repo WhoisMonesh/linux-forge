@@ -1,7 +1,10 @@
-# NFS Export Definition: exp (nfs)
+# [Compliance Audit Finding] NFS Export Definition: exp (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: exp (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/exp.exports`**.
+Internal security & reliability review raised finding **AUD-9936** for **NFS Export Definition: exp (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/exp.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/exp.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/exp`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/exp.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

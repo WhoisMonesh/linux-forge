@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: ing (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: ing (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: ing (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/ing.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: ing (ch)** (`DA239`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/ing.sql` and remediate the misconfigured/drifted setting so that it enforces **`ing_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/ing.sql`
+- **Expected baseline:** **`ing_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/ing.sql` without replacing the entire file with a stub.
+- Restore **`ing_logs`** and confirm the configuration parses cleanly.

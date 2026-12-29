@@ -1,7 +1,10 @@
-# BIND9 DNS Zone File for lunar.internal
+# [Change Request] BIND9 DNS Zone File for lunar.internal
 
-Configuration drift was detected during routine verification for **`BIND9 DNS Zone File for lunar.internal`**. A full configuration file is already staged at **`/etc/bind/zones/db.lunar.internal`**.
+Production change ticket **CR-9135** requires bringing **`BIND9 DNS Zone File for lunar.internal`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/bind/zones/db.lunar.internal` and remediate the misconfigured/drifted setting so that it enforces **`10.50.45.10`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/bind/zones/db.lunar.internal`
+- **Required state:** Must enforce **`10.50.45.10`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/bind/zones/db.lunar.internal` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

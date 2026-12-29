@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: ci (runbook)
+# [Post-Deploy Regression] On-Call Incident Runbook: ci (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: ci (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/ci.md`**.
+Following the latest release window, canary verification caught a regression on **On-Call Incident Runbook: ci (runbook)** (`SR207`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/ci.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: ci`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/runbooks/ci.md`
+- **Expected baseline:** **`Runbook: ci`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/runbooks/ci.md` without replacing the entire file with a stub.
+- Restore **`Runbook: ci`** and confirm the configuration parses cleanly.

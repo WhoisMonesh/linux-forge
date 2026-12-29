@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for harbor
+# [Change Request] WireGuard VPN Tunnel Config for harbor
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for harbor`**. A full configuration file is already staged at **`/etc/wireguard/wg-harbor.conf`**.
+Production change ticket **CR-7823** requires bringing **`WireGuard VPN Tunnel Config for harbor`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-harbor.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51852`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-harbor.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/wireguard/wg-harbor.conf`
+- **Required state:** Must enforce **`ListenPort = 51852`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/wireguard/wg-harbor.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

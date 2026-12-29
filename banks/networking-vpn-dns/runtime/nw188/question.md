@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for omega
+# [Change Request] Keepalived VRRP HA Block for omega
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for omega`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/omega.conf`**.
+Production change ticket **CR-4248** requires bringing **`Keepalived VRRP HA Block for omega`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/omega.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.8.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keepalived/conf.d/omega.conf`
+- **Required state:** Must enforce **`10.60.8.254`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keepalived/conf.d/omega.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

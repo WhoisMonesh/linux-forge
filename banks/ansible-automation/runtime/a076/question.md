@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role cron_jobs
+# [Staging Promotion Blocker] Vault/Vars Config for Role cron_jobs
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role cron_jobs`**. A full configuration file is already staged at **`/opt/ansible/group_vars/cron_jobs.yml`**.
+Release automation paused promotion for **Vault/Vars Config for Role cron_jobs** (`A076`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/cron_jobs.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: cron_jobs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/group_vars/cron_jobs.yml`
+- **Validation check:** Expects **`role_name: cron_jobs`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/group_vars/cron_jobs.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: job (ldap)
+# [Compliance Audit Finding] LDAP OU/User LDIF: job (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: job (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/job.ldif`**.
+Internal security & reliability review raised finding **AUD-8867** for **LDAP OU/User LDIF: job (ldap)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/job.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=job,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/ldap/ldif/job.ldif`
+- **Control requirement:** Configuration must explicitly enforce **`uid=job,ou=users`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/ldap/ldif/job.ldif`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

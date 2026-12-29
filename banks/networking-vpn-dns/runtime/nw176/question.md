@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for onyx
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for onyx
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for onyx`**. A full configuration file is already staged at **`/etc/wireguard/wg-onyx.conf`**.
+Internal security & reliability review raised finding **AUD-4192** for **WireGuard VPN Tunnel Config for onyx**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-onyx.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51875`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-onyx.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-onyx.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51875`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-onyx.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

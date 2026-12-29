@@ -1,7 +1,10 @@
-# Add fstab XFS Mount Entry #06
+# [Compliance Audit Finding] Add fstab XFS Mount Entry #06
 
-Configuration drift was detected during routine verification for **`Add fstab XFS Mount Entry #06`**. A full configuration file is already staged at **`/etc/fstab.d/mount-06.conf`**.
+Internal security & reliability review raised finding **AUD-9084** for **Add fstab XFS Mount Entry #06**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/fstab.d/mount-06.conf` and remediate the misconfigured/drifted setting so that it enforces **`/mnt/store-06`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/fstab.d/mount-06.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/mnt/store-06`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/fstab.d/mount-06.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

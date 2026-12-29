@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /opt/terraform/resources
 cat <<'EOF' > /opt/terraform/resources/aws_s3_bucket_assets.tf
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # Terraform production configuration (terraform-resource-aws-s3-bu / t009)
 terraform {
   required_version = ">= 1.7.0"

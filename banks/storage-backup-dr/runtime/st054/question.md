@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: inv (zfs)
+# [Compliance Audit Finding] ZFS Dataset Policy: inv (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: inv (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/inv.conf`**.
+Internal security & reliability review raised finding **AUD-3405** for **ZFS Dataset Policy: inv (zfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/inv.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/inv`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/zfs/conf.d/inv.conf`
+- **Control requirement:** Configuration must explicitly enforce **`tank/inv`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/zfs/conf.d/inv.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

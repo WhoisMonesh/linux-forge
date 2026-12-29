@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for theta
+# [Change Request] Trivy Security Gate Config for theta
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for theta`**. A full configuration file is already staged at **`/opt/gitops/trivy/theta.yaml`**.
+Production change ticket **CR-8037** requires bringing **`Trivy Security Gate Config for theta`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/theta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: theta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/trivy/theta.yaml`
+- **Required state:** Must enforce **`scan target: theta`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/trivy/theta.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

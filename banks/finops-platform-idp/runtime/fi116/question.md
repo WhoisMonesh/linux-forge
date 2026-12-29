@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: inv (xplane)
+# [Change Request] Crossplane Resource Claim: inv (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: inv (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/inv.yaml`**.
+Production change ticket **CR-4997** requires bringing **`Crossplane Resource Claim: inv (xplane)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/inv.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: inv-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/crossplane/inv.yaml`
+- **Required state:** Must enforce **`name: inv-db`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/crossplane/inv.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

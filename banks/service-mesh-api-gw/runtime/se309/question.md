@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: mesh (apisix)
+# [On-Call Handoff] APISIX Upstream Spec: mesh (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: mesh (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/mesh.yaml`**.
+Previous on-call escalated **APISIX Upstream Spec: mesh (apisix)** (`SE309`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: mesh-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/apisix/upstreams/mesh.yaml`
+- **Goal:** Ensure **`id: mesh-up`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/apisix/upstreams/mesh.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

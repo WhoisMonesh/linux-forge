@@ -1,7 +1,10 @@
-# Istio VirtualService: log (istio)
+# [On-Call Handoff] Istio VirtualService: log (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: log (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-log.yaml`**.
+Previous on-call escalated **Istio VirtualService: log (istio)** (`SE058`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-log.yaml` and remediate the misconfigured/drifted setting so that it enforces **`log.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/mesh/istio/vs-log.yaml`
+- **Goal:** Ensure **`log.svc.cluster.local`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/mesh/istio/vs-log.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: data (apisix)
+# [On-Call Handoff] APISIX Upstream Spec: data (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: data (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/data.yaml`**.
+Previous on-call escalated **APISIX Upstream Spec: data (apisix)** (`SE275`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/data.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: data-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/apisix/upstreams/data.yaml`
+- **Goal:** Ensure **`id: data-up`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/apisix/upstreams/data.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

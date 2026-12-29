@@ -1,7 +1,10 @@
-# Istio VirtualService: app (istio)
+# [Staging Promotion Blocker] Istio VirtualService: app (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: app (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-app.yaml`**.
+Release automation paused promotion for **Istio VirtualService: app (istio)** (`SE005`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-app.yaml` and remediate the misconfigured/drifted setting so that it enforces **`app.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/istio/vs-app.yaml`
+- **Validation check:** Expects **`app.svc.cluster.local`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/istio/vs-app.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Kong Declarative Route: cert (kong)
+# [Change Request] Kong Declarative Route: cert (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: cert (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/cert.yaml`**.
+Production change ticket **CR-5176** requires bringing **`Kong Declarative Route: cert (kong)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/cert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cert-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kong/routes/cert.yaml`
+- **Required state:** Must enforce **`name: cert-svc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kong/routes/cert.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

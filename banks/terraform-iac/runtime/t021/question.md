@@ -1,7 +1,10 @@
-# Terraform Resource: aws_iam_role.eks_node
+# [Post-Deploy Regression] Terraform Resource: aws_iam_role.eks_node
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_iam_role.eks_node`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_iam_role_eks_node.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_iam_role.eks_node** (`T021`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_iam_role_eks_node.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_iam_role" "eks_node"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/aws_iam_role_eks_node.tf`
+- **Expected baseline:** **`resource "aws_iam_role" "eks_node"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/aws_iam_role_eks_node.tf` without replacing the entire file with a stub.
+- Restore **`resource "aws_iam_role" "eks_node"`** and confirm the configuration parses cleanly.

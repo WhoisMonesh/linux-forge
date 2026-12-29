@@ -1,7 +1,10 @@
-# Kong Declarative Route: hook (kong)
+# [Change Request] Kong Declarative Route: hook (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: hook (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/hook.yaml`**.
+Production change ticket **CR-5434** requires bringing **`Kong Declarative Route: hook (kong)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/hook.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: hook-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/kong/routes/hook.yaml`
+- **Required state:** Must enforce **`name: hook-svc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/kong/routes/hook.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

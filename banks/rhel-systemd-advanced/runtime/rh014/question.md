@@ -1,7 +1,10 @@
-# Systemd .socket Unit: bus (socket)
+# [Post-Deploy Regression] Systemd .socket Unit: bus (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: bus (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-bus.socket`**.
+Following the latest release window, canary verification caught a regression on **Systemd .socket Unit: bus (socket)** (`RH014`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-bus.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9413`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/sock-bus.socket`
+- **Expected baseline:** **`ListenStream=9413`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/sock-bus.socket` without replacing the entire file with a stub.
+- Restore **`ListenStream=9413`** and confirm the configuration parses cleanly.

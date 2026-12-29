@@ -1,7 +1,10 @@
-# Kong Declarative Route: batch (kong)
+# [SEV-2 Alert] Kong Declarative Route: batch (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: batch (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/batch.yaml`**.
+Automated health checks flagged **Kong Declarative Route: batch (kong)** (`SE196`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/batch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: batch-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/kong/routes/batch.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: batch-svc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/kong/routes/batch.yaml` and remediate the faulty directive so **`name: batch-svc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

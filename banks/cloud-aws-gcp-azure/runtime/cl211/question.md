@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for glide
+# [Post-Deploy Regression] Azure ARM/Bicep Storage Spec for glide
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for glide`**. A full configuration file is already staged at **`/opt/cloud/azure/glide.bicep`**.
+Following the latest release window, canary verification caught a regression on **Azure ARM/Bicep Storage Spec for glide** (`CL211`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/glide.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgglidelf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/azure/glide.bicep`
+- **Expected baseline:** **`stgglidelf`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/azure/glide.bicep` without replacing the entire file with a stub.
+- Restore **`stgglidelf`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: bak (zfs)
+# [Compliance Audit Finding] ZFS Dataset Policy: bak (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: bak (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/bak.conf`**.
+Internal security & reliability review raised finding **AUD-8423** for **ZFS Dataset Policy: bak (zfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/bak.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/zfs/conf.d/bak.conf`
+- **Control requirement:** Configuration must explicitly enforce **`tank/bak`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/zfs/conf.d/bak.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

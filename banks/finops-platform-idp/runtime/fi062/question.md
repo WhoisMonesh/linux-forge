@@ -1,7 +1,10 @@
-# Backstage Component YAML: meta (backstage)
+# [Post-Deploy Regression] Backstage Component YAML: meta (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: meta (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/meta.yaml`**.
+Following the latest release window, canary verification caught a regression on **Backstage Component YAML: meta (backstage)** (`FI062`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/meta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-meta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/backstage/meta.yaml`
+- **Expected baseline:** **`owner: team-meta`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/backstage/meta.yaml` without replacing the entire file with a stub.
+- Restore **`owner: team-meta`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for theta
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for theta
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for theta`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/theta.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for theta** (`CL247`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/theta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: theta-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/theta.yaml`
+- **Expected baseline:** **`hostname: theta-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/theta.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: theta-node`** and confirm the configuration parses cleanly.

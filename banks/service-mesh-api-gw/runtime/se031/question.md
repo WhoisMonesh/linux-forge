@@ -1,7 +1,10 @@
-# Istio VirtualService: edge (istio)
+# [On-Call Handoff] Istio VirtualService: edge (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: edge (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-edge.yaml`**.
+Previous on-call escalated **Istio VirtualService: edge (istio)** (`SE031`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`edge.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/mesh/istio/vs-edge.yaml`
+- **Goal:** Ensure **`edge.svc.cluster.local`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/mesh/istio/vs-edge.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for echo
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for echo
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for echo`**. A full configuration file is already staged at **`/opt/cloud/azure/echo.bicep`**.
+Internal security & reliability review raised finding **AUD-7291** for **Azure ARM/Bicep Storage Spec for echo**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/echo.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgecholf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/echo.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stgecholf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/echo.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

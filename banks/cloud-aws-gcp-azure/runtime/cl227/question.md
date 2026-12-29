@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for meadow
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for meadow
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for meadow`**. A full configuration file is already staged at **`/opt/cloud/azure/meadow.bicep`**.
+Internal security & reliability review raised finding **AUD-1651** for **Azure ARM/Bicep Storage Spec for meadow**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/meadow.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgmeadowlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/meadow.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stgmeadowlf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/meadow.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

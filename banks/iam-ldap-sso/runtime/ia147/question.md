@@ -1,8 +1,10 @@
-# SSSD Domain Profile: cms (sssd)
+# [Staging Promotion Blocker] SSSD Domain Profile: cms (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: cms (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/cms.conf`**.
+Release automation paused promotion for **SSSD Domain Profile: cms (sssd)** (`IA147`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/cms.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/cms.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/cms.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/sssd/conf.d/cms.conf`
+- **Validation check:** Expects **`[domain/cms.internal]`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/sssd/conf.d/cms.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

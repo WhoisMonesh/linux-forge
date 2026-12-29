@@ -1,7 +1,10 @@
-# Error Budget Policy: img (slo)
+# [Post-Deploy Regression] Error Budget Policy: img (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: img (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/img.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: img (slo)** (`SR176`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/img.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/img.yaml`
+- **Expected baseline:** **`service: img`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/img.yaml` without replacing the entire file with a stub.
+- Restore **`service: img`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Envoy Cluster Config: mail (envoy)
+# [Post-Deploy Regression] Envoy Cluster Config: mail (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: mail (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/mail.yaml`**.
+Following the latest release window, canary verification caught a regression on **Envoy Cluster Config: mail (envoy)** (`SE183`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/mail.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: mail_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/envoy/clusters/mail.yaml`
+- **Expected baseline:** **`name: mail_cluster`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/envoy/clusters/mail.yaml` without replacing the entire file with a stub.
+- Restore **`name: mail_cluster`** and confirm the configuration parses cleanly.

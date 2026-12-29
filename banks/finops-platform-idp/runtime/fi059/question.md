@@ -1,7 +1,10 @@
-# Backstage Component YAML: mail (backstage)
+# [On-Call Handoff] Backstage Component YAML: mail (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: mail (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/mail.yaml`**.
+Previous on-call escalated **Backstage Component YAML: mail (backstage)** (`FI059`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/mail.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-mail`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/idp/backstage/mail.yaml`
+- **Goal:** Ensure **`owner: team-mail`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/idp/backstage/mail.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

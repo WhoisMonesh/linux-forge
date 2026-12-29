@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: idx (pam)
+# [Change Request] PAM Policy Drop-In: idx (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: idx (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-idx`**.
+Production change ticket **CR-7958** requires bringing **`PAM Policy Drop-In: idx (pam)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-idx` and remediate the misconfigured/drifted setting so that it enforces **`service: idx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pam.d/custom-idx`
+- **Required state:** Must enforce **`service: idx`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pam.d/custom-idx` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

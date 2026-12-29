@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for falcon
+# [Post-Deploy Regression] GitLab CI Pipeline for falcon
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for falcon`**. A full configuration file is already staged at **`/opt/gitops/gitlab/falcon/.gitlab-ci.yml`**.
+Following the latest release window, canary verification caught a regression on **GitLab CI Pipeline for falcon** (`CI025`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/falcon/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_falcon:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/gitlab/falcon/.gitlab-ci.yml`
+- **Expected baseline:** **`test_falcon:`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/gitlab/falcon/.gitlab-ci.yml` without replacing the entire file with a stub.
+- Restore **`test_falcon:`** and confirm the configuration parses cleanly.

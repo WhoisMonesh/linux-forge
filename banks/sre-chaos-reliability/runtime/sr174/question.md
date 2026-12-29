@@ -1,7 +1,10 @@
-# Error Budget Policy: iam (slo)
+# [Post-Deploy Regression] Error Budget Policy: iam (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: iam (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/iam.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: iam (slo)** (`SR174`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/iam.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: iam`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/iam.yaml`
+- **Expected baseline:** **`service: iam`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/iam.yaml` without replacing the entire file with a stub.
+- Restore **`service: iam`** and confirm the configuration parses cleanly.

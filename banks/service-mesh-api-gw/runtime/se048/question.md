@@ -1,7 +1,10 @@
-# Istio VirtualService: hook (istio)
+# [Change Request] Istio VirtualService: hook (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: hook (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-hook.yaml`**.
+Production change ticket **CR-8896** requires bringing **`Istio VirtualService: hook (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-hook.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hook.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-hook.yaml`
+- **Required state:** Must enforce **`hook.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-hook.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

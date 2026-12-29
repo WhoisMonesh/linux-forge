@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: idx (tmpfiles)
+# [SEV-2 Alert] tmpfiles.d Cleanup Spec: idx (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: idx (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/idx.conf`**.
+Automated health checks flagged **tmpfiles.d Cleanup Spec: idx (tmpfiles)** (`RH237`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/idx.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/idx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/tmpfiles.d/idx.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/run/idx`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/tmpfiles.d/idx.conf` and remediate the faulty directive so **`/run/idx`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Elasticsearch Config: jobs (elastic)
+# [Change Request] Elasticsearch Config: jobs (elastic)
 
-Configuration drift was detected during routine verification for **`Elasticsearch Config: jobs (elastic)`**. A full configuration file is already staged at **`/etc/elasticsearch/conf.d/jobs.yml`**.
+Production change ticket **CR-3469** requires bringing **`Elasticsearch Config: jobs (elastic)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/elasticsearch/conf.d/jobs.yml` and remediate the misconfigured/drifted setting so that it enforces **`network.host: 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/elasticsearch/conf.d/jobs.yml`
+- **Required state:** Must enforce **`network.host: 127.0.0.1`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/elasticsearch/conf.d/jobs.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

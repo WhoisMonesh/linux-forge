@@ -1,7 +1,10 @@
-# PHP-FPM Pool Config: helpdesk (php-fpm)
+# [On-Call Handoff] PHP-FPM Pool Config: helpdesk (php-fpm)
 
-Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: helpdesk (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/helpdesk.conf`**.
+Previous on-call escalated **PHP-FPM Pool Config: helpdesk (php-fpm)** (`AS278`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/helpdesk.conf` and remediate the misconfigured/drifted setting so that it enforces **`8778`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/php/8.3/fpm/pool.d/helpdesk.conf`
+- **Goal:** Ensure **`8778`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/php/8.3/fpm/pool.d/helpdesk.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

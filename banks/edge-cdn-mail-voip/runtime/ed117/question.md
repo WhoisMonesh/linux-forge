@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: job (dovecot)
+# [Compliance Audit Finding] Dovecot Mailbox Config: job (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: job (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-job.conf`**.
+Internal security & reliability review raised finding **AUD-2287** for **Dovecot Mailbox Config: job (dovecot)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-job.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace job`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/dovecot/conf.d/90-job.conf`
+- **Control requirement:** Configuration must explicitly enforce **`namespace job`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/dovecot/conf.d/90-job.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

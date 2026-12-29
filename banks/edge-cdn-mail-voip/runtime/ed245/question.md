@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: mail (cf)
+# [Change Request] Cloudflare Tunnel Ingress: mail (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: mail (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/mail.yml`**.
+Production change ticket **CR-1366** requires bringing **`Cloudflare Tunnel Ingress: mail (cf)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/mail.yml` and remediate the misconfigured/drifted setting so that it enforces **`mail.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/cloudflared/conf.d/mail.yml`
+- **Required state:** Must enforce **`mail.edge.example.com`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/cloudflared/conf.d/mail.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

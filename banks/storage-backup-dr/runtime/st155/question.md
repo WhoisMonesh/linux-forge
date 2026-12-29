@@ -1,7 +1,10 @@
-# NFS Export Definition: edge (nfs)
+# [Compliance Audit Finding] NFS Export Definition: edge (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: edge (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/edge.exports`**.
+Internal security & reliability review raised finding **AUD-7576** for **NFS Export Definition: edge (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/edge.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/edge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/edge.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/edge`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/edge.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Systemd .socket Unit: app (socket)
+# [Staging Promotion Blocker] Systemd .socket Unit: app (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: app (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-app.socket`**.
+Release automation paused promotion for **Systemd .socket Unit: app (socket)** (`RH005`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-app.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9404`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/sock-app.socket`
+- **Validation check:** Expects **`ListenStream=9404`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/sock-app.socket` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

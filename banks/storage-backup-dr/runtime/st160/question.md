@@ -1,7 +1,10 @@
-# NFS Export Definition: file (nfs)
+# [Compliance Audit Finding] NFS Export Definition: file (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: file (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/file.exports`**.
+Internal security & reliability review raised finding **AUD-7755** for **NFS Export Definition: file (nfs)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/file.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/exports.d/file.exports`
+- **Control requirement:** Configuration must explicitly enforce **`/srv/nfs/file`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/exports.d/file.exports`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for gamma
+# [Staging Promotion Blocker] Jenkinsfile Pipeline for gamma
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for gamma`**. A full configuration file is already staged at **`/opt/gitops/jenkins/gamma/Jenkinsfile`**.
+Release automation paused promotion for **Jenkinsfile Pipeline for gamma** (`CI063`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/gamma/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-gamma`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/jenkins/gamma/Jenkinsfile`
+- **Validation check:** Expects **`Build-gamma`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/jenkins/gamma/Jenkinsfile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Karpenter NodePool: file (karpenter)
+# [SEV-2 Alert] Karpenter NodePool: file (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: file (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/file.yaml`**.
+Automated health checks flagged **Karpenter NodePool: file (karpenter)** (`FI222`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/file.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/karpenter/file.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: pool-file`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/karpenter/file.yaml` and remediate the faulty directive so **`name: pool-file`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

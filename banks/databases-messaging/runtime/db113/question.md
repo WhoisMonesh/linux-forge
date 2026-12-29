@@ -1,7 +1,10 @@
-# Redis Hardening: cdn (redis)
+# [Compliance Audit Finding] Redis Hardening: cdn (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: cdn (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/cdn.conf`**.
+Internal security & reliability review raised finding **AUD-7480** for **Redis Hardening: cdn (redis)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/cdn.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/redis/conf.d/cdn.conf`
+- **Control requirement:** Configuration must explicitly enforce **`bind 127.0.0.1`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/redis/conf.d/cdn.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

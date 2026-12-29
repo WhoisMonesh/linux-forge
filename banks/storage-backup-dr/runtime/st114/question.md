@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: img (mdadm)
+# [Staging Promotion Blocker] mdadm RAID Array Config: img (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: img (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/img.conf`**.
+Release automation paused promotion for **mdadm RAID Array Config: img (mdadm)** (`ST114`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/img.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/img`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/mdadm/conf.d/img.conf`
+- **Validation check:** Expects **`/dev/md/img`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/mdadm/conf.d/img.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

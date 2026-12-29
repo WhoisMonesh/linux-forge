@@ -1,7 +1,10 @@
-# Istio VirtualService: cart (istio)
+# [Compliance Audit Finding] Istio VirtualService: cart (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: cart (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-cart.yaml`**.
+Internal security & reliability review raised finding **AUD-5839** for **Istio VirtualService: cart (istio)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-cart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`cart.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/mesh/istio/vs-cart.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`cart.svc.cluster.local`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/mesh/istio/vs-cart.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

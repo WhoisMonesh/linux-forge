@@ -1,7 +1,10 @@
-# Squid ACL Policy: cli (squid)
+# [On-Call Handoff] Squid ACL Policy: cli (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: cli (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/cli.conf`**.
+Previous on-call escalated **Squid ACL Policy: cli (squid)** (`ED146`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/cli.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/squid/conf.d/cli.conf`
+- **Goal:** Ensure **`allow_cli`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/squid/conf.d/cli.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# KEDA ScaledObject: hook (keda)
+# [Compliance Audit Finding] KEDA ScaledObject: hook (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: hook (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/hook.yaml`**.
+Internal security & reliability review raised finding **AUD-5462** for **KEDA ScaledObject: hook (keda)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/hook.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: hook-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/keda/hook.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: hook-scale`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/keda/hook.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

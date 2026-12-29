@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: job (gameday)
+# [Change Request] DR Game-Day Checklist: job (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: job (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/job.md`**.
+Production change ticket **CR-2262** requires bringing **`DR Game-Day Checklist: job (gameday)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/job.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: job`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/gameday/job.md`
+- **Required state:** Must enforce **`Game Day: job`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/gameday/job.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

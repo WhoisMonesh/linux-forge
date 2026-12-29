@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: acct (ch)
+# [Post-Deploy Regression] ClickHouse Table DDL: acct (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: acct (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/acct.sql`**.
+Following the latest release window, canary verification caught a regression on **ClickHouse Table DDL: acct (ch)** (`DA187`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/acct.sql` and remediate the misconfigured/drifted setting so that it enforces **`acct_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/clickhouse/acct.sql`
+- **Expected baseline:** **`acct_logs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/clickhouse/acct.sql` without replacing the entire file with a stub.
+- Restore **`acct_logs`** and confirm the configuration parses cleanly.

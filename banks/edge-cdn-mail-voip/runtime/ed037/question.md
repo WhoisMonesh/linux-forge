@@ -1,7 +1,10 @@
-# Postfix Transport Map: fin (postfix)
+# [Change Request] Postfix Transport Map: fin (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: fin (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/fin.cf`**.
+Production change ticket **CR-7821** requires bringing **`Postfix Transport Map: fin (postfix)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/fin.cf` and remediate the misconfigured/drifted setting so that it enforces **`fin.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/postfix/maps/fin.cf`
+- **Required state:** Must enforce **`fin.corp.internal`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/postfix/maps/fin.cf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

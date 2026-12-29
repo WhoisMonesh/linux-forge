@@ -1,7 +1,10 @@
-# Add fstab EXT4 Mount Entry #09
+# [SEV-2 Alert] Add fstab EXT4 Mount Entry #09
 
-Configuration drift was detected during routine verification for **`Add fstab EXT4 Mount Entry #09`**. A full configuration file is already staged at **`/etc/fstab.d/mount-09.conf`**.
+Automated health checks flagged **Add fstab EXT4 Mount Entry #09** (`I029`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/fstab.d/mount-09.conf` and remediate the misconfigured/drifted setting so that it enforces **`/mnt/store-09`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/fstab.d/mount-09.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/mnt/store-09`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/fstab.d/mount-09.conf` and remediate the faulty directive so **`/mnt/store-09`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

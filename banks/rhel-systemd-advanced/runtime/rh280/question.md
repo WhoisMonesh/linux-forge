@@ -1,7 +1,10 @@
-# udev Device Rule: etl (udev)
+# [Post-Deploy Regression] udev Device Rule: etl (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: etl (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-etl.rules`**.
+Following the latest release window, canary verification caught a regression on **udev Device Rule: etl (udev)** (`RH280`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-etl.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="etl"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/udev/rules.d/99-etl.rules`
+- **Expected baseline:** **`ID_SERIAL}=="etl"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/udev/rules.d/99-etl.rules` without replacing the entire file with a stub.
+- Restore **`ID_SERIAL}=="etl"`** and confirm the configuration parses cleanly.

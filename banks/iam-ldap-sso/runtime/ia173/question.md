@@ -1,8 +1,10 @@
-# SSSD Domain Profile: hr (sssd)
+# [Change Request] SSSD Domain Profile: hr (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: hr (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/hr.conf`**.
+Production change ticket **CR-9025** requires bringing **`SSSD Domain Profile: hr (sssd)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/hr.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/hr.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/hr.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/sssd/conf.d/hr.conf`
+- **Required state:** Must enforce **`[domain/hr.internal]`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/sssd/conf.d/hr.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

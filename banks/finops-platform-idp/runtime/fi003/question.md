@@ -1,7 +1,10 @@
-# Backstage Component YAML: alert (backstage)
+# [Change Request] Backstage Component YAML: alert (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: alert (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/alert.yaml`**.
+Production change ticket **CR-4783** requires bringing **`Backstage Component YAML: alert (backstage)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/alert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-alert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/backstage/alert.yaml`
+- **Required state:** Must enforce **`owner: team-alert`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/backstage/alert.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

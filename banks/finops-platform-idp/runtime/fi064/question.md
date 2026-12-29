@@ -1,7 +1,10 @@
-# Crossplane Resource Claim: adm (xplane)
+# [Post-Deploy Regression] Crossplane Resource Claim: adm (xplane)
 
-Configuration drift was detected during routine verification for **`Crossplane Resource Claim: adm (xplane)`**. A full configuration file is already staged at **`/opt/idp/crossplane/adm.yaml`**.
+Following the latest release window, canary verification caught a regression on **Crossplane Resource Claim: adm (xplane)** (`FI064`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/crossplane/adm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: adm-db`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/crossplane/adm.yaml`
+- **Expected baseline:** **`name: adm-db`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/crossplane/adm.yaml` without replacing the entire file with a stub.
+- Restore **`name: adm-db`** and confirm the configuration parses cleanly.

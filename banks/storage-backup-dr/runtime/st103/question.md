@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: fw (mdadm)
+# [Change Request] mdadm RAID Array Config: fw (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: fw (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/fw.conf`**.
+Production change ticket **CR-3600** requires bringing **`mdadm RAID Array Config: fw (mdadm)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/fw.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/fw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/mdadm/conf.d/fw.conf`
+- **Required state:** Must enforce **`/dev/md/fw`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/mdadm/conf.d/fw.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

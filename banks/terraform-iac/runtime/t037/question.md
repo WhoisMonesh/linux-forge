@@ -1,7 +1,10 @@
-# Terraform Variable: instance_type (string)
+# [Staging Promotion Blocker] Terraform Variable: instance_type (string)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: instance_type (string)`**. A full configuration file is already staged at **`/opt/terraform/vars/instance_type.tf`**.
+Release automation paused promotion for **Terraform Variable: instance_type (string)** (`T037`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/instance_type.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "instance_type"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/vars/instance_type.tf`
+- **Validation check:** Expects **`variable "instance_type"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/vars/instance_type.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

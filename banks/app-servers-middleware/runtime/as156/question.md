@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: graphql (gunicorn)
+# [Staging Promotion Blocker] Gunicorn WSGI Worker: graphql (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: graphql (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/graphql.py`**.
+Release automation paused promotion for **Gunicorn WSGI Worker: graphql (gunicorn)** (`AS156`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/graphql.py` and remediate the misconfigured/drifted setting so that it enforces **`8656`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/gunicorn.d/graphql.py`
+- **Validation check:** Expects **`8656`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/gunicorn.d/graphql.py` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# nftables Firewall Table for glide
+# [Compliance Audit Finding] nftables Firewall Table for glide
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for glide`**. A full configuration file is already staged at **`/etc/nftables.d/glide.nft`**.
+Internal security & reliability review raised finding **AUD-2593** for **nftables Firewall Table for glide**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/glide.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet glide_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/nftables.d/glide.nft`
+- **Control requirement:** Configuration must explicitly enforce **`table inet glide_filter`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/nftables.d/glide.nft`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

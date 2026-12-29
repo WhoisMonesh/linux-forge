@@ -1,7 +1,10 @@
-# Keepalived VRRP HA Block for carbon
+# [Staging Promotion Blocker] Keepalived VRRP HA Block for carbon
 
-Configuration drift was detected during routine verification for **`Keepalived VRRP HA Block for carbon`**. A full configuration file is already staged at **`/etc/keepalived/conf.d/carbon.conf`**.
+Release automation paused promotion for **Keepalived VRRP HA Block for carbon** (`NW193`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keepalived/conf.d/carbon.conf` and remediate the misconfigured/drifted setting so that it enforces **`10.60.13.254`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keepalived/conf.d/carbon.conf`
+- **Validation check:** Expects **`10.60.13.254`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keepalived/conf.d/carbon.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

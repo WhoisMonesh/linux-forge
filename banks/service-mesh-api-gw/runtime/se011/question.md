@@ -1,7 +1,10 @@
-# Istio VirtualService: bill (istio)
+# [Change Request] Istio VirtualService: bill (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: bill (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-bill.yaml`**.
+Production change ticket **CR-6713** requires bringing **`Istio VirtualService: bill (istio)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-bill.yaml` and remediate the misconfigured/drifted setting so that it enforces **`bill.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/mesh/istio/vs-bill.yaml`
+- **Required state:** Must enforce **`bill.svc.cluster.local`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/mesh/istio/vs-bill.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Helm Chart Metadata: kafka-chart
+# [Staging Promotion Blocker] Helm Chart Metadata: kafka-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: kafka-chart`**. A full configuration file is already staged at **`/opt/helm/kafka-chart/Chart.yaml`**.
+Release automation paused promotion for **Helm Chart Metadata: kafka-chart** (`C093`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/kafka-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kafka-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/helm/kafka-chart/Chart.yaml`
+- **Validation check:** Expects **`name: kafka-chart`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/helm/kafka-chart/Chart.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

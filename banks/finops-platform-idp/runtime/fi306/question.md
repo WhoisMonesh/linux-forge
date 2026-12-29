@@ -1,7 +1,10 @@
-# FinOps Budget Policy: log (finops)
+# [Compliance Audit Finding] FinOps Budget Policy: log (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: log (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/log.yaml`**.
+Internal security & reliability review raised finding **AUD-4593** for **FinOps Budget Policy: log (finops)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/log.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/finops/log.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`team: log`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/finops/log.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

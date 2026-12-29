@@ -1,7 +1,10 @@
-# Redis Hardening: ingest (redis)
+# [Staging Promotion Blocker] Redis Hardening: ingest (redis)
 
-Configuration drift was detected during routine verification for **`Redis Hardening: ingest (redis)`**. A full configuration file is already staged at **`/etc/redis/conf.d/ingest.conf`**.
+Release automation paused promotion for **Redis Hardening: ingest (redis)** (`DB142`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/redis/conf.d/ingest.conf` and remediate the misconfigured/drifted setting so that it enforces **`bind 127.0.0.1`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/redis/conf.d/ingest.conf`
+- **Validation check:** Expects **`bind 127.0.0.1`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/redis/conf.d/ingest.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Compose Stack Definition: tempo-otel
+# [SEV-2 Alert] Compose Stack Definition: tempo-otel
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: tempo-otel`**. A full configuration file is already staged at **`/opt/compose/tempo-otel/docker-compose.yml`**.
+Automated health checks flagged **Compose Stack Definition: tempo-otel** (`C042`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/tempo-otel/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`tempo-otel:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/compose/tempo-otel/docker-compose.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`tempo-otel:`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/compose/tempo-otel/docker-compose.yml` and remediate the faulty directive so **`tempo-otel:`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: arch (dbt)
+# [Compliance Audit Finding] dbt Analytics SQL Model: arch (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: arch (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/arch.sql`**.
+Internal security & reliability review raised finding **AUD-7126** for **dbt Analytics SQL Model: arch (dbt)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/arch.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.arch_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/dbt/models/arch.sql`
+- **Control requirement:** Configuration must explicitly enforce **`raw.arch_events`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/dbt/models/arch.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

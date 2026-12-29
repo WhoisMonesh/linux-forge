@@ -1,8 +1,10 @@
-# SSSD Domain Profile: blob (sssd)
+# [Post-Deploy Regression] SSSD Domain Profile: blob (sssd)
 
-Configuration drift was detected during routine verification for **`SSSD Domain Profile: blob (sssd)`**. A full configuration file is already staged at **`/etc/sssd/conf.d/blob.conf`**.
+Following the latest release window, canary verification caught a regression on **SSSD Domain Profile: blob (sssd)** (`IA136`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/sssd/conf.d/blob.conf` and remediate the misconfigured/drifted setting so that it enforces **`[domain/blob.internal]`**.
-- Enforce strict file permissions `0600` on `/etc/sssd/conf.d/blob.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/sssd/conf.d/blob.conf`
+- **Expected baseline:** **`[domain/blob.internal]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/sssd/conf.d/blob.conf` without replacing the entire file with a stub.
+- Restore **`[domain/blob.internal]`** and confirm the configuration parses cleanly.

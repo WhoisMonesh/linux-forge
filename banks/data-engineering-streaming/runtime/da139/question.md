@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: cache (dbt)
+# [SEV-2 Alert] dbt Analytics SQL Model: cache (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: cache (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/cache.sql`**.
+Automated health checks flagged **dbt Analytics SQL Model: cache (dbt)** (`DA139`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/cache.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.cache_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/dbt/models/cache.sql`
+- **Symptom:** Service compliance verification failed because the expected setting **`raw.cache_events`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/dbt/models/cache.sql` and remediate the faulty directive so **`raw.cache_events`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

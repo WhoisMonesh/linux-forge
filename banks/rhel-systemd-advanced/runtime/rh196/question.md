@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: batch (tmpfiles)
+# [Change Request] tmpfiles.d Cleanup Spec: batch (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: batch (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/batch.conf`**.
+Production change ticket **CR-4676** requires bringing **`tmpfiles.d Cleanup Spec: batch (tmpfiles)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/batch.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/tmpfiles.d/batch.conf`
+- **Required state:** Must enforce **`/run/batch`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/tmpfiles.d/batch.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

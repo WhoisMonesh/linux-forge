@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for comet-logs
+# [Change Request] AWS S3 Lifecycle Policy for comet-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for comet-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/comet-lifecycle.json`**.
+Production change ticket **CR-9194** requires bringing **`AWS S3 Lifecycle Policy for comet-logs`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/comet-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-comet`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/aws/s3/comet-lifecycle.json`
+- **Required state:** Must enforce **`expire-comet`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/aws/s3/comet-lifecycle.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

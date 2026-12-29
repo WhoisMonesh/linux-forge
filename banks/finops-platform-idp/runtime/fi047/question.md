@@ -1,7 +1,10 @@
-# Backstage Component YAML: ha (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: ha (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: ha (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/ha.yaml`**.
+Internal security & reliability review raised finding **AUD-3570** for **Backstage Component YAML: ha (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/ha.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-ha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/ha.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-ha`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/ha.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

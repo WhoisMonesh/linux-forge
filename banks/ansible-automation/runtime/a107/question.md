@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: restart elasticsearch
+# [Post-Deploy Regression] Idempotent Ansible Handler: restart elasticsearch
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: restart elasticsearch`**. A full configuration file is already staged at **`/opt/ansible/handlers/restart_elasticsearch.yml`**.
+Following the latest release window, canary verification caught a regression on **Idempotent Ansible Handler: restart elasticsearch** (`A107`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/restart_elasticsearch.yml` and remediate the misconfigured/drifted setting so that it enforces **`restart elasticsearch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/handlers/restart_elasticsearch.yml`
+- **Expected baseline:** **`restart elasticsearch`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/handlers/restart_elasticsearch.yml` without replacing the entire file with a stub.
+- Restore **`restart elasticsearch`** and confirm the configuration parses cleanly.

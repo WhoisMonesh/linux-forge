@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: fed (ch)
+# [Compliance Audit Finding] ClickHouse Table DDL: fed (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: fed (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/fed.sql`**.
+Internal security & reliability review raised finding **AUD-9317** for **ClickHouse Table DDL: fed (ch)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/fed.sql` and remediate the misconfigured/drifted setting so that it enforces **`fed_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/clickhouse/fed.sql`
+- **Control requirement:** Configuration must explicitly enforce **`fed_logs`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/clickhouse/fed.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

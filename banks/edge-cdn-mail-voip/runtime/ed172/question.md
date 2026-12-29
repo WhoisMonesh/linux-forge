@@ -1,7 +1,10 @@
-# Squid ACL Policy: hook (squid)
+# [SEV-2 Alert] Squid ACL Policy: hook (squid)
 
-Configuration drift was detected during routine verification for **`Squid ACL Policy: hook (squid)`**. A full configuration file is already staged at **`/etc/squid/conf.d/hook.conf`**.
+Automated health checks flagged **Squid ACL Policy: hook (squid)** (`ED172`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/squid/conf.d/hook.conf` and remediate the misconfigured/drifted setting so that it enforces **`allow_hook`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/squid/conf.d/hook.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`allow_hook`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/squid/conf.d/hook.conf` and remediate the faulty directive so **`allow_hook`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# PAM Policy Drop-In: bill (pam)
+# [SEV-2 Alert] PAM Policy Drop-In: bill (pam)
 
-Configuration drift was detected during routine verification for **`PAM Policy Drop-In: bill (pam)`**. A full configuration file is already staged at **`/etc/pam.d/custom-bill`**.
+Automated health checks flagged **PAM Policy Drop-In: bill (pam)** (`IA259`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pam.d/custom-bill` and remediate the misconfigured/drifted setting so that it enforces **`service: bill`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/pam.d/custom-bill`
+- **Symptom:** Service compliance verification failed because the expected setting **`service: bill`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/pam.d/custom-bill` and remediate the faulty directive so **`service: bill`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

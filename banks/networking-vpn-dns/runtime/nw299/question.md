@@ -1,7 +1,10 @@
-# nftables Firewall Table for oxide
+# [SEV-2 Alert] nftables Firewall Table for oxide
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for oxide`**. A full configuration file is already staged at **`/etc/nftables.d/oxide.nft`**.
+Automated health checks flagged **nftables Firewall Table for oxide** (`NW299`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/oxide.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet oxide_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/nftables.d/oxide.nft`
+- **Symptom:** Service compliance verification failed because the expected setting **`table inet oxide_filter`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/nftables.d/oxide.nft` and remediate the faulty directive so **`table inet oxide_filter`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

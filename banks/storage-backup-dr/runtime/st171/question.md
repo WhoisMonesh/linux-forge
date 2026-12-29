@@ -1,7 +1,10 @@
-# NFS Export Definition: ha (nfs)
+# [Post-Deploy Regression] NFS Export Definition: ha (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: ha (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/ha.exports`**.
+Following the latest release window, canary verification caught a regression on **NFS Export Definition: ha (nfs)** (`ST171`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/ha.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/ha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/exports.d/ha.exports`
+- **Expected baseline:** **`/srv/nfs/ha`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/exports.d/ha.exports` without replacing the entire file with a stub.
+- Restore **`/srv/nfs/ha`** and confirm the configuration parses cleanly.

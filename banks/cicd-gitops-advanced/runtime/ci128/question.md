@@ -1,7 +1,10 @@
-# Argo CD Application CR for omega
+# [Compliance Audit Finding] Argo CD Application CR for omega
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for omega`**. A full configuration file is already staged at **`/opt/gitops/argocd/omega.yaml`**.
+Internal security & reliability review raised finding **AUD-8894** for **Argo CD Application CR for omega**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/omega.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: omega`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/argocd/omega.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: omega`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/argocd/omega.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

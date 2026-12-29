@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: cdn (gunicorn)
+# [Staging Promotion Blocker] Gunicorn WSGI Worker: cdn (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: cdn (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/cdn.py`**.
+Release automation paused promotion for **Gunicorn WSGI Worker: cdn (gunicorn)** (`AS133`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/cdn.py` and remediate the misconfigured/drifted setting so that it enforces **`8633`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/gunicorn.d/cdn.py`
+- **Validation check:** Expects **`8633`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/gunicorn.d/cdn.py` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

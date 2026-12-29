@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: bak (slice)
+# [SEV-2 Alert] Systemd .slice Cgroup: bak (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: bak (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-bak.slice`**.
+Automated health checks flagged **Systemd .slice Cgroup: bak (slice)** (`RH133`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-bak.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/systemd/system/app-bak.slice`
+- **Symptom:** Service compliance verification failed because the expected setting **`Description=Slice bak`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/systemd/system/app-bak.slice` and remediate the faulty directive so **`Description=Slice bak`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

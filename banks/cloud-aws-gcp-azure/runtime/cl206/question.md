@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for fiber
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for fiber
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for fiber`**. A full configuration file is already staged at **`/opt/cloud/azure/fiber.bicep`**.
+Internal security & reliability review raised finding **AUD-7431** for **Azure ARM/Bicep Storage Spec for fiber**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/fiber.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgfiberlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/fiber.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stgfiberlf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/fiber.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

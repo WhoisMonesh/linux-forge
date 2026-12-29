@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: grpc (gunicorn)
+# [Change Request] Gunicorn WSGI Worker: grpc (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: grpc (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/grpc.py`**.
+Production change ticket **CR-9823** requires bringing **`Gunicorn WSGI Worker: grpc (gunicorn)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/grpc.py` and remediate the misconfigured/drifted setting so that it enforces **`8657`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/gunicorn.d/grpc.py`
+- **Required state:** Must enforce **`8657`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/gunicorn.d/grpc.py` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

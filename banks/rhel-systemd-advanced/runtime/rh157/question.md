@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: evt (slice)
+# [Post-Deploy Regression] Systemd .slice Cgroup: evt (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: evt (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-evt.slice`**.
+Following the latest release window, canary verification caught a regression on **Systemd .slice Cgroup: evt (slice)** (`RH157`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-evt.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice evt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/app-evt.slice`
+- **Expected baseline:** **`Description=Slice evt`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/app-evt.slice` without replacing the entire file with a stub.
+- Restore **`Description=Slice evt`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# k6 Performance Script: job (k6)
+# [Compliance Audit Finding] k6 Performance Script: job (k6)
 
-Configuration drift was detected during routine verification for **`k6 Performance Script: job (k6)`**. A full configuration file is already staged at **`/opt/loadtest/k6/job.js`**.
+Internal security & reliability review raised finding **AUD-4217** for **k6 Performance Script: job (k6)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/loadtest/k6/job.js` and remediate the misconfigured/drifted setting so that it enforces **`http://localhost/job`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/loadtest/k6/job.js`
+- **Control requirement:** Configuration must explicitly enforce **`http://localhost/job`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/loadtest/k6/job.js`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

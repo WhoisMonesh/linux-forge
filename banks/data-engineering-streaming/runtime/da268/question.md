@@ -1,7 +1,10 @@
-# Debezium Connector JSON: chat (cdc)
+# [On-Call Handoff] Debezium Connector JSON: chat (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: chat (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/chat.json`**.
+Previous on-call escalated **Debezium Connector JSON: chat (cdc)** (`DA268`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/chat.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-chat`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/data/debezium/chat.json`
+- **Goal:** Ensure **`cdc-chat`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/data/debezium/chat.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

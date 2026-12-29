@@ -1,7 +1,10 @@
-# Envoy Cluster Config: meta (envoy)
+# [Compliance Audit Finding] Envoy Cluster Config: meta (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: meta (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/meta.yaml`**.
+Internal security & reliability review raised finding **AUD-4013** for **Envoy Cluster Config: meta (envoy)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/meta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: meta_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/envoy/clusters/meta.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: meta_cluster`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/envoy/clusters/meta.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

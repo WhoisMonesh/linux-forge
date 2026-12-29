@@ -1,7 +1,10 @@
-# K8s Service: payments-svc
+# [Compliance Audit Finding] K8s Service: payments-svc
 
-Configuration drift was detected during routine verification for **`K8s Service: payments-svc`**. A full configuration file is already staged at **`/opt/k8s/service-payments-svc.yaml`**.
+Internal security & reliability review raised finding **AUD-5147** for **K8s Service: payments-svc**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/service-payments-svc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Service`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/k8s/service-payments-svc.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`kind: Service`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/k8s/service-payments-svc.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

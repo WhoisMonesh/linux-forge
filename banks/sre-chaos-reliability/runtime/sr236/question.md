@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: iam (runbook)
+# [SEV-2 Alert] On-Call Incident Runbook: iam (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: iam (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/iam.md`**.
+Automated health checks flagged **On-Call Incident Runbook: iam (runbook)** (`SR236`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/iam.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: iam`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/sre/runbooks/iam.md`
+- **Symptom:** Service compliance verification failed because the expected setting **`Runbook: iam`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/sre/runbooks/iam.md` and remediate the faulty directive so **`Runbook: iam`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

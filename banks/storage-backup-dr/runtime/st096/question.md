@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: exp (mdadm)
+# [Staging Promotion Blocker] mdadm RAID Array Config: exp (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: exp (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/exp.conf`**.
+Release automation paused promotion for **mdadm RAID Array Config: exp (mdadm)** (`ST096`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/exp.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/mdadm/conf.d/exp.conf`
+- **Validation check:** Expects **`/dev/md/exp`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/mdadm/conf.d/exp.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

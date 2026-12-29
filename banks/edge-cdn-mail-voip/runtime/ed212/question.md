@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: cron (cf)
+# [Staging Promotion Blocker] Cloudflare Tunnel Ingress: cron (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: cron (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/cron.yml`**.
+Release automation paused promotion for **Cloudflare Tunnel Ingress: cron (cf)** (`ED212`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/cron.yml` and remediate the misconfigured/drifted setting so that it enforces **`cron.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/cloudflared/conf.d/cron.yml`
+- **Validation check:** Expects **`cron.edge.example.com`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/cloudflared/conf.d/cron.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

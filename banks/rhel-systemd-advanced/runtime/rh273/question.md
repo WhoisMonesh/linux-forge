@@ -1,7 +1,10 @@
-# udev Device Rule: crm (udev)
+# [Post-Deploy Regression] udev Device Rule: crm (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: crm (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-crm.rules`**.
+Following the latest release window, canary verification caught a regression on **udev Device Rule: crm (udev)** (`RH273`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-crm.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="crm"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/udev/rules.d/99-crm.rules`
+- **Expected baseline:** **`ID_SERIAL}=="crm"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/udev/rules.d/99-crm.rules` without replacing the entire file with a stub.
+- Restore **`ID_SERIAL}=="crm"`** and confirm the configuration parses cleanly.

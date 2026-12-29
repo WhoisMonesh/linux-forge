@@ -1,7 +1,10 @@
-# Error Budget Policy: auto (slo)
+# [Compliance Audit Finding] Error Budget Policy: auto (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: auto (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/auto.yaml`**.
+Internal security & reliability review raised finding **AUD-4863** for **Error Budget Policy: auto (slo)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/auto.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/budgets/auto.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`service: auto`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/budgets/auto.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

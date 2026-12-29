@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: gw (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: gw (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: gw (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-gw.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: gw (mtls)** (`SE108`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-gw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gw-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-gw.yaml`
+- **Expected baseline:** **`name: gw-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-gw.yaml` without replacing the entire file with a stub.
+- Restore **`name: gw-strict`** and confirm the configuration parses cleanly.

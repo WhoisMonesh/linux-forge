@@ -1,7 +1,10 @@
-# Istio VirtualService: fin (istio)
+# [Staging Promotion Blocker] Istio VirtualService: fin (istio)
 
-Configuration drift was detected during routine verification for **`Istio VirtualService: fin (istio)`**. A full configuration file is already staged at **`/opt/mesh/istio/vs-fin.yaml`**.
+Release automation paused promotion for **Istio VirtualService: fin (istio)** (`SE037`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/istio/vs-fin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`fin.svc.cluster.local`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/istio/vs-fin.yaml`
+- **Validation check:** Expects **`fin.svc.cluster.local`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/istio/vs-fin.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

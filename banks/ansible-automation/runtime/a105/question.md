@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: restart traefik
+# [Change Request] Idempotent Ansible Handler: restart traefik
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: restart traefik`**. A full configuration file is already staged at **`/opt/ansible/handlers/restart_traefik.yml`**.
+Production change ticket **CR-6935** requires bringing **`Idempotent Ansible Handler: restart traefik`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/restart_traefik.yml` and remediate the misconfigured/drifted setting so that it enforces **`restart traefik`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/ansible/handlers/restart_traefik.yml`
+- **Required state:** Must enforce **`restart traefik`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/ansible/handlers/restart_traefik.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

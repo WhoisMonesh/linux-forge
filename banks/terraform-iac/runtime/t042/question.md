@@ -1,7 +1,10 @@
-# Terraform Variable: db_engine_version (string)
+# [Staging Promotion Blocker] Terraform Variable: db_engine_version (string)
 
-Configuration drift was detected during routine verification for **`Terraform Variable: db_engine_version (string)`**. A full configuration file is already staged at **`/opt/terraform/vars/db_engine_version.tf`**.
+Release automation paused promotion for **Terraform Variable: db_engine_version (string)** (`T042`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/vars/db_engine_version.tf` and remediate the misconfigured/drifted setting so that it enforces **`variable "db_engine_version"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/terraform/vars/db_engine_version.tf`
+- **Validation check:** Expects **`variable "db_engine_version"`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/terraform/vars/db_engine_version.tf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

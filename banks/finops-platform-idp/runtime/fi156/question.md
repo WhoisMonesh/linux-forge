@@ -1,7 +1,10 @@
-# KEDA ScaledObject: etl (keda)
+# [SEV-2 Alert] KEDA ScaledObject: etl (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: etl (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/etl.yaml`**.
+Automated health checks flagged **KEDA ScaledObject: etl (keda)** (`FI156`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: etl-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/keda/etl.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: etl-scale`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/keda/etl.yaml` and remediate the faulty directive so **`name: etl-scale`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

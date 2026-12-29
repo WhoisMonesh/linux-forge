@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: mesh (dbt)
+# [Compliance Audit Finding] dbt Analytics SQL Model: mesh (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: mesh (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/mesh.sql`**.
+Internal security & reliability review raised finding **AUD-3069** for **dbt Analytics SQL Model: mesh (dbt)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/mesh.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.mesh_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/data/dbt/models/mesh.sql`
+- **Control requirement:** Configuration must explicitly enforce **`raw.mesh_events`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/data/dbt/models/mesh.sql`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

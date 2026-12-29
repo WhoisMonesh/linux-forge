@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: auth (mtls)
+# [SEV-2 Alert] Istio mTLS PeerAuth: auth (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: auth (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-auth.yaml`**.
+Automated health checks flagged **Istio mTLS PeerAuth: auth (mtls)** (`SE069`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-auth.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: auth-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/mesh/mtls/pa-auth.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: auth-strict`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/mesh/mtls/pa-auth.yaml` and remediate the faulty directive so **`name: auth-strict`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

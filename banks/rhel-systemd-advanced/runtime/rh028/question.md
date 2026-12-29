@@ -1,7 +1,10 @@
-# Systemd .socket Unit: db (socket)
+# [Post-Deploy Regression] Systemd .socket Unit: db (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: db (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-db.socket`**.
+Following the latest release window, canary verification caught a regression on **Systemd .socket Unit: db (socket)** (`RH028`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-db.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9427`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/systemd/system/sock-db.socket`
+- **Expected baseline:** **`ListenStream=9427`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/systemd/system/sock-db.socket` without replacing the entire file with a stub.
+- Restore **`ListenStream=9427`** and confirm the configuration parses cleanly.

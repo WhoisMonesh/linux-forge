@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for matrix
+# [On-Call Handoff] Jenkinsfile Pipeline for matrix
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for matrix`**. A full configuration file is already staged at **`/opt/gitops/jenkins/matrix/Jenkinsfile`**.
+Previous on-call escalated **Jenkinsfile Pipeline for matrix** (`CI106`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/matrix/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-matrix`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/jenkins/matrix/Jenkinsfile`
+- **Goal:** Ensure **`Build-matrix`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/jenkins/matrix/Jenkinsfile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

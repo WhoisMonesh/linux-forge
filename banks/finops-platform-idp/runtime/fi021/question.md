@@ -1,7 +1,10 @@
-# Backstage Component YAML: ci (backstage)
+# [Compliance Audit Finding] Backstage Component YAML: ci (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: ci (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/ci.yaml`**.
+Internal security & reliability review raised finding **AUD-4166** for **Backstage Component YAML: ci (backstage)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/ci.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-ci`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/backstage/ci.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`owner: team-ci`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/backstage/ci.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

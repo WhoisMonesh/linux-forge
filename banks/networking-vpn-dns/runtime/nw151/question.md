@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for glide
+# [On-Call Handoff] WireGuard VPN Tunnel Config for glide
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for glide`**. A full configuration file is already staged at **`/etc/wireguard/wg-glide.conf`**.
+Previous on-call escalated **WireGuard VPN Tunnel Config for glide** (`NW151`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-glide.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51850`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-glide.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/wireguard/wg-glide.conf`
+- **Goal:** Ensure **`ListenPort = 51850`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/wireguard/wg-glide.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

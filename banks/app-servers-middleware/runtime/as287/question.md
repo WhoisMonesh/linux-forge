@@ -1,7 +1,10 @@
-# Varnish Cache Backend: auth (varnish)
+# [Compliance Audit Finding] Varnish Cache Backend: auth (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: auth (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/auth.vcl`**.
+Internal security & reliability review raised finding **AUD-8280** for **Varnish Cache Backend: auth (varnish)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/auth.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8787`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/varnish/vcl.d/auth.vcl`
+- **Control requirement:** Configuration must explicitly enforce **`8787`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/varnish/vcl.d/auth.vcl`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

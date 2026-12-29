@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: data (traefik)
+# [SEV-2 Alert] Traefik Dynamic Router: data (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: data (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/data.yml`**.
+Automated health checks flagged **Traefik Dynamic Router: data (traefik)** (`AS060`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/data.yml` and remediate the misconfigured/drifted setting so that it enforces **`8560`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/traefik/dynamic/data.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`8560`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/traefik/dynamic/data.yml` and remediate the faulty directive so **`8560`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

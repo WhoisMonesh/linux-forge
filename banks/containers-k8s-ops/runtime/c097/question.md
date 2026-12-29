@@ -1,7 +1,10 @@
-# Helm Chart Metadata: harbor-chart
+# [SEV-2 Alert] Helm Chart Metadata: harbor-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: harbor-chart`**. A full configuration file is already staged at **`/opt/helm/harbor-chart/Chart.yaml`**.
+Automated health checks flagged **Helm Chart Metadata: harbor-chart** (`C097`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/harbor-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: harbor-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/helm/harbor-chart/Chart.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: harbor-chart`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/helm/harbor-chart/Chart.yaml` and remediate the faulty directive so **`name: harbor-chart`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

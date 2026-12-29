@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: kiosk (zfs)
+# [Change Request] ZFS Dataset Policy: kiosk (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: kiosk (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/kiosk.conf`**.
+Production change ticket **CR-2508** requires bringing **`ZFS Dataset Policy: kiosk (zfs)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/kiosk.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/kiosk`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/zfs/conf.d/kiosk.conf`
+- **Required state:** Must enforce **`tank/kiosk`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/zfs/conf.d/kiosk.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

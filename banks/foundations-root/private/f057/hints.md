@@ -1,1 +1,9 @@
-Run `chattr +i /etc/pki-root-fingerprint`.
+**Where to look:** Start by inspecting `/etc/pki-root-fingerprint` on the target host (or check **Staged Lab Files** in the System Inspector).
+
+---
+
+**How to inspect:** Use `grep -n` or `cat` to inspect the existing file and spot the misconfigured or stale line.
+
+---
+
+**Fix strategy:** Run `chattr +i /etc/pki-root-fingerprint`.

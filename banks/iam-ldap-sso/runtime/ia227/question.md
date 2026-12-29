@@ -1,7 +1,10 @@
-# OIDC Client Spec: fw (oidc)
+# [Staging Promotion Blocker] OIDC Client Spec: fw (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: fw (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/fw.json`**.
+Release automation paused promotion for **OIDC Client Spec: fw (oidc)** (`IA227`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/fw.json` and remediate the misconfigured/drifted setting so that it enforces **`fw-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keycloak/clients/fw.json`
+- **Validation check:** Expects **`fw-app`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keycloak/clients/fw.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# tmpfiles.d Cleanup Spec: bak (tmpfiles)
+# [SEV-2 Alert] tmpfiles.d Cleanup Spec: bak (tmpfiles)
 
-Configuration drift was detected during routine verification for **`tmpfiles.d Cleanup Spec: bak (tmpfiles)`**. A full configuration file is already staged at **`/etc/tmpfiles.d/bak.conf`**.
+Automated health checks flagged **tmpfiles.d Cleanup Spec: bak (tmpfiles)** (`RH195`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/tmpfiles.d/bak.conf` and remediate the misconfigured/drifted setting so that it enforces **`/run/bak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/tmpfiles.d/bak.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`/run/bak`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/tmpfiles.d/bak.conf` and remediate the faulty directive so **`/run/bak`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

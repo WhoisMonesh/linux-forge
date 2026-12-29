@@ -1,7 +1,10 @@
-# Debezium Connector JSON: geo (cdc)
+# [SEV-2 Alert] Debezium Connector JSON: geo (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: geo (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/geo.json`**.
+Automated health checks flagged **Debezium Connector JSON: geo (cdc)** (`DA290`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/geo.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-geo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/debezium/geo.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`cdc-geo`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/debezium/geo.json` and remediate the faulty directive so **`cdc-geo`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

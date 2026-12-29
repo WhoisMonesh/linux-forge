@@ -1,7 +1,10 @@
-# Samba Share Block: file (smb)
+# [Compliance Audit Finding] Samba Share Block: file (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: file (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/file.conf`**.
+Internal security & reliability review raised finding **AUD-7183** for **Samba Share Block: file (smb)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/file.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/file`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/samba/conf.d/file.conf`
+- **Control requirement:** Configuration must explicitly enforce **`path = /srv/smb/file`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/samba/conf.d/file.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

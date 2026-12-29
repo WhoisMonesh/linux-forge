@@ -1,7 +1,10 @@
-# Terraform Resource: google_compute_network.vpc
+# [Compliance Audit Finding] Terraform Resource: google_compute_network.vpc
 
-Configuration drift was detected during routine verification for **`Terraform Resource: google_compute_network.vpc`**. A full configuration file is already staged at **`/opt/terraform/resources/google_compute_network_vpc.tf`**.
+Internal security & reliability review raised finding **AUD-8992** for **Terraform Resource: google_compute_network.vpc**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/google_compute_network_vpc.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "google_compute_network" "vpc"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/resources/google_compute_network_vpc.tf`
+- **Control requirement:** Configuration must explicitly enforce **`resource "google_compute_network" "vpc"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/resources/google_compute_network_vpc.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

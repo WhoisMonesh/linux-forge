@@ -1,7 +1,12 @@
-# Prometheus Alert Rule: HighMemoryUsage
+# [Post-Deploy Regression] Prometheus Alert Rule: HighMemoryUsage
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: HighMemoryUsage`**. A full configuration file is already staged at **`/opt/prometheus/alerts/HighMemoryUsage.yml`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/HighMemoryUsage.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: HighMemoryUsage`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Following the latest release window, canary verification caught a regression on **Prometheus Alert Rule: HighMemoryUsage** (`O002`).
+
+- **Host / File:** `/opt/prometheus/alerts/HighMemoryUsage.yml`
+- **Expected baseline:** **`alert: HighMemoryUsage`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/prometheus/alerts/HighMemoryUsage.yml` without replacing the entire file with a stub.
+- Restore **`alert: HighMemoryUsage`** and confirm the configuration parses cleanly.

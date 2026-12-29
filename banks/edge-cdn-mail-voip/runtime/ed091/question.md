@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: dns (dovecot)
+# [Change Request] Dovecot Mailbox Config: dns (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: dns (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-dns.conf`**.
+Production change ticket **CR-5211** requires bringing **`Dovecot Mailbox Config: dns (dovecot)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-dns.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace dns`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/dovecot/conf.d/90-dns.conf`
+- **Required state:** Must enforce **`namespace dns`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/dovecot/conf.d/90-dns.conf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

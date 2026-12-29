@@ -1,7 +1,10 @@
-# Suricata Alert Rule: map (suricata)
+# [On-Call Handoff] Suricata Alert Rule: map (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: map (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/map.rules`**.
+Previous on-call escalated **Suricata Alert Rule: map (suricata)** (`ED308`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/map.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/suricata/rules/map.rules`
+- **Goal:** Ensure **`Probe map`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/suricata/rules/map.rules` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

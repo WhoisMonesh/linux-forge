@@ -1,7 +1,12 @@
-# Build Ansible Inventory for CANARY
+# [Post-Deploy Regression] Build Ansible Inventory for CANARY
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for CANARY`**. A full configuration file is already staged at **`/opt/ansible/inventories/canary/hosts.ini`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/canary/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[canary_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Following the latest release window, canary verification caught a regression on **Build Ansible Inventory for CANARY** (`A010`).
+
+- **Host / File:** `/opt/ansible/inventories/canary/hosts.ini`
+- **Expected baseline:** **`[canary_web]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/inventories/canary/hosts.ini` without replacing the entire file with a stub.
+- Restore **`[canary_web]`** and confirm the configuration parses cleanly.

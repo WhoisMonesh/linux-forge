@@ -1,7 +1,10 @@
-# Samba Share Block: map (smb)
+# [Staging Promotion Blocker] Samba Share Block: map (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: map (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/map.conf`**.
+Release automation paused promotion for **Samba Share Block: map (smb)** (`ST246`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/map.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/map`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/samba/conf.d/map.conf`
+- **Validation check:** Expects **`path = /srv/smb/map`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/samba/conf.d/map.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

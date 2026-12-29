@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for lunar
+# [SEV-2 Alert] GCP IAM Role Binding Spec for lunar
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for lunar`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/lunar.yaml`**.
+Automated health checks flagged **GCP IAM Role Binding Spec for lunar** (`CL165`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/lunar.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:lunar@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/gcp/iam/lunar.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`serviceAccount:lunar@prod-proj.iam.gserviceaccount.com`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/gcp/iam/lunar.yaml` and remediate the faulty directive so **`serviceAccount:lunar@prod-proj.iam.gserviceaccount.com`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

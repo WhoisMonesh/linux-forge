@@ -1,7 +1,10 @@
-# ZFS Dataset Policy: grpc (zfs)
+# [SEV-2 Alert] ZFS Dataset Policy: grpc (zfs)
 
-Configuration drift was detected during routine verification for **`ZFS Dataset Policy: grpc (zfs)`**. A full configuration file is already staged at **`/etc/zfs/conf.d/grpc.conf`**.
+Automated health checks flagged **ZFS Dataset Policy: grpc (zfs)** (`ST045`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/zfs/conf.d/grpc.conf` and remediate the misconfigured/drifted setting so that it enforces **`tank/grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/zfs/conf.d/grpc.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`tank/grpc`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/zfs/conf.d/grpc.conf` and remediate the faulty directive so **`tank/grpc`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

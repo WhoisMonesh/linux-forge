@@ -1,7 +1,10 @@
-# PodChaos Experiment: docs (chaos)
+# [On-Call Handoff] PodChaos Experiment: docs (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: docs (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/docs.yaml`**.
+Previous on-call escalated **PodChaos Experiment: docs (chaos)** (`SR030`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/docs.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-docs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/chaos/pod/docs.yaml`
+- **Goal:** Ensure **`name: kill-docs`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/chaos/pod/docs.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

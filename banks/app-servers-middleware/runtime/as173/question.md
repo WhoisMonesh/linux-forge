@@ -1,7 +1,10 @@
-# uWSGI App Config: cdn (uwsgi)
+# [On-Call Handoff] uWSGI App Config: cdn (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: cdn (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/cdn.ini`**.
+Previous on-call escalated **uWSGI App Config: cdn (uwsgi)** (`AS173`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/cdn.ini` and remediate the misconfigured/drifted setting so that it enforces **`8673`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/uwsgi/apps-available/cdn.ini`
+- **Goal:** Ensure **`8673`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/uwsgi/apps-available/cdn.ini` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: iam (ldap)
+# [SEV-2 Alert] LDAP OU/User LDIF: iam (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: iam (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/iam.ldif`**.
+Automated health checks flagged **LDAP OU/User LDIF: iam (ldap)** (`IA050`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/iam.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=iam,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/ldap/ldif/iam.ldif`
+- **Symptom:** Service compliance verification failed because the expected setting **`uid=iam,ou=users`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/ldap/ldif/iam.ldif` and remediate the faulty directive so **`uid=iam,ou=users`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

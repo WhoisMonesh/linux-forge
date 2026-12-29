@@ -1,7 +1,10 @@
-# Karpenter NodePool: blob (karpenter)
+# [Post-Deploy Regression] Karpenter NodePool: blob (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: blob (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/blob.yaml`**.
+Following the latest release window, canary verification caught a regression on **Karpenter NodePool: blob (karpenter)** (`FI198`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/blob.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-blob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/karpenter/blob.yaml`
+- **Expected baseline:** **`name: pool-blob`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/karpenter/blob.yaml` without replacing the entire file with a stub.
+- Restore **`name: pool-blob`** and confirm the configuration parses cleanly.

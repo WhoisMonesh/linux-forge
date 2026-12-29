@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for ubuntu-ci
+# [Post-Deploy Regression] Non-Root Dockerfile for ubuntu-ci
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for ubuntu-ci`**. A full configuration file is already staged at **`/opt/dockerfiles/ubuntu-ci/Dockerfile`**.
+Following the latest release window, canary verification caught a regression on **Non-Root Dockerfile for ubuntu-ci** (`C020`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/ubuntu-ci/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM ubuntu:24.04`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/dockerfiles/ubuntu-ci/Dockerfile`
+- **Expected baseline:** **`FROM ubuntu:24.04`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/dockerfiles/ubuntu-ci/Dockerfile` without replacing the entire file with a stub.
+- Restore **`FROM ubuntu:24.04`** and confirm the configuration parses cleanly.

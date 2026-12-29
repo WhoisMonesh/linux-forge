@@ -28,12 +28,15 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: "1.26"
+          cache: false
       - name: Run go vet
         run: go vet ./...
       - name: Execute & Grade Every Hands-On Lab Solution End-to-End
         run: go test -count=1 ./...
       - name: Build lf-server binary
         run: go build -o bin/lf-server ./cmd/lf-server
+      - name: Smoke-check live HTTP API
+        run: python3 scripts/smoke_check.py
 
   build-frontend:
     name: Build React + xterm.js SPA

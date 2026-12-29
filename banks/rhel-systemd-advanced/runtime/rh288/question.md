@@ -1,7 +1,10 @@
-# udev Device Rule: form (udev)
+# [Post-Deploy Regression] udev Device Rule: form (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: form (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-form.rules`**.
+Following the latest release window, canary verification caught a regression on **udev Device Rule: form (udev)** (`RH288`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-form.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="form"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/udev/rules.d/99-form.rules`
+- **Expected baseline:** **`ID_SERIAL}=="form"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/udev/rules.d/99-form.rules` without replacing the entire file with a stub.
+- Restore **`ID_SERIAL}=="form"`** and confirm the configuration parses cleanly.

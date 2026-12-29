@@ -1,7 +1,10 @@
-# Ansible: Onboard Deploy User Playbook
+# [On-Call Handoff] Ansible: Onboard Deploy User Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Onboard Deploy User Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/create-deploy-user.yml`**.
+Previous on-call escalated **Ansible: Onboard Deploy User Playbook** (`A045`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/create-deploy-user.yml` and remediate the misconfigured/drifted setting so that it enforces **`deployer`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/ansible/playbooks/create-deploy-user.yml`
+- **Goal:** Ensure **`deployer`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/ansible/playbooks/create-deploy-user.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# nftables Firewall Table for mesh
+# [SEV-2 Alert] nftables Firewall Table for mesh
 
-Configuration drift was detected during routine verification for **`nftables Firewall Table for mesh`**. A full configuration file is already staged at **`/etc/nftables.d/mesh.nft`**.
+Automated health checks flagged **nftables Firewall Table for mesh** (`NW289`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/nftables.d/mesh.nft` and remediate the misconfigured/drifted setting so that it enforces **`table inet mesh_filter`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/nftables.d/mesh.nft`
+- **Symptom:** Service compliance verification failed because the expected setting **`table inet mesh_filter`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/nftables.d/mesh.nft` and remediate the faulty directive so **`table inet mesh_filter`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

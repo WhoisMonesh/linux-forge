@@ -1,7 +1,10 @@
-# Varnish Cache Backend: finance (varnish)
+# [Change Request] Varnish Cache Backend: finance (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: finance (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/finance.vcl`**.
+Production change ticket **CR-5890** requires bringing **`Varnish Cache Backend: finance (varnish)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/finance.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8809`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/varnish/vcl.d/finance.vcl`
+- **Required state:** Must enforce **`8809`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/varnish/vcl.d/finance.vcl` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

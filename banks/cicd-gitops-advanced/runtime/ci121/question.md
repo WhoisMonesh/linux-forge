@@ -1,7 +1,10 @@
-# Argo CD Application CR for alpha
+# [SEV-2 Alert] Argo CD Application CR for alpha
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for alpha`**. A full configuration file is already staged at **`/opt/gitops/argocd/alpha.yaml`**.
+Automated health checks flagged **Argo CD Application CR for alpha** (`CI121`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/alpha.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: alpha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/argocd/alpha.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: alpha`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/argocd/alpha.yaml` and remediate the faulty directive so **`name: alpha`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Postfix Transport Map: crm (postfix)
+# [Staging Promotion Blocker] Postfix Transport Map: crm (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: crm (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/crm.cf`**.
+Release automation paused promotion for **Postfix Transport Map: crm (postfix)** (`ED025`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/crm.cf` and remediate the misconfigured/drifted setting so that it enforces **`crm.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/postfix/maps/crm.cf`
+- **Validation check:** Expects **`crm.corp.internal`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/postfix/maps/crm.cf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

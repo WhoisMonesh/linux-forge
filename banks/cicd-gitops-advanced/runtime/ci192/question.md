@@ -1,7 +1,10 @@
-# Flux Kustomization CR for bridge
+# [Staging Promotion Blocker] Flux Kustomization CR for bridge
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for bridge`**. A full configuration file is already staged at **`/opt/gitops/flux/bridge.yaml`**.
+Release automation paused promotion for **Flux Kustomization CR for bridge** (`CI192`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/bridge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bridge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/flux/bridge.yaml`
+- **Validation check:** Expects **`name: bridge`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/flux/bridge.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

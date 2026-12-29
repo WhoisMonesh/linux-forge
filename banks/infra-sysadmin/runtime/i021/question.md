@@ -1,7 +1,10 @@
-# Add fstab EXT4 Mount Entry #01
+# [On-Call Handoff] Add fstab EXT4 Mount Entry #01
 
-Configuration drift was detected during routine verification for **`Add fstab EXT4 Mount Entry #01`**. A full configuration file is already staged at **`/etc/fstab.d/mount-01.conf`**.
+Previous on-call escalated **Add fstab EXT4 Mount Entry #01** (`I021`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/fstab.d/mount-01.conf` and remediate the misconfigured/drifted setting so that it enforces **`/mnt/store-01`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/fstab.d/mount-01.conf`
+- **Goal:** Ensure **`/mnt/store-01`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/fstab.d/mount-01.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

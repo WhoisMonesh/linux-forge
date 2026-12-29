@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for kite
+# [Compliance Audit Finding] WireGuard VPN Tunnel Config for kite
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for kite`**. A full configuration file is already staged at **`/etc/wireguard/wg-kite.conf`**.
+Internal security & reliability review raised finding **AUD-9038** for **WireGuard VPN Tunnel Config for kite**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-kite.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51859`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-kite.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/wireguard/wg-kite.conf`
+- **Control requirement:** Configuration must explicitly enforce **`ListenPort = 51859`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/wireguard/wg-kite.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

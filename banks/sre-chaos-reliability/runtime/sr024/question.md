@@ -1,7 +1,10 @@
-# PodChaos Experiment: core (chaos)
+# [Compliance Audit Finding] PodChaos Experiment: core (chaos)
 
-Configuration drift was detected during routine verification for **`PodChaos Experiment: core (chaos)`**. A full configuration file is already staged at **`/opt/chaos/pod/core.yaml`**.
+Internal security & reliability review raised finding **AUD-3696** for **PodChaos Experiment: core (chaos)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/chaos/pod/core.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: kill-core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/chaos/pod/core.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: kill-core`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/chaos/pod/core.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

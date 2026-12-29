@@ -1,7 +1,10 @@
-# Error Budget Policy: crm (slo)
+# [Post-Deploy Regression] Error Budget Policy: crm (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: crm (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/crm.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: crm (slo)** (`SR149`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/crm.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: crm`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/crm.yaml`
+- **Expected baseline:** **`service: crm`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/crm.yaml` without replacing the entire file with a stub.
+- Restore **`service: crm`** and confirm the configuration parses cleanly.

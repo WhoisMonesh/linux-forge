@@ -1,7 +1,10 @@
-# NFS Export Definition: key (nfs)
+# [Post-Deploy Regression] NFS Export Definition: key (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: key (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/key.exports`**.
+Following the latest release window, canary verification caught a regression on **NFS Export Definition: key (nfs)** (`ST180`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/key.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/key`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/exports.d/key.exports`
+- **Expected baseline:** **`/srv/nfs/key`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/exports.d/key.exports` without replacing the entire file with a stub.
+- Restore **`/srv/nfs/key`** and confirm the configuration parses cleanly.

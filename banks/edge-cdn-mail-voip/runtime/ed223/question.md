@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: fin (cf)
+# [Compliance Audit Finding] Cloudflare Tunnel Ingress: fin (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: fin (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/fin.yml`**.
+Internal security & reliability review raised finding **AUD-2089** for **Cloudflare Tunnel Ingress: fin (cf)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/fin.yml` and remediate the misconfigured/drifted setting so that it enforces **`fin.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/cloudflared/conf.d/fin.yml`
+- **Control requirement:** Configuration must explicitly enforce **`fin.edge.example.com`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/cloudflared/conf.d/fin.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

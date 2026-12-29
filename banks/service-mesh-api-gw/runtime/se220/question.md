@@ -1,7 +1,10 @@
-# Kong Declarative Route: exp (kong)
+# [Post-Deploy Regression] Kong Declarative Route: exp (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: exp (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/exp.yaml`**.
+Following the latest release window, canary verification caught a regression on **Kong Declarative Route: exp (kong)** (`SE220`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: exp-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/kong/routes/exp.yaml`
+- **Expected baseline:** **`name: exp-svc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/kong/routes/exp.yaml` without replacing the entire file with a stub.
+- Restore **`name: exp-svc`** and confirm the configuration parses cleanly.

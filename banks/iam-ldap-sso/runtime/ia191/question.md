@@ -1,7 +1,10 @@
-# OIDC Client Spec: app (oidc)
+# [Change Request] OIDC Client Spec: app (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: app (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/app.json`**.
+Production change ticket **CR-7442** requires bringing **`OIDC Client Spec: app (oidc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/app.json` and remediate the misconfigured/drifted setting so that it enforces **`app-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/keycloak/clients/app.json`
+- **Required state:** Must enforce **`app-app`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/keycloak/clients/app.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

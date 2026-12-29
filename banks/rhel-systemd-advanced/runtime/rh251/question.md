@@ -1,7 +1,10 @@
-# udev Device Rule: alert (udev)
+# [Post-Deploy Regression] udev Device Rule: alert (udev)
 
-Configuration drift was detected during routine verification for **`udev Device Rule: alert (udev)`**. A full configuration file is already staged at **`/etc/udev/rules.d/99-alert.rules`**.
+Following the latest release window, canary verification caught a regression on **udev Device Rule: alert (udev)** (`RH251`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/udev/rules.d/99-alert.rules` and remediate the misconfigured/drifted setting so that it enforces **`ID_SERIAL}=="alert"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/udev/rules.d/99-alert.rules`
+- **Expected baseline:** **`ID_SERIAL}=="alert"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/udev/rules.d/99-alert.rules` without replacing the entire file with a stub.
+- Restore **`ID_SERIAL}=="alert"`** and confirm the configuration parses cleanly.

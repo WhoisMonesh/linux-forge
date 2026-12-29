@@ -1,7 +1,10 @@
-# KEDA ScaledObject: bill (keda)
+# [SEV-2 Alert] KEDA ScaledObject: bill (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: bill (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/bill.yaml`**.
+Automated health checks flagged **KEDA ScaledObject: bill (keda)** (`FI135`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/bill.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: bill-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/keda/bill.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: bill-scale`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/keda/bill.yaml` and remediate the faulty directive so **`name: bill-scale`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Suricata Alert Rule: calc (suricata)
+# [Change Request] Suricata Alert Rule: calc (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: calc (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/calc.rules`**.
+Production change ticket **CR-8788** requires bringing **`Suricata Alert Rule: calc (suricata)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/calc.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/suricata/rules/calc.rules`
+- **Required state:** Must enforce **`Probe calc`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/suricata/rules/calc.rules` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

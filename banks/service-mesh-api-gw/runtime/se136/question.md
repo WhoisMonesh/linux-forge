@@ -1,7 +1,10 @@
-# Envoy Cluster Config: blob (envoy)
+# [Change Request] Envoy Cluster Config: blob (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: blob (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/blob.yaml`**.
+Production change ticket **CR-9687** requires bringing **`Envoy Cluster Config: blob (envoy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/blob.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: blob_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/envoy/clusters/blob.yaml`
+- **Required state:** Must enforce **`name: blob_cluster`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/envoy/clusters/blob.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

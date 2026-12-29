@@ -1,7 +1,10 @@
-# Backstage Component YAML: batch (backstage)
+# [On-Call Handoff] Backstage Component YAML: batch (backstage)
 
-Configuration drift was detected during routine verification for **`Backstage Component YAML: batch (backstage)`**. A full configuration file is already staged at **`/opt/idp/backstage/batch.yaml`**.
+Previous on-call escalated **Backstage Component YAML: batch (backstage)** (`FI010`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/backstage/batch.yaml` and remediate the misconfigured/drifted setting so that it enforces **`owner: team-batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/idp/backstage/batch.yaml`
+- **Goal:** Ensure **`owner: team-batch`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/idp/backstage/batch.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

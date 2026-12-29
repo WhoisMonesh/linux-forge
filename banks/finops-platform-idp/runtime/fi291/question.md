@@ -1,7 +1,10 @@
-# FinOps Budget Policy: git (finops)
+# [Change Request] FinOps Budget Policy: git (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: git (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/git.yaml`**.
+Production change ticket **CR-5521** requires bringing **`FinOps Budget Policy: git (finops)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/git.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/finops/git.yaml`
+- **Required state:** Must enforce **`team: git`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/finops/git.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

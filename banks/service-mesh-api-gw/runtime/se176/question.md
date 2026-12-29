@@ -1,7 +1,10 @@
-# Envoy Cluster Config: img (envoy)
+# [SEV-2 Alert] Envoy Cluster Config: img (envoy)
 
-Configuration drift was detected during routine verification for **`Envoy Cluster Config: img (envoy)`**. A full configuration file is already staged at **`/etc/envoy/clusters/img.yaml`**.
+Automated health checks flagged **Envoy Cluster Config: img (envoy)** (`SE176`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/envoy/clusters/img.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: img_cluster`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/envoy/clusters/img.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: img_cluster`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/envoy/clusters/img.yaml` and remediate the faulty directive so **`name: img_cluster`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

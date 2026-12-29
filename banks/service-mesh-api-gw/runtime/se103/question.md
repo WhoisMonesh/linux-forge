@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: fw (mtls)
+# [Post-Deploy Regression] Istio mTLS PeerAuth: fw (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: fw (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-fw.yaml`**.
+Following the latest release window, canary verification caught a regression on **Istio mTLS PeerAuth: fw (mtls)** (`SE103`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-fw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fw-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/mesh/mtls/pa-fw.yaml`
+- **Expected baseline:** **`name: fw-strict`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/mesh/mtls/pa-fw.yaml` without replacing the entire file with a stub.
+- Restore **`name: fw-strict`** and confirm the configuration parses cleanly.

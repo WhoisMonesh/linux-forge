@@ -1,7 +1,10 @@
-# Samba Share Block: cli (smb)
+# [SEV-2 Alert] Samba Share Block: cli (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: cli (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/cli.conf`**.
+Automated health checks flagged **Samba Share Block: cli (smb)** (`ST208`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/cli.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/samba/conf.d/cli.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`path = /srv/smb/cli`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/samba/conf.d/cli.conf` and remediate the faulty directive so **`path = /srv/smb/cli`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Error Budget Policy: cache (slo)
+# [Post-Deploy Regression] Error Budget Policy: cache (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: cache (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/cache.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: cache (slo)** (`SR139`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/cache.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: cache`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/cache.yaml`
+- **Expected baseline:** **`service: cache`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/cache.yaml` without replacing the entire file with a stub.
+- Restore **`service: cache`** and confirm the configuration parses cleanly.

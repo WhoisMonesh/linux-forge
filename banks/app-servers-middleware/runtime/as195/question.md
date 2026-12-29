@@ -1,7 +1,10 @@
-# uWSGI App Config: geo (uwsgi)
+# [Post-Deploy Regression] uWSGI App Config: geo (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: geo (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/geo.ini`**.
+Following the latest release window, canary verification caught a regression on **uWSGI App Config: geo (uwsgi)** (`AS195`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/geo.ini` and remediate the misconfigured/drifted setting so that it enforces **`8695`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/uwsgi/apps-available/geo.ini`
+- **Expected baseline:** **`8695`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/uwsgi/apps-available/geo.ini` without replacing the entire file with a stub.
+- Restore **`8695`** and confirm the configuration parses cleanly.

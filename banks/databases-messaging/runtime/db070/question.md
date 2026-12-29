@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: data (mysql)
+# [Compliance Audit Finding] MySQL/MariaDB Tuning: data (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: data (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/data.cnf`**.
+Internal security & reliability review raised finding **AUD-1086** for **MySQL/MariaDB Tuning: data (mysql)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/data.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# data`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mysql/mysql.conf.d/data.cnf`
+- **Control requirement:** Configuration must explicitly enforce **`# data`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mysql/mysql.conf.d/data.cnf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

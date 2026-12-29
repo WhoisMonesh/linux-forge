@@ -1,7 +1,10 @@
-# Flux Kustomization CR for omega
+# [Post-Deploy Regression] Flux Kustomization CR for omega
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for omega`**. A full configuration file is already staged at **`/opt/gitops/flux/omega.yaml`**.
+Following the latest release window, canary verification caught a regression on **Flux Kustomization CR for omega** (`CI188`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/omega.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: omega`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/flux/omega.yaml`
+- **Expected baseline:** **`name: omega`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/flux/omega.yaml` without replacing the entire file with a stub.
+- Restore **`name: omega`** and confirm the configuration parses cleanly.

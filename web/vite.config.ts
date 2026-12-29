@@ -10,6 +10,17 @@ export default defineConfig({
     __LF_VERSION__: JSON.stringify(process.env.LF_VERSION || "0.5.0"),
     __LF_COMMIT__: JSON.stringify(process.env.LF_COMMIT || "dev"),
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          xterm: ["@xterm/xterm", "@xterm/addon-fit"],
+          markdown: ["react-markdown", "remark-gfm"],
+          react: ["react", "react-dom"],
+        },
+      },
+    },
+  },
   server: {
     port: 5174,
     proxy: {

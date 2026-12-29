@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: evt (runbook)
+# [Compliance Audit Finding] On-Call Incident Runbook: evt (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: evt (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/evt.md`**.
+Internal security & reliability review raised finding **AUD-3431** for **On-Call Incident Runbook: evt (runbook)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/evt.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: evt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/sre/runbooks/evt.md`
+- **Control requirement:** Configuration must explicitly enforce **`Runbook: evt`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/sre/runbooks/evt.md`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

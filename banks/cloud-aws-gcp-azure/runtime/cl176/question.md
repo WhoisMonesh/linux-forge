@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for onyx
+# [On-Call Handoff] GCP IAM Role Binding Spec for onyx
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for onyx`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/onyx.yaml`**.
+Previous on-call escalated **GCP IAM Role Binding Spec for onyx** (`CL176`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/onyx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:onyx@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/gcp/iam/onyx.yaml`
+- **Goal:** Ensure **`serviceAccount:onyx@prod-proj.iam.gserviceaccount.com`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/gcp/iam/onyx.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

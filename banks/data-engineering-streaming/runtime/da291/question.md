@@ -1,7 +1,10 @@
-# Debezium Connector JSON: git (cdc)
+# [SEV-2 Alert] Debezium Connector JSON: git (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: git (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/git.json`**.
+Automated health checks flagged **Debezium Connector JSON: git (cdc)** (`DA291`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/git.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/debezium/git.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`cdc-git`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/debezium/git.json` and remediate the faulty directive so **`cdc-git`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

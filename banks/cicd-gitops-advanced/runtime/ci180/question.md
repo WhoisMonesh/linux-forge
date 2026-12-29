@@ -1,7 +1,10 @@
-# Argo CD Application CR for peak
+# [Post-Deploy Regression] Argo CD Application CR for peak
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for peak`**. A full configuration file is already staged at **`/opt/gitops/argocd/peak.yaml`**.
+Following the latest release window, canary verification caught a regression on **Argo CD Application CR for peak** (`CI180`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/peak.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: peak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/argocd/peak.yaml`
+- **Expected baseline:** **`name: peak`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/argocd/peak.yaml` without replacing the entire file with a stub.
+- Restore **`name: peak`** and confirm the configuration parses cleanly.

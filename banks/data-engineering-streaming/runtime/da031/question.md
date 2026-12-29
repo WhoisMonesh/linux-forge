@@ -1,7 +1,10 @@
-# Airflow DAG Python: edge (airflow)
+# [Change Request] Airflow DAG Python: edge (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: edge (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/edge_dag.py`**.
+Production change ticket **CR-1523** requires bringing **`Airflow DAG Python: edge (airflow)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/edge_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`edge_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/airflow/dags/edge_dag.py`
+- **Required state:** Must enforce **`edge_pipeline`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/airflow/dags/edge_dag.py` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

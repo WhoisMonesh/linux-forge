@@ -1,7 +1,10 @@
-# Argo CD Application CR for gamma
+# [Change Request] Argo CD Application CR for gamma
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for gamma`**. A full configuration file is already staged at **`/opt/gitops/argocd/gamma.yaml`**.
+Production change ticket **CR-1938** requires bringing **`Argo CD Application CR for gamma`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/gamma.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gamma`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/argocd/gamma.yaml`
+- **Required state:** Must enforce **`name: gamma`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/argocd/gamma.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

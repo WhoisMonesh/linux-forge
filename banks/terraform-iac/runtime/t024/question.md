@@ -1,7 +1,10 @@
-# Terraform Resource: aws_cloudwatch_log_group.app
+# [Post-Deploy Regression] Terraform Resource: aws_cloudwatch_log_group.app
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_cloudwatch_log_group.app`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_cloudwatch_log_group_app.tf`**.
+Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_cloudwatch_log_group.app** (`T024`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_cloudwatch_log_group_app.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_cloudwatch_log_group" "app"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/terraform/resources/aws_cloudwatch_log_group_app.tf`
+- **Expected baseline:** **`resource "aws_cloudwatch_log_group" "app"`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/terraform/resources/aws_cloudwatch_log_group_app.tf` without replacing the entire file with a stub.
+- Restore **`resource "aws_cloudwatch_log_group" "app"`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# CoreDNS Corefile Block for jet.local
+# [SEV-2 Alert] CoreDNS Corefile Block for jet.local
 
-Configuration drift was detected during routine verification for **`CoreDNS Corefile Block for jet.local`**. A full configuration file is already staged at **`/etc/coredns/conf.d/jet.corefile`**.
+Automated health checks flagged **CoreDNS Corefile Block for jet.local** (`NW098`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/coredns/conf.d/jet.corefile` and remediate the misconfigured/drifted setting so that it enforces **`jet.local:53`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/coredns/conf.d/jet.corefile`
+- **Symptom:** Service compliance verification failed because the expected setting **`jet.local:53`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/coredns/conf.d/jet.corefile` and remediate the faulty directive so **`jet.local:53`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Loki Log Shipper Pipeline: ansible-runs
+# [Post-Deploy Regression] Loki Log Shipper Pipeline: ansible-runs
 
-Configuration drift was detected during routine verification for **`Loki Log Shipper Pipeline: ansible-runs`**. A full configuration file is already staged at **`/opt/logging/ansible-runs.yml`**.
+Following the latest release window, canary verification caught a regression on **Loki Log Shipper Pipeline: ansible-runs** (`O045`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/logging/ansible-runs.yml` and remediate the misconfigured/drifted setting so that it enforces **`name: ansible-runs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/logging/ansible-runs.yml`
+- **Expected baseline:** **`name: ansible-runs`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/logging/ansible-runs.yml` without replacing the entire file with a stub.
+- Restore **`name: ansible-runs`** and confirm the configuration parses cleanly.

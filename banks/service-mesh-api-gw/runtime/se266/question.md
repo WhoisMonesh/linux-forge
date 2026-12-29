@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: cdn (apisix)
+# [Change Request] APISIX Upstream Spec: cdn (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: cdn (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/cdn.yaml`**.
+Production change ticket **CR-9179** requires bringing **`APISIX Upstream Spec: cdn (apisix)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/cdn.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: cdn-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/apisix/upstreams/cdn.yaml`
+- **Required state:** Must enforce **`id: cdn-up`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/apisix/upstreams/cdn.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

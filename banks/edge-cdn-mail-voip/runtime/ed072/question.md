@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: batch (dovecot)
+# [Staging Promotion Blocker] Dovecot Mailbox Config: batch (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: batch (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-batch.conf`**.
+Release automation paused promotion for **Dovecot Mailbox Config: batch (dovecot)** (`ED072`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-batch.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/dovecot/conf.d/90-batch.conf`
+- **Validation check:** Expects **`namespace batch`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/dovecot/conf.d/90-batch.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

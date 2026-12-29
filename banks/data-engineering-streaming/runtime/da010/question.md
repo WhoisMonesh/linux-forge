@@ -1,7 +1,10 @@
-# Airflow DAG Python: batch (airflow)
+# [On-Call Handoff] Airflow DAG Python: batch (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: batch (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/batch_dag.py`**.
+Previous on-call escalated **Airflow DAG Python: batch (airflow)** (`DA010`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/batch_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`batch_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/data/airflow/dags/batch_dag.py`
+- **Goal:** Ensure **`batch_pipeline`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/data/airflow/dags/batch_dag.py` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

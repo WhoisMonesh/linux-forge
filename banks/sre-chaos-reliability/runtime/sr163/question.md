@@ -1,7 +1,10 @@
-# Error Budget Policy: flow (slo)
+# [Staging Promotion Blocker] Error Budget Policy: flow (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: flow (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/flow.yaml`**.
+Release automation paused promotion for **Error Budget Policy: flow (slo)** (`SR163`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/flow.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: flow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/budgets/flow.yaml`
+- **Validation check:** Expects **`service: flow`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/budgets/flow.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

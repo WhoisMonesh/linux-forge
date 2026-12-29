@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: core (dovecot)
+# [Compliance Audit Finding] Dovecot Mailbox Config: core (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: core (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-core.conf`**.
+Internal security & reliability review raised finding **AUD-4564** for **Dovecot Mailbox Config: core (dovecot)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-core.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/dovecot/conf.d/90-core.conf`
+- **Control requirement:** Configuration must explicitly enforce **`namespace core`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/dovecot/conf.d/90-core.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

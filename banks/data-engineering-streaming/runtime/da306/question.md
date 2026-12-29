@@ -1,7 +1,10 @@
-# Debezium Connector JSON: log (cdc)
+# [SEV-2 Alert] Debezium Connector JSON: log (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: log (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/log.json`**.
+Automated health checks flagged **Debezium Connector JSON: log (cdc)** (`DA306`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/log.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/data/debezium/log.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`cdc-log`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/data/debezium/log.json` and remediate the faulty directive so **`cdc-log`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

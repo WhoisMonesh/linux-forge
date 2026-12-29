@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for apex
+# [Post-Deploy Regression] GCP IAM Role Binding Spec for apex
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for apex`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/apex.yaml`**.
+Following the latest release window, canary verification caught a regression on **GCP IAM Role Binding Spec for apex** (`CL129`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/apex.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:apex@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/gcp/iam/apex.yaml`
+- **Expected baseline:** **`serviceAccount:apex@prod-proj.iam.gserviceaccount.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/gcp/iam/apex.yaml` without replacing the entire file with a stub.
+- Restore **`serviceAccount:apex@prod-proj.iam.gserviceaccount.com`** and confirm the configuration parses cleanly.

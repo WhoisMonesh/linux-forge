@@ -1,7 +1,10 @@
-# Istio mTLS PeerAuth: alert (mtls)
+# [Staging Promotion Blocker] Istio mTLS PeerAuth: alert (mtls)
 
-Configuration drift was detected during routine verification for **`Istio mTLS PeerAuth: alert (mtls)`**. A full configuration file is already staged at **`/opt/mesh/mtls/pa-alert.yaml`**.
+Release automation paused promotion for **Istio mTLS PeerAuth: alert (mtls)** (`SE065`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/mesh/mtls/pa-alert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: alert-strict`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/mesh/mtls/pa-alert.yaml`
+- **Validation check:** Expects **`name: alert-strict`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/mesh/mtls/pa-alert.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

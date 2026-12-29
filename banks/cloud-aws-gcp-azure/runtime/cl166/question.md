@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for matrix
+# [Post-Deploy Regression] GCP IAM Role Binding Spec for matrix
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for matrix`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/matrix.yaml`**.
+Following the latest release window, canary verification caught a regression on **GCP IAM Role Binding Spec for matrix** (`CL166`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/matrix.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:matrix@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/gcp/iam/matrix.yaml`
+- **Expected baseline:** **`serviceAccount:matrix@prod-proj.iam.gserviceaccount.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/gcp/iam/matrix.yaml` without replacing the entire file with a stub.
+- Restore **`serviceAccount:matrix@prod-proj.iam.gserviceaccount.com`** and confirm the configuration parses cleanly.

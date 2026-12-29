@@ -1,7 +1,10 @@
-# On-Call Incident Runbook: gw (runbook)
+# [Change Request] On-Call Incident Runbook: gw (runbook)
 
-Configuration drift was detected during routine verification for **`On-Call Incident Runbook: gw (runbook)`**. A full configuration file is already staged at **`/opt/sre/runbooks/gw.md`**.
+Production change ticket **CR-4926** requires bringing **`On-Call Incident Runbook: gw (runbook)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/runbooks/gw.md` and remediate the misconfigured/drifted setting so that it enforces **`Runbook: gw`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/sre/runbooks/gw.md`
+- **Required state:** Must enforce **`Runbook: gw`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/sre/runbooks/gw.md` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -2,6 +2,7 @@
 mkdir -p /etc/apache2/sites-available
 mkdir -p /etc/apache2/sites-enabled
 cat <<'EOF' > /etc/apache2/sites-available/blog.conf
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # Apache HTTP Server VirtualHost configuration (blog.conf)
 # Track: apache-httpd | Change-ID: ap009
 <VirtualHost *:80>

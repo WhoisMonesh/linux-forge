@@ -1,7 +1,10 @@
-# Kong Declarative Route: fw (kong)
+# [On-Call Handoff] Kong Declarative Route: fw (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: fw (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/fw.yaml`**.
+Previous on-call escalated **Kong Declarative Route: fw (kong)** (`SE227`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/fw.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fw-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/kong/routes/fw.yaml`
+- **Goal:** Ensure **`name: fw-svc`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/kong/routes/fw.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

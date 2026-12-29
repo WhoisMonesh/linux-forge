@@ -1,7 +1,10 @@
-# Karpenter NodePool: cli (karpenter)
+# [Post-Deploy Regression] Karpenter NodePool: cli (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: cli (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/cli.yaml`**.
+Following the latest release window, canary verification caught a regression on **Karpenter NodePool: cli (karpenter)** (`FI208`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/cli.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-cli`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/karpenter/cli.yaml`
+- **Expected baseline:** **`name: pool-cli`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/karpenter/cli.yaml` without replacing the entire file with a stub.
+- Restore **`name: pool-cli`** and confirm the configuration parses cleanly.

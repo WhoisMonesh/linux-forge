@@ -1,7 +1,10 @@
-# Systemd .socket Unit: cms (socket)
+# [Change Request] Systemd .socket Unit: cms (socket)
 
-Configuration drift was detected during routine verification for **`Systemd .socket Unit: cms (socket)`**. A full configuration file is already staged at **`/etc/systemd/system/sock-cms.socket`**.
+Production change ticket **CR-6823** requires bringing **`Systemd .socket Unit: cms (socket)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/sock-cms.socket` and remediate the misconfigured/drifted setting so that it enforces **`ListenStream=9422`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/systemd/system/sock-cms.socket`
+- **Required state:** Must enforce **`ListenStream=9422`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/systemd/system/sock-cms.socket` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Samba Share Block: flow (smb)
+# [Post-Deploy Regression] Samba Share Block: flow (smb)
 
-Configuration drift was detected during routine verification for **`Samba Share Block: flow (smb)`**. A full configuration file is already staged at **`/etc/samba/conf.d/flow.conf`**.
+Following the latest release window, canary verification caught a regression on **Samba Share Block: flow (smb)** (`ST225`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/samba/conf.d/flow.conf` and remediate the misconfigured/drifted setting so that it enforces **`path = /srv/smb/flow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/samba/conf.d/flow.conf`
+- **Expected baseline:** **`path = /srv/smb/flow`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/samba/conf.d/flow.conf` without replacing the entire file with a stub.
+- Restore **`path = /srv/smb/flow`** and confirm the configuration parses cleanly.

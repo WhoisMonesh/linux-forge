@@ -1,7 +1,10 @@
-# LDAP OU/User LDIF: docs (ldap)
+# [SEV-2 Alert] LDAP OU/User LDIF: docs (ldap)
 
-Configuration drift was detected during routine verification for **`LDAP OU/User LDIF: docs (ldap)`**. A full configuration file is already staged at **`/etc/ldap/ldif/docs.ldif`**.
+Automated health checks flagged **LDAP OU/User LDIF: docs (ldap)** (`IA030`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/ldap/ldif/docs.ldif` and remediate the misconfigured/drifted setting so that it enforces **`uid=docs,ou=users`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/ldap/ldif/docs.ldif`
+- **Symptom:** Service compliance verification failed because the expected setting **`uid=docs,ou=users`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/ldap/ldif/docs.ldif` and remediate the faulty directive so **`uid=docs,ou=users`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

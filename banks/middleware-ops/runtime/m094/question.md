@@ -1,7 +1,10 @@
-# Monthly Cold Log Archive Cron
+# [Compliance Audit Finding] Monthly Cold Log Archive Cron
 
-Configuration drift was detected during routine verification for **`Monthly Cold Log Archive Cron`**. A full configuration file is already staged at **`/etc/cron.d/archive-logs`**.
+Internal security & reliability review raised finding **AUD-8950** for **Monthly Cold Log Archive Cron**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cron.d/archive-logs` and remediate the misconfigured/drifted setting so that it enforces **`0 4 1 * * root /usr/local/bin/archive-logs.sh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/cron.d/archive-logs`
+- **Control requirement:** Configuration must explicitly enforce **`0 4 1 * * root /usr/local/bin/archive-logs.sh`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/cron.d/archive-logs`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

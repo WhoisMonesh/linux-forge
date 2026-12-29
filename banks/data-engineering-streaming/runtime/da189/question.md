@@ -1,7 +1,10 @@
-# ClickHouse Table DDL: alert (ch)
+# [Change Request] ClickHouse Table DDL: alert (ch)
 
-Configuration drift was detected during routine verification for **`ClickHouse Table DDL: alert (ch)`**. A full configuration file is already staged at **`/opt/data/clickhouse/alert.sql`**.
+Production change ticket **CR-8154** requires bringing **`ClickHouse Table DDL: alert (ch)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/clickhouse/alert.sql` and remediate the misconfigured/drifted setting so that it enforces **`alert_logs`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/clickhouse/alert.sql`
+- **Required state:** Must enforce **`alert_logs`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/clickhouse/alert.sql` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

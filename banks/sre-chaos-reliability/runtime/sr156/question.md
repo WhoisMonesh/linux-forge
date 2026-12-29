@@ -1,7 +1,10 @@
-# Error Budget Policy: etl (slo)
+# [Post-Deploy Regression] Error Budget Policy: etl (slo)
 
-Configuration drift was detected during routine verification for **`Error Budget Policy: etl (slo)`**. A full configuration file is already staged at **`/opt/sre/budgets/etl.yaml`**.
+Following the latest release window, canary verification caught a regression on **Error Budget Policy: etl (slo)** (`SR156`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/budgets/etl.yaml` and remediate the misconfigured/drifted setting so that it enforces **`service: etl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/sre/budgets/etl.yaml`
+- **Expected baseline:** **`service: etl`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/sre/budgets/etl.yaml` without replacing the entire file with a stub.
+- Restore **`service: etl`** and confirm the configuration parses cleanly.

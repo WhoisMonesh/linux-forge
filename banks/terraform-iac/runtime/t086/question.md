@@ -1,7 +1,10 @@
-# Terraform Module Call: grafana_amg
+# [Compliance Audit Finding] Terraform Module Call: grafana_amg
 
-Configuration drift was detected during routine verification for **`Terraform Module Call: grafana_amg`**. A full configuration file is already staged at **`/opt/terraform/modules/grafana_amg/main.tf`**.
+Internal security & reliability review raised finding **AUD-9509** for **Terraform Module Call: grafana_amg**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/modules/grafana_amg/main.tf` and remediate the misconfigured/drifted setting so that it enforces **`module "grafana_amg"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/terraform/modules/grafana_amg/main.tf`
+- **Control requirement:** Configuration must explicitly enforce **`module "grafana_amg"`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/terraform/modules/grafana_amg/main.tf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

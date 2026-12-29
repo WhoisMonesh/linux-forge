@@ -15,6 +15,7 @@ type Sandbox struct {
 	mu       sync.Mutex
 	rootDir  string
 	state    *State
+	baseline map[string]string
 	builtins map[string]cmdFunc
 }
 
@@ -494,7 +495,7 @@ func (sb *Sandbox) ListLabFiles() []LabFileInfo {
 			if err != nil || d.IsDir() || len(out) >= 200 {
 				return nil
 			}
-			rel, rerr := filepath.Rel(sb.rootDir, p)
+			rel, rerr := filepath.Rel(filepath.Join(sb.rootDir, "rootfs"), p)
 			if rerr != nil {
 				return nil
 			}

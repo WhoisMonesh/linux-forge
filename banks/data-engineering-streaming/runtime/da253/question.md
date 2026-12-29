@@ -1,7 +1,10 @@
-# Debezium Connector JSON: app (cdc)
+# [Post-Deploy Regression] Debezium Connector JSON: app (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: app (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/app.json`**.
+Following the latest release window, canary verification caught a regression on **Debezium Connector JSON: app (cdc)** (`DA253`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/app.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/debezium/app.json`
+- **Expected baseline:** **`cdc-app`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/debezium/app.json` without replacing the entire file with a stub.
+- Restore **`cdc-app`** and confirm the configuration parses cleanly.

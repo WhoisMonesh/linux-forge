@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: inv (mdadm)
+# [Compliance Audit Finding] mdadm RAID Array Config: inv (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: inv (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/inv.conf`**.
+Internal security & reliability review raised finding **AUD-8807** for **mdadm RAID Array Config: inv (mdadm)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/inv.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/inv`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/mdadm/conf.d/inv.conf`
+- **Control requirement:** Configuration must explicitly enforce **`/dev/md/inv`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/mdadm/conf.d/inv.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

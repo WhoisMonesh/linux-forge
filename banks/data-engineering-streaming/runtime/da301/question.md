@@ -1,7 +1,10 @@
-# Debezium Connector JSON: ing (cdc)
+# [Change Request] Debezium Connector JSON: ing (cdc)
 
-Configuration drift was detected during routine verification for **`Debezium Connector JSON: ing (cdc)`**. A full configuration file is already staged at **`/opt/data/debezium/ing.json`**.
+Production change ticket **CR-9568** requires bringing **`Debezium Connector JSON: ing (cdc)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/debezium/ing.json` and remediate the misconfigured/drifted setting so that it enforces **`cdc-ing`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/data/debezium/ing.json`
+- **Required state:** Must enforce **`cdc-ing`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/data/debezium/ing.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

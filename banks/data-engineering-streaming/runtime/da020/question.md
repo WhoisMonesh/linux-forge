@@ -1,7 +1,10 @@
-# Airflow DAG Python: chat (airflow)
+# [Post-Deploy Regression] Airflow DAG Python: chat (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: chat (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/chat_dag.py`**.
+Following the latest release window, canary verification caught a regression on **Airflow DAG Python: chat (airflow)** (`DA020`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/chat_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`chat_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/airflow/dags/chat_dag.py`
+- **Expected baseline:** **`chat_pipeline`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/airflow/dags/chat_dag.py` without replacing the entire file with a stub.
+- Restore **`chat_pipeline`** and confirm the configuration parses cleanly.

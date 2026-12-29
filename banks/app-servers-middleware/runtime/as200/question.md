@@ -1,7 +1,10 @@
-# uWSGI App Config: identity (uwsgi)
+# [Compliance Audit Finding] uWSGI App Config: identity (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: identity (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/identity.ini`**.
+Internal security & reliability review raised finding **AUD-2411** for **uWSGI App Config: identity (uwsgi)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/identity.ini` and remediate the misconfigured/drifted setting so that it enforces **`8700`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/uwsgi/apps-available/identity.ini`
+- **Control requirement:** Configuration must explicitly enforce **`8700`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/uwsgi/apps-available/identity.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

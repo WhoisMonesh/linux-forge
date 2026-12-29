@@ -1,7 +1,10 @@
-# FinOps Budget Policy: exp (finops)
+# [Compliance Audit Finding] FinOps Budget Policy: exp (finops)
 
-Configuration drift was detected during routine verification for **`FinOps Budget Policy: exp (finops)`**. A full configuration file is already staged at **`/opt/idp/finops/exp.yaml`**.
+Internal security & reliability review raised finding **AUD-6385** for **FinOps Budget Policy: exp (finops)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/finops/exp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`team: exp`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/idp/finops/exp.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`team: exp`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/idp/finops/exp.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

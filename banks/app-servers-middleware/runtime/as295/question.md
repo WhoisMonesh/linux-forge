@@ -1,7 +1,10 @@
-# Varnish Cache Backend: checkout (varnish)
+# [SEV-2 Alert] Varnish Cache Backend: checkout (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: checkout (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/checkout.vcl`**.
+Automated health checks flagged **Varnish Cache Backend: checkout (varnish)** (`AS295`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/checkout.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8795`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/varnish/vcl.d/checkout.vcl`
+- **Symptom:** Service compliance verification failed because the expected setting **`8795`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/varnish/vcl.d/checkout.vcl` and remediate the faulty directive so **`8795`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

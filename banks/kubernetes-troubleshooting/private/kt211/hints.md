@@ -1,1 +1,9 @@
-Inspect `/opt/k8s-fix/svc-crm.yaml` to spot the faulty configuration, then replace it cleanly so `app: crm` is active.
+**Where to look:** Start by inspecting `/opt/k8s-fix/svc-crm.yaml` on the target host (or check **Staged Lab Files** in the System Inspector).
+
+---
+
+**How to inspect:** Use `grep -n` or `cat` to inspect the existing file and spot the misconfigured or stale line.
+
+---
+
+**Fix strategy:** Inspect `/opt/k8s-fix/svc-crm.yaml` to spot the faulty configuration, then replace it cleanly so `app: crm` is active.

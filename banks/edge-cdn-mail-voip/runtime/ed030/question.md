@@ -1,7 +1,10 @@
-# Postfix Transport Map: docs (postfix)
+# [Change Request] Postfix Transport Map: docs (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: docs (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/docs.cf`**.
+Production change ticket **CR-5340** requires bringing **`Postfix Transport Map: docs (postfix)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/docs.cf` and remediate the misconfigured/drifted setting so that it enforces **`docs.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/postfix/maps/docs.cf`
+- **Required state:** Must enforce **`docs.corp.internal`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/postfix/maps/docs.cf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

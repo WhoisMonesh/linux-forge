@@ -1,7 +1,10 @@
-# mdadm RAID Array Config: cert (mdadm)
+# [Post-Deploy Regression] mdadm RAID Array Config: cert (mdadm)
 
-Configuration drift was detected during routine verification for **`mdadm RAID Array Config: cert (mdadm)`**. A full configuration file is already staged at **`/etc/mdadm/conf.d/cert.conf`**.
+Following the latest release window, canary verification caught a regression on **mdadm RAID Array Config: cert (mdadm)** (`ST081`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mdadm/conf.d/cert.conf` and remediate the misconfigured/drifted setting so that it enforces **`/dev/md/cert`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/mdadm/conf.d/cert.conf`
+- **Expected baseline:** **`/dev/md/cert`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/mdadm/conf.d/cert.conf` without replacing the entire file with a stub.
+- Restore **`/dev/md/cert`** and confirm the configuration parses cleanly.

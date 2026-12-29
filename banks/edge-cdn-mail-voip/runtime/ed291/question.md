@@ -1,7 +1,10 @@
-# Suricata Alert Rule: git (suricata)
+# [Compliance Audit Finding] Suricata Alert Rule: git (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: git (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/git.rules`**.
+Internal security & reliability review raised finding **AUD-7343** for **Suricata Alert Rule: git (suricata)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/git.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/suricata/rules/git.rules`
+- **Control requirement:** Configuration must explicitly enforce **`Probe git`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/suricata/rules/git.rules`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

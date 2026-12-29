@@ -1,7 +1,10 @@
-# DR Game-Day Checklist: calc (gameday)
+# [Staging Promotion Blocker] DR Game-Day Checklist: calc (gameday)
 
-Configuration drift was detected during routine verification for **`DR Game-Day Checklist: calc (gameday)`**. A full configuration file is already staged at **`/opt/sre/gameday/calc.md`**.
+Release automation paused promotion for **DR Game-Day Checklist: calc (gameday)** (`SR264`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/sre/gameday/calc.md` and remediate the misconfigured/drifted setting so that it enforces **`Game Day: calc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/sre/gameday/calc.md`
+- **Validation check:** Expects **`Game Day: calc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/sre/gameday/calc.md` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Airflow DAG Python: blob (airflow)
+# [Staging Promotion Blocker] Airflow DAG Python: blob (airflow)
 
-Configuration drift was detected during routine verification for **`Airflow DAG Python: blob (airflow)`**. A full configuration file is already staged at **`/opt/data/airflow/dags/blob_dag.py`**.
+Release automation paused promotion for **Airflow DAG Python: blob (airflow)** (`DA012`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/airflow/dags/blob_dag.py` and remediate the misconfigured/drifted setting so that it enforces **`blob_pipeline`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/data/airflow/dags/blob_dag.py`
+- **Validation check:** Expects **`blob_pipeline`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/data/airflow/dags/blob_dag.py` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

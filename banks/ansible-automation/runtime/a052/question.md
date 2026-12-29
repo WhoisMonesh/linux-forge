@@ -1,7 +1,10 @@
-# Ansible: Format & Mount Data Volume Playbook
+# [On-Call Handoff] Ansible: Format & Mount Data Volume Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Format & Mount Data Volume Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/configure-fstab.yml`**.
+Previous on-call escalated **Ansible: Format & Mount Data Volume Playbook** (`A052`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/configure-fstab.yml` and remediate the misconfigured/drifted setting so that it enforces **`mount`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/ansible/playbooks/configure-fstab.yml`
+- **Goal:** Ensure **`mount`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/ansible/playbooks/configure-fstab.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

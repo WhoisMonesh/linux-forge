@@ -1,7 +1,10 @@
-# Karpenter NodePool: auto (karpenter)
+# [Change Request] Karpenter NodePool: auto (karpenter)
 
-Configuration drift was detected during routine verification for **`Karpenter NodePool: auto (karpenter)`**. A full configuration file is already staged at **`/opt/idp/karpenter/auto.yaml`**.
+Production change ticket **CR-8618** requires bringing **`Karpenter NodePool: auto (karpenter)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/karpenter/auto.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: pool-auto`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/idp/karpenter/auto.yaml`
+- **Required state:** Must enforce **`name: pool-auto`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/idp/karpenter/auto.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: boot (dovecot)
+# [SEV-2 Alert] Dovecot Mailbox Config: boot (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: boot (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-boot.conf`**.
+Automated health checks flagged **Dovecot Mailbox Config: boot (dovecot)** (`ED075`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-boot.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace boot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/dovecot/conf.d/90-boot.conf`
+- **Symptom:** Service compliance verification failed because the expected setting **`namespace boot`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/dovecot/conf.d/90-boot.conf` and remediate the faulty directive so **`namespace boot`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

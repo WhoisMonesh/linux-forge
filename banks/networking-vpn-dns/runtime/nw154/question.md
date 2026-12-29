@@ -1,8 +1,10 @@
-# WireGuard VPN Tunnel Config for helix
+# [Staging Promotion Blocker] WireGuard VPN Tunnel Config for helix
 
-Configuration drift was detected during routine verification for **`WireGuard VPN Tunnel Config for helix`**. A full configuration file is already staged at **`/etc/wireguard/wg-helix.conf`**.
+Release automation paused promotion for **WireGuard VPN Tunnel Config for helix** (`NW154`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/wireguard/wg-helix.conf` and remediate the misconfigured/drifted setting so that it enforces **`ListenPort = 51853`**.
-- Enforce strict file permissions `0600` on `/etc/wireguard/wg-helix.conf`.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/wireguard/wg-helix.conf`
+- **Validation check:** Expects **`ListenPort = 51853`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/wireguard/wg-helix.conf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

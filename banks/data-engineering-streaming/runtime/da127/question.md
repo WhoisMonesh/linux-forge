@@ -1,7 +1,10 @@
-# dbt Analytics SQL Model: alert (dbt)
+# [Post-Deploy Regression] dbt Analytics SQL Model: alert (dbt)
 
-Configuration drift was detected during routine verification for **`dbt Analytics SQL Model: alert (dbt)`**. A full configuration file is already staged at **`/opt/data/dbt/models/alert.sql`**.
+Following the latest release window, canary verification caught a regression on **dbt Analytics SQL Model: alert (dbt)** (`DA127`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/data/dbt/models/alert.sql` and remediate the misconfigured/drifted setting so that it enforces **`raw.alert_events`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/data/dbt/models/alert.sql`
+- **Expected baseline:** **`raw.alert_events`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/data/dbt/models/alert.sql` without replacing the entire file with a stub.
+- Restore **`raw.alert_events`** and confirm the configuration parses cleanly.

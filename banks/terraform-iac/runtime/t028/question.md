@@ -1,7 +1,10 @@
-# Terraform Resource: aws_sns_topic.alerts
+# [SEV-2 Alert] Terraform Resource: aws_sns_topic.alerts
 
-Configuration drift was detected during routine verification for **`Terraform Resource: aws_sns_topic.alerts`**. A full configuration file is already staged at **`/opt/terraform/resources/aws_sns_topic_alerts.tf`**.
+Automated health checks flagged **Terraform Resource: aws_sns_topic.alerts** (`T028`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/terraform/resources/aws_sns_topic_alerts.tf` and remediate the misconfigured/drifted setting so that it enforces **`resource "aws_sns_topic" "alerts"`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/terraform/resources/aws_sns_topic_alerts.tf`
+- **Symptom:** Service compliance verification failed because the expected setting **`resource "aws_sns_topic" "alerts"`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/terraform/resources/aws_sns_topic_alerts.tf` and remediate the faulty directive so **`resource "aws_sns_topic" "alerts"`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

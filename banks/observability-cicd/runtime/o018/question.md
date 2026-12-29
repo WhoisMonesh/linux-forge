@@ -1,7 +1,10 @@
-# Prometheus Alert Rule: NodeLoadTooHigh
+# [Staging Promotion Blocker] Prometheus Alert Rule: NodeLoadTooHigh
 
-Configuration drift was detected during routine verification for **`Prometheus Alert Rule: NodeLoadTooHigh`**. A full configuration file is already staged at **`/opt/prometheus/alerts/NodeLoadTooHigh.yml`**.
+Release automation paused promotion for **Prometheus Alert Rule: NodeLoadTooHigh** (`O018`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/prometheus/alerts/NodeLoadTooHigh.yml` and remediate the misconfigured/drifted setting so that it enforces **`alert: NodeLoadTooHigh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/prometheus/alerts/NodeLoadTooHigh.yml`
+- **Validation check:** Expects **`alert: NodeLoadTooHigh`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/prometheus/alerts/NodeLoadTooHigh.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

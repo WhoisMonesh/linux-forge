@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: restart postgresql
+# [Post-Deploy Regression] Idempotent Ansible Handler: restart postgresql
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: restart postgresql`**. A full configuration file is already staged at **`/opt/ansible/handlers/restart_postgresql.yml`**.
+Following the latest release window, canary verification caught a regression on **Idempotent Ansible Handler: restart postgresql** (`A092`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/restart_postgresql.yml` and remediate the misconfigured/drifted setting so that it enforces **`restart postgresql`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/handlers/restart_postgresql.yml`
+- **Expected baseline:** **`restart postgresql`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/handlers/restart_postgresql.yml` without replacing the entire file with a stub.
+- Restore **`restart postgresql`** and confirm the configuration parses cleanly.

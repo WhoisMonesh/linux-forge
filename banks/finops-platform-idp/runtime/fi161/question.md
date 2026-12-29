@@ -1,7 +1,10 @@
-# KEDA ScaledObject: fin (keda)
+# [SEV-2 Alert] KEDA ScaledObject: fin (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: fin (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/fin.yaml`**.
+Automated health checks flagged **KEDA ScaledObject: fin (keda)** (`FI161`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/fin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fin-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/idp/keda/fin.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: fin-scale`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/idp/keda/fin.yaml` and remediate the faulty directive so **`name: fin-scale`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for carbon
+# [Staging Promotion Blocker] GCP IAM Role Binding Spec for carbon
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for carbon`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/carbon.yaml`**.
+Release automation paused promotion for **GCP IAM Role Binding Spec for carbon** (`CL133`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/carbon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:carbon@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/gcp/iam/carbon.yaml`
+- **Validation check:** Expects **`serviceAccount:carbon@prod-proj.iam.gserviceaccount.com`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/gcp/iam/carbon.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

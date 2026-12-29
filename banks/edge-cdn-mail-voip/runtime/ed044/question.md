@@ -1,7 +1,10 @@
-# Postfix Transport Map: gql (postfix)
+# [Staging Promotion Blocker] Postfix Transport Map: gql (postfix)
 
-Configuration drift was detected during routine verification for **`Postfix Transport Map: gql (postfix)`**. A full configuration file is already staged at **`/etc/postfix/maps/gql.cf`**.
+Release automation paused promotion for **Postfix Transport Map: gql (postfix)** (`ED044`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/postfix/maps/gql.cf` and remediate the misconfigured/drifted setting so that it enforces **`gql.corp.internal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/postfix/maps/gql.cf`
+- **Validation check:** Expects **`gql.corp.internal`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/postfix/maps/gql.cf` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

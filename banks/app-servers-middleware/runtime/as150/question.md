@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: flags (gunicorn)
+# [Compliance Audit Finding] Gunicorn WSGI Worker: flags (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: flags (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/flags.py`**.
+Internal security & reliability review raised finding **AUD-3611** for **Gunicorn WSGI Worker: flags (gunicorn)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/flags.py` and remediate the misconfigured/drifted setting so that it enforces **`8650`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/gunicorn.d/flags.py`
+- **Control requirement:** Configuration must explicitly enforce **`8650`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/gunicorn.d/flags.py`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

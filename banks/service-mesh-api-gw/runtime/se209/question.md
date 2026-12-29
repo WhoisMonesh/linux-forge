@@ -1,7 +1,10 @@
-# Kong Declarative Route: cms (kong)
+# [Post-Deploy Regression] Kong Declarative Route: cms (kong)
 
-Configuration drift was detected during routine verification for **`Kong Declarative Route: cms (kong)`**. A full configuration file is already staged at **`/etc/kong/routes/cms.yaml`**.
+Following the latest release window, canary verification caught a regression on **Kong Declarative Route: cms (kong)** (`SE209`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/kong/routes/cms.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cms-svc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/kong/routes/cms.yaml`
+- **Expected baseline:** **`name: cms-svc`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/kong/routes/cms.yaml` without replacing the entire file with a stub.
+- Restore **`name: cms-svc`** and confirm the configuration parses cleanly.

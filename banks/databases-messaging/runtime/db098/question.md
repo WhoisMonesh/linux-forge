@@ -1,7 +1,10 @@
-# MySQL/MariaDB Tuning: legal (mysql)
+# [Change Request] MySQL/MariaDB Tuning: legal (mysql)
 
-Configuration drift was detected during routine verification for **`MySQL/MariaDB Tuning: legal (mysql)`**. A full configuration file is already staged at **`/etc/mysql/mysql.conf.d/legal.cnf`**.
+Production change ticket **CR-4023** requires bringing **`MySQL/MariaDB Tuning: legal (mysql)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/mysql/mysql.conf.d/legal.cnf` and remediate the misconfigured/drifted setting so that it enforces **`# legal`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/mysql/mysql.conf.d/legal.cnf`
+- **Required state:** Must enforce **`# legal`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/mysql/mysql.conf.d/legal.cnf` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

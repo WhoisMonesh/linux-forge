@@ -1,7 +1,10 @@
-# APISIX Upstream Spec: log (apisix)
+# [Post-Deploy Regression] APISIX Upstream Spec: log (apisix)
 
-Configuration drift was detected during routine verification for **`APISIX Upstream Spec: log (apisix)`**. A full configuration file is already staged at **`/etc/apisix/upstreams/log.yaml`**.
+Following the latest release window, canary verification caught a regression on **APISIX Upstream Spec: log (apisix)** (`SE306`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/apisix/upstreams/log.yaml` and remediate the misconfigured/drifted setting so that it enforces **`id: log-up`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/apisix/upstreams/log.yaml`
+- **Expected baseline:** **`id: log-up`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/apisix/upstreams/log.yaml` without replacing the entire file with a stub.
+- Restore **`id: log-up`** and confirm the configuration parses cleanly.

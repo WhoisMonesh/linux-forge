@@ -1,7 +1,10 @@
-# Dovecot Mailbox Config: log (dovecot)
+# [On-Call Handoff] Dovecot Mailbox Config: log (dovecot)
 
-Configuration drift was detected during routine verification for **`Dovecot Mailbox Config: log (dovecot)`**. A full configuration file is already staged at **`/etc/dovecot/conf.d/90-log.conf`**.
+Previous on-call escalated **Dovecot Mailbox Config: log (dovecot)** (`ED120`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/dovecot/conf.d/90-log.conf` and remediate the misconfigured/drifted setting so that it enforces **`namespace log`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/dovecot/conf.d/90-log.conf`
+- **Goal:** Ensure **`namespace log`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/dovecot/conf.d/90-log.conf` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

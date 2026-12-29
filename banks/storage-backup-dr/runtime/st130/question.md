@@ -1,7 +1,10 @@
-# NFS Export Definition: arch (nfs)
+# [Staging Promotion Blocker] NFS Export Definition: arch (nfs)
 
-Configuration drift was detected during routine verification for **`NFS Export Definition: arch (nfs)`**. A full configuration file is already staged at **`/etc/exports.d/arch.exports`**.
+Release automation paused promotion for **NFS Export Definition: arch (nfs)** (`ST130`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/exports.d/arch.exports` and remediate the misconfigured/drifted setting so that it enforces **`/srv/nfs/arch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/exports.d/arch.exports`
+- **Validation check:** Expects **`/srv/nfs/arch`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/exports.d/arch.exports` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

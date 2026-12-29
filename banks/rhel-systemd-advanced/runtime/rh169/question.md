@@ -1,7 +1,10 @@
-# Systemd .slice Cgroup: grpc (slice)
+# [Staging Promotion Blocker] Systemd .slice Cgroup: grpc (slice)
 
-Configuration drift was detected during routine verification for **`Systemd .slice Cgroup: grpc (slice)`**. A full configuration file is already staged at **`/etc/systemd/system/app-grpc.slice`**.
+Release automation paused promotion for **Systemd .slice Cgroup: grpc (slice)** (`RH169`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/systemd/system/app-grpc.slice` and remediate the misconfigured/drifted setting so that it enforces **`Description=Slice grpc`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/systemd/system/app-grpc.slice`
+- **Validation check:** Expects **`Description=Slice grpc`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/systemd/system/app-grpc.slice` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

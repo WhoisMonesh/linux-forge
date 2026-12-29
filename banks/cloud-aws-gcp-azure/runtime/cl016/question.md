@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for cloud
+# [Compliance Audit Finding] AWS IAM Least-Privilege Policy for cloud
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for cloud`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/cloud.json`**.
+Internal security & reliability review raised finding **AUD-1990** for **AWS IAM Least-Privilege Policy for cloud**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/cloud.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::cloud-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/aws/iam/cloud.json`
+- **Control requirement:** Configuration must explicitly enforce **`arn:aws:s3:::cloud-bucket/*`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/aws/iam/cloud.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

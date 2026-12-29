@@ -1,7 +1,10 @@
-# Suricata Alert Rule: batch (suricata)
+# [Post-Deploy Regression] Suricata Alert Rule: batch (suricata)
 
-Configuration drift was detected during routine verification for **`Suricata Alert Rule: batch (suricata)`**. A full configuration file is already staged at **`/etc/suricata/rules/batch.rules`**.
+Following the latest release window, canary verification caught a regression on **Suricata Alert Rule: batch (suricata)** (`ED258`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/suricata/rules/batch.rules` and remediate the misconfigured/drifted setting so that it enforces **`Probe batch`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/suricata/rules/batch.rules`
+- **Expected baseline:** **`Probe batch`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/suricata/rules/batch.rules` without replacing the entire file with a stub.
+- Restore **`Probe batch`** and confirm the configuration parses cleanly.

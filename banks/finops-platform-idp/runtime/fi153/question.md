@@ -1,7 +1,10 @@
-# KEDA ScaledObject: dns (keda)
+# [Post-Deploy Regression] KEDA ScaledObject: dns (keda)
 
-Configuration drift was detected during routine verification for **`KEDA ScaledObject: dns (keda)`**. A full configuration file is already staged at **`/opt/idp/keda/dns.yaml`**.
+Following the latest release window, canary verification caught a regression on **KEDA ScaledObject: dns (keda)** (`FI153`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/idp/keda/dns.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: dns-scale`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/idp/keda/dns.yaml`
+- **Expected baseline:** **`name: dns-scale`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/idp/keda/dns.yaml` without replacing the entire file with a stub.
+- Restore **`name: dns-scale`** and confirm the configuration parses cleanly.

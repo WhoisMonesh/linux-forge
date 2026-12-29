@@ -1,7 +1,10 @@
-# OIDC Client Spec: cron (oidc)
+# [Staging Promotion Blocker] OIDC Client Spec: cron (oidc)
 
-Configuration drift was detected during routine verification for **`OIDC Client Spec: cron (oidc)`**. A full configuration file is already staged at **`/etc/keycloak/clients/cron.json`**.
+Release automation paused promotion for **OIDC Client Spec: cron (oidc)** (`IA212`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/keycloak/clients/cron.json` and remediate the misconfigured/drifted setting so that it enforces **`cron-app`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/keycloak/clients/cron.json`
+- **Validation check:** Expects **`cron-app`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/keycloak/clients/cron.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

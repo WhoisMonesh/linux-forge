@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: core (cf)
+# [Post-Deploy Regression] Cloudflare Tunnel Ingress: core (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: core (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/core.yml`**.
+Following the latest release window, canary verification caught a regression on **Cloudflare Tunnel Ingress: core (cf)** (`ED210`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/core.yml` and remediate the misconfigured/drifted setting so that it enforces **`core.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cloudflared/conf.d/core.yml`
+- **Expected baseline:** **`core.edge.example.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cloudflared/conf.d/core.yml` without replacing the entire file with a stub.
+- Restore **`core.edge.example.com`** and confirm the configuration parses cleanly.

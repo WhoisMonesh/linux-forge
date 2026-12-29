@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for epsilon
+# [Post-Deploy Regression] GCP IAM Role Binding Spec for epsilon
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for epsilon`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/epsilon.yaml`**.
+Following the latest release window, canary verification caught a regression on **GCP IAM Role Binding Spec for epsilon** (`CL125`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/epsilon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:epsilon@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/gcp/iam/epsilon.yaml`
+- **Expected baseline:** **`serviceAccount:epsilon@prod-proj.iam.gserviceaccount.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/gcp/iam/epsilon.yaml` without replacing the entire file with a stub.
+- Restore **`serviceAccount:epsilon@prod-proj.iam.gserviceaccount.com`** and confirm the configuration parses cleanly.

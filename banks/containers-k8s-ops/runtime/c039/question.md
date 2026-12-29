@@ -1,7 +1,10 @@
-# Compose Stack Definition: sentry-redis
+# [Staging Promotion Blocker] Compose Stack Definition: sentry-redis
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: sentry-redis`**. A full configuration file is already staged at **`/opt/compose/sentry-redis/docker-compose.yml`**.
+Release automation paused promotion for **Compose Stack Definition: sentry-redis** (`C039`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/sentry-redis/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`sentry-redis:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/compose/sentry-redis/docker-compose.yml`
+- **Validation check:** Expects **`sentry-redis:`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/compose/sentry-redis/docker-compose.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

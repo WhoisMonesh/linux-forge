@@ -1,7 +1,10 @@
-# Cloudflare Tunnel Ingress: calc (cf)
+# [Post-Deploy Regression] Cloudflare Tunnel Ingress: calc (cf)
 
-Configuration drift was detected during routine verification for **`Cloudflare Tunnel Ingress: calc (cf)`**. A full configuration file is already staged at **`/etc/cloudflared/conf.d/calc.yml`**.
+Following the latest release window, canary verification caught a regression on **Cloudflare Tunnel Ingress: calc (cf)** (`ED202`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/cloudflared/conf.d/calc.yml` and remediate the misconfigured/drifted setting so that it enforces **`calc.edge.example.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/cloudflared/conf.d/calc.yml`
+- **Expected baseline:** **`calc.edge.example.com`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/cloudflared/conf.d/calc.yml` without replacing the entire file with a stub.
+- Restore **`calc.edge.example.com`** and confirm the configuration parses cleanly.
