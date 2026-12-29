@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/cloud/gcp/iam/crown.yaml
 bindings:
   - role: roles/storage.objectViewer
     members:
-      - LEGACY_DRIFT_CL140
+      - temp-lifecycle-rule
 # Metadata baseline
 # managed-by: linux-forge-ops
 # environment: production

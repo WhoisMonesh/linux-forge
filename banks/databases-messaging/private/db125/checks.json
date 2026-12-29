@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/redis/conf.d/events.conf",
-    "contains": "LEGACY_DRIFT_DB125",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

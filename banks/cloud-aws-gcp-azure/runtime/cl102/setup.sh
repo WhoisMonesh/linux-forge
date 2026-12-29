@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/aws/s3/lattice-lifecycle.json
 {
   "Rules": [
     {
-      "ID": "LEGACY_DRIFT_CL102",
+      "ID": "temp-lifecycle-rule",
       "Status": "Enabled",
       "Expiration": {
         "Days": 90

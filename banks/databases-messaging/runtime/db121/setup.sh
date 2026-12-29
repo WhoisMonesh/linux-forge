@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/docs.conf
 # Production configuration: docs.conf (redis-hardening-docs-redis | db121)
 # Track: databases-messaging | Environment: production
 # redis instance docs
-LEGACY_DRIFT_DB121
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

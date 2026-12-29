@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/graphql.properties
 # Production configuration: graphql.properties (kafka-broker-config-graphql- | db236)
 # Track: databases-messaging | Environment: production
 # kafka topic graphql
-LEGACY_DRIFT_DB236
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db236)

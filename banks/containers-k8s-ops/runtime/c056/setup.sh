@@ -3,7 +3,7 @@ mkdir -p /opt/k8s
 cat <<'EOF' > /opt/k8s/deployment-gateway.yaml
 # Kubernetes / Cloud-Native Manifest (k8s-deployment-gateway | containers-k8s-ops/c056)
 apiVersion: apps/v1
-LEGACY_DRIFT_C056
+deprecated_k8s_val
 metadata:
   name: gateway
   namespace: prod

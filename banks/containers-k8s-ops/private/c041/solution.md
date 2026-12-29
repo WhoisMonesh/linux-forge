@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_C041' /opt/compose/traefik-whoami/docker-compose.yml
-sed -i 's|LEGACY_DRIFT_C041|traefik-whoami:|g' /opt/compose/traefik-whoami/docker-compose.yml
+grep -n 'deprecated_k8s_val' /opt/compose/traefik-whoami/docker-compose.yml
+sed -i 's|deprecated_k8s_val|traefik-whoami:|g' /opt/compose/traefik-whoami/docker-compose.yml
 cat /opt/compose/traefik-whoami/docker-compose.yml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/compose/traefik-whoami/docker-compose.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_C041`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/compose/traefik-whoami/docker-compose.yml` contained a drifted/misconfigured value (`deprecated_k8s_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

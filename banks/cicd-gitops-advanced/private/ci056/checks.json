@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/gitlab/onyx/.gitlab-ci.yml",
-    "contains": "LEGACY_DRIFT_CI056",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

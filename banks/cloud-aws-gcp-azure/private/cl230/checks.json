@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/meteor.bicep",
-    "contains": "LEGACY_DRIFT_CL230",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

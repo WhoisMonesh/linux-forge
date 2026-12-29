@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/blog.properties
 # Production configuration: blog.properties (kafka-broker-config-blog-kaf | db209)
 # Track: databases-messaging | Environment: production
 # kafka topic blog
-LEGACY_DRIFT_DB209
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db209)

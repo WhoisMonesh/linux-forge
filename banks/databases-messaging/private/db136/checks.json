@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/redis/conf.d/graphql.conf",
-    "contains": "LEGACY_DRIFT_DB136",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

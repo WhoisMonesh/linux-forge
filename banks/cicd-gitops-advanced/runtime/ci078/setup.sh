@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/comet/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI078') { steps { sh 'echo build comet' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build comet' } }
   }
 }
 EOF

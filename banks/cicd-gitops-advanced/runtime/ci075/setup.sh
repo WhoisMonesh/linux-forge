@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/cipher/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI075') { steps { sh 'echo build cipher' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build cipher' } }
   }
 }
 EOF

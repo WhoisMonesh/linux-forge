@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/k8s/networkpolicy-allow-web.yaml",
-    "contains": "LEGACY_DRIFT_C074",
+    "contains": "deprecated_k8s_val",
     "absent": true
   },
   {

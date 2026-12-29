@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/jet/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-jet | cicd-gitops-advanced/ci038)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI038
+deprecated_ci_target
   stage: test
   script:
     - echo testing jet

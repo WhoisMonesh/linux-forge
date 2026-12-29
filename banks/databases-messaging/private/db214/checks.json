@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kafka/configs/chat.properties",
-    "contains": "LEGACY_DRIFT_DB214",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

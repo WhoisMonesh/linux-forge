@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/config.conf
 # Production configuration: config.conf (redis-hardening-config-redis | db117)
 # Track: databases-messaging | Environment: production
 # redis instance config
-LEGACY_DRIFT_DB117
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

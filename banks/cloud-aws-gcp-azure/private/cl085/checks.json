@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/aws/s3/falcon-lifecycle.json",
-    "contains": "LEGACY_DRIFT_CL085",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

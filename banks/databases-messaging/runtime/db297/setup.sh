@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/ledger.yml
 ---
 # Production YAML configuration (elasticsearch-config-ledger- | databases-messaging/db297)
 # elastic ledger
-LEGACY_DRIFT_DB297
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

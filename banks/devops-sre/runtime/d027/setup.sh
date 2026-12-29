@@ -8,7 +8,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting env-guard.sh"
-LEGACY_DRIFT_D027
+deprecated_sre_opt
 log "Completed env-guard.sh"
 EOF
 chmod 0644 /usr/local/bin/env-guard.sh

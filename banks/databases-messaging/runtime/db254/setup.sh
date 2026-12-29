@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/api.yml
 ---
 # Production YAML configuration (elasticsearch-config-api-ela | databases-messaging/db254)
 # elastic api
-LEGACY_DRIFT_DB254
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

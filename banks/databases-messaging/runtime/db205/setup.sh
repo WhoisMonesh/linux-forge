@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/assets.properties
 # Production configuration: assets.properties (kafka-broker-config-assets-k | db205)
 # Track: databases-messaging | Environment: production
 # kafka topic assets
-LEGACY_DRIFT_DB205
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db205)

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/inventory.conf
 # Production configuration: inventory.conf (redis-hardening-inventory-re | db143)
 # Track: databases-messaging | Environment: production
 # redis instance inventory
-LEGACY_DRIFT_DB143
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

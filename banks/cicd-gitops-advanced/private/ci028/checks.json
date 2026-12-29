@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/gitlab/forge/.gitlab-ci.yml",
-    "contains": "LEGACY_DRIFT_CI028",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

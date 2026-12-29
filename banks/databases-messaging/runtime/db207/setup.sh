@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/auth.properties
 # Production configuration: auth.properties (kafka-broker-config-auth-kaf | db207)
 # Track: databases-messaging | Environment: production
 # kafka topic auth
-LEGACY_DRIFT_DB207
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db207)

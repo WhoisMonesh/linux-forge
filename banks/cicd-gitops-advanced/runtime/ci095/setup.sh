@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/horizon/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI095') { steps { sh 'echo build horizon' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build horizon' } }
   }
 }
 EOF

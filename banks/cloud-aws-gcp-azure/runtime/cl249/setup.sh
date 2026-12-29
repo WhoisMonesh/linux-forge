@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/apex.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl249)
 #cloud-config
-LEGACY_DRIFT_CL249
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

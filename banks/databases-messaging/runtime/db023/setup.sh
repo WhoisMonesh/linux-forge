@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/email.conf
 # PostgreSQL 16 drop-in configuration (email.conf | db023)
 # Track: databases-messaging | Environment: production
 # tuning for email
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

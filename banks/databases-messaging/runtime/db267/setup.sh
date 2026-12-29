@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/config.yml
 ---
 # Production YAML configuration (elasticsearch-config-config- | databases-messaging/db267)
 # elastic config
-LEGACY_DRIFT_DB267
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

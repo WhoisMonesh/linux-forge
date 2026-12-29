@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/jenkins-agent/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-jen | containers-k8s-ops/c037)
 services:
-  LEGACY_DRIFT_C037
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

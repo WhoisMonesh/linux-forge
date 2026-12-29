@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/cedar/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI074') { steps { sh 'echo build cedar' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build cedar' } }
   }
 }
 EOF

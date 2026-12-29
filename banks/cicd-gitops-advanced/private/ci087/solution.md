@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_CI087' /opt/gitops/jenkins/flare/Jenkinsfile
-sed -i 's|LEGACY_DRIFT_CI087|Build-flare|g' /opt/gitops/jenkins/flare/Jenkinsfile
+grep -n 'deprecated_ci_target' /opt/gitops/jenkins/flare/Jenkinsfile
+sed -i 's|deprecated_ci_target|Build-flare|g' /opt/gitops/jenkins/flare/Jenkinsfile
 cat /opt/gitops/jenkins/flare/Jenkinsfile
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/gitops/jenkins/flare/Jenkinsfile` contained a drifted/misconfigured value (`LEGACY_DRIFT_CI087`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/gitops/jenkins/flare/Jenkinsfile` contained a drifted/misconfigured value (`deprecated_ci_target`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

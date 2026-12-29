@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/mysql-adminer/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-mys | containers-k8s-ops/c047)
 services:
-  LEGACY_DRIFT_C047
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

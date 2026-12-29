@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/granite/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI092') { steps { sh 'echo build granite' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build granite' } }
   }
 }
 EOF

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/lattice.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl282)
 #cloud-config
-LEGACY_DRIFT_CL282
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

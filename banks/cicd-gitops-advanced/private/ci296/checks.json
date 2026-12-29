@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/onyx.yaml",
-    "contains": "LEGACY_DRIFT_CI296",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

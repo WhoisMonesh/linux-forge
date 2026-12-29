@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/rabbitmq/conf.d/flags.conf",
-    "contains": "LEGACY_DRIFT_DB180",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

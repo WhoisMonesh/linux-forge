@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/nova.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl294)
 #cloud-config
-LEGACY_DRIFT_CL294
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/cobalt/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI077') { steps { sh 'echo build cobalt' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build cobalt' } }
   }
 }
 EOF

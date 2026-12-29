@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/harbor/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI093') { steps { sh 'echo build harbor' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build harbor' } }
   }
 }
 EOF

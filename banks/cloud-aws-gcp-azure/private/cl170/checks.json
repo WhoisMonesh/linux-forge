@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/gcp/iam/meteor.yaml",
-    "contains": "LEGACY_DRIFT_CL170",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

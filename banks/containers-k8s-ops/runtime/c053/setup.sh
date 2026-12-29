@@ -3,7 +3,7 @@ mkdir -p /opt/k8s
 cat <<'EOF' > /opt/k8s/deployment-catalog.yaml
 # Kubernetes / Cloud-Native Manifest (k8s-deployment-catalog | containers-k8s-ops/c053)
 apiVersion: apps/v1
-LEGACY_DRIFT_C053
+deprecated_k8s_val
 metadata:
   name: catalog
   namespace: prod

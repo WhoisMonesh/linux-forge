@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/loyalty.conf
 # PostgreSQL 16 drop-in configuration (loyalty.conf | db050)
 # Track: databases-messaging | Environment: production
 # tuning for loyalty
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/origin.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl298)
 #cloud-config
-LEGACY_DRIFT_CL298
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

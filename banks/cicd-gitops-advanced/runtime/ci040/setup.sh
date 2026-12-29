@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/kite/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-kite | cicd-gitops-advanced/ci040)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI040
+deprecated_ci_target
   stage: test
   script:
     - echo testing kite

@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/peak/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI120') { steps { sh 'echo build peak' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build peak' } }
   }
 }
 EOF

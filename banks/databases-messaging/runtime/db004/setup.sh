@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/api.conf
 # PostgreSQL 16 drop-in configuration (api.conf | db004)
 # Track: databases-messaging | Environment: production
 # tuning for api
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

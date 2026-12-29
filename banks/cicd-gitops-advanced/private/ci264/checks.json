@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/ember.yaml",
-    "contains": "LEGACY_DRIFT_CI264",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

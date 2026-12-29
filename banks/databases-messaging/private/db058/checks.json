@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/mysql/mysql.conf.d/billing.cnf",
-    "contains": "LEGACY_DRIFT_DB058",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

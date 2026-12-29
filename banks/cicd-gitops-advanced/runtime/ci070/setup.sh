@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/atlas/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI070') { steps { sh 'echo build atlas' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build atlas' } }
   }
 }
 EOF

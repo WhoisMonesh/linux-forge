@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/admin.conf
 # Production configuration: admin.conf (redis-hardening-admin-redis | db102)
 # Track: databases-messaging | Environment: production
 # redis instance admin
-LEGACY_DRIFT_DB102
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

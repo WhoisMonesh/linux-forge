@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/matrix.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl286)
 #cloud-config
-LEGACY_DRIFT_CL286
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

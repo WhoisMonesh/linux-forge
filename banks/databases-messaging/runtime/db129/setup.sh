@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/finance.conf
 # Production configuration: finance.conf (redis-hardening-finance-redi | db129)
 # Track: databases-messaging | Environment: production
 # redis instance finance
-LEGACY_DRIFT_DB129
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

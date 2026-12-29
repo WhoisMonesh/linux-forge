@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/cipher/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-ciphe | cicd-gitops-advanced/ci015)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI015
+deprecated_ci_target
   stage: test
   script:
     - echo testing cipher

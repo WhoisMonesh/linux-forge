@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/oxide/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-oxide | cicd-gitops-advanced/ci059)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI059
+deprecated_ci_target
   stage: test
   script:
     - echo testing oxide

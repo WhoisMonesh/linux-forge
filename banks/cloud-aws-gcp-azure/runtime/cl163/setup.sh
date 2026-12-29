@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/cloud/gcp/iam/legacy.yaml
 bindings:
   - role: roles/storage.objectViewer
     members:
-      - LEGACY_DRIFT_CL163
+      - temp-lifecycle-rule
 # Metadata baseline
 # managed-by: linux-forge-ops
 # environment: production

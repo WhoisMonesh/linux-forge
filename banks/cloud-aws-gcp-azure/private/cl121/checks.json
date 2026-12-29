@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/gcp/iam/alpha.yaml",
-    "contains": "LEGACY_DRIFT_CL121",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

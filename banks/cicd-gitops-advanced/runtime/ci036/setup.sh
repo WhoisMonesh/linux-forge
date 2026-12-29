@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/iron/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-iron | cicd-gitops-advanced/ci036)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI036
+deprecated_ci_target
   stage: test
   script:
     - echo testing iron

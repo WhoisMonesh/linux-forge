@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/nimbus.bicep",
-    "contains": "LEGACY_DRIFT_CL232",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

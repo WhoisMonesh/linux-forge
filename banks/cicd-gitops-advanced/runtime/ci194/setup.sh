@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/flux/cedar.yaml
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
 metadata:
-  LEGACY_DRIFT_CI194
+  deprecated_ci_target
   namespace: flux-system
 spec:
   interval: 5m

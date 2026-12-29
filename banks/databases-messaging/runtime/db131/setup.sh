@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/forms.conf
 # Production configuration: forms.conf (redis-hardening-forms-redis | db131)
 # Track: databases-messaging | Environment: production
 # redis instance forms
-LEGACY_DRIFT_DB131
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

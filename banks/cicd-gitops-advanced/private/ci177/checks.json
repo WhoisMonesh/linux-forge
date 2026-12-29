@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/argocd/orbit.yaml",
-    "contains": "LEGACY_DRIFT_CI177",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

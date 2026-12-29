@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/catalog.properties
 # Production configuration: catalog.properties (kafka-broker-config-catalog- | db212)
 # Track: databases-messaging | Environment: production
 # kafka topic catalog
-LEGACY_DRIFT_DB212
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db212)

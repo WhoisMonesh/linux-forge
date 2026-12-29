@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/cloud-init/echo.yaml",
-    "contains": "LEGACY_DRIFT_CL262",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

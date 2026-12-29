@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/prom-grafana/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-pro | containers-k8s-ops/c029)
 services:
-  LEGACY_DRIFT_C029
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

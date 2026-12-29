@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/jade.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl277)
 #cloud-config
-LEGACY_DRIFT_CL277
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

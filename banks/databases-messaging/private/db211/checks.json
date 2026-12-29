@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kafka/configs/cart.properties",
-    "contains": "LEGACY_DRIFT_DB211",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

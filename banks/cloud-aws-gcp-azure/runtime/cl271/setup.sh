@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/glide.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl271)
 #cloud-config
-LEGACY_DRIFT_CL271
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

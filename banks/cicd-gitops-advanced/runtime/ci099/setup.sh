@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/kernel/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI099') { steps { sh 'echo build kernel' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build kernel' } }
   }
 }
 EOF

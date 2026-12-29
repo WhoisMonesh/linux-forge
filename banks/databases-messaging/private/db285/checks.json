@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/elasticsearch/conf.d/geo.yml",
-    "contains": "LEGACY_DRIFT_DB285",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

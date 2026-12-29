@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/atlas/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-atlas | cicd-gitops-advanced/ci010)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI010
+deprecated_ci_target
   stage: test
   script:
     - echo testing atlas

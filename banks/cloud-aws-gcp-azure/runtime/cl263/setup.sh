@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/edge.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl263)
 #cloud-config
-LEGACY_DRIFT_CL263
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

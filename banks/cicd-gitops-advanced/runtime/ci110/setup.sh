@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/meteor/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI110') { steps { sh 'echo build meteor' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build meteor' } }
   }
 }
 EOF

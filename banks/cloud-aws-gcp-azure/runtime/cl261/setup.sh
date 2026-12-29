@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/drift.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl261)
 #cloud-config
-LEGACY_DRIFT_CL261
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

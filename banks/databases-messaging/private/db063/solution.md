@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_DB063' /etc/mysql/mysql.conf.d/cdn.cnf
-sed -i 's|LEGACY_DRIFT_DB063|# cdn|g' /etc/mysql/mysql.conf.d/cdn.cnf
+grep -n 'deprecated_db_param' /etc/mysql/mysql.conf.d/cdn.cnf
+sed -i 's|deprecated_db_param|# cdn|g' /etc/mysql/mysql.conf.d/cdn.cnf
 cat /etc/mysql/mysql.conf.d/cdn.cnf
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/mysql/mysql.conf.d/cdn.cnf` contained a drifted/misconfigured value (`LEGACY_DRIFT_DB063`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/mysql/mysql.conf.d/cdn.cnf` contained a drifted/misconfigured value (`deprecated_db_param`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

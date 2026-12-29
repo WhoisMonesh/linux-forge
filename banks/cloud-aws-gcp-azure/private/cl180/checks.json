@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/gcp/iam/peak.yaml",
-    "contains": "LEGACY_DRIFT_CL180",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

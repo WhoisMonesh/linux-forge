@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/helix/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-helix | cicd-gitops-advanced/ci034)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI034
+deprecated_ci_target
   stage: test
   script:
     - echo testing helix

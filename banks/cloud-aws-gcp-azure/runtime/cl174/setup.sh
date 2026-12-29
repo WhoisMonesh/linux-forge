@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/cloud/gcp/iam/nova.yaml
 bindings:
   - role: roles/storage.objectViewer
     members:
-      - LEGACY_DRIFT_CL174
+      - temp-lifecycle-rule
 # Metadata baseline
 # managed-by: linux-forge-ops
 # environment: production

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/invoice.conf
 # Production configuration: invoice.conf (redis-hardening-invoice-redi | db144)
 # Track: databases-messaging | Environment: production
 # redis instance invoice
-LEGACY_DRIFT_DB144
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

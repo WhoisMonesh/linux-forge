@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/usr/local/bin/lvm-check.sh",
-    "contains": "LEGACY_DRIFT_D021",
+    "contains": "deprecated_sre_opt",
     "absent": true
   },
   {

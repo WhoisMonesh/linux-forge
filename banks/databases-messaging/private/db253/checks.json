@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/elasticsearch/conf.d/analytics.yml",
-    "contains": "LEGACY_DRIFT_DB253",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

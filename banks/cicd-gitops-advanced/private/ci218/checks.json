@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/flux/jet.yaml",
-    "contains": "LEGACY_DRIFT_CI218",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

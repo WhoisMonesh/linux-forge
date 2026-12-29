@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/gcp/iam/gamma.yaml",
-    "contains": "LEGACY_DRIFT_CL123",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

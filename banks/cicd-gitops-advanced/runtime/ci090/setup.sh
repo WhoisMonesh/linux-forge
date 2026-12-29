@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/fusion/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI090') { steps { sh 'echo build fusion' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build fusion' } }
   }
 }
 EOF

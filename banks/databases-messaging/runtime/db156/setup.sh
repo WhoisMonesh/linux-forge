@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/rabbitmq/conf.d/audit.conf
 # Production configuration: audit.conf (rabbitmq-config-audit-rabbit | db156)
 # Track: databases-messaging | Environment: production
 # rabbitmq audit
-LEGACY_DRIFT_DB156
+deprecated_db_param
 vm_memory_high_watermark.relative = 0.6
 # End of managed configuration (db156)
 EOF

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kafka/configs/erp.properties",
-    "contains": "LEGACY_DRIFT_DB224",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

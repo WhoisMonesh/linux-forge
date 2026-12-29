@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting mount-check.sh"
-LEGACY_DRIFT_D022
+deprecated_sre_opt
 log "Completed mount-check.sh"
 EOF
 chmod 0644 /usr/local/bin/mount-check.sh

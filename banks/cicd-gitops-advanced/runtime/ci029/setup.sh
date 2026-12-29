@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/frost/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-frost | cicd-gitops-advanced/ci029)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI029
+deprecated_ci_target
   stage: test
   script:
     - echo testing frost

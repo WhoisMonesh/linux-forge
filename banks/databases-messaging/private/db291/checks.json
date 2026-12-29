@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/elasticsearch/conf.d/images.yml",
-    "contains": "LEGACY_DRIFT_DB291",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

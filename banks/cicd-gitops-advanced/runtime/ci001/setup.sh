@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/alpha/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-alpha | cicd-gitops-advanced/ci001)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI001
+deprecated_ci_target
   stage: test
   script:
     - echo testing alpha

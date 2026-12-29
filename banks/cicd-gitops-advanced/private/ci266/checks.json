@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/fiber.yaml",
-    "contains": "LEGACY_DRIFT_CI266",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

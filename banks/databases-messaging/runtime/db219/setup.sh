@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/dashboard.properties
 # Production configuration: dashboard.properties (kafka-broker-config-dashboar | db219)
 # Track: databases-messaging | Environment: production
 # kafka topic dashboard
-LEGACY_DRIFT_DB219
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db219)

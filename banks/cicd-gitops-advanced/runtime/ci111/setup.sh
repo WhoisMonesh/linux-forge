@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/nexus/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI111') { steps { sh 'echo build nexus' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build nexus' } }
   }
 }
 EOF

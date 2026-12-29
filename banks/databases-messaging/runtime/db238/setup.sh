@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/helpdesk.properties
 # Production configuration: helpdesk.properties (kafka-broker-config-helpdesk | db238)
 # Track: databases-messaging | Environment: production
 # kafka topic helpdesk
-LEGACY_DRIFT_DB238
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db238)

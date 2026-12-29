@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/mysql/mysql.conf.d/inventory.cnf
 # Production configuration: inventory.cnf (mysql-mariadb-tuning-invento | db093)
 # Track: databases-messaging | Environment: production
 [mysqld]
-LEGACY_DRIFT_DB093
+deprecated_db_param
 innodb_buffer_pool_size = 1G
 max_connections = 250
 bind-address = 127.0.0.1

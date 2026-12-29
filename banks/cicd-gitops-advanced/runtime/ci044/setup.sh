@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/lens/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-lens | cicd-gitops-advanced/ci044)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI044
+deprecated_ci_target
   stage: test
   script:
     - echo testing lens

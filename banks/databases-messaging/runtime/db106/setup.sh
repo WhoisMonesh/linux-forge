@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/audit.conf
 # Production configuration: audit.conf (redis-hardening-audit-redis | db106)
 # Track: databases-messaging | Environment: production
 # redis instance audit
-LEGACY_DRIFT_DB106
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

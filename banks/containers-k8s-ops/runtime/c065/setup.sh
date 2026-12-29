@@ -3,7 +3,7 @@ mkdir -p /opt/k8s
 cat <<'EOF' > /opt/k8s/secret-tls-cert.yaml
 # Kubernetes / Cloud-Native Manifest (k8s-secret-tls-cert | containers-k8s-ops/c065)
 apiVersion: v1
-LEGACY_DRIFT_C065
+deprecated_k8s_val
 metadata:
   name: tls-cert
   namespace: prod

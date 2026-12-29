@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/assets.yml
 ---
 # Production YAML configuration (elasticsearch-config-assets- | databases-messaging/db255)
 # elastic assets
-LEGACY_DRIFT_DB255
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

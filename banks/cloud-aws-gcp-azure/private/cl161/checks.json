@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/gcp/iam/lantern.yaml",
-    "contains": "LEGACY_DRIFT_CL161",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

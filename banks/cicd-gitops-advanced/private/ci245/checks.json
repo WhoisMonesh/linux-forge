@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/epsilon.yaml",
-    "contains": "LEGACY_DRIFT_CI245",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

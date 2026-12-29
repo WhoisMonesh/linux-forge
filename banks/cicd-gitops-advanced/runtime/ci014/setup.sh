@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/cedar/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-cedar | cicd-gitops-advanced/ci014)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI014
+deprecated_ci_target
   stage: test
   script:
     - echo testing cedar

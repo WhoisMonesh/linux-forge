@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/theta.bicep",
-    "contains": "LEGACY_DRIFT_CL187",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

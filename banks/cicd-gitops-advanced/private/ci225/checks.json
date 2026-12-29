@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/flux/lunar.yaml",
-    "contains": "LEGACY_DRIFT_CI225",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

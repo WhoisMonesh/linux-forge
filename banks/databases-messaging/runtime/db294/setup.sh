@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/invoice.yml
 ---
 # Production YAML configuration (elasticsearch-config-invoice | databases-messaging/db294)
 # elastic invoice
-LEGACY_DRIFT_DB294
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

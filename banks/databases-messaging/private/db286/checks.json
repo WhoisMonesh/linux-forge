@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/elasticsearch/conf.d/graphql.yml",
-    "contains": "LEGACY_DRIFT_DB286",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

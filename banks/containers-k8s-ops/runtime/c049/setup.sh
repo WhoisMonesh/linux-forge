@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/caddy-api/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-cad | containers-k8s-ops/c049)
 services:
-  LEGACY_DRIFT_C049
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

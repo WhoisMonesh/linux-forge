@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/drift/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI081') { steps { sh 'echo build drift' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build drift' } }
   }
 }
 EOF

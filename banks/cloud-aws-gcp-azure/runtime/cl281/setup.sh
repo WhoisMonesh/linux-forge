@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/lantern.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl281)
 #cloud-config
-LEGACY_DRIFT_CL281
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

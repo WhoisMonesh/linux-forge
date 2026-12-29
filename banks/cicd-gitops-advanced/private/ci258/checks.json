@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/comet.yaml",
-    "contains": "LEGACY_DRIFT_CI258",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

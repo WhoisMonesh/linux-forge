@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/aws/s3/meadow-lifecycle.json",
-    "contains": "LEGACY_DRIFT_CL107",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

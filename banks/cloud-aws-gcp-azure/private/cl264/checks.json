@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/cloud-init/ember.yaml",
-    "contains": "LEGACY_DRIFT_CL264",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

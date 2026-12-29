@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/mysql/mysql.conf.d/assets.cnf
 # Production configuration: assets.cnf (mysql-mariadb-tuning-assets- | db055)
 # Track: databases-messaging | Environment: production
 [mysqld]
-LEGACY_DRIFT_DB055
+deprecated_db_param
 innodb_buffer_pool_size = 1G
 max_connections = 250
 bind-address = 127.0.0.1

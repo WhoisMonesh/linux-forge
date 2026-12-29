@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/rabbitmq/conf.d/ingest.conf",
-    "contains": "LEGACY_DRIFT_DB192",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/rabbitmq/conf.d/identity.conf",
-    "contains": "LEGACY_DRIFT_DB190",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

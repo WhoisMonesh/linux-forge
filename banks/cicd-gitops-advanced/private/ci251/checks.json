@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/beacon.yaml",
-    "contains": "LEGACY_DRIFT_CI251",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

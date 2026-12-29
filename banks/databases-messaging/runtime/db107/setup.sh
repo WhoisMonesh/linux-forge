@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/auth.conf
 # Production configuration: auth.conf (redis-hardening-auth-redis | db107)
 # Track: databases-messaging | Environment: production
 # redis instance auth
-LEGACY_DRIFT_DB107
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

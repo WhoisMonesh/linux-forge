@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/jenkins/omega/Jenkinsfile",
-    "contains": "LEGACY_DRIFT_CI068",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

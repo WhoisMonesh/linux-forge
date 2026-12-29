@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/checkout.yml
 ---
 # Production YAML configuration (elasticsearch-config-checkou | databases-messaging/db265)
 # elastic checkout
-LEGACY_DRIFT_DB265
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

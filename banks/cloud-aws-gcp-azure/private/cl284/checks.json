@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/cloud-init/lens.yaml",
-    "contains": "LEGACY_DRIFT_CL284",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

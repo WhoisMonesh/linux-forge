@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/tempo-otel/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-tem | containers-k8s-ops/c042)
 services:
-  LEGACY_DRIFT_C042
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

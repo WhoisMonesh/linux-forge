@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/legal.conf
 # Production configuration: legal.conf (redis-hardening-legal-redis | db148)
 # Track: databases-messaging | Environment: production
 # redis instance legal
-LEGACY_DRIFT_DB148
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

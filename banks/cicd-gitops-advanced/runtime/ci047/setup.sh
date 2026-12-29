@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/meadow/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-meado | cicd-gitops-advanced/ci047)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI047
+deprecated_ci_target
   stage: test
   script:
     - echo testing meadow

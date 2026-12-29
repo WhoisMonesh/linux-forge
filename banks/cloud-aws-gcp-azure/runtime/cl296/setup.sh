@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/onyx.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl296)
 #cloud-config
-LEGACY_DRIFT_CL296
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

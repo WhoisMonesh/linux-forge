@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/glide/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-glide | cicd-gitops-advanced/ci031)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI031
+deprecated_ci_target
   stage: test
   script:
     - echo testing glide
