@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: kiosk",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/kiosk.yaml",
-    "contains": "team: kiosk"
+    "regex": "team:\\s+kiosk"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: blob",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/blob.yaml",
-    "contains": "team: blob"
+    "regex": "team:\\s+blob"
   },
   {
     "id": "drift_fixed",

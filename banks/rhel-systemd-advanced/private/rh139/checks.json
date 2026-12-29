@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice cache",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-cache.slice",
-    "contains": "Description=Slice cache"
+    "regex": "Description=Slice\\s+cache"
   },
   {
     "id": "drift_fixed",

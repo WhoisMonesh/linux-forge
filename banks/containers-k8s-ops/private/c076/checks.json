@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/k8s/role-pod-reader.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

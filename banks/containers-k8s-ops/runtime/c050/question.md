@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Compose Stack Definition: next-fastapi
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-2982** for **Compose Stack Definition: next-fastapi**.
 
 - **Evidence path:** `/opt/compose/next-fastapi/docker-compose.yml`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: pool-job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/karpenter/job.yaml",
-    "contains": "name: pool-job"
+    "regex": "name:\\s+pool\\-job"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/karpenter/job.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

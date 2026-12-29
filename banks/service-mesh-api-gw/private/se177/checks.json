@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: ing_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/ing.yaml",
-    "contains": "name: ing_cluster"
+    "regex": "name:\\s+ing_cluster"
   },
   {
     "id": "drift_fixed",

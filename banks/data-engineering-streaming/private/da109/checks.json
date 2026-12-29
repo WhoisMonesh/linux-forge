@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains --name ha-job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/data/spark/run-ha.sh",
-    "contains": "--name ha-job"
+    "regex": "\\-\\-name\\s+ha\\-job"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/data/spark/run-ha.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

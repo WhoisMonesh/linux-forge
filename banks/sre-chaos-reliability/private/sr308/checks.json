@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Game Day: map",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/gameday/map.md",
-    "contains": "Game Day: map"
+    "regex": "Game\\s+Day:\\s+map"
   },
   {
     "id": "drift_fixed",

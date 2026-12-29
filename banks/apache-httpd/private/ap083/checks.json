@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9222/email",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-email.conf",
-    "contains": "127.0.0.1:9222/email"
+    "regex": "127\\.0\\.0\\.1:9222/email"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package boot.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/boot.rego",
-    "contains": "package boot.authz"
+    "regex": "package\\s+boot\\.authz"
   },
   {
     "id": "drift_fixed",

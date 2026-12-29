@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/mail",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/mail.js",
-    "contains": "http://localhost/mail"
+    "regex": "http://localhost/mail"
   },
   {
     "id": "drift_fixed",

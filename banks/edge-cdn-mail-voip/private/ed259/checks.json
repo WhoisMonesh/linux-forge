@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe bill",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/bill.rules",
-    "contains": "Probe bill"
+    "regex": "Probe\\s+bill"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect mesh Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/mesh.yaml",
-    "contains": "Detect mesh Shell"
+    "regex": "Detect\\s+mesh\\s+Shell"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: lens-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/lens.yaml",
-    "contains": "hostname: lens-node"
+    "regex": "hostname:\\s+lens\\-node"
   },
   {
     "id": "drift_fixed",

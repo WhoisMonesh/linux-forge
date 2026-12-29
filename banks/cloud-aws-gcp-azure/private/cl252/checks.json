@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: bridge-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/bridge.yaml",
-    "contains": "hostname: bridge-node"
+    "regex": "hostname:\\s+bridge\\-node"
   },
   {
     "id": "drift_fixed",

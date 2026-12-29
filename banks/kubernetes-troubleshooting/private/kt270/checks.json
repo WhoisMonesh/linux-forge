@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `privileged: false`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/sec-cli.yaml",
-    "contains": "privileged: false"
+    "regex": "privileged:\\s+false"
   }
 ]

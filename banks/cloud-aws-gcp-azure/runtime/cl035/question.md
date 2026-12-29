@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] AWS IAM Least-Privilege Policy for horizon
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **AWS IAM Least-Privilege Policy for horizon** (`CL035`).
 
 - **Host / File:** `/opt/cloud/aws/iam/horizon.json`

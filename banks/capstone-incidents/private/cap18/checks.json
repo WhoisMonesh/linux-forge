@@ -1,0 +1,20 @@
+[
+  {
+    "id": "adv_ok",
+    "desc": "advertised.listeners updated",
+    "kind": "ini_value",
+    "points": 5,
+    "path": "/opt/kafka/config/server.properties",
+    "key": "advertised.listeners",
+    "equals": "PLAINTEXT://kafka.corp.internal:9092"
+  },
+  {
+    "id": "ret_ok",
+    "desc": "log.retention.hours=168",
+    "kind": "ini_value",
+    "points": 5,
+    "path": "/opt/kafka/config/server.properties",
+    "key": "log.retention.hours",
+    "equals": "168"
+  }
+]

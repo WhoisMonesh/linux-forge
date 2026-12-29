@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] AWS IAM Least-Privilege Policy for jet
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-2508** for **AWS IAM Least-Privilege Policy for jet**.
 
 - **Evidence path:** `/opt/cloud/aws/iam/jet.json`

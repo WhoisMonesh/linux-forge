@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_crown:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/crown/.gitlab-ci.yml",
-    "contains": "test_crown:"
+    "regex": "test_crown:"
   },
   {
     "id": "drift_fixed",

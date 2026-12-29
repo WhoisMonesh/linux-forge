@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: chat",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/chat.yaml",
-    "contains": "team: chat"
+    "regex": "team:\\s+chat"
   },
   {
     "id": "drift_fixed",

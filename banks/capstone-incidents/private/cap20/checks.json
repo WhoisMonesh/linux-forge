@@ -1,0 +1,29 @@
+[
+  {
+    "id": "hook_x",
+    "desc": "pre-deploy.sh executable",
+    "kind": "file_executable",
+    "points": 4,
+    "path": "/opt/ci/hooks/pre-deploy.sh"
+  },
+  {
+    "id": "conc",
+    "desc": "concurrent = 8",
+    "kind": "ini_value",
+    "points": 4,
+    "path": "/opt/ci/runner.ini",
+    "section": "runner",
+    "key": "concurrent",
+    "equals": "8"
+  },
+  {
+    "id": "env_prod",
+    "desc": "environment = production",
+    "kind": "ini_value",
+    "points": 4,
+    "path": "/opt/ci/runner.ini",
+    "section": "runner",
+    "key": "environment",
+    "equals": "production"
+  }
+]

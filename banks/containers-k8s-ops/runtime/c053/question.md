@@ -1,5 +1,7 @@
 # [SEV-2 Alert] K8s Deployment: catalog
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **K8s Deployment: catalog** (`C053`) after a routine config audit.
 
 - **Affected file:** `/opt/k8s/deployment-catalog.yaml`

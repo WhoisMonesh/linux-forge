@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe etl",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/etl.rules",
-    "contains": "Probe etl"
+    "regex": "Probe\\s+etl"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9251/maps",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-maps.conf",
-    "contains": "127.0.0.1:9251/maps"
+    "regex": "127\\.0\\.0\\.1:9251/maps"
   },
   {
     "id": "drift_fixed",

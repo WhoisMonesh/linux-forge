@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] PostgreSQL Tuning: gateway (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **PostgreSQL Tuning: gateway (postgres)** (`DB034`).
 
 - **Host / File:** `/etc/postgresql/16/main/conf.d/gateway.conf`

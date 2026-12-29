@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Variable: dns_ttl (number)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-8586** for **Terraform Variable: dns_ttl (number)**.
 
 - **Evidence path:** `/opt/terraform/vars/dns_ttl.tf`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice blob",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-blob.slice",
-    "contains": "Description=Slice blob"
+    "regex": "Description=Slice\\s+blob"
   },
   {
     "id": "drift_fixed",

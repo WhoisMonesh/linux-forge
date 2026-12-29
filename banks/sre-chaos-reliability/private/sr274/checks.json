@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Game Day: cron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/gameday/cron.md",
-    "contains": "Game Day: cron"
+    "regex": "Game\\s+Day:\\s+cron"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Terraform Variable: replica_count (number)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Terraform Variable: replica_count (number)** (`T052`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/terraform/vars/replica_count.tf`

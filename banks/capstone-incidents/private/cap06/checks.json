@@ -2,10 +2,10 @@
   {
     "id": "tf_vpc",
     "desc": "main.tf declares aws_vpc prod",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/terraform/prod/main.tf",
-    "contains": "resource \"aws_vpc\" \"prod\""
+    "regex": "resource\\s+\"aws_vpc\"\\s+\"prod\""
   },
   {
     "id": "tf_old_gone",

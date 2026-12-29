@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: alert-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/alert.yaml",
-    "contains": "name: alert-svc"
+    "regex": "name:\\s+alert\\-svc"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace batch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-batch.conf",
-    "contains": "namespace batch"
+    "regex": "namespace\\s+batch"
   },
   {
     "id": "drift_fixed",

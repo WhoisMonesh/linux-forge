@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] BIND9 DNS Zone File for helix.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-8758** for **BIND9 DNS Zone File for helix.internal**.
 
 - **Evidence path:** `/etc/bind/zones/db.helix.internal`

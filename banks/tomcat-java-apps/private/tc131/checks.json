@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/cartDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-cart/conf/context.xml",
-    "contains": "name=\"jdbc/cartDS\""
+    "regex": "name=\"jdbc/cartDS\""
   },
   {
     "id": "drift_fixed",

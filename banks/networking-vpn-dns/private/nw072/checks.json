@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains bridge.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/bridge.corefile",
-    "contains": "bridge.local:53"
+    "regex": "bridge\\.local:53"
   },
   {
     "id": "drift_fixed",

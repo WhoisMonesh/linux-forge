@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/kioskDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-kiosk/conf/context.xml",
-    "contains": "name=\"jdbc/kioskDS\""
+    "regex": "name=\"jdbc/kioskDS\""
   },
   {
     "id": "drift_fixed",

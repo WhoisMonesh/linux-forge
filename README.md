@@ -10,9 +10,9 @@
 
 <p align="center">
   <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/WhoisMonesh/linux-forge/ci.yml?branch=main&style=flat-square&label=CI" />
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.6.0-10b981?style=flat-square" />
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.7.0-10b981?style=flat-square" />
   <img alt="WASM Nightly" src="https://img.shields.io/badge/WASM%20Nightly-dev%20branch-a78bfa?style=flat-square" />
-  <img alt="Tasks" src="https://img.shields.io/badge/tasks-7%2C232%20(7%2C092%20labs%20%2B%20140%20MCQs)-10b981?style=flat-square" />
+  <img alt="Tasks" src="https://img.shields.io/badge/tasks-7%2C242%20(7%2C102%20labs%20%2B%20140%20MCQs)-10b981?style=flat-square" />
   <img alt="Tracks" src="https://img.shields.io/badge/tracks-31-06b6d4?style=flat-square" />
   <img alt="Go stdlib" src="https://img.shields.io/badge/Go-zero%20external%20deps-00ADD8?style=flat-square&logo=go&logoColor=white" />
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-slate?style=flat-square" />
@@ -23,7 +23,7 @@
 
 ## Highlights
 
-- **7,232 completely unique tasks across 31 tracks:** **7,092** hands-on labs (**6,863** with full pre-staged multi-section configs + **229** live CLI labs, including **10 Capstone SEV-1 Multi-Fault Outage scenarios**) + **140** scenario MCQs. Zero duplicates, zero heredocs (`<<EOF`), 100% **Root cause & fix:** explanations, 100% **3-tier progressive hints**.
+- **7,242 completely unique tasks across 31 tracks:** **7,102** hands-on labs (**6,873** with full pre-staged multi-section configs + **229** live CLI labs, including **20 Capstone SEV-1 Multi-Fault Outage scenarios**) + **140** scenario MCQs. Zero duplicates, zero heredocs (`<<EOF`), 100% **Root cause & fix:** explanations, 100% **3-tier progressive hints**.
 - **29 typed & behavioral check kinds:** `regex_match`, `json_key`, `yaml_key`, `ini_value`, `systemd_directive`, `command_exit`, `tcp_listen`, `http_status`, `absent`, `minLines`, plus classic Linux user/perm/ACL/LVM/UFW/systemd/container checks — **1,197** labs upgraded off brittle substrings.
 - **Deep seeded `{{.param}}` templates:** **110** flagship labs randomize hosts, environments, tickets, owners, and graded IPs per 6-hex-char seed.
 - **In-browser File Editor & Live Unified Diff (`FileEditorModal`):** `View | Edit | Diff vs Initial`, `Save & Re-check`, baseline sync on reset, and live `Δ N changed` pill.
@@ -32,17 +32,17 @@
 - **Strict answer-key separation:** `runtime/` (`question.md`, `setup.sh`) vs. `private/` (`checks.json`, `hints.md`, `solution.md`). `private/` is never mounted inside candidate containers.
 - **Retry Failed Tasks (fresh seed, fresh names):** One-click **`Retry Failed (N) · Fresh Names`** on Results and **`Retry (N)`** in Attempt History with a fresh-seed guarantee loop and **`retry · fresh names`** header pill.
 - **Progress records ALL modes:** **Training**, **Mastery**, and **Exam** attempts are saved locally in `history.json` (always marshals as `[]`, never `null`), with inline SVG score trend chart, pass streak, weakest-track recommendations, and Export / Import JSON.
-- **Direct OTA Update System (`main` + `dev`):** Built-in `VERSION` (`0.5.0`), `-ldflags` commit stamping, `GET /api/update/status`, auto-popup **"New Version Available"** modal with changelog, self-restart in local Go mode, `linux-forge update --profile <mode>`, and optional host watcher `scripts/ota-watch.sh`.
+- **Direct OTA Update System (`main` + `dev`):** Built-in `VERSION` (`0.7.0`), `-ldflags` commit stamping, `GET /api/update/status`, auto-popup **"New Version Available"** modal with changelog, self-restart in local Go mode, `linux-forge update --profile <mode>`, and optional host watcher `scripts/ota-watch.sh`.
 - **Multi-runtime container support:** Built-in root sandbox (zero Docker), `lite` (Docker / OrbStack / Podman), **native Apple Silicon `container` (`--profile apple`, macOS 26+)**, and optional real **k3s + KEDA** stack (`./lf k3s-up`).
 - **Foolproof `./lf dev` launcher:** Auto-rebuilds `web/dist` if built with a non-root base (`/linux-forge/`), auto-picks a free port (`8091`, `8095`–`8099`), and supports `--test-ota` (`LF_COMMIT=0000000`).
-- **Fully customizable UX:** `⚙ Settings` panel (Strict Exam / Guided Practice presets, hide Hints/Solution/Run/Quick Chips/Reset, terminal font slider, Dark/Light theme), **`▶ Run & Verify`**, **`Run in Terminal`**, **Inspect File**, **Command Audit Log**, **7,222-lab `Cmd+K` search**, **12 Study Guides**, and **7 Career Roadmaps**.
+- **Fully customizable UX:** `⚙ Settings` panel (Strict Exam / Guided Practice presets, hide Hints/Solution/Run/Quick Chips/Reset, terminal font slider, Dark/Light theme, Export/Import Notes & Bookmarks), **Custom Lab Builder (`+ Create Lab`)**, **`▶ Run & Verify`**, **`Run in Terminal`**, **Inspect File / Edit / Diff**, **Command Audit Log**, **7,242-lab `Cmd+K` search**, **12 Study Guides**, and **7 Career Roadmaps**.
 
 ## Architecture Comparison
 
 | Capability | Classic Simulators | linux-forge |
 |---|---|---|
 | **Runtime footprint** | Heavy multi-VM stacks (8–16 GB RAM) | Instant built-in Root Sandbox (~20 MB), optional Docker/OrbStack/Podman, native Apple `container`, or browser WASM |
-| **Tasks & Solutions** | Short stubs / `cat <<'EOF'` copy-paste | **7,222** unique tasks · **0** heredocs · inspect → surgical fix → verify + **Root cause & fix:** |
+| **Tasks & Solutions** | Short stubs / `cat <<'EOF'` copy-paste | **7,242** unique tasks · **0** heredocs · inspect → surgical fix → verify + **Root cause & fix:** |
 | **Answer-key boundary** | Single mounted folder | Strict `runtime/` vs. `private/` split |
 | **Grading engine** | Serial Bash scripts | Parallel Go worker pool with `absent`, `minLines`, structural syntax, and 21 typed check kinds |
 | **Retry workflow** | Manual restart, memorized names | One-click **Retry Failed (N) · Fresh Names** with guaranteed fresh seed |
@@ -104,7 +104,7 @@ export LF_CURL_INSECURE=1
 ```
 </details>
 
-## Exam Banks &amp; Labs (7,222 Unique Tasks · 30 Tracks)
+## Exam Banks &amp; Labs (7,242 Unique Tasks · 31 Tracks)
 
 | Track | Type | Pool | Pre-Staged | Exam Draw | Pass | Focus |
 |---|---|---:|---:|---:|---:|---|
@@ -143,7 +143,7 @@ export LF_CURL_INSECURE=1
 
 ```bash
 ./lf doctor                           # check prerequisites, version & container runtimes
-./lf validate                         # run scripts/validate_banks.py (7,222 unique labs)
+./lf validate                         # run scripts/validate_banks.py (7,242 unique labs)
 ./lf test                             # strict 3-phase + alternate-seed + unit tests
 ./lf build                            # compile bin/lf-server (-ldflags) + web/dist
 ./lf dev                              # foolproof dev server (auto base-check & free port)
@@ -160,9 +160,9 @@ export LF_CURL_INSECURE=1
 
 ```text
 linux-forge/
-├── VERSION                          # Release version injected via -ldflags (0.5.0)
+├── VERSION                          # Release version injected via -ldflags (0.7.0)
 ├── assets/                          # banner.svg + rendered 1280×420 banner.png
-├── banks/                           # 30 tracks (runtime/ vs private/ split, 7,222 tasks)
+├── banks/                           # 31 tracks (runtime/ vs private/ split, 7,242 tasks)
 ├── cmd/lf-server/                   # Pure-stdlib HTTP API, PTY bridge, grader server
 ├── deploy/
 │   ├── apple/                       # Native Apple Silicon `container` CLI (up.sh / down.sh)

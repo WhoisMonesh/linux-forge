@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: pool-alert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/karpenter/alert.yaml",
-    "contains": "name: pool-alert"
+    "regex": "name:\\s+pool\\-alert"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/karpenter/alert.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

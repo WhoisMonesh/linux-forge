@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: cache-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/cache.yaml",
-    "contains": "id: cache-up"
+    "regex": "id:\\s+cache\\-up"
   },
   {
     "id": "drift_fixed",

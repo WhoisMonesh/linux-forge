@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: pool-adm",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/karpenter/adm.yaml",
-    "contains": "name: pool-adm"
+    "regex": "name:\\s+pool\\-adm"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/karpenter/adm.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

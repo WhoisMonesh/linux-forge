@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-dashboard\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-dashboard/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-dashboard\""
+    "regex": "username=\"deploy\\-dashboard\""
   },
   {
     "id": "mode",

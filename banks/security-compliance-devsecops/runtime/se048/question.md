@@ -1,5 +1,7 @@
 # OPA Admission Policy: hook (opa)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Compliance scan reported a policy violation on **`OPA Admission Policy: hook (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/hook.rego`**.
 
 **Requirements:**

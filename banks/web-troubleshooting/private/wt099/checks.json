@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `ServerSignature Off`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/etc/apache2/sites-enabled/fixsyn-dashboard.conf",
-    "contains": "ServerSignature Off"
+    "regex": "ServerSignature\\s+Off"
   }
 ]

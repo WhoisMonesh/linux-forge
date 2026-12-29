@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Game Day: blob",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/gameday/blob.md",
-    "contains": "Game Day: blob"
+    "regex": "Game\\s+Day:\\s+blob"
   },
   {
     "id": "drift_fixed",

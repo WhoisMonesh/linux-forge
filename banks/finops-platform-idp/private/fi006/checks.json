@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains owner: team-arch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/backstage/arch.yaml",
-    "contains": "owner: team-arch"
+    "regex": "owner:\\s+team\\-arch"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/backstage/arch.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

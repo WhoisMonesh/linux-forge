@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace fw",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-fw.conf",
-    "contains": "namespace fw"
+    "regex": "namespace\\s+fw"
   },
   {
     "id": "drift_fixed",

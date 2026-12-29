@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://images.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-images.conf",
-    "contains": "https://images.corp.internal/"
+    "regex": "https://images\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice cms",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-cms.slice",
-    "contains": "Description=Slice cms"
+    "regex": "Description=Slice\\s+cms"
   },
   {
     "id": "drift_fixed",

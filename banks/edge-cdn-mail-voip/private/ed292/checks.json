@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe gql",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/gql.rules",
-    "contains": "Probe gql"
+    "regex": "Probe\\s+gql"
   },
   {
     "id": "drift_fixed",

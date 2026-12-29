@@ -1,5 +1,7 @@
 # [On-Call Handoff] Non-Root Dockerfile for redis-custom
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Non-Root Dockerfile for redis-custom** (`C013`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/dockerfiles/redis-custom/Dockerfile`

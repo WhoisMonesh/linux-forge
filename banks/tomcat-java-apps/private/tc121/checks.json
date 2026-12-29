@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/accountsDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-accounts/conf/context.xml",
-    "contains": "name=\"jdbc/accountsDS\""
+    "regex": "name=\"jdbc/accountsDS\""
   },
   {
     "id": "drift_fixed",

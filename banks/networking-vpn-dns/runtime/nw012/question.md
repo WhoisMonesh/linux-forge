@@ -1,5 +1,7 @@
 # [Change Request] BIND9 DNS Zone File for bridge.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-6544** requires bringing **`BIND9 DNS Zone File for bridge.internal`** back into baseline compliance.
 
 - **Target config:** `/etc/bind/zones/db.bridge.internal`

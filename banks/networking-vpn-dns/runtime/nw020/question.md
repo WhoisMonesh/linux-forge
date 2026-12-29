@@ -1,5 +1,7 @@
 # [Change Request] BIND9 DNS Zone File for crown.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-5467** requires bringing **`BIND9 DNS Zone File for crown.internal`** back into baseline compliance.
 
 - **Target config:** `/etc/bind/zones/db.crown.internal`

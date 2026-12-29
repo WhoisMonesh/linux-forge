@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: alert_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/alert.yaml",
-    "contains": "name: alert_cluster"
+    "regex": "name:\\s+alert_cluster"
   },
   {
     "id": "drift_fixed",

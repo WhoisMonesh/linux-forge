@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: cart-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/cart.yaml",
-    "contains": "id: cart-up"
+    "regex": "id:\\s+cart\\-up"
   },
   {
     "id": "drift_fixed",

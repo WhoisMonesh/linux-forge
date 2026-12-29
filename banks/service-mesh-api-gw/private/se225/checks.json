@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: flow-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/flow.yaml",
-    "contains": "name: flow-svc"
+    "regex": "name:\\s+flow\\-svc"
   },
   {
     "id": "drift_fixed",

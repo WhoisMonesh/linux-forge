@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: arch-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/arch.yaml",
-    "contains": "name: arch-svc"
+    "regex": "name:\\s+arch\\-svc"
   },
   {
     "id": "drift_fixed",

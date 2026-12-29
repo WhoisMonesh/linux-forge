@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: blob-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/blob.yaml",
-    "contains": "id: blob-up"
+    "regex": "id:\\s+blob\\-up"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Variable: db_allocated_gb (number)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Variable: db_allocated_gb (number)** (`T043`).
 
 - **Host / File:** `/opt/terraform/vars/db_allocated_gb.tf`

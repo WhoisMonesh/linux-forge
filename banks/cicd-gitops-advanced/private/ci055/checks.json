@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_oasis:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/oasis/.gitlab-ci.yml",
-    "contains": "test_oasis:"
+    "regex": "test_oasis:"
   },
   {
     "id": "drift_fixed",

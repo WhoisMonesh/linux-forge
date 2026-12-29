@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains harbor-proxy:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/harbor-proxy/docker-compose.yml",
-    "contains": "harbor-proxy:"
+    "regex": "harbor\\-proxy:"
   },
   {
     "id": "drift_fixed",

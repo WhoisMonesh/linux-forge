@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_gamma:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/gamma/.gitlab-ci.yml",
-    "contains": "test_gamma:"
+    "regex": "test_gamma:"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: pool-hook",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/karpenter/hook.yaml",
-    "contains": "name: pool-hook"
+    "regex": "name:\\s+pool\\-hook"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/karpenter/hook.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

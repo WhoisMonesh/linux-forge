@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9242/inventory",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-inventory.conf",
-    "contains": "127.0.0.1:9242/inventory"
+    "regex": "127\\.0\\.0\\.1:9242/inventory"
   },
   {
     "id": "drift_fixed",

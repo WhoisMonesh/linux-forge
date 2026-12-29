@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `app: arch`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/svc-arch.yaml",
-    "contains": "app: arch"
+    "regex": "app:\\s+arch"
   }
 ]

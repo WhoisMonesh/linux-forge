@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Variable: spot_enabled (bool)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-5636** for **Terraform Variable: spot_enabled (bool)**.
 
 - **Evidence path:** `/opt/terraform/vars/spot_enabled.tf`

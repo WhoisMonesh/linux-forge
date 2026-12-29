@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect map Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/map.yaml",
-    "contains": "Detect map Shell"
+    "regex": "Detect\\s+map\\s+Shell"
   },
   {
     "id": "drift_fixed",

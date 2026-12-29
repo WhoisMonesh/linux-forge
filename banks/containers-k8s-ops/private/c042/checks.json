@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains tempo-otel:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/tempo-otel/docker-compose.yml",
-    "contains": "tempo-otel:"
+    "regex": "tempo\\-otel:"
   },
   {
     "id": "drift_fixed",

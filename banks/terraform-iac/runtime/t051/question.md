@@ -1,5 +1,7 @@
 # [Change Request] Terraform Variable: app_port (number)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-5548** requires bringing **`Terraform Variable: app_port (number)`** back into baseline compliance.
 
 - **Target config:** `/opt/terraform/vars/app_port.tf`

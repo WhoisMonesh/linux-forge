@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe cart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/cart.rules",
-    "contains": "Probe cart"
+    "regex": "Probe\\s+cart"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Resource: aws_sqs_queue.jobs
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_sqs_queue.jobs** (`T027`).
 
 - **Host / File:** `/opt/terraform/resources/aws_sqs_queue_jobs.tf`

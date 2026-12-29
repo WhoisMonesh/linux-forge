@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] K8s Service: catalog-svc
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-6280** for **K8s Service: catalog-svc**.
 
 - **Evidence path:** `/opt/k8s/service-catalog-svc.yaml`

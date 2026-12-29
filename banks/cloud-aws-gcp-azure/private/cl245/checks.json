@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: epsilon-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/epsilon.yaml",
-    "contains": "hostname: epsilon-node"
+    "regex": "hostname:\\s+epsilon\\-node"
   },
   {
     "id": "drift_fixed",

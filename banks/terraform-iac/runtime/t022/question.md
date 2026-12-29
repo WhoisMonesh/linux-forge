@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Resource: aws_iam_role.ci_deploy
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_iam_role.ci_deploy** (`T022`).
 
 - **Host / File:** `/opt/terraform/resources/aws_iam_role_ci_deploy.tf`

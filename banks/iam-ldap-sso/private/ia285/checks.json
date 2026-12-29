@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: fin",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-fin",
-    "contains": "service: fin"
+    "regex": "service:\\s+fin"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [On-Call Handoff] BIND9 DNS Zone File for nimbus.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **BIND9 DNS Zone File for nimbus.internal** (`NW052`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/bind/zones/db.nimbus.internal`

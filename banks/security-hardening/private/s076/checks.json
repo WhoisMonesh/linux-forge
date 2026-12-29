@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/passwd -p wa -k identity",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/identity.rules",
-    "contains": "-w /etc/passwd -p wa -k identity"
+    "regex": "\\-w\\s+/etc/passwd\\s+\\-p\\s+wa\\s+\\-k\\s+identity"
   },
   {
     "id": "drift_fixed",

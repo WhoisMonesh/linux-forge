@@ -75,7 +75,7 @@ func TestCatalogLoadsAll30Banks(t *testing.T) {
 			handsOn += len(b.Questions)
 		}
 	}
-	if total != 7232 || handsOn != 7092 || mcq != 140 {
+	if total != 7242 || handsOn != 7102 || mcq != 140 {
 		t.Fatalf("unexpected counts: total=%d handsOn=%d mcq=%d", total, handsOn, mcq)
 	}
 }

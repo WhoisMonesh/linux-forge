@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: acct",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/acct.yaml",
-    "contains": "team: acct"
+    "regex": "team:\\s+acct"
   },
   {
     "id": "drift_fixed",

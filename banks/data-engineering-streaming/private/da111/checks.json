@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains --name hr-job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/data/spark/run-hr.sh",
-    "contains": "--name hr-job"
+    "regex": "\\-\\-name\\s+hr\\-job"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/data/spark/run-hr.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

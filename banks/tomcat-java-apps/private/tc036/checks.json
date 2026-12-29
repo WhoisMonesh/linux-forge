@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains port=\"8435\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-graphql/conf/server.xml",
-    "contains": "port=\"8435\""
+    "regex": "port=\"8435\""
   },
   {
     "id": "drift_fixed",

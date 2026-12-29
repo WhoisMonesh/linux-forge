@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect fin Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/fin.yaml",
-    "contains": "Detect fin Shell"
+    "regex": "Detect\\s+fin\\s+Shell"
   },
   {
     "id": "drift_fixed",

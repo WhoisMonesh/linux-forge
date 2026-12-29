@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PermitEmptyPasswords no",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/ssh/sshd_config.d/05-empty.conf",
-    "contains": "PermitEmptyPasswords no"
+    "regex": "PermitEmptyPasswords\\s+no"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice map",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-map.slice",
-    "contains": "Description=Slice map"
+    "regex": "Description=Slice\\s+map"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_cloud:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/cloud/.gitlab-ci.yml",
-    "contains": "test_cloud:"
+    "regex": "test_cloud:"
   },
   {
     "id": "drift_fixed",

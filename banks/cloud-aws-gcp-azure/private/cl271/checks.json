@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: glide-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/glide.yaml",
-    "contains": "hostname: glide-node"
+    "regex": "hostname:\\s+glide\\-node"
   },
   {
     "id": "drift_fixed",

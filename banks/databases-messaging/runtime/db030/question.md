@@ -1,5 +1,7 @@
 # [Change Request] PostgreSQL Tuning: flags (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-1921** requires bringing **`PostgreSQL Tuning: flags (postgres)`** back into baseline compliance.
 
 - **Target config:** `/etc/postgresql/16/main/conf.d/flags.conf`

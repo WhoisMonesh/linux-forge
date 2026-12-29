@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains loki-promtail:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/loki-promtail/docker-compose.yml",
-    "contains": "loki-promtail:"
+    "regex": "loki\\-promtail:"
   },
   {
     "id": "drift_fixed",

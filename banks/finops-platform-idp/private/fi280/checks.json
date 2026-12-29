@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: etl",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/etl.yaml",
-    "contains": "team: etl"
+    "regex": "team:\\s+etl"
   },
   {
     "id": "drift_fixed",

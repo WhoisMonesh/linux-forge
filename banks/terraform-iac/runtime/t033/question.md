@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Terraform Resource: azurerm_resource_group.core
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Terraform Resource: azurerm_resource_group.core** (`T033`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/terraform/resources/azurerm_resource_group_core.tf`

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "tls_on",
+    "desc": "tls_disable is false",
+    "kind": "json_key",
+    "points": 4,
+    "path": "/etc/vault.d/vault.json",
+    "key": "tls_disable",
+    "equals": "false"
+  },
+  {
+    "id": "ui_on",
+    "desc": "ui is true",
+    "kind": "json_key",
+    "points": 4,
+    "path": "/etc/vault.d/vault.json",
+    "key": "ui",
+    "equals": "true"
+  },
+  {
+    "id": "mode_640",
+    "desc": "vault.json mode is 0640",
+    "kind": "file_mode",
+    "points": 4,
+    "path": "/etc/vault.d/vault.json",
+    "mode": "0640"
+  }
+]

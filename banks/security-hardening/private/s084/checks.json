@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/sysctl.conf -p wa -k sysctl",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/sysctl.rules",
-    "contains": "-w /etc/sysctl.conf -p wa -k sysctl"
+    "regex": "\\-w\\s+/etc/sysctl\\.conf\\s+\\-p\\s+wa\\s+\\-k\\s+sysctl"
   },
   {
     "id": "drift_fixed",

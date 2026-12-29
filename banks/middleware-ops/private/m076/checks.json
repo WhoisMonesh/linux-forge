@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains www-data soft nofile 65536",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/security/limits.d/www.conf",
-    "contains": "www-data soft nofile 65536"
+    "regex": "www\\-data\\s+soft\\s+nofile\\s+65536"
   },
   {
     "id": "drift_fixed",

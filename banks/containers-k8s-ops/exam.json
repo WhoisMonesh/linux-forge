@@ -596,7 +596,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c012",
@@ -611,7 +645,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c013",
@@ -626,7 +694,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c014",
@@ -641,7 +743,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c015",
@@ -656,7 +792,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c016",
@@ -671,7 +841,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c017",
@@ -686,7 +890,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c018",
@@ -701,7 +939,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c019",
@@ -716,7 +988,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c020",
@@ -731,7 +1037,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c021",
@@ -746,7 +1086,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c022",
@@ -761,7 +1135,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c023",
@@ -776,7 +1184,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c024",
@@ -791,7 +1233,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c025",
@@ -806,7 +1282,41 @@
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c026",
@@ -821,7 +1331,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c027",
@@ -836,7 +1380,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c028",
@@ -851,7 +1429,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c029",
@@ -866,7 +1478,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c030",
@@ -881,7 +1527,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c031",
@@ -896,7 +1576,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c032",
@@ -911,7 +1625,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c033",
@@ -926,7 +1674,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c034",
@@ -941,7 +1723,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c035",
@@ -956,7 +1772,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c036",
@@ -971,7 +1821,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c037",
@@ -986,7 +1870,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c038",
@@ -1001,7 +1919,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c039",
@@ -1016,7 +1968,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c040",
@@ -1031,7 +2017,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c041",
@@ -1046,7 +2066,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c042",
@@ -1061,7 +2115,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c043",
@@ -1076,7 +2164,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c044",
@@ -1091,7 +2213,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c045",
@@ -1106,7 +2262,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c046",
@@ -1121,7 +2311,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c047",
@@ -1136,7 +2360,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c048",
@@ -1151,7 +2409,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c049",
@@ -1166,7 +2458,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c050",
@@ -1181,7 +2507,41 @@
           "url": "https://docs.docker.com/compose/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c051",
@@ -1196,7 +2556,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c052",
@@ -1211,7 +2605,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c053",
@@ -1226,7 +2654,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c054",
@@ -1241,7 +2703,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c055",
@@ -1256,7 +2752,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c056",
@@ -1271,7 +2801,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c057",
@@ -1286,7 +2850,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c058",
@@ -1301,7 +2899,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c059",
@@ -1316,7 +2948,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c060",
@@ -1331,7 +2997,41 @@
           "url": "https://kubernetes.io/docs/home/"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "c061",

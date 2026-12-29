@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] PostgreSQL Tuning: geo (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-7595** for **PostgreSQL Tuning: geo (postgres)**.
 
 - **Evidence path:** `/etc/postgresql/16/main/conf.d/geo.conf`

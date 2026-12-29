@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: grpc-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/grpc.yaml",
-    "contains": "id: grpc-up"
+    "regex": "id:\\s+grpc\\-up"
   },
   {
     "id": "drift_fixed",

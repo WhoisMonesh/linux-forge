@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: batch-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/batch.yaml",
-    "contains": "id: batch-up"
+    "regex": "id:\\s+batch\\-up"
   },
   {
     "id": "drift_fixed",

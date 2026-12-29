@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: cobalt-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/cobalt.yaml",
-    "contains": "hostname: cobalt-node"
+    "regex": "hostname:\\s+cobalt\\-node"
   },
   {
     "id": "drift_fixed",

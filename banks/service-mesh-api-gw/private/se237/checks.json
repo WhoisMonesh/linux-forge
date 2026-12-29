@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: idx-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/idx.yaml",
-    "contains": "name: idx-svc"
+    "regex": "name:\\s+idx\\-svc"
   },
   {
     "id": "drift_fixed",

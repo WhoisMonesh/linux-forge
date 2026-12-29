@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains mongo-express:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/mongo-express/docker-compose.yml",
-    "contains": "mongo-express:"
+    "regex": "mongo\\-express:"
   },
   {
     "id": "drift_fixed",

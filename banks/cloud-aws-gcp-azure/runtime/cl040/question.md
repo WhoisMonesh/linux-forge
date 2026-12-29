@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] AWS IAM Least-Privilege Policy for kite
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-1750** for **AWS IAM Least-Privilege Policy for kite**.
 
 - **Evidence path:** `/opt/cloud/aws/iam/kite.json`

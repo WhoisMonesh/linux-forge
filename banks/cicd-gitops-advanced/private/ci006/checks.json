@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_zeta:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/zeta/.gitlab-ci.yml",
-    "contains": "test_zeta:"
+    "regex": "test_zeta:"
   },
   {
     "id": "drift_fixed",

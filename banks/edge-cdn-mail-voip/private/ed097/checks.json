@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace fed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-fed.conf",
-    "contains": "namespace fed"
+    "regex": "namespace\\s+fed"
   },
   {
     "id": "drift_fixed",

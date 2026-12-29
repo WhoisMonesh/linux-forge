@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains core.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/core.corefile",
-    "contains": "core.local:53"
+    "regex": "core\\.local:53"
   },
   {
     "id": "drift_fixed",

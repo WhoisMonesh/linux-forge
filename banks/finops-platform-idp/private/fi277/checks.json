@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: dns",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/dns.yaml",
-    "contains": "team: dns"
+    "regex": "team:\\s+dns"
   },
   {
     "id": "drift_fixed",

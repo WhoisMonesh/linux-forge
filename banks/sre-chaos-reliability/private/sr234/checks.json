@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: hook",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/hook.md",
-    "contains": "Runbook: hook"
+    "regex": "Runbook:\\s+hook"
   },
   {
     "id": "drift_fixed",

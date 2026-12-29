@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `SSLEngine on`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/etc/apache2/sites-enabled/fixssl-assets.conf",
-    "contains": "SSLEngine on"
+    "regex": "SSLEngine\\s+on"
   }
 ]

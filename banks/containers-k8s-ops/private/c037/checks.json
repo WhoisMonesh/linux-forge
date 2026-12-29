@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains jenkins-agent:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/jenkins-agent/docker-compose.yml",
-    "contains": "jenkins-agent:"
+    "regex": "jenkins\\-agent:"
   },
   {
     "id": "drift_fixed",

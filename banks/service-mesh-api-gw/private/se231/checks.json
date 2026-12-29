@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: grpc-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/grpc.yaml",
-    "contains": "name: grpc-svc"
+    "regex": "name:\\s+grpc\\-svc"
   },
   {
     "id": "drift_fixed",

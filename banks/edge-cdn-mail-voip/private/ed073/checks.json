@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace bill",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-bill.conf",
-    "contains": "namespace bill"
+    "regex": "namespace\\s+bill"
   },
   {
     "id": "drift_fixed",

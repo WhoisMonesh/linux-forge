@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe crm",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/crm.rules",
-    "contains": "Probe crm"
+    "regex": "Probe\\s+crm"
   },
   {
     "id": "drift_fixed",

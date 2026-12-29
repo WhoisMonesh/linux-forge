@@ -1,0 +1,27 @@
+[
+  {
+    "id": "dns_a",
+    "desc": "api A record points to 10.20.30.40",
+    "kind": "regex_match",
+    "points": 5,
+    "path": "/etc/bind/zones/db.corp.internal",
+    "regex": "api\\s+IN\\s+A\\s+10\\.20\\.30\\.40"
+  },
+  {
+    "id": "dns_gone",
+    "desc": "Bad 192.0.2.99 removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/bind/zones/db.corp.internal",
+    "contains": "192.0.2.99",
+    "absent": true
+  },
+  {
+    "id": "rec_yes",
+    "desc": "recursion yes; enabled",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/bind/named.conf.options",
+    "regex": "recursion\\s+yes;"
+  }
+]

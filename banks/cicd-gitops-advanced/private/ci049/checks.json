@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_mesh:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/mesh/.gitlab-ci.yml",
-    "contains": "test_mesh:"
+    "regex": "test_mesh:"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice mesh",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-mesh.slice",
-    "contains": "Description=Slice mesh"
+    "regex": "Description=Slice\\s+mesh"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # OPA Admission Policy: bus (opa)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Compliance scan reported a policy violation on **`OPA Admission Policy: bus (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/bus.rego`**.
 
 **Requirements:**

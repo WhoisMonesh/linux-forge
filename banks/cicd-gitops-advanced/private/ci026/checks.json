@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_fiber:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/fiber/.gitlab-ci.yml",
-    "contains": "test_fiber:"
+    "regex": "test_fiber:"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [SEV-2 Alert] PostgreSQL Tuning: cms (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **PostgreSQL Tuning: cms (postgres)** (`DB016`) after a routine config audit.
 
 - **Affected file:** `/etc/postgresql/16/main/conf.d/cms.conf`

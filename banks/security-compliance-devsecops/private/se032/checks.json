@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package etl.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/etl.rego",
-    "contains": "package etl.authz"
+    "regex": "package\\s+etl\\.authz"
   },
   {
     "id": "drift_fixed",

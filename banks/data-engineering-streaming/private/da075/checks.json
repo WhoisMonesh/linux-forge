@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains --name boot-job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/data/spark/run-boot.sh",
-    "contains": "--name boot-job"
+    "regex": "\\-\\-name\\s+boot\\-job"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/data/spark/run-boot.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

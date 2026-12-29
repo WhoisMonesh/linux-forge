@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains pg-pgadmin:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/pg-pgadmin/docker-compose.yml",
-    "contains": "pg-pgadmin:"
+    "regex": "pg\\-pgadmin:"
   },
   {
     "id": "drift_fixed",

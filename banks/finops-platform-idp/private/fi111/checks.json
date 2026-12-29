@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: hr-db",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/crossplane/hr.yaml",
-    "contains": "name: hr-db"
+    "regex": "name:\\s+hr\\-db"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/crossplane/hr.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

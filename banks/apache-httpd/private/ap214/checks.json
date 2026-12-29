@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://gateway.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-gateway.conf",
-    "contains": "https://gateway.corp.internal/"
+    "regex": "https://gateway\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

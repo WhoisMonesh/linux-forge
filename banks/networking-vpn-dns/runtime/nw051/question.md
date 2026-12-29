@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] BIND9 DNS Zone File for nexus.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-8743** for **BIND9 DNS Zone File for nexus.internal**.
 
 - **Evidence path:** `/etc/bind/zones/db.nexus.internal`

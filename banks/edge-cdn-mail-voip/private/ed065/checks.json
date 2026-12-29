@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace alert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-alert.conf",
-    "contains": "namespace alert"
+    "regex": "namespace\\s+alert"
   },
   {
     "id": "drift_fixed",

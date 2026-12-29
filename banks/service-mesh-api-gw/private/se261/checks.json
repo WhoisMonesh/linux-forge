@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: boot-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/boot.yaml",
-    "contains": "id: boot-up"
+    "regex": "id:\\s+boot\\-up"
   },
   {
     "id": "drift_fixed",

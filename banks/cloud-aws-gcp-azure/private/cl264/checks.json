@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: ember-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/ember.yaml",
-    "contains": "hostname: ember-node"
+    "regex": "hostname:\\s+ember\\-node"
   },
   {
     "id": "drift_fixed",

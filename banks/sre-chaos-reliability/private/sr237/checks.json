@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: idx",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/idx.md",
-    "contains": "Runbook: idx"
+    "regex": "Runbook:\\s+idx"
   },
   {
     "id": "drift_fixed",

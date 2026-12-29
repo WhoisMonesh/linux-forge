@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/chatDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-chat/conf/context.xml",
-    "contains": "name=\"jdbc/chatDS\""
+    "regex": "name=\"jdbc/chatDS\""
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains bantime = 86400",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/fail2ban/jail.d/recidive.local",
-    "contains": "bantime = 86400"
+    "regex": "bantime\\s+=\\s+86400"
   },
   {
     "id": "drift_fixed",

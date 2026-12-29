@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains --name auto-job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/data/spark/run-auto.sh",
-    "contains": "--name auto-job"
+    "regex": "\\-\\-name\\s+auto\\-job"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/data/spark/run-auto.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

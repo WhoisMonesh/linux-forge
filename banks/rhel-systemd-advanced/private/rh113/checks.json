@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/idx",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-idx.path",
-    "contains": "PathChanged=/opt/watch/idx"
+    "regex": "PathChanged=/opt/watch/idx"
   },
   {
     "id": "drift_fixed",

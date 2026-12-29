@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: img-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/img.yaml",
-    "contains": "name: img-svc"
+    "regex": "name:\\s+img\\-svc"
   },
   {
     "id": "drift_fixed",

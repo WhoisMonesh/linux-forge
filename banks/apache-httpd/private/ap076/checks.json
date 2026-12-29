@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9215/cms",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-cms.conf",
-    "contains": "127.0.0.1:9215/cms"
+    "regex": "127\\.0\\.0\\.1:9215/cms"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: calc-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/calc.yaml",
-    "contains": "name: calc-svc"
+    "regex": "name:\\s+calc\\-svc"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains set -euo pipefail",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/usr/local/bin/env-guard.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   },
   {
     "id": "exec",

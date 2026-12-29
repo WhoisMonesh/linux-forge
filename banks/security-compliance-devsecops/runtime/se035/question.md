@@ -1,5 +1,7 @@
 # OPA Admission Policy: fed (opa)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Compliance scan reported a policy violation on **`OPA Admission Policy: fed (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/fed.rego`**.
 
 **Requirements:**

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains owner: team-img",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/backstage/img.yaml",
-    "contains": "owner: team-img"
+    "regex": "owner:\\s+team\\-img"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/backstage/img.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

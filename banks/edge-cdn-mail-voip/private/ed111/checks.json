@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace hr",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-hr.conf",
-    "contains": "namespace hr"
+    "regex": "namespace\\s+hr"
   },
   {
     "id": "drift_fixed",

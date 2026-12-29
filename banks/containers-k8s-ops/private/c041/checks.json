@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains traefik-whoami:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/traefik-whoami/docker-compose.yml",
-    "contains": "traefik-whoami:"
+    "regex": "traefik\\-whoami:"
   },
   {
     "id": "drift_fixed",

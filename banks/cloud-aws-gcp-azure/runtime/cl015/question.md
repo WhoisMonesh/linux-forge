@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] AWS IAM Least-Privilege Policy for cipher
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-6904** for **AWS IAM Least-Privilege Policy for cipher**.
 
 - **Evidence path:** `/opt/cloud/aws/iam/cipher.json`

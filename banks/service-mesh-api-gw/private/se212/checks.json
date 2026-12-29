@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: cron-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/cron.yaml",
-    "contains": "name: cron-svc"
+    "regex": "name:\\s+cron\\-svc"
   },
   {
     "id": "drift_fixed",

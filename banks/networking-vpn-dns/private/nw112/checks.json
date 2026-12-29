@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains nimbus.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/nimbus.corefile",
-    "contains": "nimbus.local:53"
+    "regex": "nimbus\\.local:53"
   },
   {
     "id": "drift_fixed",

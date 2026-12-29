@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/group -p wa -k group",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/group.rules",
-    "contains": "-w /etc/group -p wa -k group"
+    "regex": "\\-w\\s+/etc/group\\s+\\-p\\s+wa\\s+\\-k\\s+group"
   },
   {
     "id": "drift_fixed",

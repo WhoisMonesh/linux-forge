@@ -1,0 +1,26 @@
+[
+  {
+    "id": "evict",
+    "desc": "maxmemory-policy allkeys-lru",
+    "kind": "regex_match",
+    "points": 5,
+    "path": "/etc/redis/redis.conf",
+    "regex": "maxmemory-policy\\s+allkeys-lru"
+  },
+  {
+    "id": "bind_lo",
+    "desc": "Redis bound to 127.0.0.1",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/redis/redis.conf",
+    "regex": "bind\\s+127\\.0\\.0\\.1"
+  },
+  {
+    "id": "overcommit",
+    "desc": "vm.overcommit_memory=1",
+    "kind": "sysctl_value",
+    "points": 3,
+    "key": "vm.overcommit_memory",
+    "equals": "1"
+  }
+]

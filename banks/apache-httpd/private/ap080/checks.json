@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9219/data",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-data.conf",
-    "contains": "127.0.0.1:9219/data"
+    "regex": "127\\.0\\.0\\.1:9219/data"
   },
   {
     "id": "drift_fixed",

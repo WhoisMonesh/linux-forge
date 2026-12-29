@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://booking.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-booking.conf",
-    "contains": "https://booking.corp.internal/"
+    "regex": "https://booking\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

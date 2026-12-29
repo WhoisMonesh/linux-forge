@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: iam",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/iam.md",
-    "contains": "Runbook: iam"
+    "regex": "Runbook:\\s+iam"
   },
   {
     "id": "drift_fixed",

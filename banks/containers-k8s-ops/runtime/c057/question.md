@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] K8s Service: payments-svc
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-5147** for **K8s Service: payments-svc**.
 
 - **Evidence path:** `/opt/k8s/service-payments-svc.yaml`

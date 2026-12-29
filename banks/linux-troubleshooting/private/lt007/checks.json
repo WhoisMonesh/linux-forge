@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `PermitRootLogin no`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/etc/ssh/sshd_config.d/fix-auth.conf",
-    "contains": "PermitRootLogin no"
+    "regex": "PermitRootLogin\\s+no"
   }
 ]

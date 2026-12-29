@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: crown-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/crown.yaml",
-    "contains": "hostname: crown-node"
+    "regex": "hostname:\\s+crown\\-node"
   },
   {
     "id": "drift_fixed",

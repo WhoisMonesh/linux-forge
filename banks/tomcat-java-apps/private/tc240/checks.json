@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-partner\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-partner/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-partner\""
+    "regex": "username=\"deploy\\-partner\""
   },
   {
     "id": "mode",

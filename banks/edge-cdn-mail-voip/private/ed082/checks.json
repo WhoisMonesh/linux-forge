@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace chat",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-chat.conf",
-    "contains": "namespace chat"
+    "regex": "namespace\\s+chat"
   },
   {
     "id": "drift_fixed",

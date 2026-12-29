@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace bus",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-bus.conf",
-    "contains": "namespace bus"
+    "regex": "namespace\\s+bus"
   },
   {
     "id": "drift_fixed",

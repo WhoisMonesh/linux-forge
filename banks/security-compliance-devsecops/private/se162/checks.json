@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect flag Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/flag.yaml",
-    "contains": "Detect flag Shell"
+    "regex": "Detect\\s+flag\\s+Shell"
   },
   {
     "id": "drift_fixed",

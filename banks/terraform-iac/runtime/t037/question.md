@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Terraform Variable: instance_type (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Terraform Variable: instance_type (string)** (`T037`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/terraform/vars/instance_type.tf`

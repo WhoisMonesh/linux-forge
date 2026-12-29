@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: enforce-mesh",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/kyverno/mesh.yaml",
-    "contains": "name: enforce-mesh"
+    "regex": "name:\\s+enforce\\-mesh"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/devsec/kyverno/mesh.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

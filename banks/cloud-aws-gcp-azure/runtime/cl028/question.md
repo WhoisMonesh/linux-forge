@@ -1,5 +1,7 @@
 # [On-Call Handoff] AWS IAM Least-Privilege Policy for forge
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **AWS IAM Least-Privilege Policy for forge** (`CL028`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/cloud/aws/iam/forge.json`

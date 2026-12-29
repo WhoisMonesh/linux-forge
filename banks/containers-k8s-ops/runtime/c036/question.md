@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Compose Stack Definition: harbor-proxy
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Compose Stack Definition: harbor-proxy** (`C036`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/compose/harbor-proxy/docker-compose.yml`

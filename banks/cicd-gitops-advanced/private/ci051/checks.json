@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_nexus:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/nexus/.gitlab-ci.yml",
-    "contains": "test_nexus:"
+    "regex": "test_nexus:"
   },
   {
     "id": "drift_fixed",

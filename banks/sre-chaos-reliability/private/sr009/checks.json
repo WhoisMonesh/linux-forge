@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kill-bak",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/chaos/pod/bak.yaml",
-    "contains": "name: kill-bak"
+    "regex": "name:\\s+kill\\-bak"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/chaos/pod/bak.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

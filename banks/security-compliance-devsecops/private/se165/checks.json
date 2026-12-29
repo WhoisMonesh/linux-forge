@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect fw Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/fw.yaml",
-    "contains": "Detect fw Shell"
+    "regex": "Detect\\s+fw\\s+Shell"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: acct",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-acct",
-    "contains": "service: acct"
+    "regex": "service:\\s+acct"
   },
   {
     "id": "drift_fixed",

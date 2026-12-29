@@ -1,5 +1,7 @@
 # [Change Request] PostgreSQL Tuning: jobs (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-3410** requires bringing **`PostgreSQL Tuning: jobs (postgres)`** back into baseline compliance.
 
 - **Target config:** `/etc/postgresql/16/main/conf.d/jobs.conf`

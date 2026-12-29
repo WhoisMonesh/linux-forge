@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Game Day: cert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/gameday/cert.md",
-    "contains": "Game Day: cert"
+    "regex": "Game\\s+Day:\\s+cert"
   },
   {
     "id": "drift_fixed",

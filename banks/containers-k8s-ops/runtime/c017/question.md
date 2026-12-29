@@ -1,5 +1,7 @@
 # Non-Root Dockerfile for haproxy-lb
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Traffic monitoring reported degraded or misrouted responses for **`Non-Root Dockerfile for haproxy-lb`**. A full configuration file is already staged at **`/opt/dockerfiles/haproxy-lb/Dockerfile`**.
 
 **Requirements:**

@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Variable: redis_node_type (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-7414** for **Terraform Variable: redis_node_type (string)**.
 
 - **Evidence path:** `/opt/terraform/vars/redis_node_type.tf`

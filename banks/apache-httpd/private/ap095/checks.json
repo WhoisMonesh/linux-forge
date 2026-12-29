@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9234/geo",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-geo.conf",
-    "contains": "127.0.0.1:9234/geo"
+    "regex": "127\\.0\\.0\\.1:9234/geo"
   },
   {
     "id": "drift_fixed",

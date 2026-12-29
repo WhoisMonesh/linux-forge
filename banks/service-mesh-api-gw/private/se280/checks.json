@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: etl-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/etl.yaml",
-    "contains": "id: etl-up"
+    "regex": "id:\\s+etl\\-up"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: cart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/cart.md",
-    "contains": "Runbook: cart"
+    "regex": "Runbook:\\s+cart"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package gql.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/gql.rego",
-    "contains": "package gql.authz"
+    "regex": "package\\s+gql\\.authz"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [On-Call Handoff] PostgreSQL Tuning: erp (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **PostgreSQL Tuning: erp (postgres)** (`DB024`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/postgresql/16/main/conf.d/erp.conf`

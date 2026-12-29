@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9211/catalog",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-catalog.conf",
-    "contains": "127.0.0.1:9211/catalog"
+    "regex": "127\\.0\\.0\\.1:9211/catalog"
   },
   {
     "id": "drift_fixed",

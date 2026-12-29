@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9203/api",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-api.conf",
-    "contains": "127.0.0.1:9203/api"
+    "regex": "127\\.0\\.0\\.1:9203/api"
   },
   {
     "id": "drift_fixed",

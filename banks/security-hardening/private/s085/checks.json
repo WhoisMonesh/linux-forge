@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/pam.d/ -p wa -k pam",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/pam.rules",
-    "contains": "-w /etc/pam.d/ -p wa -k pam"
+    "regex": "\\-w\\s+/etc/pam\\.d/\\s+\\-p\\s+wa\\s+\\-k\\s+pam"
   },
   {
     "id": "drift_fixed",

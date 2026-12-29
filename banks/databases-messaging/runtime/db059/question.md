@@ -1,5 +1,7 @@
 # [SEV-2 Alert] MySQL/MariaDB Tuning: blog (mysql)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **MySQL/MariaDB Tuning: blog (mysql)** (`DB059`) after a routine config audit.
 
 - **Affected file:** `/etc/mysql/mysql.conf.d/blog.cnf`

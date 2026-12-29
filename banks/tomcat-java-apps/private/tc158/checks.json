@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/helpdeskDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-helpdesk/conf/context.xml",
-    "contains": "name=\"jdbc/helpdeskDS\""
+    "regex": "name=\"jdbc/helpdeskDS\""
   },
   {
     "id": "drift_fixed",

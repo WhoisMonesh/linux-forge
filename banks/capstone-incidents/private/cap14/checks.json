@@ -1,0 +1,35 @@
+[
+  {
+    "id": "rot_14",
+    "desc": "rotate 14 set",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/logrotate.d/webapp",
+    "regex": "rotate\\s+14"
+  },
+  {
+    "id": "comp_on",
+    "desc": "compress enabled",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/logrotate.d/webapp",
+    "contains": "compress"
+  },
+  {
+    "id": "nocomp_gone",
+    "desc": "nocompress removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/logrotate.d/webapp",
+    "contains": "nocompress",
+    "absent": true
+  },
+  {
+    "id": "fstab_rw",
+    "desc": "/srv/data uses defaults,noatime",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/fstab",
+    "contains": "defaults,noatime"
+  }
+]

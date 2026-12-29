@@ -1,5 +1,7 @@
 # [On-Call Handoff] PostgreSQL Tuning: data (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **PostgreSQL Tuning: data (postgres)** (`DB020`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/postgresql/16/main/conf.d/data.conf`

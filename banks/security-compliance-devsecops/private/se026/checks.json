@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package cron.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/cron.rego",
-    "contains": "package cron.authz"
+    "regex": "package\\s+cron\\.authz"
   },
   {
     "id": "drift_fixed",

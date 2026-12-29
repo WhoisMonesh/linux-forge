@@ -1,5 +1,7 @@
 # [SEV-2 Alert] Terraform Variable: cost_center (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **Terraform Variable: cost_center (string)** (`T049`) after a routine config audit.
 
 - **Affected file:** `/opt/terraform/vars/cost_center.tf`

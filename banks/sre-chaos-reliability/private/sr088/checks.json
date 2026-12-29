@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/cron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/cron.js",
-    "contains": "http://localhost/cron"
+    "regex": "http://localhost/cron"
   },
   {
     "id": "drift_fixed",

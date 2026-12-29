@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Resource: aws_cloudwatch_log_group.app
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_cloudwatch_log_group.app** (`T024`).
 
 - **Host / File:** `/opt/terraform/resources/aws_cloudwatch_log_group_app.tf`

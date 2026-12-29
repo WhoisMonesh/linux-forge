@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Resource: aws_ecr_repository.api
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-4853** for **Terraform Resource: aws_ecr_repository.api**.
 
 - **Evidence path:** `/opt/terraform/resources/aws_ecr_repository_api.tf`

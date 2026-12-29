@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe kiosk",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/kiosk.rules",
-    "contains": "Probe kiosk"
+    "regex": "Probe\\s+kiosk"
   },
   {
     "id": "drift_fixed",

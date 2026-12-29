@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package chat.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/chat.rego",
-    "contains": "package chat.authz"
+    "regex": "package\\s+chat\\.authz"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-graphql\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-graphql/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-graphql\""
+    "regex": "username=\"deploy\\-graphql\""
   },
   {
     "id": "mode",

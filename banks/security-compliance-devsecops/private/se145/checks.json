@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect ci Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/ci.yaml",
-    "contains": "Detect ci Shell"
+    "regex": "Detect\\s+ci\\s+Shell"
   },
   {
     "id": "drift_fixed",

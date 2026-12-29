@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: echo-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/echo.yaml",
-    "contains": "hostname: echo-node"
+    "regex": "hostname:\\s+echo\\-node"
   },
   {
     "id": "drift_fixed",

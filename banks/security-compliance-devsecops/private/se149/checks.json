@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect crm Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/crm.yaml",
-    "contains": "Detect crm Shell"
+    "regex": "Detect\\s+crm\\s+Shell"
   },
   {
     "id": "drift_fixed",

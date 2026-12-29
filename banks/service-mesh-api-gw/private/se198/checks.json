@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: blob-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/blob.yaml",
-    "contains": "name: blob-svc"
+    "regex": "name:\\s+blob\\-svc"
   },
   {
     "id": "drift_fixed",

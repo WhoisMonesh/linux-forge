@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_lens:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/lens/.gitlab-ci.yml",
-    "contains": "test_lens:"
+    "regex": "test_lens:"
   },
   {
     "id": "drift_fixed",

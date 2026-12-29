@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: grpc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/grpc.md",
-    "contains": "Runbook: grpc"
+    "regex": "Runbook:\\s+grpc"
   },
   {
     "id": "drift_fixed",

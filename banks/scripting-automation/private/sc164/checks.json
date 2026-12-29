@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains grep -i error /var/log/syslog",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/scripts/logscan/lens.sh",
-    "contains": "grep -i error /var/log/syslog"
+    "regex": "grep\\s+\\-i\\s+error\\s+/var/log/syslog"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/scripts/logscan/lens.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

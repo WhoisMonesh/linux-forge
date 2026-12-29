@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains AllowAgentForwarding no",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/ssh/sshd_config.d/04-agentfwd.conf",
-    "contains": "AllowAgentForwarding no"
+    "regex": "AllowAgentForwarding\\s+no"
   },
   {
     "id": "drift_fixed",

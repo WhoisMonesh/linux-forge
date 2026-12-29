@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: mesh-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/mesh.yaml",
-    "contains": "id: mesh-up"
+    "regex": "id:\\s+mesh\\-up"
   },
   {
     "id": "drift_fixed",

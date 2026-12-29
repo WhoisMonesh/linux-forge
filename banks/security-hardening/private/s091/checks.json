@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains maxretry = 3",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/fail2ban/jail.d/sshd.local",
-    "contains": "maxretry = 3"
+    "regex": "maxretry\\s+=\\s+3"
   },
   {
     "id": "drift_fixed",

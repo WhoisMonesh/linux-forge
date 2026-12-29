@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Variable: vpc_cidr (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Variable: vpc_cidr (string)** (`T035`).
 
 - **Host / File:** `/opt/terraform/vars/vpc_cidr.tf`

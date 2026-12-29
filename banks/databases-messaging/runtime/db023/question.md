@@ -1,5 +1,7 @@
 # [Change Request] PostgreSQL Tuning: email (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-7235** requires bringing **`PostgreSQL Tuning: email (postgres)`** back into baseline compliance.
 
 - **Target config:** `/etc/postgresql/16/main/conf.d/email.conf`

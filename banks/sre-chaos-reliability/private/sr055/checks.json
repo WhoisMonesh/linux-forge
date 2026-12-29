@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kill-job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/chaos/pod/job.yaml",
-    "contains": "name: kill-job"
+    "regex": "name:\\s+kill\\-job"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/chaos/pod/job.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

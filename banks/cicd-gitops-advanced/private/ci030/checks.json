@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_fusion:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/fusion/.gitlab-ci.yml",
-    "contains": "test_fusion:"
+    "regex": "test_fusion:"
   },
   {
     "id": "drift_fixed",

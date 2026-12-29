@@ -22,7 +22,7 @@ Write-Host @'
  |_|_|_| |_|\__,_/_/\_\    |_|  \___/|_|  \__, |\___|
                                           |___/      
 '@ -ForegroundColor Green
-Write-Host "  Automated Installer (Windows)  |  7,222 Unique Labs · 30 Tracks · 7 Roadmaps" -ForegroundColor White
+Write-Host "  Automated Installer (Windows)  |  7,242 Unique Labs · 31 Tracks · 7 Roadmaps" -ForegroundColor White
 Write-Host "  https://github.com/WhoisMonesh/linux-forge`n" -ForegroundColor DarkGray
 
 function Step([string]$Msg) { Write-Host "==> $Msg" -ForegroundColor Cyan }
@@ -126,7 +126,7 @@ if ($Runtime) {
   Install-OptionalRuntime $Runtime
 } elseif (-not $DryRun) {
   Write-Host "`n  Choose execution runtime:" -ForegroundColor White
-  Write-Host "    1) Built-in Root Sandbox  (Recommended — instant, zero Docker, all 7,222 labs)" -ForegroundColor Green
+  Write-Host "    1) Built-in Root Sandbox  (Recommended — instant, zero Docker, all 7,242 labs)" -ForegroundColor Green
   Write-Host "    2) + Docker Desktop       (Optional real Ubuntu 24.04 container)"
   Write-Host "    3) + Rancher Desktop      (Optional open-source container engine)"
   Write-Host "    4) + Podman Desktop       (Optional daemonless container engine)"
@@ -168,7 +168,7 @@ if (-not $DryRun) {
   Push-Location $InstallDir
   try {
     if ((Get-Command python -ErrorAction SilentlyContinue) -and (Test-Path "scripts\validate_banks.py")) {
-      Step "Validating all 7,222 labs & uniqueness"
+      Step "Validating all 7,242 labs & uniqueness"
       python scripts\validate_banks.py
     }
     Step "Building lf-server.exe (zero external Go deps) & React + xterm.js UI"

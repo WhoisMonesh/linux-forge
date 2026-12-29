@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: dns_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/dns.yaml",
-    "contains": "name: dns_cluster"
+    "regex": "name:\\s+dns_cluster"
   },
   {
     "id": "drift_fixed",

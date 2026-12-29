@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/etc/ldap/ldif/bak.ldif",
-    "contains": "version: 1"
+    "regex": "version:\\s+1"
   }
 ]

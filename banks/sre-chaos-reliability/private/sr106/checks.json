@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/gql",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/gql.js",
-    "contains": "http://localhost/gql"
+    "regex": "http://localhost/gql"
   },
   {
     "id": "drift_fixed",

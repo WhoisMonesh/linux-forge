@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_glide:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/glide/.gitlab-ci.yml",
-    "contains": "test_glide:"
+    "regex": "test_glide:"
   },
   {
     "id": "drift_fixed",

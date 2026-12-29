@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] BIND9 DNS Zone File for matrix.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **BIND9 DNS Zone File for matrix.internal** (`NW046`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/etc/bind/zones/db.matrix.internal`

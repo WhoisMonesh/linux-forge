@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/imagesDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-images/conf/context.xml",
-    "contains": "name=\"jdbc/imagesDS\""
+    "regex": "name=\"jdbc/imagesDS\""
   },
   {
     "id": "drift_fixed",

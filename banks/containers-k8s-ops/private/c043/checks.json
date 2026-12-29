@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains jaeger-all:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/jaeger-all/docker-compose.yml",
-    "contains": "jaeger-all:"
+    "regex": "jaeger\\-all:"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/arch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/arch.js",
-    "contains": "http://localhost/arch"
+    "regex": "http://localhost/arch"
   },
   {
     "id": "drift_fixed",

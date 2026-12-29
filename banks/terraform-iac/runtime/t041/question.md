@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Variable: enable_https (bool)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Variable: enable_https (bool)** (`T041`).
 
 - **Host / File:** `/opt/terraform/vars/enable_https.tf`

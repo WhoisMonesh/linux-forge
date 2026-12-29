@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace grpc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-grpc.conf",
-    "contains": "namespace grpc"
+    "regex": "namespace\\s+grpc"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace bak",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-bak.conf",
-    "contains": "namespace bak"
+    "regex": "namespace\\s+bak"
   },
   {
     "id": "drift_fixed",

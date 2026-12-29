@@ -1,5 +1,7 @@
 # [Change Request] BIND9 DNS Zone File for edge.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-8247** requires bringing **`BIND9 DNS Zone File for edge.internal`** back into baseline compliance.
 
 - **Target config:** `/etc/bind/zones/db.edge.internal`

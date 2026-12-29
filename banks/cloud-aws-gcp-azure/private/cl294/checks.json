@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: nova-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/nova.yaml",
-    "contains": "hostname: nova-node"
+    "regex": "hostname:\\s+nova\\-node"
   },
   {
     "id": "drift_fixed",

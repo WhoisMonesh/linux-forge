@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/job.rules",
-    "contains": "Probe job"
+    "regex": "Probe\\s+job"
   },
   {
     "id": "drift_fixed",

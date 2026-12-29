@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `app: fed`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/svc-fed.yaml",
-    "contains": "app: fed"
+    "regex": "app:\\s+fed"
   }
 ]

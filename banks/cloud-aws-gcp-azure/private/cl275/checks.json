@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: horizon-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/horizon.yaml",
-    "contains": "hostname: horizon-node"
+    "regex": "hostname:\\s+horizon\\-node"
   },
   {
     "id": "drift_fixed",

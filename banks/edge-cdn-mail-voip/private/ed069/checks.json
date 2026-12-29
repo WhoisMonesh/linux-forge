@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace auth",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-auth.conf",
-    "contains": "namespace auth"
+    "regex": "namespace\\s+auth"
   },
   {
     "id": "drift_fixed",

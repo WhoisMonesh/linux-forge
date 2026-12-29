@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: pool-edge",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/karpenter/edge.yaml",
-    "contains": "name: pool-edge"
+    "regex": "name:\\s+pool\\-edge"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/karpenter/edge.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

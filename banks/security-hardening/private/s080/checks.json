@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/sudoers.d/ -p wa -k scope",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/sudoers-d.rules",
-    "contains": "-w /etc/sudoers.d/ -p wa -k scope"
+    "regex": "\\-w\\s+/etc/sudoers\\.d/\\s+\\-p\\s+wa\\s+\\-k\\s+scope"
   },
   {
     "id": "drift_fixed",

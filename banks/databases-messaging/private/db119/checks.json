@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains bind 127.0.0.1",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/redis/conf.d/dashboard.conf",
-    "contains": "bind 127.0.0.1"
+    "regex": "bind\\s+127\\.0\\.0\\.1"
   },
   {
     "id": "drift_fixed",

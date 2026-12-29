@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: beacon-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/beacon.yaml",
-    "contains": "hostname: beacon-node"
+    "regex": "hostname:\\s+beacon\\-node"
   },
   {
     "id": "drift_fixed",

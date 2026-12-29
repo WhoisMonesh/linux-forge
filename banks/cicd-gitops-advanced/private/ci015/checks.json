@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_cipher:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/cipher/.gitlab-ci.yml",
-    "contains": "test_cipher:"
+    "regex": "test_cipher:"
   },
   {
     "id": "drift_fixed",

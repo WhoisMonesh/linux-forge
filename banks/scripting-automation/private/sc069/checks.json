@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains tar -czf /var/backups/apex.tar.gz /etc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/scripts/backup/apex.sh",
-    "contains": "tar -czf /var/backups/apex.tar.gz /etc"
+    "regex": "tar\\s+\\-czf\\s+/var/backups/apex\\.tar\\.gz\\s+/etc"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/scripts/backup/apex.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Game Day: git",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/gameday/git.md",
-    "contains": "Game Day: git"
+    "regex": "Game\\s+Day:\\s+git"
   },
   {
     "id": "drift_fixed",

@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `app: git`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/svc-git.yaml",
-    "contains": "app: git"
+    "regex": "app:\\s+git"
   }
 ]

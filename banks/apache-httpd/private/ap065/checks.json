@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9204/assets",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-assets.conf",
-    "contains": "127.0.0.1:9204/assets"
+    "regex": "127\\.0\\.0\\.1:9204/assets"
   },
   {
     "id": "drift_fixed",

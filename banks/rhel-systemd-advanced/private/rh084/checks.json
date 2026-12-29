@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/cli",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-cli.path",
-    "contains": "PathChanged=/opt/watch/cli"
+    "regex": "PathChanged=/opt/watch/cli"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice crm",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-crm.slice",
-    "contains": "Description=Slice crm"
+    "regex": "Description=Slice\\s+crm"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] AWS IAM Least-Privilege Policy for glide
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-1828** for **AWS IAM Least-Privilege Policy for glide**.
 
 - **Evidence path:** `/opt/cloud/aws/iam/glide.json`

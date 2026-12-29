@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace iam",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-iam.conf",
-    "contains": "namespace iam"
+    "regex": "namespace\\s+iam"
   },
   {
     "id": "drift_fixed",

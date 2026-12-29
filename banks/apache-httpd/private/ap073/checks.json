@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9212/cdn",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-cdn.conf",
-    "contains": "127.0.0.1:9212/cdn"
+    "regex": "127\\.0\\.0\\.1:9212/cdn"
   },
   {
     "id": "drift_fixed",

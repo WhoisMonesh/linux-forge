@@ -1,5 +1,7 @@
 # [SEV-2 Alert] Terraform Variable: kms_rotation (bool)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **Terraform Variable: kms_rotation (bool)** (`T055`) after a routine config audit.
 
 - **Affected file:** `/opt/terraform/vars/kms_rotation.tf`

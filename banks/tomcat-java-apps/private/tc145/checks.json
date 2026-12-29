@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/eventsDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-events/conf/context.xml",
-    "contains": "name=\"jdbc/eventsDS\""
+    "regex": "name=\"jdbc/eventsDS\""
   },
   {
     "id": "drift_fixed",

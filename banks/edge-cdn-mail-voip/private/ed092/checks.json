@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace docs",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-docs.conf",
-    "contains": "namespace docs"
+    "regex": "namespace\\s+docs"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: fusion-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/fusion.yaml",
-    "contains": "hostname: fusion-node"
+    "regex": "hostname:\\s+fusion\\-node"
   },
   {
     "id": "drift_fixed",

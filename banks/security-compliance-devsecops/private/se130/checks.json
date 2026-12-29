@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect arch Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/arch.yaml",
-    "contains": "Detect arch Shell"
+    "regex": "Detect\\s+arch\\s+Shell"
   },
   {
     "id": "drift_fixed",

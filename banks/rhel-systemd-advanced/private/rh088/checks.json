@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/cron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-cron.path",
-    "contains": "PathChanged=/opt/watch/cron"
+    "regex": "PathChanged=/opt/watch/cron"
   },
   {
     "id": "drift_fixed",

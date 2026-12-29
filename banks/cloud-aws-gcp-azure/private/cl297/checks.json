@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: orbit-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/orbit.yaml",
-    "contains": "hostname: orbit-node"
+    "regex": "hostname:\\s+orbit\\-node"
   },
   {
     "id": "drift_fixed",

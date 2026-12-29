@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe iam",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/iam.rules",
-    "contains": "Probe iam"
+    "regex": "Probe\\s+iam"
   },
   {
     "id": "drift_fixed",

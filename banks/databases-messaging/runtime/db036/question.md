@@ -1,5 +1,7 @@
 # [Change Request] PostgreSQL Tuning: graphql (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-5317** requires bringing **`PostgreSQL Tuning: graphql (postgres)`** back into baseline compliance.
 
 - **Target config:** `/etc/postgresql/16/main/conf.d/graphql.conf`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/mail",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-mail.path",
-    "contains": "PathChanged=/opt/watch/mail"
+    "regex": "PathChanged=/opt/watch/mail"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_bridge:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/bridge/.gitlab-ci.yml",
-    "contains": "test_bridge:"
+    "regex": "test_bridge:"
   },
   {
     "id": "drift_fixed",

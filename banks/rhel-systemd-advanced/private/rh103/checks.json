@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/fw",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-fw.path",
-    "contains": "PathChanged=/opt/watch/fw"
+    "regex": "PathChanged=/opt/watch/fw"
   },
   {
     "id": "drift_fixed",

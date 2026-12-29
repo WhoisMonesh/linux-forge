@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: peak-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/peak.yaml",
-    "contains": "hostname: peak-node"
+    "regex": "hostname:\\s+peak\\-node"
   },
   {
     "id": "drift_fixed",

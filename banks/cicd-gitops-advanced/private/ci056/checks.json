@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_onyx:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/onyx/.gitlab-ci.yml",
-    "contains": "test_onyx:"
+    "regex": "test_onyx:"
   },
   {
     "id": "drift_fixed",

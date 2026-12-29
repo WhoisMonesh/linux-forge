@@ -1,5 +1,7 @@
 # [SEV-2 Alert] Non-Root Dockerfile for prom-custom
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **Non-Root Dockerfile for prom-custom** (`C011`) after a routine config audit.
 
 - **Affected file:** `/opt/dockerfiles/prom-custom/Dockerfile`

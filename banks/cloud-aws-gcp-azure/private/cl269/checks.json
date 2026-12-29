@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: frost-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/frost.yaml",
-    "contains": "hostname: frost-node"
+    "regex": "hostname:\\s+frost\\-node"
   },
   {
     "id": "drift_fixed",

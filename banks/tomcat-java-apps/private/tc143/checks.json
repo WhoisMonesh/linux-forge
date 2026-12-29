@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/emailDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-email/conf/context.xml",
-    "contains": "name=\"jdbc/emailDS\""
+    "regex": "name=\"jdbc/emailDS\""
   },
   {
     "id": "drift_fixed",

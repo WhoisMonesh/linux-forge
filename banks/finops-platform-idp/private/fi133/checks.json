@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: bak-scale",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/keda/bak.yaml",
-    "contains": "name: bak-scale"
+    "regex": "name:\\s+bak\\-scale"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/keda/bak.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

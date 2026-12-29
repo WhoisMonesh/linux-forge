@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Game Day: alert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/gameday/alert.md",
-    "contains": "Game Day: alert"
+    "regex": "Game\\s+Day:\\s+alert"
   },
   {
     "id": "drift_fixed",

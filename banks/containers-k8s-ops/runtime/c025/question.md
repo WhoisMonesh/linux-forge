@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Non-Root Dockerfile for memcached
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-3819** for **Non-Root Dockerfile for memcached**.
 
 - **Evidence path:** `/opt/dockerfiles/memcached/Dockerfile`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: fed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/fed.md",
-    "contains": "Runbook: fed"
+    "regex": "Runbook:\\s+fed"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9243/invoice",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-invoice.conf",
-    "contains": "127.0.0.1:9243/invoice"
+    "regex": "127\\.0\\.0\\.1:9243/invoice"
   },
   {
     "id": "drift_fixed",

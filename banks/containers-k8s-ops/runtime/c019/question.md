@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Non-Root Dockerfile for alpine-tools
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Non-Root Dockerfile for alpine-tools** (`C019`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/dockerfiles/alpine-tools/Dockerfile`

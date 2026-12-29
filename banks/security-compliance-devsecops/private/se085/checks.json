@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: enforce-cms",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/kyverno/cms.yaml",
-    "contains": "name: enforce-cms"
+    "regex": "name:\\s+enforce\\-cms"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/devsec/kyverno/cms.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

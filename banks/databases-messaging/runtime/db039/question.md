@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] PostgreSQL Tuning: hr (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-5505** for **PostgreSQL Tuning: hr (postgres)**.
 
 - **Evidence path:** `/etc/postgresql/16/main/conf.d/hr.conf`

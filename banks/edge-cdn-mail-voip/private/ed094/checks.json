@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace etl",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-etl.conf",
-    "contains": "namespace etl"
+    "regex": "namespace\\s+etl"
   },
   {
     "id": "drift_fixed",

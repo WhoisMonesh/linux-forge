@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: img",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/img.md",
-    "contains": "Runbook: img"
+    "regex": "Runbook:\\s+img"
   },
   {
     "id": "drift_fixed",

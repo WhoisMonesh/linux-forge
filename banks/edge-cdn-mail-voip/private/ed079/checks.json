@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace cart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-cart.conf",
-    "contains": "namespace cart"
+    "regex": "namespace\\s+cart"
   },
   {
     "id": "drift_fixed",

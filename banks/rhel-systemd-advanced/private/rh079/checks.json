@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/cart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-cart.path",
-    "contains": "PathChanged=/opt/watch/cart"
+    "regex": "PathChanged=/opt/watch/cart"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/auth",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/auth.js",
-    "contains": "http://localhost/auth"
+    "regex": "http://localhost/auth"
   },
   {
     "id": "drift_fixed",

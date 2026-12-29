@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package cms.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/cms.rego",
-    "contains": "package cms.authz"
+    "regex": "package\\s+cms\\.authz"
   },
   {
     "id": "drift_fixed",

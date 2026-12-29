@@ -1,5 +1,7 @@
 # [On-Call Handoff] MySQL/MariaDB Tuning: analytics (mysql)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **MySQL/MariaDB Tuning: analytics (mysql)** (`DB053`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/mysql/mysql.conf.d/analytics.cnf`

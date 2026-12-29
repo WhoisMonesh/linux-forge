@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/loyaltyDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-loyalty/conf/context.xml",
-    "contains": "name=\"jdbc/loyaltyDS\""
+    "regex": "name=\"jdbc/loyaltyDS\""
   },
   {
     "id": "drift_fixed",

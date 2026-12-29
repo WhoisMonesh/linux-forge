@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-maps\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-maps/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-maps\""
+    "regex": "username=\"deploy\\-maps\""
   },
   {
     "id": "mode",

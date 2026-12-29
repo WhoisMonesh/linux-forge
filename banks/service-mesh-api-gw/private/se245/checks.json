@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: mail-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/mail.yaml",
-    "contains": "name: mail-svc"
+    "regex": "name:\\s+mail\\-svc"
   },
   {
     "id": "drift_fixed",

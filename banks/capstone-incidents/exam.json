@@ -4,7 +4,7 @@
   "certification": "CAPSTONE",
   "track": "SRE / Capstone",
   "level": "advanced",
-  "description": "10 chained multi-file, multi-fault SEV-1 production outage scenarios spanning Nginx, Apache, Tomcat, Postgres, SSH/UFW, Ansible, Terraform, Kubernetes, systemd, HAProxy & Prometheus.",
+  "description": "20 chained multi-file, multi-fault SEV-1 production outage scenarios spanning Nginx, Apache, Tomcat, Postgres, Redis, BIND9, TLS/Certbot, LVM/Logrotate, Docker, ArgoCD, Vault, Kafka, SSH/UFW, Ansible, Terraform, Kubernetes & Prometheus.",
   "examType": "hands-on",
   "duration": "120m",
   "masteryDuration": "60m",
@@ -510,6 +510,496 @@
         {
           "label": "Prometheus Docs",
           "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    },
+    {
+      "id": "cap11",
+      "title": "SEV-1 Redis OOM Eviction + Bind Address + Kernel Overcommit",
+      "domain": "Data & Reliability",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Redis Docs",
+          "url": "https://redis.io/docs/latest/"
+        }
+      ]
+    },
+    {
+      "id": "cap12",
+      "title": "SEV-1 BIND9 DNS Zone NXDOMAIN + Options + Resolver",
+      "domain": "Multi-Tier Outages",
+      "difficulty": "hard",
+      "weight": 11,
+      "points": 11,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "BIND 9 Docs",
+          "url": "https://bind9.readthedocs.io/en/latest/"
+        }
+      ]
+    },
+    {
+      "id": "cap13",
+      "title": "SEV-1 TLS Certificate Path + Renewal Cron + Permissions",
+      "domain": "Security & Access",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Certbot Docs",
+          "url": "https://eff-certbot.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "cap14",
+      "title": "SEV-1 Disk Exhaustion: Logrotate Storm + Mount Option + Cleanup",
+      "domain": "Data & Reliability",
+      "difficulty": "hard",
+      "weight": 14,
+      "points": 14,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "logrotate Man Page",
+          "url": "https://linux.die.net/man/8/logrotate"
+        }
+      ]
+    },
+    {
+      "id": "cap15",
+      "title": "SEV-1 Docker Daemon MTU Drop + JSON Log Limits + Service",
+      "domain": "Multi-Tier Outages",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Docker Daemon Docs",
+          "url": "https://docs.docker.com/engine/daemon/"
+        }
+      ]
+    },
+    {
+      "id": "cap16",
+      "title": "SEV-1 GitOps ArgoCD Sync Drift + Helm Values + Probe Port",
+      "domain": "IaC & Automation",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Argo CD Docs",
+          "url": "https://argo-cd.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "id": "cap17",
+      "title": "SEV-1 Vault Listener TLS + Storage Path + File Mode",
+      "domain": "Security & Access",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "HashiCorp Vault Docs",
+          "url": "https://developer.hashicorp.com/vault/docs"
+        }
+      ]
+    },
+    {
+      "id": "cap18",
+      "title": "SEV-1 Kafka Broker Advertised Listener + Retention + Heap",
+      "domain": "Data & Reliability",
+      "difficulty": "hard",
+      "weight": 10,
+      "points": 10,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Apache Kafka Docs",
+          "url": "https://kafka.apache.org/documentation/"
+        }
+      ]
+    },
+    {
+      "id": "cap19",
+      "title": "SEV-1 File Descriptor Exhaustion: systemd LimitNOFILE + Nginx",
+      "domain": "Multi-Tier Outages",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "systemd Exec Docs",
+          "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html"
+        }
+      ]
+    },
+    {
+      "id": "cap20",
+      "title": "SEV-1 CI Runner Lockout: Hook Mode + Runner Config + Retention",
+      "domain": "IaC & Automation",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "GitHub Actions Runner Docs",
+          "url": "https://docs.github.com/en/actions/hosting-your-own-runners"
         }
       ]
     }

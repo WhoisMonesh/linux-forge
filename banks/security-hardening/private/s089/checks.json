@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/systemd/system/ -p wa -k units",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/systemd.rules",
-    "contains": "-w /etc/systemd/system/ -p wa -k units"
+    "regex": "\\-w\\s+/etc/systemd/system/\\s+\\-p\\s+wa\\s+\\-k\\s+units"
   },
   {
     "id": "drift_fixed",

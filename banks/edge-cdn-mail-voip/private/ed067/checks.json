@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace app",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-app.conf",
-    "contains": "namespace app"
+    "regex": "namespace\\s+app"
   },
   {
     "id": "drift_fixed",

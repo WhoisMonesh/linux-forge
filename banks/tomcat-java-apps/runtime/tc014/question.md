@@ -1,5 +1,7 @@
 # Tomcat HTTP Connector Port 8413 for chat
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8413 for chat`**. A full configuration file is already staged at **`/opt/tomcat-chat/conf/server.xml`**.
 
 **Requirements:**

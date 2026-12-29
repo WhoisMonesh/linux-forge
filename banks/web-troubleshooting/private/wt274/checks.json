@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `Connector port=\"8080\"`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/tomcat-fix-gateway/conf/server.xml",
-    "contains": "Connector port=\"8080\""
+    "regex": "Connector\\s+port=\"8080\""
   }
 ]

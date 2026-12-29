@@ -1,5 +1,7 @@
 # [Change Request] Terraform Variable: environment (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-5770** requires bringing **`Terraform Variable: environment (string)`** back into baseline compliance.
 
 - **Target config:** `/opt/terraform/vars/environment.tf`

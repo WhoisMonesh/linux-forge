@@ -1,5 +1,7 @@
 # [SEV-2 Alert] PostgreSQL Tuning: finance (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **PostgreSQL Tuning: finance (postgres)** (`DB029`) after a routine config audit.
 
 - **Affected file:** `/etc/postgresql/16/main/conf.d/finance.conf`

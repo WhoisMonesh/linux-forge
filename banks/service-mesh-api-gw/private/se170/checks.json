@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: gw_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/gw.yaml",
-    "contains": "name: gw_cluster"
+    "regex": "name:\\s+gw_cluster"
   },
   {
     "id": "drift_fixed",

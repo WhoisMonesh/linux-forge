@@ -1,5 +1,7 @@
 # [Change Request] PostgreSQL Tuning: feed (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-1809** requires bringing **`PostgreSQL Tuning: feed (postgres)`** back into baseline compliance.
 
 - **Target config:** `/etc/postgresql/16/main/conf.d/feed.conf`

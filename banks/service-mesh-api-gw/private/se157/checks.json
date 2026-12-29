@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: evt_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/evt.yaml",
-    "contains": "name: evt_cluster"
+    "regex": "name:\\s+evt_cluster"
   },
   {
     "id": "drift_fixed",

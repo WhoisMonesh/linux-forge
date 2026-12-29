@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: dns",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-dns",
-    "contains": "service: dns"
+    "regex": "service:\\s+dns"
   },
   {
     "id": "drift_fixed",

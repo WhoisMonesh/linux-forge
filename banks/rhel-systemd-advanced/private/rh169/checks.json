@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice grpc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-grpc.slice",
-    "contains": "Description=Slice grpc"
+    "regex": "Description=Slice\\s+grpc"
   },
   {
     "id": "drift_fixed",

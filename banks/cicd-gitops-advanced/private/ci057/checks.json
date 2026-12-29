@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_orbit:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/orbit/.gitlab-ci.yml",
-    "contains": "test_orbit:"
+    "regex": "test_orbit:"
   },
   {
     "id": "drift_fixed",

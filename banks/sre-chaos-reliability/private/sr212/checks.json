@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: cron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/cron.md",
-    "contains": "Runbook: cron"
+    "regex": "Runbook:\\s+cron"
   },
   {
     "id": "drift_fixed",

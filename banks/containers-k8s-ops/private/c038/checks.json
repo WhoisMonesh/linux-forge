@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains sonar-db:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/sonar-db/docker-compose.yml",
-    "contains": "sonar-db:"
+    "regex": "sonar\\-db:"
   },
   {
     "id": "drift_fixed",

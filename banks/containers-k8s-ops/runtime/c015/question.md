@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Non-Root Dockerfile for caddy-edge
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-8342** for **Non-Root Dockerfile for caddy-edge**.
 
 - **Evidence path:** `/opt/dockerfiles/caddy-edge/Dockerfile`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_carbon:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/carbon/.gitlab-ci.yml",
-    "contains": "test_carbon:"
+    "regex": "test_carbon:"
   },
   {
     "id": "drift_fixed",

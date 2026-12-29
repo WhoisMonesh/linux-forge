@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: cert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-cert",
-    "contains": "service: cert"
+    "regex": "service:\\s+cert"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/core",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/core.js",
-    "contains": "http://localhost/core"
+    "regex": "http://localhost/core"
   },
   {
     "id": "drift_fixed",

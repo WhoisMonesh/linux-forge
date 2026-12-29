@@ -1,5 +1,7 @@
 # OPA Admission Policy: cache (opa)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Compliance scan reported a policy violation on **`OPA Admission Policy: cache (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/cache.rego`**.
 
 **Requirements:**

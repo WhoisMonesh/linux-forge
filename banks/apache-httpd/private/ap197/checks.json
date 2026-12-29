@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://config.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-config.conf",
-    "contains": "https://config.corp.internal/"
+    "regex": "https://config\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains kafka-zk:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/kafka-zk/docker-compose.yml",
-    "contains": "kafka-zk:"
+    "regex": "kafka\\-zk:"
   },
   {
     "id": "drift_fixed",

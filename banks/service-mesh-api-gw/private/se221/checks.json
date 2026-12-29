@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: fed-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/fed.yaml",
-    "contains": "name: fed-svc"
+    "regex": "name:\\s+fed\\-svc"
   },
   {
     "id": "drift_fixed",

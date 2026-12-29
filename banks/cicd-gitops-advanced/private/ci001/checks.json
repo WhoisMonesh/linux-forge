@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_alpha:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/alpha/.gitlab-ci.yml",
-    "contains": "test_alpha:"
+    "regex": "test_alpha:"
   },
   {
     "id": "drift_fixed",

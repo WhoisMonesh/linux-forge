@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect bak Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/bak.yaml",
-    "contains": "Detect bak Shell"
+    "regex": "Detect\\s+bak\\s+Shell"
   },
   {
     "id": "drift_fixed",

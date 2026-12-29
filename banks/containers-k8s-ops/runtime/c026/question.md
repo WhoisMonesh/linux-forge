@@ -1,5 +1,7 @@
 # [SEV-2 Alert] Compose Stack Definition: api-redis
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **Compose Stack Definition: api-redis** (`C026`) after a routine config audit.
 
 - **Affected file:** `/opt/compose/api-redis/docker-compose.yml`

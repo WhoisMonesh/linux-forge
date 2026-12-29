@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Resource: aws_launch_template.app
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-8352** for **Terraform Resource: aws_launch_template.app**.
 
 - **Evidence path:** `/opt/terraform/resources/aws_launch_template_app.tf`

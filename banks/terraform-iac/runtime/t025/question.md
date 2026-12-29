@@ -1,5 +1,7 @@
 # [SEV-2 Alert] Terraform Resource: aws_autoscaling_group.web
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **Terraform Resource: aws_autoscaling_group.web** (`T025`) after a routine config audit.
 
 - **Affected file:** `/opt/terraform/resources/aws_autoscaling_group_web.tf`

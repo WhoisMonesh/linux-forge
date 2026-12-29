@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: bill-strict",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/mesh/mtls/pa-bill.yaml",
-    "contains": "name: bill-strict"
+    "regex": "name:\\s+bill\\-strict"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/mesh/mtls/pa-bill.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]
