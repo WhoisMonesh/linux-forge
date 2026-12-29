@@ -12,14 +12,20 @@ import type {
 import {
   applySetupScript,
   clearWasmAudit,
+  diffWasmFile,
   execWasmScript,
   getVState,
   getWasmOverview,
+  getWasmTopology,
   gradeWasmCheck,
+  healWasmChaos,
+  injectWasmChaos,
   listWasmLabFiles,
   markVStateStaged,
   readWasmFile,
   resetVState,
+  snapshotWasmBaseline,
+  writeWasmFile,
   type WasmCheckSpec,
 } from "./wasmRuntime";
 
@@ -32,6 +38,14 @@ export interface WasmHandle {
   initHistory: () => string;
 }
 
+interface ParamSpec {
+  type: string;
+  choices?: string[];
+  min?: number;
+  max?: number;
+  prefix?: string;
+}
+
 interface TrackQuestion {
   id: string;
   title: string;
@@ -39,6 +53,7 @@ interface TrackQuestion {
   difficulty?: string;
   weight: number;
   targetSeconds?: number;
+  params?: Record<string, ParamSpec>;
   markdown: string;
   setup?: string;
   docs?: { label: string; url: string }[];
@@ -199,6 +214,35 @@ function sessionKeyOf(s: StoredSession): string {
   return `${s.bankId || ""}:${s.seed || ""}:${s.startedAt || ""}`;
 }
 
+function hashStr(s: string): number {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h >>> 0;
+}
+
+function resolveParams(seed: string, qid: string, specs?: Record<string, ParamSpec>): Record<string, string> {
+  const out: Record<string, string> = {};
+  if (!specs) return out;
+  for (const k of Object.keys(specs).sort()) {
+    const sp = specs[k];
+    const n = hashStr(`${seed}\x00${qid}\x00${k}`);
+    if (sp.type === "choice" && sp.choices?.length) out[k] = sp.choices[n % sp.choices.length];
+    else if (sp.type === "int" || sp.type === "port") {
+      const span = (sp.max ?? 0) - (sp.min ?? 0) + 1;
+      out[k] = String((sp.min ?? 0) + (span > 0 ? n % span : 0));
+    } else if (sp.type === "slug") out[k] = `${sp.prefix || "srv"}-${n.toString(16).slice(0, 4)}`;
+  }
+  return out;
+}
+
+function renderTpl(src: string, params: Record<string, string>): string {
+  if (!src || !src.includes("{{")) return src;
+  return src.replace(/\{\{\.([A-Za-z0-9_]+)\}\}/g, (_, k) => params[k] ?? "");
+}
+
 async function ensureSessionStaged(sess: StoredSession): Promise<void> {
   if (sess.state !== "running" || sess.examType !== "hands-on" || !sess.bankId) return;
   const key = sessionKeyOf(sess);
@@ -219,9 +263,10 @@ async function ensureSessionStaged(sess: StoredSession): Promise<void> {
       resetVState("browser-wasm-01");
       for (const q of td.questions) {
         if ((wantedIds.size === 0 || wantedIds.has(q.id)) && q.setup) {
-          applySetupScript(q.setup);
+          applySetupScript(renderTpl(q.setup, resolveParams(sess.seed || "", q.id, q.params)));
         }
       }
+      snapshotWasmBaseline();
       markVStateStaged(key);
     } finally {
       stagingPromise = null;
@@ -273,16 +318,17 @@ export const wasmApi = {
     }
     const maxLen = extra?.questionIds?.length ? pool.length : Math.min(pool.length, b.examLength || 16);
     const chosen = pool.slice(0, maxLen);
-    if (b.examType === "hands-on") {
-      resetVState("browser-wasm-01");
-      for (const q of chosen) {
-        if (q.setup) applySetupScript(q.setup);
-      }
-    }
     const finalSeed =
       extra?.retryOfSeed && (!seed || seed === extra.retryOfSeed)
         ? freshRetrySeed(extra.retryOfSeed)
         : seed || freshRetrySeed("");
+    if (b.examType === "hands-on") {
+      resetVState("browser-wasm-01");
+      for (const q of chosen) {
+        if (q.setup) applySetupScript(renderTpl(q.setup, resolveParams(finalSeed, q.id, q.params)));
+      }
+      snapshotWasmBaseline();
+    }
     const durSec = mode === "exam" ? b.durationSec : mode === "mastery" ? b.masterySec : 0;
     const startedAt = new Date().toISOString();
     if (b.examType === "hands-on") {
@@ -320,23 +366,28 @@ export const wasmApi = {
     const td = await loadTrack(sess.bankId || "");
     const q = td.questions.find((x) => x.id === id);
     if (!q) throw new Error("question not found");
+    const params = resolveParams(sess.seed || "", q.id, q.params);
     return {
       id: q.id,
       title: q.title,
       domain: q.domain,
       weight: q.weight,
       targetSeconds: q.targetSeconds,
-      markdown: q.markdown,
+      params,
+      markdown: renderTpl(q.markdown, params),
       docs: q.docs,
       options: q.options,
       multi: q.multi,
     };
   },
-  hint: async (id: string) => {
+  hint: async (id: string, level = 1) => {
     const sess = readSession();
     const td = await loadTrack(sess.bankId || "");
     const q = td.questions.find((x) => x.id === id);
-    return { markdown: q?.hints?.[0] || "Review the task requirements and inspect the target configuration." };
+    const params = q ? resolveParams(sess.seed || "", q.id, q.params) : {};
+    const hints = q?.hints || [];
+    const idx = Math.min(Math.max(level - 1, 0), Math.max(hints.length - 1, 0));
+    return { markdown: renderTpl(hints[idx] || "Review the task requirements and inspect the target configuration.", params) };
   },
   solution: async (id: string) => {
     const sess = readSession();
@@ -534,6 +585,57 @@ export const wasmApi = {
     if (!f) throw new Error(`${path}: No such file`);
     return f;
   },
+  systemFileDiff: async (path: string) => {
+    await ensureSessionStaged(readSession());
+    return diffWasmFile(path);
+  },
+  systemFileSave: async (path: string, content: string) => {
+    await ensureSessionStaged(readSession());
+    const r = writeWasmFile(path, content);
+    return { ok: true, ...r };
+  },
+  srsDue: async () => {
+    const hist = readHistory();
+    const items: { bankId: string; bankTitle: string; questionId: string; title: string; lastSeen: string; nextDue: string; intervalDays: number; streak: number; due: boolean; reason: string }[] = [];
+    const seen = new Set<string>();
+    for (const a of hist) {
+      for (const qid of a.failedIds || []) {
+        const k = `${a.bankId}/${qid}`;
+        if (seen.has(k)) continue;
+        seen.add(k);
+        items.push({ bankId: a.bankId, bankTitle: a.bankId, questionId: qid, title: qid, lastSeen: a.at, nextDue: a.at, intervalDays: 1, streak: 0, due: true, reason: "Missed in last attempt — retry with fresh seed" });
+      }
+    }
+    return { items };
+  },
+  roadmaps: async () => {
+    const { banks } = await loadBanks();
+    const bmap = new Map(banks.map((b) => [b.id, b]));
+    const passed = new Set(readHistory().filter((a) => a.passed).map((a) => a.bankId));
+    const best = new Map<string, number>();
+    for (const a of readHistory()) best.set(a.bankId, Math.max(best.get(a.bankId) || 0, a.percent));
+    const defs = [
+      { id: "core-linux", title: "Linux Administrator Foundations", level: "Beginner", hours: 24, banks: ["foundations-root", "infra-sysadmin", "linux-troubleshooting"] },
+      { id: "web-mw", title: "Apache, Tomcat & Middleware Ops", level: "Intermediate", hours: 28, banks: ["apache-httpd", "tomcat-java-apps", "app-servers-middleware", "web-troubleshooting", "middleware-ops"] },
+      { id: "iac-auto", title: "Ansible, Terraform & Automation", level: "Intermediate", hours: 22, banks: ["ansible-automation", "terraform-iac", "scripting-automation"] },
+      { id: "cloud-k8s", title: "Containers, Kubernetes & Cloud", level: "Intermediate–Adv", hours: 32, banks: ["containers-k8s-ops", "kubernetes-troubleshooting", "cloud-aws-gcp-azure", "service-mesh-api-gw"] },
+      { id: "sec-iam", title: "Security Hardening, IAM & DevSecOps", level: "Advanced", hours: 26, banks: ["security-hardening", "security-compliance-devsecops", "iam-ldap-sso"] },
+      { id: "net-storage", title: "Networking, VPN/DNS, DB & Storage DR", level: "Advanced", hours: 28, banks: ["networking-vpn-dns", "databases-messaging", "storage-backup-dr", "edge-cdn-mail-voip"] },
+      { id: "sre-platform", title: "SRE, CI/CD, Data & Platform Eng", level: "Senior / Staff", hours: 30, banks: ["devops-sre", "observability-cicd", "cicd-gitops-advanced", "sre-chaos-reliability", "data-engineering-streaming", "finops-platform-idp", "rhel-systemd-advanced"] },
+    ];
+    return {
+      roadmaps: defs.map((rm) => {
+        const tracks = rm.banks.filter((id) => bmap.has(id)).map((id) => ({
+          id, title: bmap.get(id)!.title, labs: bmap.get(id)!.questionCount, bestPct: best.get(id) || 0, passed: passed.has(id),
+        }));
+        const done = tracks.filter((t) => t.passed).length;
+        return { ...rm, total: tracks.length, done, pct: tracks.length ? Math.round((done * 100) / tracks.length) : 0, labs: tracks.reduce((s, t) => s + t.labs, 0), tracks };
+      }),
+    };
+  },
+  topology: async () => getWasmTopology(),
+  chaosInject: async (scenario: string) => injectWasmChaos(scenario),
+  chaosHeal: async () => healWasmChaos(),
   systemAudit: async () => ({ entries: getVState().audit }),
   clearAudit: async () => {
     clearWasmAudit();
@@ -546,8 +648,9 @@ export const wasmApi = {
       const td = await loadTrack(sess.bankId);
       const qids = new Set(sess.questionIds || []);
       for (const q of td.questions) {
-        if (qids.has(q.id) && q.setup) applySetupScript(q.setup);
+        if (qids.has(q.id) && q.setup) applySetupScript(renderTpl(q.setup, resolveParams(sess.seed || "", q.id, q.params)));
       }
+      snapshotWasmBaseline();
       markVStateStaged(sessionKeyOf(sess));
     }
     return { ok: true };

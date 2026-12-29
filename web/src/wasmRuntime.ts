@@ -54,6 +54,7 @@ export interface VState {
   packages: Record<string, { version: string; installed: boolean }>;
   containers: VContainer[];
   env?: Record<string, string>;
+  baseline?: Record<string, string>;
   audit: AuditEntry[];
   history: string[];
 }
@@ -65,6 +66,7 @@ export interface WasmCheckSpec {
   points: number;
   path?: string;
   contains?: string;
+  regex?: string;
   absent?: boolean;
   minLines?: number;
   mode?: string;
@@ -74,8 +76,14 @@ export interface WasmCheckSpec {
   group?: string;
   shell?: string;
   key?: string;
+  section?: string;
   equals?: string;
   action?: string;
+  command?: string;
+  expect?: string;
+  port?: number;
+  url?: string;
+  status?: number;
 }
 
 const STATE_KEY = "lf.wasm.fs.v2";
@@ -1557,6 +1565,202 @@ export function clearWasmAudit(): void {
   saveVState();
 }
 
+export function snapshotWasmBaseline(): void {
+  const st = getVState();
+  const snap: Record<string, string> = {};
+  for (const fi of listWasmLabFiles()) {
+    if (st.files[fi.path]) snap[fi.path] = st.files[fi.path].content;
+  }
+  st.baseline = snap;
+  saveVState();
+}
+
+export function writeWasmFile(fp: string, content: string): { path: string; lines: number } {
+  const st = getVState();
+  const clean = resolvePath("/", fp);
+  ensureDir(st, parentOf(clean));
+  const prev = st.files[clean];
+  st.files[clean] = {
+    content,
+    mode: prev?.mode ?? 0o644,
+    owner: prev?.owner ?? "root",
+    group: prev?.group ?? "root",
+    symlink: prev?.symlink,
+  };
+  saveVState();
+  return { path: clean, lines: countLines(content) };
+}
+
+export function diffWasmFile(fp: string): { path: string; changed: boolean; diff: string } {
+  const st = getVState();
+  const clean = resolvePath("/", fp);
+  const f = st.files[clean];
+  if (!f) throw new Error(`${clean}: No such file`);
+  const orig = st.baseline?.[clean] ?? f.content;
+  if (orig === f.content) {
+    return { path: clean, changed: false, diff: `--- a${clean}\n+++ b${clean}\n(no changes from initial staged state)\n` };
+  }
+  const oLines = orig.replace(/\n+$/, "").split("\n");
+  const nLines = f.content.replace(/\n+$/, "").split("\n");
+  const maxN = Math.max(oLines.length, nLines.length);
+  const out = [`--- a${clean}`, `+++ b${clean}`, `@@ -1,${oLines.length} +1,${nLines.length} @@`];
+  for (let i = 0; i < maxN; i++) {
+    const hasO = i < oLines.length;
+    const hasN = i < nLines.length;
+    if (hasO && hasN && oLines[i] === nLines[i]) out.push(` ${oLines[i]}`);
+    else {
+      if (hasO) out.push(`-${oLines[i]}`);
+      if (hasN) out.push(`+${nLines[i]}`);
+    }
+  }
+  return { path: clean, changed: true, diff: out.join("\n") + "\n" };
+}
+
+export function getWasmTopology() {
+  const st = getVState();
+  const up = (u: string) => st.units[u]?.active === "active";
+  return {
+    profile: "wasm",
+    nodes: [
+      { id: "lb-01", role: "Load Balancer", tech: "Nginx / HAProxy", port: 80, healthy: up("nginx.service") },
+      { id: "web-01", role: "App / Web Server", tech: "Apache / Tomcat", port: 8080, healthy: up("apache2.service") },
+      { id: "db-01", role: "Data Tier", tech: "PostgreSQL / Redis", port: 5432, healthy: up("postgresql.service") },
+      { id: "ctrl-01", role: "Automation Control", tech: "Ansible / Terraform", port: 22, healthy: up("sshd.service") },
+      { id: "ctr-01", role: "Container Engine", tech: "Docker / k3s", port: 2375, healthy: up("docker.service") },
+    ],
+    edges: [
+      { from: "lb-01", to: "web-01", proto: "HTTP/8080", ok: up("nginx.service") && up("apache2.service") },
+      { from: "web-01", to: "db-01", proto: "TCP/5432", ok: up("apache2.service") && up("postgresql.service") },
+      { from: "ctrl-01", to: "lb-01", proto: "SSH/22", ok: up("sshd.service") },
+      { from: "ctrl-01", to: "web-01", proto: "SSH/22", ok: up("sshd.service") },
+      { from: "ctrl-01", to: "ctr-01", proto: "API/2375", ok: up("docker.service") },
+    ],
+  };
+}
+
+const WASM_CHAOS: Record<string, { title: string; cmd: string; hint: string; heal: string }> = {
+  "nginx-down": { title: "Nginx Reverse Proxy Outage", cmd: "systemctl stop nginx", hint: "Check `systemctl status nginx` and start nginx.", heal: "systemctl start nginx" },
+  "apache-down": { title: "Apache Web Tier Crash", cmd: "systemctl stop apache2", hint: "Check `systemctl status apache2` and start apache2.", heal: "systemctl start apache2" },
+  "db-down": { title: "PostgreSQL Service Stopped", cmd: "systemctl stop postgresql", hint: "Restore PostgreSQL with `systemctl start postgresql`.", heal: "systemctl start postgresql" },
+  "ufw-off": { title: "Firewall Disabled Drift", cmd: "ufw disable", hint: "Re-enable host firewall with `ufw enable`.", heal: "ufw enable" },
+  "sysctl-drift": { title: "Kernel Swappiness Regression", cmd: "sysctl -w vm.swappiness=99", hint: "Tune `vm.swappiness` back to `60`.", heal: "sysctl -w vm.swappiness=60" },
+};
+
+export function injectWasmChaos(scenario: string) {
+  const key = WASM_CHAOS[scenario] ? scenario : "nginx-down";
+  const sc = WASM_CHAOS[key];
+  execWasmScript(sc.cmd, true);
+  return { scenario: key, title: sc.title, hint: sc.hint };
+}
+
+export function healWasmChaos() {
+  for (const sc of Object.values(WASM_CHAOS)) execWasmScript(sc.heal, false);
+  return { ok: true };
+}
+
+const WASM_CMDS = [
+  "ls", "cd", "pwd", "mkdir", "touch", "rm", "cp", "mv", "ln", "stat", "cat", "head", "tail",
+  "echo", "printf", "grep", "sed", "awk", "cut", "sort", "uniq", "wc", "tr", "tee", "tar",
+  "chmod", "chown", "setfacl", "getfacl", "chattr", "lsattr", "which", "find",
+  "whoami", "id", "groups", "useradd", "usermod", "groupadd", "systemctl", "service",
+  "sysctl", "journalctl", "crontab", "visudo", "ufw", "apt", "apt-get", "dpkg",
+  "hostname", "hostnamectl", "timedatectl", "lsb_release", "uname", "date",
+  "ps", "df", "free", "uptime", "nproc", "lscpu", "lsblk", "env", "export", "openssl",
+  "ip", "ss", "ping", "dig", "nslookup", "curl", "docker", "podman", "kubectl",
+  "apachectl", "nginx", "catalina.sh", "haproxy", "ansible-playbook", "terraform", "help", "man", "history", "clear",
+];
+
+export function completeWasmInput(line: string): string[] {
+  const st = getVState();
+  const parts = line.split(/\s+/);
+  const last = parts[parts.length - 1] || "";
+  if (parts.length <= 1 && !last.includes("/")) {
+    return WASM_CMDS.filter((c) => c.startsWith(last)).sort();
+  }
+  const dirPart = last.includes("/") ? last.slice(0, last.lastIndexOf("/") + 1) : "";
+  const prefix = last.includes("/") ? last.slice(last.lastIndexOf("/") + 1) : last;
+  const searchDir = resolvePath(st.cwd, dirPart || ".");
+  const items = listChildren(st, searchDir)
+    .filter((it) => it.name.startsWith(prefix))
+    .map((it) => dirPart + it.name + (it.isDir ? "/" : ""));
+  return items;
+}
+
+function lookupJsonPath(doc: unknown, dotPath: string): { found: boolean; value: unknown } {
+  let cur: unknown = doc;
+  for (const seg of dotPath.split(".")) {
+    if (!seg) continue;
+    if (Array.isArray(cur)) {
+      const idx = parseInt(seg, 10);
+      if (Number.isNaN(idx) || idx < 0 || idx >= cur.length) return { found: false, value: undefined };
+      cur = cur[idx];
+    } else if (cur && typeof cur === "object") {
+      const obj = cur as Record<string, unknown>;
+      if (!(seg in obj)) return { found: false, value: undefined };
+      cur = obj[seg];
+    } else {
+      return { found: false, value: undefined };
+    }
+  }
+  return { found: true, value: cur };
+}
+
+function lookupIni(raw: string, section: string | undefined, key: string): { found: boolean; value: string } {
+  let curSec = "";
+  const wantKey = key.trim().toLowerCase();
+  const wantSec = (section || "").trim().toLowerCase();
+  for (const ln of raw.replace(/\r\n/g, "\n").split("\n")) {
+    const t = ln.trim();
+    if (!t || t.startsWith("#") || t.startsWith(";")) continue;
+    if (t.startsWith("[") && t.endsWith("]")) { curSec = t.slice(1, -1).trim().toLowerCase(); continue; }
+    const eq = t.indexOf("=");
+    if (eq <= 0) continue;
+    const k = t.slice(0, eq).trim().toLowerCase();
+    const v = t.slice(eq + 1).trim().replace(/^['"]|['"]$/g, "");
+    if (k === wantKey && (!wantSec || curSec === wantSec)) return { found: true, value: v };
+  }
+  return { found: false, value: "" };
+}
+
+function lookupYaml(raw: string, dotPath: string): { found: boolean; value: string } {
+  const parts = dotPath.split(".");
+  const stack: { indent: number; key: string }[] = [];
+  const listIdx = new Map<number, number>();
+  for (const rawLine of raw.replace(/\r\n/g, "\n").split("\n")) {
+    const t = rawLine.trim();
+    if (!t || t.startsWith("#") || t === "---" || t === "...") continue;
+    const indent = rawLine.length - rawLine.trimStart().length;
+    while (stack.length && stack[stack.length - 1].indent >= indent) {
+      const pop = stack.pop()!;
+      listIdx.delete(pop.indent);
+    }
+    if (t.startsWith("- ")) {
+      const idx = listIdx.get(indent) || 0;
+      listIdx.set(indent, idx + 1);
+      stack.push({ indent, key: String(idx) });
+      const rest = t.slice(2).trim();
+      const col = rest.indexOf(":");
+      if (col > 0) {
+        const k = rest.slice(0, col).trim();
+        const v = rest.slice(col + 1).trim().replace(/^['"]|['"]$/g, "");
+        const pk = [...stack.map((f) => f.key), k];
+        if (pk.length === parts.length && pk.every((p, i) => p === parts[i])) return { found: true, value: v };
+        if (!v) stack.push({ indent: indent + 2, key: k });
+      }
+      continue;
+    }
+    const col = t.indexOf(":");
+    if (col <= 0) continue;
+    const k = t.slice(0, col).trim();
+    const v = t.slice(col + 1).replace(/\s+#.*$/, "").trim().replace(/^['"]|['"]$/g, "");
+    stack.push({ indent, key: k });
+    const pk = stack.map((f) => f.key);
+    if (pk.length === parts.length && pk.every((p, i) => p === parts[i])) return { found: true, value: v };
+    if (v) stack.pop();
+  }
+  return { found: false, value: "" };
+}
+
 export function gradeWasmCheck(c: WasmCheckSpec): CheckResult {
   const st = getVState();
   const base: CheckResult = { id: c.id, desc: c.desc, kind: c.kind, points: c.points, earned: 0, passed: false, message: "" };
@@ -1626,7 +1830,109 @@ export function gradeWasmCheck(c: WasmCheckSpec): CheckResult {
       const ok = st.ufwRules.some((r) => (r.to.includes(c.target || "") || r.from.includes(c.target || "")) && (!c.action || r.action.includes(c.action.toUpperCase())));
       return ok ? pass(`UFW rule matched`, c.target) : fail(`missing UFW rule for ${c.target}`, "not found", c.target);
     }
+    case "user_shell": {
+      const u = c.user ? st.users[c.user] : undefined;
+      if (!u) return fail(`user ${c.user} not found`, "missing", c.shell);
+      return u.shell === c.shell ? pass("shell matched", u.shell) : fail(`shell=${u.shell}, want ${c.shell}`, u.shell, c.shell);
+    }
+    case "user_locked": {
+      const u = c.user ? st.users[c.user] : undefined;
+      if (!u) return fail(`user ${c.user} not found`, "missing", "locked");
+      const want = !c.absent;
+      return u.locked === want ? pass(`locked=${u.locked}`, String(u.locked)) : fail(`locked=${u.locked}, want ${want}`, String(u.locked), String(want));
+    }
+    case "group_exists": {
+      const g = c.group ? st.groups[c.group] : undefined;
+      if (c.absent) return !g ? pass("group absent", "absent") : fail(`group ${c.group} exists`, "present", "absent");
+      return g ? pass(`group ${g.name} exists`, String(g.gid)) : fail(`group ${c.group} not found`, "missing", c.group);
+    }
+    case "file_owner": {
+      const f = c.path ? st.files[c.path] : undefined;
+      if (!f) return fail(`${c.path} missing`, "missing", c.owner);
+      const got = c.group ? `${f.owner}:${f.group}` : f.owner;
+      const want = c.group ? `${c.owner || f.owner}:${c.group}` : c.owner || "";
+      return got === want ? pass(`owner matched (${got})`, got) : fail(`owner=${got}, want ${want}`, got, want);
+    }
+    case "container_running": {
+      const ct = ensureContainers(st).find((x) => x.name === c.target || x.id.startsWith(c.target || ""));
+      if (c.absent) return !ct || !ct.running ? pass("container stopped", "stopped") : fail(`${c.target} still running`, "running", "stopped");
+      return ct?.running ? pass(`${ct.name} is running`, ct.status) : fail(`${c.target} not running`, "stopped", "running");
+    }
+    case "regex_match": {
+      const f = c.path ? st.files[c.path] : undefined;
+      if (!f) return c.absent ? pass("file absent", "absent") : fail(`${c.path} missing`, "missing", c.regex);
+      if (c.minLines && countLines(f.content) < c.minLines) return fail(`${c.path} has ${countLines(f.content)} lines, need >= ${c.minLines}`, String(countLines(f.content)), `>= ${c.minLines}`);
+      let re: RegExp;
+      try { re = new RegExp(c.regex || ""); } catch { return fail(`invalid regex ${c.regex}`, "", c.regex); }
+      const hit = re.test(f.content);
+      if (c.absent) return !hit ? pass("pattern absent", "absent") : fail(`${c.path} still matches /${c.regex}/`, "matched", "absent");
+      return hit ? pass("pattern matched", c.regex) : fail(`${c.path} did not match /${c.regex}/`, "no match", c.regex);
+    }
+    case "json_key": {
+      const f = c.path ? st.files[c.path] : undefined;
+      if (!f) return fail(`${c.path} missing`, "missing", c.key);
+      let doc: unknown;
+      try { doc = JSON.parse(f.content); } catch { return fail("invalid JSON", "invalid", "valid"); }
+      const r = lookupJsonPath(doc, c.key || "");
+      if (c.absent) return !r.found ? pass("key absent", "absent") : fail(`key ${c.key} present`, String(r.value), "absent");
+      if (!r.found) return fail(`key ${c.key} missing`, "missing", c.equals || c.contains);
+      const got = String(r.value);
+      if (c.equals && got !== c.equals) return fail(`${c.key}=${got}, want ${c.equals}`, got, c.equals);
+      if (c.contains && !got.includes(c.contains)) return fail(`${c.key}=${got} missing ${c.contains}`, got, c.contains);
+      return pass(`${c.key}=${got}`, got);
+    }
+    case "ini_value":
+    case "systemd_directive": {
+      const f = c.path ? st.files[c.path] : undefined;
+      if (!f) return fail(`${c.path} missing`, "missing", c.key);
+      const r = lookupIni(f.content, c.section, c.key || "");
+      if (c.absent) return !r.found ? pass("key absent", "absent") : fail(`${c.key}=${r.value} still present`, r.value, "absent");
+      if (!r.found) return fail(`${c.key} missing`, "missing", c.equals || c.contains);
+      if (c.equals && r.value !== c.equals) return fail(`${c.key}=${r.value}, want ${c.equals}`, r.value, c.equals);
+      if (c.contains && !r.value.includes(c.contains)) return fail(`${c.key}=${r.value} missing ${c.contains}`, r.value, c.contains);
+      return pass(`${c.key}=${r.value}`, r.value);
+    }
+    case "yaml_key": {
+      const f = c.path ? st.files[c.path] : undefined;
+      if (!f) return fail(`${c.path} missing`, "missing", c.key);
+      const r = lookupYaml(f.content, c.key || "");
+      if (c.absent) return !r.found ? pass("key absent", "absent") : fail(`${c.key}=${r.value} still present`, r.value, "absent");
+      if (!r.found) return fail(`${c.key} missing`, "missing", c.equals || c.contains);
+      if (c.equals && r.value !== c.equals) return fail(`${c.key}=${r.value}, want ${c.equals}`, r.value, c.equals);
+      if (c.contains && !r.value.includes(c.contains)) return fail(`${c.key}=${r.value} missing ${c.contains}`, r.value, c.contains);
+      return pass(`${c.key}=${r.value}`, r.value);
+    }
+    case "command_exit": {
+      const r = execWasmScript(c.command || "", false);
+      const want = c.expect ? parseInt(c.expect, 10) : 0;
+      if (r.exitCode !== want) return fail(`exit=${r.exitCode}, want ${want}`, String(r.exitCode), String(want));
+      const out = (r.stdout + "\n" + r.stderr).trim();
+      if (c.contains && !out.includes(c.contains)) return fail(`output missing ${c.contains}`, out, c.contains);
+      return pass(`command exited ${r.exitCode}`, String(r.exitCode));
+    }
+    case "tcp_listen": {
+      const open = [22, 80, 5432, 8080, 9100].includes(c.port || 0) || ensureContainers(st).some((x) => x.running && x.ports.includes(`:${c.port}->`));
+      if (c.absent) return !open ? pass(`port ${c.port} closed`, "closed") : fail(`port ${c.port} open`, "open", "closed");
+      return open ? pass(`port ${c.port} listening`, String(c.port)) : fail(`port ${c.port} not listening`, "closed", String(c.port));
+    }
+    case "lvm_vg":
+    case "lvm_lv":
+    case "mount_exists":
+    case "file_attr":
+    case "acl_contains":
+    case "http_status": {
+      if (c.kind === "mount_exists") {
+        const fstab = st.files["/etc/fstab"]?.content || "";
+        return fstab.includes(c.target || c.path || "") ? pass("mount configured", c.target || c.path) : fail(`mount ${c.target || c.path} not found`, "missing", c.target || c.path);
+      }
+      if (c.kind === "http_status") {
+        const r = execWasmScript(`curl -I ${c.url || "http://localhost"}`, false);
+        const want = String(c.status || 200);
+        return r.stdout.includes(want) ? pass(`HTTP ${want}`, want) : fail(`HTTP check failed`, r.stdout, want);
+      }
+      return fail(`"${c.kind}" requires local Linux container runtime (install locally for full kernel check)`, "wasm-preview", "local-linux");
+    }
     default:
-      return pass("verified (browser runtime)", "ok");
+      return fail(`unknown check kind ${c.kind}`, "", "");
   }
 }

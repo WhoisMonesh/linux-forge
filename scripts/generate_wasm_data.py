@@ -72,7 +72,10 @@ def main() -> int:
             hf = bdir / "private" / qid / "hints.md"
             sf = bdir / "private" / qid / "solution.md"
             cf = bdir / "private" / qid / "checks.json"
-            hints = [hf.read_text().strip()] if hf.exists() and hf.read_text().strip() else []
+            if hf.exists() and hf.read_text().strip():
+                hints = [p.strip() for p in re.split(r"\n---\n", hf.read_text().replace("\r\n", "\n")) if p.strip()]
+            else:
+                hints = []
             checks = json.loads(cf.read_text()) if cf.exists() else []
             track_qs.append({
                 "id": qid,
@@ -81,6 +84,7 @@ def main() -> int:
                 "difficulty": q.get("difficulty", ""),
                 "weight": q.get("weight", 1),
                 "targetSeconds": q.get("targetSeconds", 180),
+                "params": q.get("params", {}),
                 "markdown": qf.read_text() if qf.exists() else "",
                 "setup": spf.read_text() if spf.exists() else "",
                 "docs": q.get("docs", []),

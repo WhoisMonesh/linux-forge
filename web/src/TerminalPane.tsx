@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { Terminal } from "@xterm/xterm";
 import { FitAddon } from "@xterm/addon-fit";
 import { isWasmMode } from "./otaWasm";
-import { execWasmScript, getVState } from "./wasmRuntime";
+import { completeWasmInput, execWasmScript, getVState } from "./wasmRuntime";
 
 interface Props {
   sessionSeed?: string;
@@ -112,6 +112,27 @@ export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuick
           const cur = line;
           line = "";
           execLine(cur);
+        } else if (data === "\t") {
+          // Tab autocomplete for commands and virtual FS paths
+          const matches = completeWasmInput(line);
+          if (matches.length === 1) {
+            const parts = line.split(/\s+/);
+            parts[parts.length - 1] = matches[0];
+            line = parts.join(" ");
+            term.write("\r\x1b[2K" + prompt() + line);
+          } else if (matches.length > 1) {
+            term.write("\r\n" + matches.slice(0, 24).join("  ") + "\r\n" + prompt() + line);
+          }
+        } else if (data === "\u0012") {
+          // Ctrl+R reverse search against command history
+          const q = line.trim();
+          const hit = [...hist].reverse().find((h) => !q || h.includes(q));
+          if (hit) {
+            line = hit;
+            term.write("\r\x1b[2K" + prompt() + line);
+          } else {
+            term.write("\r\x1b[2K(reverse-i-search): not found\r\n" + prompt() + line);
+          }
         } else if (data === "\u007f" || data === "\b") {
           if (line.length > 0) {
             line = line.slice(0, -1);
