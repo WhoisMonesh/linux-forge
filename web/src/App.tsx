@@ -1022,6 +1022,25 @@ export function App() {
                   </div>
 
                   <div>
+                    <h4 style={{ margin: "0.4rem 0" }}>Containers ({sysOv.containers.length})</h4>
+                    <table className="tbl">
+                      <thead><tr><th>Name</th><th>Image</th><th>Status</th><th>Ports</th></tr></thead>
+                      <tbody>
+                        {sysOv.containers.length === 0 ? (
+                          <tr><td colSpan={4} style={{ color: "var(--muted)" }}>No containers running.</td></tr>
+                        ) : sysOv.containers.map((c) => (
+                          <tr key={c.name}>
+                            <td><code>{c.name}</code></td>
+                            <td>{c.image}</td>
+                            <td style={{ color: c.running ? "#34d399" : "#f87171" }}>{c.status}</td>
+                            <td><code>{c.ports || "-"}</code></td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div>
                     <h4 style={{ margin: "0.4rem 0" }}>Staged Lab Files ({labFiles.length})</h4>
                     {labFiles.length === 0 ? (
                       <div style={{ color: "var(--muted)", fontSize: "0.82rem" }}>No staged files under /opt or /etc yet.</div>

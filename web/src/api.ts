@@ -280,6 +280,7 @@ export const api = {
   systemFiles: () => (isWasmMode() ? wasmApi.systemFiles() : serverApi.systemFiles()),
   systemFile: (path: string) => (isWasmMode() ? wasmApi.systemFile(path) : serverApi.systemFile(path)),
   systemFileDiff: (path: string) => (isWasmMode() ? wasmApi.systemFileDiff(path) : serverApi.systemFileDiff(path)),
+  systemDiffSummary: () => (isWasmMode() ? wasmApi.systemDiffSummary() : serverApi.systemDiffSummary()),
   systemFileSave: (path: string, content: string) => (isWasmMode() ? wasmApi.systemFileSave(path, content) : serverApi.systemFileSave(path, content)),
   srsDue: () => (isWasmMode() ? wasmApi.srsDue() : serverApi.srsDue()),
   roadmaps: () => (isWasmMode() ? wasmApi.roadmaps() : serverApi.roadmaps()),

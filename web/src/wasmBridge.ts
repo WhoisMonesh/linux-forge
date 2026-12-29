@@ -11,6 +11,7 @@ import type {
 } from "./api";
 import {
   applySetupScript,
+  changedWasmFiles,
   clearWasmAudit,
   diffWasmFile,
   execWasmScript,
@@ -589,6 +590,11 @@ export const wasmApi = {
     await ensureSessionStaged(readSession());
     return diffWasmFile(path);
   },
+  systemDiffSummary: async () => {
+    await ensureSessionStaged(readSession());
+    const files = changedWasmFiles();
+    return { count: files.length, files };
+  },
   systemFileSave: async (path: string, content: string) => {
     await ensureSessionStaged(readSession());
     const r = writeWasmFile(path, content);
@@ -596,16 +602,39 @@ export const wasmApi = {
   },
   srsDue: async () => {
     const hist = readHistory();
-    const items: { bankId: string; bankTitle: string; questionId: string; title: string; lastSeen: string; nextDue: string; intervalDays: number; streak: number; due: boolean; reason: string }[] = [];
-    const seen = new Set<string>();
-    for (const a of hist) {
+    const intervals = [1, 3, 7, 14, 30];
+    const now = Date.now();
+    const map = new Map<string, { bankId: string; qid: string; lastSeen: string; streak: number; failed: boolean }>();
+    for (let i = hist.length - 1; i >= 0; i--) {
+      const a = hist[i];
       for (const qid of a.failedIds || []) {
         const k = `${a.bankId}/${qid}`;
-        if (seen.has(k)) continue;
-        seen.add(k);
-        items.push({ bankId: a.bankId, bankTitle: a.bankId, questionId: qid, title: qid, lastSeen: a.at, nextDue: a.at, intervalDays: 1, streak: 0, due: true, reason: "Missed in last attempt — retry with fresh seed" });
+        map.set(k, { bankId: a.bankId, qid, lastSeen: a.at, streak: 0, failed: true });
+      }
+      if (a.passed && (!a.failedIds || a.failedIds.length === 0)) {
+        for (const [k, st] of map.entries()) {
+          if (st.bankId === a.bankId) map.set(k, { ...st, lastSeen: a.at, streak: st.streak + 1, failed: false });
+        }
       }
     }
+    const items = Array.from(map.values()).map((st) => {
+      const intervalDays = intervals[Math.min(st.streak, intervals.length - 1)];
+      const nextMs = new Date(st.lastSeen).getTime() + intervalDays * 86400 * 1000;
+      const due = st.failed || now >= nextMs;
+      return {
+        bankId: st.bankId,
+        bankTitle: st.bankId,
+        questionId: st.qid,
+        title: st.qid,
+        lastSeen: st.lastSeen,
+        nextDue: new Date(st.failed ? st.lastSeen : nextMs).toISOString(),
+        intervalDays,
+        streak: st.streak,
+        due,
+        reason: st.failed ? "Missed in last attempt — retry with fresh seed" : "Scheduled review interval reached",
+      };
+    });
+    items.sort((a, b) => Number(b.due) - Number(a.due) || a.nextDue.localeCompare(b.nextDue));
     return { items };
   },
   roadmaps: async () => {
@@ -621,7 +650,7 @@ export const wasmApi = {
       { id: "cloud-k8s", title: "Containers, Kubernetes & Cloud", level: "Intermediate–Adv", hours: 32, banks: ["containers-k8s-ops", "kubernetes-troubleshooting", "cloud-aws-gcp-azure", "service-mesh-api-gw"] },
       { id: "sec-iam", title: "Security Hardening, IAM & DevSecOps", level: "Advanced", hours: 26, banks: ["security-hardening", "security-compliance-devsecops", "iam-ldap-sso"] },
       { id: "net-storage", title: "Networking, VPN/DNS, DB & Storage DR", level: "Advanced", hours: 28, banks: ["networking-vpn-dns", "databases-messaging", "storage-backup-dr", "edge-cdn-mail-voip"] },
-      { id: "sre-platform", title: "SRE, CI/CD, Data & Platform Eng", level: "Senior / Staff", hours: 30, banks: ["devops-sre", "observability-cicd", "cicd-gitops-advanced", "sre-chaos-reliability", "data-engineering-streaming", "finops-platform-idp", "rhel-systemd-advanced"] },
+      { id: "sre-platform", title: "SRE, CI/CD, Data & Platform Eng", level: "Senior / Staff", hours: 34, banks: ["capstone-incidents", "devops-sre", "observability-cicd", "cicd-gitops-advanced", "sre-chaos-reliability", "data-engineering-streaming", "finops-platform-idp", "rhel-systemd-advanced"] },
     ];
     return {
       roadmaps: defs.map((rm) => {

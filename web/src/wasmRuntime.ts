@@ -1427,6 +1427,95 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       stdout = `--------------e------- ${target}\n`;
       return finish();
     }
+    case "jq": {
+      const filter = args.find((a) => a.startsWith(".")) || ".";
+      const fileArg = args.find((a) => !a.startsWith("-") && a !== filter);
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      try {
+        const doc = JSON.parse(text);
+        if (filter === ".") {
+          stdout = JSON.stringify(doc, null, 2) + "\n";
+        } else {
+          const r = lookupJsonPath(doc, filter.replace(/^\./, ""));
+          if (!r.found) stdout = "null\n";
+          else if (typeof r.value === "string") stdout = (args.includes("-r") ? r.value : JSON.stringify(r.value)) + "\n";
+          else stdout = JSON.stringify(r.value, null, 2) + "\n";
+        }
+      } catch {
+        stderr = "parse error: Invalid JSON\n";
+        exitCode = 4;
+      }
+      return finish();
+    }
+    case "yq": {
+      const filter = args.find((a) => a.startsWith(".")) || ".";
+      const fileArg = args.find((a) => !a.startsWith("-") && a !== filter);
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      if (filter === ".") {
+        stdout = text;
+      } else {
+        const r = lookupYaml(text, filter.replace(/^\./, ""));
+        stdout = (r.found ? r.value : "null") + "\n";
+      }
+      return finish();
+    }
+    case "diff": {
+      const pos = args.filter((a) => !a.startsWith("-"));
+      if (pos.length < 2) { stderr = "diff: missing operand\n"; exitCode = 2; return finish(); }
+      const a = st.files[resolvePath(st.cwd, pos[0])]?.content;
+      const b = st.files[resolvePath(st.cwd, pos[1])]?.content;
+      if (a === undefined || b === undefined) { stderr = "diff: No such file or directory\n"; exitCode = 2; return finish(); }
+      if (a === b) return finish();
+      const la = a.replace(/\n$/, "").split("\n");
+      const lb = b.replace(/\n$/, "").split("\n");
+      const out = [`--- ${pos[0]}`, `+++ ${pos[1]}`];
+      const n = Math.max(la.length, lb.length);
+      for (let i = 0; i < n; i++) {
+        if (la[i] === lb[i]) out.push(` ${la[i] ?? ""}`);
+        else {
+          if (i < la.length) out.push(`-${la[i]}`);
+          if (i < lb.length) out.push(`+${lb[i]}`);
+        }
+      }
+      stdout = out.join("\n") + "\n";
+      exitCode = 1;
+      return finish();
+    }
+    case "base64": {
+      const fileArg = args.find((a) => !a.startsWith("-"));
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      try {
+        stdout = args.includes("-d") || args.includes("--decode") ? atob(text.trim()) : btoa(text) + "\n";
+      } catch {
+        stderr = "base64: invalid input\n";
+        exitCode = 1;
+      }
+      return finish();
+    }
+    case "sha256sum":
+    case "md5sum": {
+      const fileArg = args.find((a) => !a.startsWith("-"));
+      const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
+      let h = 2166136261 >>> 0;
+      for (let i = 0; i < text.length; i++) { h ^= text.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+      const hex = h.toString(16).padStart(8, "0");
+      const digest = cmd === "md5sum" ? hex.repeat(4) : hex.repeat(8);
+      stdout = `${digest}  ${fileArg || "-"}\n`;
+      return finish();
+    }
+    case "file": {
+      const p = resolvePath(st.cwd, args.find((a) => !a.startsWith("-")) || "");
+      const f = st.files[p];
+      if (!f) { stdout = `${p}: cannot open (No such file or directory)\n`; return finish(); }
+      const kind = f.content.startsWith("#!") ? "Bourne-Again shell script" : f.content.trim().startsWith("{") ? "JSON data" : f.content.includes("<?xml") ? "XML document" : "ASCII text";
+      stdout = `${p}: ${kind}\n`;
+      return finish();
+    }
+    case "xargs": {
+      const subCmd = args.filter((a) => !a.startsWith("-")).join(" ") || "echo";
+      const items = stdin.trim().split(/\s+/).filter(Boolean).join(" ");
+      return execSingle(st, `${subCmd} ${items}`.trim(), "");
+    }
     case "history":
       stdout = st.history.map((h, i) => `  ${i + 1}  ${h}`).join("\n") + "\n";
       return finish();
@@ -1591,6 +1680,27 @@ export function writeWasmFile(fp: string, content: string): { path: string; line
   return { path: clean, lines: countLines(content) };
 }
 
+export function changedWasmFiles(): { path: string; added: number; removed: number }[] {
+  const st = getVState();
+  const base = st.baseline || {};
+  const out: { path: string; added: number; removed: number }[] = [];
+  for (const [p, orig] of Object.entries(base)) {
+    const cur = st.files[p]?.content;
+    if (cur === undefined || cur === orig) continue;
+    const oLines = orig.replace(/\n+$/, "").split("\n");
+    const nLines = cur.replace(/\n+$/, "").split("\n");
+    let added = 0, removed = 0;
+    const n = Math.max(oLines.length, nLines.length);
+    for (let i = 0; i < n; i++) {
+      if (oLines[i] === nLines[i]) continue;
+      if (i < oLines.length) removed++;
+      if (i < nLines.length) added++;
+    }
+    out.push({ path: p, added, removed });
+  }
+  return out;
+}
+
 export function diffWasmFile(fp: string): { path: string; changed: boolean; diff: string } {
   const st = getVState();
   const clean = resolvePath("/", fp);
@@ -1667,6 +1777,7 @@ const WASM_CMDS = [
   "hostname", "hostnamectl", "timedatectl", "lsb_release", "uname", "date",
   "ps", "df", "free", "uptime", "nproc", "lscpu", "lsblk", "env", "export", "openssl",
   "ip", "ss", "ping", "dig", "nslookup", "curl", "docker", "podman", "kubectl",
+  "jq", "yq", "diff", "sha256sum", "md5sum", "base64", "file", "xargs",
   "apachectl", "nginx", "catalina.sh", "haproxy", "ansible-playbook", "terraform", "help", "man", "history", "clear",
 ];
 
