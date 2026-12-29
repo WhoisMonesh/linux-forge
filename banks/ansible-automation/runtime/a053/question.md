@@ -1,7 +1,10 @@
-# Ansible: Provision LVM Volume Playbook
+# [Compliance Audit Finding] Ansible: Provision LVM Volume Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Provision LVM Volume Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/configure-lvm.yml`**.
+Internal security & reliability review raised finding **AUD-5450** for **Ansible: Provision LVM Volume Playbook**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/configure-lvm.yml` and remediate the misconfigured/drifted setting so that it enforces **`lvcreate`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/playbooks/configure-lvm.yml`
+- **Control requirement:** Configuration must explicitly enforce **`lvcreate`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/playbooks/configure-lvm.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

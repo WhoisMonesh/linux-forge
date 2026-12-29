@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for alpha
+# [SEV-2 Alert] Azure ARM/Bicep Storage Spec for alpha
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for alpha`**. A full configuration file is already staged at **`/opt/cloud/azure/alpha.bicep`**.
+Automated health checks flagged **Azure ARM/Bicep Storage Spec for alpha** (`CL181`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/alpha.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgalphalf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/azure/alpha.bicep`
+- **Symptom:** Service compliance verification failed because the expected setting **`stgalphalf`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/azure/alpha.bicep` and remediate the faulty directive so **`stgalphalf`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: grpc (caddy)
+# [On-Call Handoff] Caddy Reverse Proxy: grpc (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: grpc (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/grpc.caddy`**.
+Previous on-call escalated **Caddy Reverse Proxy: grpc (caddy)** (`AS117`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/grpc.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8617`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/caddy/sites/grpc.caddy`
+- **Goal:** Ensure **`8617`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/caddy/sites/grpc.caddy` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

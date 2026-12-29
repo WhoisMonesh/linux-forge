@@ -1,7 +1,12 @@
-# AWS IAM Least-Privilege Policy for omega
+# [Compliance Audit Finding] AWS IAM Least-Privilege Policy for omega
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for omega`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/omega.json`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/omega.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::omega-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Internal security & reliability review raised finding **AUD-3669** for **AWS IAM Least-Privilege Policy for omega**.
+
+- **Evidence path:** `/opt/cloud/aws/iam/omega.json`
+- **Control requirement:** Configuration must explicitly enforce **`arn:aws:s3:::omega-bucket/*`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/aws/iam/omega.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

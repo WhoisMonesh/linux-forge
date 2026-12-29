@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for echo
+# [Staging Promotion Blocker] AWS IAM Least-Privilege Policy for echo
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for echo`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/echo.json`**.
+Release automation paused promotion for **AWS IAM Least-Privilege Policy for echo** (`CL022`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/echo.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::echo-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/aws/iam/echo.json`
+- **Validation check:** Expects **`arn:aws:s3:::echo-bucket/*`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/aws/iam/echo.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

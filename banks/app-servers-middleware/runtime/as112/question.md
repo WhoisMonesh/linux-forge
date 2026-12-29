@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: forum (caddy)
+# [Post-Deploy Regression] Caddy Reverse Proxy: forum (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: forum (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/forum.caddy`**.
+Following the latest release window, canary verification caught a regression on **Caddy Reverse Proxy: forum (caddy)** (`AS112`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/forum.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8612`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/caddy/sites/forum.caddy`
+- **Expected baseline:** **`8612`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/caddy/sites/forum.caddy` without replacing the entire file with a stub.
+- Restore **`8612`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Flux Kustomization CR for jade
+# [SEV-2 Alert] Flux Kustomization CR for jade
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for jade`**. A full configuration file is already staged at **`/opt/gitops/flux/jade.yaml`**.
+Automated health checks flagged **Flux Kustomization CR for jade** (`CI217`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/jade.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: jade`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/flux/jade.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: jade`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/flux/jade.yaml` and remediate the faulty directive so **`name: jade`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

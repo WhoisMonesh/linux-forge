@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: restart rsyslog
+# [Staging Promotion Blocker] Idempotent Ansible Handler: restart rsyslog
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: restart rsyslog`**. A full configuration file is already staged at **`/opt/ansible/handlers/restart_rsyslog.yml`**.
+Release automation paused promotion for **Idempotent Ansible Handler: restart rsyslog** (`A101`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/restart_rsyslog.yml` and remediate the misconfigured/drifted setting so that it enforces **`restart rsyslog`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/handlers/restart_rsyslog.yml`
+- **Validation check:** Expects **`restart rsyslog`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/handlers/restart_rsyslog.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

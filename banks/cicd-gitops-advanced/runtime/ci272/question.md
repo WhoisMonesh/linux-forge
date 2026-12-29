@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for granite
+# [Post-Deploy Regression] Trivy Security Gate Config for granite
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for granite`**. A full configuration file is already staged at **`/opt/gitops/trivy/granite.yaml`**.
+Following the latest release window, canary verification caught a regression on **Trivy Security Gate Config for granite** (`CI272`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/granite.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: granite`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/trivy/granite.yaml`
+- **Expected baseline:** **`scan target: granite`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/trivy/granite.yaml` without replacing the entire file with a stub.
+- Restore **`scan target: granite`** and confirm the configuration parses cleanly.

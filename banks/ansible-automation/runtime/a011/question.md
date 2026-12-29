@@ -1,7 +1,10 @@
-# Build Ansible Inventory for US-EAST
+# [Change Request] Build Ansible Inventory for US-EAST
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for US-EAST`**. A full configuration file is already staged at **`/opt/ansible/inventories/us-east/hosts.ini`**.
+Production change ticket **CR-6717** requires bringing **`Build Ansible Inventory for US-EAST`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/us-east/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[us-east_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/ansible/inventories/us-east/hosts.ini`
+- **Required state:** Must enforce **`[us-east_web]`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/ansible/inventories/us-east/hosts.ini` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

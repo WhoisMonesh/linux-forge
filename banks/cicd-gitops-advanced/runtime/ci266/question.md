@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for fiber
+# [Staging Promotion Blocker] Trivy Security Gate Config for fiber
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for fiber`**. A full configuration file is already staged at **`/opt/gitops/trivy/fiber.yaml`**.
+Release automation paused promotion for **Trivy Security Gate Config for fiber** (`CI266`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/fiber.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: fiber`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/trivy/fiber.yaml`
+- **Validation check:** Expects **`scan target: fiber`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/trivy/fiber.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

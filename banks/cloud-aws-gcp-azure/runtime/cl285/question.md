@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for lunar
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for lunar
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for lunar`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/lunar.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for lunar** (`CL285`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/lunar.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: lunar-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/lunar.yaml`
+- **Expected baseline:** **`hostname: lunar-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/lunar.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: lunar-node`** and confirm the configuration parses cleanly.

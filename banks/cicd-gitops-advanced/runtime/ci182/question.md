@@ -1,7 +1,10 @@
-# Flux Kustomization CR for beta
+# [SEV-2 Alert] Flux Kustomization CR for beta
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for beta`**. A full configuration file is already staged at **`/opt/gitops/flux/beta.yaml`**.
+Automated health checks flagged **Flux Kustomization CR for beta** (`CI182`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/beta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: beta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/flux/beta.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: beta`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/flux/beta.yaml` and remediate the faulty directive so **`name: beta`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

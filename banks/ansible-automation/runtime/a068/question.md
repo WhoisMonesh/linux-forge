@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role grafana_dash
+# [Post-Deploy Regression] Vault/Vars Config for Role grafana_dash
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role grafana_dash`**. A full configuration file is already staged at **`/opt/ansible/group_vars/grafana_dash.yml`**.
+Following the latest release window, canary verification caught a regression on **Vault/Vars Config for Role grafana_dash** (`A068`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/grafana_dash.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: grafana_dash`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/group_vars/grafana_dash.yml`
+- **Expected baseline:** **`role_name: grafana_dash`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/group_vars/grafana_dash.yml` without replacing the entire file with a stub.
+- Restore **`role_name: grafana_dash`** and confirm the configuration parses cleanly.

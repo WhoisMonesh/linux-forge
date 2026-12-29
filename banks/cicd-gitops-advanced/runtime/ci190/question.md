@@ -1,7 +1,10 @@
-# Flux Kustomization CR for atlas
+# [SEV-2 Alert] Flux Kustomization CR for atlas
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for atlas`**. A full configuration file is already staged at **`/opt/gitops/flux/atlas.yaml`**.
+Automated health checks flagged **Flux Kustomization CR for atlas** (`CI190`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/atlas.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: atlas`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/flux/atlas.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: atlas`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/flux/atlas.yaml` and remediate the faulty directive so **`name: atlas`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

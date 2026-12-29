@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for iron
+# [Compliance Audit Finding] Cloud-Init Bootstrap User-Data for iron
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for iron`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/iron.yaml`**.
+Internal security & reliability review raised finding **AUD-7166** for **Cloud-Init Bootstrap User-Data for iron**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/iron.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: iron-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/cloud-init/iron.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`hostname: iron-node`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/cloud-init/iron.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

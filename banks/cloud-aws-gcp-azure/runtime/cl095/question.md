@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for horizon-logs
+# [Post-Deploy Regression] AWS S3 Lifecycle Policy for horizon-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for horizon-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/horizon-lifecycle.json`**.
+Following the latest release window, canary verification caught a regression on **AWS S3 Lifecycle Policy for horizon-logs** (`CL095`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/horizon-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-horizon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/aws/s3/horizon-lifecycle.json`
+- **Expected baseline:** **`expire-horizon`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/aws/s3/horizon-lifecycle.json` without replacing the entire file with a stub.
+- Restore **`expire-horizon`** and confirm the configuration parses cleanly.

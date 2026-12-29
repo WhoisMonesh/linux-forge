@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: config (gunicorn)
+# [Post-Deploy Regression] Gunicorn WSGI Worker: config (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: config (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/config.py`**.
+Following the latest release window, canary verification caught a regression on **Gunicorn WSGI Worker: config (gunicorn)** (`AS137`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/config.py` and remediate the misconfigured/drifted setting so that it enforces **`8637`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/gunicorn.d/config.py`
+- **Expected baseline:** **`8637`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/gunicorn.d/config.py` without replacing the entire file with a stub.
+- Restore **`8637`** and confirm the configuration parses cleanly.

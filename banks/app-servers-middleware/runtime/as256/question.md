@@ -1,7 +1,10 @@
-# PHP-FPM Pool Config: cms (php-fpm)
+# [Compliance Audit Finding] PHP-FPM Pool Config: cms (php-fpm)
 
-Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: cms (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/cms.conf`**.
+Internal security & reliability review raised finding **AUD-7786** for **PHP-FPM Pool Config: cms (php-fpm)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/cms.conf` and remediate the misconfigured/drifted setting so that it enforces **`8756`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/php/8.3/fpm/pool.d/cms.conf`
+- **Control requirement:** Configuration must explicitly enforce **`8756`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/php/8.3/fpm/pool.d/cms.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

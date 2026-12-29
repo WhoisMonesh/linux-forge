@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for orbit-logs
+# [Change Request] AWS S3 Lifecycle Policy for orbit-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for orbit-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/orbit-lifecycle.json`**.
+Production change ticket **CR-9536** requires bringing **`AWS S3 Lifecycle Policy for orbit-logs`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/orbit-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-orbit`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/aws/s3/orbit-lifecycle.json`
+- **Required state:** Must enforce **`expire-orbit`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/aws/s3/orbit-lifecycle.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

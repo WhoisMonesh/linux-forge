@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for zeta
+# [Post-Deploy Regression] Trivy Security Gate Config for zeta
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for zeta`**. A full configuration file is already staged at **`/opt/gitops/trivy/zeta.yaml`**.
+Following the latest release window, canary verification caught a regression on **Trivy Security Gate Config for zeta** (`CI246`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/zeta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: zeta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/trivy/zeta.yaml`
+- **Expected baseline:** **`scan target: zeta`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/trivy/zeta.yaml` without replacing the entire file with a stub.
+- Restore **`scan target: zeta`** and confirm the configuration parses cleanly.

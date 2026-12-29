@@ -1,7 +1,10 @@
-# Helm Chart Metadata: canary-chart
+# [Compliance Audit Finding] Helm Chart Metadata: canary-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: canary-chart`**. A full configuration file is already staged at **`/opt/helm/canary-chart/Chart.yaml`**.
+Internal security & reliability review raised finding **AUD-8476** for **Helm Chart Metadata: canary-chart**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/canary-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: canary-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/helm/canary-chart/Chart.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: canary-chart`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/helm/canary-chart/Chart.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

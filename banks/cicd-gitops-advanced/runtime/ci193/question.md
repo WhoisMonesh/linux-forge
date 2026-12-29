@@ -1,7 +1,10 @@
-# Flux Kustomization CR for carbon
+# [On-Call Handoff] Flux Kustomization CR for carbon
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for carbon`**. A full configuration file is already staged at **`/opt/gitops/flux/carbon.yaml`**.
+Previous on-call escalated **Flux Kustomization CR for carbon** (`CI193`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/carbon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: carbon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/flux/carbon.yaml`
+- **Goal:** Ensure **`name: carbon`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/flux/carbon.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: gateway (traefik)
+# [SEV-2 Alert] Traefik Dynamic Router: gateway (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: gateway (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/gateway.yml`**.
+Automated health checks flagged **Traefik Dynamic Router: gateway (traefik)** (`AS074`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/gateway.yml` and remediate the misconfigured/drifted setting so that it enforces **`8574`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/traefik/dynamic/gateway.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`8574`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/traefik/dynamic/gateway.yml` and remediate the faulty directive so **`8574`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

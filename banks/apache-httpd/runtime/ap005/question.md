@@ -1,5 +1,7 @@
 # Apache VirtualHost for assets.corp.internal
 
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
+
 Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for assets.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/assets.conf`**.
 
 **Requirements:**

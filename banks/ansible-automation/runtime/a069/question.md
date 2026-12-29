@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role loki_agent
+# [Post-Deploy Regression] Vault/Vars Config for Role loki_agent
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role loki_agent`**. A full configuration file is already staged at **`/opt/ansible/group_vars/loki_agent.yml`**.
+Following the latest release window, canary verification caught a regression on **Vault/Vars Config for Role loki_agent** (`A069`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/loki_agent.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: loki_agent`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/group_vars/loki_agent.yml`
+- **Expected baseline:** **`role_name: loki_agent`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/group_vars/loki_agent.yml` without replacing the entire file with a stub.
+- Restore **`role_name: loki_agent`** and confirm the configuration parses cleanly.

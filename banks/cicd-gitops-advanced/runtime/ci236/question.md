@@ -1,7 +1,10 @@
-# Flux Kustomization CR for onyx
+# [SEV-2 Alert] Flux Kustomization CR for onyx
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for onyx`**. A full configuration file is already staged at **`/opt/gitops/flux/onyx.yaml`**.
+Automated health checks flagged **Flux Kustomization CR for onyx** (`CI236`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/onyx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: onyx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/flux/onyx.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: onyx`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/flux/onyx.yaml` and remediate the faulty directive so **`name: onyx`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

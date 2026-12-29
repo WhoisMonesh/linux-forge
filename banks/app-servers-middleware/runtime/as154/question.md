@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: gateway (gunicorn)
+# [Staging Promotion Blocker] Gunicorn WSGI Worker: gateway (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: gateway (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/gateway.py`**.
+Release automation paused promotion for **Gunicorn WSGI Worker: gateway (gunicorn)** (`AS154`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/gateway.py` and remediate the misconfigured/drifted setting so that it enforces **`8654`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/gunicorn.d/gateway.py`
+- **Validation check:** Expects **`8654`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/gunicorn.d/gateway.py` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

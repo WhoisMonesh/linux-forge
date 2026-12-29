@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for onyx-logs
+# [Post-Deploy Regression] AWS S3 Lifecycle Policy for onyx-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for onyx-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/onyx-lifecycle.json`**.
+Following the latest release window, canary verification caught a regression on **AWS S3 Lifecycle Policy for onyx-logs** (`CL116`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/onyx-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-onyx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/aws/s3/onyx-lifecycle.json`
+- **Expected baseline:** **`expire-onyx`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/aws/s3/onyx-lifecycle.json` without replacing the entire file with a stub.
+- Restore **`expire-onyx`** and confirm the configuration parses cleanly.

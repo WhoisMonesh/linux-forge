@@ -1,7 +1,12 @@
-# Build Ansible Inventory for STAGE
+# [Compliance Audit Finding] Build Ansible Inventory for STAGE
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for STAGE`**. A full configuration file is already staged at **`/opt/ansible/inventories/stage/hosts.ini`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/stage/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[stage_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Internal security & reliability review raised finding **AUD-2886** for **Build Ansible Inventory for STAGE**.
+
+- **Evidence path:** `/opt/ansible/inventories/stage/hosts.ini`
+- **Control requirement:** Configuration must explicitly enforce **`[stage_web]`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/inventories/stage/hosts.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

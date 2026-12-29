@@ -1,7 +1,10 @@
-# Compose Stack Definition: elastic-kibana
+# [Compliance Audit Finding] Compose Stack Definition: elastic-kibana
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: elastic-kibana`**. A full configuration file is already staged at **`/opt/compose/elastic-kibana/docker-compose.yml`**.
+Internal security & reliability review raised finding **AUD-6461** for **Compose Stack Definition: elastic-kibana**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/elastic-kibana/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`elastic-kibana:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/compose/elastic-kibana/docker-compose.yml`
+- **Control requirement:** Configuration must explicitly enforce **`elastic-kibana:`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/compose/elastic-kibana/docker-compose.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,12 @@
-# AWS IAM Least-Privilege Policy for delta
+# [Change Request] AWS IAM Least-Privilege Policy for delta
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for delta`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/delta.json`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/delta.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::delta-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Production change ticket **CR-5272** requires bringing **`AWS IAM Least-Privilege Policy for delta`** back into baseline compliance.
+
+- **Target config:** `/opt/cloud/aws/iam/delta.json`
+- **Required state:** Must enforce **`arn:aws:s3:::delta-bucket/*`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/aws/iam/delta.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

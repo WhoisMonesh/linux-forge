@@ -1,7 +1,10 @@
-# PHP-FPM Pool Config: chat (php-fpm)
+# [Post-Deploy Regression] PHP-FPM Pool Config: chat (php-fpm)
 
-Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: chat (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/chat.conf`**.
+Following the latest release window, canary verification caught a regression on **PHP-FPM Pool Config: chat (php-fpm)** (`AS254`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/chat.conf` and remediate the misconfigured/drifted setting so that it enforces **`8754`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/php/8.3/fpm/pool.d/chat.conf`
+- **Expected baseline:** **`8754`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/php/8.3/fpm/pool.d/chat.conf` without replacing the entire file with a stub.
+- Restore **`8754`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for origin
+# [Post-Deploy Regression] Trivy Security Gate Config for origin
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for origin`**. A full configuration file is already staged at **`/opt/gitops/trivy/origin.yaml`**.
+Following the latest release window, canary verification caught a regression on **Trivy Security Gate Config for origin** (`CI298`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/origin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: origin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/trivy/origin.yaml`
+- **Expected baseline:** **`scan target: origin`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/trivy/origin.yaml` without replacing the entire file with a stub.
+- Restore **`scan target: origin`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role elk_shipper
+# [Compliance Audit Finding] Vault/Vars Config for Role elk_shipper
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role elk_shipper`**. A full configuration file is already staged at **`/opt/ansible/group_vars/elk_shipper.yml`**.
+Internal security & reliability review raised finding **AUD-2228** for **Vault/Vars Config for Role elk_shipper**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/elk_shipper.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: elk_shipper`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/group_vars/elk_shipper.yml`
+- **Control requirement:** Configuration must explicitly enforce **`role_name: elk_shipper`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/group_vars/elk_shipper.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

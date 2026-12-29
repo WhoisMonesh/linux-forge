@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for atlas
+# [SEV-2 Alert] Azure ARM/Bicep Storage Spec for atlas
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for atlas`**. A full configuration file is already staged at **`/opt/cloud/azure/atlas.bicep`**.
+Automated health checks flagged **Azure ARM/Bicep Storage Spec for atlas** (`CL190`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/atlas.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgatlaslf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/azure/atlas.bicep`
+- **Symptom:** Service compliance verification failed because the expected setting **`stgatlaslf`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/azure/atlas.bicep` and remediate the faulty directive so **`stgatlaslf`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

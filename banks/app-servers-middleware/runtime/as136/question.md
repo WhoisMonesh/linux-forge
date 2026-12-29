@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: cms (gunicorn)
+# [Change Request] Gunicorn WSGI Worker: cms (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: cms (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/cms.py`**.
+Production change ticket **CR-3999** requires bringing **`Gunicorn WSGI Worker: cms (gunicorn)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/cms.py` and remediate the misconfigured/drifted setting so that it enforces **`8636`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/gunicorn.d/cms.py`
+- **Required state:** Must enforce **`8636`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/gunicorn.d/cms.py` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

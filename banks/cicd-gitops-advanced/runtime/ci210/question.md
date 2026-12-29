@@ -1,7 +1,10 @@
-# Flux Kustomization CR for fusion
+# [Post-Deploy Regression] Flux Kustomization CR for fusion
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for fusion`**. A full configuration file is already staged at **`/opt/gitops/flux/fusion.yaml`**.
+Following the latest release window, canary verification caught a regression on **Flux Kustomization CR for fusion** (`CI210`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/fusion.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fusion`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/flux/fusion.yaml`
+- **Expected baseline:** **`name: fusion`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/flux/fusion.yaml` without replacing the entire file with a stub.
+- Restore **`name: fusion`** and confirm the configuration parses cleanly.

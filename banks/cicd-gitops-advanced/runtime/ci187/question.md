@@ -1,7 +1,10 @@
-# Flux Kustomization CR for theta
+# [On-Call Handoff] Flux Kustomization CR for theta
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for theta`**. A full configuration file is already staged at **`/opt/gitops/flux/theta.yaml`**.
+Previous on-call escalated **Flux Kustomization CR for theta** (`CI187`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/theta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: theta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/flux/theta.yaml`
+- **Goal:** Ensure **`name: theta`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/flux/theta.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: export (caddy)
+# [On-Call Handoff] Caddy Reverse Proxy: export (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: export (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/export.caddy`**.
+Previous on-call escalated **Caddy Reverse Proxy: export (caddy)** (`AS106`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/export.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8606`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/caddy/sites/export.caddy`
+- **Goal:** Ensure **`8606`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/caddy/sites/export.caddy` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

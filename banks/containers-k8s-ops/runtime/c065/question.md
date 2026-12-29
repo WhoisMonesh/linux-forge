@@ -1,7 +1,10 @@
-# K8s Secret: tls-cert
+# [Change Request] K8s Secret: tls-cert
 
-Configuration drift was detected during routine verification for **`K8s Secret: tls-cert`**. A full configuration file is already staged at **`/opt/k8s/secret-tls-cert.yaml`**.
+Production change ticket **CR-7416** requires bringing **`K8s Secret: tls-cert`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/secret-tls-cert.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Secret`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/k8s/secret-tls-cert.yaml`
+- **Required state:** Must enforce **`kind: Secret`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/k8s/secret-tls-cert.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

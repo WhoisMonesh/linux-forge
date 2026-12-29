@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role lvm_storage
+# [Compliance Audit Finding] Vault/Vars Config for Role lvm_storage
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role lvm_storage`**. A full configuration file is already staged at **`/opt/ansible/group_vars/lvm_storage.yml`**.
+Internal security & reliability review raised finding **AUD-4264** for **Vault/Vars Config for Role lvm_storage**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/lvm_storage.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: lvm_storage`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/group_vars/lvm_storage.yml`
+- **Control requirement:** Configuration must explicitly enforce **`role_name: lvm_storage`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/group_vars/lvm_storage.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for omega
+# [Change Request] Cloud-Init Bootstrap User-Data for omega
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for omega`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/omega.yaml`**.
+Production change ticket **CR-5181** requires bringing **`Cloud-Init Bootstrap User-Data for omega`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/omega.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: omega-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/cloud-init/omega.yaml`
+- **Required state:** Must enforce **`hostname: omega-node`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/cloud-init/omega.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

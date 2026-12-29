@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: downloads (pm2)
+# [On-Call Handoff] PM2 Node Cluster Config: downloads (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: downloads (pm2)`**. A full configuration file is already staged at **`/etc/pm2/downloads.json`**.
+Previous on-call escalated **PM2 Node Cluster Config: downloads (pm2)** (`AS222`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/downloads.json` and remediate the misconfigured/drifted setting so that it enforces **`8722`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/pm2/downloads.json`
+- **Goal:** Ensure **`8722`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/pm2/downloads.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

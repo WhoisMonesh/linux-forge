@@ -1,7 +1,10 @@
-# Helm Chart Metadata: monitoring-chart
+# [Post-Deploy Regression] Helm Chart Metadata: monitoring-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: monitoring-chart`**. A full configuration file is already staged at **`/opt/helm/monitoring-chart/Chart.yaml`**.
+Following the latest release window, canary verification caught a regression on **Helm Chart Metadata: monitoring-chart** (`C086`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/monitoring-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: monitoring-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/helm/monitoring-chart/Chart.yaml`
+- **Expected baseline:** **`name: monitoring-chart`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/helm/monitoring-chart/Chart.yaml` without replacing the entire file with a stub.
+- Restore **`name: monitoring-chart`** and confirm the configuration parses cleanly.

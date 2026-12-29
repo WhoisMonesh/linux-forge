@@ -1,7 +1,10 @@
-# uWSGI App Config: files (uwsgi)
+# [SEV-2 Alert] uWSGI App Config: files (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: files (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/files.ini`**.
+Automated health checks flagged **uWSGI App Config: files (uwsgi)** (`AS188`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/files.ini` and remediate the misconfigured/drifted setting so that it enforces **`8688`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/uwsgi/apps-available/files.ini`
+- **Symptom:** Service compliance verification failed because the expected setting **`8688`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/uwsgi/apps-available/files.ini` and remediate the faulty directive so **`8688`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: forms (gunicorn)
+# [Post-Deploy Regression] Gunicorn WSGI Worker: forms (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: forms (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/forms.py`**.
+Following the latest release window, canary verification caught a regression on **Gunicorn WSGI Worker: forms (gunicorn)** (`AS151`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/forms.py` and remediate the misconfigured/drifted setting so that it enforces **`8651`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/gunicorn.d/forms.py`
+- **Expected baseline:** **`8651`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/gunicorn.d/forms.py` without replacing the entire file with a stub.
+- Restore **`8651`** and confirm the configuration parses cleanly.

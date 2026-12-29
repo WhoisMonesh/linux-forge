@@ -1,7 +1,10 @@
-# Compose Stack Definition: wordpress-mariadb
+# [On-Call Handoff] Compose Stack Definition: wordpress-mariadb
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: wordpress-mariadb`**. A full configuration file is already staged at **`/opt/compose/wordpress-mariadb/docker-compose.yml`**.
+Previous on-call escalated **Compose Stack Definition: wordpress-mariadb** (`C048`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/wordpress-mariadb/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`wordpress-mariadb:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/compose/wordpress-mariadb/docker-compose.yml`
+- **Goal:** Ensure **`wordpress-mariadb:`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/compose/wordpress-mariadb/docker-compose.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

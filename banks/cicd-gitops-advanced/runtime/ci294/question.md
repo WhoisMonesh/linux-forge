@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for nova
+# [Change Request] Trivy Security Gate Config for nova
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for nova`**. A full configuration file is already staged at **`/opt/gitops/trivy/nova.yaml`**.
+Production change ticket **CR-1149** requires bringing **`Trivy Security Gate Config for nova`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/nova.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: nova`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/trivy/nova.yaml`
+- **Required state:** Must enforce **`scan target: nova`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/trivy/nova.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

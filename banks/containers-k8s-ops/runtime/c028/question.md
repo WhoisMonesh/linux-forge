@@ -1,7 +1,10 @@
-# Compose Stack Definition: pg-pgadmin
+# [Post-Deploy Regression] Compose Stack Definition: pg-pgadmin
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: pg-pgadmin`**. A full configuration file is already staged at **`/opt/compose/pg-pgadmin/docker-compose.yml`**.
+Following the latest release window, canary verification caught a regression on **Compose Stack Definition: pg-pgadmin** (`C028`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/pg-pgadmin/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`pg-pgadmin:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/compose/pg-pgadmin/docker-compose.yml`
+- **Expected baseline:** **`pg-pgadmin:`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/compose/pg-pgadmin/docker-compose.yml` without replacing the entire file with a stub.
+- Restore **`pg-pgadmin:`** and confirm the configuration parses cleanly.

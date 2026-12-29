@@ -1,7 +1,10 @@
-# Argo CD Application CR for glide
+# [Compliance Audit Finding] Argo CD Application CR for glide
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for glide`**. A full configuration file is already staged at **`/opt/gitops/argocd/glide.yaml`**.
+Internal security & reliability review raised finding **AUD-7958** for **Argo CD Application CR for glide**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/glide.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: glide`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/argocd/glide.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: glide`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/argocd/glide.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for oasis
+# [Staging Promotion Blocker] Azure ARM/Bicep Storage Spec for oasis
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for oasis`**. A full configuration file is already staged at **`/opt/cloud/azure/oasis.bicep`**.
+Release automation paused promotion for **Azure ARM/Bicep Storage Spec for oasis** (`CL235`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/oasis.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgoasislf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/azure/oasis.bicep`
+- **Validation check:** Expects **`stgoasislf`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/azure/oasis.bicep` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Ansible: Install JQ JSON CLI Playbook
+# [SEV-2 Alert] Ansible: Install JQ JSON CLI Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Install JQ JSON CLI Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-jq.yml`**.
+Automated health checks flagged **Ansible: Install JQ JSON CLI Playbook** (`A042`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/install-jq.yml` and remediate the misconfigured/drifted setting so that it enforces **`jq`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/ansible/playbooks/install-jq.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`jq`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/ansible/playbooks/install-jq.yml` and remediate the faulty directive so **`jq`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

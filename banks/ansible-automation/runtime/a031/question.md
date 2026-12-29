@@ -1,7 +1,10 @@
-# Ansible: Deploy Redis Cache Playbook
+# [Change Request] Ansible: Deploy Redis Cache Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Deploy Redis Cache Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-redis.yml`**.
+Production change ticket **CR-1470** requires bringing **`Ansible: Deploy Redis Cache Playbook`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/install-redis.yml` and remediate the misconfigured/drifted setting so that it enforces **`redis-server`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/ansible/playbooks/install-redis.yml`
+- **Required state:** Must enforce **`redis-server`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/ansible/playbooks/install-redis.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

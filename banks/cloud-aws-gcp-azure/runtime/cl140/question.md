@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for crown
+# [Staging Promotion Blocker] GCP IAM Role Binding Spec for crown
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for crown`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/crown.yaml`**.
+Release automation paused promotion for **GCP IAM Role Binding Spec for crown** (`CL140`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/crown.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:crown@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/gcp/iam/crown.yaml`
+- **Validation check:** Expects **`serviceAccount:crown@prod-proj.iam.gserviceaccount.com`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/gcp/iam/crown.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

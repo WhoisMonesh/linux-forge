@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for core
+# [Staging Promotion Blocker] AWS IAM Least-Privilege Policy for core
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for core`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/core.json`**.
+Release automation paused promotion for **AWS IAM Least-Privilege Policy for core** (`CL019`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/core.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::core-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/aws/iam/core.json`
+- **Validation check:** Expects **`arn:aws:s3:::core-bucket/*`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/aws/iam/core.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

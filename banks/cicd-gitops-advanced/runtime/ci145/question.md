@@ -1,7 +1,10 @@
-# Argo CD Application CR for falcon
+# [On-Call Handoff] Argo CD Application CR for falcon
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for falcon`**. A full configuration file is already staged at **`/opt/gitops/argocd/falcon.yaml`**.
+Previous on-call escalated **Argo CD Application CR for falcon** (`CI145`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/falcon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: falcon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/argocd/falcon.yaml`
+- **Goal:** Ensure **`name: falcon`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/argocd/falcon.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /opt/dockerfiles/rust-gw
 cat <<'EOF' > /opt/dockerfiles/rust-gw/Dockerfile
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # syntax=docker/dockerfile:1.7
 # Production container image definition (non-root-dockerfile-for-rust / c004)
 FROM legacy-base:deprecated

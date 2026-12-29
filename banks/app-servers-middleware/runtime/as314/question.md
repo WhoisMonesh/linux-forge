@@ -1,7 +1,10 @@
-# Varnish Cache Backend: gateway (varnish)
+# [Compliance Audit Finding] Varnish Cache Backend: gateway (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: gateway (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/gateway.vcl`**.
+Internal security & reliability review raised finding **AUD-2486** for **Varnish Cache Backend: gateway (varnish)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/gateway.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8814`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/varnish/vcl.d/gateway.vcl`
+- **Control requirement:** Configuration must explicitly enforce **`8814`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/varnish/vcl.d/gateway.vcl`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

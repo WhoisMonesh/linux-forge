@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for cipher
+# [SEV-2 Alert] Jenkinsfile Pipeline for cipher
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for cipher`**. A full configuration file is already staged at **`/opt/gitops/jenkins/cipher/Jenkinsfile`**.
+Automated health checks flagged **Jenkinsfile Pipeline for cipher** (`CI075`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/cipher/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-cipher`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/jenkins/cipher/Jenkinsfile`
+- **Symptom:** Service compliance verification failed because the expected setting **`Build-cipher`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/jenkins/cipher/Jenkinsfile` and remediate the faulty directive so **`Build-cipher`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# uWSGI App Config: fraud (uwsgi)
+# [Compliance Audit Finding] uWSGI App Config: fraud (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: fraud (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/fraud.ini`**.
+Internal security & reliability review raised finding **AUD-6482** for **uWSGI App Config: fraud (uwsgi)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/fraud.ini` and remediate the misconfigured/drifted setting so that it enforces **`8693`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/uwsgi/apps-available/fraud.ini`
+- **Control requirement:** Configuration must explicitly enforce **`8693`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/uwsgi/apps-available/fraud.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Flux Kustomization CR for gamma
+# [Compliance Audit Finding] Flux Kustomization CR for gamma
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for gamma`**. A full configuration file is already staged at **`/opt/gitops/flux/gamma.yaml`**.
+Internal security & reliability review raised finding **AUD-1833** for **Flux Kustomization CR for gamma**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/gamma.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: gamma`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/flux/gamma.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: gamma`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/flux/gamma.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

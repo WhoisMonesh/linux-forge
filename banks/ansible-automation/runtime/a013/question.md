@@ -1,7 +1,10 @@
-# Build Ansible Inventory for EU-CENTRAL
+# [Post-Deploy Regression] Build Ansible Inventory for EU-CENTRAL
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for EU-CENTRAL`**. A full configuration file is already staged at **`/opt/ansible/inventories/eu-central/hosts.ini`**.
+Following the latest release window, canary verification caught a regression on **Build Ansible Inventory for EU-CENTRAL** (`A013`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/eu-central/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[eu-central_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/inventories/eu-central/hosts.ini`
+- **Expected baseline:** **`[eu-central_web]`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/inventories/eu-central/hosts.ini` without replacing the entire file with a stub.
+- Restore **`[eu-central_web]`** and confirm the configuration parses cleanly.

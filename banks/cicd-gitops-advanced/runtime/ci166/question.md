@@ -1,7 +1,10 @@
-# Argo CD Application CR for matrix
+# [Change Request] Argo CD Application CR for matrix
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for matrix`**. A full configuration file is already staged at **`/opt/gitops/argocd/matrix.yaml`**.
+Production change ticket **CR-9565** requires bringing **`Argo CD Application CR for matrix`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/matrix.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: matrix`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/argocd/matrix.yaml`
+- **Required state:** Must enforce **`name: matrix`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/argocd/matrix.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for meteor
+# [Compliance Audit Finding] GCP IAM Role Binding Spec for meteor
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for meteor`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/meteor.yaml`**.
+Internal security & reliability review raised finding **AUD-2264** for **GCP IAM Role Binding Spec for meteor**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/meteor.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:meteor@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/gcp/iam/meteor.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`serviceAccount:meteor@prod-proj.iam.gserviceaccount.com`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/gcp/iam/meteor.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Flux Kustomization CR for helix
+# [Post-Deploy Regression] Flux Kustomization CR for helix
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for helix`**. A full configuration file is already staged at **`/opt/gitops/flux/helix.yaml`**.
+Following the latest release window, canary verification caught a regression on **Flux Kustomization CR for helix** (`CI214`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/helix.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: helix`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/flux/helix.yaml`
+- **Expected baseline:** **`name: helix`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/flux/helix.yaml` without replacing the entire file with a stub.
+- Restore **`name: helix`** and confirm the configuration parses cleanly.

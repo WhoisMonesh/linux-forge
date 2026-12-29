@@ -1,7 +1,10 @@
-# Varnish Cache Backend: grpc (varnish)
+# [Post-Deploy Regression] Varnish Cache Backend: grpc (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: grpc (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/grpc.vcl`**.
+Following the latest release window, canary verification caught a regression on **Varnish Cache Backend: grpc (varnish)** (`AS317`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/grpc.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8817`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/varnish/vcl.d/grpc.vcl`
+- **Expected baseline:** **`8817`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/varnish/vcl.d/grpc.vcl` without replacing the entire file with a stub.
+- Restore **`8817`** and confirm the configuration parses cleanly.

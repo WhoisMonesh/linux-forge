@@ -1,7 +1,10 @@
-# Varnish Cache Backend: cms (varnish)
+# [Compliance Audit Finding] Varnish Cache Backend: cms (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: cms (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/cms.vcl`**.
+Internal security & reliability review raised finding **AUD-4065** for **Varnish Cache Backend: cms (varnish)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/cms.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8796`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/varnish/vcl.d/cms.vcl`
+- **Control requirement:** Configuration must explicitly enforce **`8796`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/varnish/vcl.d/cms.vcl`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

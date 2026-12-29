@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: auth (gunicorn)
+# [Post-Deploy Regression] Gunicorn WSGI Worker: auth (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: auth (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/auth.py`**.
+Following the latest release window, canary verification caught a regression on **Gunicorn WSGI Worker: auth (gunicorn)** (`AS127`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/auth.py` and remediate the misconfigured/drifted setting so that it enforces **`8627`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/gunicorn.d/auth.py`
+- **Expected baseline:** **`8627`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/gunicorn.d/auth.py` without replacing the entire file with a stub.
+- Restore **`8627`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for flare
+# [Staging Promotion Blocker] Cloud-Init Bootstrap User-Data for flare
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for flare`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/flare.yaml`**.
+Release automation paused promotion for **Cloud-Init Bootstrap User-Data for flare** (`CL267`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/flare.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: flare-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/cloud-init/flare.yaml`
+- **Validation check:** Expects **`hostname: flare-node`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/cloud-init/flare.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

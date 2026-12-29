@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for kite
+# [Compliance Audit Finding] AWS IAM Least-Privilege Policy for kite
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for kite`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/kite.json`**.
+Internal security & reliability review raised finding **AUD-1750** for **AWS IAM Least-Privilege Policy for kite**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/kite.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::kite-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/aws/iam/kite.json`
+- **Control requirement:** Configuration must explicitly enforce **`arn:aws:s3:::kite-bucket/*`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/aws/iam/kite.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Varnish Cache Backend: accounts (varnish)
+# [SEV-2 Alert] Varnish Cache Backend: accounts (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: accounts (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/accounts.vcl`**.
+Automated health checks flagged **Varnish Cache Backend: accounts (varnish)** (`AS281`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/accounts.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8781`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/varnish/vcl.d/accounts.vcl`
+- **Symptom:** Service compliance verification failed because the expected setting **`8781`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/varnish/vcl.d/accounts.vcl` and remediate the faulty directive so **`8781`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Argo CD Application CR for core
+# [Staging Promotion Blocker] Argo CD Application CR for core
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for core`**. A full configuration file is already staged at **`/opt/gitops/argocd/core.yaml`**.
+Release automation paused promotion for **Argo CD Application CR for core** (`CI139`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/core.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: core`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/argocd/core.yaml`
+- **Validation check:** Expects **`name: core`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/argocd/core.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for onyx
+# [Change Request] Trivy Security Gate Config for onyx
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for onyx`**. A full configuration file is already staged at **`/opt/gitops/trivy/onyx.yaml`**.
+Production change ticket **CR-7559** requires bringing **`Trivy Security Gate Config for onyx`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/onyx.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: onyx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/trivy/onyx.yaml`
+- **Required state:** Must enforce **`scan target: onyx`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/trivy/onyx.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

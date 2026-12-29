@@ -1,7 +1,10 @@
-# Ansible: Install Rsync Sync Tool Playbook
+# [Staging Promotion Blocker] Ansible: Install Rsync Sync Tool Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Install Rsync Sync Tool Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-rsync.yml`**.
+Release automation paused promotion for **Ansible: Install Rsync Sync Tool Playbook** (`A039`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/install-rsync.yml` and remediate the misconfigured/drifted setting so that it enforces **`rsync`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/playbooks/install-rsync.yml`
+- **Validation check:** Expects **`rsync`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/playbooks/install-rsync.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

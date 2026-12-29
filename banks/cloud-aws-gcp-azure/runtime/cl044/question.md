@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for lens
+# [Change Request] AWS IAM Least-Privilege Policy for lens
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for lens`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/lens.json`**.
+Production change ticket **CR-4340** requires bringing **`AWS IAM Least-Privilege Policy for lens`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/lens.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::lens-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/aws/iam/lens.json`
+- **Required state:** Must enforce **`arn:aws:s3:::lens-bucket/*`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/aws/iam/lens.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

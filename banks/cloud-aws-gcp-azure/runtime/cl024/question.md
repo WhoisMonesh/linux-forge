@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for ember
+# [SEV-2 Alert] AWS IAM Least-Privilege Policy for ember
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for ember`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/ember.json`**.
+Automated health checks flagged **AWS IAM Least-Privilege Policy for ember** (`CL024`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/ember.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::ember-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/aws/iam/ember.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`arn:aws:s3:::ember-bucket/*`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/aws/iam/ember.json` and remediate the faulty directive so **`arn:aws:s3:::ember-bucket/*`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role user_mgmt
+# [Compliance Audit Finding] Vault/Vars Config for Role user_mgmt
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role user_mgmt`**. A full configuration file is already staged at **`/opt/ansible/group_vars/user_mgmt.yml`**.
+Internal security & reliability review raised finding **AUD-8988** for **Vault/Vars Config for Role user_mgmt**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/user_mgmt.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: user_mgmt`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/group_vars/user_mgmt.yml`
+- **Control requirement:** Configuration must explicitly enforce **`role_name: user_mgmt`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/group_vars/user_mgmt.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

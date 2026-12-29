@@ -1,7 +1,10 @@
-# uWSGI App Config: data (uwsgi)
+# [Compliance Audit Finding] uWSGI App Config: data (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: data (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/data.ini`**.
+Internal security & reliability review raised finding **AUD-4569** for **uWSGI App Config: data (uwsgi)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/data.ini` and remediate the misconfigured/drifted setting so that it enforces **`8680`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/uwsgi/apps-available/data.ini`
+- **Control requirement:** Configuration must explicitly enforce **`8680`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/uwsgi/apps-available/data.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

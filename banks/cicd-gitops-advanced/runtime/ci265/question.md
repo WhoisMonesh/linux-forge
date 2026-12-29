@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for falcon
+# [Change Request] Trivy Security Gate Config for falcon
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for falcon`**. A full configuration file is already staged at **`/opt/gitops/trivy/falcon.yaml`**.
+Production change ticket **CR-8541** requires bringing **`Trivy Security Gate Config for falcon`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/falcon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: falcon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/trivy/falcon.yaml`
+- **Required state:** Must enforce **`scan target: falcon`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/trivy/falcon.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

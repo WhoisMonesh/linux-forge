@@ -1,7 +1,10 @@
-# Compose Stack Definition: prom-grafana
+# [SEV-2 Alert] Compose Stack Definition: prom-grafana
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: prom-grafana`**. A full configuration file is already staged at **`/opt/compose/prom-grafana/docker-compose.yml`**.
+Automated health checks flagged **Compose Stack Definition: prom-grafana** (`C029`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/prom-grafana/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`prom-grafana:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/compose/prom-grafana/docker-compose.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`prom-grafana:`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/compose/prom-grafana/docker-compose.yml` and remediate the faulty directive so **`prom-grafana:`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: chat (caddy)
+# [Change Request] Caddy Reverse Proxy: chat (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: chat (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/chat.caddy`**.
+Production change ticket **CR-4064** requires bringing **`Caddy Reverse Proxy: chat (caddy)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/chat.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8594`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/caddy/sites/chat.caddy`
+- **Required state:** Must enforce **`8594`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/caddy/sites/chat.caddy` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

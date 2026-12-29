@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for zeta
+# [Change Request] Azure ARM/Bicep Storage Spec for zeta
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for zeta`**. A full configuration file is already staged at **`/opt/cloud/azure/zeta.bicep`**.
+Production change ticket **CR-6648** requires bringing **`Azure ARM/Bicep Storage Spec for zeta`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/zeta.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgzetalf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/azure/zeta.bicep`
+- **Required state:** Must enforce **`stgzetalf`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/azure/zeta.bicep` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

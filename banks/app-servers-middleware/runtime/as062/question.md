@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: downloads (traefik)
+# [On-Call Handoff] Traefik Dynamic Router: downloads (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: downloads (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/downloads.yml`**.
+Previous on-call escalated **Traefik Dynamic Router: downloads (traefik)** (`AS062`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/downloads.yml` and remediate the misconfigured/drifted setting so that it enforces **`8562`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/traefik/dynamic/downloads.yml`
+- **Goal:** Ensure **`8562`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/traefik/dynamic/downloads.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

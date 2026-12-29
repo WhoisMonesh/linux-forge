@@ -1,7 +1,10 @@
-# Argo CD Application CR for origin
+# [Post-Deploy Regression] Argo CD Application CR for origin
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for origin`**. A full configuration file is already staged at **`/opt/gitops/argocd/origin.yaml`**.
+Following the latest release window, canary verification caught a regression on **Argo CD Application CR for origin** (`CI178`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/origin.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: origin`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/argocd/origin.yaml`
+- **Expected baseline:** **`name: origin`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/argocd/origin.yaml` without replacing the entire file with a stub.
+- Restore **`name: origin`** and confirm the configuration parses cleanly.

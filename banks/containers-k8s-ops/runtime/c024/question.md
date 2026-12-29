@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for minio-obj
+# [Change Request] Non-Root Dockerfile for minio-obj
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for minio-obj`**. A full configuration file is already staged at **`/opt/dockerfiles/minio-obj/Dockerfile`**.
+Production change ticket **CR-5305** requires bringing **`Non-Root Dockerfile for minio-obj`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/minio-obj/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM minio/minio:latest`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/dockerfiles/minio-obj/Dockerfile`
+- **Required state:** Must enforce **`FROM minio/minio:latest`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/dockerfiles/minio-obj/Dockerfile` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

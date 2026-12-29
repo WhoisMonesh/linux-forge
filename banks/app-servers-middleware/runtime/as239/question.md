@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: hr (pm2)
+# [Post-Deploy Regression] PM2 Node Cluster Config: hr (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: hr (pm2)`**. A full configuration file is already staged at **`/etc/pm2/hr.json`**.
+Following the latest release window, canary verification caught a regression on **PM2 Node Cluster Config: hr (pm2)** (`AS239`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/hr.json` and remediate the misconfigured/drifted setting so that it enforces **`8739`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/pm2/hr.json`
+- **Expected baseline:** **`8739`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/pm2/hr.json` without replacing the entire file with a stub.
+- Restore **`8739`** and confirm the configuration parses cleanly.

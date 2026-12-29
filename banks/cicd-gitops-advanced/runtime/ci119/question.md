@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for oxide
+# [Post-Deploy Regression] Jenkinsfile Pipeline for oxide
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for oxide`**. A full configuration file is already staged at **`/opt/gitops/jenkins/oxide/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for oxide** (`CI119`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/oxide/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-oxide`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/oxide/Jenkinsfile`
+- **Expected baseline:** **`Build-oxide`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/oxide/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-oxide`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# uWSGI App Config: admin (uwsgi)
+# [Post-Deploy Regression] uWSGI App Config: admin (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: admin (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/admin.ini`**.
+Following the latest release window, canary verification caught a regression on **uWSGI App Config: admin (uwsgi)** (`AS162`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/admin.ini` and remediate the misconfigured/drifted setting so that it enforces **`8662`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/uwsgi/apps-available/admin.ini`
+- **Expected baseline:** **`8662`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/uwsgi/apps-available/admin.ini` without replacing the entire file with a stub.
+- Restore **`8662`** and confirm the configuration parses cleanly.

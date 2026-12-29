@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for iron
+# [Post-Deploy Regression] Jenkinsfile Pipeline for iron
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for iron`**. A full configuration file is already staged at **`/opt/gitops/jenkins/iron/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for iron** (`CI096`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/iron/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-iron`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/iron/Jenkinsfile`
+- **Expected baseline:** **`Build-iron`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/iron/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-iron`** and confirm the configuration parses cleanly.

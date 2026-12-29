@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for onyx
+# [Change Request] Jenkinsfile Pipeline for onyx
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for onyx`**. A full configuration file is already staged at **`/opt/gitops/jenkins/onyx/Jenkinsfile`**.
+Production change ticket **CR-9429** requires bringing **`Jenkinsfile Pipeline for onyx`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/onyx/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-onyx`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/jenkins/onyx/Jenkinsfile`
+- **Required state:** Must enforce **`Build-onyx`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/jenkins/onyx/Jenkinsfile` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

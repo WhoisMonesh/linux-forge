@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for nexus
+# [On-Call Handoff] AWS IAM Least-Privilege Policy for nexus
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for nexus`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/nexus.json`**.
+Previous on-call escalated **AWS IAM Least-Privilege Policy for nexus** (`CL051`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/nexus.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::nexus-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/aws/iam/nexus.json`
+- **Goal:** Ensure **`arn:aws:s3:::nexus-bucket/*`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/aws/iam/nexus.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

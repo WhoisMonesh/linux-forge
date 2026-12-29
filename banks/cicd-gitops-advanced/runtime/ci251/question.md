@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for beacon
+# [SEV-2 Alert] Trivy Security Gate Config for beacon
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for beacon`**. A full configuration file is already staged at **`/opt/gitops/trivy/beacon.yaml`**.
+Automated health checks flagged **Trivy Security Gate Config for beacon** (`CI251`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/beacon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: beacon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/trivy/beacon.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`scan target: beacon`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/trivy/beacon.yaml` and remediate the faulty directive so **`scan target: beacon`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

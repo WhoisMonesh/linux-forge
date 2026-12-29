@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for granite
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for granite
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for granite`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/granite.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for granite** (`CL272`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/granite.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: granite-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/granite.yaml`
+- **Expected baseline:** **`hostname: granite-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/granite.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: granite-node`** and confirm the configuration parses cleanly.

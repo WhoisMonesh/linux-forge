@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role kafka_broker
+# [Post-Deploy Regression] Vault/Vars Config for Role kafka_broker
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role kafka_broker`**. A full configuration file is already staged at **`/opt/ansible/group_vars/kafka_broker.yml`**.
+Following the latest release window, canary verification caught a regression on **Vault/Vars Config for Role kafka_broker** (`A065`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/kafka_broker.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: kafka_broker`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/group_vars/kafka_broker.yml`
+- **Expected baseline:** **`role_name: kafka_broker`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/group_vars/kafka_broker.yml` without replacing the entire file with a stub.
+- Restore **`role_name: kafka_broker`** and confirm the configuration parses cleanly.

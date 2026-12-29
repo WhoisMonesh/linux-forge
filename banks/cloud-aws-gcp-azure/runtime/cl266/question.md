@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for fiber
+# [Staging Promotion Blocker] Cloud-Init Bootstrap User-Data for fiber
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for fiber`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/fiber.yaml`**.
+Release automation paused promotion for **Cloud-Init Bootstrap User-Data for fiber** (`CL266`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/fiber.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: fiber-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/cloud-init/fiber.yaml`
+- **Validation check:** Expects **`hostname: fiber-node`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/cloud-init/fiber.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role ufw_policy
+# [Compliance Audit Finding] Vault/Vars Config for Role ufw_policy
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role ufw_policy`**. A full configuration file is already staged at **`/opt/ansible/group_vars/ufw_policy.yml`**.
+Internal security & reliability review raised finding **AUD-4519** for **Vault/Vars Config for Role ufw_policy**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/ufw_policy.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: ufw_policy`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/group_vars/ufw_policy.yml`
+- **Control requirement:** Configuration must explicitly enforce **`role_name: ufw_policy`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/group_vars/ufw_policy.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

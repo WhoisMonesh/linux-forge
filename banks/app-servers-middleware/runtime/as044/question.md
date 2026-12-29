@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: api (traefik)
+# [Post-Deploy Regression] Traefik Dynamic Router: api (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: api (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/api.yml`**.
+Following the latest release window, canary verification caught a regression on **Traefik Dynamic Router: api (traefik)** (`AS044`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/api.yml` and remediate the misconfigured/drifted setting so that it enforces **`8544`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/traefik/dynamic/api.yml`
+- **Expected baseline:** **`8544`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/traefik/dynamic/api.yml` without replacing the entire file with a stub.
+- Restore **`8544`** and confirm the configuration parses cleanly.

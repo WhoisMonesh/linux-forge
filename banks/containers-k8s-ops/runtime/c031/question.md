@@ -1,7 +1,10 @@
-# Compose Stack Definition: kafka-zk
+# [Compliance Audit Finding] Compose Stack Definition: kafka-zk
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: kafka-zk`**. A full configuration file is already staged at **`/opt/compose/kafka-zk/docker-compose.yml`**.
+Internal security & reliability review raised finding **AUD-9839** for **Compose Stack Definition: kafka-zk**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/kafka-zk/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`kafka-zk:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/compose/kafka-zk/docker-compose.yml`
+- **Control requirement:** Configuration must explicitly enforce **`kafka-zk:`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/compose/kafka-zk/docker-compose.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

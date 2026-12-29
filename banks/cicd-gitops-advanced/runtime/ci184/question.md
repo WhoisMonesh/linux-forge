@@ -1,7 +1,10 @@
-# Flux Kustomization CR for delta
+# [Change Request] Flux Kustomization CR for delta
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for delta`**. A full configuration file is already staged at **`/opt/gitops/flux/delta.yaml`**.
+Production change ticket **CR-3175** requires bringing **`Flux Kustomization CR for delta`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/delta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: delta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/flux/delta.yaml`
+- **Required state:** Must enforce **`name: delta`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/flux/delta.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

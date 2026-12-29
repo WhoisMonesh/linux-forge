@@ -1,7 +1,10 @@
-# Argo CD Application CR for mesh
+# [Post-Deploy Regression] Argo CD Application CR for mesh
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for mesh`**. A full configuration file is already staged at **`/opt/gitops/argocd/mesh.yaml`**.
+Following the latest release window, canary verification caught a regression on **Argo CD Application CR for mesh** (`CI169`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/mesh.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: mesh`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/argocd/mesh.yaml`
+- **Expected baseline:** **`name: mesh`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/argocd/mesh.yaml` without replacing the entire file with a stub.
+- Restore **`name: mesh`** and confirm the configuration parses cleanly.

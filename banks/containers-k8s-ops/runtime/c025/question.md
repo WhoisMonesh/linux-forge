@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for memcached
+# [Compliance Audit Finding] Non-Root Dockerfile for memcached
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for memcached`**. A full configuration file is already staged at **`/opt/dockerfiles/memcached/Dockerfile`**.
+Internal security & reliability review raised finding **AUD-3819** for **Non-Root Dockerfile for memcached**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/memcached/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM memcached:1.6-alpine`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/dockerfiles/memcached/Dockerfile`
+- **Control requirement:** Configuration must explicitly enforce **`FROM memcached:1.6-alpine`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/dockerfiles/memcached/Dockerfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

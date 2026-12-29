@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: crm (gunicorn)
+# [Change Request] Gunicorn WSGI Worker: crm (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: crm (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/crm.py`**.
+Production change ticket **CR-1451** requires bringing **`Gunicorn WSGI Worker: crm (gunicorn)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/crm.py` and remediate the misconfigured/drifted setting so that it enforces **`8638`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/gunicorn.d/crm.py`
+- **Required state:** Must enforce **`8638`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/gunicorn.d/crm.py` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

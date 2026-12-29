@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for ember-logs
+# [SEV-2 Alert] AWS S3 Lifecycle Policy for ember-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for ember-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/ember-lifecycle.json`**.
+Automated health checks flagged **AWS S3 Lifecycle Policy for ember-logs** (`CL084`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/ember-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-ember`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/aws/s3/ember-lifecycle.json`
+- **Symptom:** Service compliance verification failed because the expected setting **`expire-ember`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/aws/s3/ember-lifecycle.json` and remediate the faulty directive so **`expire-ember`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for forge
+# [Change Request] GitLab CI Pipeline for forge
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for forge`**. A full configuration file is already staged at **`/opt/gitops/gitlab/forge/.gitlab-ci.yml`**.
+Production change ticket **CR-4834** requires bringing **`GitLab CI Pipeline for forge`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/forge/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_forge:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/gitlab/forge/.gitlab-ci.yml`
+- **Required state:** Must enforce **`test_forge:`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/gitlab/forge/.gitlab-ci.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

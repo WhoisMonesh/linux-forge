@@ -1,7 +1,10 @@
-# Varnish Cache Backend: hr (varnish)
+# [Post-Deploy Regression] Varnish Cache Backend: hr (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: hr (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/hr.vcl`**.
+Following the latest release window, canary verification caught a regression on **Varnish Cache Backend: hr (varnish)** (`AS319`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/hr.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8819`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/varnish/vcl.d/hr.vcl`
+- **Expected baseline:** **`8819`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/varnish/vcl.d/hr.vcl` without replacing the entire file with a stub.
+- Restore **`8819`** and confirm the configuration parses cleanly.

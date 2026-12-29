@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: billing (traefik)
+# [Compliance Audit Finding] Traefik Dynamic Router: billing (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: billing (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/billing.yml`**.
+Internal security & reliability review raised finding **AUD-2985** for **Traefik Dynamic Router: billing (traefik)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/billing.yml` and remediate the misconfigured/drifted setting so that it enforces **`8548`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/traefik/dynamic/billing.yml`
+- **Control requirement:** Configuration must explicitly enforce **`8548`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/traefik/dynamic/billing.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

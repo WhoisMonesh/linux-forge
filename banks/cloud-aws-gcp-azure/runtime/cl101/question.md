@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for lantern-logs
+# [Compliance Audit Finding] AWS S3 Lifecycle Policy for lantern-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for lantern-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/lantern-lifecycle.json`**.
+Internal security & reliability review raised finding **AUD-2494** for **AWS S3 Lifecycle Policy for lantern-logs**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/lantern-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-lantern`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/aws/s3/lantern-lifecycle.json`
+- **Control requirement:** Configuration must explicitly enforce **`expire-lantern`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/aws/s3/lantern-lifecycle.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

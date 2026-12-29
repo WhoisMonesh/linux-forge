@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for alpine-tools
+# [Staging Promotion Blocker] Non-Root Dockerfile for alpine-tools
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for alpine-tools`**. A full configuration file is already staged at **`/opt/dockerfiles/alpine-tools/Dockerfile`**.
+Release automation paused promotion for **Non-Root Dockerfile for alpine-tools** (`C019`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/alpine-tools/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM alpine:3.20`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/dockerfiles/alpine-tools/Dockerfile`
+- **Validation check:** Expects **`FROM alpine:3.20`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/dockerfiles/alpine-tools/Dockerfile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

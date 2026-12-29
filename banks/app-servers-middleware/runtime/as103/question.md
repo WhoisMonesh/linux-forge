@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: email (caddy)
+# [Staging Promotion Blocker] Caddy Reverse Proxy: email (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: email (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/email.caddy`**.
+Release automation paused promotion for **Caddy Reverse Proxy: email (caddy)** (`AS103`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/email.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8603`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/caddy/sites/email.caddy`
+- **Validation check:** Expects **`8603`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/caddy/sites/email.caddy` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

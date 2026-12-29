@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for alpha
+# [Post-Deploy Regression] Jenkinsfile Pipeline for alpha
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for alpha`**. A full configuration file is already staged at **`/opt/gitops/jenkins/alpha/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for alpha** (`CI061`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/alpha/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-alpha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/alpha/Jenkinsfile`
+- **Expected baseline:** **`Build-alpha`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/alpha/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-alpha`** and confirm the configuration parses cleanly.

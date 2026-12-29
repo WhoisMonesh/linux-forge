@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: feed (traefik)
+# [Staging Promotion Blocker] Traefik Dynamic Router: feed (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: feed (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/feed.yml`**.
+Release automation paused promotion for **Traefik Dynamic Router: feed (traefik)** (`AS067`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/feed.yml` and remediate the misconfigured/drifted setting so that it enforces **`8567`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/etc/traefik/dynamic/feed.yml`
+- **Validation check:** Expects **`8567`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/etc/traefik/dynamic/feed.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,12 @@
-# Build Ansible Inventory for QA
+# [SEV-2 Alert] Build Ansible Inventory for QA
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for QA`**. A full configuration file is already staged at **`/opt/ansible/inventories/qa/hosts.ini`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/qa/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[qa_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Automated health checks flagged **Build Ansible Inventory for QA** (`A002`) after a routine config audit.
+
+- **Affected file:** `/opt/ansible/inventories/qa/hosts.ini`
+- **Symptom:** Service compliance verification failed because the expected setting **`[qa_web]`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/ansible/inventories/qa/hosts.ini` and remediate the faulty directive so **`[qa_web]`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,12 @@
-# Build Ansible Inventory for PROD
+# [Compliance Audit Finding] Build Ansible Inventory for PROD
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for PROD`**. A full configuration file is already staged at **`/opt/ansible/inventories/prod/hosts.ini`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/prod/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[prod_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Internal security & reliability review raised finding **AUD-7829** for **Build Ansible Inventory for PROD**.
+
+- **Evidence path:** `/opt/ansible/inventories/prod/hosts.ini`
+- **Control requirement:** Configuration must explicitly enforce **`[prod_web]`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/inventories/prod/hosts.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for flare
+# [Compliance Audit Finding] Azure ARM/Bicep Storage Spec for flare
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for flare`**. A full configuration file is already staged at **`/opt/cloud/azure/flare.bicep`**.
+Internal security & reliability review raised finding **AUD-9916** for **Azure ARM/Bicep Storage Spec for flare**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/flare.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgflarelf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/azure/flare.bicep`
+- **Control requirement:** Configuration must explicitly enforce **`stgflarelf`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/azure/flare.bicep`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

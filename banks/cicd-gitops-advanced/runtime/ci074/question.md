@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for cedar
+# [Post-Deploy Regression] Jenkinsfile Pipeline for cedar
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for cedar`**. A full configuration file is already staged at **`/opt/gitops/jenkins/cedar/Jenkinsfile`**.
+Following the latest release window, canary verification caught a regression on **Jenkinsfile Pipeline for cedar** (`CI074`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/cedar/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-cedar`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/jenkins/cedar/Jenkinsfile`
+- **Expected baseline:** **`Build-cedar`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/jenkins/cedar/Jenkinsfile` without replacing the entire file with a stub.
+- Restore **`Build-cedar`** and confirm the configuration parses cleanly.

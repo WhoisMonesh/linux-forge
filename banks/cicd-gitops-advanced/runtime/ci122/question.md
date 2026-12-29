@@ -1,7 +1,10 @@
-# Argo CD Application CR for beta
+# [Post-Deploy Regression] Argo CD Application CR for beta
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for beta`**. A full configuration file is already staged at **`/opt/gitops/argocd/beta.yaml`**.
+Following the latest release window, canary verification caught a regression on **Argo CD Application CR for beta** (`CI122`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/beta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: beta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/argocd/beta.yaml`
+- **Expected baseline:** **`name: beta`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/argocd/beta.yaml` without replacing the entire file with a stub.
+- Restore **`name: beta`** and confirm the configuration parses cleanly.

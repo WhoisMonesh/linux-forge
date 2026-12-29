@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for carbon
+# [On-Call Handoff] Jenkinsfile Pipeline for carbon
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for carbon`**. A full configuration file is already staged at **`/opt/gitops/jenkins/carbon/Jenkinsfile`**.
+Previous on-call escalated **Jenkinsfile Pipeline for carbon** (`CI073`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/carbon/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-carbon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/jenkins/carbon/Jenkinsfile`
+- **Goal:** Ensure **`Build-carbon`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/jenkins/carbon/Jenkinsfile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

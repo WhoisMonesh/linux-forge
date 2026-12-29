@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for forge
+# [Post-Deploy Regression] Trivy Security Gate Config for forge
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for forge`**. A full configuration file is already staged at **`/opt/gitops/trivy/forge.yaml`**.
+Following the latest release window, canary verification caught a regression on **Trivy Security Gate Config for forge** (`CI268`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/forge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: forge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/trivy/forge.yaml`
+- **Expected baseline:** **`scan target: forge`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/trivy/forge.yaml` without replacing the entire file with a stub.
+- Restore **`scan target: forge`** and confirm the configuration parses cleanly.

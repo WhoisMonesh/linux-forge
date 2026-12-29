@@ -1,7 +1,10 @@
-# Argo CD Application CR for fiber
+# [SEV-2 Alert] Argo CD Application CR for fiber
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for fiber`**. A full configuration file is already staged at **`/opt/gitops/argocd/fiber.yaml`**.
+Automated health checks flagged **Argo CD Application CR for fiber** (`CI146`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/fiber.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: fiber`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/argocd/fiber.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: fiber`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/argocd/fiber.yaml` and remediate the faulty directive so **`name: fiber`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

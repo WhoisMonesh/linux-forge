@@ -1,7 +1,10 @@
-# Caddy Reverse Proxy: catalog (caddy)
+# [SEV-2 Alert] Caddy Reverse Proxy: catalog (caddy)
 
-Configuration drift was detected during routine verification for **`Caddy Reverse Proxy: catalog (caddy)`**. A full configuration file is already staged at **`/etc/caddy/sites/catalog.caddy`**.
+Automated health checks flagged **Caddy Reverse Proxy: catalog (caddy)** (`AS092`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/caddy/sites/catalog.caddy` and remediate the misconfigured/drifted setting so that it enforces **`8592`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/caddy/sites/catalog.caddy`
+- **Symptom:** Service compliance verification failed because the expected setting **`8592`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/caddy/sites/catalog.caddy` and remediate the faulty directive so **`8592`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

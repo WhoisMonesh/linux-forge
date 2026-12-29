@@ -1,7 +1,10 @@
-# Helm Chart Metadata: keycloak-chart
+# [Staging Promotion Blocker] Helm Chart Metadata: keycloak-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: keycloak-chart`**. A full configuration file is already staged at **`/opt/helm/keycloak-chart/Chart.yaml`**.
+Release automation paused promotion for **Helm Chart Metadata: keycloak-chart** (`C095`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/keycloak-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: keycloak-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/helm/keycloak-chart/Chart.yaml`
+- **Validation check:** Expects **`name: keycloak-chart`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/helm/keycloak-chart/Chart.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

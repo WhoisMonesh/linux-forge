@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for peak
+# [Post-Deploy Regression] Azure ARM/Bicep Storage Spec for peak
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for peak`**. A full configuration file is already staged at **`/opt/cloud/azure/peak.bicep`**.
+Following the latest release window, canary verification caught a regression on **Azure ARM/Bicep Storage Spec for peak** (`CL240`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/peak.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgpeaklf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/azure/peak.bicep`
+- **Expected baseline:** **`stgpeaklf`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/azure/peak.bicep` without replacing the entire file with a stub.
+- Restore **`stgpeaklf`** and confirm the configuration parses cleanly.

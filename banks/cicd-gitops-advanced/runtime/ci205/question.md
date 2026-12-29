@@ -1,7 +1,10 @@
-# Flux Kustomization CR for falcon
+# [Compliance Audit Finding] Flux Kustomization CR for falcon
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for falcon`**. A full configuration file is already staged at **`/opt/gitops/flux/falcon.yaml`**.
+Internal security & reliability review raised finding **AUD-2635** for **Flux Kustomization CR for falcon**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/falcon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: falcon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/flux/falcon.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: falcon`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/flux/falcon.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

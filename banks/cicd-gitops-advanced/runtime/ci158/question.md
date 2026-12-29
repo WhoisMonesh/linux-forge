@@ -1,7 +1,10 @@
-# Argo CD Application CR for jet
+# [Compliance Audit Finding] Argo CD Application CR for jet
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for jet`**. A full configuration file is already staged at **`/opt/gitops/argocd/jet.yaml`**.
+Internal security & reliability review raised finding **AUD-6846** for **Argo CD Application CR for jet**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/jet.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: jet`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/argocd/jet.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: jet`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/argocd/jet.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

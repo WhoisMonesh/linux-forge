@@ -1,7 +1,10 @@
-# Build Ansible Inventory for EDGE-ORD
+# [Staging Promotion Blocker] Build Ansible Inventory for EDGE-ORD
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for EDGE-ORD`**. A full configuration file is already staged at **`/opt/ansible/inventories/edge-ord/hosts.ini`**.
+Release automation paused promotion for **Build Ansible Inventory for EDGE-ORD** (`A026`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/edge-ord/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[edge-ord_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/inventories/edge-ord/hosts.ini`
+- **Validation check:** Expects **`[edge-ord_web]`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/inventories/edge-ord/hosts.ini` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

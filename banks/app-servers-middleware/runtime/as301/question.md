@@ -1,7 +1,10 @@
-# Varnish Cache Backend: docs (varnish)
+# [Change Request] Varnish Cache Backend: docs (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: docs (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/docs.vcl`**.
+Production change ticket **CR-4893** requires bringing **`Varnish Cache Backend: docs (varnish)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/docs.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8801`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/varnish/vcl.d/docs.vcl`
+- **Required state:** Must enforce **`8801`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/varnish/vcl.d/docs.vcl` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

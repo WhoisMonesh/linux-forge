@@ -1,7 +1,10 @@
-# Ansible: Install Htop Diagnostics Playbook
+# [SEV-2 Alert] Ansible: Install Htop Diagnostics Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Install Htop Diagnostics Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-htop.yml`**.
+Automated health checks flagged **Ansible: Install Htop Diagnostics Playbook** (`A040`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/install-htop.yml` and remediate the misconfigured/drifted setting so that it enforces **`htop`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/ansible/playbooks/install-htop.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`htop`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/ansible/playbooks/install-htop.yml` and remediate the faulty directive so **`htop`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

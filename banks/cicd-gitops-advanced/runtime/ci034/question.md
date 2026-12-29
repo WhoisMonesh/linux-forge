@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for helix
+# [Staging Promotion Blocker] GitLab CI Pipeline for helix
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for helix`**. A full configuration file is already staged at **`/opt/gitops/gitlab/helix/.gitlab-ci.yml`**.
+Release automation paused promotion for **GitLab CI Pipeline for helix** (`CI034`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/helix/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_helix:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/gitlab/helix/.gitlab-ci.yml`
+- **Validation check:** Expects **`test_helix:`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/gitlab/helix/.gitlab-ci.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

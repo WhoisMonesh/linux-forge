@@ -1,7 +1,12 @@
-# AWS IAM Least-Privilege Policy for zeta
+# [On-Call Handoff] AWS IAM Least-Privilege Policy for zeta
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for zeta`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/zeta.json`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/zeta.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::zeta-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Previous on-call escalated **AWS IAM Least-Privilege Policy for zeta** (`CL006`) after overnight drift alerts fired repeatedly.
+
+- **Config location:** `/opt/cloud/aws/iam/zeta.json`
+- **Goal:** Ensure **`arn:aws:s3:::zeta-bucket/*`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/aws/iam/zeta.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

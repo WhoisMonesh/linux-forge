@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for epsilon
+# [Compliance Audit Finding] Jenkinsfile Pipeline for epsilon
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for epsilon`**. A full configuration file is already staged at **`/opt/gitops/jenkins/epsilon/Jenkinsfile`**.
+Internal security & reliability review raised finding **AUD-8222** for **Jenkinsfile Pipeline for epsilon**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/epsilon/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-epsilon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/jenkins/epsilon/Jenkinsfile`
+- **Control requirement:** Configuration must explicitly enforce **`Build-epsilon`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/jenkins/epsilon/Jenkinsfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for mercury
+# [Change Request] Cloud-Init Bootstrap User-Data for mercury
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for mercury`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/mercury.yaml`**.
+Production change ticket **CR-5327** requires bringing **`Cloud-Init Bootstrap User-Data for mercury`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/mercury.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: mercury-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/cloud-init/mercury.yaml`
+- **Required state:** Must enforce **`hostname: mercury-node`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/cloud-init/mercury.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

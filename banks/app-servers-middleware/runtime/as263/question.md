@@ -1,7 +1,10 @@
-# PHP-FPM Pool Config: email (php-fpm)
+# [Compliance Audit Finding] PHP-FPM Pool Config: email (php-fpm)
 
-Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: email (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/email.conf`**.
+Internal security & reliability review raised finding **AUD-3937** for **PHP-FPM Pool Config: email (php-fpm)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/email.conf` and remediate the misconfigured/drifted setting so that it enforces **`8763`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/php/8.3/fpm/pool.d/email.conf`
+- **Control requirement:** Configuration must explicitly enforce **`8763`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/php/8.3/fpm/pool.d/email.conf`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

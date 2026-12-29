@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for echo
+# [SEV-2 Alert] Trivy Security Gate Config for echo
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for echo`**. A full configuration file is already staged at **`/opt/gitops/trivy/echo.yaml`**.
+Automated health checks flagged **Trivy Security Gate Config for echo** (`CI262`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/echo.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: echo`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/trivy/echo.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`scan target: echo`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/trivy/echo.yaml` and remediate the faulty directive so **`scan target: echo`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

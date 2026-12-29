@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for horizon
+# [Post-Deploy Regression] AWS IAM Least-Privilege Policy for horizon
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for horizon`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/horizon.json`**.
+Following the latest release window, canary verification caught a regression on **AWS IAM Least-Privilege Policy for horizon** (`CL035`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/horizon.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::horizon-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/aws/iam/horizon.json`
+- **Expected baseline:** **`arn:aws:s3:::horizon-bucket/*`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/aws/iam/horizon.json` without replacing the entire file with a stub.
+- Restore **`arn:aws:s3:::horizon-bucket/*`** and confirm the configuration parses cleanly.

@@ -1,7 +1,10 @@
-# uWSGI App Config: chat (uwsgi)
+# [Compliance Audit Finding] uWSGI App Config: chat (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: chat (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/chat.ini`**.
+Internal security & reliability review raised finding **AUD-9871** for **uWSGI App Config: chat (uwsgi)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/chat.ini` and remediate the misconfigured/drifted setting so that it enforces **`8674`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/uwsgi/apps-available/chat.ini`
+- **Control requirement:** Configuration must explicitly enforce **`8674`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/uwsgi/apps-available/chat.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

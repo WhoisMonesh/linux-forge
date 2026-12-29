@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: billing (gunicorn)
+# [Change Request] Gunicorn WSGI Worker: billing (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: billing (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/billing.py`**.
+Production change ticket **CR-9379** requires bringing **`Gunicorn WSGI Worker: billing (gunicorn)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/billing.py` and remediate the misconfigured/drifted setting so that it enforces **`8628`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/gunicorn.d/billing.py`
+- **Required state:** Must enforce **`8628`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/gunicorn.d/billing.py` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

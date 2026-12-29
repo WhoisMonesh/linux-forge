@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for omega
+# [Post-Deploy Regression] Azure ARM/Bicep Storage Spec for omega
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for omega`**. A full configuration file is already staged at **`/opt/cloud/azure/omega.bicep`**.
+Following the latest release window, canary verification caught a regression on **Azure ARM/Bicep Storage Spec for omega** (`CL188`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/omega.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgomegalf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/azure/omega.bicep`
+- **Expected baseline:** **`stgomegalf`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/azure/omega.bicep` without replacing the entire file with a stub.
+- Restore **`stgomegalf`** and confirm the configuration parses cleanly.

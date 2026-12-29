@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for echo
+# [Change Request] Cloud-Init Bootstrap User-Data for echo
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for echo`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/echo.yaml`**.
+Production change ticket **CR-7321** requires bringing **`Cloud-Init Bootstrap User-Data for echo`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/echo.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: echo-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/cloud-init/echo.yaml`
+- **Required state:** Must enforce **`hostname: echo-node`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/cloud-init/echo.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

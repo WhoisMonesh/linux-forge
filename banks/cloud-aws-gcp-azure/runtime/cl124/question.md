@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for delta
+# [SEV-2 Alert] GCP IAM Role Binding Spec for delta
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for delta`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/delta.yaml`**.
+Automated health checks flagged **GCP IAM Role Binding Spec for delta** (`CL124`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/delta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:delta@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/gcp/iam/delta.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`serviceAccount:delta@prod-proj.iam.gserviceaccount.com`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/gcp/iam/delta.yaml` and remediate the faulty directive so **`serviceAccount:delta@prod-proj.iam.gserviceaccount.com`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

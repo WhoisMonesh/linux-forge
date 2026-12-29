@@ -1,7 +1,10 @@
-# Helm Chart Metadata: vault-chart
+# [SEV-2 Alert] Helm Chart Metadata: vault-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: vault-chart`**. A full configuration file is already staged at **`/opt/helm/vault-chart/Chart.yaml`**.
+Automated health checks flagged **Helm Chart Metadata: vault-chart** (`C089`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/vault-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: vault-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/helm/vault-chart/Chart.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: vault-chart`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/helm/vault-chart/Chart.yaml` and remediate the faulty directive so **`name: vault-chart`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: admin (traefik)
+# [SEV-2 Alert] Traefik Dynamic Router: admin (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: admin (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/admin.yml`**.
+Automated health checks flagged **Traefik Dynamic Router: admin (traefik)** (`AS042`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/admin.yml` and remediate the misconfigured/drifted setting so that it enforces **`8542`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/traefik/dynamic/admin.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`8542`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/traefik/dynamic/admin.yml` and remediate the faulty directive so **`8542`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

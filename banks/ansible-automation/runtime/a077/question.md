@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role tls_certbot
+# [Change Request] Vault/Vars Config for Role tls_certbot
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role tls_certbot`**. A full configuration file is already staged at **`/opt/ansible/group_vars/tls_certbot.yml`**.
+Production change ticket **CR-2604** requires bringing **`Vault/Vars Config for Role tls_certbot`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/tls_certbot.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: tls_certbot`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/ansible/group_vars/tls_certbot.yml`
+- **Required state:** Must enforce **`role_name: tls_certbot`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/ansible/group_vars/tls_certbot.yml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

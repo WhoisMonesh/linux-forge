@@ -1,7 +1,12 @@
-# Non-Root Dockerfile for php-fpm
+# [On-Call Handoff] Non-Root Dockerfile for php-fpm
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for php-fpm`**. A full configuration file is already staged at **`/opt/dockerfiles/php-fpm/Dockerfile`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/php-fpm/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM php:8.3-fpm-alpine`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Previous on-call escalated **Non-Root Dockerfile for php-fpm** (`C008`) after overnight drift alerts fired repeatedly.
+
+- **Config location:** `/opt/dockerfiles/php-fpm/Dockerfile`
+- **Goal:** Ensure **`FROM php:8.3-fpm-alpine`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/dockerfiles/php-fpm/Dockerfile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

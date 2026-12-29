@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for flare
+# [Staging Promotion Blocker] Jenkinsfile Pipeline for flare
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for flare`**. A full configuration file is already staged at **`/opt/gitops/jenkins/flare/Jenkinsfile`**.
+Release automation paused promotion for **Jenkinsfile Pipeline for flare** (`CI087`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/flare/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-flare`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/jenkins/flare/Jenkinsfile`
+- **Validation check:** Expects **`Build-flare`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/jenkins/flare/Jenkinsfile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

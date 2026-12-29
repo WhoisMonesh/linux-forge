@@ -1,7 +1,10 @@
-# Vault/Vars Config for Role postgres_ha
+# [On-Call Handoff] Vault/Vars Config for Role postgres_ha
 
-Configuration drift was detected during routine verification for **`Vault/Vars Config for Role postgres_ha`**. A full configuration file is already staged at **`/opt/ansible/group_vars/postgres_ha.yml`**.
+Previous on-call escalated **Vault/Vars Config for Role postgres_ha** (`A063`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/group_vars/postgres_ha.yml` and remediate the misconfigured/drifted setting so that it enforces **`role_name: postgres_ha`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/ansible/group_vars/postgres_ha.yml`
+- **Goal:** Ensure **`role_name: postgres_ha`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/ansible/group_vars/postgres_ha.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

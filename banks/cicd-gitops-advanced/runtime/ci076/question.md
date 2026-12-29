@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for cloud
+# [Compliance Audit Finding] Jenkinsfile Pipeline for cloud
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for cloud`**. A full configuration file is already staged at **`/opt/gitops/jenkins/cloud/Jenkinsfile`**.
+Internal security & reliability review raised finding **AUD-3489** for **Jenkinsfile Pipeline for cloud**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/cloud/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-cloud`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/jenkins/cloud/Jenkinsfile`
+- **Control requirement:** Configuration must explicitly enforce **`Build-cloud`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/jenkins/cloud/Jenkinsfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

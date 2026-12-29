@@ -1,7 +1,10 @@
-# K8s ConfigMap: app-cfg
+# [On-Call Handoff] K8s ConfigMap: app-cfg
 
-Configuration drift was detected during routine verification for **`K8s ConfigMap: app-cfg`**. A full configuration file is already staged at **`/opt/k8s/configmap-app-cfg.yaml`**.
+Previous on-call escalated **K8s ConfigMap: app-cfg** (`C060`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/configmap-app-cfg.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: ConfigMap`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/k8s/configmap-app-cfg.yaml`
+- **Goal:** Ensure **`kind: ConfigMap`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/k8s/configmap-app-cfg.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

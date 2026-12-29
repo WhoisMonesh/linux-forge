@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for caddy-edge
+# [Compliance Audit Finding] Non-Root Dockerfile for caddy-edge
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for caddy-edge`**. A full configuration file is already staged at **`/opt/dockerfiles/caddy-edge/Dockerfile`**.
+Internal security & reliability review raised finding **AUD-8342** for **Non-Root Dockerfile for caddy-edge**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/caddy-edge/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM caddy:2.8-alpine`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/dockerfiles/caddy-edge/Dockerfile`
+- **Control requirement:** Configuration must explicitly enforce **`FROM caddy:2.8-alpine`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/dockerfiles/caddy-edge/Dockerfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

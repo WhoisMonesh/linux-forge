@@ -1,7 +1,10 @@
-# Flux Kustomization CR for meteor
+# [SEV-2 Alert] Flux Kustomization CR for meteor
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for meteor`**. A full configuration file is already staged at **`/opt/gitops/flux/meteor.yaml`**.
+Automated health checks flagged **Flux Kustomization CR for meteor** (`CI230`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/meteor.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: meteor`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/gitops/flux/meteor.yaml`
+- **Symptom:** Service compliance verification failed because the expected setting **`name: meteor`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/gitops/flux/meteor.yaml` and remediate the faulty directive so **`name: meteor`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

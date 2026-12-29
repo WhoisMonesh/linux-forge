@@ -1,7 +1,10 @@
-# K8s Deployment: search
+# [On-Call Handoff] K8s Deployment: search
 
-Configuration drift was detected during routine verification for **`K8s Deployment: search`**. A full configuration file is already staged at **`/opt/k8s/deployment-search.yaml`**.
+Previous on-call escalated **K8s Deployment: search** (`C055`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/deployment-search.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: Deployment`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/k8s/deployment-search.yaml`
+- **Goal:** Ensure **`kind: Deployment`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/k8s/deployment-search.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Idempotent Ansible Handler: restart fail2ban
+# [Post-Deploy Regression] Idempotent Ansible Handler: restart fail2ban
 
-Configuration drift was detected during routine verification for **`Idempotent Ansible Handler: restart fail2ban`**. A full configuration file is already staged at **`/opt/ansible/handlers/restart_fail2ban.yml`**.
+Following the latest release window, canary verification caught a regression on **Idempotent Ansible Handler: restart fail2ban** (`A095`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/handlers/restart_fail2ban.yml` and remediate the misconfigured/drifted setting so that it enforces **`restart fail2ban`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/handlers/restart_fail2ban.yml`
+- **Expected baseline:** **`restart fail2ban`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/handlers/restart_fail2ban.yml` without replacing the entire file with a stub.
+- Restore **`restart fail2ban`** and confirm the configuration parses cleanly.

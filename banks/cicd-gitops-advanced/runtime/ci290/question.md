@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for meteor
+# [On-Call Handoff] Trivy Security Gate Config for meteor
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for meteor`**. A full configuration file is already staged at **`/opt/gitops/trivy/meteor.yaml`**.
+Previous on-call escalated **Trivy Security Gate Config for meteor** (`CI290`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/meteor.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: meteor`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/gitops/trivy/meteor.yaml`
+- **Goal:** Ensure **`scan target: meteor`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/gitops/trivy/meteor.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

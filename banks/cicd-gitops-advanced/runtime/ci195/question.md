@@ -1,7 +1,10 @@
-# Flux Kustomization CR for cipher
+# [Staging Promotion Blocker] Flux Kustomization CR for cipher
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for cipher`**. A full configuration file is already staged at **`/opt/gitops/flux/cipher.yaml`**.
+Release automation paused promotion for **Flux Kustomization CR for cipher** (`CI195`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/cipher.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: cipher`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/flux/cipher.yaml`
+- **Validation check:** Expects **`name: cipher`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/flux/cipher.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

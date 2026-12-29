@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for frost
+# [On-Call Handoff] AWS IAM Least-Privilege Policy for frost
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for frost`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/frost.json`**.
+Previous on-call escalated **AWS IAM Least-Privilege Policy for frost** (`CL029`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/frost.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::frost-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/aws/iam/frost.json`
+- **Goal:** Ensure **`arn:aws:s3:::frost-bucket/*`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/aws/iam/frost.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

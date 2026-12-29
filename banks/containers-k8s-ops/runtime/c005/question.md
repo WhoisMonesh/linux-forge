@@ -1,7 +1,12 @@
-# Non-Root Dockerfile for java-svc
+# [Compliance Audit Finding] Non-Root Dockerfile for java-svc
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for java-svc`**. A full configuration file is already staged at **`/opt/dockerfiles/java-svc/Dockerfile`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/java-svc/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM eclipse-temurin:21-jre-alpine`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Internal security & reliability review raised finding **AUD-1770** for **Non-Root Dockerfile for java-svc**.
+
+- **Evidence path:** `/opt/dockerfiles/java-svc/Dockerfile`
+- **Control requirement:** Configuration must explicitly enforce **`FROM eclipse-temurin:21-jre-alpine`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/dockerfiles/java-svc/Dockerfile`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

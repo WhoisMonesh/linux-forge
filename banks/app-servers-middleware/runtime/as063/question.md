@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: email (traefik)
+# [Compliance Audit Finding] Traefik Dynamic Router: email (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: email (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/email.yml`**.
+Internal security & reliability review raised finding **AUD-3198** for **Traefik Dynamic Router: email (traefik)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/email.yml` and remediate the misconfigured/drifted setting so that it enforces **`8563`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/traefik/dynamic/email.yml`
+- **Control requirement:** Configuration must explicitly enforce **`8563`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/traefik/dynamic/email.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

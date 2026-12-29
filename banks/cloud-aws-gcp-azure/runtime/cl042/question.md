@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for lattice
+# [Staging Promotion Blocker] AWS IAM Least-Privilege Policy for lattice
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for lattice`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/lattice.json`**.
+Release automation paused promotion for **AWS IAM Least-Privilege Policy for lattice** (`CL042`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/lattice.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::lattice-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/aws/iam/lattice.json`
+- **Validation check:** Expects **`arn:aws:s3:::lattice-bucket/*`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/aws/iam/lattice.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

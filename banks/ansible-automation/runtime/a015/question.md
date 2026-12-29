@@ -1,7 +1,10 @@
-# Build Ansible Inventory for AP-SOUTH
+# [Compliance Audit Finding] Build Ansible Inventory for AP-SOUTH
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for AP-SOUTH`**. A full configuration file is already staged at **`/opt/ansible/inventories/ap-south/hosts.ini`**.
+Internal security & reliability review raised finding **AUD-6457** for **Build Ansible Inventory for AP-SOUTH**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/ap-south/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[ap-south_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/inventories/ap-south/hosts.ini`
+- **Control requirement:** Configuration must explicitly enforce **`[ap-south_web]`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/inventories/ap-south/hosts.ini`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

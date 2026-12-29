@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for gamma
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for gamma
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for gamma`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/gamma.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for gamma** (`CL243`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/gamma.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: gamma-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/gamma.yaml`
+- **Expected baseline:** **`hostname: gamma-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/gamma.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: gamma-node`** and confirm the configuration parses cleanly.

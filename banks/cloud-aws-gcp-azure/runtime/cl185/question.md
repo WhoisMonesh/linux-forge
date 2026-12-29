@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for epsilon
+# [SEV-2 Alert] Azure ARM/Bicep Storage Spec for epsilon
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for epsilon`**. A full configuration file is already staged at **`/opt/cloud/azure/epsilon.bicep`**.
+Automated health checks flagged **Azure ARM/Bicep Storage Spec for epsilon** (`CL185`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/epsilon.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgepsilonlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/azure/epsilon.bicep`
+- **Symptom:** Service compliance verification failed because the expected setting **`stgepsilonlf`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/azure/epsilon.bicep` and remediate the faulty directive so **`stgepsilonlf`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

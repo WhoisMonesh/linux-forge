@@ -1,7 +1,10 @@
-# Argo CD Application CR for delta
+# [Staging Promotion Blocker] Argo CD Application CR for delta
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for delta`**. A full configuration file is already staged at **`/opt/gitops/argocd/delta.yaml`**.
+Release automation paused promotion for **Argo CD Application CR for delta** (`CI124`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/delta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: delta`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/argocd/delta.yaml`
+- **Validation check:** Expects **`name: delta`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/argocd/delta.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

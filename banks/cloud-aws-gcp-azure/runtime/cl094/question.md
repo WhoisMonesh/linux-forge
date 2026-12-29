@@ -1,7 +1,10 @@
-# AWS S3 Lifecycle Policy for helix-logs
+# [Post-Deploy Regression] AWS S3 Lifecycle Policy for helix-logs
 
-Configuration drift was detected during routine verification for **`AWS S3 Lifecycle Policy for helix-logs`**. A full configuration file is already staged at **`/opt/cloud/aws/s3/helix-lifecycle.json`**.
+Following the latest release window, canary verification caught a regression on **AWS S3 Lifecycle Policy for helix-logs** (`CL094`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/s3/helix-lifecycle.json` and remediate the misconfigured/drifted setting so that it enforces **`expire-helix`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/aws/s3/helix-lifecycle.json`
+- **Expected baseline:** **`expire-helix`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/aws/s3/helix-lifecycle.json` without replacing the entire file with a stub.
+- Restore **`expire-helix`** and confirm the configuration parses cleanly.

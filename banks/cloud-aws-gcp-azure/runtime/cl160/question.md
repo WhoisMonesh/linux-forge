@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for kite
+# [Staging Promotion Blocker] GCP IAM Role Binding Spec for kite
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for kite`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/kite.yaml`**.
+Release automation paused promotion for **GCP IAM Role Binding Spec for kite** (`CL160`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/kite.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:kite@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/gcp/iam/kite.yaml`
+- **Validation check:** Expects **`serviceAccount:kite@prod-proj.iam.gserviceaccount.com`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/gcp/iam/kite.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

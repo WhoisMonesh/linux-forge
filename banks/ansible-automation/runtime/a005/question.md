@@ -1,7 +1,12 @@
-# Build Ansible Inventory for PREPROD
+# [On-Call Handoff] Build Ansible Inventory for PREPROD
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for PREPROD`**. A full configuration file is already staged at **`/opt/ansible/inventories/preprod/hosts.ini`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/preprod/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[preprod_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Previous on-call escalated **Build Ansible Inventory for PREPROD** (`A005`) after overnight drift alerts fired repeatedly.
+
+- **Config location:** `/opt/ansible/inventories/preprod/hosts.ini`
+- **Goal:** Ensure **`[preprod_web]`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/ansible/inventories/preprod/hosts.ini` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: checkout (gunicorn)
+# [Post-Deploy Regression] Gunicorn WSGI Worker: checkout (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: checkout (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/checkout.py`**.
+Following the latest release window, canary verification caught a regression on **Gunicorn WSGI Worker: checkout (gunicorn)** (`AS135`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/checkout.py` and remediate the misconfigured/drifted setting so that it enforces **`8635`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/gunicorn.d/checkout.py`
+- **Expected baseline:** **`8635`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/gunicorn.d/checkout.py` without replacing the entire file with a stub.
+- Restore **`8635`** and confirm the configuration parses cleanly.

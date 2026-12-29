@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for peak
+# [Staging Promotion Blocker] Jenkinsfile Pipeline for peak
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for peak`**. A full configuration file is already staged at **`/opt/gitops/jenkins/peak/Jenkinsfile`**.
+Release automation paused promotion for **Jenkinsfile Pipeline for peak** (`CI120`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/peak/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-peak`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/jenkins/peak/Jenkinsfile`
+- **Validation check:** Expects **`Build-peak`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/jenkins/peak/Jenkinsfile` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

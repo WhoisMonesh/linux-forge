@@ -1,7 +1,10 @@
-# Argo CD Application CR for forge
+# [Compliance Audit Finding] Argo CD Application CR for forge
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for forge`**. A full configuration file is already staged at **`/opt/gitops/argocd/forge.yaml`**.
+Internal security & reliability review raised finding **AUD-3367** for **Argo CD Application CR for forge**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/forge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: forge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/argocd/forge.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: forge`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/argocd/forge.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

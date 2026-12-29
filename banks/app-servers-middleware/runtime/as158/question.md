@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: helpdesk (gunicorn)
+# [SEV-2 Alert] Gunicorn WSGI Worker: helpdesk (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: helpdesk (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/helpdesk.py`**.
+Automated health checks flagged **Gunicorn WSGI Worker: helpdesk (gunicorn)** (`AS158`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/helpdesk.py` and remediate the misconfigured/drifted setting so that it enforces **`8658`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/etc/gunicorn.d/helpdesk.py`
+- **Symptom:** Service compliance verification failed because the expected setting **`8658`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/etc/gunicorn.d/helpdesk.py` and remediate the faulty directive so **`8658`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

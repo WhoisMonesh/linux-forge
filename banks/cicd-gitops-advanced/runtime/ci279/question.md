@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for kernel
+# [Compliance Audit Finding] Trivy Security Gate Config for kernel
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for kernel`**. A full configuration file is already staged at **`/opt/gitops/trivy/kernel.yaml`**.
+Internal security & reliability review raised finding **AUD-8989** for **Trivy Security Gate Config for kernel**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/kernel.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: kernel`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/trivy/kernel.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`scan target: kernel`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/trivy/kernel.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

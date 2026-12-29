@@ -1,5 +1,7 @@
 # Non-Root Dockerfile for nginx-static
 
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
+
 Traffic monitoring reported degraded or misrouted responses for **`Non-Root Dockerfile for nginx-static`**. A full configuration file is already staged at **`/opt/dockerfiles/nginx-static/Dockerfile`**.
 
 **Requirements:**

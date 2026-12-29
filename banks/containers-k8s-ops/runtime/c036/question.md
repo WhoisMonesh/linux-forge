@@ -1,7 +1,10 @@
-# Compose Stack Definition: harbor-proxy
+# [Staging Promotion Blocker] Compose Stack Definition: harbor-proxy
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: harbor-proxy`**. A full configuration file is already staged at **`/opt/compose/harbor-proxy/docker-compose.yml`**.
+Release automation paused promotion for **Compose Stack Definition: harbor-proxy** (`C036`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/harbor-proxy/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`harbor-proxy:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/compose/harbor-proxy/docker-compose.yml`
+- **Validation check:** Expects **`harbor-proxy:`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/compose/harbor-proxy/docker-compose.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

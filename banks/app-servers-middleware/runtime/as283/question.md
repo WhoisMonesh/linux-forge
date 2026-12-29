@@ -1,7 +1,10 @@
-# Varnish Cache Backend: analytics (varnish)
+# [On-Call Handoff] Varnish Cache Backend: analytics (varnish)
 
-Configuration drift was detected during routine verification for **`Varnish Cache Backend: analytics (varnish)`**. A full configuration file is already staged at **`/etc/varnish/vcl.d/analytics.vcl`**.
+Previous on-call escalated **Varnish Cache Backend: analytics (varnish)** (`AS283`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/varnish/vcl.d/analytics.vcl` and remediate the misconfigured/drifted setting so that it enforces **`8783`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/varnish/vcl.d/analytics.vcl`
+- **Goal:** Ensure **`8783`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/varnish/vcl.d/analytics.vcl` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

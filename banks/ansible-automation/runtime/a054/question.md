@@ -1,7 +1,10 @@
-# Ansible: Zero-Downtime Webapp Deploy Playbook
+# [Post-Deploy Regression] Ansible: Zero-Downtime Webapp Deploy Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Zero-Downtime Webapp Deploy Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/deploy-webapp.yml`**.
+Following the latest release window, canary verification caught a regression on **Ansible: Zero-Downtime Webapp Deploy Playbook** (`A054`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/deploy-webapp.yml` and remediate the misconfigured/drifted setting so that it enforces **`git`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/ansible/playbooks/deploy-webapp.yml`
+- **Expected baseline:** **`git`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/ansible/playbooks/deploy-webapp.yml` without replacing the entire file with a stub.
+- Restore **`git`** and confirm the configuration parses cleanly.

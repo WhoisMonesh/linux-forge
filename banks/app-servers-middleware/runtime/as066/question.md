@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: export (traefik)
+# [On-Call Handoff] Traefik Dynamic Router: export (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: export (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/export.yml`**.
+Previous on-call escalated **Traefik Dynamic Router: export (traefik)** (`AS066`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/export.yml` and remediate the misconfigured/drifted setting so that it enforces **`8566`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/traefik/dynamic/export.yml`
+- **Goal:** Ensure **`8566`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/traefik/dynamic/export.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

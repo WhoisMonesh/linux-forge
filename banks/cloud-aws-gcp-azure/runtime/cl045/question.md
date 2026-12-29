@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for lunar
+# [On-Call Handoff] AWS IAM Least-Privilege Policy for lunar
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for lunar`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/lunar.json`**.
+Previous on-call escalated **AWS IAM Least-Privilege Policy for lunar** (`CL045`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/lunar.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::lunar-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/aws/iam/lunar.json`
+- **Goal:** Ensure **`arn:aws:s3:::lunar-bucket/*`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/aws/iam/lunar.json` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

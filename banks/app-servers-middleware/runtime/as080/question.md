@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: identity (traefik)
+# [Post-Deploy Regression] Traefik Dynamic Router: identity (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: identity (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/identity.yml`**.
+Following the latest release window, canary verification caught a regression on **Traefik Dynamic Router: identity (traefik)** (`AS080`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/identity.yml` and remediate the misconfigured/drifted setting so that it enforces **`8580`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/traefik/dynamic/identity.yml`
+- **Expected baseline:** **`8580`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/traefik/dynamic/identity.yml` without replacing the entire file with a stub.
+- Restore **`8580`** and confirm the configuration parses cleanly.

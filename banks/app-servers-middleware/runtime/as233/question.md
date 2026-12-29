@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: fraud (pm2)
+# [Change Request] PM2 Node Cluster Config: fraud (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: fraud (pm2)`**. A full configuration file is already staged at **`/etc/pm2/fraud.json`**.
+Production change ticket **CR-1639** requires bringing **`PM2 Node Cluster Config: fraud (pm2)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/fraud.json` and remediate the misconfigured/drifted setting so that it enforces **`8733`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pm2/fraud.json`
+- **Required state:** Must enforce **`8733`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pm2/fraud.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

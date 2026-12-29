@@ -1,7 +1,10 @@
-# Azure ARM/Bicep Storage Spec for comet
+# [SEV-2 Alert] Azure ARM/Bicep Storage Spec for comet
 
-Configuration drift was detected during routine verification for **`Azure ARM/Bicep Storage Spec for comet`**. A full configuration file is already staged at **`/opt/cloud/azure/comet.bicep`**.
+Automated health checks flagged **Azure ARM/Bicep Storage Spec for comet** (`CL198`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/azure/comet.bicep` and remediate the misconfigured/drifted setting so that it enforces **`stgcometlf`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/cloud/azure/comet.bicep`
+- **Symptom:** Service compliance verification failed because the expected setting **`stgcometlf`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/cloud/azure/comet.bicep` and remediate the faulty directive so **`stgcometlf`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

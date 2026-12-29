@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: blog (gunicorn)
+# [Compliance Audit Finding] Gunicorn WSGI Worker: blog (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: blog (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/blog.py`**.
+Internal security & reliability review raised finding **AUD-6432** for **Gunicorn WSGI Worker: blog (gunicorn)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/blog.py` and remediate the misconfigured/drifted setting so that it enforces **`8629`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/gunicorn.d/blog.py`
+- **Control requirement:** Configuration must explicitly enforce **`8629`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/gunicorn.d/blog.py`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

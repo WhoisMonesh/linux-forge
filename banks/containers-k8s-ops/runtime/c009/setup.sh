@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 mkdir -p /opt/dockerfiles/dotnet-api
 cat <<'EOF' > /opt/dockerfiles/dotnet-api/Dockerfile
+# Seeded-Node: {{.node}} | Env: {{.env}} | Owner: {{.owner}} | Ticket: INC-{{.ticket}} | IP: 10.42.{{.octet}}.10
 # syntax=docker/dockerfile:1.7
 # Production container image definition (non-root-dockerfile-for-dotn / c009)
 FROM legacy-base:deprecated

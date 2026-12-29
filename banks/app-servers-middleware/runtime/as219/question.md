@@ -1,7 +1,10 @@
-# PM2 Node Cluster Config: dashboard (pm2)
+# [Change Request] PM2 Node Cluster Config: dashboard (pm2)
 
-Configuration drift was detected during routine verification for **`PM2 Node Cluster Config: dashboard (pm2)`**. A full configuration file is already staged at **`/etc/pm2/dashboard.json`**.
+Production change ticket **CR-5004** requires bringing **`PM2 Node Cluster Config: dashboard (pm2)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/pm2/dashboard.json` and remediate the misconfigured/drifted setting so that it enforces **`8719`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/pm2/dashboard.json`
+- **Required state:** Must enforce **`8719`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/pm2/dashboard.json` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

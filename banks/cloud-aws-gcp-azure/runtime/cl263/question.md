@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for edge
+# [Post-Deploy Regression] Cloud-Init Bootstrap User-Data for edge
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for edge`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/edge.yaml`**.
+Following the latest release window, canary verification caught a regression on **Cloud-Init Bootstrap User-Data for edge** (`CL263`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/edge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: edge-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/cloud/cloud-init/edge.yaml`
+- **Expected baseline:** **`hostname: edge-node`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/cloud/cloud-init/edge.yaml` without replacing the entire file with a stub.
+- Restore **`hostname: edge-node`** and confirm the configuration parses cleanly.

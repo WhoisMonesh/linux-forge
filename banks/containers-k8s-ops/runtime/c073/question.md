@@ -1,7 +1,10 @@
-# K8s NetworkPolicy: deny-all
+# [Post-Deploy Regression] K8s NetworkPolicy: deny-all
 
-Configuration drift was detected during routine verification for **`K8s NetworkPolicy: deny-all`**. A full configuration file is already staged at **`/opt/k8s/networkpolicy-deny-all.yaml`**.
+Following the latest release window, canary verification caught a regression on **K8s NetworkPolicy: deny-all** (`C073`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/networkpolicy-deny-all.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: NetworkPolicy`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/k8s/networkpolicy-deny-all.yaml`
+- **Expected baseline:** **`kind: NetworkPolicy`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/k8s/networkpolicy-deny-all.yaml` without replacing the entire file with a stub.
+- Restore **`kind: NetworkPolicy`** and confirm the configuration parses cleanly.

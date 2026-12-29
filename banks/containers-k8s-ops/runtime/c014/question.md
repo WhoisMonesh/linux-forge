@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for postgres-ext
+# [On-Call Handoff] Non-Root Dockerfile for postgres-ext
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for postgres-ext`**. A full configuration file is already staged at **`/opt/dockerfiles/postgres-ext/Dockerfile`**.
+Previous on-call escalated **Non-Root Dockerfile for postgres-ext** (`C014`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/postgres-ext/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM postgres:16-alpine`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/dockerfiles/postgres-ext/Dockerfile`
+- **Goal:** Ensure **`FROM postgres:16-alpine`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/dockerfiles/postgres-ext/Dockerfile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

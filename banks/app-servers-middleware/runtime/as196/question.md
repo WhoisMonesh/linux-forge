@@ -1,7 +1,10 @@
-# uWSGI App Config: graphql (uwsgi)
+# [Change Request] uWSGI App Config: graphql (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: graphql (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/graphql.ini`**.
+Production change ticket **CR-1566** requires bringing **`uWSGI App Config: graphql (uwsgi)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/graphql.ini` and remediate the misconfigured/drifted setting so that it enforces **`8696`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/uwsgi/apps-available/graphql.ini`
+- **Required state:** Must enforce **`8696`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/uwsgi/apps-available/graphql.ini` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

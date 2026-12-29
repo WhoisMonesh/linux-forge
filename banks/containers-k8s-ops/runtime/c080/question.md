@@ -1,7 +1,10 @@
-# K8s PersistentVolumeClaim: data-pvc
+# [On-Call Handoff] K8s PersistentVolumeClaim: data-pvc
 
-Configuration drift was detected during routine verification for **`K8s PersistentVolumeClaim: data-pvc`**. A full configuration file is already staged at **`/opt/k8s/persistentvolumeclaim-data-pvc.yaml`**.
+Previous on-call escalated **K8s PersistentVolumeClaim: data-pvc** (`C080`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/persistentvolumeclaim-data-pvc.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: PersistentVolumeClaim`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/k8s/persistentvolumeclaim-data-pvc.yaml`
+- **Goal:** Ensure **`kind: PersistentVolumeClaim`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/k8s/persistentvolumeclaim-data-pvc.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

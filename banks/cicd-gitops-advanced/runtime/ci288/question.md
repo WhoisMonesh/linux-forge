@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for mercury
+# [Compliance Audit Finding] Trivy Security Gate Config for mercury
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for mercury`**. A full configuration file is already staged at **`/opt/gitops/trivy/mercury.yaml`**.
+Internal security & reliability review raised finding **AUD-8475** for **Trivy Security Gate Config for mercury**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/mercury.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: mercury`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/trivy/mercury.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`scan target: mercury`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/trivy/mercury.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

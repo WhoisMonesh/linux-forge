@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: accounts (gunicorn)
+# [Change Request] Gunicorn WSGI Worker: accounts (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: accounts (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/accounts.py`**.
+Production change ticket **CR-2539** requires bringing **`Gunicorn WSGI Worker: accounts (gunicorn)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/accounts.py` and remediate the misconfigured/drifted setting so that it enforces **`8621`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/gunicorn.d/accounts.py`
+- **Required state:** Must enforce **`8621`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/gunicorn.d/accounts.py` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

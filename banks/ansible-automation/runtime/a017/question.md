@@ -1,7 +1,10 @@
-# Build Ansible Inventory for EDGE-LON
+# [Staging Promotion Blocker] Build Ansible Inventory for EDGE-LON
 
-Configuration drift was detected during routine verification for **`Build Ansible Inventory for EDGE-LON`**. A full configuration file is already staged at **`/opt/ansible/inventories/edge-lon/hosts.ini`**.
+Release automation paused promotion for **Build Ansible Inventory for EDGE-LON** (`A017`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/inventories/edge-lon/hosts.ini` and remediate the misconfigured/drifted setting so that it enforces **`[edge-lon_web]`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/ansible/inventories/edge-lon/hosts.ini`
+- **Validation check:** Expects **`[edge-lon_web]`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/ansible/inventories/edge-lon/hosts.ini` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

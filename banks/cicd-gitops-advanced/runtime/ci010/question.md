@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for atlas
+# [Staging Promotion Blocker] GitLab CI Pipeline for atlas
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for atlas`**. A full configuration file is already staged at **`/opt/gitops/gitlab/atlas/.gitlab-ci.yml`**.
+Release automation paused promotion for **GitLab CI Pipeline for atlas** (`CI010`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/atlas/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_atlas:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/gitlab/atlas/.gitlab-ci.yml`
+- **Validation check:** Expects **`test_atlas:`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/gitlab/atlas/.gitlab-ci.yml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

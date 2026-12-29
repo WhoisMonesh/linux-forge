@@ -1,7 +1,10 @@
-# Argo CD Application CR for meadow
+# [Compliance Audit Finding] Argo CD Application CR for meadow
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for meadow`**. A full configuration file is already staged at **`/opt/gitops/argocd/meadow.yaml`**.
+Internal security & reliability review raised finding **AUD-9559** for **Argo CD Application CR for meadow**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/meadow.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: meadow`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/gitops/argocd/meadow.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: meadow`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/gitops/argocd/meadow.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

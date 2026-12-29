@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for zeta
+# [On-Call Handoff] Cloud-Init Bootstrap User-Data for zeta
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for zeta`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/zeta.yaml`**.
+Previous on-call escalated **Cloud-Init Bootstrap User-Data for zeta** (`CL246`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/zeta.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: zeta-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/cloud-init/zeta.yaml`
+- **Goal:** Ensure **`hostname: zeta-node`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/cloud-init/zeta.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

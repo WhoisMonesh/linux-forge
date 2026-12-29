@@ -1,7 +1,10 @@
-# Argo CD Application CR for nova
+# [Post-Deploy Regression] Argo CD Application CR for nova
 
-Configuration drift was detected during routine verification for **`Argo CD Application CR for nova`**. A full configuration file is already staged at **`/opt/gitops/argocd/nova.yaml`**.
+Following the latest release window, canary verification caught a regression on **Argo CD Application CR for nova** (`CI174`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/argocd/nova.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: nova`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/argocd/nova.yaml`
+- **Expected baseline:** **`name: nova`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/argocd/nova.yaml` without replacing the entire file with a stub.
+- Restore **`name: nova`** and confirm the configuration parses cleanly.

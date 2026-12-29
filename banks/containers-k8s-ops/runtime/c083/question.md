@@ -1,7 +1,10 @@
-# Helm Chart Metadata: worker-chart
+# [Compliance Audit Finding] Helm Chart Metadata: worker-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: worker-chart`**. A full configuration file is already staged at **`/opt/helm/worker-chart/Chart.yaml`**.
+Internal security & reliability review raised finding **AUD-4932** for **Helm Chart Metadata: worker-chart**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/worker-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: worker-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/helm/worker-chart/Chart.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`name: worker-chart`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/helm/worker-chart/Chart.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

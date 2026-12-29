@@ -1,7 +1,10 @@
-# GCP IAM Role Binding Spec for forge
+# [Change Request] GCP IAM Role Binding Spec for forge
 
-Configuration drift was detected during routine verification for **`GCP IAM Role Binding Spec for forge`**. A full configuration file is already staged at **`/opt/cloud/gcp/iam/forge.yaml`**.
+Production change ticket **CR-4647** requires bringing **`GCP IAM Role Binding Spec for forge`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/gcp/iam/forge.yaml` and remediate the misconfigured/drifted setting so that it enforces **`serviceAccount:forge@prod-proj.iam.gserviceaccount.com`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/cloud/gcp/iam/forge.yaml`
+- **Required state:** Must enforce **`serviceAccount:forge@prod-proj.iam.gserviceaccount.com`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/cloud/gcp/iam/forge.yaml` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# K8s CronJob: nightly-bkp
+# [On-Call Handoff] K8s CronJob: nightly-bkp
 
-Configuration drift was detected during routine verification for **`K8s CronJob: nightly-bkp`**. A full configuration file is already staged at **`/opt/k8s/cronjob-nightly-bkp.yaml`**.
+Previous on-call escalated **K8s CronJob: nightly-bkp** (`C072`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/k8s/cronjob-nightly-bkp.yaml` and remediate the misconfigured/drifted setting so that it enforces **`kind: CronJob`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/k8s/cronjob-nightly-bkp.yaml`
+- **Goal:** Ensure **`kind: CronJob`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/k8s/cronjob-nightly-bkp.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

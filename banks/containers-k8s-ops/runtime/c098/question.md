@@ -1,7 +1,10 @@
-# Helm Chart Metadata: runner-chart
+# [Staging Promotion Blocker] Helm Chart Metadata: runner-chart
 
-Configuration drift was detected during routine verification for **`Helm Chart Metadata: runner-chart`**. A full configuration file is already staged at **`/opt/helm/runner-chart/Chart.yaml`**.
+Release automation paused promotion for **Helm Chart Metadata: runner-chart** (`C098`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/helm/runner-chart/Chart.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: runner-chart`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/helm/runner-chart/Chart.yaml`
+- **Validation check:** Expects **`name: runner-chart`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/helm/runner-chart/Chart.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: downloads (gunicorn)
+# [Change Request] Gunicorn WSGI Worker: downloads (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: downloads (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/downloads.py`**.
+Production change ticket **CR-1990** requires bringing **`Gunicorn WSGI Worker: downloads (gunicorn)`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/downloads.py` and remediate the misconfigured/drifted setting so that it enforces **`8642`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/etc/gunicorn.d/downloads.py`
+- **Required state:** Must enforce **`8642`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/etc/gunicorn.d/downloads.py` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

@@ -1,7 +1,10 @@
-# Ansible: Apply CIS Sysctl Hardening Playbook
+# [Compliance Audit Finding] Ansible: Apply CIS Sysctl Hardening Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Apply CIS Sysctl Hardening Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/harden-sysctl.yml`**.
+Internal security & reliability review raised finding **AUD-6682** for **Ansible: Apply CIS Sysctl Hardening Playbook**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/harden-sysctl.yml` and remediate the misconfigured/drifted setting so that it enforces **`sysctl`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/ansible/playbooks/harden-sysctl.yml`
+- **Control requirement:** Configuration must explicitly enforce **`sysctl`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/ansible/playbooks/harden-sysctl.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

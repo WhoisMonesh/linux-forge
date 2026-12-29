@@ -1,7 +1,10 @@
-# Non-Root Dockerfile for nats-broker
+# [On-Call Handoff] Non-Root Dockerfile for nats-broker
 
-Configuration drift was detected during routine verification for **`Non-Root Dockerfile for nats-broker`**. A full configuration file is already staged at **`/opt/dockerfiles/nats-broker/Dockerfile`**.
+Previous on-call escalated **Non-Root Dockerfile for nats-broker** (`C023`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/dockerfiles/nats-broker/Dockerfile` and remediate the misconfigured/drifted setting so that it enforces **`FROM nats:2.10-alpine`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/dockerfiles/nats-broker/Dockerfile`
+- **Goal:** Ensure **`FROM nats:2.10-alpine`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/dockerfiles/nats-broker/Dockerfile` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

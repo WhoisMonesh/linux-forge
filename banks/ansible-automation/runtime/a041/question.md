@@ -1,7 +1,10 @@
-# Ansible: Install Tmux Multiplexer Playbook
+# [SEV-2 Alert] Ansible: Install Tmux Multiplexer Playbook
 
-Configuration drift was detected during routine verification for **`Ansible: Install Tmux Multiplexer Playbook`**. A full configuration file is already staged at **`/opt/ansible/playbooks/install-tmux.yml`**.
+Automated health checks flagged **Ansible: Install Tmux Multiplexer Playbook** (`A041`) after a routine config audit.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/ansible/playbooks/install-tmux.yml` and remediate the misconfigured/drifted setting so that it enforces **`tmux`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Affected file:** `/opt/ansible/playbooks/install-tmux.yml`
+- **Symptom:** Service compliance verification failed because the expected setting **`tmux`** is missing or misconfigured.
+
+**Acceptance Criteria:**
+- Inspect `/opt/ansible/playbooks/install-tmux.yml` and remediate the faulty directive so **`tmux`** is active.
+- Keep the surrounding configuration structure intact and validate before grading.

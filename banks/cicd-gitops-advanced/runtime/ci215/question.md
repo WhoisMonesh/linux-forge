@@ -1,7 +1,10 @@
-# Flux Kustomization CR for horizon
+# [Staging Promotion Blocker] Flux Kustomization CR for horizon
 
-Configuration drift was detected during routine verification for **`Flux Kustomization CR for horizon`**. A full configuration file is already staged at **`/opt/gitops/flux/horizon.yaml`**.
+Release automation paused promotion for **Flux Kustomization CR for horizon** (`CI215`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/flux/horizon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`name: horizon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/flux/horizon.yaml`
+- **Validation check:** Expects **`name: horizon`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/flux/horizon.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

@@ -1,7 +1,10 @@
-# AWS IAM Least-Privilege Policy for glide
+# [Compliance Audit Finding] AWS IAM Least-Privilege Policy for glide
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for glide`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/glide.json`**.
+Internal security & reliability review raised finding **AUD-1828** for **AWS IAM Least-Privilege Policy for glide**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/glide.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::glide-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/aws/iam/glide.json`
+- **Control requirement:** Configuration must explicitly enforce **`arn:aws:s3:::glide-bucket/*`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/aws/iam/glide.json`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

@@ -1,7 +1,10 @@
-# Traefik Dynamic Router: flags (traefik)
+# [Compliance Audit Finding] Traefik Dynamic Router: flags (traefik)
 
-Configuration drift was detected during routine verification for **`Traefik Dynamic Router: flags (traefik)`**. A full configuration file is already staged at **`/etc/traefik/dynamic/flags.yml`**.
+Internal security & reliability review raised finding **AUD-6587** for **Traefik Dynamic Router: flags (traefik)**.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/traefik/dynamic/flags.yml` and remediate the misconfigured/drifted setting so that it enforces **`8570`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/etc/traefik/dynamic/flags.yml`
+- **Control requirement:** Configuration must explicitly enforce **`8570`**.
+
+**Acceptance Criteria:**
+- Audit `/etc/traefik/dynamic/flags.yml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

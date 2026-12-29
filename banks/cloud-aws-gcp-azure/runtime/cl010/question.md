@@ -1,7 +1,12 @@
-# AWS IAM Least-Privilege Policy for atlas
+# [Staging Promotion Blocker] AWS IAM Least-Privilege Policy for atlas
 
-Configuration drift was detected during routine verification for **`AWS IAM Least-Privilege Policy for atlas`**. A full configuration file is already staged at **`/opt/cloud/aws/iam/atlas.json`**.
+> **Seeded Context:** Host `{{.node}}` · Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node IP `10.42.{{.octet}}.10`
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/aws/iam/atlas.json` and remediate the misconfigured/drifted setting so that it enforces **`arn:aws:s3:::atlas-bucket/*`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+Release automation paused promotion for **AWS IAM Least-Privilege Policy for atlas** (`CL010`) due to a configuration mismatch.
+
+- **Blocked artifact:** `/opt/cloud/aws/iam/atlas.json`
+- **Validation check:** Expects **`arn:aws:s3:::atlas-bucket/*`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/aws/iam/atlas.json` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

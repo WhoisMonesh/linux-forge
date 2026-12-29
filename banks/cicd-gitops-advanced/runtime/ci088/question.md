@@ -1,7 +1,10 @@
-# Jenkinsfile Pipeline for forge
+# [Change Request] Jenkinsfile Pipeline for forge
 
-Configuration drift was detected during routine verification for **`Jenkinsfile Pipeline for forge`**. A full configuration file is already staged at **`/opt/gitops/jenkins/forge/Jenkinsfile`**.
+Production change ticket **CR-8464** requires bringing **`Jenkinsfile Pipeline for forge`** back into baseline compliance.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/jenkins/forge/Jenkinsfile` and remediate the misconfigured/drifted setting so that it enforces **`Build-forge`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Target config:** `/opt/gitops/jenkins/forge/Jenkinsfile`
+- **Required state:** Must enforce **`Build-forge`** without stripping existing production sections.
+
+**Acceptance Criteria:**
+- Locate the misconfigured entry in `/opt/gitops/jenkins/forge/Jenkinsfile` and apply a surgical in-place fix.
+- Verify syntax and file integrity before marking complete.

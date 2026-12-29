@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for orbit
+# [On-Call Handoff] Cloud-Init Bootstrap User-Data for orbit
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for orbit`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/orbit.yaml`**.
+Previous on-call escalated **Cloud-Init Bootstrap User-Data for orbit** (`CL297`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/orbit.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: orbit-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/cloud/cloud-init/orbit.yaml`
+- **Goal:** Ensure **`hostname: orbit-node`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/cloud/cloud-init/orbit.yaml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

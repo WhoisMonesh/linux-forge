@@ -1,7 +1,10 @@
-# PHP-FPM Pool Config: forms (php-fpm)
+# [Post-Deploy Regression] PHP-FPM Pool Config: forms (php-fpm)
 
-Configuration drift was detected during routine verification for **`PHP-FPM Pool Config: forms (php-fpm)`**. A full configuration file is already staged at **`/etc/php/8.3/fpm/pool.d/forms.conf`**.
+Following the latest release window, canary verification caught a regression on **PHP-FPM Pool Config: forms (php-fpm)** (`AS271`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/php/8.3/fpm/pool.d/forms.conf` and remediate the misconfigured/drifted setting so that it enforces **`8771`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/php/8.3/fpm/pool.d/forms.conf`
+- **Expected baseline:** **`8771`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/php/8.3/fpm/pool.d/forms.conf` without replacing the entire file with a stub.
+- Restore **`8771`** and confirm the configuration parses cleanly.

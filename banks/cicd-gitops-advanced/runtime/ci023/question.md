@@ -1,7 +1,10 @@
-# GitLab CI Pipeline for edge
+# [Post-Deploy Regression] GitLab CI Pipeline for edge
 
-Configuration drift was detected during routine verification for **`GitLab CI Pipeline for edge`**. A full configuration file is already staged at **`/opt/gitops/gitlab/edge/.gitlab-ci.yml`**.
+Following the latest release window, canary verification caught a regression on **GitLab CI Pipeline for edge** (`CI023`).
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/gitlab/edge/.gitlab-ci.yml` and remediate the misconfigured/drifted setting so that it enforces **`test_edge:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/opt/gitops/gitlab/edge/.gitlab-ci.yml`
+- **Expected baseline:** **`test_edge:`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/opt/gitops/gitlab/edge/.gitlab-ci.yml` without replacing the entire file with a stub.
+- Restore **`test_edge:`** and confirm the configuration parses cleanly.

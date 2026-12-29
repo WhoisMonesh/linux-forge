@@ -1,7 +1,10 @@
-# Gunicorn WSGI Worker: finance (gunicorn)
+# [Post-Deploy Regression] Gunicorn WSGI Worker: finance (gunicorn)
 
-Configuration drift was detected during routine verification for **`Gunicorn WSGI Worker: finance (gunicorn)`**. A full configuration file is already staged at **`/etc/gunicorn.d/finance.py`**.
+Following the latest release window, canary verification caught a regression on **Gunicorn WSGI Worker: finance (gunicorn)** (`AS149`).
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/gunicorn.d/finance.py` and remediate the misconfigured/drifted setting so that it enforces **`8649`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Host / File:** `/etc/gunicorn.d/finance.py`
+- **Expected baseline:** **`8649`**
+
+**Acceptance Criteria:**
+- Diagnose the drifted line inside `/etc/gunicorn.d/finance.py` without replacing the entire file with a stub.
+- Restore **`8649`** and confirm the configuration parses cleanly.

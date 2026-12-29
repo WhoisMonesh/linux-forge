@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for glide
+# [Compliance Audit Finding] Cloud-Init Bootstrap User-Data for glide
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for glide`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/glide.yaml`**.
+Internal security & reliability review raised finding **AUD-2060** for **Cloud-Init Bootstrap User-Data for glide**.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/glide.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: glide-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Evidence path:** `/opt/cloud/cloud-init/glide.yaml`
+- **Control requirement:** Configuration must explicitly enforce **`hostname: glide-node`**.
+
+**Acceptance Criteria:**
+- Audit `/opt/cloud/cloud-init/glide.yaml`, identify the non-compliant entry, and update it in place.
+- Preserve comments and sibling directives so the control passes re-audit.

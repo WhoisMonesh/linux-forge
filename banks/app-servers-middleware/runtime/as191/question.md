@@ -1,7 +1,10 @@
-# uWSGI App Config: forms (uwsgi)
+# [On-Call Handoff] uWSGI App Config: forms (uwsgi)
 
-Configuration drift was detected during routine verification for **`uWSGI App Config: forms (uwsgi)`**. A full configuration file is already staged at **`/etc/uwsgi/apps-available/forms.ini`**.
+Previous on-call escalated **uWSGI App Config: forms (uwsgi)** (`AS191`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/etc/uwsgi/apps-available/forms.ini` and remediate the misconfigured/drifted setting so that it enforces **`8691`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/etc/uwsgi/apps-available/forms.ini`
+- **Goal:** Ensure **`8691`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/etc/uwsgi/apps-available/forms.ini` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

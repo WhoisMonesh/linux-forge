@@ -1,7 +1,10 @@
-# Trivy Security Gate Config for epsilon
+# [Staging Promotion Blocker] Trivy Security Gate Config for epsilon
 
-Configuration drift was detected during routine verification for **`Trivy Security Gate Config for epsilon`**. A full configuration file is already staged at **`/opt/gitops/trivy/epsilon.yaml`**.
+Release automation paused promotion for **Trivy Security Gate Config for epsilon** (`CI245`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/gitops/trivy/epsilon.yaml` and remediate the misconfigured/drifted setting so that it enforces **`scan target: epsilon`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/gitops/trivy/epsilon.yaml`
+- **Validation check:** Expects **`scan target: epsilon`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/gitops/trivy/epsilon.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.

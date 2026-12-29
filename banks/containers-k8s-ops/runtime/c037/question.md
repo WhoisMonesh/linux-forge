@@ -1,7 +1,10 @@
-# Compose Stack Definition: jenkins-agent
+# [On-Call Handoff] Compose Stack Definition: jenkins-agent
 
-Configuration drift was detected during routine verification for **`Compose Stack Definition: jenkins-agent`**. A full configuration file is already staged at **`/opt/compose/jenkins-agent/docker-compose.yml`**.
+Previous on-call escalated **Compose Stack Definition: jenkins-agent** (`C037`) after overnight drift alerts fired repeatedly.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/compose/jenkins-agent/docker-compose.yml` and remediate the misconfigured/drifted setting so that it enforces **`jenkins-agent:`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Config location:** `/opt/compose/jenkins-agent/docker-compose.yml`
+- **Goal:** Ensure **`jenkins-agent:`** is properly configured and the stale setting is gone.
+
+**Acceptance Criteria:**
+- Review the existing contents of `/opt/compose/jenkins-agent/docker-compose.yml` before editing.
+- Patch only the broken directive, preserve full file structure, and verify before grading.

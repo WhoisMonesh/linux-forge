@@ -1,7 +1,10 @@
-# Cloud-Init Bootstrap User-Data for nimbus
+# [Staging Promotion Blocker] Cloud-Init Bootstrap User-Data for nimbus
 
-Configuration drift was detected during routine verification for **`Cloud-Init Bootstrap User-Data for nimbus`**. A full configuration file is already staged at **`/opt/cloud/cloud-init/nimbus.yaml`**.
+Release automation paused promotion for **Cloud-Init Bootstrap User-Data for nimbus** (`CL292`) due to a configuration mismatch.
 
-**Requirements:**
-- Inspect the existing configuration in `/opt/cloud/cloud-init/nimbus.yaml` and remediate the misconfigured/drifted setting so that it enforces **`hostname: nimbus-node`**.
-- Preserve the rest of the existing file structure and verify the change before grading.
+- **Blocked artifact:** `/opt/cloud/cloud-init/nimbus.yaml`
+- **Validation check:** Expects **`hostname: nimbus-node`** to be present and active.
+
+**Acceptance Criteria:**
+- Fix the misconfigured line inside `/opt/cloud/cloud-init/nimbus.yaml` in place.
+- Re-verify the updated file contents and ensure no stale value remains.
