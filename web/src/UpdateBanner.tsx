@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { api, type UpdateStatus } from "./api";
+import { applyWasmUpdate, checkWasmUpdate, isWasmMode } from "./otaWasm";
 
 export function UpdateBanner() {
   const [status, setStatus] = useState<UpdateStatus | null>(null);
@@ -11,7 +12,8 @@ export function UpdateBanner() {
 
   const poll = async () => {
     try {
-      const st = await api.updateStatus();
+      const st = isWasmMode() ? await checkWasmUpdate() : await api.updateStatus();
+      if (!st) return;
       setStatus(st);
       if (st.updateAvailable && st.latestCommit && st.latestCommit !== st.dismissedCommit && st.latestCommit !== seenCommitRef.current) {
         const localDismiss = localStorage.getItem("lf.dismissedCommit");
@@ -21,7 +23,7 @@ export function UpdateBanner() {
         }
       }
     } catch {
-      // Offline or server restarting — ignore silently.
+      // Offline or restarting
     }
   };
 
@@ -35,7 +37,9 @@ export function UpdateBanner() {
     setOpen(false);
     if (status?.latestCommit) {
       localStorage.setItem("lf.dismissedCommit", status.latestCommit);
-      api.updateDismiss(status.latestCommit).catch(() => {});
+      if (!isWasmMode()) {
+        api.updateDismiss(status.latestCommit).catch(() => {});
+      }
     }
   };
 
@@ -43,6 +47,10 @@ export function UpdateBanner() {
     setApplying(true);
     setMsg("Applying update...");
     setManualCmd("");
+    if (isWasmMode()) {
+      await applyWasmUpdate();
+      return;
+    }
     try {
       const res = await api.updateApply();
       setMsg(res.message);
@@ -52,7 +60,6 @@ export function UpdateBanner() {
         return;
       }
       if (res.restarting) {
-        // Watch for server to come back online and reload cleanly.
         const wait = async () => {
           for (let i = 0; i < 30; i++) {
             await new Promise((r) => setTimeout(r, 1500));
@@ -84,7 +91,7 @@ export function UpdateBanner() {
     <div className="modal-bg" onClick={handleDismiss}>
       <div className="modal" style={{ maxWidth: 560 }} onClick={(e) => e.stopPropagation()}>
         <div className="row" style={{ marginBottom: "0.6rem" }}>
-          <span className="pill pill-green">NEW UPDATE</span>
+          <span className="pill pill-green">{isWasmMode() ? "WASM NIGHTLY" : "NEW UPDATE"}</span>
           <strong>New Version Available</strong>
           <div className="spacer" />
           <button className="btn btn-sm btn-ghost" onClick={handleDismiss}>Later</button>
@@ -110,11 +117,13 @@ export function UpdateBanner() {
         )}
         <div className="row">
           <button className="btn btn-sm btn-primary" disabled={applying} onClick={handleApply}>
-            {applying ? "Updating..." : status.canSelfUpdate ? "Update Now" : "Show Update Command"}
+            {applying ? "Updating..." : isWasmMode() ? "Reload Nightly" : status.canSelfUpdate ? "Update Now" : "Show Update Command"}
           </button>
-          <button className="btn btn-sm" onClick={() => api.updateReloadBanks().then(() => setMsg("Banks reloaded!")) }>
-            Reload Banks
-          </button>
+          {!isWasmMode() && (
+            <button className="btn btn-sm" onClick={() => api.updateReloadBanks().then(() => setMsg("Banks reloaded!")) }>
+              Reload Banks
+            </button>
+          )}
           <div className="spacer" />
           <a className="btn btn-sm btn-ghost" href={status.releaseUrl} target="_blank" rel="noreferrer">View Commits ↗</a>
           <button className="btn btn-sm btn-ghost" onClick={handleDismiss}>Dismiss</button>
