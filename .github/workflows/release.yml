@@ -1,0 +1,49 @@
+name: linux-forge Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-binaries:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.26"
+          cache: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Build React UI
+        working-directory: web
+        run: npm ci && npm run build
+      - name: Cross-compile lf-server binaries
+        run: |
+          mkdir -p dist
+          VER="$(cat VERSION | tr -d '[:space:]')"
+          COMMIT="$(git rev-parse --short HEAD)"
+          for target in linux/amd64 linux/arm64 darwin/amd64 darwin/arm64 windows/amd64; do
+            OS="${target%/*}"
+            ARCH="${target#*/}"
+            EXT=""
+            [ "$OS" = "windows" ] && EXT=".exe"
+            OUT="dist/lf-server-${OS}-${ARCH}${EXT}"
+            GOOS="$OS" GOARCH="$ARCH" CGO_ENABLED=0 go build \
+              -ldflags "-X linux-forge/internal/updater.DefaultVersion=${VER} -X linux-forge/internal/updater.DefaultCommit=${COMMIT} -X linux-forge/internal/updater.DefaultChannel=main" \
+              -o "$OUT" ./cmd/lf-server
+          done
+          (cd dist && sha256sum lf-server-* > SHA256SUMS.txt)
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" dist/* --title "linux-forge ${GITHUB_REF_NAME}" --generate-notes

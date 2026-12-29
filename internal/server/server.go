@@ -154,6 +154,13 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("POST /api/system/reset", s.handleSystemReset)
 	s.mux.HandleFunc("GET /api/system/files", s.handleSystemFiles)
 	s.mux.HandleFunc("GET /api/system/file", s.handleSystemFile)
+	s.mux.HandleFunc("GET /api/system/file/diff", s.handleSystemFileDiff)
+	s.mux.HandleFunc("PUT /api/system/file", s.handleSystemFileSave)
+	s.mux.HandleFunc("GET /api/srs/due", s.handleSRSDue)
+	s.mux.HandleFunc("GET /api/roadmaps", s.handleRoadmaps)
+	s.mux.HandleFunc("GET /api/topology", s.handleTopology)
+	s.mux.HandleFunc("POST /api/chaos/inject", s.handleChaosInject)
+	s.mux.HandleFunc("POST /api/chaos/heal", s.handleChaosHeal)
 	s.mux.HandleFunc("GET /api/system/audit", s.handleSystemAudit)
 	s.mux.HandleFunc("DELETE /api/system/audit", s.handleSystemAuditClear)
 	s.mux.HandleFunc("GET /api/search", s.handleSearch)
@@ -408,6 +415,7 @@ func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 				s.sandbox.RunAsRoot(script)
 			}
 		}
+		s.sandbox.SnapshotBaseline()
 	}
 	snap, err := s.sessions.Start(session.StartParams{
 		BankID:      b.ID,

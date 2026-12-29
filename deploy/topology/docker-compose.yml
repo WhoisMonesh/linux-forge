@@ -1,0 +1,37 @@
+services:
+  lb-01:
+    image: nginx:1.27-alpine
+    container_name: lf-topo-lb-01
+    ports:
+      - "127.0.0.1:18080:80"
+    depends_on:
+      - web-01
+    networks: [lf-mesh]
+
+  web-01:
+    image: httpd:2.4-alpine
+    container_name: lf-topo-web-01
+    expose: ["80"]
+    depends_on:
+      - db-01
+    networks: [lf-mesh]
+
+  db-01:
+    image: postgres:16-alpine
+    container_name: lf-topo-db-01
+    environment:
+      POSTGRES_PASSWORD: labpassword
+      POSTGRES_DB: appdb
+    expose: ["5432"]
+    networks: [lf-mesh]
+
+  ansible-ctrl:
+    image: ubuntu:24.04
+    container_name: lf-topo-ctrl-01
+    command: ["sleep", "infinity"]
+    depends_on: [lb-01, web-01, db-01]
+    networks: [lf-mesh]
+
+networks:
+  lf-mesh:
+    driver: bridge

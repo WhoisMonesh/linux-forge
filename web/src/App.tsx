@@ -16,6 +16,8 @@ import {
   type SystemOverview,
 } from "./api";
 import { Markdown } from "./components/Markdown";
+import { FileEditorModal } from "./components/FileEditorModal";
+import { UpgradesPanel } from "./components/UpgradesPanel";
 import { TerminalPane } from "./TerminalPane";
 import { UpdateBanner } from "./UpdateBanner";
 
@@ -221,6 +223,7 @@ export function App() {
   const [flagged, setFlagged] = useState<Set<string>>(new Set());
   const [checkMap, setCheckMap] = useState<Record<string, "correct" | "partial" | "failed">>({});
   const [hint, setHint] = useState("");
+  const [hintLevel, setHintLevel] = useState(0);
   const [solution, setSolution] = useState("");
   const [runOut, setRunOut] = useState<{ stdout: string; stderr: string; exitCode: number } | null>(null);
   const [runningSol, setRunningSol] = useState(false);
@@ -345,6 +348,7 @@ export function App() {
   useEffect(() => {
     if (session.state !== "running" || !currentMeta) return;
     setHint("");
+    setHintLevel(0);
     setSolution("");
     setRunOut(null);
     setLiveCheck(null);
@@ -690,7 +694,18 @@ export function App() {
                   {session.helpAllowed && (
                     <div className="row" style={{ paddingTop: "0.4rem" }}>
                       {settings.showHints && (
-                        <button className="btn btn-sm" onClick={() => api.hint(qDetail.id, 1).then((h) => setHint(h.markdown))}>Hint</button>
+                        <button
+                          className="btn btn-sm"
+                          onClick={async () => {
+                            const maxH = Math.max(currentMeta?.hintCount || 3, 1);
+                            const next = Math.min(hintLevel + 1, maxH);
+                            const h = await api.hint(qDetail.id, next);
+                            setHintLevel(next);
+                            setHint((prev) => (prev && next > 1 ? `${prev}\n\n---\n\n${h.markdown}` : h.markdown));
+                          }}
+                        >
+                          {hintLevel === 0 ? "Hint" : hintLevel < (currentMeta?.hintCount || 3) ? `Next Hint (${hintLevel}/${currentMeta?.hintCount || 3})` : `Hints (${hintLevel}/${currentMeta?.hintCount || 3})`}
+                        </button>
                       )}
                       {settings.showSolution && (
                         <button className="btn btn-sm" onClick={() => api.solution(qDetail.id).then((s) => setSolution(s.markdown))}>Solution</button>
@@ -1179,6 +1194,24 @@ export function App() {
               </div>
             </div>
 
+            <UpgradesPanel
+              totalTasks={info?.totalTasks || 7222}
+              onToast={setToast}
+              onStartTrack={(bankId, questionIds) => {
+                if (questionIds && questionIds.length > 0) {
+                  api
+                    .start(bankId, "training", "", [], false, { questionIds })
+                    .then(() => refresh())
+                    .catch((e) => setError((e as Error).message));
+                  return;
+                }
+                setSelectedBankId(bankId);
+                setPickedDomains([]);
+                setSeed("");
+                setScreen("mode");
+              }}
+            />
+
             {recs.length > 0 && (
               <div className="card" style={{ marginBottom: "0.9rem", padding: "0.75rem 1rem" }}>
                 <div className="row" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
@@ -1630,20 +1663,26 @@ export function App() {
       )}
 
       {fileModal && (
-        <div className="modal-bg" onClick={() => setFileModal(null)}>
-          <div className="modal" style={{ maxWidth: 820 }} onClick={(e) => e.stopPropagation()}>
-            <div className="row" style={{ marginBottom: "0.5rem" }}>
-              <code><strong>{fileModal.path}</strong></code>
-              <span className="pill">{fileModal.lines} lines</span>
-              <div className="spacer" />
-              <button className="btn btn-sm" onClick={() => { navigator.clipboard?.writeText(fileModal.content); setToast("Copied file contents"); }}>Copy</button>
-              <button className="btn btn-sm" onClick={() => setFileModal(null)}>Close</button>
-            </div>
-            <pre style={{ background: "#070b10", color: "#e6edf3", padding: "0.9rem", borderRadius: 8, overflow: "auto", maxHeight: "65vh", fontSize: 12.5, lineHeight: 1.5 }}>
-              {fileModal.content.split("\n").map((ln, idx) => `${String(idx + 1).padStart(3, " ")} | ${ln}`).join("\n")}
-            </pre>
-          </div>
-        </div>
+        <FileEditorModal
+          file={fileModal}
+          onClose={() => setFileModal(null)}
+          onToast={setToast}
+          onSaved={(p, content, lines) => {
+            setFileModal({ path: p, content, lines });
+            api.systemFiles().then((r) => setLabFiles(r.files || [])).catch(() => {});
+          }}
+          onRecheck={
+            qDetail
+              ? () => {
+                  api.checkOne(qDetail.id).then((r) => {
+                    setLiveCheck(r);
+                    setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
+                    setToast(`Re-checked ${qDetail.id}: ${r.verdict.toUpperCase()} (${r.earned}/${r.total})`);
+                  });
+                }
+              : undefined
+          }
+        />
       )}
 
       {settingsOpen && (
