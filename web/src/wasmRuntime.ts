@@ -830,7 +830,14 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
         let bad = false;
         for (const [fp, f] of Object.entries(st.files)) {
           if (!fp.startsWith("/etc/apache2/")) continue;
-          if (f.content.includes("BROKEN_DIRECTIVE") || f.content.includes("LEGACY_DRIFT_") || f.content.includes("legacy-")) {
+          if (
+            f.content.includes("BROKEN_DIRECTIVE") ||
+            f.content.includes("LEGACY_DRIFT_") ||
+            f.content.includes("legacy-") ||
+            f.content.includes("old_apache_directive") ||
+            f.content.includes("deprecated_vhost_opt") ||
+            f.content.includes("SSLProtocol TLSv1 SSLv3")
+          ) {
             stderr += `AH00526: Syntax/config error in ${fp}\n`;
             bad = true;
           }
@@ -854,7 +861,12 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
         let bad = false;
         for (const [fp, f] of Object.entries(st.files)) {
           if (!fp.startsWith("/etc/nginx/")) continue;
-          if (f.content.includes("BROKEN_DIRECTIVE") || f.content.includes("LEGACY_DRIFT_")) {
+          if (
+            f.content.includes("BROKEN_DIRECTIVE") ||
+            f.content.includes("LEGACY_DRIFT_") ||
+            f.content.includes("deprecated_mw_val") ||
+            f.content.includes("old_invalid_host")
+          ) {
             stderr += `nginx: [emerg] invalid/drifted directive in ${fp}\n`;
             bad = true;
           }
@@ -868,7 +880,7 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
     }
     case "catalina.sh": {
       if (args.includes("configtest")) {
-        const bad = Object.entries(st.files).filter(([fp, f]) => fp.startsWith("/opt/tomcat") && (f.content.includes("LEGACY_DRIFT_") || f.content.includes('port="19999"')));
+        const bad = Object.entries(st.files).filter(([fp, f]) => fp.startsWith("/opt/tomcat") && (f.content.includes("LEGACY_DRIFT_") || f.content.includes('port="19999"') || f.content.includes("old_tomcat_opt") || f.content.includes("deprecated_catalina_opt")));
         if (bad.length > 0) { stderr = `SEVERE: Invalid server.xml in ${bad[0][0]}\n`; exitCode = 1; return finish(); }
         stdout = "Tomcat server.xml configtest: OK\n";
         return finish();
@@ -881,7 +893,7 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
         const fIdx = args.indexOf("-f");
         const fp = fIdx >= 0 ? resolvePath(st.cwd, args[fIdx + 1]) : "";
         const f = st.files[fp];
-        if (!f || f.content.includes("LEGACY_DRIFT_") || f.content.includes("19999")) {
+        if (!f || f.content.includes("LEGACY_DRIFT_") || f.content.includes("19999") || f.content.includes("deprecated_mw_val")) {
           stderr = `[ALERT] parsing [${fp}]: invalid directive or missing file\n`;
           exitCode = 1;
           return finish();
@@ -922,7 +934,13 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       const fp = pb ? resolvePath(st.cwd, pb) : "";
       const f = st.files[fp];
       if (!f) { stderr = `ERROR! playbook ${pb || ""} not found\n`; exitCode = 1; return finish(); }
-      if (f.content.includes("LEGACY_DRIFT_") || f.content.includes("LEGACY_RESOURCE_")) {
+      if (
+        f.content.includes("LEGACY_DRIFT_") ||
+        f.content.includes("LEGACY_RESOURCE_") ||
+        f.content.includes("deprecated_pkg") ||
+        f.content.includes("unmanaged_role") ||
+        f.content.includes("ansible_deprecated_mod")
+      ) {
         stderr = `ERROR! Unresolved drift placeholder in ${fp}\n`;
         exitCode = 4;
         return finish();
@@ -944,7 +962,17 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       if (sub === "version" || sub === "-version") { stdout = "Terraform v1.10.3\non linux_wasm32\n"; return finish(); }
       const tfs = Object.entries(st.files).filter(([fp]) => fp.startsWith(st.cwd === "/" ? "/" : st.cwd + "/") && fp.endsWith(".tf"));
       if (sub === "init") { stdout = "Terraform has been successfully initialized!\n"; return finish(); }
-      if (tfs.some(([, f]) => f.content.includes("LEGACY_RESOURCE_") || f.content.includes("LEGACY_DRIFT_"))) {
+      if (
+        tfs.some(
+          ([, f]) =>
+            f.content.includes("LEGACY_RESOURCE_") ||
+            f.content.includes("LEGACY_DRIFT_") ||
+            f.content.includes("deprecated_tf_block") ||
+            f.content.includes('"deprecated_old"') ||
+            f.content.includes('"deprecated_var"') ||
+            f.content.includes('"deprecated_mod"')
+        )
+      ) {
         stderr = "Error: unresolved placeholder/drifted block in .tf configuration\n";
         exitCode = 1;
         return finish();

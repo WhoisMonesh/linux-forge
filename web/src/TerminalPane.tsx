@@ -95,7 +95,19 @@ export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuick
 
       const sub = term.onData((data) => {
         const hist = getVState().history;
-        if (data === "\r") {
+        if (data === "\u0003") {
+          // Ctrl+C: cancel current line
+          line = "";
+          term.write("^C\r\n" + prompt());
+        } else if (data === "\u000c") {
+          // Ctrl+L: clear screen and redraw prompt + line
+          term.clear();
+          term.write(prompt() + line);
+        } else if (data === "\u0015") {
+          // Ctrl+U: clear current input line
+          line = "";
+          term.write("\r\x1b[2K" + prompt());
+        } else if (data === "\r" || data === "\n") {
           term.write("\r\n");
           const cur = line;
           line = "";
@@ -120,6 +132,22 @@ export function TerminalPane({ sessionSeed, quickCmd, fontSize = 13.5, showQuick
             histIdx = hist.length;
             term.write("\r\x1b[2K" + prompt());
             line = "";
+          }
+        } else if (data.includes("\r") || data.includes("\n")) {
+          // Multi-line or newline-terminated paste
+          const norm = data.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+          const parts = norm.split("\n");
+          for (let i = 0; i < parts.length - 1; i++) {
+            const seg = parts[i];
+            term.write(seg + "\r\n");
+            const cmd = line + seg;
+            line = "";
+            execLine(cmd);
+          }
+          const tail = parts[parts.length - 1];
+          if (tail) {
+            line += tail;
+            term.write(tail);
           }
         } else if (data >= " ") {
           line += data;
