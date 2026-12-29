@@ -588,8 +588,7 @@ export function App() {
             {session.bankId && (
               <button className="btn btn-sm" onClick={() => openTips(session.bankId!)}>Cheat Sheet</button>
             )}
-            <button className="btn btn-sm btn-ghost" onClick={() => setSettingsOpen(true)} title="Customize Settings">⚙ Settings</button>
-          <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
+            <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
               {theme === "dark" ? "☀" : "☾"}
             </button>
             <button className="btn btn-sm btn-danger" onClick={endExam}>End &amp; Grade</button>
