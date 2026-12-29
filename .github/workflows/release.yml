@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  build-binaries:
+  build-and-publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,25 +25,89 @@ jobs:
       - name: Build React UI
         working-directory: web
         run: npm ci && npm run build
-      - name: Cross-compile lf-server binaries
+      - name: Cross-compile lf-server binaries & build complete archives
         run: |
-          mkdir -p dist
+          mkdir -p dist stage
           VER="$(cat VERSION | tr -d '[:space:]')"
+          TAG="${GITHUB_REF_NAME:-v${VER}}"
           COMMIT="$(git rev-parse --short HEAD)"
           for target in linux/amd64 linux/arm64 darwin/amd64 darwin/arm64 windows/amd64; do
             OS="${target%/*}"
             ARCH="${target#*/}"
             EXT=""
             [ "$OS" = "windows" ] && EXT=".exe"
-            OUT="dist/lf-server-${OS}-${ARCH}${EXT}"
+            BIN="dist/lf-server-${OS}-${ARCH}${EXT}"
             GOOS="$OS" GOARCH="$ARCH" CGO_ENABLED=0 go build \
               -ldflags "-X linux-forge/internal/updater.DefaultVersion=${VER} -X linux-forge/internal/updater.DefaultCommit=${COMMIT} -X linux-forge/internal/updater.DefaultChannel=main" \
-              -o "$OUT" ./cmd/lf-server
+              -o "$BIN" ./cmd/lf-server
+
+            # Package complete standalone bundle (binary + banks + web/dist + lf + docs)
+            PKG_DIR="stage/linux-forge-${TAG}-${OS}-${ARCH}"
+            rm -rf "$PKG_DIR"
+            mkdir -p "$PKG_DIR/bin" "$PKG_DIR/web"
+            cp "$BIN" "$PKG_DIR/bin/lf-server${EXT}"
+            cp -r banks "$PKG_DIR/banks"
+            cp -r web/dist "$PKG_DIR/web/dist"
+            cp lf VERSION LICENSE README.md CHANGELOG.md "$PKG_DIR/"
+            if [ "$OS" = "windows" ]; then
+              (cd stage && zip -qr "../dist/linux-forge-${TAG}-${OS}-${ARCH}.zip" "linux-forge-${TAG}-${OS}-${ARCH}")
+            else
+              tar -czf "dist/linux-forge-${TAG}-${OS}-${ARCH}.tar.gz" -C stage "linux-forge-${TAG}-${OS}-${ARCH}"
+            fi
           done
-          (cd dist && sha256sum lf-server-* > SHA256SUMS.txt)
+          rm -rf stage
+          (cd dist && sha256sum lf-server-* linux-forge-* > SHA256SUMS.txt)
+      - name: Write release notes
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          cat <<EOF > RELEASE_NOTES.md
+          ## linux-forge ${TAG}
+
+          **31 tracks · 7,242 unique labs (7,102 hands-on + 140 MCQs) · 20 SEV-1 Capstone Outages · 520 Parameterized Labs · Zero external Go deps**
+
+          ### Recommended Install (zero Gatekeeper warning)
+          - **macOS & Linux:**
+            \`\`\`bash
+            curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up
+            \`\`\`
+          - **Windows (PowerShell):**
+            \`\`\`powershell
+            irm https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.ps1 | iex
+            \`\`\`
+          - **Zero-Install Browser WASM Nightly:** https://whoismonesh.github.io/linux-forge/
+
+          ### Complete Standalone Bundles (Recommended Manual Download)
+          Each \`linux-forge-${TAG}-{os}-{arch}.tar.gz\` / \`.zip\` includes \`bin/lf-server\`, \`banks/\` (all 31 tracks), \`web/dist/\`, \`lf\`, and docs:
+          \`\`\`bash
+          tar -xzf linux-forge-${TAG}-darwin-arm64.tar.gz && cd linux-forge-${TAG}-darwin-arm64
+          ./bin/lf-server --addr 127.0.0.1:8091 --banks banks --static web/dist
+          \`\`\`
+
+          ### macOS Gatekeeper Notice (unsigned release binaries)
+          If macOS says *"Apple could not verify lf-server-darwin-arm64 is free of malware"*:
+          \`\`\`bash
+          shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+          xattr -d com.apple.quarantine ./lf-server-darwin-arm64
+          chmod +x ./lf-server-darwin-arm64
+          codesign --force --sign - ./lf-server-darwin-arm64
+          \`\`\`
+          *(Or use **System Settings → Privacy & Security → Open Anyway**. Eliminating this prompt entirely requires an Apple Developer ID certificate & notarization.)*
+
+          ### Verify Checksums
+          - **macOS:** \`shasum -a 256 -c SHA256SUMS.txt --ignore-missing\`
+          - **Linux:** \`sha256sum -c SHA256SUMS.txt --ignore-missing\`
+          - **Windows:** \`Get-FileHash .\lf-server-windows-amd64.exe -Algorithm SHA256\`
+
+          See [CHANGELOG.md](https://github.com/WhoisMonesh/linux-forge/blob/main/CHANGELOG.md) for full details.
+          EOF
       - name: Publish GitHub Release
         if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" dist/* --title "linux-forge ${GITHUB_REF_NAME}" --generate-notes
+          if gh release view "${GITHUB_REF_NAME}" >/dev/null 2>&1; then
+            gh release upload "${GITHUB_REF_NAME}" dist/* --clobber
+            gh release edit "${GITHUB_REF_NAME}" --notes-file RELEASE_NOTES.md
+          else
+            gh release create "${GITHUB_REF_NAME}" dist/* --title "linux-forge ${GITHUB_REF_NAME}" --notes-file RELEASE_NOTES.md
+          fi

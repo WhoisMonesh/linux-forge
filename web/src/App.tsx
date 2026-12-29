@@ -840,6 +840,7 @@ export function App() {
                           api.checkOne(qDetail.id).then((r) => {
                             setLiveCheck(r);
                             setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
+                            refreshDiffSummary();
                           })
                         }
                       >
@@ -856,6 +857,7 @@ export function App() {
                                 api.checkOne(qDetail.id).then((r) => {
                                   setLiveCheck(r);
                                   setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
+                                  refreshDiffSummary();
                                 });
                               }
                             });
@@ -905,6 +907,7 @@ export function App() {
                                       setLiveCheck(res.result);
                                       setCheckMap((m) => ({ ...m, [qDetail.id]: res.result.verdict }));
                                     }
+                                    refreshDiffSummary();
                                     setToast(`Solution ran (exit ${res.exitCode})`);
                                   })
                                   .catch((e) => setToast(`Run failed: ${e.message}`))

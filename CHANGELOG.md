@@ -2,6 +2,14 @@
 
 All notable changes to **linux-forge** are documented in this file.
 
+## v0.7.1 (2026-12-30)
+
+### Fixed & Improved
+- **Complete Standalone Release Bundles (`release.yml`):** Now packages full `linux-forge-vX.Y.Z-{os}-{arch}.tar.gz`/`.zip` bundles (with `bin/lf-server`, `banks/`, `web/dist/`, `lf`, and docs) alongside bare `lf-server-*` binaries, `SHA256SUMS.txt`, and rich release notes including macOS Gatekeeper quarantine fix + checksum verification.
+- **`v0.7.0` Release Notes:** Updated with recommended one-line installers, SHA-256 verification, and macOS Gatekeeper instructions.
+- **`apachectl configtest` Scoping:** Skips `/etc/apache2/tls-staging/` draft fixtures so `cap01`'s `nginx -t && apachectl configtest` exits `0` even with all 20 capstone labs staged together.
+- **Immediate `Δ N changed` Refresh:** Calls `refreshDiffSummary()` right after `Check Task`, `Reset Task`, `Run & Verify`, and `Run in Terminal`.
+
 ## v0.7.0 (2026-12-30)
 
 ### Added
