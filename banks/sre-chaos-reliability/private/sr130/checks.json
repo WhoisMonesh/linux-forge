@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/budgets/arch.yaml",
-    "contains": "LEGACY_DRIFT_SR130",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

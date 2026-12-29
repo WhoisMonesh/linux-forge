@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/core.rego
 # OPA / Gatekeeper Policy (core.rego | se024)
 # Environment: production | Owner: security-platform
-package legacy_se024
+package default_policy
 default allow = false
 allow {
   input.role == "core-admin"

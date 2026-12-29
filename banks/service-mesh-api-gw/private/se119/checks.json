@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/mesh/mtls/pa-kiosk.yaml",
-    "contains": "LEGACY_DRIFT_SE119",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

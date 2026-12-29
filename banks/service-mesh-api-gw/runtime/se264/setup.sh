@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/calc.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-calc-ap | service-mesh-api-gw/se264)
-LEGACY_DRIFT_SE264
+deprecated_mesh_val
 type: roundrobin
 nodes:
   "127.0.0.1:8715": 1

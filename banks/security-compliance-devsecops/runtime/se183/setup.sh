@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/mail.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-mail-falc | security-compliance-devsecops/se183)
-- rule: LEGACY_DRIFT_SE183
+- rule: insecure_default_cfg
   desc: Unexpected shell in mail
   priority: WARNING
 # Metadata baseline

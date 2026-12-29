@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/exports.d/fed.exports",
-    "contains": "LEGACY_DRIFT_ST159",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

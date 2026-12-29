@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/devsec/kyverno/fed.yaml",
-    "contains": "LEGACY_DRIFT_SE097",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

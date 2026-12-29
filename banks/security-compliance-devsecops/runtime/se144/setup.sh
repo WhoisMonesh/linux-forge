@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/chat.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-chat-falc | security-compliance-devsecops/se144)
-- rule: LEGACY_DRIFT_SE144
+- rule: insecure_default_cfg
   desc: Unexpected shell in chat
   priority: WARNING
 # Metadata baseline

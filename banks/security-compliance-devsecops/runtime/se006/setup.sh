@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/arch.rego
 # OPA / Gatekeeper Policy (arch.rego | se006)
 # Environment: production | Owner: security-platform
-package legacy_se006
+package default_policy
 default allow = false
 allow {
   input.role == "arch-admin"

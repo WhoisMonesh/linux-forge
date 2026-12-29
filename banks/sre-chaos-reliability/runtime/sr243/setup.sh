@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/kiosk.md
 <!-- Operational runbook: kiosk.md | sr243 -->
-# LEGACY_DRIFT_SR243
+# deprecated_slo_val
 
 1. Check `systemctl status kiosk`
 2. Inspect `journalctl -u kiosk -n 50`

@@ -3,7 +3,7 @@ mkdir -p /etc/apparmor.d/local
 cat <<'EOF' > /etc/apparmor.d/local/kiosk
 # Production configuration (kiosk | security-compliance-devsecops/se243)
 # AppArmor profile for kiosk
-LEGACY_DRIFT_SE243 rix,
+insecure_default_cfg rix,
 /var/log/kiosk.log rw,
 # End managed section (se243)
 EOF

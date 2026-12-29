@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/exports.d/gw.exports",
-    "contains": "LEGACY_DRIFT_ST170",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

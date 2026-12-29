@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/ssh/sshd_config.d/03-tcpfwd.conf",
-    "contains": "LEGACY_DRIFT_S097",
+    "contains": "insecure_default_opt",
     "absent": true
   },
   {

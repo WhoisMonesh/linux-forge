@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/flow.rego
 # OPA / Gatekeeper Policy (flow.rego | se039)
 # Environment: production | Owner: security-platform
-package legacy_se039
+package default_policy
 default allow = false
 allow {
   input.role == "flow-admin"

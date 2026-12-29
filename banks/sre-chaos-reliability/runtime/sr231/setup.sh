@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/grpc.md
 <!-- Operational runbook: grpc.md | sr231 -->
-# LEGACY_DRIFT_SR231
+# deprecated_slo_val
 
 1. Check `systemctl status grpc`
 2. Inspect `journalctl -u grpc -n 50`

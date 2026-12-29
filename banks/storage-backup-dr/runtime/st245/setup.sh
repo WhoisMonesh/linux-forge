@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/mail.conf
 # Production configuration: mail.conf (samba-share-block-mail-smb | st245)
 # Track: storage-backup-dr | Environment: production
 [mail]
-  LEGACY_DRIFT_ST245
+  old_backup_dataset
   read only = no
   valid users = @mail
 # End of managed configuration (st245)

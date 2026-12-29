@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/samba/conf.d/hook.conf",
-    "contains": "LEGACY_DRIFT_ST234",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

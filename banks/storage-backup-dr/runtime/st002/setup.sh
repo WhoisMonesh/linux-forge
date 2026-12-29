@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/adm.conf
 # Production configuration: adm.conf (zfs-dataset-policy-adm-zfs | st002)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST002
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

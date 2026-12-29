@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/vault/policies/acct.hcl",
-    "contains": "LEGACY_DRIFT_SE249",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

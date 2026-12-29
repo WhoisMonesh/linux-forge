@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/cert.conf
 # Production configuration: cert.conf (samba-share-block-cert-smb | st205)
 # Track: storage-backup-dr | Environment: production
 [cert]
-  LEGACY_DRIFT_ST205
+  old_backup_dataset
   read only = no
   valid users = @cert
 # End of managed configuration (st205)

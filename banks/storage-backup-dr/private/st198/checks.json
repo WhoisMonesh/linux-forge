@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/samba/conf.d/blob.conf",
-    "contains": "LEGACY_DRIFT_ST198",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

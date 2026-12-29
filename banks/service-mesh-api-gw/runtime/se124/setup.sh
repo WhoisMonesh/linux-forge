@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/mesh/mtls/pa-meta.yaml
 apiVersion: security.istio.io/v1
 kind: PeerAuthentication
 metadata:
-  LEGACY_DRIFT_SE124
+  deprecated_mesh_val
 spec:
   mtls:
     mode: STRICT

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/data.md
 <!-- Operational runbook: data.md | sr213 -->
-# LEGACY_DRIFT_SR213
+# deprecated_slo_val
 
 1. Check `systemctl status data`
 2. Inspect `journalctl -u data -n 50`

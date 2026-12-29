@@ -3,7 +3,7 @@ mkdir -p /etc/vault/policies
 cat <<'EOF' > /etc/vault/policies/adm.hcl
 # HashiCorp HCL policy/configuration (hashicorp-vault-hcl-adm-vaul / se250)
 # Environment: production | Owner: platform-sre
-path "LEGACY_DRIFT_SE250" {
+path "insecure_default_cfg" {
   capabilities = ["read"]
 }
 # Audit metadata block

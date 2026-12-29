@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/chaos/pod/map.yaml",
-    "contains": "LEGACY_DRIFT_SR060",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

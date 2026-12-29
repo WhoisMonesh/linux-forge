@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/falco/rules.d/grpc.yaml",
-    "contains": "LEGACY_DRIFT_SE169",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

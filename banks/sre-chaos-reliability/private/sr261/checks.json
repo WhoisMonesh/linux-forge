@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/gameday/boot.md",
-    "contains": "LEGACY_DRIFT_SR261",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

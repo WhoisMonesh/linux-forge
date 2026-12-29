@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_SE163' /etc/envoy/clusters/flow.yaml
-sed -i 's|LEGACY_DRIFT_SE163|name: flow_cluster|g' /etc/envoy/clusters/flow.yaml
+grep -n 'deprecated_mesh_val' /etc/envoy/clusters/flow.yaml
+sed -i 's|deprecated_mesh_val|name: flow_cluster|g' /etc/envoy/clusters/flow.yaml
 cat /etc/envoy/clusters/flow.yaml
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/envoy/clusters/flow.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE163`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/envoy/clusters/flow.yaml` contained a drifted/misconfigured value (`deprecated_mesh_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

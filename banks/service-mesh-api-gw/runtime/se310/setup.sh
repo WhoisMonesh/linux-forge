@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/meta.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-meta-ap | service-mesh-api-gw/se310)
-LEGACY_DRIFT_SE310
+deprecated_mesh_val
 type: roundrobin
 nodes:
   "127.0.0.1:8761": 1

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/runbooks/log.md",
-    "contains": "LEGACY_DRIFT_SR244",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

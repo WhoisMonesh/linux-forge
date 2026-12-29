@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apisix/upstreams/cli.yaml",
-    "contains": "LEGACY_DRIFT_SE270",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

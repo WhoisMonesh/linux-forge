@@ -3,7 +3,7 @@ mkdir -p /opt/sre/budgets
 cat <<'EOF' > /opt/sre/budgets/kiosk.yaml
 ---
 # Production YAML configuration (error-budget-policy-kiosk-sl | sre-chaos-reliability/sr181)
-LEGACY_DRIFT_SR181
+deprecated_slo_val
 availability_target: 99.95
 burn_rate_alert: 14.4
 # Metadata baseline

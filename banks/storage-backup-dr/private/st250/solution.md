@@ -1,8 +1,8 @@
 ```bash
-grep -n 'LEGACY_DRIFT_ST250' /usr/local/bin/restic-adm.sh
-sed -i 's|LEGACY_DRIFT_ST250|restic backup /srv/adm|g' /usr/local/bin/restic-adm.sh
+grep -n 'old_backup_dataset' /usr/local/bin/restic-adm.sh
+sed -i 's|old_backup_dataset|restic backup /srv/adm|g' /usr/local/bin/restic-adm.sh
 chmod +x /usr/local/bin/restic-adm.sh
 ls -l /usr/local/bin/restic-adm.sh && head -n 25 /usr/local/bin/restic-adm.sh
 ```
 
-**Root cause & fix:** The pre-staged file `/usr/local/bin/restic-adm.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_ST250`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.
+**Root cause & fix:** The pre-staged file `/usr/local/bin/restic-adm.sh` contained a drifted/misconfigured value (`old_backup_dataset`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

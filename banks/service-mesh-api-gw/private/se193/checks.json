@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kong/routes/auth.yaml",
-    "contains": "LEGACY_DRIFT_SE193",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

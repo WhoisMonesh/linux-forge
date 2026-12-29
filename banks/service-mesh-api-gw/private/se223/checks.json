@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kong/routes/fin.yaml",
-    "contains": "LEGACY_DRIFT_SE223",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

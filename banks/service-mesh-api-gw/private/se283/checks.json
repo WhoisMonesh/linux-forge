@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apisix/upstreams/fed.yaml",
-    "contains": "LEGACY_DRIFT_SE283",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

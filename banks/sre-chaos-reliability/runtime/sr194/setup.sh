@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/auto.md
 <!-- Operational runbook: auto.md | sr194 -->
-# LEGACY_DRIFT_SR194
+# deprecated_slo_val
 
 1. Check `systemctl status auto`
 2. Inspect `journalctl -u auto -n 50`

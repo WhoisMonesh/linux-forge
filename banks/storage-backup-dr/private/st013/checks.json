@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/zfs/conf.d/boot.conf",
-    "contains": "LEGACY_DRIFT_ST013",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

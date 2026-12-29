@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/inv.md
 <!-- Operational runbook: inv.md | sr240 -->
-# LEGACY_DRIFT_SR240
+# deprecated_slo_val
 
 1. Check `systemctl status inv`
 2. Inspect `journalctl -u inv -n 50`

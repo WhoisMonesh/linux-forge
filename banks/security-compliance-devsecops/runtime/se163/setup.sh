@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/flow.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-flow-falc | security-compliance-devsecops/se163)
-- rule: LEGACY_DRIFT_SE163
+- rule: insecure_default_cfg
   desc: Unexpected shell in flow
   priority: WARNING
 # Metadata baseline

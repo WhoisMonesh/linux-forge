@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/app.conf
 # Production configuration: app.conf (samba-share-block-app-smb | st191)
 # Track: storage-backup-dr | Environment: production
 [app]
-  LEGACY_DRIFT_ST191
+  old_backup_dataset
   read only = no
   valid users = @app
 # End of managed configuration (st191)

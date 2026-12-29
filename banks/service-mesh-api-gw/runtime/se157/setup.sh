@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/evt.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-evt-env | service-mesh-api-gw/se157)
-LEGACY_DRIFT_SE157
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9332

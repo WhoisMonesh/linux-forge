@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/form.conf
 # Production configuration: form.conf (samba-share-block-form-smb | st226)
 # Track: storage-backup-dr | Environment: production
 [form]
-  LEGACY_DRIFT_ST226
+  old_backup_dataset
   read only = no
   valid users = @form
 # End of managed configuration (st226)

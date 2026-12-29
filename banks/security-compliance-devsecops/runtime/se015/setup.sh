@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/cache.rego
 # OPA / Gatekeeper Policy (cache.rego | se015)
 # Environment: production | Owner: security-platform
-package legacy_se015
+package default_policy
 default allow = false
 allow {
   input.role == "cache-admin"

@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/alert.rego
 # OPA / Gatekeeper Policy (alert.rego | se003)
 # Environment: production | Owner: security-platform
-package legacy_se003
+package default_policy
 default allow = false
 allow {
   input.role == "alert-admin"

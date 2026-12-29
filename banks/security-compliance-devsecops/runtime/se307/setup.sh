@@ -3,7 +3,7 @@ mkdir -p /etc/vault/policies
 cat <<'EOF' > /etc/vault/policies/mail.hcl
 # HashiCorp HCL policy/configuration (hashicorp-vault-hcl-mail-vau / se307)
 # Environment: production | Owner: platform-sre
-path "LEGACY_DRIFT_SE307" {
+path "insecure_default_cfg" {
   capabilities = ["read"]
 }
 # Audit metadata block

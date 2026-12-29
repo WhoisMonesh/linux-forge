@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/mdadm/conf.d/cart.conf",
-    "contains": "LEGACY_DRIFT_ST079",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

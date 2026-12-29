@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/hr.md
 <!-- Operational runbook: hr.md | sr235 -->
-# LEGACY_DRIFT_SR235
+# deprecated_slo_val
 
 1. Check `systemctl status hr`
 2. Inspect `journalctl -u hr -n 50`

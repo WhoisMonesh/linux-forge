@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/devsec/kyverno/dns.yaml",
-    "contains": "LEGACY_DRIFT_SE091",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

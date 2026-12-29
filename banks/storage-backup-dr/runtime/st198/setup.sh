@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/blob.conf
 # Production configuration: blob.conf (samba-share-block-blob-smb | st198)
 # Track: storage-backup-dr | Environment: production
 [blob]
-  LEGACY_DRIFT_ST198
+  old_backup_dataset
   read only = no
   valid users = @blob
 # End of managed configuration (st198)

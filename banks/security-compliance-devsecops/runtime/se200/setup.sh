@@ -3,7 +3,7 @@ mkdir -p /etc/apparmor.d/local
 cat <<'EOF' > /etc/apparmor.d/local/bus
 # Production configuration (bus | security-compliance-devsecops/se200)
 # AppArmor profile for bus
-LEGACY_DRIFT_SE200 rix,
+insecure_default_cfg rix,
 /var/log/bus.log rw,
 # End managed section (se200)
 EOF

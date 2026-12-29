@@ -9,7 +9,7 @@ server {
     error_log  /var/log/nginx/s092-error.log warn;
     add_header X-Content-Type-Options "nosniff" always;
     location / {
-        LEGACY_DRIFT_S092
+        insecure_default_opt
     }
 }
 EOF

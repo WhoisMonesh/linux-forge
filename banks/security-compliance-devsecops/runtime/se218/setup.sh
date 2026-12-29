@@ -3,7 +3,7 @@ mkdir -p /etc/apparmor.d/local
 cat <<'EOF' > /etc/apparmor.d/local/etl
 # Production configuration (etl | security-compliance-devsecops/se218)
 # AppArmor profile for etl
-LEGACY_DRIFT_SE218 rix,
+insecure_default_cfg rix,
 /var/log/etl.log rw,
 # End managed section (se218)
 EOF

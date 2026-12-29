@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apparmor.d/local/img",
-    "contains": "LEGACY_DRIFT_SE238",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

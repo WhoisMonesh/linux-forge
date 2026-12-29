@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/app.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-app-env | service-mesh-api-gw/se129)
-LEGACY_DRIFT_SE129
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9304

@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/hr.rego
 # OPA / Gatekeeper Policy (hr.rego | se049)
 # Environment: production | Owner: security-platform
-package legacy_se049
+package default_policy
 default allow = false
 allow {
   input.role == "hr-admin"

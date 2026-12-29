@@ -9,7 +9,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting restic-git.sh"
 set -euo pipefail
-echo LEGACY_DRIFT_ST291
+echo old_backup_dataset
 log "Completed restic-git.sh"
 EOF
 chmod 0644 /usr/local/bin/restic-git.sh

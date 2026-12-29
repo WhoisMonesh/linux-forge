@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/idx.md
 <!-- Operational runbook: idx.md | sr299 -->
-# LEGACY_DRIFT_SR299
+# deprecated_slo_val
 
 - Hypothesis: idx survives single-AZ failover
 - Abort threshold: 5xx > 2%

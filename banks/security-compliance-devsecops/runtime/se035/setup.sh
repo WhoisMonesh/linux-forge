@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/fed.rego
 # OPA / Gatekeeper Policy (fed.rego | se035)
 # Environment: production | Owner: security-platform
-package legacy_se035
+package default_policy
 default allow = false
 allow {
   input.role == "fed-admin"

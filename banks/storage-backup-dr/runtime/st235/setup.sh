@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/hr.conf
 # Production configuration: hr.conf (samba-share-block-hr-smb | st235)
 # Track: storage-backup-dr | Environment: production
 [hr]
-  LEGACY_DRIFT_ST235
+  old_backup_dataset
   read only = no
   valid users = @hr
 # End of managed configuration (st235)

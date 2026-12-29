@@ -3,7 +3,7 @@ mkdir -p /etc/vault/policies
 cat <<'EOF' > /etc/vault/policies/cache.hcl
 # HashiCorp HCL policy/configuration (hashicorp-vault-hcl-cache-va / se263)
 # Environment: production | Owner: platform-sre
-path "LEGACY_DRIFT_SE263" {
+path "insecure_default_cfg" {
   capabilities = ["read"]
 }
 # Audit metadata block

@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/geo.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-geo-api | service-mesh-api-gw/se290)
-LEGACY_DRIFT_SE290
+deprecated_mesh_val
 type: roundrobin
 nodes:
   "127.0.0.1:8741": 1

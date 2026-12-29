@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/gw.md
 <!-- Operational runbook: gw.md | sr232 -->
-# LEGACY_DRIFT_SR232
+# deprecated_slo_val
 
 1. Check `systemctl status gw`
 2. Inspect `journalctl -u gw -n 50`

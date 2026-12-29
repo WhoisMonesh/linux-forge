@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/map.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-map-falco | security-compliance-devsecops/se184)
-- rule: LEGACY_DRIFT_SE184
+- rule: insecure_default_cfg
   desc: Unexpected shell in map
   priority: WARNING
 # Metadata baseline

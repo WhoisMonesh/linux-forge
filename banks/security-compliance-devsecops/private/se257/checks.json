@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/vault/policies/bak.hcl",
-    "contains": "LEGACY_DRIFT_SE257",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/samba/conf.d/evt.conf",
-    "contains": "LEGACY_DRIFT_ST219",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

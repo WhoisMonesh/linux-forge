@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/kiosk.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-kiosk-e | service-mesh-api-gw/se181)
-LEGACY_DRIFT_SE181
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9356

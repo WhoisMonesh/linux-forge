@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/alert.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-alert-a | service-mesh-api-gw/se251)
-LEGACY_DRIFT_SE251
+deprecated_mesh_val
 type: roundrobin
 nodes:
   "127.0.0.1:8702": 1

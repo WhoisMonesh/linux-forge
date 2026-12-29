@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_SR279' /opt/sre/gameday/edge.md
-sed -i 's|LEGACY_DRIFT_SR279|Game Day: edge|g' /opt/sre/gameday/edge.md
+grep -n 'deprecated_slo_val' /opt/sre/gameday/edge.md
+sed -i 's|deprecated_slo_val|Game Day: edge|g' /opt/sre/gameday/edge.md
 cat /opt/sre/gameday/edge.md
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/sre/gameday/edge.md` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR279`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/sre/gameday/edge.md` contained a drifted/misconfigured value (`deprecated_slo_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/chaos/pod/inv.yaml
 apiVersion: chaos-mesh.org/v1alpha1
 kind: PodChaos
 metadata:
-  LEGACY_DRIFT_SR054
+  deprecated_slo_val
 spec:
   action: pod-kill
   mode: one

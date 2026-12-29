@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/acct.conf
 # Production configuration: acct.conf (zfs-dataset-policy-acct-zfs | st001)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST001
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

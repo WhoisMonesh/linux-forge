@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/auth.md
 <!-- Operational runbook: auth.md | sr193 -->
-# LEGACY_DRIFT_SR193
+# deprecated_slo_val
 
 1. Check `systemctl status auth`
 2. Inspect `journalctl -u auth -n 50`

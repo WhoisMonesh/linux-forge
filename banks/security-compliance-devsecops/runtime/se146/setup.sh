@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/cli.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-cli-falco | security-compliance-devsecops/se146)
-- rule: LEGACY_DRIFT_SE146
+- rule: insecure_default_cfg
   desc: Unexpected shell in cli
   priority: WARNING
 # Metadata baseline

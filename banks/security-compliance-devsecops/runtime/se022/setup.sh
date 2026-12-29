@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/cli.rego
 # OPA / Gatekeeper Policy (cli.rego | se022)
 # Environment: production | Owner: security-platform
-package legacy_se022
+package default_policy
 default allow = false
 allow {
   input.role == "cli-admin"

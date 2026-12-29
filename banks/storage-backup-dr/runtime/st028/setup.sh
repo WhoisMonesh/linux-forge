@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/db.conf
 # Production configuration: db.conf (zfs-dataset-policy-db-zfs | st028)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST028
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

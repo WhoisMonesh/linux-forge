@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/bus.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-bus-api | service-mesh-api-gw/se262)
-LEGACY_DRIFT_SE262
+deprecated_mesh_val
 type: roundrobin
 nodes:
   "127.0.0.1:8713": 1

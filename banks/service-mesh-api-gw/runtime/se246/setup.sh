@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/kong/routes/map.yaml
 # Production YAML configuration (kong-declarative-route-map-k | service-mesh-api-gw/se246)
 _format_version: "3.0"
 services:
-  - LEGACY_DRIFT_SE246
+  - deprecated_mesh_val
     url: http://127.0.0.1:8659
 # Metadata baseline
 # managed-by: linux-forge-ops

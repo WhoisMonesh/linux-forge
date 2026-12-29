@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/cert.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-cert-en | service-mesh-api-gw/se143)
-LEGACY_DRIFT_SE143
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9318

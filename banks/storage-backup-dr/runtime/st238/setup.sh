@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/img.conf
 # Production configuration: img.conf (samba-share-block-img-smb | st238)
 # Track: storage-backup-dr | Environment: production
 [img]
-  LEGACY_DRIFT_ST238
+  old_backup_dataset
   read only = no
   valid users = @img
 # End of managed configuration (st238)

@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/usr/local/bin/restic-idx.sh",
-    "contains": "LEGACY_DRIFT_ST299",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

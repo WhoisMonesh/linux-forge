@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/mesh/mtls/pa-job.yaml",
-    "contains": "LEGACY_DRIFT_SE117",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

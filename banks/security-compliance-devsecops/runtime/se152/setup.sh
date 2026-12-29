@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/db.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-db-falco | security-compliance-devsecops/se152)
-- rule: LEGACY_DRIFT_SE152
+- rule: insecure_default_cfg
   desc: Unexpected shell in db
   priority: WARNING
 # Metadata baseline

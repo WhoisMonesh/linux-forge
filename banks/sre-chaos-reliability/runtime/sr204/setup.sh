@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/cdn.md
 <!-- Operational runbook: cdn.md | sr204 -->
-# LEGACY_DRIFT_SR204
+# deprecated_slo_val
 
 1. Check `systemctl status cdn`
 2. Inspect `journalctl -u cdn -n 50`

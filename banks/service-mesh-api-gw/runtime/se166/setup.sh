@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/geo.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-geo-env | service-mesh-api-gw/se166)
-LEGACY_DRIFT_SE166
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9341

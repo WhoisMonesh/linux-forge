@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/flow.conf
 # Production configuration: flow.conf (samba-share-block-flow-smb | st225)
 # Track: storage-backup-dr | Environment: production
 [flow]
-  LEGACY_DRIFT_ST225
+  old_backup_dataset
   read only = no
   valid users = @flow
 # End of managed configuration (st225)

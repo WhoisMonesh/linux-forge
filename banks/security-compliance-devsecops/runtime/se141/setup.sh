@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/cart.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-cart-falc | security-compliance-devsecops/se141)
-- rule: LEGACY_DRIFT_SE141
+- rule: insecure_default_cfg
   desc: Unexpected shell in cart
   priority: WARNING
 # Metadata baseline

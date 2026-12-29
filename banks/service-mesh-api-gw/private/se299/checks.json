@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apisix/upstreams/idx.yaml",
-    "contains": "LEGACY_DRIFT_SE299",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

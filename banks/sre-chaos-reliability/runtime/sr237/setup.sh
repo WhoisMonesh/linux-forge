@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/idx.md
 <!-- Operational runbook: idx.md | sr237 -->
-# LEGACY_DRIFT_SR237
+# deprecated_slo_val
 
 1. Check `systemctl status idx`
 2. Inspect `journalctl -u idx -n 50`

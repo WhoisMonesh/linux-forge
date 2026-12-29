@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/boot.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-boot-en | service-mesh-api-gw/se137)
-LEGACY_DRIFT_SE137
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9312

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/samba/conf.d/cert.conf",
-    "contains": "LEGACY_DRIFT_ST205",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

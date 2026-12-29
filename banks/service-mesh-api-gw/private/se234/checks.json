@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kong/routes/hook.yaml",
-    "contains": "LEGACY_DRIFT_SE234",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

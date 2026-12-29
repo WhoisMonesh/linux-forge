@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/chaos/pod/map.yaml
 apiVersion: chaos-mesh.org/v1alpha1
 kind: PodChaos
 metadata:
-  LEGACY_DRIFT_SR060
+  deprecated_slo_val
 spec:
   action: pod-kill
   mode: one
