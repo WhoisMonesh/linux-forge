@@ -17,6 +17,7 @@ import {
 } from "./api";
 import { Markdown } from "./components/Markdown";
 import { TerminalPane } from "./TerminalPane";
+import { UpdateBanner } from "./UpdateBanner";
 
 type Screen = "tracks" | "roadmaps" | "guides" | "mode" | "reference" | "progress";
 
@@ -575,6 +576,7 @@ export function App() {
             <strong>{session.bankTitle}</strong>
             <span className="pill pill-green">{session.mode}</span>
             <span className="pill pill-cyan">seed: {session.seed}</span>
+            {session.retryOfSeed && <span className="pill pill-amber">retry · fresh names</span>}
           </div>
           <div className="row">
             {toast && <span className="pill pill-amber">{toast}</span>}
@@ -1052,6 +1054,31 @@ export function App() {
         <header className="topbar">
           <div className="row"><span className="brand-badge">$_</span><strong>linux-forge Results</strong></div>
           <div className="row">
+            {(() => {
+              const failedIds = results.questions.filter((q) => q.verdict !== "correct").map((q) => q.id);
+              return failedIds.length > 0 ? (
+                <button
+                  className="btn btn-sm btn-primary"
+                  onClick={async () => {
+                    try {
+                      await api.reset();
+                      await api.start(results.bankId, results.mode || "training", "", [], false, {
+                        questionIds: failedIds,
+                        retryOfSeed: results.seed,
+                      });
+                      setActiveQ(0);
+                      setResults(null);
+                      await refresh();
+                      setToast(`Retrying ${failedIds.length} failed task(s) with fresh names`);
+                    } catch (e) {
+                      setError((e as Error).message);
+                    }
+                  }}
+                >
+                  Retry Failed ({failedIds.length}) · Fresh Names
+                </button>
+              ) : null;
+            })()}
             <button className="btn btn-sm" onClick={() => downloadMarkdownReport(results)}>Export .md Report</button>
             <button className="btn btn-sm btn-primary" onClick={backToLobby}>Back to Tracks</button>
           </div>
@@ -1500,12 +1527,15 @@ export function App() {
               </div>
             )}
             <div className="card">
-              <strong>Attempt History</strong>
+              <div className="row" style={{ marginBottom: "0.35rem" }}>
+                <strong>Attempt History</strong>
+                <span className="pill">Training · Mastery · Exam recorded locally</span>
+              </div>
               {history.length === 0 ? (
-                <p className="card-desc">No completed runs yet. Launch any track to start tracking mastery!</p>
+                <p className="card-desc">No completed runs yet. Training, Mastery, and Exam attempts are all recorded locally!</p>
               ) : (
                 <table className="tbl">
-                  <thead><tr><th>Track</th><th>Mode</th><th>Seed</th><th>Score</th><th>Result</th></tr></thead>
+                  <thead><tr><th>Track</th><th>Mode</th><th>Seed</th><th>Score</th><th>Result</th><th>Action</th></tr></thead>
                   <tbody>
                     {history.map((a) => (
                       <tr key={a.id}>
@@ -1514,6 +1544,30 @@ export function App() {
                         <td>{a.seed}</td>
                         <td>{a.percent}%</td>
                         <td><span className={`pill ${a.passed ? "pill-green" : "pill-red"}`}>{a.passed ? "PASS" : "FAIL"}</span></td>
+                        <td>
+                          {a.failedIds && a.failedIds.length > 0 ? (
+                            <button
+                              className="btn btn-sm btn-ghost"
+                              onClick={async () => {
+                                try {
+                                  await api.reset();
+                                  await api.start(a.bankId, a.mode || "training", "", [], false, {
+                                    questionIds: a.failedIds,
+                                    retryOfSeed: a.seed,
+                                  });
+                                  setActiveQ(0);
+                                  await refresh();
+                                } catch (e) {
+                                  setError((e as Error).message);
+                                }
+                              }}
+                            >
+                              Retry ({a.failedIds.length})
+                            </button>
+                          ) : (
+                            <span style={{ color: "var(--muted)", fontSize: "0.78rem" }}>—</span>
+                          )}
+                        </td>
                       </tr>
                     ))}
                   </tbody>
@@ -1662,6 +1716,7 @@ export function App() {
         </div>
       )}
 
+      <UpdateBanner />
       {helpOpen && (
         <div className="modal-bg" onClick={() => setHelpOpen(false)}>
           <div className="modal" onClick={(e) => e.stopPropagation()}>

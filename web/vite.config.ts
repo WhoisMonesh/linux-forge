@@ -1,8 +1,15 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
+const base = process.env.VITE_BASE || "/";
+
 export default defineConfig({
+  base,
   plugins: [react()],
+  define: {
+    __LF_VERSION__: JSON.stringify(process.env.LF_VERSION || "0.5.0"),
+    __LF_COMMIT__: JSON.stringify(process.env.LF_COMMIT || "dev"),
+  },
   server: {
     port: 5174,
     proxy: {

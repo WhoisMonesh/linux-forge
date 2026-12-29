@@ -23,6 +23,7 @@ export interface SessionSnapshot {
   examType?: "hands-on" | "mcq";
   mode?: "training" | "mastery" | "exam";
   seed?: string;
+  retryOfSeed?: string;
   startedAt?: string;
   durationSeconds: number;
   remainingSec?: number;
@@ -106,6 +107,21 @@ export interface Attempt {
   passed: boolean;
   elapsedSeconds: number;
   domains?: { domain: string; earned: number; total: number }[];
+  failedIds?: string[];
+}
+
+export interface UpdateStatus {
+  version: string;
+  currentCommit: string;
+  latestCommit: string;
+  channel: string;
+  profile: string;
+  updateAvailable: boolean;
+  canSelfUpdate: boolean;
+  manualCommand?: string;
+  changelog: { sha: string; message: string; date: string; author?: string }[];
+  dismissedCommit?: string;
+  releaseUrl?: string;
 }
 
 export interface Analytics {
@@ -186,10 +202,10 @@ export const api = {
   banks: () => req<{ banks: BankSummary[] }>("/api/banks"),
   bankDetail: (id: string) => req<{ tips: string }>(`/api/banks/${id}`),
   session: () => req<SessionSnapshot>("/api/session"),
-  start: (bankId: string, mode: string, seed: string, domains: string[], adaptive: boolean) =>
+  start: (bankId: string, mode: string, seed: string, domains: string[], adaptive: boolean, extra?: { questionIds?: string[]; retryOfSeed?: string }) =>
     req<{ seed: string; questionCount: number }>("/api/session/start", {
       method: "POST",
-      body: JSON.stringify({ bankId, mode, seed, domains, adaptive }),
+      body: JSON.stringify({ bankId, mode, seed, domains, adaptive, ...(extra || {}) }),
     }),
   end: () => req<Results>("/api/session/end", { method: "POST" }),
   reset: () => req<{ ok: boolean }>("/api/session", { method: "DELETE" }),
@@ -220,6 +236,10 @@ export const api = {
   reference: () => req<{ items: { category: string; cmd: string; desc: string }[] }>("/api/reference"),
   guides: () => req<{ guides: StudyGuide[] }>("/api/guides"),
   clearHistory: () => req<{ ok: boolean }>("/api/history", { method: "DELETE" }),
+  updateStatus: () => req<UpdateStatus>("/api/update/status"),
+  updateApply: () => req<{ ok: boolean; restarting: boolean; message: string; manualCommand?: string }>("/api/update/apply", { method: "POST" }),
+  updateReloadBanks: () => req<{ ok: boolean; tracks: number }>("/api/update/reload-banks", { method: "POST" }),
+  updateDismiss: (commit: string) => req<{ ok: boolean }>("/api/update/dismiss", { method: "POST", body: JSON.stringify({ commit }) }),
 };
 
 export interface StudyGuide {
