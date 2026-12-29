@@ -31,6 +31,7 @@ type Attempt struct {
 	PassingScore    int           `json:"passingScore"`
 	Passed          bool          `json:"passed"`
 	Domains         []DomainScore `json:"domains,omitempty"`
+	FailedIDs       []string      `json:"failedIds,omitempty"`
 }
 
 type Store struct {
@@ -40,9 +41,12 @@ type Store struct {
 }
 
 func Open(path string) (*Store, error) {
-	s := &Store{path: path}
+	s := &Store{path: path, attempts: []Attempt{}}
 	if raw, err := os.ReadFile(path); err == nil {
 		_ = json.Unmarshal(raw, &s.attempts)
+		if s.attempts == nil {
+			s.attempts = []Attempt{}
+		}
 	}
 	return s, nil
 }
@@ -104,7 +108,7 @@ func (s *Store) Import(incoming []Attempt) (int, error) {
 func (s *Store) Clear() error {
 	s.mu.Lock()
 	defer s.mu.Unlock()
-	s.attempts = nil
+	s.attempts = []Attempt{}
 	return s.saveLocked()
 }
 
@@ -148,7 +152,7 @@ type Analytics struct {
 func (s *Store) Analytics() Analytics {
 	s.mu.Lock()
 	defer s.mu.Unlock()
-	an := Analytics{TotalAttempts: len(s.attempts), ByBank: map[string]int{}}
+	an := Analytics{TotalAttempts: len(s.attempts), ByBank: map[string]int{}, RecentTrend: []int{}}
 	if len(s.attempts) == 0 {
 		return an
 	}

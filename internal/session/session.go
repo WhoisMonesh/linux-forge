@@ -36,6 +36,7 @@ type Session struct {
 	ExamType    string                       `json:"examType,omitempty"`
 	Mode        Mode                         `json:"mode,omitempty"`
 	Seed        string                       `json:"seed,omitempty"`
+	RetryOfSeed string                       `json:"retryOfSeed,omitempty"`
 	PoolDigest  string                       `json:"poolDigest,omitempty"`
 	QuestionIDs []string                     `json:"questionIds,omitempty"`
 	Params      map[string]map[string]string `json:"params,omitempty"`
@@ -46,6 +47,15 @@ type Session struct {
 	TimeSpent   map[string]int               `json:"timeSpent,omitempty"`
 	ActiveQID   string                       `json:"activeQid,omitempty"`
 	ActiveSince time.Time                    `json:"activeSince,omitempty"`
+}
+
+func ValidMode(mode Mode) bool {
+	return mode == ModeTraining || mode == ModeMastery || mode == ModeExam
+}
+
+// Recorded returns true for all valid modes (training, mastery, and exam).
+func Recorded(mode Mode) bool {
+	return ValidMode(mode)
 }
 
 func (s Session) HelpAllowed() bool { return s.Mode == ModeTraining }
@@ -121,11 +131,11 @@ func (m *Manager) Snapshot() Session {
 }
 
 type StartParams struct {
-	BankID, BankTitle, ExamType, Seed, PoolDigest string
-	Mode                                          Mode
-	QuestionIDs                                   []string
-	Params                                        map[string]map[string]string
-	Duration                                      time.Duration
+	BankID, BankTitle, ExamType, Seed, RetryOfSeed, PoolDigest string
+	Mode                                                       Mode
+	QuestionIDs                                                []string
+	Params                                                     map[string]map[string]string
+	Duration                                                   time.Duration
 }
 
 func (m *Manager) Start(p StartParams) (Session, error) {
@@ -134,16 +144,26 @@ func (m *Manager) Start(p StartParams) (Session, error) {
 	if m.cur.Status == StateRunning {
 		return m.cur, ErrAlreadyRunning
 	}
-	if p.Mode != ModeTraining && p.Mode != ModeMastery && p.Mode != ModeExam {
+	if !ValidMode(p.Mode) {
 		return Session{}, fmt.Errorf("invalid mode %q", p.Mode)
 	}
 	m.cur = Session{
 		Status: StateRunning, BankID: p.BankID, BankTitle: p.BankTitle, ExamType: p.ExamType,
-		Mode: p.Mode, Seed: p.Seed, PoolDigest: p.PoolDigest,
+		Mode: p.Mode, Seed: p.Seed, RetryOfSeed: p.RetryOfSeed, PoolDigest: p.PoolDigest,
 		QuestionIDs: append([]string(nil), p.QuestionIDs...), Params: p.Params,
 		Answers: map[string][]int{}, StartedAt: m.now().UTC(), Duration: p.Duration, TimeSpent: map[string]int{},
 	}
 	return m.cur, m.saveLocked()
+}
+
+func (m *Manager) SetRetryOfSeed(seed string) error {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	if m.cur.Status != StateRunning {
+		return ErrNotRunning
+	}
+	m.cur.RetryOfSeed = seed
+	return m.saveLocked()
 }
 
 func (m *Manager) Focus(qid string) error {

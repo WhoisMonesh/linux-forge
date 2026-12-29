@@ -21,6 +21,7 @@ import (
 	"linux-forge/internal/history"
 	"linux-forge/internal/linuxsim"
 	"linux-forge/internal/session"
+	"linux-forge/internal/updater"
 )
 
 type Config struct {
@@ -29,7 +30,8 @@ type Config struct {
 	StaticDir    string
 	StaticFS     fs.FS
 	GradeWorkers int
-	Profile      string // sandbox | docker
+	Profile      string // sandbox | docker | lite | apple | full
+	Channel      string // main | dev
 }
 
 type Server struct {
@@ -41,6 +43,7 @@ type Server struct {
 	sessions    *session.Manager
 	history     *history.Store
 	sandbox     *linuxsim.Sandbox
+	updater     *updater.Manager
 	lastResults *grader.Results
 	mux         *http.ServeMux
 }
@@ -78,7 +81,12 @@ func New(cfg Config) (*Server, error) {
 		sessions:  sm,
 		history:   hs,
 		sandbox:   sb,
-		mux:       http.NewServeMux(),
+		updater: updater.New(updater.Config{
+			Repo:    "WhoisMonesh/linux-forge",
+			Branch:  cfg.Channel,
+			Profile: cfg.Profile,
+		}),
+		mux: http.NewServeMux(),
 	}
 	for _, b := range list {
 		s.banks[b.ID] = b
@@ -151,6 +159,10 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("GET /api/search", s.handleSearch)
 	s.mux.HandleFunc("GET /api/recommendations", s.handleRecommendations)
 	s.mux.HandleFunc("GET /api/results/markdown", s.handleResultsMarkdown)
+	s.mux.HandleFunc("GET /api/update/status", s.handleUpdateStatus)
+	s.mux.HandleFunc("POST /api/update/apply", s.handleUpdateApply)
+	s.mux.HandleFunc("POST /api/update/reload-banks", s.handleUpdateReloadBanks)
+	s.mux.HandleFunc("POST /api/update/dismiss", s.handleUpdateDismiss)
 	s.mux.HandleFunc("GET /api/reference", s.handleReference)
 	s.mux.HandleFunc("GET /api/guides", s.handleGuides)
 	sandboxWS := linuxsim.WSHandler(func() (*linuxsim.Sandbox, string) {
@@ -215,7 +227,9 @@ func (s *Server) handleInfo(w http.ResponseWriter, _ *http.Request) {
 	}
 	writeJSON(w, http.StatusOK, map[string]any{
 		"name":         "linux-forge",
-		"version":      "1.1.0",
+		"version":      updater.CurrentVersion(),
+		"commit":       updater.CurrentCommit(),
+		"channel":      updater.DefaultChannel,
 		"profile":      s.cfg.Profile,
 		"runtimes":     detectRuntimes(),
 		"sandboxReady": s.sandbox != nil,
@@ -280,6 +294,7 @@ func (s *Server) handleGetSession(w http.ResponseWriter, _ *http.Request) {
 		"examType":        snap.ExamType,
 		"mode":            snap.Mode,
 		"seed":            snap.Seed,
+		"retryOfSeed":     snap.RetryOfSeed,
 		"startedAt":       snap.StartedAt,
 		"endedAt":         snap.EndedAt,
 		"durationSeconds": int(snap.Duration.Seconds()),
@@ -313,12 +328,14 @@ func (s *Server) handleGetSession(w http.ResponseWriter, _ *http.Request) {
 
 func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 	var req struct {
-		BankID   string   `json:"bankId"`
-		Mode     string   `json:"mode"`
-		Seed     string   `json:"seed"`
-		Domains  []string `json:"domains"`
-		Adaptive bool     `json:"adaptive"`
-		Length   int      `json:"length"`
+		BankID      string   `json:"bankId"`
+		Mode        string   `json:"mode"`
+		Seed        string   `json:"seed"`
+		RetryOfSeed string   `json:"retryOfSeed"`
+		QuestionIDs []string `json:"questionIds"`
+		Domains     []string `json:"domains"`
+		Adaptive    bool     `json:"adaptive"`
+		Length      int      `json:"length"`
 	}
 	if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
 		writeErr(w, http.StatusBadRequest, "invalid JSON")
@@ -336,13 +353,38 @@ func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 	if req.Adaptive {
 		weak = s.history.WeakDomains(b.ID)
 	}
-	picked, seed := draw.Select(b, draw.Options{
-		Seed:            req.Seed,
-		Domains:         req.Domains,
-		Length:          req.Length,
-		WeakDomains:     weak,
-		AdaptiveEnabled: req.Adaptive,
-	})
+	var picked []bank.Question
+	seed := req.Seed
+	if len(req.QuestionIDs) > 0 {
+		for _, qid := range req.QuestionIDs {
+			if q, found := b.FindQuestion(qid); found {
+				picked = append(picked, q)
+			}
+		}
+		if len(picked) == 0 {
+			writeErr(w, http.StatusBadRequest, "no valid questionIds found")
+			return
+		}
+		for attempt := 0; attempt < 8; attempt++ {
+			candSeed := req.Seed
+			if attempt > 0 || candSeed == "" || (req.RetryOfSeed != "" && candSeed == req.RetryOfSeed) {
+				_, candSeed = draw.Select(b, draw.Options{Length: 1})
+			}
+			if req.RetryOfSeed == "" || candSeed != req.RetryOfSeed {
+				seed = candSeed
+				break
+			}
+			seed = candSeed
+		}
+	} else {
+		picked, seed = draw.Select(b, draw.Options{
+			Seed:            req.Seed,
+			Domains:         req.Domains,
+			Length:          req.Length,
+			WeakDomains:     weak,
+			AdaptiveEnabled: req.Adaptive,
+		})
+	}
 	var qids []string
 	params := map[string]map[string]string{}
 	for _, q := range picked {
@@ -373,6 +415,7 @@ func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 		ExamType:    b.ExamType,
 		Mode:        session.Mode(req.Mode),
 		Seed:        seed,
+		RetryOfSeed: req.RetryOfSeed,
 		PoolDigest:  b.PoolDigest(),
 		QuestionIDs: qids,
 		Params:      params,
@@ -557,12 +600,20 @@ func (s *Server) handleEnd(w http.ResponseWriter, _ *http.Request) {
 	for _, d := range res.Domains {
 		domScores = append(domScores, history.DomainScore{Domain: d.Domain, Earned: d.Earned, Total: d.Total})
 	}
-	_ = s.history.Record(history.Attempt{
-		BankID: res.BankID, Certification: res.Certification, Mode: res.Mode, Seed: res.Seed,
-		At: res.GradedAt, DurationSeconds: res.DurationSeconds, ElapsedSeconds: res.ElapsedSeconds,
-		Percent: res.Percent, PointsPercent: res.PointsPercent, Earned: res.Earned, Total: res.Total,
-		PassingScore: res.PassingScore, Passed: res.Passed, Domains: domScores,
-	})
+	var failedIDs []string
+	for _, q := range res.Questions {
+		if q.Verdict != "correct" {
+			failedIDs = append(failedIDs, q.ID)
+		}
+	}
+	if session.Recorded(snap.Mode) {
+		_ = s.history.Record(history.Attempt{
+			BankID: res.BankID, Certification: res.Certification, Mode: res.Mode, Seed: res.Seed,
+			At: res.GradedAt, DurationSeconds: res.DurationSeconds, ElapsedSeconds: res.ElapsedSeconds,
+			Percent: res.Percent, PointsPercent: res.PointsPercent, Earned: res.Earned, Total: res.Total,
+			PassingScore: res.PassingScore, Passed: res.Passed, Domains: domScores, FailedIDs: failedIDs,
+		})
+	}
 	s.mu.Lock()
 	s.lastResults = res
 	s.mu.Unlock()

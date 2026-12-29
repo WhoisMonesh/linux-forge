@@ -1,6 +1,7 @@
 package server
 
 import (
+	"bytes"
 	"encoding/json"
 	"net/http"
 	"net/http/httptest"
@@ -9,6 +10,53 @@ import (
 
 	"linux-forge/internal/bank"
 )
+
+func TestRetryFailedTasksUsesFreshSeedAndNames(t *testing.T) {
+	srv, err := New(Config{
+		BanksDir:     filepath.Join("..", "..", "banks"),
+		StateDir:     t.TempDir(),
+		GradeWorkers: 2,
+		Profile:      "sandbox",
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	h := srv.Handler()
+	body, _ := json.Marshal(map[string]any{
+		"bankId":      "foundations-root",
+		"mode":        "training",
+		"seed":        "a1b2c3",
+		"retryOfSeed": "a1b2c3",
+		"questionIds": []string{"f001", "f002"},
+	})
+	req := httptest.NewRequest(http.MethodPost, "/api/session/start", bytes.NewReader(body))
+	req.Header.Set("Content-Type", "application/json")
+	rec := httptest.NewRecorder()
+	h.ServeHTTP(rec, req)
+	if rec.Code != http.StatusOK {
+		t.Fatalf("start retry failed (%d): %s", rec.Code, rec.Body.String())
+	}
+	var startResp map[string]any
+	if err := json.Unmarshal(rec.Body.Bytes(), &startResp); err != nil {
+		t.Fatal(err)
+	}
+	newSeed, _ := startResp["seed"].(string)
+	if newSeed == "" || newSeed == "a1b2c3" {
+		t.Fatalf("expected fresh seed != a1b2c3, got %q", newSeed)
+	}
+	if int(startResp["questionCount"].(float64)) != 2 {
+		t.Fatalf("expected 2 retry questions, got %v", startResp["questionCount"])
+	}
+
+	sreq := httptest.NewRequest(http.MethodGet, "/api/session", nil)
+	srec := httptest.NewRecorder()
+	h.ServeHTTP(srec, sreq)
+	var snap map[string]any
+	_ = json.Unmarshal(srec.Body.Bytes(), &snap)
+	if snap["retryOfSeed"] != "a1b2c3" {
+		t.Fatalf("expected retryOfSeed=a1b2c3, got %v", snap["retryOfSeed"])
+	}
+}
 
 func TestCatalogLoadsAll30Banks(t *testing.T) {
 	catalog, err := bank.LoadCatalog(filepath.Join("..", "..", "banks"))

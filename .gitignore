@@ -2,4 +2,6 @@
 bin/
 web/node_modules/
 web/dist/
+deploy/certs/*
+!deploy/certs/.gitkeep
 .DS_Store
