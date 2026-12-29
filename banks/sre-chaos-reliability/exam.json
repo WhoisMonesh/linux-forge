@@ -29,7 +29,7 @@
       "title": "PodChaos Experiment: acct (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -44,7 +44,7 @@
       "title": "PodChaos Experiment: adm (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -59,7 +59,7 @@
       "title": "PodChaos Experiment: alert (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -74,7 +74,7 @@
       "title": "PodChaos Experiment: api (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -89,7 +89,7 @@
       "title": "PodChaos Experiment: app (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -104,7 +104,7 @@
       "title": "PodChaos Experiment: arch (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -119,7 +119,7 @@
       "title": "PodChaos Experiment: auth (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -134,7 +134,7 @@
       "title": "PodChaos Experiment: auto (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -149,7 +149,7 @@
       "title": "PodChaos Experiment: bak (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -164,7 +164,7 @@
       "title": "PodChaos Experiment: batch (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -179,7 +179,7 @@
       "title": "PodChaos Experiment: bill (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -194,7 +194,7 @@
       "title": "PodChaos Experiment: blob (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -209,7 +209,7 @@
       "title": "PodChaos Experiment: boot (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -224,7 +224,7 @@
       "title": "PodChaos Experiment: bus (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -239,7 +239,7 @@
       "title": "PodChaos Experiment: cache (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -254,7 +254,7 @@
       "title": "PodChaos Experiment: calc (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -269,7 +269,7 @@
       "title": "PodChaos Experiment: cart (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -284,7 +284,7 @@
       "title": "PodChaos Experiment: cdn (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -299,7 +299,7 @@
       "title": "PodChaos Experiment: cert (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -314,7 +314,7 @@
       "title": "PodChaos Experiment: chat (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -329,7 +329,7 @@
       "title": "PodChaos Experiment: ci (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -344,7 +344,7 @@
       "title": "PodChaos Experiment: cli (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -359,7 +359,7 @@
       "title": "PodChaos Experiment: cms (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -374,7 +374,7 @@
       "title": "PodChaos Experiment: core (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -389,7 +389,7 @@
       "title": "PodChaos Experiment: crm (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -404,7 +404,7 @@
       "title": "PodChaos Experiment: cron (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -419,7 +419,7 @@
       "title": "PodChaos Experiment: data (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -434,7 +434,7 @@
       "title": "PodChaos Experiment: db (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -449,7 +449,7 @@
       "title": "PodChaos Experiment: dns (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -464,7 +464,7 @@
       "title": "PodChaos Experiment: docs (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -479,7 +479,7 @@
       "title": "PodChaos Experiment: edge (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -494,7 +494,7 @@
       "title": "PodChaos Experiment: etl (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -509,7 +509,7 @@
       "title": "PodChaos Experiment: evt (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -524,7 +524,7 @@
       "title": "PodChaos Experiment: exp (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -539,7 +539,7 @@
       "title": "PodChaos Experiment: fed (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -554,7 +554,7 @@
       "title": "PodChaos Experiment: file (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -569,7 +569,7 @@
       "title": "PodChaos Experiment: fin (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -584,7 +584,7 @@
       "title": "PodChaos Experiment: flag (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -599,7 +599,7 @@
       "title": "PodChaos Experiment: flow (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -614,7 +614,7 @@
       "title": "PodChaos Experiment: form (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -629,7 +629,7 @@
       "title": "PodChaos Experiment: fw (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -644,7 +644,7 @@
       "title": "PodChaos Experiment: geo (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -659,7 +659,7 @@
       "title": "PodChaos Experiment: git (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -674,7 +674,7 @@
       "title": "PodChaos Experiment: gql (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -689,7 +689,7 @@
       "title": "PodChaos Experiment: grpc (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -704,7 +704,7 @@
       "title": "PodChaos Experiment: gw (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -719,7 +719,7 @@
       "title": "PodChaos Experiment: ha (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -734,7 +734,7 @@
       "title": "PodChaos Experiment: hook (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -749,7 +749,7 @@
       "title": "PodChaos Experiment: hr (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -764,7 +764,7 @@
       "title": "PodChaos Experiment: iam (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -779,7 +779,7 @@
       "title": "PodChaos Experiment: idx (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -794,7 +794,7 @@
       "title": "PodChaos Experiment: img (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "PodChaos Experiment: ing (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -824,7 +824,7 @@
       "title": "PodChaos Experiment: inv (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -839,7 +839,7 @@
       "title": "PodChaos Experiment: job (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -854,7 +854,7 @@
       "title": "PodChaos Experiment: key (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -869,7 +869,7 @@
       "title": "PodChaos Experiment: kiosk (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -884,7 +884,7 @@
       "title": "PodChaos Experiment: log (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -899,7 +899,7 @@
       "title": "PodChaos Experiment: mail (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -914,7 +914,7 @@
       "title": "PodChaos Experiment: map (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -929,7 +929,7 @@
       "title": "PodChaos Experiment: mesh (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -944,7 +944,7 @@
       "title": "PodChaos Experiment: meta (chaos)",
       "domain": "Chaos Mesh",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -959,7 +959,7 @@
       "title": "k6 Performance Script: acct (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -974,7 +974,7 @@
       "title": "k6 Performance Script: adm (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -989,7 +989,7 @@
       "title": "k6 Performance Script: alert (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1004,7 +1004,7 @@
       "title": "k6 Performance Script: api (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1019,7 +1019,7 @@
       "title": "k6 Performance Script: app (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1034,7 +1034,7 @@
       "title": "k6 Performance Script: arch (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1049,7 +1049,7 @@
       "title": "k6 Performance Script: auth (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1064,7 +1064,7 @@
       "title": "k6 Performance Script: auto (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "k6 Performance Script: bak (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1094,7 +1094,7 @@
       "title": "k6 Performance Script: batch (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1109,7 +1109,7 @@
       "title": "k6 Performance Script: bill (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1124,7 +1124,7 @@
       "title": "k6 Performance Script: blob (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1139,7 +1139,7 @@
       "title": "k6 Performance Script: boot (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1154,7 +1154,7 @@
       "title": "k6 Performance Script: bus (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1169,7 +1169,7 @@
       "title": "k6 Performance Script: cache (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1184,7 +1184,7 @@
       "title": "k6 Performance Script: calc (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1199,7 +1199,7 @@
       "title": "k6 Performance Script: cart (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1214,7 +1214,7 @@
       "title": "k6 Performance Script: cdn (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1229,7 +1229,7 @@
       "title": "k6 Performance Script: cert (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1244,7 +1244,7 @@
       "title": "k6 Performance Script: chat (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1259,7 +1259,7 @@
       "title": "k6 Performance Script: ci (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "k6 Performance Script: cli (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1289,7 +1289,7 @@
       "title": "k6 Performance Script: cms (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1304,7 +1304,7 @@
       "title": "k6 Performance Script: core (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1319,7 +1319,7 @@
       "title": "k6 Performance Script: crm (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1334,7 +1334,7 @@
       "title": "k6 Performance Script: cron (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1349,7 +1349,7 @@
       "title": "k6 Performance Script: data (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1364,7 +1364,7 @@
       "title": "k6 Performance Script: db (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1379,7 +1379,7 @@
       "title": "k6 Performance Script: dns (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1394,7 +1394,7 @@
       "title": "k6 Performance Script: docs (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1409,7 +1409,7 @@
       "title": "k6 Performance Script: edge (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1424,7 +1424,7 @@
       "title": "k6 Performance Script: etl (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1439,7 +1439,7 @@
       "title": "k6 Performance Script: evt (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1454,7 +1454,7 @@
       "title": "k6 Performance Script: exp (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1469,7 +1469,7 @@
       "title": "k6 Performance Script: fed (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1484,7 +1484,7 @@
       "title": "k6 Performance Script: file (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1499,7 +1499,7 @@
       "title": "k6 Performance Script: fin (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1514,7 +1514,7 @@
       "title": "k6 Performance Script: flag (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1529,7 +1529,7 @@
       "title": "k6 Performance Script: flow (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1544,7 +1544,7 @@
       "title": "k6 Performance Script: form (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1559,7 +1559,7 @@
       "title": "k6 Performance Script: fw (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1574,7 +1574,7 @@
       "title": "k6 Performance Script: geo (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1589,7 +1589,7 @@
       "title": "k6 Performance Script: git (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1604,7 +1604,7 @@
       "title": "k6 Performance Script: gql (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1619,7 +1619,7 @@
       "title": "k6 Performance Script: grpc (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1634,7 +1634,7 @@
       "title": "k6 Performance Script: gw (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1649,7 +1649,7 @@
       "title": "k6 Performance Script: ha (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1664,7 +1664,7 @@
       "title": "k6 Performance Script: hook (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1679,7 +1679,7 @@
       "title": "k6 Performance Script: hr (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1694,7 +1694,7 @@
       "title": "k6 Performance Script: iam (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1709,7 +1709,7 @@
       "title": "k6 Performance Script: idx (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1724,7 +1724,7 @@
       "title": "k6 Performance Script: img (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1739,7 +1739,7 @@
       "title": "k6 Performance Script: ing (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1754,7 +1754,7 @@
       "title": "k6 Performance Script: inv (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1769,7 +1769,7 @@
       "title": "k6 Performance Script: job (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1784,7 +1784,7 @@
       "title": "k6 Performance Script: key (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1799,7 +1799,7 @@
       "title": "k6 Performance Script: kiosk (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "k6 Performance Script: log (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1829,7 +1829,7 @@
       "title": "k6 Performance Script: mail (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1844,7 +1844,7 @@
       "title": "k6 Performance Script: map (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1859,7 +1859,7 @@
       "title": "k6 Performance Script: mesh (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1874,7 +1874,7 @@
       "title": "k6 Performance Script: meta (k6)",
       "domain": "k6 Load Test",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1889,7 +1889,7 @@
       "title": "Error Budget Policy: acct (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1904,7 +1904,7 @@
       "title": "Error Budget Policy: adm (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1919,7 +1919,7 @@
       "title": "Error Budget Policy: alert (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1934,7 +1934,7 @@
       "title": "Error Budget Policy: api (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1949,7 +1949,7 @@
       "title": "Error Budget Policy: app (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1964,7 +1964,7 @@
       "title": "Error Budget Policy: arch (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1979,7 +1979,7 @@
       "title": "Error Budget Policy: auth (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1994,7 +1994,7 @@
       "title": "Error Budget Policy: auto (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "Error Budget Policy: bak (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2024,7 +2024,7 @@
       "title": "Error Budget Policy: batch (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2039,7 +2039,7 @@
       "title": "Error Budget Policy: bill (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2054,7 +2054,7 @@
       "title": "Error Budget Policy: blob (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2069,7 +2069,7 @@
       "title": "Error Budget Policy: boot (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2084,7 +2084,7 @@
       "title": "Error Budget Policy: bus (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2099,7 +2099,7 @@
       "title": "Error Budget Policy: cache (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2114,7 +2114,7 @@
       "title": "Error Budget Policy: calc (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2129,7 +2129,7 @@
       "title": "Error Budget Policy: cart (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2144,7 +2144,7 @@
       "title": "Error Budget Policy: cdn (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2159,7 +2159,7 @@
       "title": "Error Budget Policy: cert (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2174,7 +2174,7 @@
       "title": "Error Budget Policy: chat (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2189,7 +2189,7 @@
       "title": "Error Budget Policy: ci (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2204,7 +2204,7 @@
       "title": "Error Budget Policy: cli (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2219,7 +2219,7 @@
       "title": "Error Budget Policy: cms (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2234,7 +2234,7 @@
       "title": "Error Budget Policy: core (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2249,7 +2249,7 @@
       "title": "Error Budget Policy: crm (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2264,7 +2264,7 @@
       "title": "Error Budget Policy: cron (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2279,7 +2279,7 @@
       "title": "Error Budget Policy: data (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2294,7 +2294,7 @@
       "title": "Error Budget Policy: db (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2309,7 +2309,7 @@
       "title": "Error Budget Policy: dns (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2324,7 +2324,7 @@
       "title": "Error Budget Policy: docs (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2339,7 +2339,7 @@
       "title": "Error Budget Policy: edge (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2354,7 +2354,7 @@
       "title": "Error Budget Policy: etl (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2369,7 +2369,7 @@
       "title": "Error Budget Policy: evt (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2384,7 +2384,7 @@
       "title": "Error Budget Policy: exp (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2399,7 +2399,7 @@
       "title": "Error Budget Policy: fed (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2414,7 +2414,7 @@
       "title": "Error Budget Policy: file (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2429,7 +2429,7 @@
       "title": "Error Budget Policy: fin (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2444,7 +2444,7 @@
       "title": "Error Budget Policy: flag (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2459,7 +2459,7 @@
       "title": "Error Budget Policy: flow (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2474,7 +2474,7 @@
       "title": "Error Budget Policy: form (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2489,7 +2489,7 @@
       "title": "Error Budget Policy: fw (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2504,7 +2504,7 @@
       "title": "Error Budget Policy: geo (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
       "title": "Error Budget Policy: git (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2534,7 +2534,7 @@
       "title": "Error Budget Policy: gql (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "Error Budget Policy: grpc (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2564,7 +2564,7 @@
       "title": "Error Budget Policy: gw (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2579,7 +2579,7 @@
       "title": "Error Budget Policy: ha (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2594,7 +2594,7 @@
       "title": "Error Budget Policy: hook (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2609,7 +2609,7 @@
       "title": "Error Budget Policy: hr (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2624,7 +2624,7 @@
       "title": "Error Budget Policy: iam (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2639,7 +2639,7 @@
       "title": "Error Budget Policy: idx (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2654,7 +2654,7 @@
       "title": "Error Budget Policy: img (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2669,7 +2669,7 @@
       "title": "Error Budget Policy: ing (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2684,7 +2684,7 @@
       "title": "Error Budget Policy: inv (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2699,7 +2699,7 @@
       "title": "Error Budget Policy: job (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2714,7 +2714,7 @@
       "title": "Error Budget Policy: key (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2729,7 +2729,7 @@
       "title": "Error Budget Policy: kiosk (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "Error Budget Policy: log (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2759,7 +2759,7 @@
       "title": "Error Budget Policy: mail (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2774,7 +2774,7 @@
       "title": "Error Budget Policy: map (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2789,7 +2789,7 @@
       "title": "Error Budget Policy: mesh (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2804,7 +2804,7 @@
       "title": "Error Budget Policy: meta (slo)",
       "domain": "Error Budgets",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2819,7 +2819,7 @@
       "title": "On-Call Incident Runbook: acct (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2834,7 +2834,7 @@
       "title": "On-Call Incident Runbook: adm (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2849,7 +2849,7 @@
       "title": "On-Call Incident Runbook: alert (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2864,7 +2864,7 @@
       "title": "On-Call Incident Runbook: api (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2879,7 +2879,7 @@
       "title": "On-Call Incident Runbook: app (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2894,7 +2894,7 @@
       "title": "On-Call Incident Runbook: arch (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2909,7 +2909,7 @@
       "title": "On-Call Incident Runbook: auth (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2924,7 +2924,7 @@
       "title": "On-Call Incident Runbook: auto (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2939,7 +2939,7 @@
       "title": "On-Call Incident Runbook: bak (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2954,7 +2954,7 @@
       "title": "On-Call Incident Runbook: batch (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2969,7 +2969,7 @@
       "title": "On-Call Incident Runbook: bill (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2984,7 +2984,7 @@
       "title": "On-Call Incident Runbook: blob (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2999,7 +2999,7 @@
       "title": "On-Call Incident Runbook: boot (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3014,7 +3014,7 @@
       "title": "On-Call Incident Runbook: bus (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3029,7 +3029,7 @@
       "title": "On-Call Incident Runbook: cache (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3044,7 +3044,7 @@
       "title": "On-Call Incident Runbook: calc (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3059,7 +3059,7 @@
       "title": "On-Call Incident Runbook: cart (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3074,7 +3074,7 @@
       "title": "On-Call Incident Runbook: cdn (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3089,7 +3089,7 @@
       "title": "On-Call Incident Runbook: cert (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3104,7 +3104,7 @@
       "title": "On-Call Incident Runbook: chat (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3119,7 +3119,7 @@
       "title": "On-Call Incident Runbook: ci (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3134,7 +3134,7 @@
       "title": "On-Call Incident Runbook: cli (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3149,7 +3149,7 @@
       "title": "On-Call Incident Runbook: cms (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3164,7 +3164,7 @@
       "title": "On-Call Incident Runbook: core (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3179,7 +3179,7 @@
       "title": "On-Call Incident Runbook: crm (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3194,7 +3194,7 @@
       "title": "On-Call Incident Runbook: cron (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3209,7 +3209,7 @@
       "title": "On-Call Incident Runbook: data (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3224,7 +3224,7 @@
       "title": "On-Call Incident Runbook: db (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3239,7 +3239,7 @@
       "title": "On-Call Incident Runbook: dns (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3254,7 +3254,7 @@
       "title": "On-Call Incident Runbook: docs (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3269,7 +3269,7 @@
       "title": "On-Call Incident Runbook: edge (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3284,7 +3284,7 @@
       "title": "On-Call Incident Runbook: etl (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3299,7 +3299,7 @@
       "title": "On-Call Incident Runbook: evt (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3314,7 +3314,7 @@
       "title": "On-Call Incident Runbook: exp (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3329,7 +3329,7 @@
       "title": "On-Call Incident Runbook: fed (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3344,7 +3344,7 @@
       "title": "On-Call Incident Runbook: file (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3359,7 +3359,7 @@
       "title": "On-Call Incident Runbook: fin (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3374,7 +3374,7 @@
       "title": "On-Call Incident Runbook: flag (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3389,7 +3389,7 @@
       "title": "On-Call Incident Runbook: flow (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3404,7 +3404,7 @@
       "title": "On-Call Incident Runbook: form (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3419,7 +3419,7 @@
       "title": "On-Call Incident Runbook: fw (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3434,7 +3434,7 @@
       "title": "On-Call Incident Runbook: geo (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3449,7 +3449,7 @@
       "title": "On-Call Incident Runbook: git (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3464,7 +3464,7 @@
       "title": "On-Call Incident Runbook: gql (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3479,7 +3479,7 @@
       "title": "On-Call Incident Runbook: grpc (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3494,7 +3494,7 @@
       "title": "On-Call Incident Runbook: gw (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3509,7 +3509,7 @@
       "title": "On-Call Incident Runbook: ha (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3524,7 +3524,7 @@
       "title": "On-Call Incident Runbook: hook (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3539,7 +3539,7 @@
       "title": "On-Call Incident Runbook: hr (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3554,7 +3554,7 @@
       "title": "On-Call Incident Runbook: iam (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3569,7 +3569,7 @@
       "title": "On-Call Incident Runbook: idx (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3584,7 +3584,7 @@
       "title": "On-Call Incident Runbook: img (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3599,7 +3599,7 @@
       "title": "On-Call Incident Runbook: ing (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3614,7 +3614,7 @@
       "title": "On-Call Incident Runbook: inv (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3629,7 +3629,7 @@
       "title": "On-Call Incident Runbook: job (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3644,7 +3644,7 @@
       "title": "On-Call Incident Runbook: key (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3659,7 +3659,7 @@
       "title": "On-Call Incident Runbook: kiosk (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3674,7 +3674,7 @@
       "title": "On-Call Incident Runbook: log (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3689,7 +3689,7 @@
       "title": "On-Call Incident Runbook: mail (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3704,7 +3704,7 @@
       "title": "On-Call Incident Runbook: map (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3719,7 +3719,7 @@
       "title": "On-Call Incident Runbook: mesh (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3734,7 +3734,7 @@
       "title": "On-Call Incident Runbook: meta (runbook)",
       "domain": "Runbooks",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3749,7 +3749,7 @@
       "title": "DR Game-Day Checklist: acct (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3764,7 +3764,7 @@
       "title": "DR Game-Day Checklist: adm (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3779,7 +3779,7 @@
       "title": "DR Game-Day Checklist: alert (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3794,7 +3794,7 @@
       "title": "DR Game-Day Checklist: api (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3809,7 +3809,7 @@
       "title": "DR Game-Day Checklist: app (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3824,7 +3824,7 @@
       "title": "DR Game-Day Checklist: arch (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3839,7 +3839,7 @@
       "title": "DR Game-Day Checklist: auth (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3854,7 +3854,7 @@
       "title": "DR Game-Day Checklist: auto (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3869,7 +3869,7 @@
       "title": "DR Game-Day Checklist: bak (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3884,7 +3884,7 @@
       "title": "DR Game-Day Checklist: batch (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3899,7 +3899,7 @@
       "title": "DR Game-Day Checklist: bill (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3914,7 +3914,7 @@
       "title": "DR Game-Day Checklist: blob (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3929,7 +3929,7 @@
       "title": "DR Game-Day Checklist: boot (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3944,7 +3944,7 @@
       "title": "DR Game-Day Checklist: bus (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3959,7 +3959,7 @@
       "title": "DR Game-Day Checklist: cache (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3974,7 +3974,7 @@
       "title": "DR Game-Day Checklist: calc (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3989,7 +3989,7 @@
       "title": "DR Game-Day Checklist: cart (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4004,7 +4004,7 @@
       "title": "DR Game-Day Checklist: cdn (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4019,7 +4019,7 @@
       "title": "DR Game-Day Checklist: cert (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4034,7 +4034,7 @@
       "title": "DR Game-Day Checklist: chat (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4049,7 +4049,7 @@
       "title": "DR Game-Day Checklist: ci (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4064,7 +4064,7 @@
       "title": "DR Game-Day Checklist: cli (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4079,7 +4079,7 @@
       "title": "DR Game-Day Checklist: cms (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4094,7 +4094,7 @@
       "title": "DR Game-Day Checklist: core (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4109,7 +4109,7 @@
       "title": "DR Game-Day Checklist: crm (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4124,7 +4124,7 @@
       "title": "DR Game-Day Checklist: cron (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4139,7 +4139,7 @@
       "title": "DR Game-Day Checklist: data (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4154,7 +4154,7 @@
       "title": "DR Game-Day Checklist: db (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4169,7 +4169,7 @@
       "title": "DR Game-Day Checklist: dns (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4184,7 +4184,7 @@
       "title": "DR Game-Day Checklist: docs (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4199,7 +4199,7 @@
       "title": "DR Game-Day Checklist: edge (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4214,7 +4214,7 @@
       "title": "DR Game-Day Checklist: etl (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4229,7 +4229,7 @@
       "title": "DR Game-Day Checklist: evt (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4244,7 +4244,7 @@
       "title": "DR Game-Day Checklist: exp (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4259,7 +4259,7 @@
       "title": "DR Game-Day Checklist: fed (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4274,7 +4274,7 @@
       "title": "DR Game-Day Checklist: file (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4289,7 +4289,7 @@
       "title": "DR Game-Day Checklist: fin (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4304,7 +4304,7 @@
       "title": "DR Game-Day Checklist: flag (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4319,7 +4319,7 @@
       "title": "DR Game-Day Checklist: flow (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4334,7 +4334,7 @@
       "title": "DR Game-Day Checklist: form (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4349,7 +4349,7 @@
       "title": "DR Game-Day Checklist: fw (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4364,7 +4364,7 @@
       "title": "DR Game-Day Checklist: geo (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4379,7 +4379,7 @@
       "title": "DR Game-Day Checklist: git (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4394,7 +4394,7 @@
       "title": "DR Game-Day Checklist: gql (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4409,7 +4409,7 @@
       "title": "DR Game-Day Checklist: grpc (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4424,7 +4424,7 @@
       "title": "DR Game-Day Checklist: gw (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4439,7 +4439,7 @@
       "title": "DR Game-Day Checklist: ha (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4454,7 +4454,7 @@
       "title": "DR Game-Day Checklist: hook (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4469,7 +4469,7 @@
       "title": "DR Game-Day Checklist: hr (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4484,7 +4484,7 @@
       "title": "DR Game-Day Checklist: iam (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4499,7 +4499,7 @@
       "title": "DR Game-Day Checklist: idx (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4514,7 +4514,7 @@
       "title": "DR Game-Day Checklist: img (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4529,7 +4529,7 @@
       "title": "DR Game-Day Checklist: ing (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4544,7 +4544,7 @@
       "title": "DR Game-Day Checklist: inv (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4559,7 +4559,7 @@
       "title": "DR Game-Day Checklist: job (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4574,7 +4574,7 @@
       "title": "DR Game-Day Checklist: key (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4589,7 +4589,7 @@
       "title": "DR Game-Day Checklist: kiosk (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4604,7 +4604,7 @@
       "title": "DR Game-Day Checklist: log (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4619,7 +4619,7 @@
       "title": "DR Game-Day Checklist: mail (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4634,7 +4634,7 @@
       "title": "DR Game-Day Checklist: map (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4649,7 +4649,7 @@
       "title": "DR Game-Day Checklist: mesh (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4664,7 +4664,7 @@
       "title": "DR Game-Day Checklist: meta (gameday)",
       "domain": "Game Days",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

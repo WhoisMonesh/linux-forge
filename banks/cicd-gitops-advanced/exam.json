@@ -28,7 +28,7 @@
       "title": "GitLab CI Pipeline for alpha",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -43,7 +43,7 @@
       "title": "GitLab CI Pipeline for beta",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -58,7 +58,7 @@
       "title": "GitLab CI Pipeline for gamma",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -73,7 +73,7 @@
       "title": "GitLab CI Pipeline for delta",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -88,7 +88,7 @@
       "title": "GitLab CI Pipeline for epsilon",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -103,7 +103,7 @@
       "title": "GitLab CI Pipeline for zeta",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -118,7 +118,7 @@
       "title": "GitLab CI Pipeline for theta",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -133,7 +133,7 @@
       "title": "GitLab CI Pipeline for omega",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -148,7 +148,7 @@
       "title": "GitLab CI Pipeline for apex",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -163,7 +163,7 @@
       "title": "GitLab CI Pipeline for atlas",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -178,7 +178,7 @@
       "title": "GitLab CI Pipeline for beacon",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -193,7 +193,7 @@
       "title": "GitLab CI Pipeline for bridge",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -208,7 +208,7 @@
       "title": "GitLab CI Pipeline for carbon",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -223,7 +223,7 @@
       "title": "GitLab CI Pipeline for cedar",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -238,7 +238,7 @@
       "title": "GitLab CI Pipeline for cipher",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "GitLab CI Pipeline for cloud",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -268,7 +268,7 @@
       "title": "GitLab CI Pipeline for cobalt",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -283,7 +283,7 @@
       "title": "GitLab CI Pipeline for comet",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -298,7 +298,7 @@
       "title": "GitLab CI Pipeline for core",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -313,7 +313,7 @@
       "title": "GitLab CI Pipeline for crown",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -328,7 +328,7 @@
       "title": "GitLab CI Pipeline for drift",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -343,7 +343,7 @@
       "title": "GitLab CI Pipeline for echo",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -358,7 +358,7 @@
       "title": "GitLab CI Pipeline for edge",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -373,7 +373,7 @@
       "title": "GitLab CI Pipeline for ember",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -388,7 +388,7 @@
       "title": "GitLab CI Pipeline for falcon",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -403,7 +403,7 @@
       "title": "GitLab CI Pipeline for fiber",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -418,7 +418,7 @@
       "title": "GitLab CI Pipeline for flare",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -433,7 +433,7 @@
       "title": "GitLab CI Pipeline for forge",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -448,7 +448,7 @@
       "title": "GitLab CI Pipeline for frost",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -463,7 +463,7 @@
       "title": "GitLab CI Pipeline for fusion",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -478,7 +478,7 @@
       "title": "GitLab CI Pipeline for glide",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -493,7 +493,7 @@
       "title": "GitLab CI Pipeline for granite",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -508,7 +508,7 @@
       "title": "GitLab CI Pipeline for harbor",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -523,7 +523,7 @@
       "title": "GitLab CI Pipeline for helix",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -538,7 +538,7 @@
       "title": "GitLab CI Pipeline for horizon",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -553,7 +553,7 @@
       "title": "GitLab CI Pipeline for iron",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -568,7 +568,7 @@
       "title": "GitLab CI Pipeline for jade",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -583,7 +583,7 @@
       "title": "GitLab CI Pipeline for jet",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -598,7 +598,7 @@
       "title": "GitLab CI Pipeline for kernel",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -613,7 +613,7 @@
       "title": "GitLab CI Pipeline for kite",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -628,7 +628,7 @@
       "title": "GitLab CI Pipeline for lantern",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -643,7 +643,7 @@
       "title": "GitLab CI Pipeline for lattice",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -658,7 +658,7 @@
       "title": "GitLab CI Pipeline for legacy",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -673,7 +673,7 @@
       "title": "GitLab CI Pipeline for lens",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -688,7 +688,7 @@
       "title": "GitLab CI Pipeline for lunar",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -703,7 +703,7 @@
       "title": "GitLab CI Pipeline for matrix",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -718,7 +718,7 @@
       "title": "GitLab CI Pipeline for meadow",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -733,7 +733,7 @@
       "title": "GitLab CI Pipeline for mercury",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -748,7 +748,7 @@
       "title": "GitLab CI Pipeline for mesh",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -763,7 +763,7 @@
       "title": "GitLab CI Pipeline for meteor",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -778,7 +778,7 @@
       "title": "GitLab CI Pipeline for nexus",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -793,7 +793,7 @@
       "title": "GitLab CI Pipeline for nimbus",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -808,7 +808,7 @@
       "title": "GitLab CI Pipeline for node",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -823,7 +823,7 @@
       "title": "GitLab CI Pipeline for nova",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -838,7 +838,7 @@
       "title": "GitLab CI Pipeline for oasis",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -853,7 +853,7 @@
       "title": "GitLab CI Pipeline for onyx",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -868,7 +868,7 @@
       "title": "GitLab CI Pipeline for orbit",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "GitLab CI Pipeline for origin",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -898,7 +898,7 @@
       "title": "GitLab CI Pipeline for oxide",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -913,7 +913,7 @@
       "title": "GitLab CI Pipeline for peak",
       "domain": "GitLab CI/CD",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -928,7 +928,7 @@
       "title": "Jenkinsfile Pipeline for alpha",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -943,7 +943,7 @@
       "title": "Jenkinsfile Pipeline for beta",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -958,7 +958,7 @@
       "title": "Jenkinsfile Pipeline for gamma",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -973,7 +973,7 @@
       "title": "Jenkinsfile Pipeline for delta",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -988,7 +988,7 @@
       "title": "Jenkinsfile Pipeline for epsilon",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1003,7 +1003,7 @@
       "title": "Jenkinsfile Pipeline for zeta",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1018,7 +1018,7 @@
       "title": "Jenkinsfile Pipeline for theta",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1033,7 +1033,7 @@
       "title": "Jenkinsfile Pipeline for omega",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1048,7 +1048,7 @@
       "title": "Jenkinsfile Pipeline for apex",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1063,7 +1063,7 @@
       "title": "Jenkinsfile Pipeline for atlas",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1078,7 +1078,7 @@
       "title": "Jenkinsfile Pipeline for beacon",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1093,7 +1093,7 @@
       "title": "Jenkinsfile Pipeline for bridge",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1108,7 +1108,7 @@
       "title": "Jenkinsfile Pipeline for carbon",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1123,7 +1123,7 @@
       "title": "Jenkinsfile Pipeline for cedar",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1138,7 +1138,7 @@
       "title": "Jenkinsfile Pipeline for cipher",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1153,7 +1153,7 @@
       "title": "Jenkinsfile Pipeline for cloud",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1168,7 +1168,7 @@
       "title": "Jenkinsfile Pipeline for cobalt",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1183,7 +1183,7 @@
       "title": "Jenkinsfile Pipeline for comet",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1198,7 +1198,7 @@
       "title": "Jenkinsfile Pipeline for core",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1213,7 +1213,7 @@
       "title": "Jenkinsfile Pipeline for crown",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1228,7 +1228,7 @@
       "title": "Jenkinsfile Pipeline for drift",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1243,7 +1243,7 @@
       "title": "Jenkinsfile Pipeline for echo",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1258,7 +1258,7 @@
       "title": "Jenkinsfile Pipeline for edge",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1273,7 +1273,7 @@
       "title": "Jenkinsfile Pipeline for ember",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1288,7 +1288,7 @@
       "title": "Jenkinsfile Pipeline for falcon",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1303,7 +1303,7 @@
       "title": "Jenkinsfile Pipeline for fiber",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1318,7 +1318,7 @@
       "title": "Jenkinsfile Pipeline for flare",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1333,7 +1333,7 @@
       "title": "Jenkinsfile Pipeline for forge",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1348,7 +1348,7 @@
       "title": "Jenkinsfile Pipeline for frost",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1363,7 +1363,7 @@
       "title": "Jenkinsfile Pipeline for fusion",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1378,7 +1378,7 @@
       "title": "Jenkinsfile Pipeline for glide",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1393,7 +1393,7 @@
       "title": "Jenkinsfile Pipeline for granite",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1408,7 +1408,7 @@
       "title": "Jenkinsfile Pipeline for harbor",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1423,7 +1423,7 @@
       "title": "Jenkinsfile Pipeline for helix",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1438,7 +1438,7 @@
       "title": "Jenkinsfile Pipeline for horizon",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1453,7 +1453,7 @@
       "title": "Jenkinsfile Pipeline for iron",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1468,7 +1468,7 @@
       "title": "Jenkinsfile Pipeline for jade",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1483,7 +1483,7 @@
       "title": "Jenkinsfile Pipeline for jet",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1498,7 +1498,7 @@
       "title": "Jenkinsfile Pipeline for kernel",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1513,7 +1513,7 @@
       "title": "Jenkinsfile Pipeline for kite",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1528,7 +1528,7 @@
       "title": "Jenkinsfile Pipeline for lantern",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1543,7 +1543,7 @@
       "title": "Jenkinsfile Pipeline for lattice",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1558,7 +1558,7 @@
       "title": "Jenkinsfile Pipeline for legacy",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1573,7 +1573,7 @@
       "title": "Jenkinsfile Pipeline for lens",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1588,7 +1588,7 @@
       "title": "Jenkinsfile Pipeline for lunar",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1603,7 +1603,7 @@
       "title": "Jenkinsfile Pipeline for matrix",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1618,7 +1618,7 @@
       "title": "Jenkinsfile Pipeline for meadow",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1633,7 +1633,7 @@
       "title": "Jenkinsfile Pipeline for mercury",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1648,7 +1648,7 @@
       "title": "Jenkinsfile Pipeline for mesh",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1663,7 +1663,7 @@
       "title": "Jenkinsfile Pipeline for meteor",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1678,7 +1678,7 @@
       "title": "Jenkinsfile Pipeline for nexus",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1693,7 +1693,7 @@
       "title": "Jenkinsfile Pipeline for nimbus",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1708,7 +1708,7 @@
       "title": "Jenkinsfile Pipeline for node",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1723,7 +1723,7 @@
       "title": "Jenkinsfile Pipeline for nova",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1738,7 +1738,7 @@
       "title": "Jenkinsfile Pipeline for oasis",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1753,7 +1753,7 @@
       "title": "Jenkinsfile Pipeline for onyx",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1768,7 +1768,7 @@
       "title": "Jenkinsfile Pipeline for orbit",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1783,7 +1783,7 @@
       "title": "Jenkinsfile Pipeline for origin",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1798,7 +1798,7 @@
       "title": "Jenkinsfile Pipeline for oxide",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1813,7 +1813,7 @@
       "title": "Jenkinsfile Pipeline for peak",
       "domain": "Jenkins Pipelines",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1828,7 +1828,7 @@
       "title": "Argo CD Application CR for alpha",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1843,7 +1843,7 @@
       "title": "Argo CD Application CR for beta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1858,7 +1858,7 @@
       "title": "Argo CD Application CR for gamma",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1873,7 +1873,7 @@
       "title": "Argo CD Application CR for delta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1888,7 +1888,7 @@
       "title": "Argo CD Application CR for epsilon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1903,7 +1903,7 @@
       "title": "Argo CD Application CR for zeta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1918,7 +1918,7 @@
       "title": "Argo CD Application CR for theta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1933,7 +1933,7 @@
       "title": "Argo CD Application CR for omega",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1948,7 +1948,7 @@
       "title": "Argo CD Application CR for apex",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1963,7 +1963,7 @@
       "title": "Argo CD Application CR for atlas",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1978,7 +1978,7 @@
       "title": "Argo CD Application CR for beacon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1993,7 +1993,7 @@
       "title": "Argo CD Application CR for bridge",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2008,7 +2008,7 @@
       "title": "Argo CD Application CR for carbon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2023,7 +2023,7 @@
       "title": "Argo CD Application CR for cedar",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2038,7 +2038,7 @@
       "title": "Argo CD Application CR for cipher",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2053,7 +2053,7 @@
       "title": "Argo CD Application CR for cloud",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2068,7 +2068,7 @@
       "title": "Argo CD Application CR for cobalt",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2083,7 +2083,7 @@
       "title": "Argo CD Application CR for comet",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2098,7 +2098,7 @@
       "title": "Argo CD Application CR for core",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2113,7 +2113,7 @@
       "title": "Argo CD Application CR for crown",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2128,7 +2128,7 @@
       "title": "Argo CD Application CR for drift",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2143,7 +2143,7 @@
       "title": "Argo CD Application CR for echo",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2158,7 +2158,7 @@
       "title": "Argo CD Application CR for edge",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2173,7 +2173,7 @@
       "title": "Argo CD Application CR for ember",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2188,7 +2188,7 @@
       "title": "Argo CD Application CR for falcon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2203,7 +2203,7 @@
       "title": "Argo CD Application CR for fiber",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2218,7 +2218,7 @@
       "title": "Argo CD Application CR for flare",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2233,7 +2233,7 @@
       "title": "Argo CD Application CR for forge",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2248,7 +2248,7 @@
       "title": "Argo CD Application CR for frost",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2263,7 +2263,7 @@
       "title": "Argo CD Application CR for fusion",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2278,7 +2278,7 @@
       "title": "Argo CD Application CR for glide",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2293,7 +2293,7 @@
       "title": "Argo CD Application CR for granite",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2308,7 +2308,7 @@
       "title": "Argo CD Application CR for harbor",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2323,7 +2323,7 @@
       "title": "Argo CD Application CR for helix",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2338,7 +2338,7 @@
       "title": "Argo CD Application CR for horizon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2353,7 +2353,7 @@
       "title": "Argo CD Application CR for iron",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2368,7 +2368,7 @@
       "title": "Argo CD Application CR for jade",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2383,7 +2383,7 @@
       "title": "Argo CD Application CR for jet",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2398,7 +2398,7 @@
       "title": "Argo CD Application CR for kernel",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2413,7 +2413,7 @@
       "title": "Argo CD Application CR for kite",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2428,7 +2428,7 @@
       "title": "Argo CD Application CR for lantern",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2443,7 +2443,7 @@
       "title": "Argo CD Application CR for lattice",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2458,7 +2458,7 @@
       "title": "Argo CD Application CR for legacy",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2473,7 +2473,7 @@
       "title": "Argo CD Application CR for lens",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2488,7 +2488,7 @@
       "title": "Argo CD Application CR for lunar",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2503,7 +2503,7 @@
       "title": "Argo CD Application CR for matrix",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2518,7 +2518,7 @@
       "title": "Argo CD Application CR for meadow",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2533,7 +2533,7 @@
       "title": "Argo CD Application CR for mercury",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2548,7 +2548,7 @@
       "title": "Argo CD Application CR for mesh",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2563,7 +2563,7 @@
       "title": "Argo CD Application CR for meteor",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2578,7 +2578,7 @@
       "title": "Argo CD Application CR for nexus",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2593,7 +2593,7 @@
       "title": "Argo CD Application CR for nimbus",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2608,7 +2608,7 @@
       "title": "Argo CD Application CR for node",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2623,7 +2623,7 @@
       "title": "Argo CD Application CR for nova",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2638,7 +2638,7 @@
       "title": "Argo CD Application CR for oasis",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2653,7 +2653,7 @@
       "title": "Argo CD Application CR for onyx",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2668,7 +2668,7 @@
       "title": "Argo CD Application CR for orbit",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2683,7 +2683,7 @@
       "title": "Argo CD Application CR for origin",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2698,7 +2698,7 @@
       "title": "Argo CD Application CR for oxide",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2713,7 +2713,7 @@
       "title": "Argo CD Application CR for peak",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2728,7 +2728,7 @@
       "title": "Flux Kustomization CR for alpha",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2743,7 +2743,7 @@
       "title": "Flux Kustomization CR for beta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2758,7 +2758,7 @@
       "title": "Flux Kustomization CR for gamma",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2773,7 +2773,7 @@
       "title": "Flux Kustomization CR for delta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2788,7 +2788,7 @@
       "title": "Flux Kustomization CR for epsilon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2803,7 +2803,7 @@
       "title": "Flux Kustomization CR for zeta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2818,7 +2818,7 @@
       "title": "Flux Kustomization CR for theta",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2833,7 +2833,7 @@
       "title": "Flux Kustomization CR for omega",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2848,7 +2848,7 @@
       "title": "Flux Kustomization CR for apex",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2863,7 +2863,7 @@
       "title": "Flux Kustomization CR for atlas",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2878,7 +2878,7 @@
       "title": "Flux Kustomization CR for beacon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2893,7 +2893,7 @@
       "title": "Flux Kustomization CR for bridge",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2908,7 +2908,7 @@
       "title": "Flux Kustomization CR for carbon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2923,7 +2923,7 @@
       "title": "Flux Kustomization CR for cedar",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2938,7 +2938,7 @@
       "title": "Flux Kustomization CR for cipher",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2953,7 +2953,7 @@
       "title": "Flux Kustomization CR for cloud",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2968,7 +2968,7 @@
       "title": "Flux Kustomization CR for cobalt",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2983,7 +2983,7 @@
       "title": "Flux Kustomization CR for comet",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2998,7 +2998,7 @@
       "title": "Flux Kustomization CR for core",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3013,7 +3013,7 @@
       "title": "Flux Kustomization CR for crown",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3028,7 +3028,7 @@
       "title": "Flux Kustomization CR for drift",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3043,7 +3043,7 @@
       "title": "Flux Kustomization CR for echo",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3058,7 +3058,7 @@
       "title": "Flux Kustomization CR for edge",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3073,7 +3073,7 @@
       "title": "Flux Kustomization CR for ember",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3088,7 +3088,7 @@
       "title": "Flux Kustomization CR for falcon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3103,7 +3103,7 @@
       "title": "Flux Kustomization CR for fiber",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3118,7 +3118,7 @@
       "title": "Flux Kustomization CR for flare",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3133,7 +3133,7 @@
       "title": "Flux Kustomization CR for forge",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3148,7 +3148,7 @@
       "title": "Flux Kustomization CR for frost",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3163,7 +3163,7 @@
       "title": "Flux Kustomization CR for fusion",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3178,7 +3178,7 @@
       "title": "Flux Kustomization CR for glide",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3193,7 +3193,7 @@
       "title": "Flux Kustomization CR for granite",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3208,7 +3208,7 @@
       "title": "Flux Kustomization CR for harbor",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3223,7 +3223,7 @@
       "title": "Flux Kustomization CR for helix",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3238,7 +3238,7 @@
       "title": "Flux Kustomization CR for horizon",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3253,7 +3253,7 @@
       "title": "Flux Kustomization CR for iron",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3268,7 +3268,7 @@
       "title": "Flux Kustomization CR for jade",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3283,7 +3283,7 @@
       "title": "Flux Kustomization CR for jet",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3298,7 +3298,7 @@
       "title": "Flux Kustomization CR for kernel",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3313,7 +3313,7 @@
       "title": "Flux Kustomization CR for kite",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3328,7 +3328,7 @@
       "title": "Flux Kustomization CR for lantern",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3343,7 +3343,7 @@
       "title": "Flux Kustomization CR for lattice",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3358,7 +3358,7 @@
       "title": "Flux Kustomization CR for legacy",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3373,7 +3373,7 @@
       "title": "Flux Kustomization CR for lens",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3388,7 +3388,7 @@
       "title": "Flux Kustomization CR for lunar",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3403,7 +3403,7 @@
       "title": "Flux Kustomization CR for matrix",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3418,7 +3418,7 @@
       "title": "Flux Kustomization CR for meadow",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3433,7 +3433,7 @@
       "title": "Flux Kustomization CR for mercury",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3448,7 +3448,7 @@
       "title": "Flux Kustomization CR for mesh",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3463,7 +3463,7 @@
       "title": "Flux Kustomization CR for meteor",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3478,7 +3478,7 @@
       "title": "Flux Kustomization CR for nexus",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3493,7 +3493,7 @@
       "title": "Flux Kustomization CR for nimbus",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3508,7 +3508,7 @@
       "title": "Flux Kustomization CR for node",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3523,7 +3523,7 @@
       "title": "Flux Kustomization CR for nova",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3538,7 +3538,7 @@
       "title": "Flux Kustomization CR for oasis",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3553,7 +3553,7 @@
       "title": "Flux Kustomization CR for onyx",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3568,7 +3568,7 @@
       "title": "Flux Kustomization CR for orbit",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3583,7 +3583,7 @@
       "title": "Flux Kustomization CR for origin",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3598,7 +3598,7 @@
       "title": "Flux Kustomization CR for oxide",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3613,7 +3613,7 @@
       "title": "Flux Kustomization CR for peak",
       "domain": "Argo CD & Flux GitOps",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3628,7 +3628,7 @@
       "title": "Trivy Security Gate Config for alpha",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3643,7 +3643,7 @@
       "title": "Trivy Security Gate Config for beta",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3658,7 +3658,7 @@
       "title": "Trivy Security Gate Config for gamma",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3673,7 +3673,7 @@
       "title": "Trivy Security Gate Config for delta",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3688,7 +3688,7 @@
       "title": "Trivy Security Gate Config for epsilon",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3703,7 +3703,7 @@
       "title": "Trivy Security Gate Config for zeta",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3718,7 +3718,7 @@
       "title": "Trivy Security Gate Config for theta",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3733,7 +3733,7 @@
       "title": "Trivy Security Gate Config for omega",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3748,7 +3748,7 @@
       "title": "Trivy Security Gate Config for apex",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3763,7 +3763,7 @@
       "title": "Trivy Security Gate Config for atlas",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3778,7 +3778,7 @@
       "title": "Trivy Security Gate Config for beacon",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3793,7 +3793,7 @@
       "title": "Trivy Security Gate Config for bridge",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3808,7 +3808,7 @@
       "title": "Trivy Security Gate Config for carbon",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3823,7 +3823,7 @@
       "title": "Trivy Security Gate Config for cedar",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3838,7 +3838,7 @@
       "title": "Trivy Security Gate Config for cipher",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3853,7 +3853,7 @@
       "title": "Trivy Security Gate Config for cloud",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3868,7 +3868,7 @@
       "title": "Trivy Security Gate Config for cobalt",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3883,7 +3883,7 @@
       "title": "Trivy Security Gate Config for comet",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3898,7 +3898,7 @@
       "title": "Trivy Security Gate Config for core",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3913,7 +3913,7 @@
       "title": "Trivy Security Gate Config for crown",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3928,7 +3928,7 @@
       "title": "Trivy Security Gate Config for drift",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3943,7 +3943,7 @@
       "title": "Trivy Security Gate Config for echo",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3958,7 +3958,7 @@
       "title": "Trivy Security Gate Config for edge",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3973,7 +3973,7 @@
       "title": "Trivy Security Gate Config for ember",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3988,7 +3988,7 @@
       "title": "Trivy Security Gate Config for falcon",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4003,7 +4003,7 @@
       "title": "Trivy Security Gate Config for fiber",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4018,7 +4018,7 @@
       "title": "Trivy Security Gate Config for flare",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4033,7 +4033,7 @@
       "title": "Trivy Security Gate Config for forge",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4048,7 +4048,7 @@
       "title": "Trivy Security Gate Config for frost",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4063,7 +4063,7 @@
       "title": "Trivy Security Gate Config for fusion",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4078,7 +4078,7 @@
       "title": "Trivy Security Gate Config for glide",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4093,7 +4093,7 @@
       "title": "Trivy Security Gate Config for granite",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4108,7 +4108,7 @@
       "title": "Trivy Security Gate Config for harbor",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4123,7 +4123,7 @@
       "title": "Trivy Security Gate Config for helix",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4138,7 +4138,7 @@
       "title": "Trivy Security Gate Config for horizon",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4153,7 +4153,7 @@
       "title": "Trivy Security Gate Config for iron",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4168,7 +4168,7 @@
       "title": "Trivy Security Gate Config for jade",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4183,7 +4183,7 @@
       "title": "Trivy Security Gate Config for jet",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4198,7 +4198,7 @@
       "title": "Trivy Security Gate Config for kernel",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4213,7 +4213,7 @@
       "title": "Trivy Security Gate Config for kite",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4228,7 +4228,7 @@
       "title": "Trivy Security Gate Config for lantern",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4243,7 +4243,7 @@
       "title": "Trivy Security Gate Config for lattice",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4258,7 +4258,7 @@
       "title": "Trivy Security Gate Config for legacy",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4273,7 +4273,7 @@
       "title": "Trivy Security Gate Config for lens",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4288,7 +4288,7 @@
       "title": "Trivy Security Gate Config for lunar",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4303,7 +4303,7 @@
       "title": "Trivy Security Gate Config for matrix",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4318,7 +4318,7 @@
       "title": "Trivy Security Gate Config for meadow",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4333,7 +4333,7 @@
       "title": "Trivy Security Gate Config for mercury",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4348,7 +4348,7 @@
       "title": "Trivy Security Gate Config for mesh",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4363,7 +4363,7 @@
       "title": "Trivy Security Gate Config for meteor",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4378,7 +4378,7 @@
       "title": "Trivy Security Gate Config for nexus",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4393,7 +4393,7 @@
       "title": "Trivy Security Gate Config for nimbus",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4408,7 +4408,7 @@
       "title": "Trivy Security Gate Config for node",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4423,7 +4423,7 @@
       "title": "Trivy Security Gate Config for nova",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4438,7 +4438,7 @@
       "title": "Trivy Security Gate Config for oasis",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4453,7 +4453,7 @@
       "title": "Trivy Security Gate Config for onyx",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4468,7 +4468,7 @@
       "title": "Trivy Security Gate Config for orbit",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4483,7 +4483,7 @@
       "title": "Trivy Security Gate Config for origin",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4498,7 +4498,7 @@
       "title": "Trivy Security Gate Config for oxide",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4513,7 +4513,7 @@
       "title": "Trivy Security Gate Config for peak",
       "domain": "Supply Chain & Security",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

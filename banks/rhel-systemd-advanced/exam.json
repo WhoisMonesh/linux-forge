@@ -29,7 +29,7 @@
       "title": "Systemd .socket Unit: acct (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -44,7 +44,7 @@
       "title": "Systemd .socket Unit: adm (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -59,7 +59,7 @@
       "title": "Systemd .socket Unit: alert (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -74,7 +74,7 @@
       "title": "Systemd .socket Unit: api (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -89,7 +89,7 @@
       "title": "Systemd .socket Unit: app (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -104,7 +104,7 @@
       "title": "Systemd .socket Unit: arch (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -119,7 +119,7 @@
       "title": "Systemd .socket Unit: auth (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -134,7 +134,7 @@
       "title": "Systemd .socket Unit: auto (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -149,7 +149,7 @@
       "title": "Systemd .socket Unit: bak (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -164,7 +164,7 @@
       "title": "Systemd .socket Unit: batch (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -179,7 +179,7 @@
       "title": "Systemd .socket Unit: bill (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -194,7 +194,7 @@
       "title": "Systemd .socket Unit: blob (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -209,7 +209,7 @@
       "title": "Systemd .socket Unit: boot (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -224,7 +224,7 @@
       "title": "Systemd .socket Unit: bus (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -239,7 +239,7 @@
       "title": "Systemd .socket Unit: cache (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -254,7 +254,7 @@
       "title": "Systemd .socket Unit: calc (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -269,7 +269,7 @@
       "title": "Systemd .socket Unit: cart (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -284,7 +284,7 @@
       "title": "Systemd .socket Unit: cdn (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -299,7 +299,7 @@
       "title": "Systemd .socket Unit: cert (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -314,7 +314,7 @@
       "title": "Systemd .socket Unit: chat (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -329,7 +329,7 @@
       "title": "Systemd .socket Unit: ci (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -344,7 +344,7 @@
       "title": "Systemd .socket Unit: cli (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -359,7 +359,7 @@
       "title": "Systemd .socket Unit: cms (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -374,7 +374,7 @@
       "title": "Systemd .socket Unit: core (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -389,7 +389,7 @@
       "title": "Systemd .socket Unit: crm (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -404,7 +404,7 @@
       "title": "Systemd .socket Unit: cron (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -419,7 +419,7 @@
       "title": "Systemd .socket Unit: data (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -434,7 +434,7 @@
       "title": "Systemd .socket Unit: db (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -449,7 +449,7 @@
       "title": "Systemd .socket Unit: dns (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -464,7 +464,7 @@
       "title": "Systemd .socket Unit: docs (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -479,7 +479,7 @@
       "title": "Systemd .socket Unit: edge (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -494,7 +494,7 @@
       "title": "Systemd .socket Unit: etl (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -509,7 +509,7 @@
       "title": "Systemd .socket Unit: evt (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -524,7 +524,7 @@
       "title": "Systemd .socket Unit: exp (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -539,7 +539,7 @@
       "title": "Systemd .socket Unit: fed (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -554,7 +554,7 @@
       "title": "Systemd .socket Unit: file (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -569,7 +569,7 @@
       "title": "Systemd .socket Unit: fin (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -584,7 +584,7 @@
       "title": "Systemd .socket Unit: flag (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -599,7 +599,7 @@
       "title": "Systemd .socket Unit: flow (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -614,7 +614,7 @@
       "title": "Systemd .socket Unit: form (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -629,7 +629,7 @@
       "title": "Systemd .socket Unit: fw (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -644,7 +644,7 @@
       "title": "Systemd .socket Unit: geo (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -659,7 +659,7 @@
       "title": "Systemd .socket Unit: git (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -674,7 +674,7 @@
       "title": "Systemd .socket Unit: gql (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -689,7 +689,7 @@
       "title": "Systemd .socket Unit: grpc (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -704,7 +704,7 @@
       "title": "Systemd .socket Unit: gw (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -719,7 +719,7 @@
       "title": "Systemd .socket Unit: ha (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -734,7 +734,7 @@
       "title": "Systemd .socket Unit: hook (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -749,7 +749,7 @@
       "title": "Systemd .socket Unit: hr (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -764,7 +764,7 @@
       "title": "Systemd .socket Unit: iam (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -779,7 +779,7 @@
       "title": "Systemd .socket Unit: idx (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -794,7 +794,7 @@
       "title": "Systemd .socket Unit: img (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "Systemd .socket Unit: ing (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -824,7 +824,7 @@
       "title": "Systemd .socket Unit: inv (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -839,7 +839,7 @@
       "title": "Systemd .socket Unit: job (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -854,7 +854,7 @@
       "title": "Systemd .socket Unit: key (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -869,7 +869,7 @@
       "title": "Systemd .socket Unit: kiosk (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -884,7 +884,7 @@
       "title": "Systemd .socket Unit: log (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -899,7 +899,7 @@
       "title": "Systemd .socket Unit: mail (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -914,7 +914,7 @@
       "title": "Systemd .socket Unit: map (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -929,7 +929,7 @@
       "title": "Systemd .socket Unit: mesh (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -944,7 +944,7 @@
       "title": "Systemd .socket Unit: meta (socket)",
       "domain": "Socket Activation",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -959,7 +959,7 @@
       "title": "Systemd .path Unit: acct (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -974,7 +974,7 @@
       "title": "Systemd .path Unit: adm (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -989,7 +989,7 @@
       "title": "Systemd .path Unit: alert (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1004,7 +1004,7 @@
       "title": "Systemd .path Unit: api (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1019,7 +1019,7 @@
       "title": "Systemd .path Unit: app (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1034,7 +1034,7 @@
       "title": "Systemd .path Unit: arch (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1049,7 +1049,7 @@
       "title": "Systemd .path Unit: auth (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1064,7 +1064,7 @@
       "title": "Systemd .path Unit: auto (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "Systemd .path Unit: bak (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1094,7 +1094,7 @@
       "title": "Systemd .path Unit: batch (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1109,7 +1109,7 @@
       "title": "Systemd .path Unit: bill (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1124,7 +1124,7 @@
       "title": "Systemd .path Unit: blob (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1139,7 +1139,7 @@
       "title": "Systemd .path Unit: boot (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1154,7 +1154,7 @@
       "title": "Systemd .path Unit: bus (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1169,7 +1169,7 @@
       "title": "Systemd .path Unit: cache (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1184,7 +1184,7 @@
       "title": "Systemd .path Unit: calc (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1199,7 +1199,7 @@
       "title": "Systemd .path Unit: cart (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1214,7 +1214,7 @@
       "title": "Systemd .path Unit: cdn (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1229,7 +1229,7 @@
       "title": "Systemd .path Unit: cert (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1244,7 +1244,7 @@
       "title": "Systemd .path Unit: chat (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1259,7 +1259,7 @@
       "title": "Systemd .path Unit: ci (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "Systemd .path Unit: cli (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1289,7 +1289,7 @@
       "title": "Systemd .path Unit: cms (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1304,7 +1304,7 @@
       "title": "Systemd .path Unit: core (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1319,7 +1319,7 @@
       "title": "Systemd .path Unit: crm (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1334,7 +1334,7 @@
       "title": "Systemd .path Unit: cron (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1349,7 +1349,7 @@
       "title": "Systemd .path Unit: data (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1364,7 +1364,7 @@
       "title": "Systemd .path Unit: db (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1379,7 +1379,7 @@
       "title": "Systemd .path Unit: dns (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1394,7 +1394,7 @@
       "title": "Systemd .path Unit: docs (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1409,7 +1409,7 @@
       "title": "Systemd .path Unit: edge (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1424,7 +1424,7 @@
       "title": "Systemd .path Unit: etl (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1439,7 +1439,7 @@
       "title": "Systemd .path Unit: evt (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1454,7 +1454,7 @@
       "title": "Systemd .path Unit: exp (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1469,7 +1469,7 @@
       "title": "Systemd .path Unit: fed (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1484,7 +1484,7 @@
       "title": "Systemd .path Unit: file (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1499,7 +1499,7 @@
       "title": "Systemd .path Unit: fin (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1514,7 +1514,7 @@
       "title": "Systemd .path Unit: flag (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1529,7 +1529,7 @@
       "title": "Systemd .path Unit: flow (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1544,7 +1544,7 @@
       "title": "Systemd .path Unit: form (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1559,7 +1559,7 @@
       "title": "Systemd .path Unit: fw (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1574,7 +1574,7 @@
       "title": "Systemd .path Unit: geo (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1589,7 +1589,7 @@
       "title": "Systemd .path Unit: git (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1604,7 +1604,7 @@
       "title": "Systemd .path Unit: gql (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1619,7 +1619,7 @@
       "title": "Systemd .path Unit: grpc (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1634,7 +1634,7 @@
       "title": "Systemd .path Unit: gw (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1649,7 +1649,7 @@
       "title": "Systemd .path Unit: ha (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1664,7 +1664,7 @@
       "title": "Systemd .path Unit: hook (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1679,7 +1679,7 @@
       "title": "Systemd .path Unit: hr (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1694,7 +1694,7 @@
       "title": "Systemd .path Unit: iam (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1709,7 +1709,7 @@
       "title": "Systemd .path Unit: idx (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1724,7 +1724,7 @@
       "title": "Systemd .path Unit: img (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1739,7 +1739,7 @@
       "title": "Systemd .path Unit: ing (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1754,7 +1754,7 @@
       "title": "Systemd .path Unit: inv (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1769,7 +1769,7 @@
       "title": "Systemd .path Unit: job (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1784,7 +1784,7 @@
       "title": "Systemd .path Unit: key (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1799,7 +1799,7 @@
       "title": "Systemd .path Unit: kiosk (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "Systemd .path Unit: log (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1829,7 +1829,7 @@
       "title": "Systemd .path Unit: mail (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1844,7 +1844,7 @@
       "title": "Systemd .path Unit: map (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1859,7 +1859,7 @@
       "title": "Systemd .path Unit: mesh (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1874,7 +1874,7 @@
       "title": "Systemd .path Unit: meta (path)",
       "domain": "Path Watchers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1889,7 +1889,7 @@
       "title": "Systemd .slice Cgroup: acct (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1904,7 +1904,7 @@
       "title": "Systemd .slice Cgroup: adm (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1919,7 +1919,7 @@
       "title": "Systemd .slice Cgroup: alert (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1934,7 +1934,7 @@
       "title": "Systemd .slice Cgroup: api (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1949,7 +1949,7 @@
       "title": "Systemd .slice Cgroup: app (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1964,7 +1964,7 @@
       "title": "Systemd .slice Cgroup: arch (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1979,7 +1979,7 @@
       "title": "Systemd .slice Cgroup: auth (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1994,7 +1994,7 @@
       "title": "Systemd .slice Cgroup: auto (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "Systemd .slice Cgroup: bak (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2024,7 +2024,7 @@
       "title": "Systemd .slice Cgroup: batch (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2039,7 +2039,7 @@
       "title": "Systemd .slice Cgroup: bill (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2054,7 +2054,7 @@
       "title": "Systemd .slice Cgroup: blob (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2069,7 +2069,7 @@
       "title": "Systemd .slice Cgroup: boot (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2084,7 +2084,7 @@
       "title": "Systemd .slice Cgroup: bus (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2099,7 +2099,7 @@
       "title": "Systemd .slice Cgroup: cache (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2114,7 +2114,7 @@
       "title": "Systemd .slice Cgroup: calc (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2129,7 +2129,7 @@
       "title": "Systemd .slice Cgroup: cart (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2144,7 +2144,7 @@
       "title": "Systemd .slice Cgroup: cdn (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2159,7 +2159,7 @@
       "title": "Systemd .slice Cgroup: cert (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2174,7 +2174,7 @@
       "title": "Systemd .slice Cgroup: chat (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2189,7 +2189,7 @@
       "title": "Systemd .slice Cgroup: ci (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2204,7 +2204,7 @@
       "title": "Systemd .slice Cgroup: cli (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2219,7 +2219,7 @@
       "title": "Systemd .slice Cgroup: cms (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2234,7 +2234,7 @@
       "title": "Systemd .slice Cgroup: core (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2249,7 +2249,7 @@
       "title": "Systemd .slice Cgroup: crm (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2264,7 +2264,7 @@
       "title": "Systemd .slice Cgroup: cron (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2279,7 +2279,7 @@
       "title": "Systemd .slice Cgroup: data (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2294,7 +2294,7 @@
       "title": "Systemd .slice Cgroup: db (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2309,7 +2309,7 @@
       "title": "Systemd .slice Cgroup: dns (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2324,7 +2324,7 @@
       "title": "Systemd .slice Cgroup: docs (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2339,7 +2339,7 @@
       "title": "Systemd .slice Cgroup: edge (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2354,7 +2354,7 @@
       "title": "Systemd .slice Cgroup: etl (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2369,7 +2369,7 @@
       "title": "Systemd .slice Cgroup: evt (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2384,7 +2384,7 @@
       "title": "Systemd .slice Cgroup: exp (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2399,7 +2399,7 @@
       "title": "Systemd .slice Cgroup: fed (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2414,7 +2414,7 @@
       "title": "Systemd .slice Cgroup: file (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2429,7 +2429,7 @@
       "title": "Systemd .slice Cgroup: fin (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2444,7 +2444,7 @@
       "title": "Systemd .slice Cgroup: flag (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2459,7 +2459,7 @@
       "title": "Systemd .slice Cgroup: flow (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2474,7 +2474,7 @@
       "title": "Systemd .slice Cgroup: form (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2489,7 +2489,7 @@
       "title": "Systemd .slice Cgroup: fw (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2504,7 +2504,7 @@
       "title": "Systemd .slice Cgroup: geo (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
       "title": "Systemd .slice Cgroup: git (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2534,7 +2534,7 @@
       "title": "Systemd .slice Cgroup: gql (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "Systemd .slice Cgroup: grpc (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2564,7 +2564,7 @@
       "title": "Systemd .slice Cgroup: gw (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2579,7 +2579,7 @@
       "title": "Systemd .slice Cgroup: ha (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2594,7 +2594,7 @@
       "title": "Systemd .slice Cgroup: hook (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2609,7 +2609,7 @@
       "title": "Systemd .slice Cgroup: hr (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2624,7 +2624,7 @@
       "title": "Systemd .slice Cgroup: iam (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2639,7 +2639,7 @@
       "title": "Systemd .slice Cgroup: idx (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2654,7 +2654,7 @@
       "title": "Systemd .slice Cgroup: img (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2669,7 +2669,7 @@
       "title": "Systemd .slice Cgroup: ing (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2684,7 +2684,7 @@
       "title": "Systemd .slice Cgroup: inv (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2699,7 +2699,7 @@
       "title": "Systemd .slice Cgroup: job (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2714,7 +2714,7 @@
       "title": "Systemd .slice Cgroup: key (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2729,7 +2729,7 @@
       "title": "Systemd .slice Cgroup: kiosk (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "Systemd .slice Cgroup: log (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2759,7 +2759,7 @@
       "title": "Systemd .slice Cgroup: mail (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2774,7 +2774,7 @@
       "title": "Systemd .slice Cgroup: map (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2789,7 +2789,7 @@
       "title": "Systemd .slice Cgroup: mesh (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2804,7 +2804,7 @@
       "title": "Systemd .slice Cgroup: meta (slice)",
       "domain": "Resource Slices",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2819,7 +2819,7 @@
       "title": "tmpfiles.d Cleanup Spec: acct (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2834,7 +2834,7 @@
       "title": "tmpfiles.d Cleanup Spec: adm (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2849,7 +2849,7 @@
       "title": "tmpfiles.d Cleanup Spec: alert (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2864,7 +2864,7 @@
       "title": "tmpfiles.d Cleanup Spec: api (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2879,7 +2879,7 @@
       "title": "tmpfiles.d Cleanup Spec: app (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2894,7 +2894,7 @@
       "title": "tmpfiles.d Cleanup Spec: arch (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2909,7 +2909,7 @@
       "title": "tmpfiles.d Cleanup Spec: auth (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2924,7 +2924,7 @@
       "title": "tmpfiles.d Cleanup Spec: auto (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2939,7 +2939,7 @@
       "title": "tmpfiles.d Cleanup Spec: bak (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2954,7 +2954,7 @@
       "title": "tmpfiles.d Cleanup Spec: batch (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2969,7 +2969,7 @@
       "title": "tmpfiles.d Cleanup Spec: bill (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2984,7 +2984,7 @@
       "title": "tmpfiles.d Cleanup Spec: blob (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2999,7 +2999,7 @@
       "title": "tmpfiles.d Cleanup Spec: boot (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3014,7 +3014,7 @@
       "title": "tmpfiles.d Cleanup Spec: bus (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3029,7 +3029,7 @@
       "title": "tmpfiles.d Cleanup Spec: cache (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3044,7 +3044,7 @@
       "title": "tmpfiles.d Cleanup Spec: calc (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3059,7 +3059,7 @@
       "title": "tmpfiles.d Cleanup Spec: cart (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3074,7 +3074,7 @@
       "title": "tmpfiles.d Cleanup Spec: cdn (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3089,7 +3089,7 @@
       "title": "tmpfiles.d Cleanup Spec: cert (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3104,7 +3104,7 @@
       "title": "tmpfiles.d Cleanup Spec: chat (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3119,7 +3119,7 @@
       "title": "tmpfiles.d Cleanup Spec: ci (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3134,7 +3134,7 @@
       "title": "tmpfiles.d Cleanup Spec: cli (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3149,7 +3149,7 @@
       "title": "tmpfiles.d Cleanup Spec: cms (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3164,7 +3164,7 @@
       "title": "tmpfiles.d Cleanup Spec: core (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3179,7 +3179,7 @@
       "title": "tmpfiles.d Cleanup Spec: crm (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3194,7 +3194,7 @@
       "title": "tmpfiles.d Cleanup Spec: cron (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3209,7 +3209,7 @@
       "title": "tmpfiles.d Cleanup Spec: data (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3224,7 +3224,7 @@
       "title": "tmpfiles.d Cleanup Spec: db (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3239,7 +3239,7 @@
       "title": "tmpfiles.d Cleanup Spec: dns (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3254,7 +3254,7 @@
       "title": "tmpfiles.d Cleanup Spec: docs (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3269,7 +3269,7 @@
       "title": "tmpfiles.d Cleanup Spec: edge (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3284,7 +3284,7 @@
       "title": "tmpfiles.d Cleanup Spec: etl (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3299,7 +3299,7 @@
       "title": "tmpfiles.d Cleanup Spec: evt (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3314,7 +3314,7 @@
       "title": "tmpfiles.d Cleanup Spec: exp (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3329,7 +3329,7 @@
       "title": "tmpfiles.d Cleanup Spec: fed (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3344,7 +3344,7 @@
       "title": "tmpfiles.d Cleanup Spec: file (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3359,7 +3359,7 @@
       "title": "tmpfiles.d Cleanup Spec: fin (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3374,7 +3374,7 @@
       "title": "tmpfiles.d Cleanup Spec: flag (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3389,7 +3389,7 @@
       "title": "tmpfiles.d Cleanup Spec: flow (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3404,7 +3404,7 @@
       "title": "tmpfiles.d Cleanup Spec: form (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3419,7 +3419,7 @@
       "title": "tmpfiles.d Cleanup Spec: fw (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3434,7 +3434,7 @@
       "title": "tmpfiles.d Cleanup Spec: geo (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3449,7 +3449,7 @@
       "title": "tmpfiles.d Cleanup Spec: git (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3464,7 +3464,7 @@
       "title": "tmpfiles.d Cleanup Spec: gql (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3479,7 +3479,7 @@
       "title": "tmpfiles.d Cleanup Spec: grpc (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3494,7 +3494,7 @@
       "title": "tmpfiles.d Cleanup Spec: gw (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3509,7 +3509,7 @@
       "title": "tmpfiles.d Cleanup Spec: ha (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3524,7 +3524,7 @@
       "title": "tmpfiles.d Cleanup Spec: hook (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3539,7 +3539,7 @@
       "title": "tmpfiles.d Cleanup Spec: hr (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3554,7 +3554,7 @@
       "title": "tmpfiles.d Cleanup Spec: iam (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3569,7 +3569,7 @@
       "title": "tmpfiles.d Cleanup Spec: idx (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3584,7 +3584,7 @@
       "title": "tmpfiles.d Cleanup Spec: img (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3599,7 +3599,7 @@
       "title": "tmpfiles.d Cleanup Spec: ing (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3614,7 +3614,7 @@
       "title": "tmpfiles.d Cleanup Spec: inv (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3629,7 +3629,7 @@
       "title": "tmpfiles.d Cleanup Spec: job (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3644,7 +3644,7 @@
       "title": "tmpfiles.d Cleanup Spec: key (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3659,7 +3659,7 @@
       "title": "tmpfiles.d Cleanup Spec: kiosk (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3674,7 +3674,7 @@
       "title": "tmpfiles.d Cleanup Spec: log (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3689,7 +3689,7 @@
       "title": "tmpfiles.d Cleanup Spec: mail (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3704,7 +3704,7 @@
       "title": "tmpfiles.d Cleanup Spec: map (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3719,7 +3719,7 @@
       "title": "tmpfiles.d Cleanup Spec: mesh (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3734,7 +3734,7 @@
       "title": "tmpfiles.d Cleanup Spec: meta (tmpfiles)",
       "domain": "tmpfiles.d",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3749,7 +3749,7 @@
       "title": "udev Device Rule: acct (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3764,7 +3764,7 @@
       "title": "udev Device Rule: adm (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3779,7 +3779,7 @@
       "title": "udev Device Rule: alert (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3794,7 +3794,7 @@
       "title": "udev Device Rule: api (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3809,7 +3809,7 @@
       "title": "udev Device Rule: app (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3824,7 +3824,7 @@
       "title": "udev Device Rule: arch (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3839,7 +3839,7 @@
       "title": "udev Device Rule: auth (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3854,7 +3854,7 @@
       "title": "udev Device Rule: auto (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3869,7 +3869,7 @@
       "title": "udev Device Rule: bak (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3884,7 +3884,7 @@
       "title": "udev Device Rule: batch (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3899,7 +3899,7 @@
       "title": "udev Device Rule: bill (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3914,7 +3914,7 @@
       "title": "udev Device Rule: blob (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3929,7 +3929,7 @@
       "title": "udev Device Rule: boot (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3944,7 +3944,7 @@
       "title": "udev Device Rule: bus (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3959,7 +3959,7 @@
       "title": "udev Device Rule: cache (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3974,7 +3974,7 @@
       "title": "udev Device Rule: calc (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3989,7 +3989,7 @@
       "title": "udev Device Rule: cart (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4004,7 +4004,7 @@
       "title": "udev Device Rule: cdn (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4019,7 +4019,7 @@
       "title": "udev Device Rule: cert (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4034,7 +4034,7 @@
       "title": "udev Device Rule: chat (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4049,7 +4049,7 @@
       "title": "udev Device Rule: ci (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4064,7 +4064,7 @@
       "title": "udev Device Rule: cli (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4079,7 +4079,7 @@
       "title": "udev Device Rule: cms (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4094,7 +4094,7 @@
       "title": "udev Device Rule: core (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4109,7 +4109,7 @@
       "title": "udev Device Rule: crm (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4124,7 +4124,7 @@
       "title": "udev Device Rule: cron (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4139,7 +4139,7 @@
       "title": "udev Device Rule: data (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4154,7 +4154,7 @@
       "title": "udev Device Rule: db (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4169,7 +4169,7 @@
       "title": "udev Device Rule: dns (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4184,7 +4184,7 @@
       "title": "udev Device Rule: docs (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4199,7 +4199,7 @@
       "title": "udev Device Rule: edge (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4214,7 +4214,7 @@
       "title": "udev Device Rule: etl (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4229,7 +4229,7 @@
       "title": "udev Device Rule: evt (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4244,7 +4244,7 @@
       "title": "udev Device Rule: exp (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4259,7 +4259,7 @@
       "title": "udev Device Rule: fed (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4274,7 +4274,7 @@
       "title": "udev Device Rule: file (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4289,7 +4289,7 @@
       "title": "udev Device Rule: fin (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4304,7 +4304,7 @@
       "title": "udev Device Rule: flag (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4319,7 +4319,7 @@
       "title": "udev Device Rule: flow (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4334,7 +4334,7 @@
       "title": "udev Device Rule: form (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4349,7 +4349,7 @@
       "title": "udev Device Rule: fw (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4364,7 +4364,7 @@
       "title": "udev Device Rule: geo (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4379,7 +4379,7 @@
       "title": "udev Device Rule: git (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4394,7 +4394,7 @@
       "title": "udev Device Rule: gql (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4409,7 +4409,7 @@
       "title": "udev Device Rule: grpc (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4424,7 +4424,7 @@
       "title": "udev Device Rule: gw (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4439,7 +4439,7 @@
       "title": "udev Device Rule: ha (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4454,7 +4454,7 @@
       "title": "udev Device Rule: hook (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4469,7 +4469,7 @@
       "title": "udev Device Rule: hr (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4484,7 +4484,7 @@
       "title": "udev Device Rule: iam (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4499,7 +4499,7 @@
       "title": "udev Device Rule: idx (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4514,7 +4514,7 @@
       "title": "udev Device Rule: img (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4529,7 +4529,7 @@
       "title": "udev Device Rule: ing (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4544,7 +4544,7 @@
       "title": "udev Device Rule: inv (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4559,7 +4559,7 @@
       "title": "udev Device Rule: job (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4574,7 +4574,7 @@
       "title": "udev Device Rule: key (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4589,7 +4589,7 @@
       "title": "udev Device Rule: kiosk (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4604,7 +4604,7 @@
       "title": "udev Device Rule: log (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4619,7 +4619,7 @@
       "title": "udev Device Rule: mail (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4634,7 +4634,7 @@
       "title": "udev Device Rule: map (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4649,7 +4649,7 @@
       "title": "udev Device Rule: mesh (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4664,7 +4664,7 @@
       "title": "udev Device Rule: meta (udev)",
       "domain": "udev Rules",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

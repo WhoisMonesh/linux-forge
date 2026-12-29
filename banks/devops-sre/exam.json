@@ -28,7 +28,7 @@
       "title": "Write Disk Space Alert Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -43,7 +43,7 @@
       "title": "Write Memory Usage Report Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -58,7 +58,7 @@
       "title": "Write CPU Core Count Check Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -73,7 +73,7 @@
       "title": "Write Uptime Telemetry Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -88,7 +88,7 @@
       "title": "Write Systemd Service Watchdog Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -103,7 +103,7 @@
       "title": "Write Safe Nginx Reload Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -118,7 +118,7 @@
       "title": "Write SSH Failed Login Auditor",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -133,7 +133,7 @@
       "title": "Write Open Port Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -148,7 +148,7 @@
       "title": "Write /etc Tarball Backup Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -163,7 +163,7 @@
       "title": "Write TLS Expiry Checker Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -178,7 +178,7 @@
       "title": "Write DNS Resolution Probe Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -193,7 +193,7 @@
       "title": "Write HTTP Health Endpoint Probe",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -208,7 +208,7 @@
       "title": "Write Account Enumeration Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -223,7 +223,7 @@
       "title": "Write Sudoers Policy Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -238,7 +238,7 @@
       "title": "Write Crontab Inventory Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "Write Installed Package Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -268,7 +268,7 @@
       "title": "Write Container Status Check Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -283,7 +283,7 @@
       "title": "Write Git Release Preflight Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -298,7 +298,7 @@
       "title": "Write Artifact SHA-256 Verifier",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -313,7 +313,7 @@
       "title": "Write Kernel Sysctl Snapshot Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -328,7 +328,7 @@
       "title": "Write LVM Volume Health Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -343,7 +343,7 @@
       "title": "Write Mountpoint Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -358,7 +358,7 @@
       "title": "Write Network Address Dump Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -373,7 +373,7 @@
       "title": "Write Routing Table Dump Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -388,7 +388,7 @@
       "title": "Write Firewall Snapshot Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -403,7 +403,7 @@
       "title": "Write Journal Error Collector Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -418,7 +418,7 @@
       "title": "Write Strict Bash Env Guard Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -433,7 +433,7 @@
       "title": "Write Secret File Permission Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -448,7 +448,7 @@
       "title": "Write Atomic Symlink Cutover Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -463,7 +463,7 @@
       "title": "Write Rollback Symlink Reader Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -485,7 +485,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d032",
@@ -499,7 +500,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d033",
@@ -513,7 +515,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d034",
@@ -527,7 +530,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d035",
@@ -541,7 +545,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d036",
@@ -555,7 +560,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d037",
@@ -569,7 +575,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d038",
@@ -583,7 +590,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d039",
@@ -597,7 +605,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d040",
@@ -611,7 +620,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d041",
@@ -625,7 +635,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d042",
@@ -639,7 +650,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d043",
@@ -653,7 +665,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d044",
@@ -667,7 +680,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d045",
@@ -681,7 +695,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d046",
@@ -695,7 +710,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d047",
@@ -709,7 +725,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d048",
@@ -723,7 +740,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d049",
@@ -737,7 +755,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d050",
@@ -751,7 +770,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d051",
@@ -765,7 +785,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d052",
@@ -779,7 +800,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d053",
@@ -793,7 +815,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d054",
@@ -807,7 +830,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d055",
@@ -821,7 +845,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d056",
@@ -835,7 +860,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d057",
@@ -849,7 +875,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d058",
@@ -863,7 +890,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d059",
@@ -877,7 +905,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d060",
@@ -891,7 +920,8 @@
           "label": "Bash Manual",
           "url": "https://www.gnu.org/software/bash/manual/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d061",
@@ -905,7 +935,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d062",
@@ -919,7 +950,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d063",
@@ -933,7 +965,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d064",
@@ -947,7 +980,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d065",
@@ -961,7 +995,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d066",
@@ -975,7 +1010,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d067",
@@ -989,7 +1025,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d068",
@@ -1003,7 +1040,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d069",
@@ -1017,7 +1055,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d070",
@@ -1031,7 +1070,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d071",
@@ -1045,7 +1085,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d072",
@@ -1059,7 +1100,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d073",
@@ -1073,7 +1115,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d074",
@@ -1087,7 +1130,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d075",
@@ -1101,7 +1145,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d076",
@@ -1115,7 +1160,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d077",
@@ -1129,7 +1175,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d078",
@@ -1143,7 +1190,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d079",
@@ -1157,7 +1205,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d080",
@@ -1171,7 +1220,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d081",
@@ -1185,7 +1235,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d082",
@@ -1199,7 +1250,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d083",
@@ -1213,7 +1265,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d084",
@@ -1227,7 +1280,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d085",
@@ -1241,7 +1295,8 @@
           "label": "Docker CLI",
           "url": "https://docs.docker.com/engine/reference/commandline/cli/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d086",
@@ -1255,7 +1310,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d087",
@@ -1269,7 +1325,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d088",
@@ -1283,7 +1340,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d089",
@@ -1297,7 +1355,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d090",
@@ -1311,7 +1370,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d091",
@@ -1325,7 +1385,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d092",
@@ -1339,7 +1400,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d093",
@@ -1353,7 +1415,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d094",
@@ -1367,7 +1430,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d095",
@@ -1381,7 +1445,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d096",
@@ -1395,7 +1460,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d097",
@@ -1409,7 +1475,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d098",
@@ -1423,7 +1490,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d099",
@@ -1437,7 +1505,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d100",
@@ -1451,7 +1520,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d101",
@@ -1465,7 +1535,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d102",
@@ -1479,7 +1550,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d103",
@@ -1493,7 +1565,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d104",
@@ -1507,7 +1580,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d105",
@@ -1521,7 +1595,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d106",
@@ -1535,7 +1610,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d107",
@@ -1549,7 +1625,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d108",
@@ -1563,7 +1640,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d109",
@@ -1577,7 +1655,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "d110",
@@ -1591,7 +1670,8 @@
           "label": "OpenSSL Docs",
           "url": "https://www.openssl.org/docs/"
         }
-      ]
+      ],
+      "points": 6
     }
   ]
 }

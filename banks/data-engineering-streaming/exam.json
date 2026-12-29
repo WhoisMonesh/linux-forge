@@ -29,7 +29,7 @@
       "title": "Airflow DAG Python: acct (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -44,7 +44,7 @@
       "title": "Airflow DAG Python: adm (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -59,7 +59,7 @@
       "title": "Airflow DAG Python: alert (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -74,7 +74,7 @@
       "title": "Airflow DAG Python: api (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -89,7 +89,7 @@
       "title": "Airflow DAG Python: app (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -104,7 +104,7 @@
       "title": "Airflow DAG Python: arch (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -119,7 +119,7 @@
       "title": "Airflow DAG Python: auth (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -134,7 +134,7 @@
       "title": "Airflow DAG Python: auto (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -149,7 +149,7 @@
       "title": "Airflow DAG Python: bak (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -164,7 +164,7 @@
       "title": "Airflow DAG Python: batch (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -179,7 +179,7 @@
       "title": "Airflow DAG Python: bill (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -194,7 +194,7 @@
       "title": "Airflow DAG Python: blob (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -209,7 +209,7 @@
       "title": "Airflow DAG Python: boot (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -224,7 +224,7 @@
       "title": "Airflow DAG Python: bus (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -239,7 +239,7 @@
       "title": "Airflow DAG Python: cache (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -254,7 +254,7 @@
       "title": "Airflow DAG Python: calc (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -269,7 +269,7 @@
       "title": "Airflow DAG Python: cart (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -284,7 +284,7 @@
       "title": "Airflow DAG Python: cdn (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -299,7 +299,7 @@
       "title": "Airflow DAG Python: cert (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -314,7 +314,7 @@
       "title": "Airflow DAG Python: chat (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -329,7 +329,7 @@
       "title": "Airflow DAG Python: ci (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -344,7 +344,7 @@
       "title": "Airflow DAG Python: cli (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -359,7 +359,7 @@
       "title": "Airflow DAG Python: cms (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -374,7 +374,7 @@
       "title": "Airflow DAG Python: core (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -389,7 +389,7 @@
       "title": "Airflow DAG Python: crm (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -404,7 +404,7 @@
       "title": "Airflow DAG Python: cron (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -419,7 +419,7 @@
       "title": "Airflow DAG Python: data (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -434,7 +434,7 @@
       "title": "Airflow DAG Python: db (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -449,7 +449,7 @@
       "title": "Airflow DAG Python: dns (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -464,7 +464,7 @@
       "title": "Airflow DAG Python: docs (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -479,7 +479,7 @@
       "title": "Airflow DAG Python: edge (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -494,7 +494,7 @@
       "title": "Airflow DAG Python: etl (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -509,7 +509,7 @@
       "title": "Airflow DAG Python: evt (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -524,7 +524,7 @@
       "title": "Airflow DAG Python: exp (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -539,7 +539,7 @@
       "title": "Airflow DAG Python: fed (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -554,7 +554,7 @@
       "title": "Airflow DAG Python: file (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -569,7 +569,7 @@
       "title": "Airflow DAG Python: fin (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -584,7 +584,7 @@
       "title": "Airflow DAG Python: flag (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -599,7 +599,7 @@
       "title": "Airflow DAG Python: flow (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -614,7 +614,7 @@
       "title": "Airflow DAG Python: form (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -629,7 +629,7 @@
       "title": "Airflow DAG Python: fw (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -644,7 +644,7 @@
       "title": "Airflow DAG Python: geo (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -659,7 +659,7 @@
       "title": "Airflow DAG Python: git (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -674,7 +674,7 @@
       "title": "Airflow DAG Python: gql (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -689,7 +689,7 @@
       "title": "Airflow DAG Python: grpc (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -704,7 +704,7 @@
       "title": "Airflow DAG Python: gw (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -719,7 +719,7 @@
       "title": "Airflow DAG Python: ha (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -734,7 +734,7 @@
       "title": "Airflow DAG Python: hook (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -749,7 +749,7 @@
       "title": "Airflow DAG Python: hr (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -764,7 +764,7 @@
       "title": "Airflow DAG Python: iam (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -779,7 +779,7 @@
       "title": "Airflow DAG Python: idx (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -794,7 +794,7 @@
       "title": "Airflow DAG Python: img (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "Airflow DAG Python: ing (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -824,7 +824,7 @@
       "title": "Airflow DAG Python: inv (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -839,7 +839,7 @@
       "title": "Airflow DAG Python: job (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -854,7 +854,7 @@
       "title": "Airflow DAG Python: key (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -869,7 +869,7 @@
       "title": "Airflow DAG Python: kiosk (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -884,7 +884,7 @@
       "title": "Airflow DAG Python: log (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -899,7 +899,7 @@
       "title": "Airflow DAG Python: mail (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -914,7 +914,7 @@
       "title": "Airflow DAG Python: map (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -929,7 +929,7 @@
       "title": "Airflow DAG Python: mesh (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -944,7 +944,7 @@
       "title": "Airflow DAG Python: meta (airflow)",
       "domain": "Airflow DAGs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -959,7 +959,7 @@
       "title": "Spark Submit Wrapper: acct (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -974,7 +974,7 @@
       "title": "Spark Submit Wrapper: adm (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -989,7 +989,7 @@
       "title": "Spark Submit Wrapper: alert (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1004,7 +1004,7 @@
       "title": "Spark Submit Wrapper: api (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1019,7 +1019,7 @@
       "title": "Spark Submit Wrapper: app (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1034,7 +1034,7 @@
       "title": "Spark Submit Wrapper: arch (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1049,7 +1049,7 @@
       "title": "Spark Submit Wrapper: auth (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1064,7 +1064,7 @@
       "title": "Spark Submit Wrapper: auto (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "Spark Submit Wrapper: bak (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1094,7 +1094,7 @@
       "title": "Spark Submit Wrapper: batch (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1109,7 +1109,7 @@
       "title": "Spark Submit Wrapper: bill (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1124,7 +1124,7 @@
       "title": "Spark Submit Wrapper: blob (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1139,7 +1139,7 @@
       "title": "Spark Submit Wrapper: boot (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1154,7 +1154,7 @@
       "title": "Spark Submit Wrapper: bus (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1169,7 +1169,7 @@
       "title": "Spark Submit Wrapper: cache (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1184,7 +1184,7 @@
       "title": "Spark Submit Wrapper: calc (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1199,7 +1199,7 @@
       "title": "Spark Submit Wrapper: cart (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1214,7 +1214,7 @@
       "title": "Spark Submit Wrapper: cdn (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1229,7 +1229,7 @@
       "title": "Spark Submit Wrapper: cert (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1244,7 +1244,7 @@
       "title": "Spark Submit Wrapper: chat (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1259,7 +1259,7 @@
       "title": "Spark Submit Wrapper: ci (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "Spark Submit Wrapper: cli (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1289,7 +1289,7 @@
       "title": "Spark Submit Wrapper: cms (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1304,7 +1304,7 @@
       "title": "Spark Submit Wrapper: core (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1319,7 +1319,7 @@
       "title": "Spark Submit Wrapper: crm (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1334,7 +1334,7 @@
       "title": "Spark Submit Wrapper: cron (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1349,7 +1349,7 @@
       "title": "Spark Submit Wrapper: data (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1364,7 +1364,7 @@
       "title": "Spark Submit Wrapper: db (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1379,7 +1379,7 @@
       "title": "Spark Submit Wrapper: dns (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1394,7 +1394,7 @@
       "title": "Spark Submit Wrapper: docs (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1409,7 +1409,7 @@
       "title": "Spark Submit Wrapper: edge (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1424,7 +1424,7 @@
       "title": "Spark Submit Wrapper: etl (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1439,7 +1439,7 @@
       "title": "Spark Submit Wrapper: evt (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1454,7 +1454,7 @@
       "title": "Spark Submit Wrapper: exp (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1469,7 +1469,7 @@
       "title": "Spark Submit Wrapper: fed (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1484,7 +1484,7 @@
       "title": "Spark Submit Wrapper: file (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1499,7 +1499,7 @@
       "title": "Spark Submit Wrapper: fin (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1514,7 +1514,7 @@
       "title": "Spark Submit Wrapper: flag (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1529,7 +1529,7 @@
       "title": "Spark Submit Wrapper: flow (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1544,7 +1544,7 @@
       "title": "Spark Submit Wrapper: form (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1559,7 +1559,7 @@
       "title": "Spark Submit Wrapper: fw (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1574,7 +1574,7 @@
       "title": "Spark Submit Wrapper: geo (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1589,7 +1589,7 @@
       "title": "Spark Submit Wrapper: git (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1604,7 +1604,7 @@
       "title": "Spark Submit Wrapper: gql (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1619,7 +1619,7 @@
       "title": "Spark Submit Wrapper: grpc (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1634,7 +1634,7 @@
       "title": "Spark Submit Wrapper: gw (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1649,7 +1649,7 @@
       "title": "Spark Submit Wrapper: ha (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1664,7 +1664,7 @@
       "title": "Spark Submit Wrapper: hook (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1679,7 +1679,7 @@
       "title": "Spark Submit Wrapper: hr (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1694,7 +1694,7 @@
       "title": "Spark Submit Wrapper: iam (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1709,7 +1709,7 @@
       "title": "Spark Submit Wrapper: idx (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1724,7 +1724,7 @@
       "title": "Spark Submit Wrapper: img (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1739,7 +1739,7 @@
       "title": "Spark Submit Wrapper: ing (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1754,7 +1754,7 @@
       "title": "Spark Submit Wrapper: inv (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1769,7 +1769,7 @@
       "title": "Spark Submit Wrapper: job (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1784,7 +1784,7 @@
       "title": "Spark Submit Wrapper: key (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1799,7 +1799,7 @@
       "title": "Spark Submit Wrapper: kiosk (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "Spark Submit Wrapper: log (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1829,7 +1829,7 @@
       "title": "Spark Submit Wrapper: mail (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1844,7 +1844,7 @@
       "title": "Spark Submit Wrapper: map (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1859,7 +1859,7 @@
       "title": "Spark Submit Wrapper: mesh (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1874,7 +1874,7 @@
       "title": "Spark Submit Wrapper: meta (spark)",
       "domain": "Apache Spark",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1889,7 +1889,7 @@
       "title": "dbt Analytics SQL Model: acct (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1904,7 +1904,7 @@
       "title": "dbt Analytics SQL Model: adm (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1919,7 +1919,7 @@
       "title": "dbt Analytics SQL Model: alert (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1934,7 +1934,7 @@
       "title": "dbt Analytics SQL Model: api (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1949,7 +1949,7 @@
       "title": "dbt Analytics SQL Model: app (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1964,7 +1964,7 @@
       "title": "dbt Analytics SQL Model: arch (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1979,7 +1979,7 @@
       "title": "dbt Analytics SQL Model: auth (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1994,7 +1994,7 @@
       "title": "dbt Analytics SQL Model: auto (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "dbt Analytics SQL Model: bak (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2024,7 +2024,7 @@
       "title": "dbt Analytics SQL Model: batch (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2039,7 +2039,7 @@
       "title": "dbt Analytics SQL Model: bill (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2054,7 +2054,7 @@
       "title": "dbt Analytics SQL Model: blob (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2069,7 +2069,7 @@
       "title": "dbt Analytics SQL Model: boot (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2084,7 +2084,7 @@
       "title": "dbt Analytics SQL Model: bus (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2099,7 +2099,7 @@
       "title": "dbt Analytics SQL Model: cache (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2114,7 +2114,7 @@
       "title": "dbt Analytics SQL Model: calc (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2129,7 +2129,7 @@
       "title": "dbt Analytics SQL Model: cart (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2144,7 +2144,7 @@
       "title": "dbt Analytics SQL Model: cdn (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2159,7 +2159,7 @@
       "title": "dbt Analytics SQL Model: cert (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2174,7 +2174,7 @@
       "title": "dbt Analytics SQL Model: chat (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2189,7 +2189,7 @@
       "title": "dbt Analytics SQL Model: ci (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2204,7 +2204,7 @@
       "title": "dbt Analytics SQL Model: cli (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2219,7 +2219,7 @@
       "title": "dbt Analytics SQL Model: cms (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2234,7 +2234,7 @@
       "title": "dbt Analytics SQL Model: core (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2249,7 +2249,7 @@
       "title": "dbt Analytics SQL Model: crm (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2264,7 +2264,7 @@
       "title": "dbt Analytics SQL Model: cron (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2279,7 +2279,7 @@
       "title": "dbt Analytics SQL Model: data (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2294,7 +2294,7 @@
       "title": "dbt Analytics SQL Model: db (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2309,7 +2309,7 @@
       "title": "dbt Analytics SQL Model: dns (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2324,7 +2324,7 @@
       "title": "dbt Analytics SQL Model: docs (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2339,7 +2339,7 @@
       "title": "dbt Analytics SQL Model: edge (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2354,7 +2354,7 @@
       "title": "dbt Analytics SQL Model: etl (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2369,7 +2369,7 @@
       "title": "dbt Analytics SQL Model: evt (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2384,7 +2384,7 @@
       "title": "dbt Analytics SQL Model: exp (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2399,7 +2399,7 @@
       "title": "dbt Analytics SQL Model: fed (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2414,7 +2414,7 @@
       "title": "dbt Analytics SQL Model: file (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2429,7 +2429,7 @@
       "title": "dbt Analytics SQL Model: fin (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2444,7 +2444,7 @@
       "title": "dbt Analytics SQL Model: flag (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2459,7 +2459,7 @@
       "title": "dbt Analytics SQL Model: flow (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2474,7 +2474,7 @@
       "title": "dbt Analytics SQL Model: form (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2489,7 +2489,7 @@
       "title": "dbt Analytics SQL Model: fw (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2504,7 +2504,7 @@
       "title": "dbt Analytics SQL Model: geo (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
       "title": "dbt Analytics SQL Model: git (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2534,7 +2534,7 @@
       "title": "dbt Analytics SQL Model: gql (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "dbt Analytics SQL Model: grpc (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2564,7 +2564,7 @@
       "title": "dbt Analytics SQL Model: gw (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2579,7 +2579,7 @@
       "title": "dbt Analytics SQL Model: ha (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2594,7 +2594,7 @@
       "title": "dbt Analytics SQL Model: hook (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2609,7 +2609,7 @@
       "title": "dbt Analytics SQL Model: hr (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2624,7 +2624,7 @@
       "title": "dbt Analytics SQL Model: iam (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2639,7 +2639,7 @@
       "title": "dbt Analytics SQL Model: idx (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2654,7 +2654,7 @@
       "title": "dbt Analytics SQL Model: img (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2669,7 +2669,7 @@
       "title": "dbt Analytics SQL Model: ing (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2684,7 +2684,7 @@
       "title": "dbt Analytics SQL Model: inv (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2699,7 +2699,7 @@
       "title": "dbt Analytics SQL Model: job (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2714,7 +2714,7 @@
       "title": "dbt Analytics SQL Model: key (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2729,7 +2729,7 @@
       "title": "dbt Analytics SQL Model: kiosk (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "dbt Analytics SQL Model: log (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2759,7 +2759,7 @@
       "title": "dbt Analytics SQL Model: mail (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2774,7 +2774,7 @@
       "title": "dbt Analytics SQL Model: map (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2789,7 +2789,7 @@
       "title": "dbt Analytics SQL Model: mesh (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2804,7 +2804,7 @@
       "title": "dbt Analytics SQL Model: meta (dbt)",
       "domain": "dbt Models",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2819,7 +2819,7 @@
       "title": "ClickHouse Table DDL: acct (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2834,7 +2834,7 @@
       "title": "ClickHouse Table DDL: adm (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2849,7 +2849,7 @@
       "title": "ClickHouse Table DDL: alert (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2864,7 +2864,7 @@
       "title": "ClickHouse Table DDL: api (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2879,7 +2879,7 @@
       "title": "ClickHouse Table DDL: app (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2894,7 +2894,7 @@
       "title": "ClickHouse Table DDL: arch (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2909,7 +2909,7 @@
       "title": "ClickHouse Table DDL: auth (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2924,7 +2924,7 @@
       "title": "ClickHouse Table DDL: auto (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2939,7 +2939,7 @@
       "title": "ClickHouse Table DDL: bak (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2954,7 +2954,7 @@
       "title": "ClickHouse Table DDL: batch (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2969,7 +2969,7 @@
       "title": "ClickHouse Table DDL: bill (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2984,7 +2984,7 @@
       "title": "ClickHouse Table DDL: blob (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2999,7 +2999,7 @@
       "title": "ClickHouse Table DDL: boot (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3014,7 +3014,7 @@
       "title": "ClickHouse Table DDL: bus (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3029,7 +3029,7 @@
       "title": "ClickHouse Table DDL: cache (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3044,7 +3044,7 @@
       "title": "ClickHouse Table DDL: calc (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3059,7 +3059,7 @@
       "title": "ClickHouse Table DDL: cart (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3074,7 +3074,7 @@
       "title": "ClickHouse Table DDL: cdn (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3089,7 +3089,7 @@
       "title": "ClickHouse Table DDL: cert (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3104,7 +3104,7 @@
       "title": "ClickHouse Table DDL: chat (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3119,7 +3119,7 @@
       "title": "ClickHouse Table DDL: ci (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3134,7 +3134,7 @@
       "title": "ClickHouse Table DDL: cli (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3149,7 +3149,7 @@
       "title": "ClickHouse Table DDL: cms (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3164,7 +3164,7 @@
       "title": "ClickHouse Table DDL: core (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3179,7 +3179,7 @@
       "title": "ClickHouse Table DDL: crm (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3194,7 +3194,7 @@
       "title": "ClickHouse Table DDL: cron (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3209,7 +3209,7 @@
       "title": "ClickHouse Table DDL: data (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3224,7 +3224,7 @@
       "title": "ClickHouse Table DDL: db (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3239,7 +3239,7 @@
       "title": "ClickHouse Table DDL: dns (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3254,7 +3254,7 @@
       "title": "ClickHouse Table DDL: docs (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3269,7 +3269,7 @@
       "title": "ClickHouse Table DDL: edge (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3284,7 +3284,7 @@
       "title": "ClickHouse Table DDL: etl (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3299,7 +3299,7 @@
       "title": "ClickHouse Table DDL: evt (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3314,7 +3314,7 @@
       "title": "ClickHouse Table DDL: exp (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3329,7 +3329,7 @@
       "title": "ClickHouse Table DDL: fed (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3344,7 +3344,7 @@
       "title": "ClickHouse Table DDL: file (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3359,7 +3359,7 @@
       "title": "ClickHouse Table DDL: fin (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3374,7 +3374,7 @@
       "title": "ClickHouse Table DDL: flag (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3389,7 +3389,7 @@
       "title": "ClickHouse Table DDL: flow (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3404,7 +3404,7 @@
       "title": "ClickHouse Table DDL: form (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3419,7 +3419,7 @@
       "title": "ClickHouse Table DDL: fw (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3434,7 +3434,7 @@
       "title": "ClickHouse Table DDL: geo (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3449,7 +3449,7 @@
       "title": "ClickHouse Table DDL: git (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3464,7 +3464,7 @@
       "title": "ClickHouse Table DDL: gql (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3479,7 +3479,7 @@
       "title": "ClickHouse Table DDL: grpc (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3494,7 +3494,7 @@
       "title": "ClickHouse Table DDL: gw (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3509,7 +3509,7 @@
       "title": "ClickHouse Table DDL: ha (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3524,7 +3524,7 @@
       "title": "ClickHouse Table DDL: hook (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3539,7 +3539,7 @@
       "title": "ClickHouse Table DDL: hr (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3554,7 +3554,7 @@
       "title": "ClickHouse Table DDL: iam (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3569,7 +3569,7 @@
       "title": "ClickHouse Table DDL: idx (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3584,7 +3584,7 @@
       "title": "ClickHouse Table DDL: img (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3599,7 +3599,7 @@
       "title": "ClickHouse Table DDL: ing (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3614,7 +3614,7 @@
       "title": "ClickHouse Table DDL: inv (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3629,7 +3629,7 @@
       "title": "ClickHouse Table DDL: job (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3644,7 +3644,7 @@
       "title": "ClickHouse Table DDL: key (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3659,7 +3659,7 @@
       "title": "ClickHouse Table DDL: kiosk (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3674,7 +3674,7 @@
       "title": "ClickHouse Table DDL: log (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3689,7 +3689,7 @@
       "title": "ClickHouse Table DDL: mail (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3704,7 +3704,7 @@
       "title": "ClickHouse Table DDL: map (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3719,7 +3719,7 @@
       "title": "ClickHouse Table DDL: mesh (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3734,7 +3734,7 @@
       "title": "ClickHouse Table DDL: meta (ch)",
       "domain": "ClickHouse",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3749,7 +3749,7 @@
       "title": "Debezium Connector JSON: acct (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3764,7 +3764,7 @@
       "title": "Debezium Connector JSON: adm (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3779,7 +3779,7 @@
       "title": "Debezium Connector JSON: alert (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3794,7 +3794,7 @@
       "title": "Debezium Connector JSON: api (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3809,7 +3809,7 @@
       "title": "Debezium Connector JSON: app (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3824,7 +3824,7 @@
       "title": "Debezium Connector JSON: arch (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3839,7 +3839,7 @@
       "title": "Debezium Connector JSON: auth (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3854,7 +3854,7 @@
       "title": "Debezium Connector JSON: auto (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3869,7 +3869,7 @@
       "title": "Debezium Connector JSON: bak (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3884,7 +3884,7 @@
       "title": "Debezium Connector JSON: batch (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3899,7 +3899,7 @@
       "title": "Debezium Connector JSON: bill (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3914,7 +3914,7 @@
       "title": "Debezium Connector JSON: blob (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3929,7 +3929,7 @@
       "title": "Debezium Connector JSON: boot (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3944,7 +3944,7 @@
       "title": "Debezium Connector JSON: bus (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3959,7 +3959,7 @@
       "title": "Debezium Connector JSON: cache (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3974,7 +3974,7 @@
       "title": "Debezium Connector JSON: calc (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3989,7 +3989,7 @@
       "title": "Debezium Connector JSON: cart (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4004,7 +4004,7 @@
       "title": "Debezium Connector JSON: cdn (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4019,7 +4019,7 @@
       "title": "Debezium Connector JSON: cert (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4034,7 +4034,7 @@
       "title": "Debezium Connector JSON: chat (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4049,7 +4049,7 @@
       "title": "Debezium Connector JSON: ci (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4064,7 +4064,7 @@
       "title": "Debezium Connector JSON: cli (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4079,7 +4079,7 @@
       "title": "Debezium Connector JSON: cms (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4094,7 +4094,7 @@
       "title": "Debezium Connector JSON: core (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4109,7 +4109,7 @@
       "title": "Debezium Connector JSON: crm (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4124,7 +4124,7 @@
       "title": "Debezium Connector JSON: cron (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4139,7 +4139,7 @@
       "title": "Debezium Connector JSON: data (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4154,7 +4154,7 @@
       "title": "Debezium Connector JSON: db (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4169,7 +4169,7 @@
       "title": "Debezium Connector JSON: dns (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4184,7 +4184,7 @@
       "title": "Debezium Connector JSON: docs (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4199,7 +4199,7 @@
       "title": "Debezium Connector JSON: edge (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4214,7 +4214,7 @@
       "title": "Debezium Connector JSON: etl (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4229,7 +4229,7 @@
       "title": "Debezium Connector JSON: evt (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4244,7 +4244,7 @@
       "title": "Debezium Connector JSON: exp (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4259,7 +4259,7 @@
       "title": "Debezium Connector JSON: fed (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4274,7 +4274,7 @@
       "title": "Debezium Connector JSON: file (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4289,7 +4289,7 @@
       "title": "Debezium Connector JSON: fin (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4304,7 +4304,7 @@
       "title": "Debezium Connector JSON: flag (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4319,7 +4319,7 @@
       "title": "Debezium Connector JSON: flow (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4334,7 +4334,7 @@
       "title": "Debezium Connector JSON: form (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4349,7 +4349,7 @@
       "title": "Debezium Connector JSON: fw (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4364,7 +4364,7 @@
       "title": "Debezium Connector JSON: geo (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4379,7 +4379,7 @@
       "title": "Debezium Connector JSON: git (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4394,7 +4394,7 @@
       "title": "Debezium Connector JSON: gql (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4409,7 +4409,7 @@
       "title": "Debezium Connector JSON: grpc (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4424,7 +4424,7 @@
       "title": "Debezium Connector JSON: gw (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4439,7 +4439,7 @@
       "title": "Debezium Connector JSON: ha (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4454,7 +4454,7 @@
       "title": "Debezium Connector JSON: hook (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4469,7 +4469,7 @@
       "title": "Debezium Connector JSON: hr (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4484,7 +4484,7 @@
       "title": "Debezium Connector JSON: iam (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4499,7 +4499,7 @@
       "title": "Debezium Connector JSON: idx (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4514,7 +4514,7 @@
       "title": "Debezium Connector JSON: img (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4529,7 +4529,7 @@
       "title": "Debezium Connector JSON: ing (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4544,7 +4544,7 @@
       "title": "Debezium Connector JSON: inv (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4559,7 +4559,7 @@
       "title": "Debezium Connector JSON: job (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4574,7 +4574,7 @@
       "title": "Debezium Connector JSON: key (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4589,7 +4589,7 @@
       "title": "Debezium Connector JSON: kiosk (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4604,7 +4604,7 @@
       "title": "Debezium Connector JSON: log (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4619,7 +4619,7 @@
       "title": "Debezium Connector JSON: mail (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4634,7 +4634,7 @@
       "title": "Debezium Connector JSON: map (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4649,7 +4649,7 @@
       "title": "Debezium Connector JSON: mesh (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4664,7 +4664,7 @@
       "title": "Debezium Connector JSON: meta (cdc)",
       "domain": "Debezium CDC",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
