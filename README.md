@@ -10,21 +10,25 @@
 
 <p align="center">
   <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/WhoisMonesh/linux-forge/ci.yml?branch=main&style=flat-square&label=CI" />
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.5.0-10b981?style=flat-square" />
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.6.0-10b981?style=flat-square" />
   <img alt="WASM Nightly" src="https://img.shields.io/badge/WASM%20Nightly-dev%20branch-a78bfa?style=flat-square" />
-  <img alt="Tasks" src="https://img.shields.io/badge/tasks-7%2C222%20(7%2C082%20labs%20%2B%20140%20MCQs)-10b981?style=flat-square" />
-  <img alt="Tracks" src="https://img.shields.io/badge/tracks-30-06b6d4?style=flat-square" />
+  <img alt="Tasks" src="https://img.shields.io/badge/tasks-7%2C232%20(7%2C092%20labs%20%2B%20140%20MCQs)-10b981?style=flat-square" />
+  <img alt="Tracks" src="https://img.shields.io/badge/tracks-31-06b6d4?style=flat-square" />
   <img alt="Go stdlib" src="https://img.shields.io/badge/Go-zero%20external%20deps-00ADD8?style=flat-square&logo=go&logoColor=white" />
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-slate?style=flat-square" />
 </p>
 
 > **Try Zero-Install Browser WASM Nightly (`dev` branch):**  
-> Enable GitHub Pages (Source: GitHub Actions) on `WhoisMonesh/linux-forge` to launch pure-browser mode at `https://whoismonesh.github.io/linux-forge/` — no Docker, Go, or Node required!
+> Open https://whoismonesh.github.io/linux-forge/ to run pure-browser mode with live virtual root shell, `docker`, `jq`, `yq`, Edit/Diff modal, 3-tier hints, SRS, and Topology/Chaos drills — zero install required!
 
 ## Highlights
 
-- **7,222 completely unique tasks across 30 tracks:** **7,082** hands-on labs (**6,853** with full pre-staged multi-section configs + **229** live CLI labs) + **140** scenario MCQs. Zero duplicates, zero heredocs (`<<EOF`) in any solution, 100% `**Root cause & fix:**` explanations.
-- **Real scenario-based grading & anti-stub protection:** `absent: true`, `minLines`, and structural syntax checks ensure faulty state is removed, target config is present, and full configs aren't wiped to 1-line stubs.
+- **7,232 completely unique tasks across 31 tracks:** **7,092** hands-on labs (**6,863** with full pre-staged multi-section configs + **229** live CLI labs, including **10 Capstone SEV-1 Multi-Fault Outage scenarios**) + **140** scenario MCQs. Zero duplicates, zero heredocs (`<<EOF`), 100% **Root cause & fix:** explanations, 100% **3-tier progressive hints**.
+- **29 typed & behavioral check kinds:** `regex_match`, `json_key`, `yaml_key`, `ini_value`, `systemd_directive`, `command_exit`, `tcp_listen`, `http_status`, `absent`, `minLines`, plus classic Linux user/perm/ACL/LVM/UFW/systemd/container checks — **1,197** labs upgraded off brittle substrings.
+- **Deep seeded `{{.param}}` templates:** **110** flagship labs randomize hosts, environments, tickets, owners, and graded IPs per 6-hex-char seed.
+- **In-browser File Editor & Live Unified Diff (`FileEditorModal`):** `View | Edit | Diff vs Initial`, `Save & Re-check`, baseline sync on reset, and live `Δ N changed` pill.
+- **Skill Trees, Spaced Repetition (SRS) & Multi-Node Topology:** 7 interactive roadmaps with completion rings, `1d → 3d → 7d → 14d → 30d` SRS review queue, live SVG topology graph + 5 chaos fault drills, downloadable `linux-forge-certificate.svg`, and a real 4-container mesh (`./lf topology-up` using `deploy/topology/`).
+- **CI, Release & Smoke Verification:** `ci.yml` runs strict schema/weight/regex/3-tier-hint validation, full 3-phase E2E grading across all 7,092 labs, `scripts/smoke_check.py`, and code-split Vite UI (`index` chunk `~76 kB`). `release.yml` cross-compiles 5-target release binaries + `SHA256SUMS.txt`.
 - **Strict answer-key separation:** `runtime/` (`question.md`, `setup.sh`) vs. `private/` (`checks.json`, `hints.md`, `solution.md`). `private/` is never mounted inside candidate containers.
 - **Retry Failed Tasks (fresh seed, fresh names):** One-click **`Retry Failed (N) · Fresh Names`** on Results and **`Retry (N)`** in Attempt History with a fresh-seed guarantee loop and **`retry · fresh names`** header pill.
 - **Progress records ALL modes:** **Training**, **Mastery**, and **Exam** attempts are saved locally in `history.json` (always marshals as `[]`, never `null`), with inline SVG score trend chart, pass streak, weakest-track recommendations, and Export / Import JSON.

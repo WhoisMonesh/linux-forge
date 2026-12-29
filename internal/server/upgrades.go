@@ -7,6 +7,11 @@ import (
 	"time"
 )
 
+func (s *Server) handleSystemDiffSummary(w http.ResponseWriter, _ *http.Request) {
+	changed := s.sandbox.ChangedFiles()
+	writeJSON(w, http.StatusOK, map[string]any{"count": len(changed), "files": changed})
+}
+
 func (s *Server) handleSystemFileDiff(w http.ResponseWriter, r *http.Request) {
 	p := strings.TrimSpace(r.URL.Query().Get("path"))
 	if p == "" || !strings.HasPrefix(p, "/") || strings.Contains(p, "..") {
@@ -90,7 +95,7 @@ var defaultRoadmaps = []roadmapTrack{
 	{ID: "cloud-k8s", Title: "Containers, Kubernetes & Cloud", Level: "Intermediate–Adv", Hours: 32, Banks: []string{"containers-k8s-ops", "kubernetes-troubleshooting", "cloud-aws-gcp-azure", "service-mesh-api-gw"}, Requires: []string{"core-linux"}},
 	{ID: "sec-iam", Title: "Security Hardening, IAM & DevSecOps", Level: "Advanced", Hours: 26, Banks: []string{"security-hardening", "security-compliance-devsecops", "iam-ldap-sso"}, Requires: []string{"core-linux"}},
 	{ID: "net-storage", Title: "Networking, VPN/DNS, DB & Storage DR", Level: "Advanced", Hours: 28, Banks: []string{"networking-vpn-dns", "databases-messaging", "storage-backup-dr", "edge-cdn-mail-voip"}, Requires: []string{"core-linux"}},
-	{ID: "sre-platform", Title: "SRE, CI/CD, Data & Platform Eng", Level: "Senior / Staff", Hours: 30, Banks: []string{"devops-sre", "observability-cicd", "cicd-gitops-advanced", "sre-chaos-reliability", "data-engineering-streaming", "finops-platform-idp", "rhel-systemd-advanced"}, Requires: []string{"iac-auto", "cloud-k8s"}},
+	{ID: "sre-platform", Title: "SRE, CI/CD, Data & Platform Eng", Level: "Senior / Staff", Hours: 34, Banks: []string{"capstone-incidents", "devops-sre", "observability-cicd", "cicd-gitops-advanced", "sre-chaos-reliability", "data-engineering-streaming", "finops-platform-idp", "rhel-systemd-advanced"}, Requires: []string{"iac-auto", "cloud-k8s"}},
 }
 
 func (s *Server) handleRoadmaps(w http.ResponseWriter, _ *http.Request) {

@@ -229,6 +229,7 @@ export const api = {
   systemFiles: () => req<{ files: LabFileInfo[] }>("/api/system/files"),
   systemFile: (path: string) => req<{ path: string; lines: number; content: string }>(`/api/system/file?path=${encodeURIComponent(path)}`),
   systemFileDiff: (path: string) => req<{ path: string; changed: boolean; diff: string }>(`/api/system/file/diff?path=${encodeURIComponent(path)}`),
+  systemDiffSummary: () => req<{ count: number; files: { path: string; added: number; removed: number }[] }>("/api/system/diff-summary"),
   systemFileSave: (path: string, content: string) =>
     req<{ ok: boolean; path: string; lines: number }>("/api/system/file", { method: "PUT", body: JSON.stringify({ path, content }) }),
   srsDue: () => req<{ items: SRSItem[] }>("/api/srs/due"),

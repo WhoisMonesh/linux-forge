@@ -1,0 +1,35 @@
+[
+  {
+    "id": "heap_ok",
+    "desc": "JVM heap set to -Xmx2048m",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/tomcat/bin/setenv.sh",
+    "contains": "-Xmx2048m"
+  },
+  {
+    "id": "setenv_exec",
+    "desc": "setenv.sh is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/opt/tomcat/bin/setenv.sh"
+  },
+  {
+    "id": "connector_ok",
+    "desc": "Tomcat HTTP Connector on port 8080",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/opt/tomcat/conf/server.xml",
+    "regex": "port=\"8080\""
+  },
+  {
+    "id": "restart_ok",
+    "desc": "systemd Restart=always configured",
+    "kind": "systemd_directive",
+    "points": 4,
+    "path": "/etc/systemd/system/tomcat-app.service",
+    "section": "Service",
+    "key": "Restart",
+    "equals": "always"
+  }
+]

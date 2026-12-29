@@ -155,6 +155,7 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("GET /api/system/files", s.handleSystemFiles)
 	s.mux.HandleFunc("GET /api/system/file", s.handleSystemFile)
 	s.mux.HandleFunc("GET /api/system/file/diff", s.handleSystemFileDiff)
+	s.mux.HandleFunc("GET /api/system/diff-summary", s.handleSystemDiffSummary)
 	s.mux.HandleFunc("PUT /api/system/file", s.handleSystemFileSave)
 	s.mux.HandleFunc("GET /api/srs/due", s.handleSRSDue)
 	s.mux.HandleFunc("GET /api/roadmaps", s.handleRoadmaps)
@@ -585,7 +586,9 @@ func (s *Server) handleResetOne(w http.ResponseWriter, r *http.Request) {
 	qid := r.PathValue("id")
 	b := s.banks[snap.BankID]
 	if script, has, err := b.ReadSetupScript(qid, snap.Params[qid]); err == nil && has {
+		before := s.sandbox.SnapshotCurrentMap()
 		_, errOut, code := s.sandbox.RunAsRoot(script)
+		s.sandbox.RefreshBaselineAfterReset(before)
 		writeJSON(w, http.StatusOK, map[string]any{"ok": code == 0, "stderr": errOut})
 		return
 	}
@@ -696,6 +699,7 @@ func (s *Server) handleSystemReset(w http.ResponseWriter, _ *http.Request) {
 				s.sandbox.RunAsRoot(script)
 			}
 		}
+		s.sandbox.SnapshotBaseline()
 	}
 	writeJSON(w, http.StatusOK, map[string]any{"ok": true})
 }

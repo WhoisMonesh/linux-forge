@@ -1,0 +1,28 @@
+[
+  {
+    "id": "prom_int",
+    "desc": "Prometheus scrape_interval is 15s",
+    "kind": "yaml_key",
+    "points": 4,
+    "path": "/opt/monitoring/prometheus.yml",
+    "key": "global.scrape_interval",
+    "equals": "15s"
+  },
+  {
+    "id": "alert_for",
+    "desc": "Alert for duration is 5m",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/opt/monitoring/alerts.yml",
+    "regex": "for:\\s*5m"
+  },
+  {
+    "id": "am_recv",
+    "desc": "Alertmanager receiver is pagerduty-prod",
+    "kind": "json_key",
+    "points": 4,
+    "path": "/opt/monitoring/alertmanager.json",
+    "key": "receiver",
+    "equals": "pagerduty-prod"
+  }
+]

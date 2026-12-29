@@ -120,12 +120,35 @@ def main() -> int:
                                     errs.append(f"{full_id}: check {c.get('id')} points must be > 0")
                                 if "minLines" in c and int(c["minLines"]) <= 0:
                                     errs.append(f"{full_id}: check {c.get('id')} minLines must be > 0")
+                                kind = c.get("kind", "")
+                                if kind == "regex_match":
+                                    if not c.get("regex"):
+                                        errs.append(f"{full_id}: regex_match missing regex")
+                                    else:
+                                        try:
+                                            re.compile(c["regex"])
+                                        except re.error as re_err:
+                                            errs.append(f"{full_id}: invalid regex {c['regex']!r}: {re_err}")
+                                elif kind in ("json_key", "yaml_key", "ini_value", "systemd_directive"):
+                                    if not c.get("path") or not c.get("key"):
+                                        errs.append(f"{full_id}: {kind} requires path and key")
+                                elif kind == "tcp_listen" and int(c.get("port", 0)) <= 0:
+                                    errs.append(f"{full_id}: tcp_listen requires port > 0")
+                                elif kind == "command_exit" and not c.get("command"):
+                                    errs.append(f"{full_id}: command_exit requires command")
+                            checks_sum = sum(int(c.get("points", 0)) for c in checks)
+                            if int(q.get("weight", 0)) != checks_sum:
+                                errs.append(f"{full_id}: exam.json weight ({q.get('weight')}) != checks sum ({checks_sum})")
                     except Exception as e:
                         errs.append(f"{full_id}: invalid checks.json: {e}")
 
                 hfile = bdir / "private" / qid / "hints.md"
                 if not hfile.exists() or not hfile.read_text().strip():
                     errs.append(f"{full_id}: missing or empty private/hints.md")
+                else:
+                    tiers = [p.strip() for p in re.split(r"\n---\n", hfile.read_text().replace("\r\n", "\n")) if p.strip()]
+                    if len(tiers) < 3:
+                        errs.append(f"{full_id}: hints.md must have 3 progressive tiers separated by '---' (found {len(tiers)})")
 
                 m = BASH_RE.search(sol_text)
                 if not m or not m.group(1).strip():

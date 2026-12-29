@@ -1,0 +1,37 @@
+[
+  {
+    "id": "script_x",
+    "desc": "Backup script executable",
+    "kind": "file_executable",
+    "points": 3,
+    "path": "/usr/local/bin/nightly-backup.sh"
+  },
+  {
+    "id": "timer_ok",
+    "desc": "OnCalendar=daily",
+    "kind": "systemd_directive",
+    "points": 4,
+    "path": "/etc/systemd/system/nightly-backup.timer",
+    "section": "Timer",
+    "key": "OnCalendar",
+    "equals": "daily"
+  },
+  {
+    "id": "json_en",
+    "desc": "config.json enabled=true",
+    "kind": "json_key",
+    "points": 4,
+    "path": "/opt/backup/config.json",
+    "key": "enabled",
+    "equals": "true"
+  },
+  {
+    "id": "json_ret",
+    "desc": "config.json retentionDays=30",
+    "kind": "json_key",
+    "points": 4,
+    "path": "/opt/backup/config.json",
+    "key": "retentionDays",
+    "equals": "30"
+  }
+]

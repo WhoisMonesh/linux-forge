@@ -266,12 +266,37 @@ case "$cmd" in
       echo "k3s is not running yet. Start with './lf k3s-up' (requires OrbStack/Docker/Podman)."
     fi
     ;;
+  topology-up)
+    if command -v docker >/dev/null 2>&1; then
+      docker compose -f deploy/topology/docker-compose.yml up -d
+    elif command -v podman >/dev/null 2>&1; then
+      podman compose -f deploy/topology/docker-compose.yml up -d
+    else
+      echo "No docker/podman found. Install OrbStack/Docker/Podman to run multi-node topology."
+      exit 1
+    fi
+    ;;
+  topology-down)
+    if command -v docker >/dev/null 2>&1; then
+      docker compose -f deploy/topology/docker-compose.yml down -v --remove-orphans || true
+    fi
+    if command -v podman >/dev/null 2>&1; then
+      podman compose -f deploy/topology/docker-compose.yml down -v --remove-orphans 2>/dev/null || true
+    fi
+    ;;
+  topology-status)
+    if command -v docker >/dev/null 2>&1; then
+      docker compose -f deploy/topology/docker-compose.yml ps
+    elif command -v podman >/dev/null 2>&1; then
+      podman compose -f deploy/topology/docker-compose.yml ps
+    fi
+    ;;
   reset-state)
     rm -rf .data
     echo "Cleared .data sandbox and history state"
     ;;
   *)
-    echo "usage: ./lf {doctor|validate|test|build|up|dev [--profile sandbox|docker|lite|apple] [--test-ota]|update [--check|--profile lite|apple|full|--branch main|dev]|docker-up|docker-down|docker-reset|lab-shell [id]|k3s-up|k3s-down|k3s-status|reset-state}"
+    echo "usage: ./lf {doctor|validate|test|build|up|dev [--profile sandbox|docker|lite|apple] [--test-ota]|update [--check|--profile lite|apple|full|--branch main|dev]|docker-up|docker-down|docker-reset|lab-shell [id]|k3s-up|k3s-down|k3s-status|topology-up|topology-down|topology-status|reset-state}"
     exit 1
     ;;
 esac

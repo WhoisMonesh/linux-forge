@@ -51,8 +51,8 @@ func TestAllLabsThreePhaseAndAlternateSeed(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(catalog) != 30 {
-		t.Fatalf("expected 30 banks, got %d", len(catalog))
+	if len(catalog) != 31 {
+		t.Fatalf("expected 31 banks, got %d", len(catalog))
 	}
 
 	totalHandsOn := 0

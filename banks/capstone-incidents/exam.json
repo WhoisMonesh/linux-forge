@@ -1,0 +1,517 @@
+{
+  "id": "capstone-incidents",
+  "title": "Capstone SEV-1 Multi-Fault Outages",
+  "certification": "CAPSTONE",
+  "track": "SRE / Capstone",
+  "level": "advanced",
+  "description": "10 chained multi-file, multi-fault SEV-1 production outage scenarios spanning Nginx, Apache, Tomcat, Postgres, SSH/UFW, Ansible, Terraform, Kubernetes, systemd, HAProxy & Prometheus.",
+  "examType": "hands-on",
+  "duration": "120m",
+  "masteryDuration": "60m",
+  "passingScore": 75,
+  "examLength": 10,
+  "domainWeights": {
+    "Multi-Tier Outages": 35,
+    "Data & Reliability": 25,
+    "Security & Access": 20,
+    "IaC & Automation": 20
+  },
+  "environment": {
+    "provider": "sandbox",
+    "distro": "Ubuntu 24.04 LTS",
+    "hostname": "warroom-01",
+    "defaultUser": "root"
+  },
+  "questions": [
+    {
+      "id": "cap01",
+      "title": "SEV-1 Web Tier Outage: Nginx 502 + Apache VHost + UFW 443",
+      "domain": "Multi-Tier Outages",
+      "difficulty": "hard",
+      "weight": 15,
+      "points": 15,
+      "targetSeconds": 600,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Nginx Docs",
+          "url": "https://nginx.org/en/docs/"
+        }
+      ]
+    },
+    {
+      "id": "cap02",
+      "title": "SEV-1 Tomcat OOM Crash + Connector Port + Systemd Restart",
+      "domain": "Multi-Tier Outages",
+      "difficulty": "hard",
+      "weight": 14,
+      "points": 14,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Apache Tomcat Docs",
+          "url": "https://tomcat.apache.org/tomcat-10.1-doc/"
+        }
+      ]
+    },
+    {
+      "id": "cap03",
+      "title": "SEV-1 PostgreSQL Pool Exhaustion + Kernel Tuning + Recovery",
+      "domain": "Data & Reliability",
+      "difficulty": "hard",
+      "weight": 14,
+      "points": 14,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "PostgreSQL Docs",
+          "url": "https://www.postgresql.org/docs/current/"
+        }
+      ]
+    },
+    {
+      "id": "cap04",
+      "title": "SEV-1 Bastion Security Lockdown: SSH + Sudoers + UFW",
+      "domain": "Security & Access",
+      "difficulty": "hard",
+      "weight": 14,
+      "points": 14,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "OpenSSH Docs",
+          "url": "https://www.openssh.com/manual.html"
+        }
+      ]
+    },
+    {
+      "id": "cap05",
+      "title": "SEV-1 Broken Ansible Control Plane: Config + Inventory + Playbook",
+      "domain": "IaC & Automation",
+      "difficulty": "hard",
+      "weight": 14,
+      "points": 14,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Ansible Docs",
+          "url": "https://docs.ansible.com/ansible/latest/index.html"
+        }
+      ]
+    },
+    {
+      "id": "cap06",
+      "title": "SEV-1 Terraform Production Drift: Provider + Resource + Variable",
+      "domain": "IaC & Automation",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Terraform Docs",
+          "url": "https://developer.hashicorp.com/terraform/docs"
+        }
+      ]
+    },
+    {
+      "id": "cap07",
+      "title": "SEV-1 Kubernetes Trio: CrashLoop + Selector Mismatch + PSA",
+      "domain": "Multi-Tier Outages",
+      "difficulty": "hard",
+      "weight": 14,
+      "points": 14,
+      "targetSeconds": 600,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Kubernetes Troubleshooting",
+          "url": "https://kubernetes.io/docs/tasks/debug/"
+        }
+      ]
+    },
+    {
+      "id": "cap08",
+      "title": "SEV-1 Backup Pipeline: Script Perms + Systemd Timer + Config JSON",
+      "domain": "Data & Reliability",
+      "difficulty": "hard",
+      "weight": 15,
+      "points": 15,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "systemd Timer Docs",
+          "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html"
+        }
+      ]
+    },
+    {
+      "id": "cap09",
+      "title": "SEV-1 Edge HAProxy + TLS Protocol + DNS Resolver Failure",
+      "domain": "Security & Access",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "HAProxy Docs",
+          "url": "https://docs.haproxy.org/"
+        }
+      ]
+    },
+    {
+      "id": "cap10",
+      "title": "SEV-1 Observability Blindspot: Prometheus + Alerts + Alertmanager",
+      "domain": "Data & Reliability",
+      "difficulty": "hard",
+      "weight": 12,
+      "points": 12,
+      "targetSeconds": 540,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      },
+      "docs": [
+        {
+          "label": "Prometheus Docs",
+          "url": "https://prometheus.io/docs/introduction/overview/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cfg_ok",
+    "desc": "host_key_checking = False",
+    "kind": "ini_value",
+    "points": 4,
+    "path": "/opt/ansible/ansible.cfg",
+    "section": "defaults",
+    "key": "host_key_checking",
+    "equals": "False"
+  },
+  {
+    "id": "inv_ok",
+    "desc": "Inventory enforces [web_tier]",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/hosts.ini",
+    "contains": "[web_tier]"
+  },
+  {
+    "id": "inv_gone",
+    "desc": "web_tier_old removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/ansible/hosts.ini",
+    "contains": "web_tier_old",
+    "absent": true
+  },
+  {
+    "id": "pb_ok",
+    "desc": "site.yml applies nginx",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/ansible/site.yml",
+    "contains": "nginx"
+  }
+]
