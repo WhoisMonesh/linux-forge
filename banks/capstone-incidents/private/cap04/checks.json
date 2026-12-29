@@ -1,0 +1,34 @@
+[
+  {
+    "id": "no_root",
+    "desc": "PermitRootLogin no enforced",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/ssh/sshd_config.d/99-hardening.conf",
+    "regex": "PermitRootLogin\\s+no"
+  },
+  {
+    "id": "no_pass",
+    "desc": "PasswordAuthentication no enforced",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/ssh/sshd_config.d/99-hardening.conf",
+    "regex": "PasswordAuthentication\\s+no"
+  },
+  {
+    "id": "sudo_mode",
+    "desc": "/etc/sudoers.d/ops-ci mode 0440",
+    "kind": "file_mode",
+    "points": 4,
+    "path": "/etc/sudoers.d/ops-ci",
+    "mode": "0440"
+  },
+  {
+    "id": "ufw_ssh",
+    "desc": "UFW allows 22/tcp",
+    "kind": "ufw_rule",
+    "points": 2,
+    "target": "22/tcp",
+    "action": "allow"
+  }
+]

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51820",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-alpha.conf",
-    "contains": "ListenPort = 51820"
+    "key": "ListenPort",
+    "equals": "51820"
   },
   {
     "id": "mode",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51854",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-horizon.conf",
-    "contains": "ListenPort = 51854"
+    "key": "ListenPort",
+    "equals": "51854"
   },
   {
     "id": "mode",

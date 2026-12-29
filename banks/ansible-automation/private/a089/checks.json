@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains reload nginx",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/reload_nginx.yml",
-    "contains": "reload nginx"
+    "regex": "reload\\s+nginx"
   },
   {
     "id": "drift_fixed",

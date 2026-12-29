@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: comet",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/comet.yaml",
-    "contains": "scan target: comet"
+    "regex": "scan\\s+target:\\s+comet"
   },
   {
     "id": "drift_fixed",

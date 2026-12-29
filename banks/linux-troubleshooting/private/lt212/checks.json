@@ -11,9 +11,10 @@
   {
     "id": "ok",
     "desc": "Valid configuration `net.ipv4.ip_forward=1`",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 5,
     "path": "/etc/sysctl.d/fix-cron.conf",
-    "contains": "net.ipv4.ip_forward=1"
+    "key": "net.ipv4.ip_forward",
+    "equals": "1"
   }
 ]

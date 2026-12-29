@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51849",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-fusion.conf",
-    "contains": "ListenPort = 51849"
+    "key": "ListenPort",
+    "equals": "51849"
   },
   {
     "id": "mode",

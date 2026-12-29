@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: redis-aof",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/redis-aof.yml",
-    "contains": "name: redis-aof"
+    "regex": "name:\\s+redis\\-aof"
   },
   {
     "id": "drift_fixed",

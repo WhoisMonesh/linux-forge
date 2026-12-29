@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName media.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/media.conf",
-    "contains": "ServerName media.corp.internal"
+    "regex": "ServerName\\s+media\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

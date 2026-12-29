@@ -1,0 +1,27 @@
+[
+  {
+    "id": "tf_vpc",
+    "desc": "main.tf declares aws_vpc prod",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/opt/terraform/prod/main.tf",
+    "contains": "resource \"aws_vpc\" \"prod\""
+  },
+  {
+    "id": "tf_old_gone",
+    "desc": "deprecated_tf_block removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/terraform/prod/main.tf",
+    "contains": "deprecated_tf_block",
+    "absent": true
+  },
+  {
+    "id": "tf_var",
+    "desc": "variables.tf declares aws_region",
+    "kind": "file_contains",
+    "points": 5,
+    "path": "/opt/terraform/prod/variables.tf",
+    "contains": "variable \"aws_region\""
+  }
+]

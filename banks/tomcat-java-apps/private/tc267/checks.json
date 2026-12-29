@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for feed",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-feed.service",
-    "contains": "Description=Apache Tomcat for feed"
+    "key": "Description",
+    "equals": "Apache Tomcat for feed"
   },
   {
     "id": "drift_fixed",

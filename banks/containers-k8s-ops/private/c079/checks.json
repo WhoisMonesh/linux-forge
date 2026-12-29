@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains kind: PodDisruptionBudget",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/k8s/poddisruptionbudget-api-pdb.yaml",
-    "contains": "kind: PodDisruptionBudget"
+    "regex": "kind:\\s+PodDisruptionBudget"
   },
   {
     "id": "drift_fixed",

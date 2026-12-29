@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: postgres-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/postgres-chart/Chart.yaml",
-    "contains": "name: postgres-chart"
+    "regex": "name:\\s+postgres\\-chart"
   },
   {
     "id": "drift_fixed",

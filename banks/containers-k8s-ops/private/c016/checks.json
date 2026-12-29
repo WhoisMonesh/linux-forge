@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM traefik:v3.1",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/traefik-gw/Dockerfile",
-    "contains": "FROM traefik:v3.1"
+    "regex": "FROM\\s+traefik:v3\\.1"
   },
   {
     "id": "drift_fixed",

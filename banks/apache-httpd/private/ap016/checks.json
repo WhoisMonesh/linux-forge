@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName cms.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/cms.conf",
-    "contains": "ServerName cms.corp.internal"
+    "regex": "ServerName\\s+cms\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

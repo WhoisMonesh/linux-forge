@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51855",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-iron.conf",
-    "contains": "ListenPort = 51855"
+    "key": "ListenPort",
+    "equals": "51855"
   },
   {
     "id": "mode",

@@ -1,0 +1,20 @@
+---
+- name: Verify Multi-Node Production Topology
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Probe load balancer health endpoint
+      ansible.builtin.uri:
+        url: http://lb-01/healthz
+        status_code: 200
+      register: lb_health
+
+    - name: Probe proxied Apache backend via load balancer
+      ansible.builtin.uri:
+        url: http://lb-01/
+        status_code: 200
+      register: web_health
+
+    - name: Print topology verification summary
+      ansible.builtin.debug:
+        msg: "lb-01={{ lb_health.status }} web-01-via-lb={{ web_health.status }}"

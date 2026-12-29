@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: blue_green",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/blue_green.yml",
-    "contains": "role_name: blue_green"
+    "regex": "role_name:\\s+blue_green"
   },
   {
     "id": "drift_fixed",

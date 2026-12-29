@@ -1,0 +1,35 @@
+[
+  {
+    "id": "max_conn",
+    "desc": "max_connections = 300",
+    "kind": "ini_value",
+    "points": 4,
+    "path": "/etc/postgresql/16/main/conf.d/prod.conf",
+    "key": "max_connections",
+    "equals": "300"
+  },
+  {
+    "id": "shared_buf",
+    "desc": "shared_buffers = 2GB",
+    "kind": "ini_value",
+    "points": 4,
+    "path": "/etc/postgresql/16/main/conf.d/prod.conf",
+    "key": "shared_buffers",
+    "equals": "2GB"
+  },
+  {
+    "id": "somaxconn",
+    "desc": "net.core.somaxconn=4096",
+    "kind": "sysctl_value",
+    "points": 3,
+    "key": "net.core.somaxconn",
+    "equals": "4096"
+  },
+  {
+    "id": "pg_active",
+    "desc": "postgresql.service active",
+    "kind": "service_active",
+    "points": 3,
+    "target": "postgresql.service"
+  }
+]

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart haproxy",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_haproxy.yml",
-    "contains": "restart haproxy"
+    "regex": "restart\\s+haproxy"
   },
   {
     "id": "drift_fixed",

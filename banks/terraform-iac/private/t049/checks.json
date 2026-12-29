@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"cost_center\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/cost_center.tf",
-    "contains": "variable \"cost_center\""
+    "regex": "variable\\s+\"cost_center\""
   },
   {
     "id": "drift_fixed",

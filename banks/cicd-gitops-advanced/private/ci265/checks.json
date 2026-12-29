@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: falcon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/falcon.yaml",
-    "contains": "scan target: falcon"
+    "regex": "scan\\s+target:\\s+falcon"
   },
   {
     "id": "drift_fixed",

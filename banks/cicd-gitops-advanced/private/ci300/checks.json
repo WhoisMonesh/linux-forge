@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: peak",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/peak.yaml",
-    "contains": "scan target: peak"
+    "regex": "scan\\s+target:\\s+peak"
   },
   {
     "id": "drift_fixed",

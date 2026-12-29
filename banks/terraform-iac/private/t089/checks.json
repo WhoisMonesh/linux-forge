@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains from_port = 443",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/security/sg_https_only.tf",
-    "contains": "from_port = 443"
+    "regex": "from_port\\s+=\\s+443"
   },
   {
     "id": "drift_fixed",

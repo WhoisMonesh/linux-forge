@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: nginx-access",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/nginx-access.yml",
-    "contains": "name: nginx-access"
+    "regex": "name:\\s+nginx\\-access"
   },
   {
     "id": "drift_fixed",

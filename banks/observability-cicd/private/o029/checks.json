@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: postgres-slow",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/postgres-slow.yml",
-    "contains": "name: postgres-slow"
+    "regex": "name:\\s+postgres\\-slow"
   },
   {
     "id": "drift_fixed",

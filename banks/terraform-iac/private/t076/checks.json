@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"cloudfront\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/cloudfront/main.tf",
-    "contains": "module \"cloudfront\""
+    "regex": "module\\s+\"cloudfront\""
   },
   {
     "id": "drift_fixed",

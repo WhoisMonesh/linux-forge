@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: legacy",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/legacy.yaml",
-    "contains": "scan target: legacy"
+    "regex": "scan\\s+target:\\s+legacy"
   },
   {
     "id": "drift_fixed",

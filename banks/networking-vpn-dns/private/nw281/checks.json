@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet lantern_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/lantern.nft",
-    "contains": "table inet lantern_filter"
+    "regex": "table\\s+inet\\s+lantern_filter"
   },
   {
     "id": "drift_fixed",

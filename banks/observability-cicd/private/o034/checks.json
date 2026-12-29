@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: billing-trace",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/billing-trace.yml",
-    "contains": "name: billing-trace"
+    "regex": "name:\\s+billing\\-trace"
   },
   {
     "id": "drift_fixed",

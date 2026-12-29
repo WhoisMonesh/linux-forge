@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: api-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/api-chart/Chart.yaml",
-    "contains": "name: api-chart"
+    "regex": "name:\\s+api\\-chart"
   },
   {
     "id": "drift_fixed",

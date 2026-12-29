@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM minio/minio:latest",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/minio-obj/Dockerfile",
-    "contains": "FROM minio/minio:latest"
+    "regex": "FROM\\s+minio/minio:latest"
   },
   {
     "id": "drift_fixed",

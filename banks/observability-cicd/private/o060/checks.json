@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: sbom-syft",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/sbom-syft.yml",
-    "contains": "name: sbom-syft"
+    "regex": "name:\\s+sbom\\-syft"
   },
   {
     "id": "drift_fixed",

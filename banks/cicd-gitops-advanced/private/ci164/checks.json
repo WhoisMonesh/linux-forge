@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: lens",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/lens.yaml",
-    "contains": "name: lens"
+    "regex": "name:\\s+lens"
   },
   {
     "id": "drift_fixed",

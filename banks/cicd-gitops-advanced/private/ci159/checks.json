@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kernel",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/kernel.yaml",
-    "contains": "name: kernel"
+    "regex": "name:\\s+kernel"
   },
   {
     "id": "drift_fixed",

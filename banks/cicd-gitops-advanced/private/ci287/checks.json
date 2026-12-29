@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: meadow",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/meadow.yaml",
-    "contains": "scan target: meadow"
+    "regex": "scan\\s+target:\\s+meadow"
   },
   {
     "id": "drift_fixed",

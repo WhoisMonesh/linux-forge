@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName events.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/events.conf",
-    "contains": "ServerName events.corp.internal"
+    "regex": "ServerName\\s+events\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: PostgresDown",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/PostgresDown.yml",
-    "contains": "alert: PostgresDown"
+    "regex": "alert:\\s+PostgresDown"
   },
   {
     "id": "drift_fixed",

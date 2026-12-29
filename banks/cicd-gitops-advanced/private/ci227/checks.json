@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: meadow",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/meadow.yaml",
-    "contains": "name: meadow"
+    "regex": "name:\\s+meadow"
   },
   {
     "id": "drift_fixed",

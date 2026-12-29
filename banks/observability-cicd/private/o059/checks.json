@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: secret-gitleaks",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/secret-gitleaks.yml",
-    "contains": "name: secret-gitleaks"
+    "regex": "name:\\s+secret\\-gitleaks"
   },
   {
     "id": "drift_fixed",

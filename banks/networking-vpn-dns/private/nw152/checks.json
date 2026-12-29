@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51851",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-granite.conf",
-    "contains": "ListenPort = 51851"
+    "key": "ListenPort",
+    "equals": "51851"
   },
   {
     "id": "mode",

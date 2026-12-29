@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"environment\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/environment.tf",
-    "contains": "variable \"environment\""
+    "regex": "variable\\s+\"environment\""
   },
   {
     "id": "drift_fixed",

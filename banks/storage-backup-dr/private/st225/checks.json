@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/flow",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/flow.conf",
-    "contains": "path = /srv/smb/flow"
+    "key": "path",
+    "equals": "/srv/smb/flow"
   },
   {
     "id": "drift_fixed",

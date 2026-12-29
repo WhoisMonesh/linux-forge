@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51841",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-echo.conf",
-    "contains": "ListenPort = 51841"
+    "key": "ListenPort",
+    "equals": "51841"
   },
   {
     "id": "mode",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51856",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-jade.conf",
-    "contains": "ListenPort = 51856"
+    "key": "ListenPort",
+    "equals": "51856"
   },
   {
     "id": "mode",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: nginx_vhost",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/nginx_vhost.yml",
-    "contains": "role_name: nginx_vhost"
+    "regex": "role_name:\\s+nginx_vhost"
   },
   {
     "id": "drift_fixed",

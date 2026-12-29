@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/cron",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/cron.conf",
-    "contains": "path = /srv/smb/cron"
+    "key": "path",
+    "equals": "/srv/smb/cron"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: systemd-journal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/systemd-journal.yml",
-    "contains": "name: systemd-journal"
+    "regex": "name:\\s+systemd\\-journal"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: redis-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/redis-chart/Chart.yaml",
-    "contains": "name: redis-chart"
+    "regex": "name:\\s+redis\\-chart"
   },
   {
     "id": "drift_fixed",

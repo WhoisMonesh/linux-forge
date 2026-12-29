@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"nat_gateway\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/nat_gateway/main.tf",
-    "contains": "module \"nat_gateway\""
+    "regex": "module\\s+\"nat_gateway\""
   },
   {
     "id": "drift_fixed",

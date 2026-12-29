@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart fail2ban",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_fail2ban.yml",
-    "contains": "restart fail2ban"
+    "regex": "restart\\s+fail2ban"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"spot_enabled\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/spot_enabled.tf",
-    "contains": "variable \"spot_enabled\""
+    "regex": "variable\\s+\"spot_enabled\""
   },
   {
     "id": "drift_fixed",

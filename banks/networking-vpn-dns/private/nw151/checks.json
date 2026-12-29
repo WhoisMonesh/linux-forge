@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51850",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-glide.conf",
-    "contains": "ListenPort = 51850"
+    "key": "ListenPort",
+    "equals": "51850"
   },
   {
     "id": "mode",

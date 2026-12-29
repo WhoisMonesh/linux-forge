@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51830",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-beacon.conf",
-    "contains": "ListenPort = 51830"
+    "key": "ListenPort",
+    "equals": "51830"
   },
   {
     "id": "mode",

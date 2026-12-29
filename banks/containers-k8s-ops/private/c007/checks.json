@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM ruby:3.3-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/ruby-worker/Dockerfile",
-    "contains": "FROM ruby:3.3-alpine"
+    "regex": "FROM\\s+ruby:3\\.3\\-alpine"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: backup_s3",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/backup_s3.yml",
-    "contains": "role_name: backup_s3"
+    "regex": "role_name:\\s+backup_s3"
   },
   {
     "id": "drift_fixed",

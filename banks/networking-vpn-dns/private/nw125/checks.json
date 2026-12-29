@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51824",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-epsilon.conf",
-    "contains": "ListenPort = 51824"
+    "key": "ListenPort",
+    "equals": "51824"
   },
   {
     "id": "mode",

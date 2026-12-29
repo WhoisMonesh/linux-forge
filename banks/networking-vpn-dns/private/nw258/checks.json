@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet comet_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/comet.nft",
-    "contains": "table inet comet_filter"
+    "regex": "table\\s+inet\\s+comet_filter"
   },
   {
     "id": "drift_fixed",

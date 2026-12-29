@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains from_port = 9200",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/security/sg_elastic_9200.tf",
-    "contains": "from_port = 9200"
+    "regex": "from_port\\s+=\\s+9200"
   },
   {
     "id": "drift_fixed",

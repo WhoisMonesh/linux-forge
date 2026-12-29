@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: granite",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/granite.yaml",
-    "contains": "name: granite"
+    "regex": "name:\\s+granite"
   },
   {
     "id": "drift_fixed",

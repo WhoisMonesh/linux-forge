@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: grpc-access",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/grpc-access.yml",
-    "contains": "name: grpc-access"
+    "regex": "name:\\s+grpc\\-access"
   },
   {
     "id": "drift_fixed",

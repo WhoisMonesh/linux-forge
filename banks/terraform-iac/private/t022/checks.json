@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_iam_role\" \"ci_deploy\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_iam_role_ci_deploy.tf",
-    "contains": "resource \"aws_iam_role\" \"ci_deploy\""
+    "regex": "resource\\s+\"aws_iam_role\"\\s+\"ci_deploy\""
   },
   {
     "id": "drift_fixed",

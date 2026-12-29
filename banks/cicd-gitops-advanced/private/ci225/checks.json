@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: lunar",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/lunar.yaml",
-    "contains": "name: lunar"
+    "regex": "name:\\s+lunar"
   },
   {
     "id": "drift_fixed",

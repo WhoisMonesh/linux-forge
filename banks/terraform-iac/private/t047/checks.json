@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"domain_name\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/domain_name.tf",
-    "contains": "variable \"domain_name\""
+    "regex": "variable\\s+\"domain_name\""
   },
   {
     "id": "drift_fixed",

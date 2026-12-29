@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart vault",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_vault.yml",
-    "contains": "restart vault"
+    "regex": "restart\\s+vault"
   },
   {
     "id": "drift_fixed",

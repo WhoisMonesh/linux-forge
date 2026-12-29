@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"kms_rotation\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/kms_rotation.tf",
-    "contains": "variable \"kms_rotation\""
+    "regex": "variable\\s+\"kms_rotation\""
   },
   {
     "id": "drift_fixed",

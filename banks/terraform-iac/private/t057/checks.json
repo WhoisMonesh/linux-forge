@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"alb_idle_timeout\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/alb_idle_timeout.tf",
-    "contains": "variable \"alb_idle_timeout\""
+    "regex": "variable\\s+\"alb_idle_timeout\""
   },
   {
     "id": "drift_fixed",

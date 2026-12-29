@@ -1,0 +1,27 @@
+[
+  {
+    "id": "hap_port",
+    "desc": "HAProxy routes to 127.0.0.1:8080",
+    "kind": "regex_match",
+    "points": 5,
+    "path": "/etc/haproxy/haproxy.cfg",
+    "regex": "127\\.0\\.0\\.1:8080"
+  },
+  {
+    "id": "hap_gone",
+    "desc": "Port 19999 removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/haproxy/haproxy.cfg",
+    "contains": "19999",
+    "absent": true
+  },
+  {
+    "id": "tls_ok",
+    "desc": "Modern TLS protocol enforced",
+    "kind": "regex_match",
+    "points": 5,
+    "path": "/etc/apache2/sites-available/edge-tls.conf",
+    "regex": "SSLProtocol\\s+all\\s+-SSLv3\\s+-TLSv1\\s+-TLSv1\\.1"
+  }
+]

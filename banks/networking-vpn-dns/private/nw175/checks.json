@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51874",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-oasis.conf",
-    "contains": "ListenPort = 51874"
+    "key": "ListenPort",
+    "equals": "51874"
   },
   {
     "id": "mode",

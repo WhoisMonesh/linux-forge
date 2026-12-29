@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: glide",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/glide.yaml",
-    "contains": "scan target: glide"
+    "regex": "scan\\s+target:\\s+glide"
   },
   {
     "id": "drift_fixed",

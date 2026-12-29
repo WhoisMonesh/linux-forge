@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet gamma_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/gamma.nft",
-    "contains": "table inet gamma_filter"
+    "regex": "table\\s+inet\\s+gamma_filter"
   },
   {
     "id": "drift_fixed",

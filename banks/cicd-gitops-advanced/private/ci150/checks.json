@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: fusion",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/fusion.yaml",
-    "contains": "name: fusion"
+    "regex": "name:\\s+fusion"
   },
   {
     "id": "drift_fixed",

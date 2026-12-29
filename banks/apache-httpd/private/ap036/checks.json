@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName graphql.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/graphql.conf",
-    "contains": "ServerName graphql.corp.internal"
+    "regex": "ServerName\\s+graphql\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

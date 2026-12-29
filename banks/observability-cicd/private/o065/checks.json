@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: db-migration",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/db-migration.yml",
-    "contains": "name: db-migration"
+    "regex": "name:\\s+db\\-migration"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName booking.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/booking.conf",
-    "contains": "ServerName booking.corp.internal"
+    "regex": "ServerName\\s+booking\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

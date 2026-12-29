@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51846",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-flare.conf",
-    "contains": "ListenPort = 51846"
+    "key": "ListenPort",
+    "equals": "51846"
   },
   {
     "id": "mode",

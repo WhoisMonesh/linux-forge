@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"max_nodes\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/max_nodes.tf",
-    "contains": "variable \"max_nodes\""
+    "regex": "variable\\s+\"max_nodes\""
   },
   {
     "id": "drift_fixed",

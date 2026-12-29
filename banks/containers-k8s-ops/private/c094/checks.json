@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: minio-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/minio-chart/Chart.yaml",
-    "contains": "name: minio-chart"
+    "regex": "name:\\s+minio\\-chart"
   },
   {
     "id": "drift_fixed",

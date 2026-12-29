@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains minlen = 14",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/security/pwquality.d/cis.conf",
-    "contains": "minlen = 14"
+    "key": "minlen",
+    "equals": "14"
   },
   {
     "id": "drift_fixed",

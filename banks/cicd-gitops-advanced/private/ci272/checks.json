@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: granite",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/granite.yaml",
-    "contains": "scan target: granite"
+    "regex": "scan\\s+target:\\s+granite"
   },
   {
     "id": "drift_fixed",

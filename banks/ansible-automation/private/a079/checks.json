@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: logrotate_app",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/logrotate_app.yml",
-    "contains": "role_name: logrotate_app"
+    "regex": "role_name:\\s+logrotate_app"
   },
   {
     "id": "drift_fixed",

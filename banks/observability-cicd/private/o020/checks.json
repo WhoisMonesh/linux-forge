@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: PodCrashLooping",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/PodCrashLooping.yml",
-    "contains": "alert: PodCrashLooping"
+    "regex": "alert:\\s+PodCrashLooping"
   },
   {
     "id": "drift_fixed",

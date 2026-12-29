@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: HighMemoryUsage",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/HighMemoryUsage.yml",
-    "contains": "alert: HighMemoryUsage"
+    "regex": "alert:\\s+HighMemoryUsage"
   },
   {
     "id": "drift_fixed",

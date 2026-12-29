@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart kafka",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_kafka.yml",
-    "contains": "restart kafka"
+    "regex": "restart\\s+kafka"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet lattice_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/lattice.nft",
-    "contains": "table inet lattice_filter"
+    "regex": "table\\s+inet\\s+lattice_filter"
   },
   {
     "id": "drift_fixed",

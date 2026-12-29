@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for inventory",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-inventory.service",
-    "contains": "Description=Apache Tomcat for inventory"
+    "key": "Description",
+    "equals": "Apache Tomcat for inventory"
   },
   {
     "id": "drift_fixed",

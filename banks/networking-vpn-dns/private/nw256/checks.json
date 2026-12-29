@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet cloud_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/cloud.nft",
-    "contains": "table inet cloud_filter"
+    "regex": "table\\s+inet\\s+cloud_filter"
   },
   {
     "id": "drift_fixed",

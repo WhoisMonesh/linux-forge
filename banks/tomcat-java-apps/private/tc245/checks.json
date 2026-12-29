@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for assets",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-assets.service",
-    "contains": "Description=Apache Tomcat for assets"
+    "key": "Description",
+    "equals": "Apache Tomcat for assets"
   },
   {
     "id": "drift_fixed",

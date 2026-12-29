@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: jade",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/jade.yaml",
-    "contains": "name: jade"
+    "regex": "name:\\s+jade"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM rust:1.82-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/rust-gw/Dockerfile",
-    "contains": "FROM rust:1.82-alpine"
+    "regex": "FROM\\s+rust:1\\.82\\-alpine"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet meteor_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/meteor.nft",
-    "contains": "table inet meteor_filter"
+    "regex": "table\\s+inet\\s+meteor_filter"
   },
   {
     "id": "drift_fixed",

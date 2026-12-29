@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: lattice",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/lattice.yaml",
-    "contains": "scan target: lattice"
+    "regex": "scan\\s+target:\\s+lattice"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51836",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-cobalt.conf",
-    "contains": "ListenPort = 51836"
+    "key": "ListenPort",
+    "equals": "51836"
   },
   {
     "id": "mode",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: sudoers_mgmt",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/sudoers_mgmt.yml",
-    "contains": "role_name: sudoers_mgmt"
+    "regex": "role_name:\\s+sudoers_mgmt"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: delta",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/delta.yaml",
-    "contains": "name: delta"
+    "regex": "name:\\s+delta"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains kind: Secret",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/k8s/secret-db-creds.yaml",
-    "contains": "kind: Secret"
+    "regex": "kind:\\s+Secret"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains kind: Service",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/k8s/service-payments-svc.yaml",
-    "contains": "kind: Service"
+    "regex": "kind:\\s+Service"
   },
   {
     "id": "drift_fixed",

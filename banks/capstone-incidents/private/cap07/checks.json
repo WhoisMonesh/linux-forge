@@ -1,0 +1,36 @@
+[
+  {
+    "id": "cmd_ok",
+    "desc": "Deployment runs /bin/sh",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/opt/k8s-fix/api-deploy.yaml",
+    "contains": "/bin/sh"
+  },
+  {
+    "id": "cmd_gone",
+    "desc": "broken_cmd removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/opt/k8s-fix/api-deploy.yaml",
+    "contains": "broken_cmd",
+    "absent": true
+  },
+  {
+    "id": "svc_sel",
+    "desc": "Service selects api-prod",
+    "kind": "yaml_key",
+    "points": 4,
+    "path": "/opt/k8s-fix/api-svc.yaml",
+    "key": "spec.selector.app",
+    "equals": "api-prod"
+  },
+  {
+    "id": "psa_ok",
+    "desc": "privileged set to false",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/opt/k8s-fix/security.yaml",
+    "regex": "privileged:\\s*false"
+  }
+]

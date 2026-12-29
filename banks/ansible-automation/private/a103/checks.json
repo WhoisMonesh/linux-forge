@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains reload systemd",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/reload_systemd.yml",
-    "contains": "reload systemd"
+    "regex": "reload\\s+systemd"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: origin",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/origin.yaml",
-    "contains": "scan target: origin"
+    "regex": "scan\\s+target:\\s+origin"
   },
   {
     "id": "drift_fixed",

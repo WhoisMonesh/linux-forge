@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart cron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_cron.yml",
-    "contains": "restart cron"
+    "regex": "restart\\s+cron"
   },
   {
     "id": "drift_fixed",

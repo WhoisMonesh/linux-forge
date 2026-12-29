@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: forge",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/forge.yaml",
-    "contains": "name: forge"
+    "regex": "name:\\s+forge"
   },
   {
     "id": "drift_fixed",

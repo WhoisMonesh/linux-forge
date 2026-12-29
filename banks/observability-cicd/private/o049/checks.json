@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: rust-cargo-ci",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/rust-cargo-ci.yml",
-    "contains": "name: rust-cargo-ci"
+    "regex": "name:\\s+rust\\-cargo\\-ci"
   },
   {
     "id": "drift_fixed",

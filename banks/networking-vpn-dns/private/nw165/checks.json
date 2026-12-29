@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51864",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-lunar.conf",
-    "contains": "ListenPort = 51864"
+    "key": "ListenPort",
+    "equals": "51864"
   },
   {
     "id": "mode",

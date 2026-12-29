@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: prom_scrape",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/prom_scrape.yml",
-    "contains": "role_name: prom_scrape"
+    "regex": "role_name:\\s+prom_scrape"
   },
   {
     "id": "drift_fixed",

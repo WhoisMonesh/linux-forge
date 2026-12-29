@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: logging-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/logging-chart/Chart.yaml",
-    "contains": "name: logging-chart"
+    "regex": "name:\\s+logging\\-chart"
   },
   {
     "id": "drift_fixed",

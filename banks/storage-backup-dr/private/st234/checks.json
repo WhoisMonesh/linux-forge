@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/hook",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/hook.conf",
-    "contains": "path = /srv/smb/hook"
+    "key": "path",
+    "equals": "/srv/smb/hook"
   },
   {
     "id": "drift_fixed",

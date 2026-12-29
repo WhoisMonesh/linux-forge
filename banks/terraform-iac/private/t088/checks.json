@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"argocd_addon\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/argocd_addon/main.tf",
-    "contains": "module \"argocd_addon\""
+    "regex": "module\\s+\"argocd_addon\""
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet cedar_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/cedar.nft",
-    "contains": "table inet cedar_filter"
+    "regex": "table\\s+inet\\s+cedar_filter"
   },
   {
     "id": "drift_fixed",

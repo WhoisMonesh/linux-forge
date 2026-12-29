@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_internet_gateway\" \"igw\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_internet_gateway_igw.tf",
-    "contains": "resource \"aws_internet_gateway\" \"igw\""
+    "regex": "resource\\s+\"aws_internet_gateway\"\\s+\"igw\""
   },
   {
     "id": "drift_fixed",

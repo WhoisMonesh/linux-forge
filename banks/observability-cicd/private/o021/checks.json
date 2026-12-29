@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: CronJobMissed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/CronJobMissed.yml",
-    "contains": "alert: CronJobMissed"
+    "regex": "alert:\\s+CronJobMissed"
   },
   {
     "id": "drift_fixed",

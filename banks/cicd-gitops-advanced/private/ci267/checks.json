@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: flare",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/flare.yaml",
-    "contains": "scan target: flare"
+    "regex": "scan\\s+target:\\s+flare"
   },
   {
     "id": "drift_fixed",

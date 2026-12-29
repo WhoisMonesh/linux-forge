@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/hr",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/hr.conf",
-    "contains": "path = /srv/smb/hr"
+    "key": "path",
+    "equals": "/srv/smb/hr"
   },
   {
     "id": "drift_fixed",

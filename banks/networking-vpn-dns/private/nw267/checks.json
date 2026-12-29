@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet flare_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/flare.nft",
-    "contains": "table inet flare_filter"
+    "regex": "table\\s+inet\\s+flare_filter"
   },
   {
     "id": "drift_fixed",

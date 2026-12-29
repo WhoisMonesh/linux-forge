@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51876",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-orbit.conf",
-    "contains": "ListenPort = 51876"
+    "key": "ListenPort",
+    "equals": "51876"
   },
   {
     "id": "mode",

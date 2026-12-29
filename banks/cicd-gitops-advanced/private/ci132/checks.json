@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: bridge",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/bridge.yaml",
-    "contains": "name: bridge"
+    "regex": "name:\\s+bridge"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet epsilon_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/epsilon.nft",
-    "contains": "table inet epsilon_filter"
+    "regex": "table\\s+inet\\s+epsilon_filter"
   },
   {
     "id": "drift_fixed",

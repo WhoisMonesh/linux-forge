@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"opensearch\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/opensearch/main.tf",
-    "contains": "module \"opensearch\""
+    "regex": "module\\s+\"opensearch\""
   },
   {
     "id": "drift_fixed",

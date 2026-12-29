@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"kafka_msk\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/kafka_msk/main.tf",
-    "contains": "module \"kafka_msk\""
+    "regex": "module\\s+\"kafka_msk\""
   },
   {
     "id": "drift_fixed",

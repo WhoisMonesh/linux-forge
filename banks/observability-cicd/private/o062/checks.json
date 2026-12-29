@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: perf-k6",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/perf-k6.yml",
-    "contains": "name: perf-k6"
+    "regex": "name:\\s+perf\\-k6"
   },
   {
     "id": "drift_fixed",

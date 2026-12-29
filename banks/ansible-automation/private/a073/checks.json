@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: sysctl_tuning",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/sysctl_tuning.yml",
-    "contains": "role_name: sysctl_tuning"
+    "regex": "role_name:\\s+sysctl_tuning"
   },
   {
     "id": "drift_fixed",

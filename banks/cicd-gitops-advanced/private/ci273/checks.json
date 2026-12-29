@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: harbor",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/harbor.yaml",
-    "contains": "scan target: harbor"
+    "regex": "scan\\s+target:\\s+harbor"
   },
   {
     "id": "drift_fixed",

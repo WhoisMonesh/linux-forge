@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM memcached:1.6-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/memcached/Dockerfile",
-    "contains": "FROM memcached:1.6-alpine"
+    "regex": "FROM\\s+memcached:1\\.6\\-alpine"
   },
   {
     "id": "drift_fixed",

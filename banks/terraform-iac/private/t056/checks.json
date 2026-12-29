@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"bucket_versioning\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/bucket_versioning.tf",
-    "contains": "variable \"bucket_versioning\""
+    "regex": "variable\\s+\"bucket_versioning\""
   },
   {
     "id": "drift_fixed",

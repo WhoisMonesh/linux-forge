@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: cedar",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/cedar.yaml",
-    "contains": "name: cedar"
+    "regex": "name:\\s+cedar"
   },
   {
     "id": "drift_fixed",

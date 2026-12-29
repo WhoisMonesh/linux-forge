@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: keycloak-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/keycloak-chart/Chart.yaml",
-    "contains": "name: keycloak-chart"
+    "regex": "name:\\s+keycloak\\-chart"
   },
   {
     "id": "drift_fixed",

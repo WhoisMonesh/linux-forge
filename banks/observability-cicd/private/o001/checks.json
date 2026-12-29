@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: HighCPUUsage",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/HighCPUUsage.yml",
-    "contains": "alert: HighCPUUsage"
+    "regex": "alert:\\s+HighCPUUsage"
   },
   {
     "id": "drift_fixed",

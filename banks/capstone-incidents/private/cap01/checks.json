@@ -1,0 +1,43 @@
+[
+  {
+    "id": "nginx_port",
+    "desc": "Nginx proxies to 127.0.0.1:8080",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/nginx/sites-available/edge.conf",
+    "regex": "127\\.0\\.0\\.1:8080",
+    "minLines": 5
+  },
+  {
+    "id": "nginx_bad_gone",
+    "desc": "Dead port 19999 removed",
+    "kind": "file_contains",
+    "points": 2,
+    "path": "/etc/nginx/sites-available/edge.conf",
+    "contains": "19999",
+    "absent": true
+  },
+  {
+    "id": "apache_vhost",
+    "desc": "Apache ServerName set to api.corp.internal",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/apache2/sites-available/backend.conf",
+    "regex": "ServerName\\s+api\\.corp\\.internal"
+  },
+  {
+    "id": "health_exec",
+    "desc": "/var/www/app/health.sh is executable",
+    "kind": "file_executable",
+    "points": 2,
+    "path": "/var/www/app/health.sh"
+  },
+  {
+    "id": "ufw_443",
+    "desc": "UFW allows 443/tcp",
+    "kind": "ufw_rule",
+    "points": 3,
+    "target": "443/tcp",
+    "action": "allow"
+  }
+]

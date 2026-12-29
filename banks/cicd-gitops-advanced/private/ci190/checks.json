@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: atlas",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/atlas.yaml",
-    "contains": "name: atlas"
+    "regex": "name:\\s+atlas"
   },
   {
     "id": "drift_fixed",

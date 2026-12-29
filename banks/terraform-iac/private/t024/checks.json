@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_cloudwatch_log_group\" \"app",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_cloudwatch_log_group_app.tf",
-    "contains": "resource \"aws_cloudwatch_log_group\" \"app\""
+    "regex": "resource\\s+\"aws_cloudwatch_log_group\"\\s+\"app\""
   },
   {
     "id": "drift_fixed",

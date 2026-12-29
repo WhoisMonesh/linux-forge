@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: ingress-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/ingress-chart/Chart.yaml",
-    "contains": "name: ingress-chart"
+    "regex": "name:\\s+ingress\\-chart"
   },
   {
     "id": "drift_fixed",

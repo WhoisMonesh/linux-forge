@@ -31,5 +31,13 @@
     "path": "/opt/ansible/inventories/sandbox/hosts.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "seeded_ip",
+    "desc": "Preserved seeded host IP 10.42.{{.octet}}.10",
+    "kind": "regex_match",
+    "points": 1,
+    "path": "/opt/ansible/inventories/sandbox/hosts.ini",
+    "regex": "ansible_host=10\\.42\\.{{.octet}}\\.10"
   }
 ]

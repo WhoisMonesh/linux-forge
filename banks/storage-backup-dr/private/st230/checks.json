@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/gql",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/gql.conf",
-    "contains": "path = /srv/smb/gql"
+    "key": "path",
+    "equals": "/srv/smb/gql"
   },
   {
     "id": "drift_fixed",

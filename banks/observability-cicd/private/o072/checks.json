@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: image-sign",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/image-sign.yml",
-    "contains": "name: image-sign"
+    "regex": "name:\\s+image\\-sign"
   },
   {
     "id": "drift_fixed",

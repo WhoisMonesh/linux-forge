@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_eks_cluster\" \"core\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_eks_cluster_core.tf",
-    "contains": "resource \"aws_eks_cluster\" \"core\""
+    "regex": "resource\\s+\"aws_eks_cluster\"\\s+\"core\""
   },
   {
     "id": "drift_fixed",

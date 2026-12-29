@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: carbon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/carbon.yaml",
-    "contains": "name: carbon"
+    "regex": "name:\\s+carbon"
   },
   {
     "id": "drift_fixed",

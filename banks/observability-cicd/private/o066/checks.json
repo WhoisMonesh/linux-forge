@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: tag-semver",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/tag-semver.yml",
-    "contains": "name: tag-semver"
+    "regex": "name:\\s+tag\\-semver"
   },
   {
     "id": "drift_fixed",

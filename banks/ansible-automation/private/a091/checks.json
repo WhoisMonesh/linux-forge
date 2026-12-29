@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains reload sshd",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/reload_sshd.yml",
-    "contains": "reload sshd"
+    "regex": "reload\\s+sshd"
   },
   {
     "id": "drift_fixed",

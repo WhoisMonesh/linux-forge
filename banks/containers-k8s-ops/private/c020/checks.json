@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM ubuntu:24.04",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/ubuntu-ci/Dockerfile",
-    "contains": "FROM ubuntu:24.04"
+    "regex": "FROM\\s+ubuntu:24\\.04"
   },
   {
     "id": "drift_fixed",

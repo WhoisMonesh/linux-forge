@@ -5,8 +5,8 @@ cat <<'EOF' > /opt/ansible/inventories/prod/hosts.ini
 # Production configuration: hosts.ini (build-ansible-inventory-for- | a006)
 # Track: ansible-automation | Environment: production
 prod_web_old
-prod-web-01 ansible_host=10.10.1.10
-prod-web-02 ansible_host=10.10.1.11
+prod-web-01 ansible_host=10.42.{{.octet}}.10
+prod-web-02 ansible_host=10.42.{{.octet}}.11
 
 [prod_db]
 prod-db-01 ansible_host=10.10.2.10

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: kernel",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/kernel.yaml",
-    "contains": "scan target: kernel"
+    "regex": "scan\\s+target:\\s+kernel"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains MaxRetentionSec=14day",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/systemd/journald.conf.d/retention.conf",
-    "contains": "MaxRetentionSec=14day"
+    "key": "MaxRetentionSec",
+    "equals": "14day"
   },
   {
     "id": "drift_fixed",

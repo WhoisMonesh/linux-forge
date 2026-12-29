@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: mesh",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/mesh.yaml",
-    "contains": "name: mesh"
+    "regex": "name:\\s+mesh"
   },
   {
     "id": "drift_fixed",

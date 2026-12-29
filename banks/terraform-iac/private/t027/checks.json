@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"aws_sqs_queue\" \"jobs\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/aws_sqs_queue_jobs.tf",
-    "contains": "resource \"aws_sqs_queue\" \"jobs\""
+    "regex": "resource\\s+\"aws_sqs_queue\"\\s+\"jobs\""
   },
   {
     "id": "drift_fixed",

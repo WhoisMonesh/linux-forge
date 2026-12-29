@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: sast-semgrep",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/sast-semgrep.yml",
-    "contains": "name: sast-semgrep"
+    "regex": "name:\\s+sast\\-semgrep"
   },
   {
     "id": "drift_fixed",

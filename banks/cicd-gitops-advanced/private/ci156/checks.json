@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: iron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/iron.yaml",
-    "contains": "name: iron"
+    "regex": "name:\\s+iron"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet theta_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/theta.nft",
-    "contains": "table inet theta_filter"
+    "regex": "table\\s+inet\\s+theta_filter"
   },
   {
     "id": "drift_fixed",

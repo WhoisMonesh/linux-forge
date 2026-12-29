@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName hr.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/hr.conf",
-    "contains": "ServerName hr.corp.internal"
+    "regex": "ServerName\\s+hr\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

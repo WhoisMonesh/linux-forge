@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: crown",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/crown.yaml",
-    "contains": "scan target: crown"
+    "regex": "scan\\s+target:\\s+crown"
   },
   {
     "id": "drift_fixed",

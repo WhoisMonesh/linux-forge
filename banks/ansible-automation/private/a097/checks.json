@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart grafana",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_grafana.yml",
-    "contains": "restart grafana"
+    "regex": "restart\\s+grafana"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for geo",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-geo.service",
-    "contains": "Description=Apache Tomcat for geo"
+    "key": "Description",
+    "equals": "Apache Tomcat for geo"
   },
   {
     "id": "drift_fixed",

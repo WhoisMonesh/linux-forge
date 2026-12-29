@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"rds\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/rds/main.tf",
-    "contains": "module \"rds\""
+    "regex": "module\\s+\"rds\""
   },
   {
     "id": "drift_fixed",

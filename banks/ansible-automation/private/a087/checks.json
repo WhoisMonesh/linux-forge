@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: k3s_agent",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/k3s_agent.yml",
-    "contains": "role_name: k3s_agent"
+    "regex": "role_name:\\s+k3s_agent"
   },
   {
     "id": "drift_fixed",

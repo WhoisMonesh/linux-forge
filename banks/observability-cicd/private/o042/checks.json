@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: cron-runs",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/cron-runs.yml",
-    "contains": "name: cron-runs"
+    "regex": "name:\\s+cron\\-runs"
   },
   {
     "id": "drift_fixed",

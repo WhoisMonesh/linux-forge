@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"instance_type\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/instance_type.tf",
-    "contains": "variable \"instance_type\""
+    "regex": "variable\\s+\"instance_type\""
   },
   {
     "id": "drift_fixed",

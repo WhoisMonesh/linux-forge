@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: frost",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/frost.yaml",
-    "contains": "scan target: frost"
+    "regex": "scan\\s+target:\\s+frost"
   },
   {
     "id": "drift_fixed",

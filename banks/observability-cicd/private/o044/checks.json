@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: falco-alerts",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/logging/falco-alerts.yml",
-    "contains": "name: falco-alerts"
+    "regex": "name:\\s+falco\\-alerts"
   },
   {
     "id": "drift_fixed",

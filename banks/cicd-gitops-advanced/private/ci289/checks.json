@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: mesh",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/mesh.yaml",
-    "contains": "scan target: mesh"
+    "regex": "scan\\s+target:\\s+mesh"
   },
   {
     "id": "drift_fixed",

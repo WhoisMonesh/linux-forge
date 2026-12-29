@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains alert: NginxDown",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/prometheus/alerts/NginxDown.yml",
-    "contains": "alert: NginxDown"
+    "regex": "alert:\\s+NginxDown"
   },
   {
     "id": "drift_fixed",

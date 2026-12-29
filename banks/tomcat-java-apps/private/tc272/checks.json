@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for forum",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-forum.service",
-    "contains": "Description=Apache Tomcat for forum"
+    "key": "Description",
+    "equals": "Apache Tomcat for forum"
   },
   {
     "id": "drift_fixed",

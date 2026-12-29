@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: atlas",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/atlas.yaml",
-    "contains": "scan target: atlas"
+    "regex": "scan\\s+target:\\s+atlas"
   },
   {
     "id": "drift_fixed",

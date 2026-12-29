@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: falcon",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/falcon.yaml",
-    "contains": "name: falcon"
+    "regex": "name:\\s+falcon"
   },
   {
     "id": "drift_fixed",

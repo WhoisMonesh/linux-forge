@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains resource \"azurerm_resource_group\" \"core\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/resources/azurerm_resource_group_core.tf",
-    "contains": "resource \"azurerm_resource_group\" \"core\""
+    "regex": "resource\\s+\"azurerm_resource_group\"\\s+\"core\""
   },
   {
     "id": "drift_fixed",

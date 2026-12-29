@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: grafana_dash",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/grafana_dash.yml",
-    "contains": "role_name: grafana_dash"
+    "regex": "role_name:\\s+grafana_dash"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51875",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-onyx.conf",
-    "contains": "ListenPort = 51875"
+    "key": "ListenPort",
+    "equals": "51875"
   },
   {
     "id": "mode",

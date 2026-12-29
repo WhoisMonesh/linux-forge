@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restart loki",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/handlers/restart_loki.yml",
-    "contains": "restart loki"
+    "regex": "restart\\s+loki"
   },
   {
     "id": "drift_fixed",

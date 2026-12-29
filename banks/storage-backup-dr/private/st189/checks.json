@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains path = /srv/smb/alert",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/samba/conf.d/alert.conf",
-    "contains": "path = /srv/smb/alert"
+    "key": "path",
+    "equals": "/srv/smb/alert"
   },
   {
     "id": "drift_fixed",

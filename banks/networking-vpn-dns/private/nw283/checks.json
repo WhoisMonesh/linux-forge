@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet legacy_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/legacy.nft",
-    "contains": "table inet legacy_filter"
+    "regex": "table\\s+inet\\s+legacy_filter"
   },
   {
     "id": "drift_fixed",

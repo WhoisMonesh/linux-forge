@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: trivy-scan",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cicd/.github/workflows/trivy-scan.yml",
-    "contains": "name: trivy-scan"
+    "regex": "name:\\s+trivy\\-scan"
   },
   {
     "id": "drift_fixed",

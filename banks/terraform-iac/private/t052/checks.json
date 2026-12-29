@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"replica_count\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/replica_count.tf",
-    "contains": "variable \"replica_count\""
+    "regex": "variable\\s+\"replica_count\""
   },
   {
     "id": "drift_fixed",

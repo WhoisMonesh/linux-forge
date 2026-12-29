@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName blog.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/blog.conf",
-    "contains": "ServerName blog.corp.internal"
+    "regex": "ServerName\\s+blog\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

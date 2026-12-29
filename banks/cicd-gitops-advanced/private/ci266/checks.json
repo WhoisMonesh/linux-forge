@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: fiber",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/fiber.yaml",
-    "contains": "scan target: fiber"
+    "regex": "scan\\s+target:\\s+fiber"
   },
   {
     "id": "drift_fixed",

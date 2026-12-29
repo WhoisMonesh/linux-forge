@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"vpc_cidr\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/vpc_cidr.tf",
-    "contains": "variable \"vpc_cidr\""
+    "regex": "variable\\s+\"vpc_cidr\""
   },
   {
     "id": "drift_fixed",

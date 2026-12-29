@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM eclipse-temurin:21-jre-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/java-svc/Dockerfile",
-    "contains": "FROM eclipse-temurin:21-jre-alpine"
+    "regex": "FROM\\s+eclipse\\-temurin:21\\-jre\\-alpine"
   },
   {
     "id": "drift_fixed",

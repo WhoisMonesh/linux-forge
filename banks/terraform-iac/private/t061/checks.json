@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"vpc\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/vpc/main.tf",
-    "contains": "module \"vpc\""
+    "regex": "module\\s+\"vpc\""
   },
   {
     "id": "drift_fixed",

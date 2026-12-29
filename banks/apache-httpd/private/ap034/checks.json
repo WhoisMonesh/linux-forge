@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName gateway.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/gateway.conf",
-    "contains": "ServerName gateway.corp.internal"
+    "regex": "ServerName\\s+gateway\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

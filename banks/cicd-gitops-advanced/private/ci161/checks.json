@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: lantern",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/lantern.yaml",
-    "contains": "name: lantern"
+    "regex": "name:\\s+lantern"
   },
   {
     "id": "drift_fixed",

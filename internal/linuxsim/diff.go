@@ -39,6 +39,86 @@ func (sb *Sandbox) SnapshotBaseline() {
 	sb.mu.Unlock()
 }
 
+// RefreshBaselineAfterReset captures newly reset file contents if they were not
+// already present in the baseline map (or overwrites when force=true).
+func (sb *Sandbox) RefreshBaselineAfterReset(before map[string]string) {
+	files := sb.ListLabFiles()
+	sb.mu.Lock()
+	if sb.baseline == nil {
+		sb.baseline = map[string]string{}
+	}
+	sb.mu.Unlock()
+	for _, fi := range files {
+		raw, err := sb.ReadFile(fi.Path)
+		if err != nil {
+			continue
+		}
+		if prev, existed := before[fi.Path]; !existed || prev != raw {
+			sb.mu.Lock()
+			sb.baseline[fi.Path] = raw
+			sb.mu.Unlock()
+		}
+	}
+}
+
+// SnapshotCurrentMap returns current contents of all lab files for diff comparison.
+func (sb *Sandbox) SnapshotCurrentMap() map[string]string {
+	files := sb.ListLabFiles()
+	out := make(map[string]string, len(files))
+	for _, fi := range files {
+		if raw, err := sb.ReadFile(fi.Path); err == nil {
+			out[fi.Path] = raw
+		}
+	}
+	return out
+}
+
+// ChangedFileSummary describes a lab file modified relative to its baseline.
+type ChangedFileSummary struct {
+	Path    string `json:"path"`
+	Added   int    `json:"added"`
+	Removed int    `json:"removed"`
+}
+
+// ChangedFiles lists all staged lab files whose content differs from baseline.
+func (sb *Sandbox) ChangedFiles() []ChangedFileSummary {
+	sb.mu.Lock()
+	base := make(map[string]string, len(sb.baseline))
+	for k, v := range sb.baseline {
+		base[k] = v
+	}
+	sb.mu.Unlock()
+	out := []ChangedFileSummary{}
+	for p, orig := range base {
+		cur, err := sb.ReadFile(p)
+		if err != nil || cur == orig {
+			continue
+		}
+		oLines := splitLines(orig)
+		nLines := splitLines(cur)
+		maxN := len(oLines)
+		if len(nLines) > maxN {
+			maxN = len(nLines)
+		}
+		added, removed := 0, 0
+		for i := 0; i < maxN; i++ {
+			hasO := i < len(oLines)
+			hasN := i < len(nLines)
+			if hasO && hasN && oLines[i] == nLines[i] {
+				continue
+			}
+			if hasO {
+				removed++
+			}
+			if hasN {
+				added++
+			}
+		}
+		out = append(out, ChangedFileSummary{Path: p, Added: added, Removed: removed})
+	}
+	return out
+}
+
 // UnifiedDiff returns a compact unified diff between the initial baseline snapshot
 // and the current content of vpath.
 func (sb *Sandbox) UnifiedDiff(vpath string) (string, bool, error) {

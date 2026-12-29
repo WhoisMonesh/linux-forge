@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: harbor-chart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/helm/harbor-chart/Chart.yaml",
-    "contains": "name: harbor-chart"
+    "regex": "name:\\s+harbor\\-chart"
   },
   {
     "id": "drift_fixed",

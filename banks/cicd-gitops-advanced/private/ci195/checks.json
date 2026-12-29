@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: cipher",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/cipher.yaml",
-    "contains": "name: cipher"
+    "regex": "name:\\s+cipher"
   },
   {
     "id": "drift_fixed",

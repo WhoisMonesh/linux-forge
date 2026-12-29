@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains variable \"dns_ttl\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/vars/dns_ttl.tf",
-    "contains": "variable \"dns_ttl\""
+    "regex": "variable\\s+\"dns_ttl\""
   },
   {
     "id": "drift_fixed",

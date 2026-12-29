@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: edge",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/argocd/edge.yaml",
-    "contains": "name: edge"
+    "regex": "name:\\s+edge"
   },
   {
     "id": "drift_fixed",

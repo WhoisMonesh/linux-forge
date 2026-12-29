@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: core",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/core.yaml",
-    "contains": "name: core"
+    "regex": "name:\\s+core"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains FROM haproxy:3.0-alpine",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/dockerfiles/haproxy-lb/Dockerfile",
-    "contains": "FROM haproxy:3.0-alpine"
+    "regex": "FROM\\s+haproxy:3\\.0\\-alpine"
   },
   {
     "id": "drift_fixed",

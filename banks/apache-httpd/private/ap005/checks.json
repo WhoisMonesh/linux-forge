@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ServerName assets.corp.internal",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/sites-available/assets.conf",
-    "contains": "ServerName assets.corp.internal"
+    "regex": "ServerName\\s+assets\\.corp\\.internal"
   },
   {
     "id": "drift_fixed",

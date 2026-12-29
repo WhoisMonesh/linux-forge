@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"iam_role\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/iam_role/main.tf",
-    "contains": "module \"iam_role\""
+    "regex": "module\\s+\"iam_role\""
   },
   {
     "id": "drift_fixed",

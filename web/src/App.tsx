@@ -17,6 +17,7 @@ import {
 } from "./api";
 import { Markdown } from "./components/Markdown";
 import { FileEditorModal } from "./components/FileEditorModal";
+import { CommandPaletteModal, SettingsModal } from "./components/GlobalModals";
 import { UpgradesPanel } from "./components/UpgradesPanel";
 import { TerminalPane } from "./TerminalPane";
 import { UpdateBanner } from "./UpdateBanner";
@@ -224,6 +225,10 @@ export function App() {
   const [checkMap, setCheckMap] = useState<Record<string, "correct" | "partial" | "failed">>({});
   const [hint, setHint] = useState("");
   const [hintLevel, setHintLevel] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [pausedOffset, setPausedOffset] = useState(0);
+  const [changedCount, setChangedCount] = useState(0);
+  const [changedFiles, setChangedFiles] = useState<{ path: string; added: number; removed: number }[]>([]);
   const [solution, setSolution] = useState("");
   const [runOut, setRunOut] = useState<{ stdout: string; stderr: string; exitCode: number } | null>(null);
   const [runningSol, setRunningSol] = useState(false);
@@ -563,12 +568,68 @@ export function App() {
   let clockText = "Untimed";
   let timerCls = "timer";
   if (session.state === "running" && session.durationSeconds > 0 && session.startedAt) {
-    const elapsed = Math.floor((Date.now() - new Date(session.startedAt).getTime()) / 1000) + tick * 0;
+    const elapsed = Math.max(0, Math.floor((Date.now() - new Date(session.startedAt).getTime()) / 1000) - pausedOffset) + tick * 0;
     const rem = Math.max(0, session.durationSeconds - elapsed);
-    clockText = fmtClock(rem);
+    clockText = paused ? `PAUSED ${fmtClock(rem)}` : fmtClock(rem);
     if (rem <= 300) timerCls += " danger";
     else if (rem <= 900) timerCls += " warn";
   }
+
+  const renderGlobalModals = () => (
+    <>
+      <CommandPaletteModal
+        open={paletteOpen}
+        query={paletteQuery}
+        onQuery={setPaletteQuery}
+        matches={paletteMatches}
+        searchHits={searchHits}
+        totalTasks={info?.totalTasks || 7222}
+        onClose={() => setPaletteOpen(false)}
+        onPickLab={(bankId) => {
+          setSelectedBankId(bankId);
+          setPickedDomains([]);
+          setSeed("");
+          setScreen("mode");
+        }}
+      />
+      {fileModal && (
+        <FileEditorModal
+          file={fileModal}
+          onClose={() => setFileModal(null)}
+          onToast={setToast}
+          onSaved={(p, content, lines) => {
+            setFileModal({ path: p, content, lines });
+            api.systemFiles().then((r) => setLabFiles(r.files || [])).catch(() => {});
+            api.systemDiffSummary().then((r) => { setChangedCount(r.count); setChangedFiles(r.files || []); }).catch(() => {});
+          }}
+          onRecheck={
+            qDetail
+              ? () => {
+                  api.checkOne(qDetail.id).then((r) => {
+                    setLiveCheck(r);
+                    setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
+                    setToast(`Re-checked ${qDetail.id}: ${r.verdict.toUpperCase()} (${r.earned}/${r.total})`);
+                  });
+                }
+              : undefined
+          }
+        />
+      )}
+      <SettingsModal
+        open={settingsOpen}
+        settings={settings}
+        defaults={DEFAULT_SETTINGS}
+        strictExam={STRICT_EXAM_SETTINGS}
+        theme={theme}
+        onUpdate={updateSetting}
+        onReplace={setSettings}
+        onTheme={setTheme}
+        onToast={setToast}
+        onClose={() => setSettingsOpen(false)}
+      />
+      <UpdateBanner />
+    </>
+  );
 
   // ==================== ACTIVE LAB / EXAM ====================
   if (session.state === "running") {
@@ -585,6 +646,29 @@ export function App() {
           <div className="row">
             {toast && <span className="pill pill-amber">{toast}</span>}
             <span className={timerCls}>{clockText}</span>
+            {session.durationSeconds > 0 && (
+              <button
+                className="btn btn-sm btn-ghost"
+                title="Pause / Resume Timer"
+                onClick={() => {
+                  setPaused((p) => !p);
+                  if (paused) setPausedOffset((o) => o + 1);
+                }}
+              >
+                {paused ? "▶" : "⏸"}
+              </button>
+            )}
+            {changedCount > 0 && (
+              <button
+                className="btn btn-sm"
+                title="View modified lab files"
+                onClick={() => {
+                  if (changedFiles[0]) openFilePreview(changedFiles[0].path);
+                }}
+              >
+                Δ {changedCount} changed
+              </button>
+            )}
             <button className="btn btn-sm btn-ghost" onClick={() => { setPaletteOpen(true); setPaletteQuery(""); }} title="Command Palette (Cmd/Ctrl+K)">⌘K</button>
             <button className="btn btn-sm btn-ghost" onClick={() => setNotesOpen((v) => !v)} title="Task Scratchpad">Notes</button>
             <button className="btn btn-sm btn-ghost" onClick={() => setSettingsOpen(true)} title="Customize Settings">⚙ Settings</button>
@@ -1058,28 +1142,7 @@ export function App() {
           </div>
         )}
 
-        {fileModal && (
-          <FileEditorModal
-            file={fileModal}
-            onClose={() => setFileModal(null)}
-            onToast={setToast}
-            onSaved={(p, content, lines) => {
-              setFileModal({ path: p, content, lines });
-              api.systemFiles().then((r) => setLabFiles(r.files || [])).catch(() => {});
-            }}
-            onRecheck={
-              qDetail
-                ? () => {
-                    api.checkOne(qDetail.id).then((r) => {
-                      setLiveCheck(r);
-                      setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
-                      setToast(`Re-checked ${qDetail.id}: ${r.verdict.toUpperCase()} (${r.earned}/${r.total})`);
-                    });
-                  }
-                : undefined
-            }
-          />
-        )}
+        {renderGlobalModals()}
       </div>
     );
   }
@@ -1168,6 +1231,7 @@ export function App() {
             ))}
           </div>
         </div>
+        {renderGlobalModals()}
       </div>
     );
   }
@@ -1633,151 +1697,7 @@ export function App() {
         )}
       </div>
 
-      {paletteOpen && (
-        <div className="modal-bg" onClick={() => setPaletteOpen(false)}>
-          <div className="modal" onClick={(e) => e.stopPropagation()}>
-            <div className="row" style={{ marginBottom: "0.5rem" }}>
-              <strong>Command Palette</strong>
-              <span className="pill">Cmd/Ctrl + K</span>
-              <div className="spacer" />
-              <button className="btn btn-sm" onClick={() => setPaletteOpen(false)}>Esc</button>
-            </div>
-            <input
-              autoFocus
-              className="input"
-              style={{ width: "100%" }}
-              placeholder="Jump to any track (apache, tomcat, ansible, terraform, k8s, fix...)"
-              value={paletteQuery}
-              onChange={(e) => setPaletteQuery(e.target.value)}
-            />
-            <div className="palette-list">
-              {paletteMatches.map((it, idx) => (
-                <button key={idx} className="palette-item" onClick={it.action}>
-                  <span className="pill pill-cyan">{it.kind}</span>
-                  <span>{it.label}</span>
-                </button>
-              ))}
-              {searchHits.length > 0 && (
-                <>
-                  <div style={{ fontSize: "0.74rem", color: "var(--muted)", padding: "0.45rem 0.6rem 0.2rem" }}>
-                    Matching Labs (across 7,222 unique labs)
-                  </div>
-                  {searchHits.map((h) => (
-                    <button
-                      key={`${h.bankId}/${h.id}`}
-                      className="palette-item"
-                      onClick={() => {
-                        setSelectedBankId(h.bankId);
-                        setPickedDomains([]);
-                        setSeed("");
-                        setScreen("mode");
-                        setPaletteOpen(false);
-                      }}
-                    >
-                      <span className="pill pill-green">{h.bankId}/{h.id}</span>
-                      <span>{h.title}</span>
-                    </button>
-                  ))}
-                </>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
-
-      {fileModal && (
-        <FileEditorModal
-          file={fileModal}
-          onClose={() => setFileModal(null)}
-          onToast={setToast}
-          onSaved={(p, content, lines) => {
-            setFileModal({ path: p, content, lines });
-            api.systemFiles().then((r) => setLabFiles(r.files || [])).catch(() => {});
-          }}
-          onRecheck={
-            qDetail
-              ? () => {
-                  api.checkOne(qDetail.id).then((r) => {
-                    setLiveCheck(r);
-                    setCheckMap((m) => ({ ...m, [qDetail.id]: r.verdict }));
-                    setToast(`Re-checked ${qDetail.id}: ${r.verdict.toUpperCase()} (${r.earned}/${r.total})`);
-                  });
-                }
-              : undefined
-          }
-        />
-      )}
-
-      {settingsOpen && (
-        <div className="modal-bg" onClick={() => setSettingsOpen(false)}>
-          <div className="modal" style={{ maxWidth: 560 }} onClick={(e) => e.stopPropagation()}>
-            <div className="row" style={{ marginBottom: "0.75rem" }}>
-              <strong>⚙ Settings &amp; Customization</strong>
-              <div className="spacer" />
-              <button className="btn btn-sm" onClick={() => setSettingsOpen(false)}>Close</button>
-            </div>
-            <div className="row" style={{ marginBottom: "0.9rem", flexWrap: "wrap", gap: "0.5rem" }}>
-              <button className="btn btn-sm btn-primary" onClick={() => { setSettings(DEFAULT_SETTINGS); setToast("Applied Guided Practice preset"); }}>
-                Guided Practice Preset
-              </button>
-              <button className="btn btn-sm" onClick={() => { setSettings(STRICT_EXAM_SETTINGS); setToast("Applied Strict Exam preset"); }}>
-                Strict Exam Preset
-              </button>
-              <div className="spacer" />
-              <button className="btn btn-sm btn-ghost" onClick={() => { setSettings(DEFAULT_SETTINGS); setTheme("dark"); setToast("Settings reset"); }}>
-                Reset Defaults
-              </button>
-            </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: "0.55rem" }}>
-              {([
-                ["showHints", "Show Hint button & hint panel"],
-                ["showSolution", "Show Solution button & answer key"],
-                ["showRunSolution", "Show Run & Verify / Run in Terminal buttons"],
-                ["showDocsLinks", "Show external documentation links"],
-                ["showResetButtons", "Show Reset Task & Reset Sandbox buttons"],
-                ["showFileInspectorBtns", "Show Inspect File & cat in term buttons"],
-                ["showQuickChips", "Show terminal quick-action chips"],
-                ["autoCheckAfterReset", "Auto re-check task after Reset Task"],
-                ["compactCards", "Compact track cards on dashboard"],
-              ] as [keyof UserSettings, string][]).map(([key, label]) => (
-                <label key={key} className="row" style={{ cursor: "pointer", padding: "0.35rem 0.5rem", borderRadius: 6, background: "rgba(148,163,184,0.06)" }}>
-                  <input
-                    type="checkbox"
-                    checked={Boolean(settings[key])}
-                    onChange={(e) => updateSetting(key, e.target.checked as UserSettings[typeof key])}
-                  />
-                  <span style={{ fontSize: "0.88rem" }}>{label}</span>
-                </label>
-              ))}
-              <label className="row" style={{ padding: "0.45rem 0.5rem", borderRadius: 6, background: "rgba(148,163,184,0.06)" }}>
-                <span style={{ fontSize: "0.88rem" }}>Terminal Font Size</span>
-                <div className="spacer" />
-                <input
-                  type="range"
-                  min={11}
-                  max={18}
-                  step={0.5}
-                  value={settings.terminalFontSize}
-                  onChange={(e) => updateSetting("terminalFontSize", Number(e.target.value))}
-                />
-                <code style={{ minWidth: 42, textAlign: "right" }}>{settings.terminalFontSize}px</code>
-              </label>
-              <label className="row" style={{ padding: "0.45rem 0.5rem", borderRadius: 6, background: "rgba(148,163,184,0.06)" }}>
-                <span style={{ fontSize: "0.88rem" }}>Color Theme</span>
-                <div className="spacer" />
-                <button className="btn btn-sm" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>
-                  {theme === "dark" ? "Dark (switch to Light)" : "Light (switch to Dark)"}
-                </button>
-              </label>
-            </div>
-            <div style={{ marginTop: "0.75rem", fontSize: "0.76rem", color: "var(--muted)" }}>
-              All preferences save automatically to your browser (<code>localStorage</code>).
-            </div>
-          </div>
-        </div>
-      )}
-
-      <UpdateBanner />
+      {renderGlobalModals()}
       {helpOpen && (
         <div className="modal-bg" onClick={() => setHelpOpen(false)}>
           <div className="modal" onClick={(e) => e.stopPropagation()}>

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains module \"route53_zone\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/terraform/modules/route53_zone/main.tf",
-    "contains": "module \"route53_zone\""
+    "regex": "module\\s+\"route53_zone\""
   },
   {
     "id": "drift_fixed",

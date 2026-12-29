@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains Description=Apache Tomcat for auth",
-    "kind": "file_contains",
+    "kind": "systemd_directive",
     "points": 4,
     "path": "/etc/systemd/system/tomcat-auth.service",
-    "contains": "Description=Apache Tomcat for auth"
+    "key": "Description",
+    "equals": "Apache Tomcat for auth"
   },
   {
     "id": "drift_fixed",

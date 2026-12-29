@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains table inet kite_filter",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nftables.d/kite.nft",
-    "contains": "table inet kite_filter"
+    "regex": "table\\s+inet\\s+kite_filter"
   },
   {
     "id": "drift_fixed",

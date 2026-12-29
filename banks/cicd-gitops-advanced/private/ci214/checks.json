@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: helix",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/flux/helix.yaml",
-    "contains": "name: helix"
+    "regex": "name:\\s+helix"
   },
   {
     "id": "drift_fixed",

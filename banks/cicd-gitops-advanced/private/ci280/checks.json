@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains scan target: kite",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/trivy/kite.yaml",
-    "contains": "scan target: kite"
+    "regex": "scan\\s+target:\\s+kite"
   },
   {
     "id": "drift_fixed",

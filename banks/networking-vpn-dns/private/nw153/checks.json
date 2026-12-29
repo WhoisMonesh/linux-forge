@@ -9,10 +9,11 @@
   {
     "id": "body",
     "desc": "Contains ListenPort = 51852",
-    "kind": "file_contains",
+    "kind": "ini_value",
     "points": 4,
     "path": "/etc/wireguard/wg-harbor.conf",
-    "contains": "ListenPort = 51852"
+    "key": "ListenPort",
+    "equals": "51852"
   },
   {
     "id": "mode",

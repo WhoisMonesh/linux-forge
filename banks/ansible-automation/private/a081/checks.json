@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains role_name: hosts_sync",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/ansible/group_vars/hosts_sync.yml",
-    "contains": "role_name: hosts_sync"
+    "regex": "role_name:\\s+hosts_sync"
   },
   {
     "id": "drift_fixed",
