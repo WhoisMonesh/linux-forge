@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/redis/conf.d/images.conf",
-    "contains": "LEGACY_DRIFT_DB141",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

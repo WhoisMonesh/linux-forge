@@ -29,7 +29,7 @@
       "title": "Tomcat HTTP Connector Port 8400 for accounts",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -44,7 +44,7 @@
       "title": "Tomcat HTTP Connector Port 8401 for admin",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -59,7 +59,7 @@
       "title": "Tomcat HTTP Connector Port 8402 for analytics",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -74,7 +74,7 @@
       "title": "Tomcat HTTP Connector Port 8403 for api",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -89,7 +89,7 @@
       "title": "Tomcat HTTP Connector Port 8404 for assets",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -104,7 +104,7 @@
       "title": "Tomcat HTTP Connector Port 8405 for audit",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -119,7 +119,7 @@
       "title": "Tomcat HTTP Connector Port 8406 for auth",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -134,7 +134,7 @@
       "title": "Tomcat HTTP Connector Port 8407 for billing",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -149,7 +149,7 @@
       "title": "Tomcat HTTP Connector Port 8408 for blog",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -164,7 +164,7 @@
       "title": "Tomcat HTTP Connector Port 8409 for booking",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -179,7 +179,7 @@
       "title": "Tomcat HTTP Connector Port 8410 for cart",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -194,7 +194,7 @@
       "title": "Tomcat HTTP Connector Port 8411 for catalog",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -209,7 +209,7 @@
       "title": "Tomcat HTTP Connector Port 8412 for cdn",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -224,7 +224,7 @@
       "title": "Tomcat HTTP Connector Port 8413 for chat",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -239,7 +239,7 @@
       "title": "Tomcat HTTP Connector Port 8414 for checkout",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -254,7 +254,7 @@
       "title": "Tomcat HTTP Connector Port 8415 for cms",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -269,7 +269,7 @@
       "title": "Tomcat HTTP Connector Port 8416 for config",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -284,7 +284,7 @@
       "title": "Tomcat HTTP Connector Port 8417 for crm",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -299,7 +299,7 @@
       "title": "Tomcat HTTP Connector Port 8418 for dashboard",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -314,7 +314,7 @@
       "title": "Tomcat HTTP Connector Port 8419 for data",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -329,7 +329,7 @@
       "title": "Tomcat HTTP Connector Port 8420 for docs",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -344,7 +344,7 @@
       "title": "Tomcat HTTP Connector Port 8421 for downloads",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -359,7 +359,7 @@
       "title": "Tomcat HTTP Connector Port 8422 for email",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -374,7 +374,7 @@
       "title": "Tomcat HTTP Connector Port 8423 for erp",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -389,7 +389,7 @@
       "title": "Tomcat HTTP Connector Port 8424 for events",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -404,7 +404,7 @@
       "title": "Tomcat HTTP Connector Port 8425 for export",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -419,7 +419,7 @@
       "title": "Tomcat HTTP Connector Port 8426 for feed",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -434,7 +434,7 @@
       "title": "Tomcat HTTP Connector Port 8427 for files",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -449,7 +449,7 @@
       "title": "Tomcat HTTP Connector Port 8428 for finance",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -464,7 +464,7 @@
       "title": "Tomcat HTTP Connector Port 8429 for flags",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -479,7 +479,7 @@
       "title": "Tomcat HTTP Connector Port 8430 for forms",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -494,7 +494,7 @@
       "title": "Tomcat HTTP Connector Port 8431 for forum",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -509,7 +509,7 @@
       "title": "Tomcat HTTP Connector Port 8432 for fraud",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -524,7 +524,7 @@
       "title": "Tomcat HTTP Connector Port 8433 for gateway",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -539,7 +539,7 @@
       "title": "Tomcat HTTP Connector Port 8434 for geo",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -554,7 +554,7 @@
       "title": "Tomcat HTTP Connector Port 8435 for graphql",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -569,7 +569,7 @@
       "title": "Tomcat HTTP Connector Port 8436 for grpc",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -584,7 +584,7 @@
       "title": "Tomcat HTTP Connector Port 8437 for helpdesk",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -599,7 +599,7 @@
       "title": "Tomcat HTTP Connector Port 8438 for hr",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -614,7 +614,7 @@
       "title": "Tomcat HTTP Connector Port 8439 for identity",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -629,7 +629,7 @@
       "title": "Tomcat HTTP Connector Port 8440 for images",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -644,7 +644,7 @@
       "title": "Tomcat HTTP Connector Port 8441 for ingest",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -659,7 +659,7 @@
       "title": "Tomcat HTTP Connector Port 8442 for inventory",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -674,7 +674,7 @@
       "title": "Tomcat HTTP Connector Port 8443 for invoice",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -689,7 +689,7 @@
       "title": "Tomcat HTTP Connector Port 8444 for jobs",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -704,7 +704,7 @@
       "title": "Tomcat HTTP Connector Port 8445 for kiosk",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -719,7 +719,7 @@
       "title": "Tomcat HTTP Connector Port 8446 for ledger",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -734,7 +734,7 @@
       "title": "Tomcat HTTP Connector Port 8447 for legal",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -749,7 +749,7 @@
       "title": "Tomcat HTTP Connector Port 8448 for links",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -764,7 +764,7 @@
       "title": "Tomcat HTTP Connector Port 8449 for loyalty",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -779,7 +779,7 @@
       "title": "Tomcat HTTP Connector Port 8450 for mail",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -794,7 +794,7 @@
       "title": "Tomcat HTTP Connector Port 8451 for maps",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "Tomcat HTTP Connector Port 8452 for media",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -824,7 +824,7 @@
       "title": "Tomcat HTTP Connector Port 8453 for members",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -839,7 +839,7 @@
       "title": "Tomcat HTTP Connector Port 8454 for metrics",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -854,7 +854,7 @@
       "title": "Tomcat HTTP Connector Port 8455 for mobile",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -869,7 +869,7 @@
       "title": "Tomcat HTTP Connector Port 8456 for notify",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -884,7 +884,7 @@
       "title": "Tomcat HTTP Connector Port 8457 for oauth",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -899,7 +899,7 @@
       "title": "Tomcat HTTP Connector Port 8458 for orders",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -914,7 +914,7 @@
       "title": "Tomcat HTTP Connector Port 8459 for partner",
       "domain": "server.xml & Connectors",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -929,7 +929,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for accounts",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -944,7 +944,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for admin",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -959,7 +959,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for analytics",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -974,7 +974,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for api",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -989,7 +989,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for assets",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1004,7 +1004,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for audit",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1019,7 +1019,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for auth",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1034,7 +1034,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for billing",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1049,7 +1049,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for blog",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1064,7 +1064,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for booking",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for cart",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1094,7 +1094,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for catalog",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1109,7 +1109,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for cdn",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1124,7 +1124,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for chat",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1139,7 +1139,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for checkout",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1154,7 +1154,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for cms",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1169,7 +1169,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for config",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1184,7 +1184,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for crm",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1199,7 +1199,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for dashboard",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1214,7 +1214,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for data",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1229,7 +1229,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for docs",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1244,7 +1244,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for downloads",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1259,7 +1259,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for email",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for erp",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1289,7 +1289,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for events",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1304,7 +1304,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for export",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1319,7 +1319,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for feed",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1334,7 +1334,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for files",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1349,7 +1349,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for finance",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1364,7 +1364,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for flags",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1379,7 +1379,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for forms",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1394,7 +1394,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for forum",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1409,7 +1409,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for fraud",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1424,7 +1424,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for gateway",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1439,7 +1439,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for geo",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1454,7 +1454,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for graphql",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1469,7 +1469,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for grpc",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1484,7 +1484,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for helpdesk",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1499,7 +1499,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for hr",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1514,7 +1514,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for identity",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1529,7 +1529,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for images",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1544,7 +1544,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for ingest",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1559,7 +1559,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for inventory",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1574,7 +1574,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for invoice",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1589,7 +1589,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for jobs",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1604,7 +1604,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for kiosk",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1619,7 +1619,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for ledger",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1634,7 +1634,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for legal",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1649,7 +1649,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for links",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1664,7 +1664,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for loyalty",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1679,7 +1679,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for mail",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1694,7 +1694,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for maps",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1709,7 +1709,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1536m) for media",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1724,7 +1724,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1792m) for members",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1739,7 +1739,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2048m) for metrics",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1754,7 +1754,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (2304m) for mobile",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1769,7 +1769,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (512m) for notify",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1784,7 +1784,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (768m) for oauth",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1799,7 +1799,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1024m) for orders",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "Tomcat JVM Heap & G1GC Tuning (1280m) for partner",
       "domain": "JVM Tuning & setenv.sh",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1829,7 +1829,7 @@
       "title": "Tomcat JNDI DataSource for accounts",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1844,7 +1844,7 @@
       "title": "Tomcat JNDI DataSource for admin",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1859,7 +1859,7 @@
       "title": "Tomcat JNDI DataSource for analytics",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1874,7 +1874,7 @@
       "title": "Tomcat JNDI DataSource for api",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1889,7 +1889,7 @@
       "title": "Tomcat JNDI DataSource for assets",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1904,7 +1904,7 @@
       "title": "Tomcat JNDI DataSource for audit",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1919,7 +1919,7 @@
       "title": "Tomcat JNDI DataSource for auth",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1934,7 +1934,7 @@
       "title": "Tomcat JNDI DataSource for billing",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1949,7 +1949,7 @@
       "title": "Tomcat JNDI DataSource for blog",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1964,7 +1964,7 @@
       "title": "Tomcat JNDI DataSource for booking",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1979,7 +1979,7 @@
       "title": "Tomcat JNDI DataSource for cart",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1994,7 +1994,7 @@
       "title": "Tomcat JNDI DataSource for catalog",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "Tomcat JNDI DataSource for cdn",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2024,7 +2024,7 @@
       "title": "Tomcat JNDI DataSource for chat",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2039,7 +2039,7 @@
       "title": "Tomcat JNDI DataSource for checkout",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2054,7 +2054,7 @@
       "title": "Tomcat JNDI DataSource for cms",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2069,7 +2069,7 @@
       "title": "Tomcat JNDI DataSource for config",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2084,7 +2084,7 @@
       "title": "Tomcat JNDI DataSource for crm",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2099,7 +2099,7 @@
       "title": "Tomcat JNDI DataSource for dashboard",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2114,7 +2114,7 @@
       "title": "Tomcat JNDI DataSource for data",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2129,7 +2129,7 @@
       "title": "Tomcat JNDI DataSource for docs",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2144,7 +2144,7 @@
       "title": "Tomcat JNDI DataSource for downloads",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2159,7 +2159,7 @@
       "title": "Tomcat JNDI DataSource for email",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2174,7 +2174,7 @@
       "title": "Tomcat JNDI DataSource for erp",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2189,7 +2189,7 @@
       "title": "Tomcat JNDI DataSource for events",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2204,7 +2204,7 @@
       "title": "Tomcat JNDI DataSource for export",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2219,7 +2219,7 @@
       "title": "Tomcat JNDI DataSource for feed",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2234,7 +2234,7 @@
       "title": "Tomcat JNDI DataSource for files",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2249,7 +2249,7 @@
       "title": "Tomcat JNDI DataSource for finance",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2264,7 +2264,7 @@
       "title": "Tomcat JNDI DataSource for flags",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2279,7 +2279,7 @@
       "title": "Tomcat JNDI DataSource for forms",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2294,7 +2294,7 @@
       "title": "Tomcat JNDI DataSource for forum",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2309,7 +2309,7 @@
       "title": "Tomcat JNDI DataSource for fraud",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2324,7 +2324,7 @@
       "title": "Tomcat JNDI DataSource for gateway",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2339,7 +2339,7 @@
       "title": "Tomcat JNDI DataSource for geo",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2354,7 +2354,7 @@
       "title": "Tomcat JNDI DataSource for graphql",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2369,7 +2369,7 @@
       "title": "Tomcat JNDI DataSource for grpc",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2384,7 +2384,7 @@
       "title": "Tomcat JNDI DataSource for helpdesk",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2399,7 +2399,7 @@
       "title": "Tomcat JNDI DataSource for hr",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2414,7 +2414,7 @@
       "title": "Tomcat JNDI DataSource for identity",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2429,7 +2429,7 @@
       "title": "Tomcat JNDI DataSource for images",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2444,7 +2444,7 @@
       "title": "Tomcat JNDI DataSource for ingest",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2459,7 +2459,7 @@
       "title": "Tomcat JNDI DataSource for inventory",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2474,7 +2474,7 @@
       "title": "Tomcat JNDI DataSource for invoice",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2489,7 +2489,7 @@
       "title": "Tomcat JNDI DataSource for jobs",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2504,7 +2504,7 @@
       "title": "Tomcat JNDI DataSource for kiosk",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
       "title": "Tomcat JNDI DataSource for ledger",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2534,7 +2534,7 @@
       "title": "Tomcat JNDI DataSource for legal",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "Tomcat JNDI DataSource for links",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2564,7 +2564,7 @@
       "title": "Tomcat JNDI DataSource for loyalty",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2579,7 +2579,7 @@
       "title": "Tomcat JNDI DataSource for mail",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2594,7 +2594,7 @@
       "title": "Tomcat JNDI DataSource for maps",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2609,7 +2609,7 @@
       "title": "Tomcat JNDI DataSource for media",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2624,7 +2624,7 @@
       "title": "Tomcat JNDI DataSource for members",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2639,7 +2639,7 @@
       "title": "Tomcat JNDI DataSource for metrics",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2654,7 +2654,7 @@
       "title": "Tomcat JNDI DataSource for mobile",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2669,7 +2669,7 @@
       "title": "Tomcat JNDI DataSource for notify",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2684,7 +2684,7 @@
       "title": "Tomcat JNDI DataSource for oauth",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2699,7 +2699,7 @@
       "title": "Tomcat JNDI DataSource for orders",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2714,7 +2714,7 @@
       "title": "Tomcat JNDI DataSource for partner",
       "domain": "context.xml & JNDI Pools",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2729,7 +2729,7 @@
       "title": "Tomcat RBAC Role Config for accounts",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "Tomcat RBAC Role Config for admin",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2759,7 +2759,7 @@
       "title": "Tomcat RBAC Role Config for analytics",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2774,7 +2774,7 @@
       "title": "Tomcat RBAC Role Config for api",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2789,7 +2789,7 @@
       "title": "Tomcat RBAC Role Config for assets",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2804,7 +2804,7 @@
       "title": "Tomcat RBAC Role Config for audit",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2819,7 +2819,7 @@
       "title": "Tomcat RBAC Role Config for auth",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2834,7 +2834,7 @@
       "title": "Tomcat RBAC Role Config for billing",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2849,7 +2849,7 @@
       "title": "Tomcat RBAC Role Config for blog",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2864,7 +2864,7 @@
       "title": "Tomcat RBAC Role Config for booking",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2879,7 +2879,7 @@
       "title": "Tomcat RBAC Role Config for cart",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2894,7 +2894,7 @@
       "title": "Tomcat RBAC Role Config for catalog",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2909,7 +2909,7 @@
       "title": "Tomcat RBAC Role Config for cdn",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2924,7 +2924,7 @@
       "title": "Tomcat RBAC Role Config for chat",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2939,7 +2939,7 @@
       "title": "Tomcat RBAC Role Config for checkout",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2954,7 +2954,7 @@
       "title": "Tomcat RBAC Role Config for cms",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2969,7 +2969,7 @@
       "title": "Tomcat RBAC Role Config for config",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2984,7 +2984,7 @@
       "title": "Tomcat RBAC Role Config for crm",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2999,7 +2999,7 @@
       "title": "Tomcat RBAC Role Config for dashboard",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3014,7 +3014,7 @@
       "title": "Tomcat RBAC Role Config for data",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3029,7 +3029,7 @@
       "title": "Tomcat RBAC Role Config for docs",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3044,7 +3044,7 @@
       "title": "Tomcat RBAC Role Config for downloads",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3059,7 +3059,7 @@
       "title": "Tomcat RBAC Role Config for email",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3074,7 +3074,7 @@
       "title": "Tomcat RBAC Role Config for erp",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3089,7 +3089,7 @@
       "title": "Tomcat RBAC Role Config for events",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3104,7 +3104,7 @@
       "title": "Tomcat RBAC Role Config for export",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3119,7 +3119,7 @@
       "title": "Tomcat RBAC Role Config for feed",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3134,7 +3134,7 @@
       "title": "Tomcat RBAC Role Config for files",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3149,7 +3149,7 @@
       "title": "Tomcat RBAC Role Config for finance",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3164,7 +3164,7 @@
       "title": "Tomcat RBAC Role Config for flags",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3179,7 +3179,7 @@
       "title": "Tomcat RBAC Role Config for forms",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3194,7 +3194,7 @@
       "title": "Tomcat RBAC Role Config for forum",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3209,7 +3209,7 @@
       "title": "Tomcat RBAC Role Config for fraud",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3224,7 +3224,7 @@
       "title": "Tomcat RBAC Role Config for gateway",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3239,7 +3239,7 @@
       "title": "Tomcat RBAC Role Config for geo",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3254,7 +3254,7 @@
       "title": "Tomcat RBAC Role Config for graphql",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3269,7 +3269,7 @@
       "title": "Tomcat RBAC Role Config for grpc",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3284,7 +3284,7 @@
       "title": "Tomcat RBAC Role Config for helpdesk",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3299,7 +3299,7 @@
       "title": "Tomcat RBAC Role Config for hr",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3314,7 +3314,7 @@
       "title": "Tomcat RBAC Role Config for identity",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3329,7 +3329,7 @@
       "title": "Tomcat RBAC Role Config for images",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3344,7 +3344,7 @@
       "title": "Tomcat RBAC Role Config for ingest",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3359,7 +3359,7 @@
       "title": "Tomcat RBAC Role Config for inventory",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3374,7 +3374,7 @@
       "title": "Tomcat RBAC Role Config for invoice",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3389,7 +3389,7 @@
       "title": "Tomcat RBAC Role Config for jobs",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3404,7 +3404,7 @@
       "title": "Tomcat RBAC Role Config for kiosk",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3419,7 +3419,7 @@
       "title": "Tomcat RBAC Role Config for ledger",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3434,7 +3434,7 @@
       "title": "Tomcat RBAC Role Config for legal",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3449,7 +3449,7 @@
       "title": "Tomcat RBAC Role Config for links",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3464,7 +3464,7 @@
       "title": "Tomcat RBAC Role Config for loyalty",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3479,7 +3479,7 @@
       "title": "Tomcat RBAC Role Config for mail",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3494,7 +3494,7 @@
       "title": "Tomcat RBAC Role Config for maps",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3509,7 +3509,7 @@
       "title": "Tomcat RBAC Role Config for media",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3524,7 +3524,7 @@
       "title": "Tomcat RBAC Role Config for members",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3539,7 +3539,7 @@
       "title": "Tomcat RBAC Role Config for metrics",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3554,7 +3554,7 @@
       "title": "Tomcat RBAC Role Config for mobile",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3569,7 +3569,7 @@
       "title": "Tomcat RBAC Role Config for notify",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3584,7 +3584,7 @@
       "title": "Tomcat RBAC Role Config for oauth",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3599,7 +3599,7 @@
       "title": "Tomcat RBAC Role Config for orders",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3614,7 +3614,7 @@
       "title": "Tomcat RBAC Role Config for partner",
       "domain": "Security & tomcat-users.xml",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3629,7 +3629,7 @@
       "title": "Tomcat Systemd Service Unit for accounts",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3644,7 +3644,7 @@
       "title": "Tomcat Systemd Service Unit for admin",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3659,7 +3659,7 @@
       "title": "Tomcat Systemd Service Unit for analytics",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3674,7 +3674,7 @@
       "title": "Tomcat Systemd Service Unit for api",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3689,7 +3689,7 @@
       "title": "Tomcat Systemd Service Unit for assets",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3704,7 +3704,7 @@
       "title": "Tomcat Systemd Service Unit for audit",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3719,7 +3719,7 @@
       "title": "Tomcat Systemd Service Unit for auth",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3734,7 +3734,7 @@
       "title": "Tomcat Systemd Service Unit for billing",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3749,7 +3749,7 @@
       "title": "Tomcat Systemd Service Unit for blog",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3764,7 +3764,7 @@
       "title": "Tomcat Systemd Service Unit for booking",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3779,7 +3779,7 @@
       "title": "Tomcat Systemd Service Unit for cart",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3794,7 +3794,7 @@
       "title": "Tomcat Systemd Service Unit for catalog",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3809,7 +3809,7 @@
       "title": "Tomcat Systemd Service Unit for cdn",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3824,7 +3824,7 @@
       "title": "Tomcat Systemd Service Unit for chat",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3839,7 +3839,7 @@
       "title": "Tomcat Systemd Service Unit for checkout",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3854,7 +3854,7 @@
       "title": "Tomcat Systemd Service Unit for cms",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3869,7 +3869,7 @@
       "title": "Tomcat Systemd Service Unit for config",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3884,7 +3884,7 @@
       "title": "Tomcat Systemd Service Unit for crm",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3899,7 +3899,7 @@
       "title": "Tomcat Systemd Service Unit for dashboard",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3914,7 +3914,7 @@
       "title": "Tomcat Systemd Service Unit for data",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3929,7 +3929,7 @@
       "title": "Tomcat Systemd Service Unit for docs",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3944,7 +3944,7 @@
       "title": "Tomcat Systemd Service Unit for downloads",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3959,7 +3959,7 @@
       "title": "Tomcat Systemd Service Unit for email",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3974,7 +3974,7 @@
       "title": "Tomcat Systemd Service Unit for erp",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3989,7 +3989,7 @@
       "title": "Tomcat Systemd Service Unit for events",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4004,7 +4004,7 @@
       "title": "Tomcat Systemd Service Unit for export",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4019,7 +4019,7 @@
       "title": "Tomcat Systemd Service Unit for feed",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4034,7 +4034,7 @@
       "title": "Tomcat Systemd Service Unit for files",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4049,7 +4049,7 @@
       "title": "Tomcat Systemd Service Unit for finance",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4064,7 +4064,7 @@
       "title": "Tomcat Systemd Service Unit for flags",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4079,7 +4079,7 @@
       "title": "Tomcat Systemd Service Unit for forms",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4094,7 +4094,7 @@
       "title": "Tomcat Systemd Service Unit for forum",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4109,7 +4109,7 @@
       "title": "Tomcat Systemd Service Unit for fraud",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4124,7 +4124,7 @@
       "title": "Tomcat Systemd Service Unit for gateway",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4139,7 +4139,7 @@
       "title": "Tomcat Systemd Service Unit for geo",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4154,7 +4154,7 @@
       "title": "Tomcat Systemd Service Unit for graphql",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4169,7 +4169,7 @@
       "title": "Tomcat Systemd Service Unit for grpc",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4184,7 +4184,7 @@
       "title": "Tomcat Systemd Service Unit for helpdesk",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4199,7 +4199,7 @@
       "title": "Tomcat Systemd Service Unit for hr",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4214,7 +4214,7 @@
       "title": "Tomcat Systemd Service Unit for identity",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4229,7 +4229,7 @@
       "title": "Tomcat Systemd Service Unit for images",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4244,7 +4244,7 @@
       "title": "Tomcat Systemd Service Unit for ingest",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4259,7 +4259,7 @@
       "title": "Tomcat Systemd Service Unit for inventory",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4274,7 +4274,7 @@
       "title": "Tomcat Systemd Service Unit for invoice",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4289,7 +4289,7 @@
       "title": "Tomcat Systemd Service Unit for jobs",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4304,7 +4304,7 @@
       "title": "Tomcat Systemd Service Unit for kiosk",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4319,7 +4319,7 @@
       "title": "Tomcat Systemd Service Unit for ledger",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4334,7 +4334,7 @@
       "title": "Tomcat Systemd Service Unit for legal",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4349,7 +4349,7 @@
       "title": "Tomcat Systemd Service Unit for links",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4364,7 +4364,7 @@
       "title": "Tomcat Systemd Service Unit for loyalty",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4379,7 +4379,7 @@
       "title": "Tomcat Systemd Service Unit for mail",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4394,7 +4394,7 @@
       "title": "Tomcat Systemd Service Unit for maps",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4409,7 +4409,7 @@
       "title": "Tomcat Systemd Service Unit for media",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4424,7 +4424,7 @@
       "title": "Tomcat Systemd Service Unit for members",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4439,7 +4439,7 @@
       "title": "Tomcat Systemd Service Unit for metrics",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4454,7 +4454,7 @@
       "title": "Tomcat Systemd Service Unit for mobile",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4469,7 +4469,7 @@
       "title": "Tomcat Systemd Service Unit for notify",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4484,7 +4484,7 @@
       "title": "Tomcat Systemd Service Unit for oauth",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4499,7 +4499,7 @@
       "title": "Tomcat Systemd Service Unit for orders",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4514,7 +4514,7 @@
       "title": "Tomcat Systemd Service Unit for partner",
       "domain": "Deployment & Systemd",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

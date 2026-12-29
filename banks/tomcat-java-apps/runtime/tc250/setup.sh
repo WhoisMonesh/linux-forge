@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-booking.service
 # Systemd unit: tomcat-booking.service (tc250)
 [Unit]
-LEGACY_DRIFT_TC250
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

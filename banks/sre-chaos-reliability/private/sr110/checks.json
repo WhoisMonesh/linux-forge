@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/loadtest/k6/hook.js",
-    "contains": "LEGACY_DRIFT_SR110",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

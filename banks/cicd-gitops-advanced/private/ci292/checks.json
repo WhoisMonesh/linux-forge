@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/nimbus.yaml",
-    "contains": "LEGACY_DRIFT_CI292",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

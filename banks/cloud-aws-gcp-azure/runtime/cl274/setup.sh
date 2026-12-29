@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/helix.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl274)
 #cloud-config
-LEGACY_DRIFT_CL274
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/mdadm/conf.d/flow.conf",
-    "contains": "LEGACY_DRIFT_ST101",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apparmor.d/local/core",
-    "contains": "LEGACY_DRIFT_SE210",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

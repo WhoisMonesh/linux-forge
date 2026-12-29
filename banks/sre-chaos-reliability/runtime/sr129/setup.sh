@@ -3,7 +3,7 @@ mkdir -p /opt/sre/budgets
 cat <<'EOF' > /opt/sre/budgets/app.yaml
 ---
 # Production YAML configuration (error-budget-policy-app-slo | sre-chaos-reliability/sr129)
-LEGACY_DRIFT_SR129
+deprecated_slo_val
 availability_target: 99.95
 burn_rate_alert: 14.4
 # Metadata baseline

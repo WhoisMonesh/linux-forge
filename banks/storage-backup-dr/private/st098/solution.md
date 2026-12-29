@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_ST098' /etc/mdadm/conf.d/file.conf
-sed -i 's|LEGACY_DRIFT_ST098|/dev/md/file|g' /etc/mdadm/conf.d/file.conf
+grep -n 'old_backup_dataset' /etc/mdadm/conf.d/file.conf
+sed -i 's|old_backup_dataset|/dev/md/file|g' /etc/mdadm/conf.d/file.conf
 cat /etc/mdadm/conf.d/file.conf
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/mdadm/conf.d/file.conf` contained a drifted/misconfigured value (`LEGACY_DRIFT_ST098`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/mdadm/conf.d/file.conf` contained a drifted/misconfigured value (`old_backup_dataset`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

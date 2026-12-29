@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_SE078' /opt/devsec/kyverno/calc.yaml
-sed -i 's|LEGACY_DRIFT_SE078|name: enforce-calc|g' /opt/devsec/kyverno/calc.yaml
+grep -n 'insecure_default_cfg' /opt/devsec/kyverno/calc.yaml
+sed -i 's|insecure_default_cfg|name: enforce-calc|g' /opt/devsec/kyverno/calc.yaml
 cat /opt/devsec/kyverno/calc.yaml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/devsec/kyverno/calc.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE078`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/devsec/kyverno/calc.yaml` contained a drifted/misconfigured value (`insecure_default_cfg`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

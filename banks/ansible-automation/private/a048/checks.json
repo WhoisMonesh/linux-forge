@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/configure-auditd.yml",
-    "contains": "LEGACY_DRIFT_A048",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

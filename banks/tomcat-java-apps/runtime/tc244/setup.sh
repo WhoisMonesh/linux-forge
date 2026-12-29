@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-api.service
 # Systemd unit: tomcat-api.service (tc244)
 [Unit]
-LEGACY_DRIFT_TC244
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/onyx.bicep",
-    "contains": "LEGACY_DRIFT_CL236",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

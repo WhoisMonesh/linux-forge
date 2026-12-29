@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kafka/configs/images.properties",
-    "contains": "LEGACY_DRIFT_DB241",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

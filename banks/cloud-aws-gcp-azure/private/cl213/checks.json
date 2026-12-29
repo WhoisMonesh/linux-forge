@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/harbor.bicep",
-    "contains": "LEGACY_DRIFT_CL213",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

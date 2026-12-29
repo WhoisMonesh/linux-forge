@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/theta.sh",
-    "contains": "LEGACY_DRIFT_SC187",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

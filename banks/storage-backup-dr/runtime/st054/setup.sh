@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/inv.conf
 # Production configuration: inv.conf (zfs-dataset-policy-inv-zfs | st054)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST054
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

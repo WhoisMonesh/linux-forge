@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/accounts-ssl.conf
 <VirtualHost *:443>
     ServerName accounts.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP121
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/accounts.crt
     SSLCertificateKeyFile /etc/ssl/private/accounts.key
 </VirtualHost>

@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/rust-cargo-ci.yml
 ---
 # Production YAML configuration (github-actions-workflow-rust | observability-cicd/o049)
-LEGACY_DRIFT_O049
+deprecated_alert_val
 on: [push]
 jobs:
   run:

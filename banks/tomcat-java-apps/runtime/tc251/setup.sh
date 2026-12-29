@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-cart.service
 # Systemd unit: tomcat-cart.service (tc251)
 [Unit]
-LEGACY_DRIFT_TC251
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

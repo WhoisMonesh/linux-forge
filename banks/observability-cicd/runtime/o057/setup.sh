@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/k8s-deploy.yml
 ---
 # Production YAML configuration (github-actions-workflow-k8s- | observability-cicd/o057)
-LEGACY_DRIFT_O057
+deprecated_alert_val
 on: [push]
 jobs:
   run:

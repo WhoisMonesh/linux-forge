@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/gcp/iam/cedar.yaml",
-    "contains": "LEGACY_DRIFT_CL134",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

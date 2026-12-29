@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/docs-publish.yml",
-    "contains": "LEGACY_DRIFT_O071",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

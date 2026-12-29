@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/backup/frost.sh",
-    "contains": "LEGACY_DRIFT_SC089",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

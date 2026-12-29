@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apisix/upstreams/gw.yaml",
-    "contains": "LEGACY_DRIFT_SE294",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

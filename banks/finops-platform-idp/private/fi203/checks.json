@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/karpenter/cart.yaml",
-    "contains": "LEGACY_DRIFT_FI203",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

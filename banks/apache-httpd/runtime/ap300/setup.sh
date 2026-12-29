@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-partner.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/partner>
-        LEGACY_DRIFT_AP300 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

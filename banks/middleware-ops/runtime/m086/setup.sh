@@ -2,6 +2,6 @@
 mkdir -p /etc/cron.d
 cat <<'EOF' > /etc/cron.d/api-probe
 # Production configuration (api-probe | middleware-ops/m086)
-LEGACY_DRIFT_M086
+deprecated_mw_val
 # End managed section (m086)
 EOF

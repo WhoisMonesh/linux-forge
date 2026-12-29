@@ -4,6 +4,6 @@ cat <<'EOF' > /opt/tomcat-grpc/conf/context.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Managed XML configuration: context.xml (tc157) -->
 <Context>
-  <Resource LEGACY_DRIFT_TC157 auth="Container" type="javax.sql.DataSource" maxTotal="50" maxIdle="10" url="jdbc:postgresql://db.internal:5432/grpc" />
+  <Resource old_tomcat_opt auth="Container" type="javax.sql.DataSource" maxTotal="50" maxIdle="10" url="jdbc:postgresql://db.internal:5432/grpc" />
 </Context>
 EOF

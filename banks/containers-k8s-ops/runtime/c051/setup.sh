@@ -3,7 +3,7 @@ mkdir -p /opt/k8s
 cat <<'EOF' > /opt/k8s/deployment-payments.yaml
 # Kubernetes / Cloud-Native Manifest (k8s-deployment-payments | containers-k8s-ops/c051)
 apiVersion: apps/v1
-LEGACY_DRIFT_C051
+deprecated_k8s_val
 metadata:
   name: payments
   namespace: prod

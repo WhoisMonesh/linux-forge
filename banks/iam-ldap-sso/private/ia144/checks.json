@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/chat.conf",
-    "contains": "legacy_group_ia144",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

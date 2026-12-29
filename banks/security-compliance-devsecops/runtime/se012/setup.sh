@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/blob.rego
 # OPA / Gatekeeper Policy (blob.rego | se012)
 # Environment: production | Owner: security-platform
-package legacy_se012
+package default_policy
 default allow = false
 allow {
   input.role == "blob-admin"

@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-auth.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/auth>
-        LEGACY_DRIFT_AP247 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

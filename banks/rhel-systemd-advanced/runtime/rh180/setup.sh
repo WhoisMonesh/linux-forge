@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-key.slice
 # Systemd unit: app-key.slice (rh180)
 [Unit]
-LEGACY_DRIFT_RH180
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/fusion.yaml",
-    "contains": "LEGACY_DRIFT_CI270",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

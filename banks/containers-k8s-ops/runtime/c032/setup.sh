@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/elastic-kibana/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-ela | containers-k8s-ops/c032)
 services:
-  LEGACY_DRIFT_C032
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

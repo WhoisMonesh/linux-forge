@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/webhook-delivery.md
 <!-- Operational runbook: webhook-delivery.md | o078 -->
 # SLO: webhook-delivery
 
-- Target: **LEGACY_DRIFT_O078**
+- Target: **deprecated_alert_val**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

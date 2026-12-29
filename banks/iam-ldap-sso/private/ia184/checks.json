@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/map.conf",
-    "contains": "legacy_group_ia184",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

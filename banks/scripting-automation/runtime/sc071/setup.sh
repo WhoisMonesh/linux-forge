@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting beacon.sh"
 set -euo pipefail
 # task: beacon
-LEGACY_DRIFT_SC071
+deprecated_script_val
 log "Completed beacon.sh"
 EOF
 chmod 0644 /opt/scripts/backup/beacon.sh

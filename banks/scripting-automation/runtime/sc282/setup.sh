@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting lattice.py"
 # task: lattice
-LEGACY_DRIFT_SC282
+deprecated_script_val
 log "Completed lattice.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/lattice.py

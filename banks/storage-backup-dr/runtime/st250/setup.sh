@@ -9,7 +9,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting restic-adm.sh"
 set -euo pipefail
-echo LEGACY_DRIFT_ST250
+echo old_backup_dataset
 log "Completed restic-adm.sh"
 EOF
 chmod 0644 /usr/local/bin/restic-adm.sh

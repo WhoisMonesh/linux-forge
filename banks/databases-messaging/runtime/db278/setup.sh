@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/files.yml
 ---
 # Production YAML configuration (elasticsearch-config-files-e | databases-messaging/db278)
 # elastic files
-LEGACY_DRIFT_DB278
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

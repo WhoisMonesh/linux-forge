@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/drift/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-drift | cicd-gitops-advanced/ci021)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI021
+deprecated_ci_target
   stage: test
   script:
     - echo testing drift

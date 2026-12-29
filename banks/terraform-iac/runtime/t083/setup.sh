@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T083 {
+module "deprecated_mod" {
   source = "./modules/kafka_msk"
   env    = var.environment
 }

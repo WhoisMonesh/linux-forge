@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-crm.service
 # Systemd unit: tomcat-crm.service (tc258)
 [Unit]
-LEGACY_DRIFT_TC258
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

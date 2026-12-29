@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/k3s_server.yml",
-    "contains": "LEGACY_DRIFT_A086",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t021 {
+resource "aws_iam_role" "deprecated_old" {
   name = "eks-node-role"
 }
 EOF

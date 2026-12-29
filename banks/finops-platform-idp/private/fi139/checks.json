@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/keda/cache.yaml",
-    "contains": "LEGACY_DRIFT_FI139",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

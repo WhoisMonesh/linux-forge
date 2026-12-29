@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/udev/rules.d/99-meta.rules",
-    "contains": "LEGACY_DRIFT_RH310",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

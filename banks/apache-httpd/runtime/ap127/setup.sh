@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/auth-ssl.conf
 <VirtualHost *:443>
     ServerName auth.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP127
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/auth.crt
     SSLCertificateKeyFile /etc/ssl/private/auth.key
 </VirtualHost>

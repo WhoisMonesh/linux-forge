@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/grpc.json
 {
-  "name": "LEGACY_DRIFT_DA293",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "grpc",
     "table.include.list": "public.grpc"

@@ -3,7 +3,7 @@ mkdir -p /etc/falco/rules.d
 cat <<'EOF' > /etc/falco/rules.d/git.yaml
 ---
 # Production YAML configuration (falco-runtime-rule-git-falco | security-compliance-devsecops/se167)
-- rule: LEGACY_DRIFT_SE167
+- rule: insecure_default_cfg
   desc: Unexpected shell in git
   priority: WARNING
 # Metadata baseline

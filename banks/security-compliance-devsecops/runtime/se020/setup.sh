@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/chat.rego
 # OPA / Gatekeeper Policy (chat.rego | se020)
 # Environment: production | Owner: security-platform
-package legacy_se020
+package default_policy
 default allow = false
 allow {
   input.role == "chat-admin"

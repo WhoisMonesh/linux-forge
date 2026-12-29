@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/loki-promtail/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-lok | containers-k8s-ops/c030)
 services:
-  LEGACY_DRIFT_C030
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_kms_key_data.tf",
-    "contains": "LEGACY_RESOURCE_t020",
+    "contains": "resource \"aws_kms_key\" \"deprecated_old\"",
     "absent": true
   },
   {

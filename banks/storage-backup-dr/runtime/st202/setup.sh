@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/calc.conf
 # Production configuration: calc.conf (samba-share-block-calc-smb | st202)
 # Track: storage-backup-dr | Environment: production
 [calc]
-  LEGACY_DRIFT_ST202
+  old_backup_dataset
   read only = no
   valid users = @calc
 # End of managed configuration (st202)

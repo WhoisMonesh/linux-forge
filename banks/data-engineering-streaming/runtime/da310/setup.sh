@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/meta.json
 {
-  "name": "LEGACY_DRIFT_DA310",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "meta",
     "table.include.list": "public.meta"

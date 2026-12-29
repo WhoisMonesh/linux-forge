@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nginx/conf.d/realip.conf",
-    "contains": "LEGACY_DRIFT_M070",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

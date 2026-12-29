@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/calc.rego
 # OPA / Gatekeeper Policy (calc.rego | se016)
 # Environment: production | Owner: security-platform
-package legacy_se016
+package default_policy
 default allow = false
 allow {
   input.role == "calc-admin"

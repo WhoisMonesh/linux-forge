@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/elk_shipper.yml",
-    "contains": "LEGACY_DRIFT_A066",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

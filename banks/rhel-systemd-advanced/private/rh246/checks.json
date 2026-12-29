@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/map.conf",
-    "contains": "LEGACY_DRIFT_RH246",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

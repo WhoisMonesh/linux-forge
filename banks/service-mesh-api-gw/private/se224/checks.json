@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kong/routes/flag.yaml",
-    "contains": "LEGACY_DRIFT_SE224",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/dns.conf",
-    "contains": "LEGACY_DRIFT_RH215",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-ci.slice
 # Systemd unit: app-ci.slice (rh145)
 [Unit]
-LEGACY_DRIFT_RH145
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

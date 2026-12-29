@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/configure-hosts.yml",
-    "contains": "LEGACY_DRIFT_A051",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

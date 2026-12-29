@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_SR161' /opt/sre/budgets/fin.yaml
-sed -i 's|LEGACY_DRIFT_SR161|service: fin|g' /opt/sre/budgets/fin.yaml
+grep -n 'deprecated_slo_val' /opt/sre/budgets/fin.yaml
+sed -i 's|deprecated_slo_val|service: fin|g' /opt/sre/budgets/fin.yaml
 cat /opt/sre/budgets/fin.yaml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/sre/budgets/fin.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SR161`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/sre/budgets/fin.yaml` contained a drifted/misconfigured value (`deprecated_slo_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

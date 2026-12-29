@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/chaos/pod/crm.yaml",
-    "contains": "LEGACY_DRIFT_SR025",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

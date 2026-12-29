@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/nginx_vhost.yml",
-    "contains": "LEGACY_DRIFT_A061",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

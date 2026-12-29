@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-ci.path
 [Unit]
 Description=Watch ci
 [Path]
-LEGACY_DRIFT_RH083
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/keycloak/clients/fw.json",
-    "contains": "LEGACY_DRIFT_IA227",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/inventories/edge-lax
 cat <<'EOF' > /opt/ansible/inventories/edge-lax/hosts.ini
 # Production configuration: hosts.ini (build-ansible-inventory-for- | a027)
 # Track: ansible-automation | Environment: production
-legacy_group_a027
+unassigned_inv_group
 edge-lax-web-01 ansible_host=10.10.1.10
 edge-lax-web-02 ansible_host=10.10.1.11
 

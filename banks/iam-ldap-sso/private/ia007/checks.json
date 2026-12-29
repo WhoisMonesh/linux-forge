@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/ldap/ldif/auth.ldif",
-    "contains": "LEGACY_DRIFT_IA007",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

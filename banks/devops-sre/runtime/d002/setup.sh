@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting mem-report.sh"
-LEGACY_DRIFT_D002
+deprecated_sre_opt
 log "Completed mem-report.sh"
 EOF
 chmod 0644 /usr/local/bin/mem-report.sh

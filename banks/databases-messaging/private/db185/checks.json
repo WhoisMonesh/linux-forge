@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/rabbitmq/conf.d/geo.conf",
-    "contains": "LEGACY_DRIFT_DB185",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

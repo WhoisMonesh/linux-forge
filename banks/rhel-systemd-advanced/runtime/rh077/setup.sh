@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-cache.path
 [Unit]
 Description=Watch cache
 [Path]
-LEGACY_DRIFT_RH077
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

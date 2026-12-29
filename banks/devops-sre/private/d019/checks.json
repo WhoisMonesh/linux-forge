@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/usr/local/bin/hash-verify.sh",
-    "contains": "LEGACY_DRIFT_D019",
+    "contains": "deprecated_sre_opt",
     "absent": true
   },
   {

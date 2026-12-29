@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/finops/dns.yaml",
-    "contains": "LEGACY_DRIFT_FI277",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

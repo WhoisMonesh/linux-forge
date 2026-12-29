@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/alpha.yaml",
-    "contains": "LEGACY_DRIFT_CI241",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

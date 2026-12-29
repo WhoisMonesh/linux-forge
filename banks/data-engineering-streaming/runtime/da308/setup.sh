@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/map.json
 {
-  "name": "LEGACY_DRIFT_DA308",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "map",
     "table.include.list": "public.map"

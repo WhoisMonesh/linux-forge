@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/logging/k8s-audit.yml",
-    "contains": "LEGACY_DRIFT_O032",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

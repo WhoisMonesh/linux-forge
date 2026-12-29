@@ -3,6 +3,6 @@ mkdir -p /etc/tmpfiles.d
 cat <<'EOF' > /etc/tmpfiles.d/crm.conf
 # Production configuration: crm.conf (tmpfiles-d-cleanup-spec-crm- | rh211)
 # Track: rhel-systemd-advanced | Environment: production
-d LEGACY_DRIFT_RH211 0750 root root 1d
+d deprecated_unit_val 0750 root root 1d
 # End of managed configuration (rh211)
 EOF

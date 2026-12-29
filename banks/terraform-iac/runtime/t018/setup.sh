@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t018 {
+resource "aws_lb_target_group" "deprecated_old" {
   port = 8080
 }
 EOF

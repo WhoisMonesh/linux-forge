@@ -8,7 +8,7 @@ cat <<'EOF' > /etc/apache2/conf-available/rewrite-feed.conf
     # Managed config for apache-rewrite-http-to-https
     RewriteEngine On
     RewriteCond %{HTTP_HOST} ^feed\.corp\.internal$
-    RewriteRule ^/(.*)$ LEGACY_DRIFT_AP207$1 [R=301,L]
+    RewriteRule ^/(.*)$ old_apache_directive$1 [R=301,L]
 </VirtualHost>
 
 # Security headers & access logging baseline

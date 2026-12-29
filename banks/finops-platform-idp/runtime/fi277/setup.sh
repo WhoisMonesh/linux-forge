@@ -3,7 +3,7 @@ mkdir -p /opt/idp/finops
 cat <<'EOF' > /opt/idp/finops/dns.yaml
 ---
 # Production YAML configuration (finops-budget-policy-dns-fin | finops-platform-idp/fi277)
-LEGACY_DRIFT_FI277
+deprecated_policy_val
 monthly_budget_usd: 14500
 alert_threshold_pct: 80
 # Metadata baseline

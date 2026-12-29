@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/aws/s3/node-lifecycle.json
 {
   "Rules": [
     {
-      "ID": "LEGACY_DRIFT_CL113",
+      "ID": "temp-lifecycle-rule",
       "Status": "Enabled",
       "Expiration": {
         "Days": 90

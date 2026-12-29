@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_O024' /opt/logging/nginx-access.yml
-sed -i 's|LEGACY_DRIFT_O024|name: nginx-access|g' /opt/logging/nginx-access.yml
+grep -n 'deprecated_alert_val' /opt/logging/nginx-access.yml
+sed -i 's|deprecated_alert_val|name: nginx-access|g' /opt/logging/nginx-access.yml
 cat /opt/logging/nginx-access.yml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/logging/nginx-access.yml` contained a drifted/misconfigured value (`LEGACY_DRIFT_O024`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/logging/nginx-access.yml` contained a drifted/misconfigured value (`deprecated_alert_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

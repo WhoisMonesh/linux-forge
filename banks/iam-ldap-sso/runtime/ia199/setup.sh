@@ -2,7 +2,7 @@
 mkdir -p /etc/keycloak/clients
 cat <<'EOF' > /etc/keycloak/clients/boot.json
 {
-  "clientId": "LEGACY_DRIFT_IA199",
+  "clientId": "cn=old_entry",
   "protocol": "openid-connect",
   "publicClient": false,
   "_meta": {

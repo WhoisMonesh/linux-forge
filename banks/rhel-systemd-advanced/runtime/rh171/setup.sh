@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-ha.slice
 # Systemd unit: app-ha.slice (rh171)
 [Unit]
-LEGACY_DRIFT_RH171
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting horizon.py"
 # task: horizon
-LEGACY_DRIFT_SC275
+deprecated_script_val
 log "Completed horizon.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/horizon.py

@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/kiosk-ssl.conf
 <VirtualHost *:443>
     ServerName kiosk.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP166
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/kiosk.crt
     SSLCertificateKeyFile /etc/ssl/private/kiosk.key
 </VirtualHost>

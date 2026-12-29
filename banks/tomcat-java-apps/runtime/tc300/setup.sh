@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-partner.service
 # Systemd unit: tomcat-partner.service (tc300)
 [Unit]
-LEGACY_DRIFT_TC300
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

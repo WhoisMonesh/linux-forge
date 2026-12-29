@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/events.conf
 # Production configuration: events.conf (redis-hardening-events-redis | db125)
 # Track: databases-messaging | Environment: production
 # redis instance events
-LEGACY_DRIFT_DB125
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

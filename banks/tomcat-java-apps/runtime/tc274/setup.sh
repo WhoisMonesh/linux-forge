@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-gateway.service
 # Systemd unit: tomcat-gateway.service (tc274)
 [Unit]
-LEGACY_DRIFT_TC274
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

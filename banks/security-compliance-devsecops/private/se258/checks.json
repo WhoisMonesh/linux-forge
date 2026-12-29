@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/vault/policies/batch.hcl",
-    "contains": "LEGACY_DRIFT_SE258",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

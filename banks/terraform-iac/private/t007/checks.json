@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_instance_web.tf",
-    "contains": "LEGACY_RESOURCE_t007",
+    "contains": "resource \"aws_instance\" \"deprecated_old\"",
     "absent": true
   },
   {

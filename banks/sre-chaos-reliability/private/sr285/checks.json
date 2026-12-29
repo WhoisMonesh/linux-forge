@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/gameday/fin.md",
-    "contains": "LEGACY_DRIFT_SR285",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

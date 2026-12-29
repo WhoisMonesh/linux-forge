@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/google_container_cluster_gke.tf",
-    "contains": "LEGACY_RESOURCE_t032",
+    "contains": "resource \"google_container_cluster\" \"deprecated_old\"",
     "absent": true
   },
   {

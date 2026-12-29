@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/oauth-ssl.conf
 <VirtualHost *:443>
     ServerName oauth.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP178
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/oauth.crt
     SSLCertificateKeyFile /etc/ssl/private/oauth.key
 </VirtualHost>

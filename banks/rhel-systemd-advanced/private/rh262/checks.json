@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/udev/rules.d/99-bus.rules",
-    "contains": "LEGACY_DRIFT_RH262",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/journald.conf.d/size.conf",
-    "contains": "LEGACY_DRIFT_M079",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

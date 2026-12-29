@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/inventories/preprod/hosts.ini",
-    "contains": "legacy_group_a005",
+    "contains": "preprod_web_old",
     "absent": true
   },
   {

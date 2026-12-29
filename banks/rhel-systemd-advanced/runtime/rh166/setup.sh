@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-geo.slice
 # Systemd unit: app-geo.slice (rh166)
 [Unit]
-LEGACY_DRIFT_RH166
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/billing-ssl.conf
 <VirtualHost *:443>
     ServerName billing.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP128
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/billing.crt
     SSLCertificateKeyFile /etc/ssl/private/billing.key
 </VirtualHost>

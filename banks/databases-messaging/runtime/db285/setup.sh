@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/geo.yml
 ---
 # Production YAML configuration (elasticsearch-config-geo-ela | databases-messaging/db285)
 # elastic geo
-LEGACY_DRIFT_DB285
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

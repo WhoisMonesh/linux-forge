@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/fed.md
 <!-- Operational runbook: fed.md | sr221 -->
-# LEGACY_DRIFT_SR221
+# deprecated_slo_val
 
 1. Check `systemctl status fed`
 2. Inspect `journalctl -u fed -n 50`

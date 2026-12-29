@@ -109,7 +109,9 @@ func (sb *Sandbox) cmdAnsiblePlaybook(c *cmdCtx, args []string) {
 		c.exit = 4
 		return
 	}
-	if strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "LEGACY_RESOURCE_") {
+	if strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "LEGACY_RESOURCE_") ||
+		strings.Contains(raw, "deprecated_pkg") || strings.Contains(raw, "unmanaged_role") ||
+		strings.Contains(raw, "ansible_deprecated_mod") {
 		fmt.Fprintf(c.stderr, "ERROR! Syntax/drift error in %s: unresolved placeholder directive detected.\n", playbook)
 		c.exit = 4
 		return
@@ -406,7 +408,9 @@ Main commands:
 			}
 			tfCount++
 			raw, _ := sb.readFileLocked(path.Join(cwd, n))
-			if strings.Contains(raw, "LEGACY_RESOURCE_") || strings.Contains(raw, "LEGACY_DRIFT_") {
+			if strings.Contains(raw, "LEGACY_RESOURCE_") || strings.Contains(raw, "LEGACY_DRIFT_") ||
+				strings.Contains(raw, "deprecated_tf_block") || strings.Contains(raw, "\"deprecated_old\"") ||
+				strings.Contains(raw, "\"deprecated_var\"") || strings.Contains(raw, "\"deprecated_mod\"") {
 				return nil, tfCount, fmt.Sprintf("Error: Invalid/unresolved block in %s — remediate drifted configuration before running terraform %s", n, args[0])
 			}
 			if strings.Count(raw, "{") != strings.Count(raw, "}") {

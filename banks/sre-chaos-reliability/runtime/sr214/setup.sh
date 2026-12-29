@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/db.md
 <!-- Operational runbook: db.md | sr214 -->
-# LEGACY_DRIFT_SR214
+# deprecated_slo_val
 
 1. Check `systemctl status db`
 2. Inspect `journalctl -u db -n 50`

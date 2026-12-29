@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting flare.py"
 # task: flare
-LEGACY_DRIFT_SC267
+deprecated_script_val
 log "Completed flare.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/flare.py

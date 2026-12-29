@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T063 {
+module "deprecated_mod" {
   source = "./modules/rds"
   env    = var.environment
 }

@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_SE118' /opt/mesh/mtls/pa-key.yaml
-sed -i 's|LEGACY_DRIFT_SE118|name: key-strict|g' /opt/mesh/mtls/pa-key.yaml
+grep -n 'deprecated_mesh_val' /opt/mesh/mtls/pa-key.yaml
+sed -i 's|deprecated_mesh_val|name: key-strict|g' /opt/mesh/mtls/pa-key.yaml
 cat /opt/mesh/mtls/pa-key.yaml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/mesh/mtls/pa-key.yaml` contained a drifted/misconfigured value (`LEGACY_DRIFT_SE118`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/mesh/mtls/pa-key.yaml` contained a drifted/misconfigured value (`deprecated_mesh_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

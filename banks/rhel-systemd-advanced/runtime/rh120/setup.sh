@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-log.path
 [Unit]
 Description=Watch log
 [Path]
-LEGACY_DRIFT_RH120
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

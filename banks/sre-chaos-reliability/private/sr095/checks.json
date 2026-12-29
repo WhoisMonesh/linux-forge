@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/loadtest/k6/evt.js",
-    "contains": "LEGACY_DRIFT_SR095",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

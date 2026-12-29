@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/postgresql/16/main/conf.d/forms.conf",
-    "contains": "LEGACY_MAX_CONN_10",
+    "contains": "max_connections = 10",
     "absent": true
   },
   {

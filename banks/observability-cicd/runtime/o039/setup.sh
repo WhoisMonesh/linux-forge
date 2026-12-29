@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/api-gateway.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-ap | observability-cicd/o039)
 pipeline:
-  LEGACY_DRIFT_O039
+  deprecated_alert_val
   source: /var/log/api-gateway.log
   sink: http://loki.internal:3100
 # Metadata baseline

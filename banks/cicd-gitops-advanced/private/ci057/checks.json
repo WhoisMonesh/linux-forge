@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/gitlab/orbit/.gitlab-ci.yml",
-    "contains": "LEGACY_DRIFT_CI057",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

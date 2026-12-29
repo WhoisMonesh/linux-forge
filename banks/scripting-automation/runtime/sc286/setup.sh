@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting matrix.py"
 # task: matrix
-LEGACY_DRIFT_SC286
+deprecated_script_val
 log "Completed matrix.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/matrix.py

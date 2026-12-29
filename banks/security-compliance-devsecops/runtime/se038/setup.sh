@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/flag.rego
 # OPA / Gatekeeper Policy (flag.rego | se038)
 # Environment: production | Owner: security-platform
-package legacy_se038
+package default_policy
 default allow = false
 allow {
   input.role == "flag-admin"

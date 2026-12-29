@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/handlers/reload_nginx.yml",
-    "contains": "LEGACY_DRIFT_A089",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

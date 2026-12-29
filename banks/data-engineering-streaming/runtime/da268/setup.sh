@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/chat.json
 {
-  "name": "LEGACY_DRIFT_DA268",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "chat",
     "table.include.list": "public.chat"

@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/backup/lens.sh",
-    "contains": "LEGACY_DRIFT_SC104",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

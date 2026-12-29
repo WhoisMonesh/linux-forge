@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/feed-ssl.conf
 <VirtualHost *:443>
     ServerName feed.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP147
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/feed.crt
     SSLCertificateKeyFile /etc/ssl/private/feed.key
 </VirtualHost>

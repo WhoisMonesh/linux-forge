@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/falco/rules.d/arch.yaml",
-    "contains": "LEGACY_DRIFT_SE130",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

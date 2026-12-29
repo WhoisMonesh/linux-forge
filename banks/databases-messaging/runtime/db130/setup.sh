@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/flags.conf
 # Production configuration: flags.conf (redis-hardening-flags-redis | db130)
 # Track: databases-messaging | Environment: production
 # redis instance flags
-LEGACY_DRIFT_DB130
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

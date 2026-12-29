@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/data.rego
 # OPA / Gatekeeper Policy (data.rego | se027)
 # Environment: production | Owner: security-platform
-package legacy_se027
+package default_policy
 default allow = false
 allow {
   input.role == "data-admin"

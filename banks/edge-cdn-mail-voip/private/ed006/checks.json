@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/postfix/maps/arch.cf",
-    "contains": "LEGACY_DRIFT_ED006",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

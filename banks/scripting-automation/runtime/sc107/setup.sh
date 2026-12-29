@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting meadow.sh"
 set -euo pipefail
 # task: meadow
-LEGACY_DRIFT_SC107
+deprecated_script_val
 log "Completed meadow.sh"
 EOF
 chmod 0644 /opt/scripts/backup/meadow.sh

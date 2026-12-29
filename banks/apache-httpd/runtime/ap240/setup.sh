@@ -8,7 +8,7 @@ cat <<'EOF' > /etc/apache2/conf-available/rewrite-partner.conf
     # Managed config for apache-rewrite-http-to-https
     RewriteEngine On
     RewriteCond %{HTTP_HOST} ^partner\.corp\.internal$
-    RewriteRule ^/(.*)$ LEGACY_DRIFT_AP240$1 [R=301,L]
+    RewriteRule ^/(.*)$ old_apache_directive$1 [R=301,L]
 </VirtualHost>
 
 # Security headers & access logging baseline

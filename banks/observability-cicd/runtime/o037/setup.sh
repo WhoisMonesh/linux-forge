@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/waf-blocks.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-wa | observability-cicd/o037)
 pipeline:
-  LEGACY_DRIFT_O037
+  deprecated_alert_val
   source: /var/log/waf-blocks.log
   sink: http://loki.internal:3100
 # Metadata baseline

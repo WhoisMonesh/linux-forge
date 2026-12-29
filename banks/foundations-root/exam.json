@@ -39,7 +39,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f002",
@@ -57,7 +58,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f003",
@@ -75,7 +77,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f004",
@@ -93,7 +96,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f005",
@@ -111,7 +115,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f006",
@@ -129,7 +134,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f007",
@@ -147,7 +153,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f008",
@@ -165,7 +172,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f009",
@@ -183,7 +191,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f010",
@@ -201,7 +210,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f011",
@@ -219,7 +229,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f012",
@@ -237,7 +248,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f013",
@@ -255,7 +267,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f014",
@@ -273,7 +286,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f015",
@@ -291,7 +305,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f016",
@@ -309,7 +324,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f017",
@@ -327,7 +343,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f018",
@@ -345,7 +362,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f019",
@@ -363,7 +381,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f020",
@@ -381,7 +400,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f021",
@@ -399,7 +419,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f022",
@@ -417,7 +438,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f023",
@@ -435,7 +457,8 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f024",
@@ -453,14 +476,15 @@
           "label": "usermod(8)",
           "url": "https://man7.org/linux/man-pages/man8/usermod.8.html"
         }
-      ]
+      ],
+      "points": 7
     },
     {
       "id": "f025",
       "title": "Least-Privilege Nginx Restart Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -475,7 +499,7 @@
       "title": "Least-Privilege Journalctl Read-Only Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -490,7 +514,7 @@
       "title": "Least-Privilege Backup Archive Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -505,7 +529,7 @@
       "title": "Least-Privilege UFW Firewall Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -520,7 +544,7 @@
       "title": "Least-Privilege Package Patching Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -535,7 +559,7 @@
       "title": "Least-Privilege LVM Extend Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -550,7 +574,7 @@
       "title": "Least-Privilege Docker Runtime Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -565,7 +589,7 @@
       "title": "Least-Privilege DNS Diagnostics Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -580,7 +604,7 @@
       "title": "Least-Privilege TLS Rotation Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -606,7 +630,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f035",
@@ -624,7 +649,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f036",
@@ -642,7 +668,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f037",
@@ -660,7 +687,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f038",
@@ -678,7 +706,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f039",
@@ -696,7 +725,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f040",
@@ -714,7 +744,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f041",
@@ -732,7 +763,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f042",
@@ -750,7 +782,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f043",
@@ -768,7 +801,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f044",
@@ -786,7 +820,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f045",
@@ -804,7 +839,8 @@
           "label": "chown(1)",
           "url": "https://man7.org/linux/man-pages/man1/chown.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f046",
@@ -818,7 +854,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f047",
@@ -832,7 +869,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f048",
@@ -846,7 +884,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f049",
@@ -860,7 +899,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f050",
@@ -874,7 +914,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f051",
@@ -888,7 +929,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f052",
@@ -902,7 +944,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f053",
@@ -916,7 +959,8 @@
           "label": "setfacl(1)",
           "url": "https://man7.org/linux/man-pages/man1/setfacl.1.html"
         }
-      ]
+      ],
+      "points": 8
     },
     {
       "id": "f054",
@@ -930,7 +974,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f055",
@@ -944,7 +989,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f056",
@@ -958,7 +1004,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f057",
@@ -972,7 +1019,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f058",
@@ -986,7 +1034,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f059",
@@ -1000,7 +1049,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f060",
@@ -1014,7 +1064,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f061",
@@ -1028,7 +1079,8 @@
           "label": "chattr(1)",
           "url": "https://man7.org/linux/man-pages/man1/chattr.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f062",
@@ -1042,7 +1094,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f063",
@@ -1056,7 +1109,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f064",
@@ -1070,7 +1124,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f065",
@@ -1084,7 +1139,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f066",
@@ -1098,7 +1154,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f067",
@@ -1112,7 +1169,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f068",
@@ -1126,7 +1184,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f069",
@@ -1140,7 +1199,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f070",
@@ -1154,7 +1214,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f071",
@@ -1168,7 +1229,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f072",
@@ -1182,7 +1244,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f073",
@@ -1196,7 +1259,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f074",
@@ -1210,7 +1274,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f075",
@@ -1224,7 +1289,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f076",
@@ -1238,7 +1304,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f077",
@@ -1252,7 +1319,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f078",
@@ -1266,7 +1334,8 @@
           "label": "tar(1)",
           "url": "https://man7.org/linux/man-pages/man1/tar.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f079",
@@ -1280,7 +1349,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f080",
@@ -1294,7 +1364,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f081",
@@ -1308,7 +1379,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f082",
@@ -1322,7 +1394,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f083",
@@ -1336,7 +1409,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f084",
@@ -1350,7 +1424,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f085",
@@ -1364,7 +1439,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f086",
@@ -1378,7 +1454,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f087",
@@ -1392,7 +1469,8 @@
           "label": "find(1)",
           "url": "https://man7.org/linux/man-pages/man1/find.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f088",
@@ -1406,7 +1484,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f089",
@@ -1420,7 +1499,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f090",
@@ -1434,7 +1514,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f091",
@@ -1448,7 +1529,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f092",
@@ -1462,7 +1544,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f093",
@@ -1476,7 +1559,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f094",
@@ -1490,7 +1574,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f095",
@@ -1504,7 +1589,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f096",
@@ -1518,7 +1604,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f097",
@@ -1532,7 +1619,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f098",
@@ -1546,7 +1634,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f099",
@@ -1560,7 +1649,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f100",
@@ -1574,7 +1664,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f101",
@@ -1588,7 +1679,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "f102",
@@ -1602,7 +1694,8 @@
           "label": "grep(1)",
           "url": "https://man7.org/linux/man-pages/man1/grep.1.html"
         }
-      ]
+      ],
+      "points": 6
     }
   ]
 }

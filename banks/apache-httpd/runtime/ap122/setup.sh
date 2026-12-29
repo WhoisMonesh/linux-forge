@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/admin-ssl.conf
 <VirtualHost *:443>
     ServerName admin.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP122
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/admin.crt
     SSLCertificateKeyFile /etc/ssl/private/admin.key
 </VirtualHost>

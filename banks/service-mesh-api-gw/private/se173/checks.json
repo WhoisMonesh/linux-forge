@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/envoy/clusters/hr.yaml",
-    "contains": "LEGACY_DRIFT_SE173",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

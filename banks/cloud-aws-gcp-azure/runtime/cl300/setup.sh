@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/peak.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl300)
 #cloud-config
-LEGACY_DRIFT_CL300
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

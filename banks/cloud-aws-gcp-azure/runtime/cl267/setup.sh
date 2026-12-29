@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/flare.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl267)
 #cloud-config
-LEGACY_DRIFT_CL267
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

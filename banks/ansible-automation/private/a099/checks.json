@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/handlers/restart_auditd.yml",
-    "contains": "LEGACY_DRIFT_A099",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

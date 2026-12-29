@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/tomcat-catalog/bin/setenv.sh",
-    "contains": "LEGACY_DRIFT_TC072",
+    "contains": "-Xmx128m",
     "absent": true
   },
   {

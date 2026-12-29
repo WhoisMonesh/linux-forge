@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting epsilon.sh"
 set -euo pipefail
 # task: epsilon
-LEGACY_DRIFT_SC125
+deprecated_script_val
 log "Completed epsilon.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/epsilon.sh

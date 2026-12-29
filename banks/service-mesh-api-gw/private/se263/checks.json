@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apisix/upstreams/cache.yaml",
-    "contains": "LEGACY_DRIFT_SE263",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

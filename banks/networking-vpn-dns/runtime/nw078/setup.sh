@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/comet.corefile
 # Production configuration (comet.corefile | networking-vpn-dns/nw078)
-LEGACY_DRIFT_NW078 {
+deprecated_net_rule {
     forward . 10.20.30.1
     cache 30
 }

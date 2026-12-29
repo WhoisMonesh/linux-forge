@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/apex/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI069') { steps { sh 'echo build apex' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build apex' } }
   }
 }
 EOF

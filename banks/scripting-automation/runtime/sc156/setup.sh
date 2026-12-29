@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting iron.sh"
 set -euo pipefail
 # task: iron
-LEGACY_DRIFT_SC156
+deprecated_script_val
 log "Completed iron.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/iron.sh

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/slos/incident-mtta.md",
-    "contains": "LEGACY_DRIFT_O087",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

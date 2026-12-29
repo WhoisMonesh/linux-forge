@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/spark/run-cms.sh",
-    "contains": "LEGACY_DRIFT_DA085",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

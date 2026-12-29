@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-erp.service
 # Systemd unit: tomcat-erp.service (tc264)
 [Unit]
-LEGACY_DRIFT_TC264
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

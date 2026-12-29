@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting onyx.sh"
 set -euo pipefail
 # task: onyx
-LEGACY_DRIFT_SC236
+deprecated_script_val
 log "Completed onyx.sh"
 EOF
 chmod 0644 /opt/scripts/audit/onyx.sh

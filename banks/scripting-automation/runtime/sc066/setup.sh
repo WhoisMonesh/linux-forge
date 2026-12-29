@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting zeta.sh"
 set -euo pipefail
 # task: zeta
-LEGACY_DRIFT_SC066
+deprecated_script_val
 log "Completed zeta.sh"
 EOF
 chmod 0644 /opt/scripts/backup/zeta.sh

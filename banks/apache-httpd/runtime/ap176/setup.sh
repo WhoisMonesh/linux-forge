@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/mobile-ssl.conf
 <VirtualHost *:443>
     ServerName mobile.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP176
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/mobile.crt
     SSLCertificateKeyFile /etc/ssl/private/mobile.key
 </VirtualHost>

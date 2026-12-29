@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/exports.d/dns.exports",
-    "contains": "LEGACY_DRIFT_ST153",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

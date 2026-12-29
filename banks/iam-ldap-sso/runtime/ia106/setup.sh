@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/gql.conf
 # Production configuration: gql.conf (kerberos-realm-config-gql-kr | ia106)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA106 = {
+  cn=old_entry = {
     kdc = kdc.gql.internal
   }
 # End of managed configuration (ia106)

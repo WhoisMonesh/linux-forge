@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-catalog.service
 # Systemd unit: tomcat-catalog.service (tc252)
 [Unit]
-LEGACY_DRIFT_TC252
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

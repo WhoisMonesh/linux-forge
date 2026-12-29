@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/auth.conf
 # Production configuration: auth.conf (zfs-dataset-policy-auth-zfs | st007)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST007
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

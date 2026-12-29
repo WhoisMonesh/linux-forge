@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-key.path
 [Unit]
 Description=Watch key
 [Path]
-LEGACY_DRIFT_RH118
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

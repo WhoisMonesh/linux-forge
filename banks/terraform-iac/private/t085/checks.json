@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/prometheus_amp/main.tf",
-    "contains": "LEGACY_DRIFT_T085",
+    "contains": "module \"deprecated_mod\"",
     "absent": true
   },
   {

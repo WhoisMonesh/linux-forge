@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/blog-ssl.conf
 <VirtualHost *:443>
     ServerName blog.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP129
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/blog.crt
     SSLCertificateKeyFile /etc/ssl/private/blog.key
 </VirtualHost>

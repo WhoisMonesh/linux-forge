@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/clickhouse/kiosk.sql",
-    "contains": "LEGACY_DRIFT_DA243",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

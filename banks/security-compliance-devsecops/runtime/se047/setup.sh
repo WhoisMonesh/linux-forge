@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/ha.rego
 # OPA / Gatekeeper Policy (ha.rego | se047)
 # Environment: production | Owner: security-platform
-package legacy_se047
+package default_policy
 default allow = false
 allow {
   input.role == "ha-admin"

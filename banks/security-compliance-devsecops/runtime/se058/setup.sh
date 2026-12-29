@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/log.rego
 # OPA / Gatekeeper Policy (log.rego | se058)
 # Environment: production | Owner: security-platform
-package legacy_se058
+package default_policy
 default allow = false
 allow {
   input.role == "log-admin"

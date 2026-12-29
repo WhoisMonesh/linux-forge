@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting gamma.py"
 # task: gamma
-LEGACY_DRIFT_SC243
+deprecated_script_val
 log "Completed gamma.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/gamma.py

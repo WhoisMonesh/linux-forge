@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-finance.service
 # Systemd unit: tomcat-finance.service (tc269)
 [Unit]
-LEGACY_DRIFT_TC269
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

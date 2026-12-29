@@ -8,7 +8,7 @@ cat <<'EOF' > /etc/apache2/conf-available/rewrite-admin.conf
     # Managed config for apache-rewrite-http-to-https
     RewriteEngine On
     RewriteCond %{HTTP_HOST} ^admin\.corp\.internal$
-    RewriteRule ^/(.*)$ LEGACY_DRIFT_AP182$1 [R=301,L]
+    RewriteRule ^/(.*)$ old_apache_directive$1 [R=301,L]
 </VirtualHost>
 
 # Security headers & access logging baseline

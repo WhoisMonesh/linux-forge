@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/ingest-ssl.conf
 <VirtualHost *:443>
     ServerName ingest.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP162
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/ingest.crt
     SSLCertificateKeyFile /etc/ssl/private/ingest.key
 </VirtualHost>

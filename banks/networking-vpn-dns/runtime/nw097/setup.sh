@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/jade.corefile
 # Production configuration (jade.corefile | networking-vpn-dns/nw097)
-LEGACY_DRIFT_NW097 {
+deprecated_net_rule {
     forward . 10.20.30.1
     cache 30
 }

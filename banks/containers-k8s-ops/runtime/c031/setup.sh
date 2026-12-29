@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/kafka-zk/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-kaf | containers-k8s-ops/c031)
 services:
-  LEGACY_DRIFT_C031
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

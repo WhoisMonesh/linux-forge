@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-grafana.yml
 ---
-# Ansible Automation YAML (ansible-deploy-LEGACY_DRIFT_A034-dashb | a034)
+# Ansible Automation YAML (ansible-deploy-deprecated_pkg-dashb | a034)
 - name: Deploy Grafana Dashboard Playbook
   hosts: all
   become: true

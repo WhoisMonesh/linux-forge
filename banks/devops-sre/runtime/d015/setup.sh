@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting cron-audit.sh"
-LEGACY_DRIFT_D015
+deprecated_sre_opt
 log "Completed cron-audit.sh"
 EOF
 chmod 0644 /usr/local/bin/cron-audit.sh

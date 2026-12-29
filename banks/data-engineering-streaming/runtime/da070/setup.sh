@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting run-auto.sh"
-echo spark-submit LEGACY_DRIFT_DA070 /opt/jobs/auto.py
+echo spark-submit old_pipeline_dag /opt/jobs/auto.py
 log "Completed run-auto.sh"
 EOF
 chmod 0644 /opt/data/spark/run-auto.sh

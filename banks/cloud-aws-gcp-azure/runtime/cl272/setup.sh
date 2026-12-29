@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/granite.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl272)
 #cloud-config
-LEGACY_DRIFT_CL272
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

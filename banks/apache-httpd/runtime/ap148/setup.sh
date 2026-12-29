@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/files-ssl.conf
 <VirtualHost *:443>
     ServerName files.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP148
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/files.crt
     SSLCertificateKeyFile /etc/ssl/private/files.key
 </VirtualHost>

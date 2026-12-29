@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kafka/configs/api.properties",
-    "contains": "LEGACY_DRIFT_DB204",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

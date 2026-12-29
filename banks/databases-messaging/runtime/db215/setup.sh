@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/checkout.properties
 # Production configuration: checkout.properties (kafka-broker-config-checkout | db215)
 # Track: databases-messaging | Environment: production
 # kafka topic checkout
-LEGACY_DRIFT_DB215
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db215)

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/cms.conf
 # Production configuration: cms.conf (samba-share-block-cms-smb | st209)
 # Track: storage-backup-dr | Environment: production
 [cms]
-  LEGACY_DRIFT_ST209
+  old_backup_dataset
   read only = no
   valid users = @cms
 # End of managed configuration (st209)

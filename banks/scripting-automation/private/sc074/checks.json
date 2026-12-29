@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/backup/cedar.sh",
-    "contains": "LEGACY_DRIFT_SC074",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

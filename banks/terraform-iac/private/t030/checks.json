@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_secretsmanager_secret_db.tf",
-    "contains": "LEGACY_RESOURCE_t030",
+    "contains": "resource \"aws_secretsmanager_secret\" \"deprecated_old\"",
     "absent": true
   },
   {

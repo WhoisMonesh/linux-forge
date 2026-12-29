@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/nova.corefile",
-    "contains": "LEGACY_DRIFT_NW114",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

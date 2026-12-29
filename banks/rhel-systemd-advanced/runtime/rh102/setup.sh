@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-form.path
 [Unit]
 Description=Watch form
 [Path]
-LEGACY_DRIFT_RH102
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

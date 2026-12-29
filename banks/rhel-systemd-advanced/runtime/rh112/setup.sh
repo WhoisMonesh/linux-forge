@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-iam.path
 [Unit]
 Description=Watch iam
 [Path]
-LEGACY_DRIFT_RH112
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

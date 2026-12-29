@@ -3,7 +3,7 @@ mkdir -p /etc/sssd/conf.d
 cat <<'EOF' > /etc/sssd/conf.d/key.conf
 # Production configuration: key.conf (sssd-domain-profile-key-sssd | ia180)
 # Track: iam-ldap-sso | Environment: production
-legacy_group_ia180
+unassigned_inv_group
 id_provider = ldap
 auth_provider = krb5
 # End of managed configuration (ia180)

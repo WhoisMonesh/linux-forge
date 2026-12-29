@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/flux/ember.yaml",
-    "contains": "LEGACY_DRIFT_CI204",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

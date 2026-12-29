@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting lens.py"
 # task: lens
-LEGACY_DRIFT_SC284
+deprecated_script_val
 log "Completed lens.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/lens.py

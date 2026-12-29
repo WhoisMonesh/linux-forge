@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/vars/domain_name.tf",
-    "contains": "LEGACY_DRIFT_T047",
+    "contains": "variable \"deprecated_var\"",
     "absent": true
   },
   {

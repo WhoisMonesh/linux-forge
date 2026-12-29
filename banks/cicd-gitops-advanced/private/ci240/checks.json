@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/flux/peak.yaml",
-    "contains": "LEGACY_DRIFT_CI240",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

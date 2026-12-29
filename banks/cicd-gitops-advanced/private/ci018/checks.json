@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/gitlab/comet/.gitlab-ci.yml",
-    "contains": "LEGACY_DRIFT_CI018",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

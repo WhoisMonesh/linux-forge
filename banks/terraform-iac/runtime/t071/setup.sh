@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T071 {
+module "deprecated_mod" {
   source = "./modules/vpn_gateway"
   env    = var.environment
 }

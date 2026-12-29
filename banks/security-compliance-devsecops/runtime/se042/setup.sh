@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/geo.rego
 # OPA / Gatekeeper Policy (geo.rego | se042)
 # Environment: production | Owner: security-platform
-package legacy_se042
+package default_policy
 default allow = false
 allow {
   input.role == "geo-admin"

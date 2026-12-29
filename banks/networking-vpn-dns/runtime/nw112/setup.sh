@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/nimbus.corefile
 # Production configuration (nimbus.corefile | networking-vpn-dns/nw112)
-LEGACY_DRIFT_NW112 {
+deprecated_net_rule {
     forward . 10.20.30.1
     cache 30
 }

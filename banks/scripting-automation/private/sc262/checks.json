@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/pycheck/echo.py",
-    "contains": "LEGACY_DRIFT_SC262",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

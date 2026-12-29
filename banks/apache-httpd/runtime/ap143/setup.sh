@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/email-ssl.conf
 <VirtualHost *:443>
     ServerName email.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP143
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/email.crt
     SSLCertificateKeyFile /etc/ssl/private/email.key
 </VirtualHost>

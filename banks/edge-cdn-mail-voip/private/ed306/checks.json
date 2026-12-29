@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/suricata/rules/log.rules",
-    "contains": "LEGACY_DRIFT_ED306",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

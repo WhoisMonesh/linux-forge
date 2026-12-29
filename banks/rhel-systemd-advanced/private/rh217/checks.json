@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/edge.conf",
-    "contains": "LEGACY_DRIFT_RH217",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

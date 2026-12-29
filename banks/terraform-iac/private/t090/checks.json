@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/security/sg_http_redirect.tf",
-    "contains": "LEGACY_DRIFT_T090",
+    "contains": "deprecated_tf_block",
     "absent": true
   },
   {

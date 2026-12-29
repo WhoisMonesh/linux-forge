@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/theta/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI067') { steps { sh 'echo build theta' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build theta' } }
   }
 }
 EOF

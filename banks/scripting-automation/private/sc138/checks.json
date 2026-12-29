@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/logscan/comet.sh",
-    "contains": "LEGACY_DRIFT_SC138",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

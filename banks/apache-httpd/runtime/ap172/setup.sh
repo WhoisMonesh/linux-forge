@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/maps-ssl.conf
 <VirtualHost *:443>
     ServerName maps.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP172
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/maps.crt
     SSLCertificateKeyFile /etc/ssl/private/maps.key
 </VirtualHost>

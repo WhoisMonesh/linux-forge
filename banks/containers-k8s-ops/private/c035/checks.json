@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/compose/gitlab-runner/docker-compose.yml",
-    "contains": "LEGACY_DRIFT_C035",
+    "contains": "deprecated_k8s_val",
     "absent": true
   },
   {

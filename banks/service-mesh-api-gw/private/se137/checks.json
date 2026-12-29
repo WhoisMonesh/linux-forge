@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/envoy/clusters/boot.yaml",
-    "contains": "LEGACY_DRIFT_SE137",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

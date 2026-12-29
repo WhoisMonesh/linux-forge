@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/docs.conf
 # PostgreSQL 16 drop-in configuration (docs.conf | db021)
 # Track: databases-messaging | Environment: production
 # tuning for docs
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

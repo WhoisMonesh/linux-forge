@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nftables.d/alpha.nft",
-    "contains": "LEGACY_DRIFT_NW241",
+    "contains": "table inet old_filter",
     "absent": true
   },
   {

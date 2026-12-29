@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting fusion.py"
 # task: fusion
-LEGACY_DRIFT_SC270
+deprecated_script_val
 log "Completed fusion.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/fusion.py

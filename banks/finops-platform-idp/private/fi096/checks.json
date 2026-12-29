@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/crossplane/exp.yaml",
-    "contains": "LEGACY_DRIFT_FI096",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

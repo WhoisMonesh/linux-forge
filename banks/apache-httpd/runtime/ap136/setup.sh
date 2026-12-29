@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/cms-ssl.conf
 <VirtualHost *:443>
     ServerName cms.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP136
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/cms.crt
     SSLCertificateKeyFile /etc/ssl/private/cms.key
 </VirtualHost>

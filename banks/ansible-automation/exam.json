@@ -28,7 +28,7 @@
       "title": "Build Ansible Inventory for DEV",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -43,7 +43,7 @@
       "title": "Build Ansible Inventory for QA",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -58,7 +58,7 @@
       "title": "Build Ansible Inventory for STAGE",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -73,7 +73,7 @@
       "title": "Build Ansible Inventory for UAT",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -88,7 +88,7 @@
       "title": "Build Ansible Inventory for PREPROD",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -103,7 +103,7 @@
       "title": "Build Ansible Inventory for PROD",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -118,7 +118,7 @@
       "title": "Build Ansible Inventory for DR",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -133,7 +133,7 @@
       "title": "Build Ansible Inventory for SANDBOX",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -148,7 +148,7 @@
       "title": "Build Ansible Inventory for PERF",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -163,7 +163,7 @@
       "title": "Build Ansible Inventory for CANARY",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -178,7 +178,7 @@
       "title": "Build Ansible Inventory for US-EAST",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -193,7 +193,7 @@
       "title": "Build Ansible Inventory for US-WEST",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -208,7 +208,7 @@
       "title": "Build Ansible Inventory for EU-CENTRAL",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -223,7 +223,7 @@
       "title": "Build Ansible Inventory for EU-WEST",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -238,7 +238,7 @@
       "title": "Build Ansible Inventory for AP-SOUTH",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "Build Ansible Inventory for AP-EAST",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -268,7 +268,7 @@
       "title": "Build Ansible Inventory for EDGE-LON",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -283,7 +283,7 @@
       "title": "Build Ansible Inventory for EDGE-NYC",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -298,7 +298,7 @@
       "title": "Build Ansible Inventory for EDGE-MUM",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -313,7 +313,7 @@
       "title": "Build Ansible Inventory for EDGE-FRA",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -328,7 +328,7 @@
       "title": "Build Ansible Inventory for EDGE-SIN",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -343,7 +343,7 @@
       "title": "Build Ansible Inventory for EDGE-TOK",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -358,7 +358,7 @@
       "title": "Build Ansible Inventory for EDGE-SYD",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -373,7 +373,7 @@
       "title": "Build Ansible Inventory for EDGE-SAO",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -388,7 +388,7 @@
       "title": "Build Ansible Inventory for EDGE-YYZ",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -403,7 +403,7 @@
       "title": "Build Ansible Inventory for EDGE-ORD",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -418,7 +418,7 @@
       "title": "Build Ansible Inventory for EDGE-LAX",
       "domain": "Inventories & Ad-Hoc",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -433,7 +433,7 @@
       "title": "Ansible: Install & Start Nginx Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -448,7 +448,7 @@
       "title": "Ansible: Install Docker Engine Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -463,7 +463,7 @@
       "title": "Ansible: Deploy PostgreSQL Server Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -478,7 +478,7 @@
       "title": "Ansible: Deploy Redis Cache Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -493,7 +493,7 @@
       "title": "Ansible: Deploy Node Exporter Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -508,7 +508,7 @@
       "title": "Ansible: Deploy Prometheus Server Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -523,7 +523,7 @@
       "title": "Ansible: Deploy Grafana Dashboard Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -538,7 +538,7 @@
       "title": "Ansible: Deploy Loki Log Aggregator Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -553,7 +553,7 @@
       "title": "Ansible: Configure Fail2ban Intrusion Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -568,7 +568,7 @@
       "title": "Ansible: Configure UFW Firewall Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -583,7 +583,7 @@
       "title": "Ansible: Automate Certbot TLS Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -598,7 +598,7 @@
       "title": "Ansible: Install Rsync Sync Tool Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -613,7 +613,7 @@
       "title": "Ansible: Install Htop Diagnostics Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -628,7 +628,7 @@
       "title": "Ansible: Install Tmux Multiplexer Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -643,7 +643,7 @@
       "title": "Ansible: Install JQ JSON CLI Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -658,7 +658,7 @@
       "title": "Ansible: Harden OpenSSH Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -673,7 +673,7 @@
       "title": "Ansible: Apply CIS Sysctl Hardening Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -688,7 +688,7 @@
       "title": "Ansible: Onboard Deploy User Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -703,7 +703,7 @@
       "title": "Ansible: Configure NTP Time Sync Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -718,7 +718,7 @@
       "title": "Ansible: Deploy Logrotate Policy Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -733,7 +733,7 @@
       "title": "Ansible: Deploy Auditd Watch Rules Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -748,7 +748,7 @@
       "title": "Ansible: Manage Production Crontab Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -763,7 +763,7 @@
       "title": "Ansible: Manage Drop-in Sudoers Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -778,7 +778,7 @@
       "title": "Ansible: Sync /etc/hosts Entries Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -793,7 +793,7 @@
       "title": "Ansible: Format & Mount Data Volume Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -808,7 +808,7 @@
       "title": "Ansible: Provision LVM Volume Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -823,7 +823,7 @@
       "title": "Ansible: Zero-Downtime Webapp Deploy Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -838,7 +838,7 @@
       "title": "Ansible: Deploy TLS Cert & Key Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -853,7 +853,7 @@
       "title": "Ansible: Automated DB Backup Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -868,7 +868,7 @@
       "title": "Ansible: Rolling OS Security Patch Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "Ansible: Disable IPv6 Kernel Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -898,7 +898,7 @@
       "title": "Ansible: Standardize UTC Timezone Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -913,7 +913,7 @@
       "title": "Ansible: Provision Swapfile Playbook",
       "domain": "Playbooks & Roles",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -928,7 +928,7 @@
       "title": "Vault/Vars Config for Role nginx_vhost",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -943,7 +943,7 @@
       "title": "Vault/Vars Config for Role docker_app",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -958,7 +958,7 @@
       "title": "Vault/Vars Config for Role postgres_ha",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -973,7 +973,7 @@
       "title": "Vault/Vars Config for Role redis_cluster",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -988,7 +988,7 @@
       "title": "Vault/Vars Config for Role kafka_broker",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1003,7 +1003,7 @@
       "title": "Vault/Vars Config for Role elk_shipper",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1018,7 +1018,7 @@
       "title": "Vault/Vars Config for Role prom_scrape",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1033,7 +1033,7 @@
       "title": "Vault/Vars Config for Role grafana_dash",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1048,7 +1048,7 @@
       "title": "Vault/Vars Config for Role loki_agent",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1063,7 +1063,7 @@
       "title": "Vault/Vars Config for Role ssh_hardening",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1078,7 +1078,7 @@
       "title": "Vault/Vars Config for Role ufw_policy",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1093,7 +1093,7 @@
       "title": "Vault/Vars Config for Role auditd_cis",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1108,7 +1108,7 @@
       "title": "Vault/Vars Config for Role sysctl_tuning",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1123,7 +1123,7 @@
       "title": "Vault/Vars Config for Role user_mgmt",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1138,7 +1138,7 @@
       "title": "Vault/Vars Config for Role sudoers_mgmt",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1153,7 +1153,7 @@
       "title": "Vault/Vars Config for Role cron_jobs",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1168,7 +1168,7 @@
       "title": "Vault/Vars Config for Role tls_certbot",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1183,7 +1183,7 @@
       "title": "Vault/Vars Config for Role backup_s3",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1198,7 +1198,7 @@
       "title": "Vault/Vars Config for Role logrotate_app",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1213,7 +1213,7 @@
       "title": "Vault/Vars Config for Role ntp_chrony",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1228,7 +1228,7 @@
       "title": "Vault/Vars Config for Role hosts_sync",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1243,7 +1243,7 @@
       "title": "Vault/Vars Config for Role swap_setup",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1258,7 +1258,7 @@
       "title": "Vault/Vars Config for Role lvm_storage",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1273,7 +1273,7 @@
       "title": "Vault/Vars Config for Role git_deploy",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1288,7 +1288,7 @@
       "title": "Vault/Vars Config for Role blue_green",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1303,7 +1303,7 @@
       "title": "Vault/Vars Config for Role k3s_server",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1318,7 +1318,7 @@
       "title": "Vault/Vars Config for Role k3s_agent",
       "domain": "Vault, Vars & Templates",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1333,7 +1333,7 @@
       "title": "Idempotent Ansible Handler: restart nginx",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1348,7 +1348,7 @@
       "title": "Idempotent Ansible Handler: reload nginx",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1363,7 +1363,7 @@
       "title": "Idempotent Ansible Handler: restart sshd",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1378,7 +1378,7 @@
       "title": "Idempotent Ansible Handler: reload sshd",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1393,7 +1393,7 @@
       "title": "Idempotent Ansible Handler: restart postgresql",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1408,7 +1408,7 @@
       "title": "Idempotent Ansible Handler: restart redis",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1423,7 +1423,7 @@
       "title": "Idempotent Ansible Handler: restart docker",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1438,7 +1438,7 @@
       "title": "Idempotent Ansible Handler: restart fail2ban",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1453,7 +1453,7 @@
       "title": "Idempotent Ansible Handler: restart prometheus",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1468,7 +1468,7 @@
       "title": "Idempotent Ansible Handler: restart grafana",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1483,7 +1483,7 @@
       "title": "Idempotent Ansible Handler: restart loki",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1498,7 +1498,7 @@
       "title": "Idempotent Ansible Handler: restart auditd",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1513,7 +1513,7 @@
       "title": "Idempotent Ansible Handler: restart cron",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1528,7 +1528,7 @@
       "title": "Idempotent Ansible Handler: restart rsyslog",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1543,7 +1543,7 @@
       "title": "Idempotent Ansible Handler: reload ufw",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1558,7 +1558,7 @@
       "title": "Idempotent Ansible Handler: reload systemd",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1573,7 +1573,7 @@
       "title": "Idempotent Ansible Handler: restart haproxy",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1588,7 +1588,7 @@
       "title": "Idempotent Ansible Handler: restart traefik",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1603,7 +1603,7 @@
       "title": "Idempotent Ansible Handler: restart kafka",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1618,7 +1618,7 @@
       "title": "Idempotent Ansible Handler: restart elasticsearch",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1633,7 +1633,7 @@
       "title": "Idempotent Ansible Handler: restart kibana",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1648,7 +1648,7 @@
       "title": "Idempotent Ansible Handler: restart vault",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1663,7 +1663,7 @@
       "title": "Idempotent Ansible Handler: restart consul",
       "domain": "Idempotency & Handlers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

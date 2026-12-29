@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t023 {
+resource "aws_ecr_repository" "deprecated_old" {
   name = "backend-api"
 }
 EOF

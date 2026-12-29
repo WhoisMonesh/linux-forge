@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/gateway-ssl.conf
 <VirtualHost *:443>
     ServerName gateway.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP154
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/gateway.crt
     SSLCertificateKeyFile /etc/ssl/private/gateway.key
 </VirtualHost>

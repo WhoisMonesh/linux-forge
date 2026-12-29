@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting drift.sh"
 set -euo pipefail
 # task: drift
-LEGACY_DRIFT_SC201
+deprecated_script_val
 log "Completed drift.sh"
 EOF
 chmod 0644 /opt/scripts/audit/drift.sh

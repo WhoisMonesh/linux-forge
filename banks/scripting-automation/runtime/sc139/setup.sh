@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting core.sh"
 set -euo pipefail
 # task: core
-LEGACY_DRIFT_SC139
+deprecated_script_val
 log "Completed core.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/core.sh

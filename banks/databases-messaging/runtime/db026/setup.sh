@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/export.conf
 # PostgreSQL 16 drop-in configuration (export.conf | db026)
 # Track: databases-messaging | Environment: production
 # tuning for export
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

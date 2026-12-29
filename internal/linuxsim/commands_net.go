@@ -295,7 +295,9 @@ func (sb *Sandbox) cmdNginx(c *cmdCtx, args []string) {
 					fmt.Fprintf(c.stderr, "nginx: [emerg] unmatched brace in %s\n", fp)
 					bad = true
 				}
-				if strings.Contains(raw, "BROKEN_DIRECTIVE") || strings.Contains(raw, "server_name_typo") || strings.Contains(raw, "LEGACY_DRIFT_") {
+				if strings.Contains(raw, "BROKEN_DIRECTIVE") || strings.Contains(raw, "server_name_typo") ||
+					strings.Contains(raw, "LEGACY_DRIFT_") || strings.Contains(raw, "deprecated_mw_val") ||
+					strings.Contains(raw, "old_invalid_host") {
 					fmt.Fprintf(c.stderr, "nginx: [emerg] invalid/drifted directive in %s\n", fp)
 					bad = true
 				}

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t005 {
+resource "aws_nat_gateway" "deprecated_old" {
   allocation_id = aws_eip.nat.id
 }
 EOF

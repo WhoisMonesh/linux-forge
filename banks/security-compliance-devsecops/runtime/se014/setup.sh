@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/bus.rego
 # OPA / Gatekeeper Policy (bus.rego | se014)
 # Environment: production | Owner: security-platform
-package legacy_se014
+package default_policy
 default allow = false
 allow {
   input.role == "bus-admin"

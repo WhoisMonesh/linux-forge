@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/blob.md
 <!-- Operational runbook: blob.md | sr260 -->
-# LEGACY_DRIFT_SR260
+# deprecated_slo_val
 
 - Hypothesis: blob survives single-AZ failover
 - Abort threshold: 5xx > 2%

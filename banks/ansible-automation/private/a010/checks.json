@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/inventories/canary/hosts.ini",
-    "contains": "legacy_group_a010",
+    "contains": "canary_web_old",
     "absent": true
   },
   {

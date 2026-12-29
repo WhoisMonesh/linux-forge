@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/api.conf
 # Production configuration: api.conf (zfs-dataset-policy-api-zfs | st004)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST004
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

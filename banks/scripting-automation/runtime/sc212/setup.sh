@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting granite.sh"
 set -euo pipefail
 # task: granite
-LEGACY_DRIFT_SC212
+deprecated_script_val
 log "Completed granite.sh"
 EOF
 chmod 0644 /opt/scripts/audit/granite.sh

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting glide.sh"
 set -euo pipefail
 # task: glide
-LEGACY_DRIFT_SC151
+deprecated_script_val
 log "Completed glide.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/glide.sh

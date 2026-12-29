@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/mysql/mysql.conf.d/api.cnf
 # Production configuration: api.cnf (mysql-mariadb-tuning-api-mys | db054)
 # Track: databases-messaging | Environment: production
 [mysqld]
-LEGACY_DRIFT_DB054
+deprecated_db_param
 innodb_buffer_pool_size = 1G
 max_connections = 250
 bind-address = 127.0.0.1

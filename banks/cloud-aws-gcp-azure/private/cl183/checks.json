@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/gamma.bicep",
-    "contains": "LEGACY_DRIFT_CL183",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

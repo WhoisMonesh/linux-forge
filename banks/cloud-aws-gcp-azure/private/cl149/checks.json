@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/gcp/iam/frost.yaml",
-    "contains": "LEGACY_DRIFT_CL149",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

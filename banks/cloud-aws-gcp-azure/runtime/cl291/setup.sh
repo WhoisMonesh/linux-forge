@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/nexus.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl291)
 #cloud-config
-LEGACY_DRIFT_CL291
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

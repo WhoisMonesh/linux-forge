@@ -3,7 +3,7 @@ mkdir -p /etc/nftables.d
 cat <<'EOF' > /etc/nftables.d/drift.nft
 # Security policy rules (drift.nft | nw261)
 # Compliance baseline: CIS / SOC2
-LEGACY_DRIFT_NW261 {
+table inet old_filter {
     chain input {
         type filter hook input priority 0; policy drop;
         tcp dport 443 accept

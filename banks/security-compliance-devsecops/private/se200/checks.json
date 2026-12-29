@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apparmor.d/local/bus",
-    "contains": "LEGACY_DRIFT_SE200",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/devsec/opa/app.rego",
-    "contains": "package legacy_se005",
+    "contains": "package default_policy",
     "absent": true
   },
   {

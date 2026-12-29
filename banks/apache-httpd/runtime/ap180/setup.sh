@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/partner-ssl.conf
 <VirtualHost *:443>
     ServerName partner.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP180
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/partner.crt
     SSLCertificateKeyFile /etc/ssl/private/partner.key
 </VirtualHost>

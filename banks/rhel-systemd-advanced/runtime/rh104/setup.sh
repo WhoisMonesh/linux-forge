@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-geo.path
 [Unit]
 Description=Watch geo
 [Path]
-LEGACY_DRIFT_RH104
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

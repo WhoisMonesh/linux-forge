@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-images.service
 # Systemd unit: tomcat-images.service (tc281)
 [Unit]
-LEGACY_DRIFT_TC281
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

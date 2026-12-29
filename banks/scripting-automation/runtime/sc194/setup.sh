@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting cedar.sh"
 set -euo pipefail
 # task: cedar
-LEGACY_DRIFT_SC194
+deprecated_script_val
 log "Completed cedar.sh"
 EOF
 chmod 0644 /opt/scripts/audit/cedar.sh

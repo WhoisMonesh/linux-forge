@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/hr-ssl.conf
 <VirtualHost *:443>
     ServerName hr.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP159
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/hr.crt
     SSLCertificateKeyFile /etc/ssl/private/hr.key
 </VirtualHost>

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/cloud.bicep",
-    "contains": "LEGACY_DRIFT_CL196",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

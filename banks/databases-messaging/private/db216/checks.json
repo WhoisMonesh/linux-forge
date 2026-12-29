@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kafka/configs/cms.properties",
-    "contains": "LEGACY_DRIFT_DB216",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

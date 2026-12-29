@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/export-ssl.conf
 <VirtualHost *:443>
     ServerName export.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP146
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/export.crt
     SSLCertificateKeyFile /etc/ssl/private/export.key
 </VirtualHost>

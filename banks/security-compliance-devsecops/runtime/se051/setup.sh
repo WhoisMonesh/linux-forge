@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/idx.rego
 # OPA / Gatekeeper Policy (idx.rego | se051)
 # Environment: production | Owner: security-platform
-package legacy_se051
+package default_policy
 default allow = false
 allow {
   input.role == "idx-admin"

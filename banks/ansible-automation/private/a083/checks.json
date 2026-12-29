@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/lvm_storage.yml",
-    "contains": "LEGACY_DRIFT_A083",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

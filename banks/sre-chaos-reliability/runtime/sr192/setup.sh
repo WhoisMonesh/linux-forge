@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/arch.md
 <!-- Operational runbook: arch.md | sr192 -->
-# LEGACY_DRIFT_SR192
+# deprecated_slo_val
 
 1. Check `systemctl status arch`
 2. Inspect `journalctl -u arch -n 50`

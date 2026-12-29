@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/docs.conf
 # Production configuration: docs.conf (kerberos-realm-config-docs-k | ia092)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA092 = {
+  cn=old_entry = {
     kdc = kdc.docs.internal
   }
 # End of managed configuration (ia092)

@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/nightly-e2e.yml
 ---
 # Production YAML configuration (github-actions-workflow-nigh | observability-cicd/o061)
-LEGACY_DRIFT_O061
+deprecated_alert_val
 on: [push]
 jobs:
   run:

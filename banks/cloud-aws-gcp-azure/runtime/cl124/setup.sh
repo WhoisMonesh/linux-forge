@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/cloud/gcp/iam/delta.yaml
 bindings:
   - role: roles/storage.objectViewer
     members:
-      - LEGACY_DRIFT_CL124
+      - temp-lifecycle-rule
 # Metadata baseline
 # managed-by: linux-forge-ops
 # environment: production

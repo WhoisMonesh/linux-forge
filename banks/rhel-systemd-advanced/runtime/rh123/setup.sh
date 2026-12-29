@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-mesh.path
 [Unit]
 Description=Watch mesh
 [Path]
-LEGACY_DRIFT_RH123
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

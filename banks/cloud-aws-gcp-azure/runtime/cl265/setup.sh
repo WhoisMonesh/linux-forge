@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/falcon.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl265)
 #cloud-config
-LEGACY_DRIFT_CL265
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

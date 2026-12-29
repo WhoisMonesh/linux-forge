@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-log.slice
 # Systemd unit: app-log.slice (rh182)
 [Unit]
-LEGACY_DRIFT_RH182
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

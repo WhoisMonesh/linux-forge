@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/audit/rules.d/modules.rules",
-    "contains": "LEGACY_DRIFT_S090",
+    "contains": "insecure_default_opt",
     "absent": true
   },
   {

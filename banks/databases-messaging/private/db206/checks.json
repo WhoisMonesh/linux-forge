@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/kafka/configs/audit.properties",
-    "contains": "LEGACY_DRIFT_DB206",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

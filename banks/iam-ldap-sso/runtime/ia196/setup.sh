@@ -2,7 +2,7 @@
 mkdir -p /etc/keycloak/clients
 cat <<'EOF' > /etc/keycloak/clients/batch.json
 {
-  "clientId": "LEGACY_DRIFT_IA196",
+  "clientId": "cn=old_entry",
   "protocol": "openid-connect",
   "publicClient": false,
   "_meta": {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/cron.d/staging-start",
-    "contains": "LEGACY_DRIFT_M100",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

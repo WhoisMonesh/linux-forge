@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-onyx.conf",
-    "contains": "LEGACY_DRIFT_NW176",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

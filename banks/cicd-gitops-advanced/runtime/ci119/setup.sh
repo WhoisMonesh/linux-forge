@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/oxide/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI119') { steps { sh 'echo build oxide' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build oxide' } }
   }
 }
 EOF

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/secret-gitleaks.yml",
-    "contains": "LEGACY_DRIFT_O059",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

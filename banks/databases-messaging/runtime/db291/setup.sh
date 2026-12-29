@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/images.yml
 ---
 # Production YAML configuration (elasticsearch-config-images- | databases-messaging/db291)
 # elastic images
-LEGACY_DRIFT_DB291
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/flow.md
 <!-- Operational runbook: flow.md | sr225 -->
-# LEGACY_DRIFT_SR225
+# deprecated_slo_val
 
 1. Check `systemctl status flow`
 2. Inspect `journalctl -u flow -n 50`

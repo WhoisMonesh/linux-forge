@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/karpenter/auto.yaml",
-    "contains": "LEGACY_DRIFT_FI194",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/devsec/kyverno/form.yaml
 apiVersion: kyverno.io/v1
 kind: ClusterPolicy
 metadata:
-  LEGACY_DRIFT_SE102
+  insecure_default_cfg
 spec:
   validationFailureAction: Enforce
 EOF

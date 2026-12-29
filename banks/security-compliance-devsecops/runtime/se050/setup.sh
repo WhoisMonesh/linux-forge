@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/iam.rego
 # OPA / Gatekeeper Policy (iam.rego | se050)
 # Environment: production | Owner: security-platform
-package legacy_se050
+package default_policy
 default allow = false
 allow {
   input.role == "iam-admin"

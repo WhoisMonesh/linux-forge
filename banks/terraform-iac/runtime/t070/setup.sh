@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T070 {
+module "deprecated_mod" {
   source = "./modules/bastion"
   env    = var.environment
 }

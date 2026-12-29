@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/arch.conf",
-    "contains": "legacy_group_ia130",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apparmor.d/local/cart",
-    "contains": "LEGACY_DRIFT_SE203",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

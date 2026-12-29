@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/git.md
 <!-- Operational runbook: git.md | sr229 -->
-# LEGACY_DRIFT_SR229
+# deprecated_slo_val
 
 1. Check `systemctl status git`
 2. Inspect `journalctl -u git -n 50`

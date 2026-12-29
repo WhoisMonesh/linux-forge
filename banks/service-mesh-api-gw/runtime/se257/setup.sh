@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/bak.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-bak-api | service-mesh-api-gw/se257)
-LEGACY_DRIFT_SE257
+deprecated_mesh_val
 type: roundrobin
 nodes:
   "127.0.0.1:8708": 1

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apache2/sites-available/fraud-ssl.conf",
-    "contains": "LEGACY_DRIFT_AP153",
+    "contains": "SSLProtocol TLSv1 SSLv3",
     "absent": true
   },
   {

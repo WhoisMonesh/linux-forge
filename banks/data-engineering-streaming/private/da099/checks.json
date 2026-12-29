@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/spark/run-fin.sh",
-    "contains": "LEGACY_DRIFT_DA099",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

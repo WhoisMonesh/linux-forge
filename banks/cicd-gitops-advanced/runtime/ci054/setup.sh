@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/nova/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-nova | cicd-gitops-advanced/ci054)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI054
+deprecated_ci_target
   stage: test
   script:
     - echo testing nova

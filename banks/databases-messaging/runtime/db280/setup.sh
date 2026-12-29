@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/flags.yml
 ---
 # Production YAML configuration (elasticsearch-config-flags-e | databases-messaging/db280)
 # elastic flags
-LEGACY_DRIFT_DB280
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

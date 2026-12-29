@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-accounts.service
 # Systemd unit: tomcat-accounts.service (tc241)
 [Unit]
-LEGACY_DRIFT_TC241
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

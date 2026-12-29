@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/compose/harbor-proxy/docker-compose.yml",
-    "contains": "LEGACY_DRIFT_C036",
+    "contains": "deprecated_k8s_val",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apparmor.d/local/batch",
-    "contains": "LEGACY_DRIFT_SE196",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

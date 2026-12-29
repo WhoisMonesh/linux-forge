@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/trivy-scan.yml
 ---
 # Production YAML configuration (github-actions-workflow-triv | observability-cicd/o052)
-LEGACY_DRIFT_O052
+deprecated_alert_val
 on: [push]
 jobs:
   run:

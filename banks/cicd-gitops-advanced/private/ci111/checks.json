@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/jenkins/nexus/Jenkinsfile",
-    "contains": "LEGACY_DRIFT_CI111",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

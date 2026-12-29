@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T081 {
+module "deprecated_mod" {
   source = "./modules/dynamodb"
   env    = var.environment
 }

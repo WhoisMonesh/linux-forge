@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/flags-ssl.conf
 <VirtualHost *:443>
     ServerName flags.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP150
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/flags.crt
     SSLCertificateKeyFile /etc/ssl/private/flags.key
 </VirtualHost>

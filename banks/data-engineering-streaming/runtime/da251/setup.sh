@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/alert.json
 {
-  "name": "LEGACY_DRIFT_DA251",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "alert",
     "table.include.list": "public.alert"

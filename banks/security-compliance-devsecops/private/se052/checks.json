@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/devsec/opa/img.rego",
-    "contains": "package legacy_se052",
+    "contains": "package default_policy",
     "absent": true
   },
   {

@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-cms.service
 # Systemd unit: tomcat-cms.service (tc256)
 [Unit]
-LEGACY_DRIFT_TC256
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

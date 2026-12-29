@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/finops/chat.yaml",
-    "contains": "LEGACY_DRIFT_FI268",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

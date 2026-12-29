@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/cart.conf",
-    "contains": "LEGACY_DRIFT_RH203",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

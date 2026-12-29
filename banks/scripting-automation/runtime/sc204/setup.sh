@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting ember.sh"
 set -euo pipefail
 # task: ember
-LEGACY_DRIFT_SC204
+deprecated_script_val
 log "Completed ember.sh"
 EOF
 chmod 0644 /opt/scripts/audit/ember.sh

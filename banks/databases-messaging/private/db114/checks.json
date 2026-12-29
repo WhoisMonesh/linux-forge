@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/redis/conf.d/chat.conf",
-    "contains": "LEGACY_DRIFT_DB114",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/docs-ssl.conf
 <VirtualHost *:443>
     ServerName docs.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP141
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/docs.crt
     SSLCertificateKeyFile /etc/ssl/private/docs.key
 </VirtualHost>

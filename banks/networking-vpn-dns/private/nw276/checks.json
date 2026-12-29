@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nftables.d/iron.nft",
-    "contains": "LEGACY_DRIFT_NW276",
+    "contains": "table inet old_filter",
     "absent": true
   },
   {

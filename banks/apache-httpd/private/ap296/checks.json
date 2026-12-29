@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apache2/conf-available/sec-mobile.conf",
-    "contains": "LEGACY_DRIFT_AP296",
+    "contains": "old_apache_directive",
     "absent": true
   },
   {

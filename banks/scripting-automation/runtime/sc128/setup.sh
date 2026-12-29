@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting omega.sh"
 set -euo pipefail
 # task: omega
-LEGACY_DRIFT_SC128
+deprecated_script_val
 log "Completed omega.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/omega.sh

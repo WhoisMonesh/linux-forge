@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/configure-auditd.yml
 ---
-# Ansible Automation YAML (ansible-deploy-LEGACY_DRIFT_A048-watch- | a048)
+# Ansible Automation YAML (ansible-deploy-deprecated_pkg-watch- | a048)
 - name: Deploy Auditd Watch Rules Playbook
   hosts: all
   become: true

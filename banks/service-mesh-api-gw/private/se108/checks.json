@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/mesh/mtls/pa-gw.yaml",
-    "contains": "LEGACY_DRIFT_SE108",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

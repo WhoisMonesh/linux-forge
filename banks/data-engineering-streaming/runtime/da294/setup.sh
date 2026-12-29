@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/gw.json
 {
-  "name": "LEGACY_DRIFT_DA294",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "gw",
     "table.include.list": "public.gw"

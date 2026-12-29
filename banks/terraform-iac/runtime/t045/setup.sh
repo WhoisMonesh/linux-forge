@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T045 {
+variable "deprecated_var" {
   type    = string
   default = "1.31"
 }

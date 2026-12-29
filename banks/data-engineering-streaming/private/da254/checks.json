@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/debezium/arch.json",
-    "contains": "LEGACY_DRIFT_DA254",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

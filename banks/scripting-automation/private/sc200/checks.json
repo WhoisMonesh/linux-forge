@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/crown.sh",
-    "contains": "LEGACY_DRIFT_SC200",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

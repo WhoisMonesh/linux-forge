@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T060 {
+variable "deprecated_var" {
   type    = bool
   default = false
 }

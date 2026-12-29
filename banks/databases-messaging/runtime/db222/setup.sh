@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/downloads.properties
 # Production configuration: downloads.properties (kafka-broker-config-download | db222)
 # Track: databases-messaging | Environment: production
 # kafka topic downloads
-LEGACY_DRIFT_DB222
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db222)

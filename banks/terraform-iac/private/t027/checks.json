@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_sqs_queue_jobs.tf",
-    "contains": "LEGACY_RESOURCE_t027",
+    "contains": "resource \"aws_sqs_queue\" \"deprecated_old\"",
     "absent": true
   },
   {

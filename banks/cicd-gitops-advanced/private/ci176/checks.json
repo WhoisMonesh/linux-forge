@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/argocd/onyx.yaml",
-    "contains": "LEGACY_DRIFT_CI176",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

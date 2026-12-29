@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/security/pwquality.d/cis.conf",
-    "contains": "LEGACY_DRIFT_S094",
+    "contains": "insecure_default_opt",
     "absent": true
   },
   {

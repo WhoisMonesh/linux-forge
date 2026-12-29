@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/logging/redis-aof.yml",
-    "contains": "LEGACY_DRIFT_O030",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/kiosk.conf
 # Production configuration: kiosk.conf (zfs-dataset-policy-kiosk-zfs | st057)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST057
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

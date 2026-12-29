@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/dr-drill.yml",
-    "contains": "LEGACY_DRIFT_O069",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/cron.d/s3-sync",
-    "contains": "LEGACY_DRIFT_M085",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

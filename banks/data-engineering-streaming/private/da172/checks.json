@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/dbt/models/hook.sql",
-    "contains": "LEGACY_DRIFT_DA172",
+    "contains": "old_pipeline_dag",
     "absent": true
   },
   {

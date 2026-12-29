@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/boot.conf",
-    "contains": "LEGACY_DRIFT_RH199",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

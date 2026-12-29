@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t011 {
+resource "aws_s3_bucket" "deprecated_old" {
   bucket = "org-tfstate-lf"
 }
 EOF

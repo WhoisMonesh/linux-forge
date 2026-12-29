@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting run-evt.sh"
-echo spark-submit LEGACY_DRIFT_DA095 /opt/jobs/evt.py
+echo spark-submit old_pipeline_dag /opt/jobs/evt.py
 log "Completed run-evt.sh"
 EOF
 chmod 0644 /opt/data/spark/run-evt.sh

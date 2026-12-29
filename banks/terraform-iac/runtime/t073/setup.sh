@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T073 {
+module "deprecated_mod" {
   source = "./modules/route53_zone"
   env    = var.environment
 }

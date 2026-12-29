@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/cdn.conf
 # PostgreSQL 16 drop-in configuration (cdn.conf | db013)
 # Track: databases-messaging | Environment: production
 # tuning for cdn
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

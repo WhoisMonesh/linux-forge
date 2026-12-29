@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/form.rego
 # OPA / Gatekeeper Policy (form.rego | se040)
 # Environment: production | Owner: security-platform
-package legacy_se040
+package default_policy
 default allow = false
 allow {
   input.role == "form-admin"

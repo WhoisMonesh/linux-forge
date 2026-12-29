@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/pycheck/flare.py",
-    "contains": "LEGACY_DRIFT_SC267",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

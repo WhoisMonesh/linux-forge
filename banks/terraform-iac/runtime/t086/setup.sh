@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T086 {
+module "deprecated_mod" {
   source = "./modules/grafana_amg"
   env    = var.environment
 }

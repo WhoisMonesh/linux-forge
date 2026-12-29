@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/loadtest/k6/adm.js",
-    "contains": "LEGACY_DRIFT_SR064",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

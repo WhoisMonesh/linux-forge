@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-invoice.service
 # Systemd unit: tomcat-invoice.service (tc284)
 [Unit]
-LEGACY_DRIFT_TC284
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

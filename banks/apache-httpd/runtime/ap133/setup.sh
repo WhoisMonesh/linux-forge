@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/cdn-ssl.conf
 <VirtualHost *:443>
     ServerName cdn.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP133
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/cdn.crt
     SSLCertificateKeyFile /etc/ssl/private/cdn.key
 </VirtualHost>

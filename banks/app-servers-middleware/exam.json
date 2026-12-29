@@ -28,7 +28,7 @@
       "title": "HAProxy Frontend/Backend: accounts (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -43,7 +43,7 @@
       "title": "HAProxy Frontend/Backend: admin (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -58,7 +58,7 @@
       "title": "HAProxy Frontend/Backend: analytics (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -73,7 +73,7 @@
       "title": "HAProxy Frontend/Backend: api (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -88,7 +88,7 @@
       "title": "HAProxy Frontend/Backend: assets (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -103,7 +103,7 @@
       "title": "HAProxy Frontend/Backend: audit (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -118,7 +118,7 @@
       "title": "HAProxy Frontend/Backend: auth (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -133,7 +133,7 @@
       "title": "HAProxy Frontend/Backend: billing (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -148,7 +148,7 @@
       "title": "HAProxy Frontend/Backend: blog (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -163,7 +163,7 @@
       "title": "HAProxy Frontend/Backend: booking (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -178,7 +178,7 @@
       "title": "HAProxy Frontend/Backend: cart (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -193,7 +193,7 @@
       "title": "HAProxy Frontend/Backend: catalog (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -208,7 +208,7 @@
       "title": "HAProxy Frontend/Backend: cdn (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -223,7 +223,7 @@
       "title": "HAProxy Frontend/Backend: chat (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -238,7 +238,7 @@
       "title": "HAProxy Frontend/Backend: checkout (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "HAProxy Frontend/Backend: cms (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -268,7 +268,7 @@
       "title": "HAProxy Frontend/Backend: config (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -283,7 +283,7 @@
       "title": "HAProxy Frontend/Backend: crm (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -298,7 +298,7 @@
       "title": "HAProxy Frontend/Backend: dashboard (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -313,7 +313,7 @@
       "title": "HAProxy Frontend/Backend: data (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -328,7 +328,7 @@
       "title": "HAProxy Frontend/Backend: docs (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -343,7 +343,7 @@
       "title": "HAProxy Frontend/Backend: downloads (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -358,7 +358,7 @@
       "title": "HAProxy Frontend/Backend: email (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -373,7 +373,7 @@
       "title": "HAProxy Frontend/Backend: erp (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -388,7 +388,7 @@
       "title": "HAProxy Frontend/Backend: events (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -403,7 +403,7 @@
       "title": "HAProxy Frontend/Backend: export (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -418,7 +418,7 @@
       "title": "HAProxy Frontend/Backend: feed (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -433,7 +433,7 @@
       "title": "HAProxy Frontend/Backend: files (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -448,7 +448,7 @@
       "title": "HAProxy Frontend/Backend: finance (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -463,7 +463,7 @@
       "title": "HAProxy Frontend/Backend: flags (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -478,7 +478,7 @@
       "title": "HAProxy Frontend/Backend: forms (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -493,7 +493,7 @@
       "title": "HAProxy Frontend/Backend: forum (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -508,7 +508,7 @@
       "title": "HAProxy Frontend/Backend: fraud (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -523,7 +523,7 @@
       "title": "HAProxy Frontend/Backend: gateway (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -538,7 +538,7 @@
       "title": "HAProxy Frontend/Backend: geo (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -553,7 +553,7 @@
       "title": "HAProxy Frontend/Backend: graphql (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -568,7 +568,7 @@
       "title": "HAProxy Frontend/Backend: grpc (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -583,7 +583,7 @@
       "title": "HAProxy Frontend/Backend: helpdesk (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -598,7 +598,7 @@
       "title": "HAProxy Frontend/Backend: hr (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -613,7 +613,7 @@
       "title": "HAProxy Frontend/Backend: identity (haproxy)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -628,7 +628,7 @@
       "title": "Traefik Dynamic Router: accounts (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -643,7 +643,7 @@
       "title": "Traefik Dynamic Router: admin (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -658,7 +658,7 @@
       "title": "Traefik Dynamic Router: analytics (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -673,7 +673,7 @@
       "title": "Traefik Dynamic Router: api (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -688,7 +688,7 @@
       "title": "Traefik Dynamic Router: assets (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -703,7 +703,7 @@
       "title": "Traefik Dynamic Router: audit (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -718,7 +718,7 @@
       "title": "Traefik Dynamic Router: auth (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -733,7 +733,7 @@
       "title": "Traefik Dynamic Router: billing (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -748,7 +748,7 @@
       "title": "Traefik Dynamic Router: blog (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -763,7 +763,7 @@
       "title": "Traefik Dynamic Router: booking (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -778,7 +778,7 @@
       "title": "Traefik Dynamic Router: cart (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -793,7 +793,7 @@
       "title": "Traefik Dynamic Router: catalog (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -808,7 +808,7 @@
       "title": "Traefik Dynamic Router: cdn (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -823,7 +823,7 @@
       "title": "Traefik Dynamic Router: chat (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -838,7 +838,7 @@
       "title": "Traefik Dynamic Router: checkout (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -853,7 +853,7 @@
       "title": "Traefik Dynamic Router: cms (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -868,7 +868,7 @@
       "title": "Traefik Dynamic Router: config (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "Traefik Dynamic Router: crm (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -898,7 +898,7 @@
       "title": "Traefik Dynamic Router: dashboard (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -913,7 +913,7 @@
       "title": "Traefik Dynamic Router: data (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -928,7 +928,7 @@
       "title": "Traefik Dynamic Router: docs (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -943,7 +943,7 @@
       "title": "Traefik Dynamic Router: downloads (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -958,7 +958,7 @@
       "title": "Traefik Dynamic Router: email (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -973,7 +973,7 @@
       "title": "Traefik Dynamic Router: erp (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -988,7 +988,7 @@
       "title": "Traefik Dynamic Router: events (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1003,7 +1003,7 @@
       "title": "Traefik Dynamic Router: export (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1018,7 +1018,7 @@
       "title": "Traefik Dynamic Router: feed (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1033,7 +1033,7 @@
       "title": "Traefik Dynamic Router: files (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1048,7 +1048,7 @@
       "title": "Traefik Dynamic Router: finance (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1063,7 +1063,7 @@
       "title": "Traefik Dynamic Router: flags (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1078,7 +1078,7 @@
       "title": "Traefik Dynamic Router: forms (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1093,7 +1093,7 @@
       "title": "Traefik Dynamic Router: forum (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1108,7 +1108,7 @@
       "title": "Traefik Dynamic Router: fraud (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1123,7 +1123,7 @@
       "title": "Traefik Dynamic Router: gateway (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1138,7 +1138,7 @@
       "title": "Traefik Dynamic Router: geo (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1153,7 +1153,7 @@
       "title": "Traefik Dynamic Router: graphql (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1168,7 +1168,7 @@
       "title": "Traefik Dynamic Router: grpc (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1183,7 +1183,7 @@
       "title": "Traefik Dynamic Router: helpdesk (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1198,7 +1198,7 @@
       "title": "Traefik Dynamic Router: hr (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1213,7 +1213,7 @@
       "title": "Traefik Dynamic Router: identity (traefik)",
       "domain": "Load Balancers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1228,7 +1228,7 @@
       "title": "Caddy Reverse Proxy: accounts (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1243,7 +1243,7 @@
       "title": "Caddy Reverse Proxy: admin (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1258,7 +1258,7 @@
       "title": "Caddy Reverse Proxy: analytics (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1273,7 +1273,7 @@
       "title": "Caddy Reverse Proxy: api (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1288,7 +1288,7 @@
       "title": "Caddy Reverse Proxy: assets (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1303,7 +1303,7 @@
       "title": "Caddy Reverse Proxy: audit (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1318,7 +1318,7 @@
       "title": "Caddy Reverse Proxy: auth (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1333,7 +1333,7 @@
       "title": "Caddy Reverse Proxy: billing (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1348,7 +1348,7 @@
       "title": "Caddy Reverse Proxy: blog (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1363,7 +1363,7 @@
       "title": "Caddy Reverse Proxy: booking (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1378,7 +1378,7 @@
       "title": "Caddy Reverse Proxy: cart (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1393,7 +1393,7 @@
       "title": "Caddy Reverse Proxy: catalog (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1408,7 +1408,7 @@
       "title": "Caddy Reverse Proxy: cdn (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1423,7 +1423,7 @@
       "title": "Caddy Reverse Proxy: chat (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1438,7 +1438,7 @@
       "title": "Caddy Reverse Proxy: checkout (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1453,7 +1453,7 @@
       "title": "Caddy Reverse Proxy: cms (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1468,7 +1468,7 @@
       "title": "Caddy Reverse Proxy: config (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1483,7 +1483,7 @@
       "title": "Caddy Reverse Proxy: crm (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1498,7 +1498,7 @@
       "title": "Caddy Reverse Proxy: dashboard (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1513,7 +1513,7 @@
       "title": "Caddy Reverse Proxy: data (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1528,7 +1528,7 @@
       "title": "Caddy Reverse Proxy: docs (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1543,7 +1543,7 @@
       "title": "Caddy Reverse Proxy: downloads (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1558,7 +1558,7 @@
       "title": "Caddy Reverse Proxy: email (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1573,7 +1573,7 @@
       "title": "Caddy Reverse Proxy: erp (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1588,7 +1588,7 @@
       "title": "Caddy Reverse Proxy: events (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1603,7 +1603,7 @@
       "title": "Caddy Reverse Proxy: export (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1618,7 +1618,7 @@
       "title": "Caddy Reverse Proxy: feed (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1633,7 +1633,7 @@
       "title": "Caddy Reverse Proxy: files (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1648,7 +1648,7 @@
       "title": "Caddy Reverse Proxy: finance (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1663,7 +1663,7 @@
       "title": "Caddy Reverse Proxy: flags (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1678,7 +1678,7 @@
       "title": "Caddy Reverse Proxy: forms (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1693,7 +1693,7 @@
       "title": "Caddy Reverse Proxy: forum (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1708,7 +1708,7 @@
       "title": "Caddy Reverse Proxy: fraud (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1723,7 +1723,7 @@
       "title": "Caddy Reverse Proxy: gateway (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1738,7 +1738,7 @@
       "title": "Caddy Reverse Proxy: geo (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1753,7 +1753,7 @@
       "title": "Caddy Reverse Proxy: graphql (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1768,7 +1768,7 @@
       "title": "Caddy Reverse Proxy: grpc (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1783,7 +1783,7 @@
       "title": "Caddy Reverse Proxy: helpdesk (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1798,7 +1798,7 @@
       "title": "Caddy Reverse Proxy: hr (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1813,7 +1813,7 @@
       "title": "Caddy Reverse Proxy: identity (caddy)",
       "domain": "Web Proxies",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1828,7 +1828,7 @@
       "title": "Gunicorn WSGI Worker: accounts (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1843,7 +1843,7 @@
       "title": "Gunicorn WSGI Worker: admin (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1858,7 +1858,7 @@
       "title": "Gunicorn WSGI Worker: analytics (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1873,7 +1873,7 @@
       "title": "Gunicorn WSGI Worker: api (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1888,7 +1888,7 @@
       "title": "Gunicorn WSGI Worker: assets (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1903,7 +1903,7 @@
       "title": "Gunicorn WSGI Worker: audit (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1918,7 +1918,7 @@
       "title": "Gunicorn WSGI Worker: auth (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1933,7 +1933,7 @@
       "title": "Gunicorn WSGI Worker: billing (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1948,7 +1948,7 @@
       "title": "Gunicorn WSGI Worker: blog (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1963,7 +1963,7 @@
       "title": "Gunicorn WSGI Worker: booking (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1978,7 +1978,7 @@
       "title": "Gunicorn WSGI Worker: cart (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1993,7 +1993,7 @@
       "title": "Gunicorn WSGI Worker: catalog (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2008,7 +2008,7 @@
       "title": "Gunicorn WSGI Worker: cdn (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2023,7 +2023,7 @@
       "title": "Gunicorn WSGI Worker: chat (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2038,7 +2038,7 @@
       "title": "Gunicorn WSGI Worker: checkout (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2053,7 +2053,7 @@
       "title": "Gunicorn WSGI Worker: cms (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2068,7 +2068,7 @@
       "title": "Gunicorn WSGI Worker: config (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2083,7 +2083,7 @@
       "title": "Gunicorn WSGI Worker: crm (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2098,7 +2098,7 @@
       "title": "Gunicorn WSGI Worker: dashboard (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2113,7 +2113,7 @@
       "title": "Gunicorn WSGI Worker: data (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2128,7 +2128,7 @@
       "title": "Gunicorn WSGI Worker: docs (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2143,7 +2143,7 @@
       "title": "Gunicorn WSGI Worker: downloads (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2158,7 +2158,7 @@
       "title": "Gunicorn WSGI Worker: email (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2173,7 +2173,7 @@
       "title": "Gunicorn WSGI Worker: erp (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2188,7 +2188,7 @@
       "title": "Gunicorn WSGI Worker: events (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2203,7 +2203,7 @@
       "title": "Gunicorn WSGI Worker: export (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2218,7 +2218,7 @@
       "title": "Gunicorn WSGI Worker: feed (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2233,7 +2233,7 @@
       "title": "Gunicorn WSGI Worker: files (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2248,7 +2248,7 @@
       "title": "Gunicorn WSGI Worker: finance (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2263,7 +2263,7 @@
       "title": "Gunicorn WSGI Worker: flags (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2278,7 +2278,7 @@
       "title": "Gunicorn WSGI Worker: forms (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2293,7 +2293,7 @@
       "title": "Gunicorn WSGI Worker: forum (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2308,7 +2308,7 @@
       "title": "Gunicorn WSGI Worker: fraud (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2323,7 +2323,7 @@
       "title": "Gunicorn WSGI Worker: gateway (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2338,7 +2338,7 @@
       "title": "Gunicorn WSGI Worker: geo (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2353,7 +2353,7 @@
       "title": "Gunicorn WSGI Worker: graphql (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2368,7 +2368,7 @@
       "title": "Gunicorn WSGI Worker: grpc (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2383,7 +2383,7 @@
       "title": "Gunicorn WSGI Worker: helpdesk (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2398,7 +2398,7 @@
       "title": "Gunicorn WSGI Worker: hr (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2413,7 +2413,7 @@
       "title": "Gunicorn WSGI Worker: identity (gunicorn)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2428,7 +2428,7 @@
       "title": "uWSGI App Config: accounts (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2443,7 +2443,7 @@
       "title": "uWSGI App Config: admin (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2458,7 +2458,7 @@
       "title": "uWSGI App Config: analytics (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2473,7 +2473,7 @@
       "title": "uWSGI App Config: api (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2488,7 +2488,7 @@
       "title": "uWSGI App Config: assets (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2503,7 +2503,7 @@
       "title": "uWSGI App Config: audit (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2518,7 +2518,7 @@
       "title": "uWSGI App Config: auth (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2533,7 +2533,7 @@
       "title": "uWSGI App Config: billing (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2548,7 +2548,7 @@
       "title": "uWSGI App Config: blog (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2563,7 +2563,7 @@
       "title": "uWSGI App Config: booking (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2578,7 +2578,7 @@
       "title": "uWSGI App Config: cart (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2593,7 +2593,7 @@
       "title": "uWSGI App Config: catalog (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2608,7 +2608,7 @@
       "title": "uWSGI App Config: cdn (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2623,7 +2623,7 @@
       "title": "uWSGI App Config: chat (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2638,7 +2638,7 @@
       "title": "uWSGI App Config: checkout (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2653,7 +2653,7 @@
       "title": "uWSGI App Config: cms (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2668,7 +2668,7 @@
       "title": "uWSGI App Config: config (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2683,7 +2683,7 @@
       "title": "uWSGI App Config: crm (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2698,7 +2698,7 @@
       "title": "uWSGI App Config: dashboard (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2713,7 +2713,7 @@
       "title": "uWSGI App Config: data (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2728,7 +2728,7 @@
       "title": "uWSGI App Config: docs (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2743,7 +2743,7 @@
       "title": "uWSGI App Config: downloads (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2758,7 +2758,7 @@
       "title": "uWSGI App Config: email (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2773,7 +2773,7 @@
       "title": "uWSGI App Config: erp (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2788,7 +2788,7 @@
       "title": "uWSGI App Config: events (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2803,7 +2803,7 @@
       "title": "uWSGI App Config: export (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2818,7 +2818,7 @@
       "title": "uWSGI App Config: feed (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2833,7 +2833,7 @@
       "title": "uWSGI App Config: files (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2848,7 +2848,7 @@
       "title": "uWSGI App Config: finance (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2863,7 +2863,7 @@
       "title": "uWSGI App Config: flags (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2878,7 +2878,7 @@
       "title": "uWSGI App Config: forms (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2893,7 +2893,7 @@
       "title": "uWSGI App Config: forum (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2908,7 +2908,7 @@
       "title": "uWSGI App Config: fraud (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2923,7 +2923,7 @@
       "title": "uWSGI App Config: gateway (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2938,7 +2938,7 @@
       "title": "uWSGI App Config: geo (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2953,7 +2953,7 @@
       "title": "uWSGI App Config: graphql (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2968,7 +2968,7 @@
       "title": "uWSGI App Config: grpc (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2983,7 +2983,7 @@
       "title": "uWSGI App Config: helpdesk (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2998,7 +2998,7 @@
       "title": "uWSGI App Config: hr (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3013,7 +3013,7 @@
       "title": "uWSGI App Config: identity (uwsgi)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3028,7 +3028,7 @@
       "title": "PM2 Node Cluster Config: accounts (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3043,7 +3043,7 @@
       "title": "PM2 Node Cluster Config: admin (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3058,7 +3058,7 @@
       "title": "PM2 Node Cluster Config: analytics (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3073,7 +3073,7 @@
       "title": "PM2 Node Cluster Config: api (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3088,7 +3088,7 @@
       "title": "PM2 Node Cluster Config: assets (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3103,7 +3103,7 @@
       "title": "PM2 Node Cluster Config: audit (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3118,7 +3118,7 @@
       "title": "PM2 Node Cluster Config: auth (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3133,7 +3133,7 @@
       "title": "PM2 Node Cluster Config: billing (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3148,7 +3148,7 @@
       "title": "PM2 Node Cluster Config: blog (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3163,7 +3163,7 @@
       "title": "PM2 Node Cluster Config: booking (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3178,7 +3178,7 @@
       "title": "PM2 Node Cluster Config: cart (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3193,7 +3193,7 @@
       "title": "PM2 Node Cluster Config: catalog (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3208,7 +3208,7 @@
       "title": "PM2 Node Cluster Config: cdn (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3223,7 +3223,7 @@
       "title": "PM2 Node Cluster Config: chat (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3238,7 +3238,7 @@
       "title": "PM2 Node Cluster Config: checkout (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3253,7 +3253,7 @@
       "title": "PM2 Node Cluster Config: cms (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3268,7 +3268,7 @@
       "title": "PM2 Node Cluster Config: config (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3283,7 +3283,7 @@
       "title": "PM2 Node Cluster Config: crm (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3298,7 +3298,7 @@
       "title": "PM2 Node Cluster Config: dashboard (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3313,7 +3313,7 @@
       "title": "PM2 Node Cluster Config: data (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3328,7 +3328,7 @@
       "title": "PM2 Node Cluster Config: docs (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3343,7 +3343,7 @@
       "title": "PM2 Node Cluster Config: downloads (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3358,7 +3358,7 @@
       "title": "PM2 Node Cluster Config: email (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3373,7 +3373,7 @@
       "title": "PM2 Node Cluster Config: erp (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3388,7 +3388,7 @@
       "title": "PM2 Node Cluster Config: events (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3403,7 +3403,7 @@
       "title": "PM2 Node Cluster Config: export (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3418,7 +3418,7 @@
       "title": "PM2 Node Cluster Config: feed (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3433,7 +3433,7 @@
       "title": "PM2 Node Cluster Config: files (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3448,7 +3448,7 @@
       "title": "PM2 Node Cluster Config: finance (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3463,7 +3463,7 @@
       "title": "PM2 Node Cluster Config: flags (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3478,7 +3478,7 @@
       "title": "PM2 Node Cluster Config: forms (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3493,7 +3493,7 @@
       "title": "PM2 Node Cluster Config: forum (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3508,7 +3508,7 @@
       "title": "PM2 Node Cluster Config: fraud (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3523,7 +3523,7 @@
       "title": "PM2 Node Cluster Config: gateway (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3538,7 +3538,7 @@
       "title": "PM2 Node Cluster Config: geo (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3553,7 +3553,7 @@
       "title": "PM2 Node Cluster Config: graphql (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3568,7 +3568,7 @@
       "title": "PM2 Node Cluster Config: grpc (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3583,7 +3583,7 @@
       "title": "PM2 Node Cluster Config: helpdesk (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3598,7 +3598,7 @@
       "title": "PM2 Node Cluster Config: hr (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3613,7 +3613,7 @@
       "title": "PM2 Node Cluster Config: identity (pm2)",
       "domain": "Python & Node App Servers",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3628,7 +3628,7 @@
       "title": "PHP-FPM Pool Config: accounts (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3643,7 +3643,7 @@
       "title": "PHP-FPM Pool Config: admin (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3658,7 +3658,7 @@
       "title": "PHP-FPM Pool Config: analytics (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3673,7 +3673,7 @@
       "title": "PHP-FPM Pool Config: api (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3688,7 +3688,7 @@
       "title": "PHP-FPM Pool Config: assets (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3703,7 +3703,7 @@
       "title": "PHP-FPM Pool Config: audit (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3718,7 +3718,7 @@
       "title": "PHP-FPM Pool Config: auth (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3733,7 +3733,7 @@
       "title": "PHP-FPM Pool Config: billing (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3748,7 +3748,7 @@
       "title": "PHP-FPM Pool Config: blog (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3763,7 +3763,7 @@
       "title": "PHP-FPM Pool Config: booking (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3778,7 +3778,7 @@
       "title": "PHP-FPM Pool Config: cart (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3793,7 +3793,7 @@
       "title": "PHP-FPM Pool Config: catalog (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3808,7 +3808,7 @@
       "title": "PHP-FPM Pool Config: cdn (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3823,7 +3823,7 @@
       "title": "PHP-FPM Pool Config: chat (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3838,7 +3838,7 @@
       "title": "PHP-FPM Pool Config: checkout (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3853,7 +3853,7 @@
       "title": "PHP-FPM Pool Config: cms (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3868,7 +3868,7 @@
       "title": "PHP-FPM Pool Config: config (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3883,7 +3883,7 @@
       "title": "PHP-FPM Pool Config: crm (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3898,7 +3898,7 @@
       "title": "PHP-FPM Pool Config: dashboard (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3913,7 +3913,7 @@
       "title": "PHP-FPM Pool Config: data (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3928,7 +3928,7 @@
       "title": "PHP-FPM Pool Config: docs (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3943,7 +3943,7 @@
       "title": "PHP-FPM Pool Config: downloads (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3958,7 +3958,7 @@
       "title": "PHP-FPM Pool Config: email (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3973,7 +3973,7 @@
       "title": "PHP-FPM Pool Config: erp (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3988,7 +3988,7 @@
       "title": "PHP-FPM Pool Config: events (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4003,7 +4003,7 @@
       "title": "PHP-FPM Pool Config: export (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4018,7 +4018,7 @@
       "title": "PHP-FPM Pool Config: feed (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4033,7 +4033,7 @@
       "title": "PHP-FPM Pool Config: files (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4048,7 +4048,7 @@
       "title": "PHP-FPM Pool Config: finance (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4063,7 +4063,7 @@
       "title": "PHP-FPM Pool Config: flags (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4078,7 +4078,7 @@
       "title": "PHP-FPM Pool Config: forms (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4093,7 +4093,7 @@
       "title": "PHP-FPM Pool Config: forum (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4108,7 +4108,7 @@
       "title": "PHP-FPM Pool Config: fraud (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4123,7 +4123,7 @@
       "title": "PHP-FPM Pool Config: gateway (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4138,7 +4138,7 @@
       "title": "PHP-FPM Pool Config: geo (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4153,7 +4153,7 @@
       "title": "PHP-FPM Pool Config: graphql (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4168,7 +4168,7 @@
       "title": "PHP-FPM Pool Config: grpc (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4183,7 +4183,7 @@
       "title": "PHP-FPM Pool Config: helpdesk (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4198,7 +4198,7 @@
       "title": "PHP-FPM Pool Config: hr (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4213,7 +4213,7 @@
       "title": "PHP-FPM Pool Config: identity (php-fpm)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4228,7 +4228,7 @@
       "title": "Varnish Cache Backend: accounts (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4243,7 +4243,7 @@
       "title": "Varnish Cache Backend: admin (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4258,7 +4258,7 @@
       "title": "Varnish Cache Backend: analytics (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4273,7 +4273,7 @@
       "title": "Varnish Cache Backend: api (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4288,7 +4288,7 @@
       "title": "Varnish Cache Backend: assets (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4303,7 +4303,7 @@
       "title": "Varnish Cache Backend: audit (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4318,7 +4318,7 @@
       "title": "Varnish Cache Backend: auth (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4333,7 +4333,7 @@
       "title": "Varnish Cache Backend: billing (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4348,7 +4348,7 @@
       "title": "Varnish Cache Backend: blog (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4363,7 +4363,7 @@
       "title": "Varnish Cache Backend: booking (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4378,7 +4378,7 @@
       "title": "Varnish Cache Backend: cart (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4393,7 +4393,7 @@
       "title": "Varnish Cache Backend: catalog (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4408,7 +4408,7 @@
       "title": "Varnish Cache Backend: cdn (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4423,7 +4423,7 @@
       "title": "Varnish Cache Backend: chat (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4438,7 +4438,7 @@
       "title": "Varnish Cache Backend: checkout (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4453,7 +4453,7 @@
       "title": "Varnish Cache Backend: cms (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4468,7 +4468,7 @@
       "title": "Varnish Cache Backend: config (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4483,7 +4483,7 @@
       "title": "Varnish Cache Backend: crm (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4498,7 +4498,7 @@
       "title": "Varnish Cache Backend: dashboard (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4513,7 +4513,7 @@
       "title": "Varnish Cache Backend: data (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4528,7 +4528,7 @@
       "title": "Varnish Cache Backend: docs (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4543,7 +4543,7 @@
       "title": "Varnish Cache Backend: downloads (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4558,7 +4558,7 @@
       "title": "Varnish Cache Backend: email (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4573,7 +4573,7 @@
       "title": "Varnish Cache Backend: erp (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4588,7 +4588,7 @@
       "title": "Varnish Cache Backend: events (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4603,7 +4603,7 @@
       "title": "Varnish Cache Backend: export (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4618,7 +4618,7 @@
       "title": "Varnish Cache Backend: feed (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4633,7 +4633,7 @@
       "title": "Varnish Cache Backend: files (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4648,7 +4648,7 @@
       "title": "Varnish Cache Backend: finance (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4663,7 +4663,7 @@
       "title": "Varnish Cache Backend: flags (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4678,7 +4678,7 @@
       "title": "Varnish Cache Backend: forms (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4693,7 +4693,7 @@
       "title": "Varnish Cache Backend: forum (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4708,7 +4708,7 @@
       "title": "Varnish Cache Backend: fraud (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4723,7 +4723,7 @@
       "title": "Varnish Cache Backend: gateway (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4738,7 +4738,7 @@
       "title": "Varnish Cache Backend: geo (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4753,7 +4753,7 @@
       "title": "Varnish Cache Backend: graphql (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4768,7 +4768,7 @@
       "title": "Varnish Cache Backend: grpc (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4783,7 +4783,7 @@
       "title": "Varnish Cache Backend: helpdesk (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4798,7 +4798,7 @@
       "title": "Varnish Cache Backend: hr (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4813,7 +4813,7 @@
       "title": "Varnish Cache Backend: identity (varnish)",
       "domain": "JVM, PHP & Caching",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

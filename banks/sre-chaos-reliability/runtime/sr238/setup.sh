@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/img.md
 <!-- Operational runbook: img.md | sr238 -->
-# LEGACY_DRIFT_SR238
+# deprecated_slo_val
 
 1. Check `systemctl status img`
 2. Inspect `journalctl -u img -n 50`

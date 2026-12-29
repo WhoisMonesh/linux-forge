@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/fail2ban/jail.d/nginx-auth.local",
-    "contains": "LEGACY_DRIFT_S092",
+    "contains": "insecure_default_opt",
     "absent": true
   },
   {

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/calc.md
 <!-- Operational runbook: calc.md | sr264 -->
-# LEGACY_DRIFT_SR264
+# deprecated_slo_val
 
 - Hypothesis: calc survives single-AZ failover
 - Abort threshold: 5xx > 2%

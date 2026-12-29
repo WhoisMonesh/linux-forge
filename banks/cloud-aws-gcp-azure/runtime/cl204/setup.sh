@@ -11,7 +11,7 @@ param location string = resourceGroup().location
 param environment string = 'prod'
 
 resource stg_ember 'Microsoft.Storage/storageAccounts@2023-01-01' = {
-  name: 'LEGACY_DRIFT_CL204'
+  name: 'temp-lifecycle-rule'
   location: 'centralindia'
   sku: { name: 'Standard_LRS' }
   kind: 'StorageV2'

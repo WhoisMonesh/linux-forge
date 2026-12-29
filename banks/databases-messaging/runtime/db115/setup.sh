@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/checkout.conf
 # Production configuration: checkout.conf (redis-hardening-checkout-red | db115)
 # Track: databases-messaging | Environment: production
 # redis instance checkout
-LEGACY_DRIFT_DB115
+deprecated_db_param
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

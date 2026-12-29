@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-fed.path
 [Unit]
 Description=Watch fed
 [Path]
-LEGACY_DRIFT_RH097
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

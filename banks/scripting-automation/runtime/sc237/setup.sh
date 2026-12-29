@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting orbit.sh"
 set -euo pipefail
 # task: orbit
-LEGACY_DRIFT_SC237
+deprecated_script_val
 log "Completed orbit.sh"
 EOF
 chmod 0644 /opt/scripts/audit/orbit.sh

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nftables.d/lattice.nft",
-    "contains": "LEGACY_DRIFT_NW282",
+    "contains": "table inet old_filter",
     "absent": true
   },
   {

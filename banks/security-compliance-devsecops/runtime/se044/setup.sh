@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/gql.rego
 # OPA / Gatekeeper Policy (gql.rego | se044)
 # Environment: production | Owner: security-platform
-package legacy_se044
+package default_policy
 default allow = false
 allow {
   input.role == "gql-admin"

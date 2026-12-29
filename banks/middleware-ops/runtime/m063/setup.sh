@@ -9,7 +9,7 @@ server {
     error_log  /var/log/nginx/m063-error.log warn;
     add_header X-Content-Type-Options "nosniff" always;
     location / {
-        LEGACY_DRIFT_M063
+        deprecated_mw_val
     }
 }
 EOF

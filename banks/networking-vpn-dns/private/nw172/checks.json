@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-nimbus.conf",
-    "contains": "LEGACY_DRIFT_NW172",
+    "contains": "deprecated_net_rule",
     "absent": true
   },
   {

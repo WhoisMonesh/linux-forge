@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/inventories/uat/hosts.ini",
-    "contains": "legacy_group_a004",
+    "contains": "uat_web_old",
     "absent": true
   },
   {

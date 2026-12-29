@@ -2,6 +2,6 @@
 mkdir -p /etc/exports.d
 cat <<'EOF' > /etc/exports.d/chat.exports
 # Production configuration (chat.exports | storage-backup-dr/st144)
-LEGACY_DRIFT_ST144 10.20.30.0/24(rw,sync,no_subtree_check)
+old_backup_dataset 10.20.30.0/24(rw,sync,no_subtree_check)
 # End managed section (st144)
 EOF

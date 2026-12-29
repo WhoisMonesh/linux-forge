@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/aws/s3/zeta-lifecycle.json
 {
   "Rules": [
     {
-      "ID": "LEGACY_DRIFT_CL066",
+      "ID": "temp-lifecycle-rule",
       "Status": "Enabled",
       "Expiration": {
         "Days": 90

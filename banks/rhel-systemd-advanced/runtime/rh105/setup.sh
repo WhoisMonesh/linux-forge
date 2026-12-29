@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-git.path
 [Unit]
 Description=Watch git
 [Path]
-LEGACY_DRIFT_RH105
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

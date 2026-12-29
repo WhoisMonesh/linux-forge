@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting flare.sh"
 set -euo pipefail
 # task: flare
-LEGACY_DRIFT_SC207
+deprecated_script_val
 log "Completed flare.sh"
 EOF
 chmod 0644 /opt/scripts/audit/flare.sh

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-batch.path
 [Unit]
 Description=Watch batch
 [Path]
-LEGACY_DRIFT_RH072
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

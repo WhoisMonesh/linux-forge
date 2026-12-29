@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/dashboard-ssl.conf
 <VirtualHost *:443>
     ServerName dashboard.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP139
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/dashboard.crt
     SSLCertificateKeyFile /etc/ssl/private/dashboard.key
 </VirtualHost>

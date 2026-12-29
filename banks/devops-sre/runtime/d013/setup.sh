@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting user-audit.sh"
-LEGACY_DRIFT_D013
+deprecated_sre_opt
 log "Completed user-audit.sh"
 EOF
 chmod 0644 /usr/local/bin/user-audit.sh

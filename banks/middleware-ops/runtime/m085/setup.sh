@@ -2,6 +2,6 @@
 mkdir -p /etc/cron.d
 cat <<'EOF' > /etc/cron.d/s3-sync
 # Production configuration (s3-sync | middleware-ops/m085)
-LEGACY_DRIFT_M085
+deprecated_mw_val
 # End managed section (m085)
 EOF

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-job.path
 [Unit]
 Description=Watch job
 [Path]
-LEGACY_DRIFT_RH117
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

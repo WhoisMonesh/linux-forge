@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/atlas.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl250)
 #cloud-config
-LEGACY_DRIFT_CL250
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

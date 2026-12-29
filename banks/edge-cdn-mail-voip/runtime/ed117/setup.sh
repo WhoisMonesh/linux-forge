@@ -3,7 +3,7 @@ mkdir -p /etc/dovecot/conf.d
 cat <<'EOF' > /etc/dovecot/conf.d/90-job.conf
 # Production configuration: 90-job.conf (dovecot-mailbox-config-job-d | ed117)
 # Track: edge-cdn-mail-voip | Environment: production
-LEGACY_DRIFT_ED117 {
+old_relay_target {
   prefix = job/
   mailbox Sent { auto = subscribe }
 }

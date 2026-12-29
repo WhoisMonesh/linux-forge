@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/grpc.yml
 ---
 # Production YAML configuration (elasticsearch-config-grpc-el | databases-messaging/db287)
 # elastic grpc
-LEGACY_DRIFT_DB287
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

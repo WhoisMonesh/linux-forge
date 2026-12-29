@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_mysql_priv" {
   name = "sg_mysql_priv"
   ingress {
-    LEGACY_DRIFT_T093
+    deprecated_tf_block
     to_port   = 3306
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

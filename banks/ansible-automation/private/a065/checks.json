@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/kafka_broker.yml",
-    "contains": "LEGACY_DRIFT_A065",
+    "contains": "deprecated_pkg",
     "absent": true
   },
   {

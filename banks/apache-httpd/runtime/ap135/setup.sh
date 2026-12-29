@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/checkout-ssl.conf
 <VirtualHost *:443>
     ServerName checkout.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP135
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/checkout.crt
     SSLCertificateKeyFile /etc/ssl/private/checkout.key
 </VirtualHost>

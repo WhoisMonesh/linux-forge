@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/bus.md
 <!-- Operational runbook: bus.md | sr200 -->
-# LEGACY_DRIFT_SR200
+# deprecated_slo_val
 
 1. Check `systemctl status bus`
 2. Inspect `journalctl -u bus -n 50`

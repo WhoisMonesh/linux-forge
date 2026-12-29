@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/jade/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI097') { steps { sh 'echo build jade' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build jade' } }
   }
 }
 EOF

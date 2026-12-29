@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/compose/wordpress-mariadb/docker-compose.yml",
-    "contains": "LEGACY_DRIFT_C048",
+    "contains": "deprecated_k8s_val",
     "absent": true
   },
   {

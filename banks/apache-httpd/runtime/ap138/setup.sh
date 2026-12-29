@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/crm-ssl.conf
 <VirtualHost *:443>
     ServerName crm.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP138
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/crm.crt
     SSLCertificateKeyFile /etc/ssl/private/crm.key
 </VirtualHost>

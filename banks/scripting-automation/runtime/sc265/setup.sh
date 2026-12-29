@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting falcon.py"
 # task: falcon
-LEGACY_DRIFT_SC265
+deprecated_script_val
 log "Completed falcon.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/falcon.py

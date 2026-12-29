@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/samba/conf.d/idx.conf
 # Production configuration: idx.conf (samba-share-block-idx-smb | st237)
 # Track: storage-backup-dr | Environment: production
 [idx]
-  LEGACY_DRIFT_ST237
+  old_backup_dataset
   read only = no
   valid users = @idx
 # End of managed configuration (st237)

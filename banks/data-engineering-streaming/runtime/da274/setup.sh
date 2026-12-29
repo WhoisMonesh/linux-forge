@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/cron.json
 {
-  "name": "LEGACY_DRIFT_DA274",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "cron",
     "table.include.list": "public.cron"

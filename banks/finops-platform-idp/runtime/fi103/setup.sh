@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/crossplane/fw.yaml
 apiVersion: platform.internal/v1
 kind: XDatabase
 metadata:
-  LEGACY_DRIFT_FI103
+  deprecated_policy_val
 spec:
   storageGB: 50
 EOF

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/kite.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl280)
 #cloud-config
-LEGACY_DRIFT_CL280
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

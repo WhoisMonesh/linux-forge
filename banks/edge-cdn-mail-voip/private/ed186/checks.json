@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/squid/conf.d/meta.conf",
-    "contains": "LEGACY_DRIFT_ED186",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

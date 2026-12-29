@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting lattice.sh"
 set -euo pipefail
 # task: lattice
-LEGACY_DRIFT_SC102
+deprecated_script_val
 log "Completed lattice.sh"
 EOF
 chmod 0644 /opt/scripts/backup/lattice.sh

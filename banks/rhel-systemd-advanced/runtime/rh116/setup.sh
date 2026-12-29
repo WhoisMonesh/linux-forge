@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-inv.path
 [Unit]
 Description=Watch inv
 [Path]
-LEGACY_DRIFT_RH116
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

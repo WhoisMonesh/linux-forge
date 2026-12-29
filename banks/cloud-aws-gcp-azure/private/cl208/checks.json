@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/forge.bicep",
-    "contains": "LEGACY_DRIFT_CL208",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

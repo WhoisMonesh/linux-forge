@@ -29,7 +29,7 @@
       "title": "Apache VirtualHost for accounts.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -44,7 +44,7 @@
       "title": "Apache VirtualHost for admin.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -59,7 +59,7 @@
       "title": "Apache VirtualHost for analytics.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -74,7 +74,7 @@
       "title": "Apache VirtualHost for api.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -89,7 +89,7 @@
       "title": "Apache VirtualHost for assets.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -104,7 +104,7 @@
       "title": "Apache VirtualHost for audit.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -119,7 +119,7 @@
       "title": "Apache VirtualHost for auth.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -134,7 +134,7 @@
       "title": "Apache VirtualHost for billing.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -149,7 +149,7 @@
       "title": "Apache VirtualHost for blog.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -164,7 +164,7 @@
       "title": "Apache VirtualHost for booking.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -179,7 +179,7 @@
       "title": "Apache VirtualHost for cart.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -194,7 +194,7 @@
       "title": "Apache VirtualHost for catalog.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -209,7 +209,7 @@
       "title": "Apache VirtualHost for cdn.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -224,7 +224,7 @@
       "title": "Apache VirtualHost for chat.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -239,7 +239,7 @@
       "title": "Apache VirtualHost for checkout.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -254,7 +254,7 @@
       "title": "Apache VirtualHost for cms.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -269,7 +269,7 @@
       "title": "Apache VirtualHost for config.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -284,7 +284,7 @@
       "title": "Apache VirtualHost for crm.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -299,7 +299,7 @@
       "title": "Apache VirtualHost for dashboard.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -314,7 +314,7 @@
       "title": "Apache VirtualHost for data.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -329,7 +329,7 @@
       "title": "Apache VirtualHost for docs.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -344,7 +344,7 @@
       "title": "Apache VirtualHost for downloads.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -359,7 +359,7 @@
       "title": "Apache VirtualHost for email.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -374,7 +374,7 @@
       "title": "Apache VirtualHost for erp.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -389,7 +389,7 @@
       "title": "Apache VirtualHost for events.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -404,7 +404,7 @@
       "title": "Apache VirtualHost for export.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -419,7 +419,7 @@
       "title": "Apache VirtualHost for feed.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -434,7 +434,7 @@
       "title": "Apache VirtualHost for files.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -449,7 +449,7 @@
       "title": "Apache VirtualHost for finance.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -464,7 +464,7 @@
       "title": "Apache VirtualHost for flags.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -479,7 +479,7 @@
       "title": "Apache VirtualHost for forms.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -494,7 +494,7 @@
       "title": "Apache VirtualHost for forum.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -509,7 +509,7 @@
       "title": "Apache VirtualHost for fraud.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -524,7 +524,7 @@
       "title": "Apache VirtualHost for gateway.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -539,7 +539,7 @@
       "title": "Apache VirtualHost for geo.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -554,7 +554,7 @@
       "title": "Apache VirtualHost for graphql.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -569,7 +569,7 @@
       "title": "Apache VirtualHost for grpc.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -584,7 +584,7 @@
       "title": "Apache VirtualHost for helpdesk.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -599,7 +599,7 @@
       "title": "Apache VirtualHost for hr.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -614,7 +614,7 @@
       "title": "Apache VirtualHost for identity.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -629,7 +629,7 @@
       "title": "Apache VirtualHost for images.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -644,7 +644,7 @@
       "title": "Apache VirtualHost for ingest.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -659,7 +659,7 @@
       "title": "Apache VirtualHost for inventory.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -674,7 +674,7 @@
       "title": "Apache VirtualHost for invoice.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -689,7 +689,7 @@
       "title": "Apache VirtualHost for jobs.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -704,7 +704,7 @@
       "title": "Apache VirtualHost for kiosk.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -719,7 +719,7 @@
       "title": "Apache VirtualHost for ledger.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -734,7 +734,7 @@
       "title": "Apache VirtualHost for legal.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -749,7 +749,7 @@
       "title": "Apache VirtualHost for links.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -764,7 +764,7 @@
       "title": "Apache VirtualHost for loyalty.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -779,7 +779,7 @@
       "title": "Apache VirtualHost for mail.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -794,7 +794,7 @@
       "title": "Apache VirtualHost for maps.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "Apache VirtualHost for media.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -824,7 +824,7 @@
       "title": "Apache VirtualHost for members.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -839,7 +839,7 @@
       "title": "Apache VirtualHost for metrics.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -854,7 +854,7 @@
       "title": "Apache VirtualHost for mobile.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -869,7 +869,7 @@
       "title": "Apache VirtualHost for notify.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -884,7 +884,7 @@
       "title": "Apache VirtualHost for oauth.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -899,7 +899,7 @@
       "title": "Apache VirtualHost for orders.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -914,7 +914,7 @@
       "title": "Apache VirtualHost for partner.corp.internal",
       "domain": "VirtualHosts & Routing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -929,7 +929,7 @@
       "title": "Apache ProxyPass Reverse for accounts",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -944,7 +944,7 @@
       "title": "Apache ProxyPass Reverse for admin",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -959,7 +959,7 @@
       "title": "Apache ProxyPass Reverse for analytics",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -974,7 +974,7 @@
       "title": "Apache ProxyPass Reverse for api",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -989,7 +989,7 @@
       "title": "Apache ProxyPass Reverse for assets",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1004,7 +1004,7 @@
       "title": "Apache ProxyPass Reverse for audit",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1019,7 +1019,7 @@
       "title": "Apache ProxyPass Reverse for auth",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1034,7 +1034,7 @@
       "title": "Apache ProxyPass Reverse for billing",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1049,7 +1049,7 @@
       "title": "Apache ProxyPass Reverse for blog",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1064,7 +1064,7 @@
       "title": "Apache ProxyPass Reverse for booking",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "Apache ProxyPass Reverse for cart",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1094,7 +1094,7 @@
       "title": "Apache ProxyPass Reverse for catalog",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1109,7 +1109,7 @@
       "title": "Apache ProxyPass Reverse for cdn",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1124,7 +1124,7 @@
       "title": "Apache ProxyPass Reverse for chat",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1139,7 +1139,7 @@
       "title": "Apache ProxyPass Reverse for checkout",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1154,7 +1154,7 @@
       "title": "Apache ProxyPass Reverse for cms",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1169,7 +1169,7 @@
       "title": "Apache ProxyPass Reverse for config",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1184,7 +1184,7 @@
       "title": "Apache ProxyPass Reverse for crm",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1199,7 +1199,7 @@
       "title": "Apache ProxyPass Reverse for dashboard",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1214,7 +1214,7 @@
       "title": "Apache ProxyPass Reverse for data",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1229,7 +1229,7 @@
       "title": "Apache ProxyPass Reverse for docs",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1244,7 +1244,7 @@
       "title": "Apache ProxyPass Reverse for downloads",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1259,7 +1259,7 @@
       "title": "Apache ProxyPass Reverse for email",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "Apache ProxyPass Reverse for erp",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1289,7 +1289,7 @@
       "title": "Apache ProxyPass Reverse for events",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1304,7 +1304,7 @@
       "title": "Apache ProxyPass Reverse for export",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1319,7 +1319,7 @@
       "title": "Apache ProxyPass Reverse for feed",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1334,7 +1334,7 @@
       "title": "Apache ProxyPass Reverse for files",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1349,7 +1349,7 @@
       "title": "Apache ProxyPass Reverse for finance",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1364,7 +1364,7 @@
       "title": "Apache ProxyPass Reverse for flags",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1379,7 +1379,7 @@
       "title": "Apache ProxyPass Reverse for forms",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1394,7 +1394,7 @@
       "title": "Apache ProxyPass Reverse for forum",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1409,7 +1409,7 @@
       "title": "Apache ProxyPass Reverse for fraud",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1424,7 +1424,7 @@
       "title": "Apache ProxyPass Reverse for gateway",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1439,7 +1439,7 @@
       "title": "Apache ProxyPass Reverse for geo",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1454,7 +1454,7 @@
       "title": "Apache ProxyPass Reverse for graphql",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1469,7 +1469,7 @@
       "title": "Apache ProxyPass Reverse for grpc",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1484,7 +1484,7 @@
       "title": "Apache ProxyPass Reverse for helpdesk",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1499,7 +1499,7 @@
       "title": "Apache ProxyPass Reverse for hr",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1514,7 +1514,7 @@
       "title": "Apache ProxyPass Reverse for identity",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1529,7 +1529,7 @@
       "title": "Apache ProxyPass Reverse for images",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1544,7 +1544,7 @@
       "title": "Apache ProxyPass Reverse for ingest",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1559,7 +1559,7 @@
       "title": "Apache ProxyPass Reverse for inventory",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1574,7 +1574,7 @@
       "title": "Apache ProxyPass Reverse for invoice",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1589,7 +1589,7 @@
       "title": "Apache ProxyPass Reverse for jobs",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1604,7 +1604,7 @@
       "title": "Apache ProxyPass Reverse for kiosk",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1619,7 +1619,7 @@
       "title": "Apache ProxyPass Reverse for ledger",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1634,7 +1634,7 @@
       "title": "Apache ProxyPass Reverse for legal",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1649,7 +1649,7 @@
       "title": "Apache ProxyPass Reverse for links",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1664,7 +1664,7 @@
       "title": "Apache ProxyPass Reverse for loyalty",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1679,7 +1679,7 @@
       "title": "Apache ProxyPass Reverse for mail",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1694,7 +1694,7 @@
       "title": "Apache ProxyPass Reverse for maps",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1709,7 +1709,7 @@
       "title": "Apache ProxyPass Reverse for media",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1724,7 +1724,7 @@
       "title": "Apache ProxyPass Reverse for members",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1739,7 +1739,7 @@
       "title": "Apache ProxyPass Reverse for metrics",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1754,7 +1754,7 @@
       "title": "Apache ProxyPass Reverse for mobile",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1769,7 +1769,7 @@
       "title": "Apache ProxyPass Reverse for notify",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1784,7 +1784,7 @@
       "title": "Apache ProxyPass Reverse for oauth",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1799,7 +1799,7 @@
       "title": "Apache ProxyPass Reverse for orders",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "Apache ProxyPass Reverse for partner",
       "domain": "mod_proxy & Load Balancing",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1829,7 +1829,7 @@
       "title": "Apache SSL VirtualHost for accounts",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1844,7 +1844,7 @@
       "title": "Apache SSL VirtualHost for admin",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1859,7 +1859,7 @@
       "title": "Apache SSL VirtualHost for analytics",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1874,7 +1874,7 @@
       "title": "Apache SSL VirtualHost for api",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1889,7 +1889,7 @@
       "title": "Apache SSL VirtualHost for assets",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1904,7 +1904,7 @@
       "title": "Apache SSL VirtualHost for audit",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1919,7 +1919,7 @@
       "title": "Apache SSL VirtualHost for auth",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1934,7 +1934,7 @@
       "title": "Apache SSL VirtualHost for billing",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1949,7 +1949,7 @@
       "title": "Apache SSL VirtualHost for blog",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1964,7 +1964,7 @@
       "title": "Apache SSL VirtualHost for booking",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1979,7 +1979,7 @@
       "title": "Apache SSL VirtualHost for cart",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1994,7 +1994,7 @@
       "title": "Apache SSL VirtualHost for catalog",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "Apache SSL VirtualHost for cdn",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2024,7 +2024,7 @@
       "title": "Apache SSL VirtualHost for chat",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2039,7 +2039,7 @@
       "title": "Apache SSL VirtualHost for checkout",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2054,7 +2054,7 @@
       "title": "Apache SSL VirtualHost for cms",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2069,7 +2069,7 @@
       "title": "Apache SSL VirtualHost for config",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2084,7 +2084,7 @@
       "title": "Apache SSL VirtualHost for crm",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2099,7 +2099,7 @@
       "title": "Apache SSL VirtualHost for dashboard",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2114,7 +2114,7 @@
       "title": "Apache SSL VirtualHost for data",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2129,7 +2129,7 @@
       "title": "Apache SSL VirtualHost for docs",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2144,7 +2144,7 @@
       "title": "Apache SSL VirtualHost for downloads",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2159,7 +2159,7 @@
       "title": "Apache SSL VirtualHost for email",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2174,7 +2174,7 @@
       "title": "Apache SSL VirtualHost for erp",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2189,7 +2189,7 @@
       "title": "Apache SSL VirtualHost for events",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2204,7 +2204,7 @@
       "title": "Apache SSL VirtualHost for export",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2219,7 +2219,7 @@
       "title": "Apache SSL VirtualHost for feed",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2234,7 +2234,7 @@
       "title": "Apache SSL VirtualHost for files",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2249,7 +2249,7 @@
       "title": "Apache SSL VirtualHost for finance",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2264,7 +2264,7 @@
       "title": "Apache SSL VirtualHost for flags",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2279,7 +2279,7 @@
       "title": "Apache SSL VirtualHost for forms",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2294,7 +2294,7 @@
       "title": "Apache SSL VirtualHost for forum",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2309,7 +2309,7 @@
       "title": "Apache SSL VirtualHost for fraud",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2324,7 +2324,7 @@
       "title": "Apache SSL VirtualHost for gateway",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2339,7 +2339,7 @@
       "title": "Apache SSL VirtualHost for geo",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2354,7 +2354,7 @@
       "title": "Apache SSL VirtualHost for graphql",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2369,7 +2369,7 @@
       "title": "Apache SSL VirtualHost for grpc",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2384,7 +2384,7 @@
       "title": "Apache SSL VirtualHost for helpdesk",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2399,7 +2399,7 @@
       "title": "Apache SSL VirtualHost for hr",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2414,7 +2414,7 @@
       "title": "Apache SSL VirtualHost for identity",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2429,7 +2429,7 @@
       "title": "Apache SSL VirtualHost for images",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2444,7 +2444,7 @@
       "title": "Apache SSL VirtualHost for ingest",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2459,7 +2459,7 @@
       "title": "Apache SSL VirtualHost for inventory",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2474,7 +2474,7 @@
       "title": "Apache SSL VirtualHost for invoice",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2489,7 +2489,7 @@
       "title": "Apache SSL VirtualHost for jobs",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2504,7 +2504,7 @@
       "title": "Apache SSL VirtualHost for kiosk",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
       "title": "Apache SSL VirtualHost for ledger",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2534,7 +2534,7 @@
       "title": "Apache SSL VirtualHost for legal",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "Apache SSL VirtualHost for links",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2564,7 +2564,7 @@
       "title": "Apache SSL VirtualHost for loyalty",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2579,7 +2579,7 @@
       "title": "Apache SSL VirtualHost for mail",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2594,7 +2594,7 @@
       "title": "Apache SSL VirtualHost for maps",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2609,7 +2609,7 @@
       "title": "Apache SSL VirtualHost for media",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2624,7 +2624,7 @@
       "title": "Apache SSL VirtualHost for members",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2639,7 +2639,7 @@
       "title": "Apache SSL VirtualHost for metrics",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2654,7 +2654,7 @@
       "title": "Apache SSL VirtualHost for mobile",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2669,7 +2669,7 @@
       "title": "Apache SSL VirtualHost for notify",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2684,7 +2684,7 @@
       "title": "Apache SSL VirtualHost for oauth",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2699,7 +2699,7 @@
       "title": "Apache SSL VirtualHost for orders",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2714,7 +2714,7 @@
       "title": "Apache SSL VirtualHost for partner",
       "domain": "mod_ssl & TLS Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2729,7 +2729,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for accounts",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for admin",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2759,7 +2759,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for analytics",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2774,7 +2774,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for api",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2789,7 +2789,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for assets",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2804,7 +2804,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for audit",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2819,7 +2819,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for auth",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2834,7 +2834,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for billing",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2849,7 +2849,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for blog",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2864,7 +2864,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for booking",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2879,7 +2879,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for cart",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2894,7 +2894,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for catalog",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2909,7 +2909,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for cdn",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2924,7 +2924,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for chat",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2939,7 +2939,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for checkout",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2954,7 +2954,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for cms",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2969,7 +2969,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for config",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2984,7 +2984,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for crm",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2999,7 +2999,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for dashboard",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3014,7 +3014,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for data",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3029,7 +3029,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for docs",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3044,7 +3044,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for downloads",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3059,7 +3059,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for email",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3074,7 +3074,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for erp",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3089,7 +3089,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for events",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3104,7 +3104,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for export",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3119,7 +3119,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for feed",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3134,7 +3134,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for files",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3149,7 +3149,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for finance",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3164,7 +3164,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for flags",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3179,7 +3179,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for forms",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3194,7 +3194,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for forum",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3209,7 +3209,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for fraud",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3224,7 +3224,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for gateway",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3239,7 +3239,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for geo",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3254,7 +3254,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for graphql",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3269,7 +3269,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for grpc",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3284,7 +3284,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for helpdesk",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3299,7 +3299,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for hr",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3314,7 +3314,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for identity",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3329,7 +3329,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for images",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3344,7 +3344,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for ingest",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3359,7 +3359,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for inventory",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3374,7 +3374,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for invoice",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3389,7 +3389,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for jobs",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3404,7 +3404,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for kiosk",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3419,7 +3419,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for ledger",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3434,7 +3434,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for legal",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3449,7 +3449,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for links",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3464,7 +3464,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for loyalty",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3479,7 +3479,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for mail",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3494,7 +3494,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for maps",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3509,7 +3509,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for media",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3524,7 +3524,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for members",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3539,7 +3539,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for metrics",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3554,7 +3554,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for mobile",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3569,7 +3569,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for notify",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3584,7 +3584,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for oauth",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3599,7 +3599,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for orders",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3614,7 +3614,7 @@
       "title": "Apache Rewrite HTTP to HTTPS for partner",
       "domain": "mod_rewrite & Redirects",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3629,7 +3629,7 @@
       "title": "Apache Security Headers & Limits for accounts",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3644,7 +3644,7 @@
       "title": "Apache Security Headers & Limits for admin",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3659,7 +3659,7 @@
       "title": "Apache Security Headers & Limits for analytics",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3674,7 +3674,7 @@
       "title": "Apache Security Headers & Limits for api",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3689,7 +3689,7 @@
       "title": "Apache Security Headers & Limits for assets",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3704,7 +3704,7 @@
       "title": "Apache Security Headers & Limits for audit",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3719,7 +3719,7 @@
       "title": "Apache Security Headers & Limits for auth",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3734,7 +3734,7 @@
       "title": "Apache Security Headers & Limits for billing",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3749,7 +3749,7 @@
       "title": "Apache Security Headers & Limits for blog",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3764,7 +3764,7 @@
       "title": "Apache Security Headers & Limits for booking",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3779,7 +3779,7 @@
       "title": "Apache Security Headers & Limits for cart",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3794,7 +3794,7 @@
       "title": "Apache Security Headers & Limits for catalog",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3809,7 +3809,7 @@
       "title": "Apache Security Headers & Limits for cdn",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3824,7 +3824,7 @@
       "title": "Apache Security Headers & Limits for chat",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3839,7 +3839,7 @@
       "title": "Apache Security Headers & Limits for checkout",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3854,7 +3854,7 @@
       "title": "Apache Security Headers & Limits for cms",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3869,7 +3869,7 @@
       "title": "Apache Security Headers & Limits for config",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3884,7 +3884,7 @@
       "title": "Apache Security Headers & Limits for crm",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3899,7 +3899,7 @@
       "title": "Apache Security Headers & Limits for dashboard",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3914,7 +3914,7 @@
       "title": "Apache Security Headers & Limits for data",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3929,7 +3929,7 @@
       "title": "Apache Security Headers & Limits for docs",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3944,7 +3944,7 @@
       "title": "Apache Security Headers & Limits for downloads",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3959,7 +3959,7 @@
       "title": "Apache Security Headers & Limits for email",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3974,7 +3974,7 @@
       "title": "Apache Security Headers & Limits for erp",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3989,7 +3989,7 @@
       "title": "Apache Security Headers & Limits for events",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4004,7 +4004,7 @@
       "title": "Apache Security Headers & Limits for export",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4019,7 +4019,7 @@
       "title": "Apache Security Headers & Limits for feed",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4034,7 +4034,7 @@
       "title": "Apache Security Headers & Limits for files",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4049,7 +4049,7 @@
       "title": "Apache Security Headers & Limits for finance",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4064,7 +4064,7 @@
       "title": "Apache Security Headers & Limits for flags",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4079,7 +4079,7 @@
       "title": "Apache Security Headers & Limits for forms",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4094,7 +4094,7 @@
       "title": "Apache Security Headers & Limits for forum",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4109,7 +4109,7 @@
       "title": "Apache Security Headers & Limits for fraud",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4124,7 +4124,7 @@
       "title": "Apache Security Headers & Limits for gateway",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4139,7 +4139,7 @@
       "title": "Apache Security Headers & Limits for geo",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4154,7 +4154,7 @@
       "title": "Apache Security Headers & Limits for graphql",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4169,7 +4169,7 @@
       "title": "Apache Security Headers & Limits for grpc",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4184,7 +4184,7 @@
       "title": "Apache Security Headers & Limits for helpdesk",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4199,7 +4199,7 @@
       "title": "Apache Security Headers & Limits for hr",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4214,7 +4214,7 @@
       "title": "Apache Security Headers & Limits for identity",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4229,7 +4229,7 @@
       "title": "Apache Security Headers & Limits for images",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4244,7 +4244,7 @@
       "title": "Apache Security Headers & Limits for ingest",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4259,7 +4259,7 @@
       "title": "Apache Security Headers & Limits for inventory",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4274,7 +4274,7 @@
       "title": "Apache Security Headers & Limits for invoice",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4289,7 +4289,7 @@
       "title": "Apache Security Headers & Limits for jobs",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4304,7 +4304,7 @@
       "title": "Apache Security Headers & Limits for kiosk",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4319,7 +4319,7 @@
       "title": "Apache Security Headers & Limits for ledger",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4334,7 +4334,7 @@
       "title": "Apache Security Headers & Limits for legal",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4349,7 +4349,7 @@
       "title": "Apache Security Headers & Limits for links",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4364,7 +4364,7 @@
       "title": "Apache Security Headers & Limits for loyalty",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4379,7 +4379,7 @@
       "title": "Apache Security Headers & Limits for mail",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4394,7 +4394,7 @@
       "title": "Apache Security Headers & Limits for maps",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4409,7 +4409,7 @@
       "title": "Apache Security Headers & Limits for media",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4424,7 +4424,7 @@
       "title": "Apache Security Headers & Limits for members",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4439,7 +4439,7 @@
       "title": "Apache Security Headers & Limits for metrics",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4454,7 +4454,7 @@
       "title": "Apache Security Headers & Limits for mobile",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4469,7 +4469,7 @@
       "title": "Apache Security Headers & Limits for notify",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4484,7 +4484,7 @@
       "title": "Apache Security Headers & Limits for oauth",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4499,7 +4499,7 @@
       "title": "Apache Security Headers & Limits for orders",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4514,7 +4514,7 @@
       "title": "Apache Security Headers & Limits for partner",
       "domain": "MPM, Headers & Hardening",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

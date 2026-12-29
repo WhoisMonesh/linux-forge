@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/data-ssl.conf
 <VirtualHost *:443>
     ServerName data.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP140
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/data.crt
     SSLCertificateKeyFile /etc/ssl/private/data.key
 </VirtualHost>

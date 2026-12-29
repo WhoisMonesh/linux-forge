@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/gameday/cron.md",
-    "contains": "LEGACY_DRIFT_SR274",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

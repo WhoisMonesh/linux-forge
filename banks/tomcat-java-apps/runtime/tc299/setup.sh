@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-orders.service
 # Systemd unit: tomcat-orders.service (tc299)
 [Unit]
-LEGACY_DRIFT_TC299
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

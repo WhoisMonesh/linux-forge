@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/nginx-access.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-ng | observability-cicd/o024)
 pipeline:
-  LEGACY_DRIFT_O024
+  deprecated_alert_val
   source: /var/log/nginx-access.log
   sink: http://loki.internal:3100
 # Metadata baseline

@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/git.json
 {
-  "name": "LEGACY_DRIFT_DA291",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "git",
     "table.include.list": "public.git"

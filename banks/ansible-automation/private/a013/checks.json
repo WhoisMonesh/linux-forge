@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/inventories/eu-central/hosts.ini",
-    "contains": "legacy_group_a013",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting ip-dump.sh"
-LEGACY_DRIFT_D023
+deprecated_sre_opt
 log "Completed ip-dump.sh"
 EOF
 chmod 0644 /usr/local/bin/ip-dump.sh

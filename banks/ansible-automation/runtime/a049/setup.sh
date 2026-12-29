@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/ansible/playbooks/configure-cron.yml
   hosts: all
   become: true
   tasks:
-    - name: Execute configure-LEGACY_DRIFT_A049
+    - name: Execute configure-deprecated_pkg
       ansible.builtin.debug:
         msg: "Applying cron"
 EOF

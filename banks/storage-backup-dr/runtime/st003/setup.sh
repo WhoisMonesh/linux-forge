@@ -3,7 +3,7 @@ mkdir -p /etc/zfs/conf.d
 cat <<'EOF' > /etc/zfs/conf.d/alert.conf
 # Production configuration: alert.conf (zfs-dataset-policy-alert-zfs | st003)
 # Track: storage-backup-dr | Environment: production
-dataset=LEGACY_DRIFT_ST003
+dataset=old_backup_dataset
 compression=lz4
 atime=off
 quota=50G

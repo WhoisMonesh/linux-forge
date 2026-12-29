@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/jenkins/helix/Jenkinsfile",
-    "contains": "LEGACY_DRIFT_CI094",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

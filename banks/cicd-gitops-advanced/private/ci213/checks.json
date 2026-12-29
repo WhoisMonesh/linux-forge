@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/flux/harbor.yaml",
-    "contains": "LEGACY_DRIFT_CI213",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

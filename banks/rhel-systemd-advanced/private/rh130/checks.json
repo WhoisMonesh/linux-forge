@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/system/app-arch.slice",
-    "contains": "LEGACY_DRIFT_RH130",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t013 {
+resource "aws_db_instance" "deprecated_old" {
   engine = "postgres"
 }
 EOF

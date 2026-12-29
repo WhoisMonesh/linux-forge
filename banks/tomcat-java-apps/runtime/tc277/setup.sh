@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-grpc.service
 # Systemd unit: tomcat-grpc.service (tc277)
 [Unit]
-LEGACY_DRIFT_TC277
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

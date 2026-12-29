@@ -3,7 +3,7 @@ mkdir -p /etc/sssd/conf.d
 cat <<'EOF' > /etc/sssd/conf.d/meta.conf
 # Production configuration: meta.conf (sssd-domain-profile-meta-sss | ia186)
 # Track: iam-ldap-sso | Environment: production
-legacy_group_ia186
+unassigned_inv_group
 id_provider = ldap
 auth_provider = krb5
 # End of managed configuration (ia186)

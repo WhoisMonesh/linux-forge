@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/dns.rego
 # OPA / Gatekeeper Policy (dns.rego | se029)
 # Environment: production | Owner: security-platform
-package legacy_se029
+package default_policy
 default allow = false
 allow {
   input.role == "dns-admin"

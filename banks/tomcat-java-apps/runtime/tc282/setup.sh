@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-ingest.service
 # Systemd unit: tomcat-ingest.service (tc282)
 [Unit]
-LEGACY_DRIFT_TC282
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/tmpfiles.d/key.conf",
-    "contains": "LEGACY_DRIFT_RH242",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

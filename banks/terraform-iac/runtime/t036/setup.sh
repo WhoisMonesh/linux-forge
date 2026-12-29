@@ -6,7 +6,7 @@ terraform {
   required_version = ">= 1.7.0"
 }
 
-LEGACY_DRIFT_T036 {
+variable "deprecated_var" {
   type        = string
   default     = "production"
   description = "Target deployment environment for t036"

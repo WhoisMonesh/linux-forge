@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nginx/conf.d/tls.conf",
-    "contains": "LEGACY_DRIFT_M071",
+    "contains": "deprecated_mw_val",
     "absent": true
   },
   {

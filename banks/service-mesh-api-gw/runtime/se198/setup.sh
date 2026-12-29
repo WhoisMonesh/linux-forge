@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/kong/routes/blob.yaml
 # Production YAML configuration (kong-declarative-route-blob- | service-mesh-api-gw/se198)
 _format_version: "3.0"
 services:
-  - LEGACY_DRIFT_SE198
+  - deprecated_mesh_val
     url: http://127.0.0.1:8611
 # Metadata baseline
 # managed-by: linux-forge-ops

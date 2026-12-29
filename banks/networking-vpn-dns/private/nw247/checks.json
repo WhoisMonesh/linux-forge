@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nftables.d/theta.nft",
-    "contains": "LEGACY_DRIFT_NW247",
+    "contains": "table inet old_filter",
     "absent": true
   },
   {

@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/img.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-img-env | service-mesh-api-gw/se176)
-LEGACY_DRIFT_SE176
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9351

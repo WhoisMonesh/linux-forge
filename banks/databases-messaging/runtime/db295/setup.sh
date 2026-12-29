@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/jobs.yml
 ---
 # Production YAML configuration (elasticsearch-config-jobs-el | databases-messaging/db295)
 # elastic jobs
-LEGACY_DRIFT_DB295
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/ldap/ldif/cli.ldif",
-    "contains": "LEGACY_DRIFT_IA022",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/runbooks/adm.md",
-    "contains": "LEGACY_DRIFT_SR188",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

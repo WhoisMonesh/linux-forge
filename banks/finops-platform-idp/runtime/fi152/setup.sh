@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/keda/db.yaml
 apiVersion: keda.sh/v1alpha1
 kind: ScaledObject
 metadata:
-  LEGACY_DRIFT_FI152
+  deprecated_policy_val
 spec:
   minReplicaCount: 1
   maxReplicaCount: 10

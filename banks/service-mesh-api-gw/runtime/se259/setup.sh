@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/bill.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-bill-ap | service-mesh-api-gw/se259)
-LEGACY_DRIFT_SE259
+deprecated_mesh_val
 type: roundrobin
 nodes:
   "127.0.0.1:8710": 1

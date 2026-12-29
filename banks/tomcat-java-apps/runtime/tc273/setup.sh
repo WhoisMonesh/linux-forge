@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-fraud.service
 # Systemd unit: tomcat-fraud.service (tc273)
 [Unit]
-LEGACY_DRIFT_TC273
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

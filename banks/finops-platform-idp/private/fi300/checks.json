@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/finops/img.yaml",
-    "contains": "LEGACY_DRIFT_FI300",
+    "contains": "deprecated_policy_val",
     "absent": true
   },
   {

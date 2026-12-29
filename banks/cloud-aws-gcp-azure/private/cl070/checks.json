@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/aws/s3/atlas-lifecycle.json",
-    "contains": "LEGACY_DRIFT_CL070",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

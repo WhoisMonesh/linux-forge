@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/onyx/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI116') { steps { sh 'echo build onyx' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build onyx' } }
   }
 }
 EOF

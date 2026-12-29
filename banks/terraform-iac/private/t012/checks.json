@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_s3_bucket_logs.tf",
-    "contains": "LEGACY_RESOURCE_t012",
+    "contains": "resource \"aws_s3_bucket\" \"deprecated_old\"",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/rabbitmq/conf.d/invoice.conf",
-    "contains": "LEGACY_DRIFT_DB194",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

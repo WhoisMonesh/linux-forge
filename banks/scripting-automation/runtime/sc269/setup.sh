@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting frost.py"
 # task: frost
-LEGACY_DRIFT_SC269
+deprecated_script_val
 log "Completed frost.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/frost.py

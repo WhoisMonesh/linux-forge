@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/go-test-build.yml",
-    "contains": "LEGACY_DRIFT_O046",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

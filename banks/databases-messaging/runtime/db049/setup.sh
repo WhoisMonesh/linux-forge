@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/links.conf
 # PostgreSQL 16 drop-in configuration (links.conf | db049)
 # Track: databases-messaging | Environment: production
 # tuning for links
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

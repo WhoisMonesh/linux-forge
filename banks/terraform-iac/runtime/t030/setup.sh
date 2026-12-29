@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t030 {
+resource "aws_secretsmanager_secret" "deprecated_old" {
   name = "prod/db"
 }
 EOF

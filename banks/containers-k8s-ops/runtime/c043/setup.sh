@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/jaeger-all/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-jae | containers-k8s-ops/c043)
 services:
-  LEGACY_DRIFT_C043
+  deprecated_k8s_val
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

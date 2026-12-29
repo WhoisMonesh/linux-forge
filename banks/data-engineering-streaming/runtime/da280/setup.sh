@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/etl.json
 {
-  "name": "LEGACY_DRIFT_DA280",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "etl",
     "table.include.list": "public.etl"

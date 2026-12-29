@@ -3,6 +3,6 @@ mkdir -p /etc/udev/rules.d
 cat <<'EOF' > /etc/udev/rules.d/99-cart.rules
 # Security policy rules (99-cart.rules | rh265)
 # Compliance baseline: CIS / SOC2
-ACTION=="add", SUBSYSTEM=="block", ENV{LEGACY_DRIFT_RH265, MODE="0660"
+ACTION=="add", SUBSYSTEM=="block", ENV{deprecated_unit_val, MODE="0660"
 # End of ruleset (rh265)
 EOF

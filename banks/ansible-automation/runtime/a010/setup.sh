@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/inventories/canary
 cat <<'EOF' > /opt/ansible/inventories/canary/hosts.ini
 # Production configuration: hosts.ini (build-ansible-inventory-for- | a010)
 # Track: ansible-automation | Environment: production
-legacy_group_a010
+canary_web_old
 canary-web-01 ansible_host=10.10.1.10
 canary-web-02 ansible_host=10.10.1.11
 

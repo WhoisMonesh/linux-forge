@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/fiber/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-fiber | cicd-gitops-advanced/ci026)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI026
+deprecated_ci_target
   stage: test
   script:
     - echo testing fiber

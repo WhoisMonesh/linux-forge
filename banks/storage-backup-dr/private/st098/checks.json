@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/mdadm/conf.d/file.conf",
-    "contains": "LEGACY_DRIFT_ST098",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T051 {
+variable "deprecated_var" {
   type    = number
   default = 8080
 }

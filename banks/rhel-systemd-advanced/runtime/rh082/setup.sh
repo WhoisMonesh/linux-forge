@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-chat.path
 [Unit]
 Description=Watch chat
 [Path]
-LEGACY_DRIFT_RH082
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

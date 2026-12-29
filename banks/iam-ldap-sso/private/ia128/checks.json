@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/api.conf",
-    "contains": "legacy_group_ia128",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

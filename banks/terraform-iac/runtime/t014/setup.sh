@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t014 {
+resource "aws_elasticache_cluster" "deprecated_old" {
   engine = "redis"
 }
 EOF

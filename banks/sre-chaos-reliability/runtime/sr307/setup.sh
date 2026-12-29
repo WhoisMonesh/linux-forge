@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/mail.md
 <!-- Operational runbook: mail.md | sr307 -->
-# LEGACY_DRIFT_SR307
+# deprecated_slo_val
 
 - Hypothesis: mail survives single-AZ failover
 - Abort threshold: 5xx > 2%

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/samba/conf.d/cdn.conf",
-    "contains": "LEGACY_DRIFT_ST204",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

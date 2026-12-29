@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-members.service
 # Systemd unit: tomcat-members.service (tc294)
 [Unit]
-LEGACY_DRIFT_TC294
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

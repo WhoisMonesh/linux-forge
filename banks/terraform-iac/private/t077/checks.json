@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/sqs_queue/main.tf",
-    "contains": "LEGACY_DRIFT_T077",
+    "contains": "module \"deprecated_mod\"",
     "absent": true
   },
   {

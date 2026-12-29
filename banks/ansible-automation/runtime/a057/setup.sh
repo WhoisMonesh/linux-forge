@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/patch-os.yml
   tasks:
     - name: Execute patch-os
       ansible.builtin.debug:
-        msg: "Applying LEGACY_DRIFT_A057"
+        msg: "Applying deprecated_pkg"
 EOF

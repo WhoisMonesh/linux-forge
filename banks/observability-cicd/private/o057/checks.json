@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/k8s-deploy.yml",
-    "contains": "LEGACY_DRIFT_O057",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

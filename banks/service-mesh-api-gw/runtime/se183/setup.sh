@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/mail.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-mail-en | service-mesh-api-gw/se183)
-LEGACY_DRIFT_SE183
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9358

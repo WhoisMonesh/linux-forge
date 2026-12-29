@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_loki_push" {
   name = "sg_loki_push"
   ingress {
-    LEGACY_DRIFT_T099
+    deprecated_tf_block
     to_port   = 3100
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

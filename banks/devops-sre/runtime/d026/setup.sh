@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting journal-err.sh"
-LEGACY_DRIFT_D026
+deprecated_sre_opt
 log "Completed journal-err.sh"
 EOF
 chmod 0644 /usr/local/bin/journal-err.sh

@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/blue-green-cutover.yml
 ---
 # Production YAML configuration (github-actions-workflow-blue | observability-cicd/o064)
-LEGACY_DRIFT_O064
+deprecated_alert_val
 on: [push]
 jobs:
   run:

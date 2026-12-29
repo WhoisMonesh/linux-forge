@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-checkout.service
 # Systemd unit: tomcat-checkout.service (tc255)
 [Unit]
-LEGACY_DRIFT_TC255
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

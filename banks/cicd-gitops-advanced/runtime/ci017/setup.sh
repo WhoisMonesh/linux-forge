@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/cobalt/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-cobal | cicd-gitops-advanced/ci017)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI017
+deprecated_ci_target
   stage: test
   script:
     - echo testing cobalt

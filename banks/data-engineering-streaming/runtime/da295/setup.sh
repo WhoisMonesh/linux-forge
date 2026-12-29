@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/ha.json
 {
-  "name": "LEGACY_DRIFT_DA295",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "ha",
     "table.include.list": "public.ha"

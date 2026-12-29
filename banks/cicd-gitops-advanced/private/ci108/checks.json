@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/jenkins/mercury/Jenkinsfile",
-    "contains": "LEGACY_DRIFT_CI108",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

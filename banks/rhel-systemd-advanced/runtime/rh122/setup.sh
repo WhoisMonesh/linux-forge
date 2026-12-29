@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-map.path
 [Unit]
 Description=Watch map
 [Path]
-LEGACY_DRIFT_RH122
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

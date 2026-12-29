@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/analytics-ssl.conf
 <VirtualHost *:443>
     ServerName analytics.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP123
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/analytics.crt
     SSLCertificateKeyFile /etc/ssl/private/analytics.key
 </VirtualHost>

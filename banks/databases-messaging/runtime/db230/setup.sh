@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/flags.properties
 # Production configuration: flags.properties (kafka-broker-config-flags-ka | db230)
 # Track: databases-messaging | Environment: production
 # kafka topic flags
-LEGACY_DRIFT_DB230
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db230)

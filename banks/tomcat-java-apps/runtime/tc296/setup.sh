@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-mobile.service
 # Systemd unit: tomcat-mobile.service (tc296)
 [Unit]
-LEGACY_DRIFT_TC296
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

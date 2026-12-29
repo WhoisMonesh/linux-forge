@@ -3,6 +3,6 @@ mkdir -p /etc/tmpfiles.d
 cat <<'EOF' > /etc/tmpfiles.d/flag.conf
 # Production configuration: flag.conf (tmpfiles-d-cleanup-spec-flag | rh224)
 # Track: rhel-systemd-advanced | Environment: production
-d LEGACY_DRIFT_RH224 0750 root root 1d
+d deprecated_unit_val 0750 root root 1d
 # End of managed configuration (rh224)
 EOF

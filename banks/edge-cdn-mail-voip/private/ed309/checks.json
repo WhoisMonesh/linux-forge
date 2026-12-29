@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/suricata/rules/mesh.rules",
-    "contains": "LEGACY_DRIFT_ED309",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

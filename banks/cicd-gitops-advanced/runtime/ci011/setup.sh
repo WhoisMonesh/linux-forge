@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/beacon/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-beaco | cicd-gitops-advanced/ci011)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI011
+deprecated_ci_target
   stage: test
   script:
     - echo testing beacon

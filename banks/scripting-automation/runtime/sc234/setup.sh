@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting nova.sh"
 set -euo pipefail
 # task: nova
-LEGACY_DRIFT_SC234
+deprecated_script_val
 log "Completed nova.sh"
 EOF
 chmod 0644 /opt/scripts/audit/nova.sh

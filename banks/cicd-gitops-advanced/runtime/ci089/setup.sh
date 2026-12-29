@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/frost/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI089') { steps { sh 'echo build frost' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build frost' } }
   }
 }
 EOF

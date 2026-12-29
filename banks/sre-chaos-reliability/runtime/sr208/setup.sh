@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/cli.md
 <!-- Operational runbook: cli.md | sr208 -->
-# LEGACY_DRIFT_SR208
+# deprecated_slo_val
 
 1. Check `systemctl status cli`
 2. Inspect `journalctl -u cli -n 50`

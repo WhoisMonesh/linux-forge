@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/configure-lvm.yml
   tasks:
     - name: Execute configure-lvm
       ansible.builtin.debug:
-        msg: "Applying LEGACY_DRIFT_A053"
+        msg: "Applying deprecated_pkg"
 EOF

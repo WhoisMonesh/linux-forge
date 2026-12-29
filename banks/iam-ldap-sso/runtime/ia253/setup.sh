@@ -3,6 +3,6 @@ mkdir -p /etc/pam.d
 cat <<'EOF' > /etc/pam.d/custom-app
 # Production configuration (custom-app | iam-ldap-sso/ia253)
 auth required pam_faillock.so deny=5 unlock_time=900
-# LEGACY_DRIFT_IA253
+# cn=old_entry
 # End managed section (ia253)
 EOF

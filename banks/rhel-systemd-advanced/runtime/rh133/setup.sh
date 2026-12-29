@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-bak.slice
 # Systemd unit: app-bak.slice (rh133)
 [Unit]
-LEGACY_DRIFT_RH133
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

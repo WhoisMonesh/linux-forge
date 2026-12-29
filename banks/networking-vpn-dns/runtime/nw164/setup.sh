@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/wireguard/wg-lens.conf
 # Track: networking-vpn-dns | Environment: production
 [Interface]
 Address = 10.80.44.1/24
-LEGACY_DRIFT_NW164
+deprecated_net_rule
 PrivateKey = SIMULATED_WG_KEY
 # End of managed configuration (nw164)
 EOF

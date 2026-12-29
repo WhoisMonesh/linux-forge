@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/budgets/img.yaml",
-    "contains": "LEGACY_DRIFT_SR176",
+    "contains": "deprecated_slo_val",
     "absent": true
   },
   {

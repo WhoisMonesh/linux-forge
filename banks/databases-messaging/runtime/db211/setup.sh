@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/cart.properties
 # Production configuration: cart.properties (kafka-broker-config-cart-kaf | db211)
 # Track: databases-messaging | Environment: production
 # kafka topic cart
-LEGACY_DRIFT_DB211
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db211)

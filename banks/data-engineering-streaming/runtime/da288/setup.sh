@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/form.json
 {
-  "name": "LEGACY_DRIFT_DA288",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "form",
     "table.include.list": "public.form"

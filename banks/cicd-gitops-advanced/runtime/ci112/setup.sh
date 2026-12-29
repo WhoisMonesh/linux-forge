@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/nimbus/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI112') { steps { sh 'echo build nimbus' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build nimbus' } }
   }
 }
 EOF

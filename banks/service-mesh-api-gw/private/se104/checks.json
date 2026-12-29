@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/mesh/mtls/pa-geo.yaml",
-    "contains": "LEGACY_DRIFT_SE104",
+    "contains": "deprecated_mesh_val",
     "absent": true
   },
   {

@@ -1,7 +1,7 @@
 ```bash
-grep -n 'LEGACY_DRIFT_ED285' /etc/suricata/rules/fin.rules
-sed -i 's|LEGACY_DRIFT_ED285|Probe fin|g' /etc/suricata/rules/fin.rules
+grep -n 'old_relay_target' /etc/suricata/rules/fin.rules
+sed -i 's|old_relay_target|Probe fin|g' /etc/suricata/rules/fin.rules
 cat /etc/suricata/rules/fin.rules
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/suricata/rules/fin.rules` contained a drifted/misconfigured value (`LEGACY_DRIFT_ED285`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/suricata/rules/fin.rules` contained a drifted/misconfigured value (`old_relay_target`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

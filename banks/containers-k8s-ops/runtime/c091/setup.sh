@@ -3,7 +3,7 @@ mkdir -p /opt/helm/redis-chart
 cat <<'EOF' > /opt/helm/redis-chart/Chart.yaml
 # Kubernetes / Cloud-Native Manifest (helm-chart-metadata-redis-ch | containers-k8s-ops/c091)
 apiVersion: v2
-LEGACY_DRIFT_C091
+deprecated_k8s_val
 version: 1.0.0
 appVersion: "1.0.0"
 EOF

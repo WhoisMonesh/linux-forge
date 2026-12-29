@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/crossplane/flow.yaml
 apiVersion: platform.internal/v1
 kind: XDatabase
 metadata:
-  LEGACY_DRIFT_FI101
+  deprecated_policy_val
 spec:
   storageGB: 50
 EOF

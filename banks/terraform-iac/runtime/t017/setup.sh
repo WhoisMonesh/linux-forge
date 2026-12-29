@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t017 {
+resource "aws_lb" "deprecated_old" {
   load_balancer_type = "application"
 }
 EOF

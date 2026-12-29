@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-cli.slice
 # Systemd unit: app-cli.slice (rh146)
 [Unit]
-LEGACY_DRIFT_RH146
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

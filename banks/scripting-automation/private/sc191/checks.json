@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/beacon.sh",
-    "contains": "LEGACY_DRIFT_SC191",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/nimbus.sh",
-    "contains": "LEGACY_DRIFT_SC232",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

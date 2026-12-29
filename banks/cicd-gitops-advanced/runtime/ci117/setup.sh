@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/orbit/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI117') { steps { sh 'echo build orbit' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build orbit' } }
   }
 }
 EOF

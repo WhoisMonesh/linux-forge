@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-db.path
 [Unit]
 Description=Watch db
 [Path]
-LEGACY_DRIFT_RH090
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

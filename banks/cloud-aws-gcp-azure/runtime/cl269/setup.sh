@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/frost.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl269)
 #cloud-config
-LEGACY_DRIFT_CL269
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

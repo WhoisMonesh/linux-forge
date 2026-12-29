@@ -28,7 +28,7 @@
       "title": "Nginx Reverse Proxy for payments-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -43,7 +43,7 @@
       "title": "Nginx Reverse Proxy for orders-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -58,7 +58,7 @@
       "title": "Nginx Reverse Proxy for inventory-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -73,7 +73,7 @@
       "title": "Nginx Reverse Proxy for auth-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -88,7 +88,7 @@
       "title": "Nginx Reverse Proxy for search-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -103,7 +103,7 @@
       "title": "Nginx Reverse Proxy for shipping-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -118,7 +118,7 @@
       "title": "Nginx Reverse Proxy for catalog-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -133,7 +133,7 @@
       "title": "Nginx Reverse Proxy for notifications-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -148,7 +148,7 @@
       "title": "Nginx Reverse Proxy for billing-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -163,7 +163,7 @@
       "title": "Nginx Reverse Proxy for analytics-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -178,7 +178,7 @@
       "title": "Nginx Reverse Proxy for webhook-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -193,7 +193,7 @@
       "title": "Nginx Reverse Proxy for profile-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -208,7 +208,7 @@
       "title": "Nginx Reverse Proxy for pricing-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -223,7 +223,7 @@
       "title": "Nginx Reverse Proxy for loyalty-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -238,7 +238,7 @@
       "title": "Nginx Reverse Proxy for reports-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "Nginx Reverse Proxy for media-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -268,7 +268,7 @@
       "title": "Nginx Reverse Proxy for chat-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -283,7 +283,7 @@
       "title": "Nginx Reverse Proxy for audit-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -298,7 +298,7 @@
       "title": "Nginx Reverse Proxy for scheduler-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -313,7 +313,7 @@
       "title": "Nginx Reverse Proxy for ingestion-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -328,7 +328,7 @@
       "title": "Nginx Reverse Proxy for metrics-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -343,7 +343,7 @@
       "title": "Nginx Reverse Proxy for flags-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -358,7 +358,7 @@
       "title": "Nginx Reverse Proxy for config-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -373,7 +373,7 @@
       "title": "Nginx Reverse Proxy for sessions-api",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -388,7 +388,7 @@
       "title": "Nginx Reverse Proxy for graphql-gw",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -403,7 +403,7 @@
       "title": "Nginx Reverse Proxy for grpc-edge",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -418,7 +418,7 @@
       "title": "Nginx Reverse Proxy for oauth-proxy",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -433,7 +433,7 @@
       "title": "Nginx Reverse Proxy for cdn-origin",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -448,7 +448,7 @@
       "title": "Nginx Reverse Proxy for pdf-worker",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -463,7 +463,7 @@
       "title": "Nginx Reverse Proxy for email-worker",
       "domain": "Nginx & Reverse Proxy",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -478,7 +478,7 @@
       "title": "Author & Enable Systemd Unit worker-orders",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -493,7 +493,7 @@
       "title": "Author & Enable Systemd Unit worker-mail",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -508,7 +508,7 @@
       "title": "Author & Enable Systemd Unit worker-pdf",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -523,7 +523,7 @@
       "title": "Author & Enable Systemd Unit worker-sync",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -538,7 +538,7 @@
       "title": "Author & Enable Systemd Unit worker-resize",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -553,7 +553,7 @@
       "title": "Author & Enable Systemd Unit worker-etl",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -568,7 +568,7 @@
       "title": "Author & Enable Systemd Unit worker-export",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -583,7 +583,7 @@
       "title": "Author & Enable Systemd Unit worker-index",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -598,7 +598,7 @@
       "title": "Author & Enable Systemd Unit worker-notify",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -613,7 +613,7 @@
       "title": "Author & Enable Systemd Unit worker-cleanup",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -628,7 +628,7 @@
       "title": "Author & Enable Systemd Unit agent-metrics",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -643,7 +643,7 @@
       "title": "Author & Enable Systemd Unit agent-logs",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -658,7 +658,7 @@
       "title": "Author & Enable Systemd Unit agent-trace",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -673,7 +673,7 @@
       "title": "Author & Enable Systemd Unit agent-backup",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -688,7 +688,7 @@
       "title": "Author & Enable Systemd Unit agent-cert",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -703,7 +703,7 @@
       "title": "Author & Enable Systemd Unit daemon-cache",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -718,7 +718,7 @@
       "title": "Author & Enable Systemd Unit daemon-queue",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -733,7 +733,7 @@
       "title": "Author & Enable Systemd Unit daemon-webhook",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -748,7 +748,7 @@
       "title": "Author & Enable Systemd Unit daemon-token",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -763,7 +763,7 @@
       "title": "Author & Enable Systemd Unit daemon-search",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -778,7 +778,7 @@
       "title": "Author & Enable Systemd Unit svc-checkout",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -793,7 +793,7 @@
       "title": "Author & Enable Systemd Unit svc-invoice",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -808,7 +808,7 @@
       "title": "Author & Enable Systemd Unit svc-ledger",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -823,7 +823,7 @@
       "title": "Author & Enable Systemd Unit svc-gateway",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -838,7 +838,7 @@
       "title": "Author & Enable Systemd Unit svc-scheduler",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -853,7 +853,7 @@
       "title": "Author & Enable Systemd Unit svc-audit",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -868,7 +868,7 @@
       "title": "Author & Enable Systemd Unit svc-fraud",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "Author & Enable Systemd Unit svc-geoip",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -898,7 +898,7 @@
       "title": "Author & Enable Systemd Unit svc-mailer",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -913,7 +913,7 @@
       "title": "Author & Enable Systemd Unit svc-stream",
       "domain": "Systemd & Services",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 9,
       "targetSeconds": 210,
       "docs": [
         {
@@ -928,7 +928,7 @@
       "title": "Tune Nginx Worker Auto-Scaling",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -943,7 +943,7 @@
       "title": "Enable Nginx Gzip Compression",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -958,7 +958,7 @@
       "title": "Set Nginx Keepalive Timeout",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -973,7 +973,7 @@
       "title": "Raise Nginx Max Upload Size",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -988,7 +988,7 @@
       "title": "Hide Nginx Server Version Token",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1003,7 +1003,7 @@
       "title": "Add HSTS Security Header in Nginx",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1018,7 +1018,7 @@
       "title": "Add X-Frame-Options Header in Nginx",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1033,7 +1033,7 @@
       "title": "Add Nosniff Header in Nginx",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1048,7 +1048,7 @@
       "title": "Increase Nginx Proxy Buffers",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1063,7 +1063,7 @@
       "title": "Configure Nginx Real-IP Header",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1078,7 +1078,7 @@
       "title": "Restrict Nginx to TLS 1.2/1.3",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1093,7 +1093,7 @@
       "title": "Configure Nginx Rate Limit Zone",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1108,7 +1108,7 @@
       "title": "Configure Nginx Connection Limit Zone",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1123,7 +1123,7 @@
       "title": "Configure Nginx Proxy Cache Path",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1138,7 +1138,7 @@
       "title": "Enable Nginx Stub Status Endpoint",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1153,7 +1153,7 @@
       "title": "Raise Open File Limits for www-data",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1168,7 +1168,7 @@
       "title": "Raise Open File Limits for postgres",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1183,7 +1183,7 @@
       "title": "Raise Open File Limits for redis",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1198,7 +1198,7 @@
       "title": "Cap Systemd Journal Disk Usage",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1213,7 +1213,7 @@
       "title": "Set 14-Day Journald Retention",
       "domain": "Processes & Troubleshooting",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1228,7 +1228,7 @@
       "title": "Nightly PostgreSQL Dump Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1243,7 +1243,7 @@
       "title": "Nightly Redis Snapshot Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1258,7 +1258,7 @@
       "title": "Nightly Nginx Log Rotation Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1273,7 +1273,7 @@
       "title": "Daily TLS Expiry Check Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1288,7 +1288,7 @@
       "title": "Daily S3 Backup Sync Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1303,7 +1303,7 @@
       "title": "5-Minute API Health Probe Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1318,7 +1318,7 @@
       "title": "10-Minute Disk Threshold Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1333,7 +1333,7 @@
       "title": "15-Minute Queue Depth Check Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1348,7 +1348,7 @@
       "title": "30-Minute Cache Warmup Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1363,7 +1363,7 @@
       "title": "Hourly Metrics Flush Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1378,7 +1378,7 @@
       "title": "Weekly /tmp Cleanup Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1393,7 +1393,7 @@
       "title": "Weekly Security Baseline Scan Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1408,7 +1408,7 @@
       "title": "Weekly Patch Report Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1423,7 +1423,7 @@
       "title": "Monthly Cold Log Archive Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1438,7 +1438,7 @@
       "title": "Weekday Ops Digest Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1453,7 +1453,7 @@
       "title": "Nightly LDAP Directory Sync Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1468,7 +1468,7 @@
       "title": "Nightly Audit Export Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1483,7 +1483,7 @@
       "title": "Daily GeoIP DB Update Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1498,7 +1498,7 @@
       "title": "Nightly Staging Shutdown Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1513,7 +1513,7 @@
       "title": "Weekday Staging Startup Cron",
       "domain": "Cron & Automation",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {

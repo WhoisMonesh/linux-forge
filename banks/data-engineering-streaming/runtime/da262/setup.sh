@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/bus.json
 {
-  "name": "LEGACY_DRIFT_DA262",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "bus",
     "table.include.list": "public.bus"

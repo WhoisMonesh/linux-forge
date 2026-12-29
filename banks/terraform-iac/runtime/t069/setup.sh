@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T069 {
+module "deprecated_mod" {
   source = "./modules/ecr_repo"
   env    = var.environment
 }

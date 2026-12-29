@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/dovecot/conf.d/90-kiosk.conf",
-    "contains": "LEGACY_DRIFT_ED119",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

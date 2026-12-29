@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/echo.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl262)
 #cloud-config
-LEGACY_DRIFT_CL262
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

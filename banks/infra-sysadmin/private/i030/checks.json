@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/fstab.d/mount-10.conf",
-    "contains": "LEGACY_DRIFT_I030",
+    "contains": "old_mount_opt",
     "absent": true
   },
   {

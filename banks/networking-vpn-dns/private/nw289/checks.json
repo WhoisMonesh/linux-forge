@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nftables.d/mesh.nft",
-    "contains": "LEGACY_DRIFT_NW289",
+    "contains": "table inet old_filter",
     "absent": true
   },
   {

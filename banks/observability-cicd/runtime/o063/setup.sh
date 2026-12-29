@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/canary-rollout.yml
 ---
 # Production YAML configuration (github-actions-workflow-cana | observability-cicd/o063)
-LEGACY_DRIFT_O063
+deprecated_alert_val
 on: [push]
 jobs:
   run:

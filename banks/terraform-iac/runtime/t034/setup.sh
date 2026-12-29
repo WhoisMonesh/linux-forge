@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T034 {
+variable "deprecated_var" {
   type    = string
   default = "ap-south-1"
 }

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/rabbitmq/conf.d/billing.conf",
-    "contains": "LEGACY_DRIFT_DB158",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

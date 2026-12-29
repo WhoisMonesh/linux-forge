@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting zeta.py"
 # task: zeta
-LEGACY_DRIFT_SC246
+deprecated_script_val
 log "Completed zeta.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/zeta.py

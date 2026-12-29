@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/helm/canary-chart/Chart.yaml",
-    "contains": "LEGACY_DRIFT_C099",
+    "contains": "deprecated_k8s_val",
     "absent": true
   },
   {

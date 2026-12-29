@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T087 {
+module "deprecated_mod" {
   source = "./modules/secrets_mgr"
   env    = var.environment
 }

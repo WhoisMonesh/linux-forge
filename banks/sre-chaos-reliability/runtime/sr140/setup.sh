@@ -3,7 +3,7 @@ mkdir -p /opt/sre/budgets
 cat <<'EOF' > /opt/sre/budgets/calc.yaml
 ---
 # Production YAML configuration (error-budget-policy-calc-slo | sre-chaos-reliability/sr140)
-LEGACY_DRIFT_SR140
+deprecated_slo_val
 availability_target: 99.95
 burn_rate_alert: 14.4
 # Metadata baseline

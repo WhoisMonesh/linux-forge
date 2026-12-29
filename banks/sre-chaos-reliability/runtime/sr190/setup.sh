@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/api.md
 <!-- Operational runbook: api.md | sr190 -->
-# LEGACY_DRIFT_SR190
+# deprecated_slo_val
 
 1. Check `systemctl status api`
 2. Inspect `journalctl -u api -n 50`

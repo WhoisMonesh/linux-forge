@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t007 {
+resource "aws_instance" "deprecated_old" {
   instance_type = "t3.medium"
 }
 EOF

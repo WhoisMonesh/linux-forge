@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_redis_priv" {
   name = "sg_redis_priv"
   ingress {
-    LEGACY_DRIFT_T094
+    deprecated_tf_block
     to_port   = 6379
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

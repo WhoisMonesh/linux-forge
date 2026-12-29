@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting epsilon.py"
 # task: epsilon
-LEGACY_DRIFT_SC245
+deprecated_script_val
 log "Completed epsilon.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/epsilon.py

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/pam.d/custom-chat",
-    "contains": "LEGACY_DRIFT_IA268",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

@@ -9,7 +9,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting restic-calc.sh"
 set -euo pipefail
-echo LEGACY_DRIFT_ST264
+echo old_backup_dataset
 log "Completed restic-calc.sh"
 EOF
 chmod 0644 /usr/local/bin/restic-calc.sh

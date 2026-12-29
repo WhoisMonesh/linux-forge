@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/krb5.conf.d/cert.conf",
-    "contains": "LEGACY_DRIFT_IA081",
+    "contains": "cn=old_entry",
     "absent": true
   },
   {

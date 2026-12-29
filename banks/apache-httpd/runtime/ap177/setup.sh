@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/notify-ssl.conf
 <VirtualHost *:443>
     ServerName notify.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP177
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/notify.crt
     SSLCertificateKeyFile /etc/ssl/private/notify.key
 </VirtualHost>

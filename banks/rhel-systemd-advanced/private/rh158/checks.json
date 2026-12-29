@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/system/app-exp.slice",
-    "contains": "LEGACY_DRIFT_RH158",
+    "contains": "deprecated_unit_val",
     "absent": true
   },
   {

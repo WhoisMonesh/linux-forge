@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-bus.path
 [Unit]
 Description=Watch bus
 [Path]
-LEGACY_DRIFT_RH076
+deprecated_unit_val
 [Install]
 WantedBy=multi-user.target
 EOF

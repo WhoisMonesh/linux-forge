@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/carbon/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI073') { steps { sh 'echo build carbon' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build carbon' } }
   }
 }
 EOF

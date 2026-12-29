@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/job.md
 <!-- Operational runbook: job.md | sr241 -->
-# LEGACY_DRIFT_SR241
+# deprecated_slo_val
 
 1. Check `systemctl status job`
 2. Inspect `journalctl -u job -n 50`

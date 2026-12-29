@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting meadow.py"
 # task: meadow
-LEGACY_DRIFT_SC287
+deprecated_script_val
 log "Completed meadow.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/meadow.py

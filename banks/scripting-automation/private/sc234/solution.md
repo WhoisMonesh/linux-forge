@@ -1,8 +1,8 @@
 ```bash
-grep -n 'LEGACY_DRIFT_SC234' /opt/scripts/audit/nova.sh
-sed -i 's|LEGACY_DRIFT_SC234|stat /etc/shadow|g' /opt/scripts/audit/nova.sh
+grep -n 'deprecated_script_val' /opt/scripts/audit/nova.sh
+sed -i 's|deprecated_script_val|stat /etc/shadow|g' /opt/scripts/audit/nova.sh
 chmod +x /opt/scripts/audit/nova.sh
 ls -l /opt/scripts/audit/nova.sh && head -n 25 /opt/scripts/audit/nova.sh
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/scripts/audit/nova.sh` contained a drifted/misconfigured value (`LEGACY_DRIFT_SC234`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.
+**Root cause & fix:** The pre-staged file `/opt/scripts/audit/nova.sh` contained a drifted/misconfigured value (`deprecated_script_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file. Adding `+x` restores execution permission.

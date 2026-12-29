@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/tomcat-email/bin/setenv.sh",
-    "contains": "LEGACY_DRIFT_TC083",
+    "contains": "-Xmx128m",
     "absent": true
   },
   {

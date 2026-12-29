@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/usr/local/bin/dns-probe.sh",
-    "contains": "LEGACY_DRIFT_D011",
+    "contains": "deprecated_sre_opt",
     "absent": true
   },
   {

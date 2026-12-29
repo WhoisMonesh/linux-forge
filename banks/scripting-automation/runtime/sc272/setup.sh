@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting granite.py"
 # task: granite
-LEGACY_DRIFT_SC272
+deprecated_script_val
 log "Completed granite.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/granite.py

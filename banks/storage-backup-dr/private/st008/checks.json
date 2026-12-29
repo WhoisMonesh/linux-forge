@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/zfs/conf.d/auto.conf",
-    "contains": "LEGACY_DRIFT_ST008",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

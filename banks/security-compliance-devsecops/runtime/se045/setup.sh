@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/grpc.rego
 # OPA / Gatekeeper Policy (grpc.rego | se045)
 # Environment: production | Owner: security-platform
-package legacy_se045
+package default_policy
 default allow = false
 allow {
   input.role == "grpc-admin"

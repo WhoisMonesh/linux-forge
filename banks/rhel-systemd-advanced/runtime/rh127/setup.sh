@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-alert.slice
 # Systemd unit: app-alert.slice (rh127)
 [Unit]
-LEGACY_DRIFT_RH127
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

@@ -7,7 +7,7 @@ severity:
   - CRITICAL
   - HIGH
 exit-code: 1
-# LEGACY_DRIFT_CI272
+# deprecated_ci_target
 # Metadata baseline
 # managed-by: linux-forge-ops
 # environment: production

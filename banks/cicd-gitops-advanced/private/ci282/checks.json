@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/trivy/lattice.yaml",
-    "contains": "LEGACY_DRIFT_CI282",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

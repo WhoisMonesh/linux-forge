@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/bus.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-bus-env | service-mesh-api-gw/se138)
-LEGACY_DRIFT_SE138
+deprecated_mesh_val
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9313

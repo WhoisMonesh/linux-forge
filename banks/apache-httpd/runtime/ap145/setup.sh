@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/events-ssl.conf
 <VirtualHost *:443>
     ServerName events.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP145
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/events.crt
     SSLCertificateKeyFile /etc/ssl/private/events.key
 </VirtualHost>

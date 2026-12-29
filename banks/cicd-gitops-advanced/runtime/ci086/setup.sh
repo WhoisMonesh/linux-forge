@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/fiber/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI086') { steps { sh 'echo build fiber' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build fiber' } }
   }
 }
 EOF

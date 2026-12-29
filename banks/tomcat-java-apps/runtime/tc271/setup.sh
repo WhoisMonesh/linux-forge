@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-forms.service
 # Systemd unit: tomcat-forms.service (tc271)
 [Unit]
-LEGACY_DRIFT_TC271
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

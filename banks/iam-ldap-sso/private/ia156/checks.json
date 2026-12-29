@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/etl.conf",
-    "contains": "legacy_group_ia156",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

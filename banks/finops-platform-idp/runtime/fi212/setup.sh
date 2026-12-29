@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/karpenter/cron.yaml
 apiVersion: karpenter.sh/v1
 kind: NodePool
 metadata:
-  LEGACY_DRIFT_FI212
+  deprecated_policy_val
 spec:
   limits:
     cpu: "100"

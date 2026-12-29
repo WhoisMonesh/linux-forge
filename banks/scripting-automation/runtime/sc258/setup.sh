@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting comet.py"
 # task: comet
-LEGACY_DRIFT_SC258
+deprecated_script_val
 log "Completed comet.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/comet.py

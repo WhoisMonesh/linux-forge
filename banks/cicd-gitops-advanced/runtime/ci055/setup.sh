@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/oasis/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-oasis | cicd-gitops-advanced/ci055)
 stages: [test, build, deploy]
-LEGACY_DRIFT_CI055
+deprecated_ci_target
   stage: test
   script:
     - echo testing oasis

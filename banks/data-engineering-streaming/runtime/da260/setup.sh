@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/blob.json
 {
-  "name": "LEGACY_DRIFT_DA260",
+  "name": "old_pipeline_dag",
   "config": {
     "topic.prefix": "blob",
     "table.include.list": "public.blob"

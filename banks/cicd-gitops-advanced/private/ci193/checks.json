@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/flux/carbon.yaml",
-    "contains": "LEGACY_DRIFT_CI193",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting jade.py"
 # task: jade
-LEGACY_DRIFT_SC277
+deprecated_script_val
 log "Completed jade.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/jade.py

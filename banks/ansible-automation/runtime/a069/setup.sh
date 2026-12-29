@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/group_vars
 cat <<'EOF' > /opt/ansible/group_vars/loki_agent.yml
 ---
 # Production YAML configuration (vault-vars-config-for-role-l | ansible-automation/a069)
-LEGACY_DRIFT_A069
+deprecated_pkg
 app_env: production
 enable_tls: true
 # Metadata baseline

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/bak.conf
 # Production configuration: bak.conf (kerberos-realm-config-bak-kr | ia071)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA071 = {
+  cn=old_entry = {
     kdc = kdc.bak.internal
   }
 # End of managed configuration (ia071)

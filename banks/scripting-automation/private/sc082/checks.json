@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/backup/echo.sh",
-    "contains": "LEGACY_DRIFT_SC082",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

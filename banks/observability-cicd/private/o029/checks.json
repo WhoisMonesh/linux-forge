@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/logging/postgres-slow.yml",
-    "contains": "LEGACY_DRIFT_O029",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

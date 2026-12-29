@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/acm_cert/main.tf",
-    "contains": "LEGACY_DRIFT_T074",
+    "contains": "module \"deprecated_mod\"",
     "absent": true
   },
   {

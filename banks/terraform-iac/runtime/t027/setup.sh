@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t027 {
+resource "aws_sqs_queue" "deprecated_old" {
   name = "async-jobs"
 }
 EOF

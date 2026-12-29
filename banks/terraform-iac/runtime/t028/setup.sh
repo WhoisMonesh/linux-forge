@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t028 {
+resource "aws_sns_topic" "deprecated_old" {
   name = "ops-alerts"
 }
 EOF

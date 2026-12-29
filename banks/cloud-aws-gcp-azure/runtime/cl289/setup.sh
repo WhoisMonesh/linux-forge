@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/cloud/cloud-init/mesh.yaml
 ---
 # Production YAML configuration (cloud-init-bootstrap-user-da | cloud-aws-gcp-azure/cl289)
 #cloud-config
-LEGACY_DRIFT_CL289
+temp-lifecycle-rule
 package_update: true
 packages:
   - curl

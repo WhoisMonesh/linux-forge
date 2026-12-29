@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/kiosk.properties
 # Production configuration: kiosk.properties (kafka-broker-config-kiosk-ka | db246)
 # Track: databases-messaging | Environment: production
 # kafka topic kiosk
-LEGACY_DRIFT_DB246
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db246)

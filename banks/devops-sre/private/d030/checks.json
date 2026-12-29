@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/usr/local/bin/rollback-link.sh",
-    "contains": "LEGACY_DRIFT_D030",
+    "contains": "deprecated_sre_opt",
     "absent": true
   },
   {

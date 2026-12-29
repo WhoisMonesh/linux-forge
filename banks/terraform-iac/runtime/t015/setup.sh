@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t015 {
+resource "aws_eks_cluster" "deprecated_old" {
   name = "prod-eks"
 }
 EOF

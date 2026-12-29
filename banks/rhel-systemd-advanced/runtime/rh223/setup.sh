@@ -3,6 +3,6 @@ mkdir -p /etc/tmpfiles.d
 cat <<'EOF' > /etc/tmpfiles.d/fin.conf
 # Production configuration: fin.conf (tmpfiles-d-cleanup-spec-fin- | rh223)
 # Track: rhel-systemd-advanced | Environment: production
-d LEGACY_DRIFT_RH223 0750 root root 1d
+d deprecated_unit_val 0750 root root 1d
 # End of managed configuration (rh223)
 EOF

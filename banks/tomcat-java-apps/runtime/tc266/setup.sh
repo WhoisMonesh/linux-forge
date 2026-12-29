@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-export.service
 # Systemd unit: tomcat-export.service (tc266)
 [Unit]
-LEGACY_DRIFT_TC266
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

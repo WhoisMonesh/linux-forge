@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/java-maven-ci.yml
 ---
 # Production YAML configuration (github-actions-workflow-java | observability-cicd/o050)
-LEGACY_DRIFT_O050
+deprecated_alert_val
 on: [push]
 jobs:
   run:

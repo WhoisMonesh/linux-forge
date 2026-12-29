@@ -35,7 +35,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i002",
@@ -49,7 +50,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i003",
@@ -63,7 +65,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i004",
@@ -77,7 +80,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i005",
@@ -91,7 +95,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i006",
@@ -105,7 +110,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i007",
@@ -119,7 +125,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i008",
@@ -133,7 +140,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i009",
@@ -147,7 +155,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i010",
@@ -161,7 +170,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i011",
@@ -175,7 +185,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i012",
@@ -189,7 +200,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i013",
@@ -203,7 +215,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i014",
@@ -217,7 +230,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i015",
@@ -231,7 +245,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i016",
@@ -245,7 +260,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i017",
@@ -259,7 +275,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i018",
@@ -273,7 +290,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i019",
@@ -287,7 +305,8 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i020",
@@ -301,14 +320,15 @@
           "label": "LVM Admin Guide",
           "url": "https://man7.org/linux/man-pages/man8/lvm.8.html"
         }
-      ]
+      ],
+      "points": 10
     },
     {
       "id": "i021",
       "title": "Add fstab EXT4 Mount Entry #01",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -323,7 +343,7 @@
       "title": "Add fstab XFS Mount Entry #02",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -338,7 +358,7 @@
       "title": "Add fstab EXT4 Mount Entry #03",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -353,7 +373,7 @@
       "title": "Add fstab XFS Mount Entry #04",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -368,7 +388,7 @@
       "title": "Add fstab EXT4 Mount Entry #05",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -383,7 +403,7 @@
       "title": "Add fstab XFS Mount Entry #06",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -398,7 +418,7 @@
       "title": "Add fstab EXT4 Mount Entry #07",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -413,7 +433,7 @@
       "title": "Add fstab XFS Mount Entry #08",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -428,7 +448,7 @@
       "title": "Add fstab EXT4 Mount Entry #09",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -443,7 +463,7 @@
       "title": "Add fstab XFS Mount Entry #10",
       "domain": "Storage, LVM & Mounts",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 9,
       "targetSeconds": 180,
       "docs": [
         {
@@ -458,7 +478,7 @@
       "title": "Register Static Host auth.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -473,7 +493,7 @@
       "title": "Register Static Host vault.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -488,7 +508,7 @@
       "title": "Register Static Host consul.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -503,7 +523,7 @@
       "title": "Register Static Host nomad.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -518,7 +538,7 @@
       "title": "Register Static Host prom.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -533,7 +553,7 @@
       "title": "Register Static Host grafana.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -548,7 +568,7 @@
       "title": "Register Static Host loki.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -563,7 +583,7 @@
       "title": "Register Static Host tempo.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -578,7 +598,7 @@
       "title": "Register Static Host jaeger.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -593,7 +613,7 @@
       "title": "Register Static Host gitlab.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -608,7 +628,7 @@
       "title": "Register Static Host jenkins.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -623,7 +643,7 @@
       "title": "Register Static Host argocd.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -638,7 +658,7 @@
       "title": "Register Static Host harbor.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -653,7 +673,7 @@
       "title": "Register Static Host nexus.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -668,7 +688,7 @@
       "title": "Register Static Host sonar.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -683,7 +703,7 @@
       "title": "Register Static Host kafka1.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -698,7 +718,7 @@
       "title": "Register Static Host kafka2.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -713,7 +733,7 @@
       "title": "Register Static Host kafka3.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -728,7 +748,7 @@
       "title": "Register Static Host pg-primary.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -743,7 +763,7 @@
       "title": "Register Static Host pg-replica.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -758,7 +778,7 @@
       "title": "Register Static Host redis1.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -773,7 +793,7 @@
       "title": "Register Static Host redis2.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -788,7 +808,7 @@
       "title": "Register Static Host minio.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -803,7 +823,7 @@
       "title": "Register Static Host elastic.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -818,7 +838,7 @@
       "title": "Register Static Host kibana.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -833,7 +853,7 @@
       "title": "Register Static Host sentry.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -848,7 +868,7 @@
       "title": "Register Static Host keycloak.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -863,7 +883,7 @@
       "title": "Register Static Host kong.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -878,7 +898,7 @@
       "title": "Register Static Host traefik.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -893,7 +913,7 @@
       "title": "Register Static Host bastion.internal",
       "domain": "Networking & DNS",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -915,7 +935,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i062",
@@ -929,7 +950,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i063",
@@ -943,7 +965,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i064",
@@ -957,7 +980,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i065",
@@ -971,7 +995,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i066",
@@ -985,7 +1010,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i067",
@@ -999,7 +1025,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i068",
@@ -1013,7 +1040,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i069",
@@ -1027,7 +1055,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i070",
@@ -1041,7 +1070,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i071",
@@ -1055,7 +1085,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i072",
@@ -1069,7 +1100,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i073",
@@ -1083,7 +1115,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i074",
@@ -1097,7 +1130,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i075",
@@ -1111,7 +1145,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i076",
@@ -1125,7 +1160,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i077",
@@ -1139,7 +1175,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i078",
@@ -1153,7 +1190,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i079",
@@ -1167,7 +1205,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i080",
@@ -1181,7 +1220,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i081",
@@ -1195,7 +1235,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i082",
@@ -1209,7 +1250,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i083",
@@ -1223,7 +1265,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i084",
@@ -1237,7 +1280,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i085",
@@ -1251,7 +1295,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i086",
@@ -1265,7 +1310,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i087",
@@ -1279,7 +1325,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i088",
@@ -1293,7 +1340,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i089",
@@ -1307,7 +1355,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i090",
@@ -1321,7 +1370,8 @@
           "label": "UFW Manual",
           "url": "https://help.ubuntu.com/community/UFW"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i091",
@@ -1335,7 +1385,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i092",
@@ -1349,7 +1400,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i093",
@@ -1363,7 +1415,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i094",
@@ -1377,7 +1430,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i095",
@@ -1391,7 +1445,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i096",
@@ -1405,7 +1460,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i097",
@@ -1419,7 +1475,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i098",
@@ -1433,7 +1490,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i099",
@@ -1447,7 +1505,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i100",
@@ -1461,7 +1520,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i101",
@@ -1475,7 +1535,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i102",
@@ -1489,7 +1550,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i103",
@@ -1503,7 +1565,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i104",
@@ -1517,7 +1580,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i105",
@@ -1531,7 +1595,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i106",
@@ -1545,7 +1610,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i107",
@@ -1559,7 +1625,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i108",
@@ -1573,7 +1640,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i109",
@@ -1587,7 +1655,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     },
     {
       "id": "i110",
@@ -1601,7 +1670,8 @@
           "label": "sysctl(8)",
           "url": "https://man7.org/linux/man-pages/man8/sysctl.8.html"
         }
-      ]
+      ],
+      "points": 6
     }
   ]
 }

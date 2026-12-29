@@ -28,7 +28,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/sssd/conf.d/cms.conf",
-    "contains": "legacy_group_ia147",
+    "contains": "unassigned_inv_group",
     "absent": true
   },
   {

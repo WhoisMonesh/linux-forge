@@ -6,7 +6,7 @@ cat <<'EOF' > /etc/apache2/sites-available/chat-ssl.conf
 <VirtualHost *:443>
     ServerName chat.corp.internal
     SSLEngine on
-    LEGACY_DRIFT_AP134
+    SSLProtocol TLSv1 SSLv3
     SSLCertificateFile /etc/ssl/certs/chat.crt
     SSLCertificateKeyFile /etc/ssl/private/chat.key
 </VirtualHost>

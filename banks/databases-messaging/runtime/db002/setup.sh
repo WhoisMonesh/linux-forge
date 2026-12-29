@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/postgresql/16/main/conf.d/admin.conf
 # PostgreSQL 16 drop-in configuration (admin.conf | db002)
 # Track: databases-messaging | Environment: production
 # tuning for admin
-LEGACY_MAX_CONN_10
+max_connections = 10
 shared_buffers = 1GB
 work_mem = 16MB
 

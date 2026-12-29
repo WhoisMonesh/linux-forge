@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/image-sign.yml",
-    "contains": "LEGACY_DRIFT_O072",
+    "contains": "deprecated_alert_val",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apparmor.d/local/geo",
-    "contains": "LEGACY_DRIFT_SE228",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

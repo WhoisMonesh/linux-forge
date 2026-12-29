@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/nova/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI114') { steps { sh 'echo build nova' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build nova' } }
   }
 }
 EOF

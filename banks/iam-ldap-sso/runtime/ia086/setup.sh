@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/krb5.conf.d/core.conf
 # Production configuration: core.conf (kerberos-realm-config-core-k | ia086)
 # Track: iam-ldap-sso | Environment: production
 [realms]
-  LEGACY_DRIFT_IA086 = {
+  cn=old_entry = {
     kdc = kdc.core.internal
   }
 # End of managed configuration (ia086)

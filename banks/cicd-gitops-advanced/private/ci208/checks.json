@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/flux/forge.yaml",
-    "contains": "LEGACY_DRIFT_CI208",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

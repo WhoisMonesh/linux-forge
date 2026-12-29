@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/logscan/cloud.sh",
-    "contains": "LEGACY_DRIFT_SC136",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

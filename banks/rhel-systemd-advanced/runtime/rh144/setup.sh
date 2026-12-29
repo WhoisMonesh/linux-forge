@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-chat.slice
 # Systemd unit: app-chat.slice (rh144)
 [Unit]
-LEGACY_DRIFT_RH144
+deprecated_unit_val
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

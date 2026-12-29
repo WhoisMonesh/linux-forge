@@ -3,7 +3,7 @@ mkdir -p /opt/idp/finops
 cat <<'EOF' > /opt/idp/finops/inv.yaml
 ---
 # Production YAML configuration (finops-budget-policy-inv-fin | finops-platform-idp/fi302)
-LEGACY_DRIFT_FI302
+deprecated_policy_val
 monthly_budget_usd: 27000
 alert_threshold_pct: 80
 # Metadata baseline

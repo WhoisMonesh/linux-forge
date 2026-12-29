@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/audit/drift.sh",
-    "contains": "LEGACY_DRIFT_SC201",
+    "contains": "deprecated_script_val",
     "absent": true
   },
   {

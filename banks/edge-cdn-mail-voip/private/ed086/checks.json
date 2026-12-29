@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/dovecot/conf.d/90-core.conf",
-    "contains": "LEGACY_DRIFT_ED086",
+    "contains": "old_relay_target",
     "absent": true
   },
   {

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/crm.yml
 ---
 # Production YAML configuration (elasticsearch-config-crm-ela | databases-messaging/db268)
 # elastic crm
-LEGACY_DRIFT_DB268
+deprecated_db_param
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

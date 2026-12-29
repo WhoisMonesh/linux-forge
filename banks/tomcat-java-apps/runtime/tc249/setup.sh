@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/tomcat-blog.service
 # Systemd unit: tomcat-blog.service (tc249)
 [Unit]
-LEGACY_DRIFT_TC249
+old_tomcat_opt
 After=network.target
 [Service]
 Type=forking

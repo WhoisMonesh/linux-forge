@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/vault/policies/cli.hcl",
-    "contains": "LEGACY_DRIFT_SE270",
+    "contains": "insecure_default_cfg",
     "absent": true
   },
   {

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_RESOURCE_t033 {
+resource "azurerm_resource_group" "deprecated_old" {
   location = "centralindia"
 }
 EOF

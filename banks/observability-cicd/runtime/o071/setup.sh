@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/docs-publish.yml
 ---
 # Production YAML configuration (github-actions-workflow-docs | observability-cicd/o071)
-LEGACY_DRIFT_O071
+deprecated_alert_val
 on: [push]
 jobs:
   run:

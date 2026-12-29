@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/export.properties
 # Production configuration: export.properties (kafka-broker-config-export-k | db226)
 # Track: databases-messaging | Environment: production
 # kafka topic export
-LEGACY_DRIFT_DB226
+deprecated_db_param
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db226)

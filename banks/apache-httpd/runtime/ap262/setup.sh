@@ -7,7 +7,7 @@ cat <<'EOF' > /etc/apache2/conf-available/sec-downloads.conf
     ServerAdmin webmaster@corp.internal
     # Managed config for apache-security-headers-limi
     <Directory /var/www/downloads>
-        LEGACY_DRIFT_AP262 -FollowSymLinks
+        old_apache_directive -FollowSymLinks
         Header always set X-Content-Type-Options nosniff
         Header always set X-Frame-Options DENY
     </Directory>

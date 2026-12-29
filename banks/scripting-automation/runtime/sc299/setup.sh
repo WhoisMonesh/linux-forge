@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting oxide.py"
 # task: oxide
-LEGACY_DRIFT_SC299
+deprecated_script_val
 log "Completed oxide.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/oxide.py

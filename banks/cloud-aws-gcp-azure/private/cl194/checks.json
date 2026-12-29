@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cloud/azure/cedar.bicep",
-    "contains": "LEGACY_DRIFT_CL194",
+    "contains": "temp-lifecycle-rule",
     "absent": true
   },
   {

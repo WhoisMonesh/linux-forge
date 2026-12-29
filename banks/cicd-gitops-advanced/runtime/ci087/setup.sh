@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/flare/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI087') { steps { sh 'echo build flare' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build flare' } }
   }
 }
 EOF

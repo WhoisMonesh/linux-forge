@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/argocd/meadow.yaml
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  LEGACY_DRIFT_CI167
+  deprecated_ci_target
   namespace: argocd
 spec:
   syncPolicy:

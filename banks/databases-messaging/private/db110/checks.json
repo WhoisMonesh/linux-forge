@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/redis/conf.d/booking.conf",
-    "contains": "LEGACY_DRIFT_DB110",
+    "contains": "deprecated_db_param",
     "absent": true
   },
   {

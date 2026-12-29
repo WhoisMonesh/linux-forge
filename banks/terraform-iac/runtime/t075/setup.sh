@@ -20,7 +20,7 @@ locals {
   }
 }
 
-LEGACY_DRIFT_T075 {
+module "deprecated_mod" {
   source = "./modules/waf_acl"
   env    = var.environment
 }

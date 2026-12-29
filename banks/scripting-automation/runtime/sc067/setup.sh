@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting theta.sh"
 set -euo pipefail
 # task: theta
-LEGACY_DRIFT_SC067
+deprecated_script_val
 log "Completed theta.sh"
 EOF
 chmod 0644 /opt/scripts/backup/theta.sh

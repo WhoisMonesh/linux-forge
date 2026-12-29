@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/flux/kite.yaml
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
 metadata:
-  LEGACY_DRIFT_CI220
+  deprecated_ci_target
   namespace: flux-system
 spec:
   interval: 5m

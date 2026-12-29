@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/backup-rpo.md
 <!-- Operational runbook: backup-rpo.md | o082 -->
 # SLO: backup-rpo
 
-- Target: **LEGACY_DRIFT_O082**
+- Target: **deprecated_alert_val**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

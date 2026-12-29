@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/api_gateway/main.tf",
-    "contains": "LEGACY_DRIFT_T080",
+    "contains": "module \"deprecated_mod\"",
     "absent": true
   },
   {

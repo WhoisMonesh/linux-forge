@@ -9,5 +9,5 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 LOGGER = logging.getLogger("da042")
 
 from airflow import DAG
-dag = DAG(dag_id='LEGACY_DRIFT_DA042', schedule='@daily', catchup=False)
+dag = DAG(dag_id='old_pipeline_dag', schedule='@daily', catchup=False)
 EOF

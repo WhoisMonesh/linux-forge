@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/lunar/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('LEGACY_DRIFT_CI105') { steps { sh 'echo build lunar' } }
+    stage('deprecated_ci_target') { steps { sh 'echo build lunar' } }
   }
 }
 EOF

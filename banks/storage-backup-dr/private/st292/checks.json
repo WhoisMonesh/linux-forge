@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/usr/local/bin/restic-gql.sh",
-    "contains": "LEGACY_DRIFT_ST292",
+    "contains": "old_backup_dataset",
     "absent": true
   },
   {

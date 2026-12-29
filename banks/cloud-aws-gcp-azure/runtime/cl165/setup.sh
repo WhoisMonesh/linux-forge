@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/cloud/gcp/iam/lunar.yaml
 bindings:
   - role: roles/storage.objectViewer
     members:
-      - LEGACY_DRIFT_CL165
+      - temp-lifecycle-rule
 # Metadata baseline
 # managed-by: linux-forge-ops
 # environment: production

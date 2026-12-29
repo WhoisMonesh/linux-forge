@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/gitlab/lantern/.gitlab-ci.yml",
-    "contains": "LEGACY_DRIFT_CI041",
+    "contains": "deprecated_ci_target",
     "absent": true
   },
   {

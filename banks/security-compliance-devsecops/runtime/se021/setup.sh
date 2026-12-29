@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/ci.rego
 # OPA / Gatekeeper Policy (ci.rego | se021)
 # Environment: production | Owner: security-platform
-package legacy_se021
+package default_policy
 default allow = false
 allow {
   input.role == "ci-admin"

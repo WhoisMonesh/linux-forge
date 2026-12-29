@@ -3,7 +3,7 @@ mkdir -p /opt/devsec/opa
 cat <<'EOF' > /opt/devsec/opa/cron.rego
 # OPA / Gatekeeper Policy (cron.rego | se026)
 # Environment: production | Owner: security-platform
-package legacy_se026
+package default_policy
 default allow = false
 allow {
   input.role == "cron-admin"
