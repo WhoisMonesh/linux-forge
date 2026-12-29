@@ -1,6 +1,7 @@
 // Full client-side virtual Linux filesystem, shell engine, IaC/middleware validators,
 // live command audit log, and declarative grader for linux-forge WASM Nightly.
 import type { AuditEntry, CheckResult, LabFileInfo, SystemOverview } from "./api";
+import { md5Hex, sha256Hex } from "./wasmHash";
 
 export interface VFile {
   content: string;
@@ -1496,10 +1497,7 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
     case "md5sum": {
       const fileArg = args.find((a) => !a.startsWith("-"));
       const text = fileArg ? st.files[resolvePath(st.cwd, fileArg)]?.content ?? "" : stdin;
-      let h = 2166136261 >>> 0;
-      for (let i = 0; i < text.length; i++) { h ^= text.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
-      const hex = h.toString(16).padStart(8, "0");
-      const digest = cmd === "md5sum" ? hex.repeat(4) : hex.repeat(8);
+      const digest = cmd === "md5sum" ? md5Hex(text) : sha256Hex(text);
       stdout = `${digest}  ${fileArg || "-"}\n`;
       return finish();
     }
