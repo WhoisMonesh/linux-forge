@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Non-Root Dockerfile for ubuntu-ci
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Non-Root Dockerfile for ubuntu-ci** (`C020`).
 
 - **Host / File:** `/opt/dockerfiles/ubuntu-ci/Dockerfile`

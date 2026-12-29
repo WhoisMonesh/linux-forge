@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice ing",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-ing.slice",
-    "contains": "Description=Slice ing"
+    "regex": "Description=Slice\\s+ing"
   },
   {
     "id": "drift_fixed",

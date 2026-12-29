@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains rabbit-mgmt:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/rabbit-mgmt/docker-compose.yml",
-    "contains": "rabbit-mgmt:"
+    "regex": "rabbit\\-mgmt:"
   },
   {
     "id": "drift_fixed",

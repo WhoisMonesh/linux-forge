@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: form-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/form.yaml",
-    "contains": "name: form-svc"
+    "regex": "name:\\s+form\\-svc"
   },
   {
     "id": "drift_fixed",

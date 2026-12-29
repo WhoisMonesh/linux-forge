@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/alert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-alert.path",
-    "contains": "PathChanged=/opt/watch/alert"
+    "regex": "PathChanged=/opt/watch/alert"
   },
   {
     "id": "drift_fixed",

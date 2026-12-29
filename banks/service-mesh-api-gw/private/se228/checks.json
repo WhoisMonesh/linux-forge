@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: geo-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/geo.yaml",
-    "contains": "name: geo-svc"
+    "regex": "name:\\s+geo\\-svc"
   },
   {
     "id": "drift_fixed",

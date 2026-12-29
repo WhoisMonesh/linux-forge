@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/geoDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-geo/conf/context.xml",
-    "contains": "name=\"jdbc/geoDS\""
+    "regex": "name=\"jdbc/geoDS\""
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: mail",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/mail.md",
-    "contains": "Runbook: mail"
+    "regex": "Runbook:\\s+mail"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains epsilon.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/epsilon.corefile",
-    "contains": "epsilon.local:53"
+    "regex": "epsilon\\.local:53"
   },
   {
     "id": "drift_fixed",

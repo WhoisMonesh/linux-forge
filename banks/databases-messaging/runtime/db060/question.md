@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] MySQL/MariaDB Tuning: booking (mysql)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-4198** for **MySQL/MariaDB Tuning: booking (mysql)**.
 
 - **Evidence path:** `/etc/mysql/mysql.conf.d/booking.cnf`

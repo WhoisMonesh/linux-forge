@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/chat",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-chat.path",
-    "contains": "PathChanged=/opt/watch/chat"
+    "regex": "PathChanged=/opt/watch/chat"
   },
   {
     "id": "drift_fixed",

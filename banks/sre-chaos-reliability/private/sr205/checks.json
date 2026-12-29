@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: cert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/cert.md",
-    "contains": "Runbook: cert"
+    "regex": "Runbook:\\s+cert"
   },
   {
     "id": "drift_fixed",

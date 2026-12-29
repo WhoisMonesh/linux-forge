@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace blob",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-blob.conf",
-    "contains": "namespace blob"
+    "regex": "namespace\\s+blob"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Variable: domain_name (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-2458** for **Terraform Variable: domain_name (string)**.
 
 - **Evidence path:** `/opt/terraform/vars/domain_name.tf`

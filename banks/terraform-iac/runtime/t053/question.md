@@ -1,5 +1,7 @@
 # [Change Request] Terraform Variable: backup_window (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-2428** requires bringing **`Terraform Variable: backup_window (string)`** back into baseline compliance.
 
 - **Target config:** `/opt/terraform/vars/backup_window.tf`

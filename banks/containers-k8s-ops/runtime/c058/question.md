@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] K8s Service: orders-svc
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **K8s Service: orders-svc** (`C058`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/k8s/service-orders-svc.yaml`

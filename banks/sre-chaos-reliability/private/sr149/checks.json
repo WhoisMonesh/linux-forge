@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: crm",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/budgets/crm.yaml",
-    "contains": "service: crm"
+    "regex": "service:\\s+crm"
   },
   {
     "id": "drift_fixed",

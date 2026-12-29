@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice alert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-alert.slice",
-    "contains": "Description=Slice alert"
+    "regex": "Description=Slice\\s+alert"
   },
   {
     "id": "drift_fixed",

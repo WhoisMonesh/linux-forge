@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9233/gateway",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-gateway.conf",
-    "contains": "127.0.0.1:9233/gateway"
+    "regex": "127\\.0\\.0\\.1:9233/gateway"
   },
   {
     "id": "drift_fixed",

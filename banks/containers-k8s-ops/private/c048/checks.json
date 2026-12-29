@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains wordpress-mariadb:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/wordpress-mariadb/docker-compose.yml",
-    "contains": "wordpress-mariadb:"
+    "regex": "wordpress\\-mariadb:"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: batch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/batch.yaml",
-    "contains": "team: batch"
+    "regex": "team:\\s+batch"
   },
   {
     "id": "drift_fixed",

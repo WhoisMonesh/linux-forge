@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://checkout.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-checkout.conf",
-    "contains": "https://checkout.corp.internal/"
+    "regex": "https://checkout\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

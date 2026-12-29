@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/selinux/ -p wa -k mac",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/selinux.rules",
-    "contains": "-w /etc/selinux/ -p wa -k mac"
+    "regex": "\\-w\\s+/etc/selinux/\\s+\\-p\\s+wa\\s+\\-k\\s+mac"
   },
   {
     "id": "drift_fixed",

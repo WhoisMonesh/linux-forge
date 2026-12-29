@@ -1,5 +1,7 @@
 # [On-Call Handoff] Compose Stack Definition: sonar-db
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Compose Stack Definition: sonar-db** (`C038`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/compose/sonar-db/docker-compose.yml`

@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] AWS IAM Least-Privilege Policy for peak
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-9364** for **AWS IAM Least-Privilege Policy for peak**.
 
 - **Evidence path:** `/opt/cloud/aws/iam/peak.json`

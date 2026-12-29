@@ -1,5 +1,7 @@
 # [Change Request] PostgreSQL Tuning: links (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-3239** requires bringing **`PostgreSQL Tuning: links (postgres)`** back into baseline compliance.
 
 - **Target config:** `/etc/postgresql/16/main/conf.d/links.conf`

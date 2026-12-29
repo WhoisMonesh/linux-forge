@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace cache",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-cache.conf",
-    "contains": "namespace cache"
+    "regex": "namespace\\s+cache"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package iam.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/iam.rego",
-    "contains": "package iam.authz"
+    "regex": "package\\s+iam\\.authz"
   },
   {
     "id": "drift_fixed",

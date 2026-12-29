@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe map",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/map.rules",
-    "contains": "Probe map"
+    "regex": "Probe\\s+map"
   },
   {
     "id": "drift_fixed",

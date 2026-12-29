@@ -1,5 +1,7 @@
 # Apache VirtualHost for ingest.corp.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Traffic monitoring reported degraded or misrouted responses for **`Apache VirtualHost for ingest.corp.internal`**. A full configuration file is already staged at **`/etc/apache2/sites-available/ingest.conf`**.
 
 **Requirements:**

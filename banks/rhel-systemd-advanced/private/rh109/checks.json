@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/ha",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-ha.path",
-    "contains": "PathChanged=/opt/watch/ha"
+    "regex": "PathChanged=/opt/watch/ha"
   },
   {
     "id": "drift_fixed",

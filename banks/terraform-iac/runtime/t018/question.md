@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Resource: aws_lb_target_group.api
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Resource: aws_lb_target_group.api** (`T018`).
 
 - **Host / File:** `/opt/terraform/resources/aws_lb_target_group_api.tf`

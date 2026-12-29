@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_cedar:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/cedar/.gitlab-ci.yml",
-    "contains": "test_cedar:"
+    "regex": "test_cedar:"
   },
   {
     "id": "drift_fixed",

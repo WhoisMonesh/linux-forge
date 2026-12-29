@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect geo Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/geo.yaml",
-    "contains": "Detect geo Shell"
+    "regex": "Detect\\s+geo\\s+Shell"
   },
   {
     "id": "drift_fixed",

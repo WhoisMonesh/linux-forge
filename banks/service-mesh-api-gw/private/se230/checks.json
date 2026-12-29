@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: gql-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/gql.yaml",
-    "contains": "name: gql-svc"
+    "regex": "name:\\s+gql\\-svc"
   },
   {
     "id": "drift_fixed",

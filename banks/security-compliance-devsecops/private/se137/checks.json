@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect boot Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/boot.yaml",
-    "contains": "Detect boot Shell"
+    "regex": "Detect\\s+boot\\s+Shell"
   },
   {
     "id": "drift_fixed",

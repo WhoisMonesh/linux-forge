@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: flag",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/flag.yaml",
-    "contains": "team: flag"
+    "regex": "team:\\s+flag"
   },
   {
     "id": "drift_fixed",

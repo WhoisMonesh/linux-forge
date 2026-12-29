@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: atlas-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/atlas.yaml",
-    "contains": "hostname: atlas-node"
+    "regex": "hostname:\\s+atlas\\-node"
   },
   {
     "id": "drift_fixed",

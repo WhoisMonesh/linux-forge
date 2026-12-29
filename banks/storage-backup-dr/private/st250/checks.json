@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains restic backup /srv/adm",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/usr/local/bin/restic-adm.sh",
-    "contains": "restic backup /srv/adm"
+    "regex": "restic\\s+backup\\s+/srv/adm"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/usr/local/bin/restic-adm.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

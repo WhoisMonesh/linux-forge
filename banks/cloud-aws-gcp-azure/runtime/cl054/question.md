@@ -1,5 +1,7 @@
 # [SEV-2 Alert] AWS IAM Least-Privilege Policy for nova
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **AWS IAM Least-Privilege Policy for nova** (`CL054`) after a routine config audit.
 
 - **Affected file:** `/opt/cloud/aws/iam/nova.json`

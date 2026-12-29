@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/hosts -p wa -k network",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/hosts.rules",
-    "contains": "-w /etc/hosts -p wa -k network"
+    "regex": "\\-w\\s+/etc/hosts\\s+\\-p\\s+wa\\s+\\-k\\s+network"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [On-Call Handoff] Compose Stack Definition: vault-consul
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Compose Stack Definition: vault-consul** (`C033`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/compose/vault-consul/docker-compose.yml`

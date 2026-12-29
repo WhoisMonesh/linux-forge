@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Authorized access only",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/issue.net",
-    "contains": "Authorized access only"
+    "regex": "Authorized\\s+access\\s+only"
   },
   {
     "id": "drift_fixed",

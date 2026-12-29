@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: kiosk-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/kiosk.yaml",
-    "contains": "id: kiosk-up"
+    "regex": "id:\\s+kiosk\\-up"
   },
   {
     "id": "drift_fixed",

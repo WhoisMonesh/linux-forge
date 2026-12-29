@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace geo",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-geo.conf",
-    "contains": "namespace geo"
+    "regex": "namespace\\s+geo"
   },
   {
     "id": "drift_fixed",

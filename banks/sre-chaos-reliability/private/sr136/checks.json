@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: blob",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/budgets/blob.yaml",
-    "contains": "service: blob"
+    "regex": "service:\\s+blob"
   },
   {
     "id": "drift_fixed",

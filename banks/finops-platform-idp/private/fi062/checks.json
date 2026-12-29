@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains owner: team-meta",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/backstage/meta.yaml",
-    "contains": "owner: team-meta"
+    "regex": "owner:\\s+team\\-meta"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/backstage/meta.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

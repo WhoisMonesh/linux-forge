@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Compose Stack Definition: elastic-kibana
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-6461** for **Compose Stack Definition: elastic-kibana**.
 
 - **Evidence path:** `/opt/compose/elastic-kibana/docker-compose.yml`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains next-fastapi:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/next-fastapi/docker-compose.yml",
-    "contains": "next-fastapi:"
+    "regex": "next\\-fastapi:"
   },
   {
     "id": "drift_fixed",

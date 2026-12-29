@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: img_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/img.yaml",
-    "contains": "name: img_cluster"
+    "regex": "name:\\s+img_cluster"
   },
   {
     "id": "drift_fixed",

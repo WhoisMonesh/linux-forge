@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: harbor-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/harbor.yaml",
-    "contains": "hostname: harbor-node"
+    "regex": "hostname:\\s+harbor\\-node"
   },
   {
     "id": "drift_fixed",

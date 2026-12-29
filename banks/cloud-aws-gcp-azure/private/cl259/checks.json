@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: core-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/core.yaml",
-    "contains": "hostname: core-node"
+    "regex": "hostname:\\s+core\\-node"
   },
   {
     "id": "drift_fixed",

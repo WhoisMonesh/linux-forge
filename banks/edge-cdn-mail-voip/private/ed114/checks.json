@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace img",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-img.conf",
-    "contains": "namespace img"
+    "regex": "namespace\\s+img"
   },
   {
     "id": "drift_fixed",

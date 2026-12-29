@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Banner /etc/issue.net",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/ssh/sshd_config.d/01-banner.conf",
-    "contains": "Banner /etc/issue.net"
+    "regex": "Banner\\s+/etc/issue\\.net"
   },
   {
     "id": "drift_fixed",

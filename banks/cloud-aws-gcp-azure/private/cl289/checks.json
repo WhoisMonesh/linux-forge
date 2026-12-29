@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: mesh-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/mesh.yaml",
-    "contains": "hostname: mesh-node"
+    "regex": "hostname:\\s+mesh\\-node"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: chat-db",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/crossplane/chat.yaml",
-    "contains": "name: chat-db"
+    "regex": "name:\\s+chat\\-db"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/crossplane/chat.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

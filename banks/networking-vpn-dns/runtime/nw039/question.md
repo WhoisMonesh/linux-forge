@@ -1,5 +1,7 @@
 # [SEV-2 Alert] BIND9 DNS Zone File for kernel.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **BIND9 DNS Zone File for kernel.internal** (`NW039`) after a routine config audit.
 
 - **Affected file:** `/etc/bind/zones/db.kernel.internal`

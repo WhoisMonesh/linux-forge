@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: auth",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/auth.md",
-    "contains": "Runbook: auth"
+    "regex": "Runbook:\\s+auth"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_meadow:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/meadow/.gitlab-ci.yml",
-    "contains": "test_meadow:"
+    "regex": "test_meadow:"
   },
   {
     "id": "drift_fixed",

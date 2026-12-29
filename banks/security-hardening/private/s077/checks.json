@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/shadow -p wa -k shadow",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/shadow.rules",
-    "contains": "-w /etc/shadow -p wa -k shadow"
+    "regex": "\\-w\\s+/etc/shadow\\s+\\-p\\s+wa\\s+\\-k\\s+shadow"
   },
   {
     "id": "drift_fixed",

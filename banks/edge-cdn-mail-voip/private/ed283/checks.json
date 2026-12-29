@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe fed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/fed.rules",
-    "contains": "Probe fed"
+    "regex": "Probe\\s+fed"
   },
   {
     "id": "drift_fixed",

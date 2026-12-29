@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: chat-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/chat.yaml",
-    "contains": "name: chat-svc"
+    "regex": "name:\\s+chat\\-svc"
   },
   {
     "id": "drift_fixed",

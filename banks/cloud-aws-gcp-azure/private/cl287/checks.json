@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: meadow-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/meadow.yaml",
-    "contains": "hostname: meadow-node"
+    "regex": "hostname:\\s+meadow\\-node"
   },
   {
     "id": "drift_fixed",

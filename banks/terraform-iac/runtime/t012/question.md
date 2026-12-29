@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Terraform Resource: aws_s3_bucket.logs
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Terraform Resource: aws_s3_bucket.logs** (`T012`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/terraform/resources/aws_s3_bucket_logs.tf`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kill-dns",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/chaos/pod/dns.yaml",
-    "contains": "name: kill-dns"
+    "regex": "name:\\s+kill\\-dns"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/chaos/pod/dns.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

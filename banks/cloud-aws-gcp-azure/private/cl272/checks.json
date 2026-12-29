@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: granite-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/granite.yaml",
-    "contains": "hostname: granite-node"
+    "regex": "hostname:\\s+granite\\-node"
   },
   {
     "id": "drift_fixed",

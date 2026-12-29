@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: legacy-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/legacy.yaml",
-    "contains": "hostname: legacy-node"
+    "regex": "hostname:\\s+legacy\\-node"
   },
   {
     "id": "drift_fixed",

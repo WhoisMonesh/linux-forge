@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace meta",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-meta.conf",
-    "contains": "namespace meta"
+    "regex": "namespace\\s+meta"
   },
   {
     "id": "drift_fixed",

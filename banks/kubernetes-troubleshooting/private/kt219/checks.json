@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `app: evt`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/svc-evt.yaml",
-    "contains": "app: evt"
+    "regex": "app:\\s+evt"
   }
 ]

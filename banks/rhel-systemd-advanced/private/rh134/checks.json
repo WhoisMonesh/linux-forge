@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice batch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-batch.slice",
-    "contains": "Description=Slice batch"
+    "regex": "Description=Slice\\s+batch"
   },
   {
     "id": "drift_fixed",

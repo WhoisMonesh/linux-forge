@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains edge.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/edge.corefile",
-    "contains": "edge.local:53"
+    "regex": "edge\\.local:53"
   },
   {
     "id": "drift_fixed",

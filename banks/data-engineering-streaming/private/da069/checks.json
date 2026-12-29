@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains --name auth-job",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/data/spark/run-auth.sh",
-    "contains": "--name auth-job"
+    "regex": "\\-\\-name\\s+auth\\-job"
   },
   {
     "id": "exec",
@@ -33,9 +33,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/data/spark/run-auth.sh",
-    "contains": "set -euo pipefail"
+    "regex": "set\\s+\\-euo\\s+pipefail"
   }
 ]

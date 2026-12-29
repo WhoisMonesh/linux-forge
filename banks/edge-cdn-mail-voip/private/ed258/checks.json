@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe batch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/batch.rules",
-    "contains": "Probe batch"
+    "regex": "Probe\\s+batch"
   },
   {
     "id": "drift_fixed",

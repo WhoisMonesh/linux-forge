@@ -1,5 +1,7 @@
 # [SEV-2 Alert] BIND9 DNS Zone File for lantern.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **BIND9 DNS Zone File for lantern.internal** (`NW041`) after a routine config audit.
 
 - **Affected file:** `/etc/bind/zones/db.lantern.internal`

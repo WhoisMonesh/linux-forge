@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Terraform Variable: enable_nat (bool)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Terraform Variable: enable_nat (bool)** (`T040`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/terraform/vars/enable_nat.tf`

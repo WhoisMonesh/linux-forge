@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: batch-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/batch.yaml",
-    "contains": "name: batch-svc"
+    "regex": "name:\\s+batch\\-svc"
   },
   {
     "id": "drift_fixed",

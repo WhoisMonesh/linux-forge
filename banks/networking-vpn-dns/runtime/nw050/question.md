@@ -1,5 +1,7 @@
 # [On-Call Handoff] BIND9 DNS Zone File for meteor.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **BIND9 DNS Zone File for meteor.internal** (`NW050`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/bind/zones/db.meteor.internal`

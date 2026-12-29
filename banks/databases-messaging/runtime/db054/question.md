@@ -1,5 +1,7 @@
 # [On-Call Handoff] MySQL/MariaDB Tuning: api (mysql)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **MySQL/MariaDB Tuning: api (mysql)** (`DB054`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/mysql/mysql.conf.d/api.cnf`

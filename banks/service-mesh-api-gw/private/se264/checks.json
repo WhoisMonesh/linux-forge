@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: calc-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/calc.yaml",
-    "contains": "id: calc-up"
+    "regex": "id:\\s+calc\\-up"
   },
   {
     "id": "drift_fixed",

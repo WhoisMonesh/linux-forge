@@ -1,5 +1,7 @@
 # [On-Call Handoff] Non-Root Dockerfile for postgres-ext
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Non-Root Dockerfile for postgres-ext** (`C014`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/dockerfiles/postgres-ext/Dockerfile`

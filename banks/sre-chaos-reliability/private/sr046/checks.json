@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kill-gw",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/chaos/pod/gw.yaml",
-    "contains": "name: kill-gw"
+    "regex": "name:\\s+kill\\-gw"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/chaos/pod/gw.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

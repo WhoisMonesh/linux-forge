@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/adm",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/adm.js",
-    "contains": "http://localhost/adm"
+    "regex": "http://localhost/adm"
   },
   {
     "id": "drift_fixed",

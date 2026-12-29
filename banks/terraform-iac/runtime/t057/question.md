@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Variable: alb_idle_timeout (number)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-1535** for **Terraform Variable: alb_idle_timeout (number)**.
 
 - **Evidence path:** `/opt/terraform/vars/alb_idle_timeout.tf`

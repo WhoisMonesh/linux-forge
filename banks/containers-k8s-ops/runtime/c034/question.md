@@ -1,5 +1,7 @@
 # [SEV-2 Alert] Compose Stack Definition: minio-mc
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **Compose Stack Definition: minio-mc** (`C034`) after a routine config audit.
 
 - **Affected file:** `/opt/compose/minio-mc/docker-compose.yml`

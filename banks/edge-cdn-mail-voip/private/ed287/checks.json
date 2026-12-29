@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe flow",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/flow.rules",
-    "contains": "Probe flow"
+    "regex": "Probe\\s+flow"
   },
   {
     "id": "drift_fixed",

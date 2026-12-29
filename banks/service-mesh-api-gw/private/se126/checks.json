@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: adm_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/adm.yaml",
-    "contains": "name: adm_cluster"
+    "regex": "name:\\s+adm_cluster"
   },
   {
     "id": "drift_fixed",

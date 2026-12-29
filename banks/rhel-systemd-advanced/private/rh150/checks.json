@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice cron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-cron.slice",
-    "contains": "Description=Slice cron"
+    "regex": "Description=Slice\\s+cron"
   },
   {
     "id": "drift_fixed",

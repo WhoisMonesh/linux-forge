@@ -596,7 +596,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw012",
@@ -611,7 +645,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw013",
@@ -626,7 +694,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw014",
@@ -641,7 +743,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw015",
@@ -656,7 +792,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw016",
@@ -671,7 +841,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw017",
@@ -686,7 +890,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw018",
@@ -701,7 +939,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw019",
@@ -716,7 +988,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw020",
@@ -731,7 +1037,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw021",
@@ -746,7 +1086,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw022",
@@ -761,7 +1135,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw023",
@@ -776,7 +1184,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw024",
@@ -791,7 +1233,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw025",
@@ -806,7 +1282,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw026",
@@ -821,7 +1331,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw027",
@@ -836,7 +1380,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw028",
@@ -851,7 +1429,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw029",
@@ -866,7 +1478,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw030",
@@ -881,7 +1527,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw031",
@@ -896,7 +1576,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw032",
@@ -911,7 +1625,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw033",
@@ -926,7 +1674,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw034",
@@ -941,7 +1723,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw035",
@@ -956,7 +1772,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw036",
@@ -971,7 +1821,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw037",
@@ -986,7 +1870,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw038",
@@ -1001,7 +1919,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw039",
@@ -1016,7 +1968,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw040",
@@ -1031,7 +2017,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw041",
@@ -1046,7 +2066,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw042",
@@ -1061,7 +2115,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw043",
@@ -1076,7 +2164,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw044",
@@ -1091,7 +2213,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw045",
@@ -1106,7 +2262,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw046",
@@ -1121,7 +2311,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw047",
@@ -1136,7 +2360,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw048",
@@ -1151,7 +2409,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw049",
@@ -1166,7 +2458,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw050",
@@ -1181,7 +2507,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw051",
@@ -1196,7 +2556,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw052",
@@ -1211,7 +2605,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw053",
@@ -1226,7 +2654,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw054",
@@ -1241,7 +2703,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw055",
@@ -1256,7 +2752,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw056",
@@ -1271,7 +2801,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw057",
@@ -1286,7 +2850,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw058",
@@ -1301,7 +2899,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw059",
@@ -1316,7 +2948,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw060",
@@ -1331,7 +2997,41 @@
           "url": "https://man7.org/linux/man-pages/man8/ip.8.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "nw061",

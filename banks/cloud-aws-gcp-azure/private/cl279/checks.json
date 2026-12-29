@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: kernel-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/kernel.yaml",
-    "contains": "hostname: kernel-node"
+    "regex": "hostname:\\s+kernel\\-node"
   },
   {
     "id": "drift_fixed",

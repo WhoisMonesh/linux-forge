@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect cache Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/cache.yaml",
-    "contains": "Detect cache Shell"
+    "regex": "Detect\\s+cache\\s+Shell"
   },
   {
     "id": "drift_fixed",

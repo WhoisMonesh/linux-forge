@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: cli",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-cli",
-    "contains": "service: cli"
+    "regex": "service:\\s+cli"
   },
   {
     "id": "drift_fixed",

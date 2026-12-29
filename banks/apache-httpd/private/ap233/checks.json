@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://media.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-media.conf",
-    "contains": "https://media.corp.internal/"
+    "regex": "https://media\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

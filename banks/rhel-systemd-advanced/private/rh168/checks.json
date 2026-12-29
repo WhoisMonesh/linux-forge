@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice gql",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-gql.slice",
-    "contains": "Description=Slice gql"
+    "regex": "Description=Slice\\s+gql"
   },
   {
     "id": "drift_fixed",

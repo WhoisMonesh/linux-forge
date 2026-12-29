@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: cert-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/cert.yaml",
-    "contains": "id: cert-up"
+    "regex": "id:\\s+cert\\-up"
   },
   {
     "id": "drift_fixed",

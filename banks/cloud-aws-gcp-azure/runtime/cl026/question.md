@@ -1,5 +1,7 @@
 # [Change Request] AWS IAM Least-Privilege Policy for fiber
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-1893** requires bringing **`AWS IAM Least-Privilege Policy for fiber`** back into baseline compliance.
 
 - **Target config:** `/opt/cloud/aws/iam/fiber.json`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: auth-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/auth.yaml",
-    "contains": "name: auth-svc"
+    "regex": "name:\\s+auth\\-svc"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_meteor:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/meteor/.gitlab-ci.yml",
-    "contains": "test_meteor:"
+    "regex": "test_meteor:"
   },
   {
     "id": "drift_fixed",

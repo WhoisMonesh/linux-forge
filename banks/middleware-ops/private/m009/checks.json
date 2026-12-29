@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:8108",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nginx/sites-available/billing-api.conf",
-    "contains": "127.0.0.1:8108"
+    "regex": "127\\.0\\.0\\.1:8108"
   },
   {
     "id": "drift_fixed",

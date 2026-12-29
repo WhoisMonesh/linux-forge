@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: boot-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/boot.yaml",
-    "contains": "name: boot-svc"
+    "regex": "name:\\s+boot\\-svc"
   },
   {
     "id": "drift_fixed",

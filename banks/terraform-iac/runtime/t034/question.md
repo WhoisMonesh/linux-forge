@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Variable: aws_region (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-6817** for **Terraform Variable: aws_region (string)**.
 
 - **Evidence path:** `/opt/terraform/vars/aws_region.tf`

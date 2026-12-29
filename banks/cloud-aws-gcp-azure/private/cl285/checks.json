@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: lunar-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/lunar.yaml",
-    "contains": "hostname: lunar-node"
+    "regex": "hostname:\\s+lunar\\-node"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe ci",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/ci.rules",
-    "contains": "Probe ci"
+    "regex": "Probe\\s+ci"
   },
   {
     "id": "drift_fixed",

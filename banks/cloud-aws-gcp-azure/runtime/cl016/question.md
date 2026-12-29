@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] AWS IAM Least-Privilege Policy for cloud
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-1990** for **AWS IAM Least-Privilege Policy for cloud**.
 
 - **Evidence path:** `/opt/cloud/aws/iam/cloud.json`

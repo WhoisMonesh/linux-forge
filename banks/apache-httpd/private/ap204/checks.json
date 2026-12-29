@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://erp.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-erp.conf",
-    "contains": "https://erp.corp.internal/"
+    "regex": "https://erp\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

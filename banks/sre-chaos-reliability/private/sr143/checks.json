@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: cert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/budgets/cert.yaml",
-    "contains": "service: cert"
+    "regex": "service:\\s+cert"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Change Request] AWS IAM Least-Privilege Policy for mesh
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-7971** requires bringing **`AWS IAM Least-Privilege Policy for mesh`** back into baseline compliance.
 
 - **Target config:** `/opt/cloud/aws/iam/mesh.json`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9236/grpc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-grpc.conf",
-    "contains": "127.0.0.1:9236/grpc"
+    "regex": "127\\.0\\.0\\.1:9236/grpc"
   },
   {
     "id": "drift_fixed",

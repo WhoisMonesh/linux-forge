@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ClientAliveInterval 300",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/ssh/sshd_config.d/02-idle.conf",
-    "contains": "ClientAliveInterval 300"
+    "regex": "ClientAliveInterval\\s+300"
   },
   {
     "id": "drift_fixed",

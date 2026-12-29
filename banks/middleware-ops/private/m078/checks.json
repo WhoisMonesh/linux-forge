@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains redis soft nofile 32768",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/security/limits.d/redis.conf",
-    "contains": "redis soft nofile 32768"
+    "regex": "redis\\s+soft\\s+nofile\\s+32768"
   },
   {
     "id": "drift_fixed",

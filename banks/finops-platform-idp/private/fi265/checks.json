@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: cart",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/cart.yaml",
-    "contains": "team: cart"
+    "regex": "team:\\s+cart"
   },
   {
     "id": "drift_fixed",

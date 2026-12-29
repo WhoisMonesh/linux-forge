@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: evt-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/evt.yaml",
-    "contains": "name: evt-svc"
+    "regex": "name:\\s+evt\\-svc"
   },
   {
     "id": "drift_fixed",

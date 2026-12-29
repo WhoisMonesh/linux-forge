@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect hook Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/hook.yaml",
-    "contains": "Detect hook Shell"
+    "regex": "Detect\\s+hook\\s+Shell"
   },
   {
     "id": "drift_fixed",

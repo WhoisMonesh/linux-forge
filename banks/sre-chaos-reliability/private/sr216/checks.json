@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: docs",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/docs.md",
-    "contains": "Runbook: docs"
+    "regex": "Runbook:\\s+docs"
   },
   {
     "id": "drift_fixed",

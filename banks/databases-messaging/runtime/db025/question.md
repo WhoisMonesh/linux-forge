@@ -1,5 +1,7 @@
 # [On-Call Handoff] PostgreSQL Tuning: events (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **PostgreSQL Tuning: events (postgres)** (`DB025`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/postgresql/16/main/conf.d/events.conf`

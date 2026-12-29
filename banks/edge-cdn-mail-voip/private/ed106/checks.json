@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace gql",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-gql.conf",
-    "contains": "namespace gql"
+    "regex": "namespace\\s+gql"
   },
   {
     "id": "drift_fixed",

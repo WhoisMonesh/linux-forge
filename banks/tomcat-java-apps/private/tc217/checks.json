@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-grpc\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-grpc/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-grpc\""
+    "regex": "username=\"deploy\\-grpc\""
   },
   {
     "id": "mode",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: fw-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/fw.yaml",
-    "contains": "name: fw-svc"
+    "regex": "name:\\s+fw\\-svc"
   },
   {
     "id": "drift_fixed",

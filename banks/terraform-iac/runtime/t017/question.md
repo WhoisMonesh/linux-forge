@@ -1,5 +1,7 @@
 # [On-Call Handoff] Terraform Resource: aws_lb.alb
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Terraform Resource: aws_lb.alb** (`T017`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/terraform/resources/aws_lb_alb.tf`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice meta",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-meta.slice",
-    "contains": "Description=Slice meta"
+    "regex": "Description=Slice\\s+meta"
   },
   {
     "id": "drift_fixed",

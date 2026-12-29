@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains postgres soft nofile 65536",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/security/limits.d/pg.conf",
-    "contains": "postgres soft nofile 65536"
+    "regex": "postgres\\s+soft\\s+nofile\\s+65536"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-kiosk\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-kiosk/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-kiosk\""
+    "regex": "username=\"deploy\\-kiosk\""
   },
   {
     "id": "mode",

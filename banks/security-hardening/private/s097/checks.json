@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains AllowTcpForwarding no",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/ssh/sshd_config.d/03-tcpfwd.conf",
-    "contains": "AllowTcpForwarding no"
+    "regex": "AllowTcpForwarding\\s+no"
   },
   {
     "id": "drift_fixed",

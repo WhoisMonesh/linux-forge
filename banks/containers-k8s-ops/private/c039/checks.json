@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains sentry-redis:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/sentry-redis/docker-compose.yml",
-    "contains": "sentry-redis:"
+    "regex": "sentry\\-redis:"
   },
   {
     "id": "drift_fixed",

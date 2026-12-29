@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: cache_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/cache.yaml",
-    "contains": "name: cache_cluster"
+    "regex": "name:\\s+cache_cluster"
   },
   {
     "id": "drift_fixed",

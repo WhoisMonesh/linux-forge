@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect dns Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/dns.yaml",
-    "contains": "Detect dns Shell"
+    "regex": "Detect\\s+dns\\s+Shell"
   },
   {
     "id": "drift_fixed",

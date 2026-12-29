@@ -1,5 +1,7 @@
 # Tomcat HTTP Connector Port 8424 for events
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8424 for events`**. A full configuration file is already staged at **`/opt/tomcat-events/conf/server.xml`**.
 
 **Requirements:**

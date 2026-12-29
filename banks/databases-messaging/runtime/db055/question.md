@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] MySQL/MariaDB Tuning: assets (mysql)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **MySQL/MariaDB Tuning: assets (mysql)** (`DB055`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/etc/mysql/mysql.conf.d/assets.cnf`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/graphqlDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-graphql/conf/context.xml",
-    "contains": "name=\"jdbc/graphqlDS\""
+    "regex": "name=\"jdbc/graphqlDS\""
   },
   {
     "id": "drift_fixed",

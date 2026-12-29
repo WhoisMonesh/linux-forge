@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package cdn.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/cdn.rego",
-    "contains": "package cdn.authz"
+    "regex": "package\\s+cdn\\.authz"
   },
   {
     "id": "drift_fixed",

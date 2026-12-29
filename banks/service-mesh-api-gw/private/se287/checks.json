@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: flow-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/flow.yaml",
-    "contains": "id: flow-up"
+    "regex": "id:\\s+flow\\-up"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: gql",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/gql.md",
-    "contains": "Runbook: gql"
+    "regex": "Runbook:\\s+gql"
   },
   {
     "id": "drift_fixed",

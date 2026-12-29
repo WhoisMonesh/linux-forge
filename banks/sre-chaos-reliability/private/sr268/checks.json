@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Game Day: chat",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/gameday/chat.md",
-    "contains": "Game Day: chat"
+    "regex": "Game\\s+Day:\\s+chat"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains proxy_cache_path /var/cache/nginx",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nginx/conf.d/cache.conf",
-    "contains": "proxy_cache_path /var/cache/nginx"
+    "regex": "proxy_cache_path\\s+/var/cache/nginx"
   },
   {
     "id": "drift_fixed",

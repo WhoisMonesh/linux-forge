@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] AWS IAM Least-Privilege Policy for fusion
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **AWS IAM Least-Privilege Policy for fusion** (`CL030`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/cloud/aws/iam/fusion.json`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains owner: team-fed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/backstage/fed.yaml",
-    "contains": "owner: team-fed"
+    "regex": "owner:\\s+team\\-fed"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/backstage/fed.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

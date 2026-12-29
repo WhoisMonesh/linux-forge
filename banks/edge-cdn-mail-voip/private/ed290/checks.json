@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe geo",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/geo.rules",
-    "contains": "Probe geo"
+    "regex": "Probe\\s+geo"
   },
   {
     "id": "drift_fixed",

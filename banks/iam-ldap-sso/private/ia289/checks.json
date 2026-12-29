@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: fw",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-fw",
-    "contains": "service: fw"
+    "regex": "service:\\s+fw"
   },
   {
     "id": "drift_fixed",

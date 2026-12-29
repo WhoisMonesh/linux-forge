@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace fin",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-fin.conf",
-    "contains": "namespace fin"
+    "regex": "namespace\\s+fin"
   },
   {
     "id": "drift_fixed",

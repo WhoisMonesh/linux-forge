@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package fed.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/fed.rego",
-    "contains": "package fed.authz"
+    "regex": "package\\s+fed\\.authz"
   },
   {
     "id": "drift_fixed",

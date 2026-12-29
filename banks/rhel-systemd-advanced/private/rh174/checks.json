@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice iam",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-iam.slice",
-    "contains": "Description=Slice iam"
+    "regex": "Description=Slice\\s+iam"
   },
   {
     "id": "drift_fixed",

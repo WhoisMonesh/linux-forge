@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains orbit.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/orbit.corefile",
-    "contains": "orbit.local:53"
+    "regex": "orbit\\.local:53"
   },
   {
     "id": "drift_fixed",

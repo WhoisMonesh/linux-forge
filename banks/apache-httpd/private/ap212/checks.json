@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://forum.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-forum.conf",
-    "contains": "https://forum.corp.internal/"
+    "regex": "https://forum\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

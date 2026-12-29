@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe meta",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/meta.rules",
-    "contains": "Probe meta"
+    "regex": "Probe\\s+meta"
   },
   {
     "id": "drift_fixed",

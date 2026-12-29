@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: map",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/map.md",
-    "contains": "Runbook: map"
+    "regex": "Runbook:\\s+map"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains ember.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/ember.corefile",
-    "contains": "ember.local:53"
+    "regex": "ember\\.local:53"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] BIND9 DNS Zone File for cipher.internal
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **BIND9 DNS Zone File for cipher.internal** (`NW015`).
 
 - **Host / File:** `/etc/bind/zones/db.cipher.internal`

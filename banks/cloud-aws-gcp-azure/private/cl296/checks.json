@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: onyx-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/onyx.yaml",
-    "contains": "hostname: onyx-node"
+    "regex": "hostname:\\s+onyx\\-node"
   },
   {
     "id": "drift_fixed",

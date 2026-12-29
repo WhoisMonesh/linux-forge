@@ -1,5 +1,7 @@
 # [On-Call Handoff] PostgreSQL Tuning: identity (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **PostgreSQL Tuning: identity (postgres)** (`DB040`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/postgresql/16/main/conf.d/identity.conf`

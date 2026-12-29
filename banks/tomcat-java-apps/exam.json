@@ -597,7 +597,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc012",
@@ -612,7 +646,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc013",
@@ -627,7 +695,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc014",
@@ -642,7 +744,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc015",
@@ -657,7 +793,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc016",
@@ -672,7 +842,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc017",
@@ -687,7 +891,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc018",
@@ -702,7 +940,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc019",
@@ -717,7 +989,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc020",
@@ -732,7 +1038,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc021",
@@ -747,7 +1087,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc022",
@@ -762,7 +1136,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc023",
@@ -777,7 +1185,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc024",
@@ -792,7 +1234,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc025",
@@ -807,7 +1283,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc026",
@@ -822,7 +1332,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc027",
@@ -837,7 +1381,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc028",
@@ -852,7 +1430,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc029",
@@ -867,7 +1479,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc030",
@@ -882,7 +1528,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc031",
@@ -897,7 +1577,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc032",
@@ -912,7 +1626,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc033",
@@ -927,7 +1675,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc034",
@@ -942,7 +1724,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc035",
@@ -957,7 +1773,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc036",
@@ -972,7 +1822,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc037",
@@ -987,7 +1871,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc038",
@@ -1002,7 +1920,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc039",
@@ -1017,7 +1969,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc040",
@@ -1032,7 +2018,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc041",
@@ -1047,7 +2067,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc042",
@@ -1062,7 +2116,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc043",
@@ -1077,7 +2165,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc044",
@@ -1092,7 +2214,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc045",
@@ -1107,7 +2263,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc046",
@@ -1122,7 +2312,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc047",
@@ -1137,7 +2361,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc048",
@@ -1152,7 +2410,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc049",
@@ -1167,7 +2459,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc050",
@@ -1182,7 +2508,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc051",
@@ -1197,7 +2557,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc052",
@@ -1212,7 +2606,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc053",
@@ -1227,7 +2655,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc054",
@@ -1242,7 +2704,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc055",
@@ -1257,7 +2753,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc056",
@@ -1272,7 +2802,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc057",
@@ -1287,7 +2851,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc058",
@@ -1302,7 +2900,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc059",
@@ -1317,7 +2949,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc060",
@@ -1332,7 +2998,41 @@
           "url": "https://tomcat.apache.org/tomcat-10.1-doc/index.html"
         }
       ],
-      "points": 9
+      "points": 9,
+      "params": {
+        "env": {
+          "type": "choice",
+          "choices": [
+            "prod-us",
+            "prod-eu",
+            "stage-01",
+            "canary-a"
+          ]
+        },
+        "owner": {
+          "type": "choice",
+          "choices": [
+            "platform-sre",
+            "infra-ops",
+            "cloud-eng",
+            "sec-platform"
+          ]
+        },
+        "ticket": {
+          "type": "int",
+          "min": 3100,
+          "max": 9899
+        },
+        "node": {
+          "type": "choice",
+          "choices": [
+            "edge-01",
+            "app-02",
+            "db-03",
+            "ops-04"
+          ]
+        }
+      }
     },
     {
       "id": "tc061",

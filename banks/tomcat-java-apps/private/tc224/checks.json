@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-invoice\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-invoice/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-invoice\""
+    "regex": "username=\"deploy\\-invoice\""
   },
   {
     "id": "mode",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: fw",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/fw.md",
-    "contains": "Runbook: fw"
+    "regex": "Runbook:\\s+fw"
   },
   {
     "id": "drift_fixed",

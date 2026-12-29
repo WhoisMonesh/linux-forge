@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/alert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/alert.js",
-    "contains": "http://localhost/alert"
+    "regex": "http://localhost/alert"
   },
   {
     "id": "drift_fixed",

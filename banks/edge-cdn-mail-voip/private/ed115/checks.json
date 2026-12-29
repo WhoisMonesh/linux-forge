@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace ing",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-ing.conf",
-    "contains": "namespace ing"
+    "regex": "namespace\\s+ing"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: hook-scale",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/keda/hook.yaml",
-    "contains": "name: hook-scale"
+    "regex": "name:\\s+hook\\-scale"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/keda/hook.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

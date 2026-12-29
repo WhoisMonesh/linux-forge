@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains minio-mc:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/minio-mc/docker-compose.yml",
-    "contains": "minio-mc:"
+    "regex": "minio\\-mc:"
   },
   {
     "id": "drift_fixed",

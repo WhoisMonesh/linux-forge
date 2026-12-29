@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe edge",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/edge.rules",
-    "contains": "Probe edge"
+    "regex": "Probe\\s+edge"
   },
   {
     "id": "drift_fixed",

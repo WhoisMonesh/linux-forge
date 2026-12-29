@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains meteor.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/meteor.corefile",
-    "contains": "meteor.local:53"
+    "regex": "meteor\\.local:53"
   },
   {
     "id": "drift_fixed",

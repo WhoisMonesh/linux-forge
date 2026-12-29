@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice evt",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-evt.slice",
-    "contains": "Description=Slice evt"
+    "regex": "Description=Slice\\s+evt"
   },
   {
     "id": "drift_fixed",

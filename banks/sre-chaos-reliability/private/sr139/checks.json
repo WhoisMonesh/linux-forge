@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: cache",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/budgets/cache.yaml",
-    "contains": "service: cache"
+    "regex": "service:\\s+cache"
   },
   {
     "id": "drift_fixed",

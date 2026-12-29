@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/feedDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-feed/conf/context.xml",
-    "contains": "name=\"jdbc/feedDS\""
+    "regex": "name=\"jdbc/feedDS\""
   },
   {
     "id": "drift_fixed",

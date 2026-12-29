@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /sbin/insmod -p x -k modules",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/modules.rules",
-    "contains": "-w /sbin/insmod -p x -k modules"
+    "regex": "\\-w\\s+/sbin/insmod\\s+\\-p\\s+x\\s+\\-k\\s+modules"
   },
   {
     "id": "drift_fixed",

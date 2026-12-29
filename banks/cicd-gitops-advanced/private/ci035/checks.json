@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_horizon:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/horizon/.gitlab-ci.yml",
-    "contains": "test_horizon:"
+    "regex": "test_horizon:"
   },
   {
     "id": "drift_fixed",

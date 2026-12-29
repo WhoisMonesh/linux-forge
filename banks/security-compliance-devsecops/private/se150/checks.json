@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect cron Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/cron.yaml",
-    "contains": "Detect cron Shell"
+    "regex": "Detect\\s+cron\\s+Shell"
   },
   {
     "id": "drift_fixed",

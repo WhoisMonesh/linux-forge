@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] AWS IAM Least-Privilege Policy for echo
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **AWS IAM Least-Privilege Policy for echo** (`CL022`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/cloud/aws/iam/echo.json`

@@ -1,5 +1,7 @@
 # [Staging Promotion Blocker] Terraform Resource: aws_dynamodb_table.locks
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Release automation paused promotion for **Terraform Resource: aws_dynamodb_table.locks** (`T029`) due to a configuration mismatch.
 
 - **Blocked artifact:** `/opt/terraform/resources/aws_dynamodb_table_locks.tf`

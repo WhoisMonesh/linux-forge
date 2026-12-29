@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains username=\"deploy-geo\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-geo/conf/tomcat-users.xml",
-    "contains": "username=\"deploy-geo\""
+    "regex": "username=\"deploy\\-geo\""
   },
   {
     "id": "mode",

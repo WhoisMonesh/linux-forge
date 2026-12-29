@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] PostgreSQL Tuning: loyalty (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-8877** for **PostgreSQL Tuning: loyalty (postgres)**.
 
 - **Evidence path:** `/etc/postgresql/16/main/conf.d/loyalty.conf`

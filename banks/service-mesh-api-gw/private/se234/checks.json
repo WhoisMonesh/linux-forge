@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: hook-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/hook.yaml",
-    "contains": "name: hook-svc"
+    "regex": "name:\\s+hook\\-svc"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace auto",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-auto.conf",
-    "contains": "namespace auto"
+    "regex": "namespace\\s+auto"
   },
   {
     "id": "drift_fixed",

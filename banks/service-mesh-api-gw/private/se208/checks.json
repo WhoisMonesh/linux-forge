@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: cli-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/cli.yaml",
-    "contains": "name: cli-svc"
+    "regex": "name:\\s+cli\\-svc"
   },
   {
     "id": "drift_fixed",

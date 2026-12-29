@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: geo_cluster",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/envoy/clusters/geo.yaml",
-    "contains": "name: geo_cluster"
+    "regex": "name:\\s+geo_cluster"
   },
   {
     "id": "drift_fixed",

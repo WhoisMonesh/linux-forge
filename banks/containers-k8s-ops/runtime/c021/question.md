@@ -1,5 +1,7 @@
 # [Change Request] Non-Root Dockerfile for busybox-init
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-2495** requires bringing **`Non-Root Dockerfile for busybox-init`** back into baseline compliance.
 
 - **Target config:** `/opt/dockerfiles/busybox-init/Dockerfile`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect idx Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/idx.yaml",
-    "contains": "Detect idx Shell"
+    "regex": "Detect\\s+idx\\s+Shell"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/edge",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/edge.js",
-    "contains": "http://localhost/edge"
+    "regex": "http://localhost/edge"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: auth",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/budgets/auth.yaml",
-    "contains": "service: auth"
+    "regex": "service:\\s+auth"
   },
   {
     "id": "drift_fixed",

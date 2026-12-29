@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace log",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-log.conf",
-    "contains": "namespace log"
+    "regex": "namespace\\s+log"
   },
   {
     "id": "drift_fixed",

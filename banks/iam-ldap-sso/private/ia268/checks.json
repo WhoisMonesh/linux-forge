@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: chat",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-chat",
-    "contains": "service: chat"
+    "regex": "service:\\s+chat"
   },
   {
     "id": "drift_fixed",

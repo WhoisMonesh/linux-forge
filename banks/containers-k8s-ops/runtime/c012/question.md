@@ -1,5 +1,7 @@
 # [On-Call Handoff] Non-Root Dockerfile for grafana-custom
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Non-Root Dockerfile for grafana-custom** (`C012`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/dockerfiles/grafana-custom/Dockerfile`

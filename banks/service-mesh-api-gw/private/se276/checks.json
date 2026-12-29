@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: db-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/db.yaml",
-    "contains": "id: db-up"
+    "regex": "id:\\s+db\\-up"
   },
   {
     "id": "drift_fixed",

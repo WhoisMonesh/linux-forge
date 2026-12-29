@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains prom-grafana:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/prom-grafana/docker-compose.yml",
-    "contains": "prom-grafana:"
+    "regex": "prom\\-grafana:"
   },
   {
     "id": "drift_fixed",

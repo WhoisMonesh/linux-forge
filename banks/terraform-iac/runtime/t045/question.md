@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Terraform Variable: eks_version (string)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-3813** for **Terraform Variable: eks_version (string)**.
 
 - **Evidence path:** `/opt/terraform/vars/eks_version.tf`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: meta-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/meta.yaml",
-    "contains": "id: meta-up"
+    "regex": "id:\\s+meta\\-up"
   },
   {
     "id": "drift_fixed",

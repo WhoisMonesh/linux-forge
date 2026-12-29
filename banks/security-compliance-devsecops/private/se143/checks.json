@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect cert Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/cert.yaml",
-    "contains": "Detect cert Shell"
+    "regex": "Detect\\s+cert\\s+Shell"
   },
   {
     "id": "drift_fixed",

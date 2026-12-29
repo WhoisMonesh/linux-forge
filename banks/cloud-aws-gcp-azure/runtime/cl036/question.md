@@ -1,5 +1,7 @@
 # [Change Request] AWS IAM Least-Privilege Policy for iron
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-6924** requires bringing **`AWS IAM Least-Privilege Policy for iron`** back into baseline compliance.
 
 - **Target config:** `/opt/cloud/aws/iam/iron.json`

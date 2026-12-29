@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_forge:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/forge/.gitlab-ci.yml",
-    "contains": "test_forge:"
+    "regex": "test_forge:"
   },
   {
     "id": "drift_fixed",

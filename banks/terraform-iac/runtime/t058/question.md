@@ -1,5 +1,7 @@
 # [On-Call Handoff] Terraform Variable: waf_enabled (bool)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Terraform Variable: waf_enabled (bool)** (`T058`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/terraform/vars/waf_enabled.tf`

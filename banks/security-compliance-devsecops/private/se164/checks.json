@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect form Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/form.yaml",
-    "contains": "Detect form Shell"
+    "regex": "Detect\\s+form\\s+Shell"
   },
   {
     "id": "drift_fixed",

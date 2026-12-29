@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Description=Slice cert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/app-cert.slice",
-    "contains": "Description=Slice cert"
+    "regex": "Description=Slice\\s+cert"
   },
   {
     "id": "drift_fixed",

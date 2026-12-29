@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: kill-arch",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/chaos/pod/arch.yaml",
-    "contains": "name: kill-arch"
+    "regex": "name:\\s+kill\\-arch"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/chaos/pod/arch.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

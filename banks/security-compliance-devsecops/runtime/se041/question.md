@@ -1,5 +1,7 @@
 # OPA Admission Policy: fw (opa)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Compliance scan reported a policy violation on **`OPA Admission Policy: fw (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/fw.rego`**.
 
 **Requirements:**

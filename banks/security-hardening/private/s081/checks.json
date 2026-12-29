@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/ssh/sshd_config -p wa -k sshd",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/sshd.rules",
-    "contains": "-w /etc/ssh/sshd_config -p wa -k sshd"
+    "regex": "\\-w\\s+/etc/ssh/sshd_config\\s+\\-p\\s+wa\\s+\\-k\\s+sshd"
   },
   {
     "id": "drift_fixed",

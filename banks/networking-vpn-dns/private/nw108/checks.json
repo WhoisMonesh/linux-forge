@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains mercury.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/mercury.corefile",
-    "contains": "mercury.local:53"
+    "regex": "mercury\\.local:53"
   },
   {
     "id": "drift_fixed",

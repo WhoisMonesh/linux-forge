@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: gql-db",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/crossplane/gql.yaml",
-    "contains": "name: gql-db"
+    "regex": "name:\\s+gql\\-db"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/crossplane/gql.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

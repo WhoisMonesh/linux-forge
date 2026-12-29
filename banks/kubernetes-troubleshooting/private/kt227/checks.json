@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `app: fw`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/svc-fw.yaml",
-    "contains": "app: fw"
+    "regex": "app:\\s+fw"
   }
 ]

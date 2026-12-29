@@ -1,5 +1,7 @@
 # [Change Request] PostgreSQL Tuning: ledger (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-8014** requires bringing **`PostgreSQL Tuning: ledger (postgres)`** back into baseline compliance.
 
 - **Target config:** `/etc/postgresql/16/main/conf.d/ledger.conf`

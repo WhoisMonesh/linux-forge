@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains jet.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/jet.corefile",
-    "contains": "jet.local:53"
+    "regex": "jet\\.local:53"
   },
   {
     "id": "drift_fixed",

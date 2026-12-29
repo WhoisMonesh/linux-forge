@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] PostgreSQL Tuning: fraud (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-7113** for **PostgreSQL Tuning: fraud (postgres)**.
 
 - **Evidence path:** `/etc/postgresql/16/main/conf.d/fraud.conf`

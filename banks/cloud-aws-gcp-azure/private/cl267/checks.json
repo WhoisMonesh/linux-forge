@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: flare-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/flare.yaml",
-    "contains": "hostname: flare-node"
+    "regex": "hostname:\\s+flare\\-node"
   },
   {
     "id": "drift_fixed",

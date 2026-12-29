@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: core",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-core",
-    "contains": "service: core"
+    "regex": "service:\\s+core"
   },
   {
     "id": "drift_fixed",

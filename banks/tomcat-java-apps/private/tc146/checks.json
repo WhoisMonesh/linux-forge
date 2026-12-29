@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/exportDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-export/conf/context.xml",
-    "contains": "name=\"jdbc/exportDS\""
+    "regex": "name=\"jdbc/exportDS\""
   },
   {
     "id": "drift_fixed",

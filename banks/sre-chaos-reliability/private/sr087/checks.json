@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/crm",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/crm.js",
-    "contains": "http://localhost/crm"
+    "regex": "http://localhost/crm"
   },
   {
     "id": "drift_fixed",

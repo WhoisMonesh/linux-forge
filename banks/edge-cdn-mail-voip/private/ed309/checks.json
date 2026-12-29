@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe mesh",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/mesh.rules",
-    "contains": "Probe mesh"
+    "regex": "Probe\\s+mesh"
   },
   {
     "id": "drift_fixed",

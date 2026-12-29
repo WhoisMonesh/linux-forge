@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_ember:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/ember/.gitlab-ci.yml",
-    "contains": "test_ember:"
+    "regex": "test_ember:"
   },
   {
     "id": "drift_fixed",

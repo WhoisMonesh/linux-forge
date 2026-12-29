@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:9225/export",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/proxy-export.conf",
-    "contains": "127.0.0.1:9225/export"
+    "regex": "127\\.0\\.0\\.1:9225/export"
   },
   {
     "id": "drift_fixed",

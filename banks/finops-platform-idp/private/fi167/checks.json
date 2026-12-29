@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: git-scale",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/keda/git.yaml",
-    "contains": "name: git-scale"
+    "regex": "name:\\s+git\\-scale"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/keda/git.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

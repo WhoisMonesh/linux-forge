@@ -1,5 +1,7 @@
 # Tomcat HTTP Connector Port 8420 for docs
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8420 for docs`**. A full configuration file is already staged at **`/opt/tomcat-docs/conf/server.xml`**.
 
 **Requirements:**

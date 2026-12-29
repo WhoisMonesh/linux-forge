@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: pool-form",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/karpenter/form.yaml",
-    "contains": "name: pool-form"
+    "regex": "name:\\s+pool\\-form"
   },
   {
     "id": "drift_fixed",
@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/opt/idp/karpenter/form.yaml",
-    "contains": "apiVersion:"
+    "regex": "apiVersion:"
   }
 ]

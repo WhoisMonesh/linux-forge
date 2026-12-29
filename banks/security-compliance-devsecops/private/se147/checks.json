@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect cms Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/cms.yaml",
-    "contains": "Detect cms Shell"
+    "regex": "Detect\\s+cms\\s+Shell"
   },
   {
     "id": "drift_fixed",

@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] PostgreSQL Tuning: chat (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-4597** for **PostgreSQL Tuning: chat (postgres)**.
 
 - **Evidence path:** `/etc/postgresql/16/main/conf.d/chat.conf`

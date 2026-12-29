@@ -1,5 +1,7 @@
 # [On-Call Handoff] Compose Stack Definition: mysql-adminer
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Compose Stack Definition: mysql-adminer** (`C047`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/compose/mysql-adminer/docker-compose.yml`

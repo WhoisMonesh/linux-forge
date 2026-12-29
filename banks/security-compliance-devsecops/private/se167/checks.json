@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect git Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/git.yaml",
-    "contains": "Detect git Shell"
+    "regex": "Detect\\s+git\\s+Shell"
   },
   {
     "id": "drift_fixed",

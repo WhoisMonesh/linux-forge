@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect adm Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/adm.yaml",
-    "contains": "Detect adm Shell"
+    "regex": "Detect\\s+adm\\s+Shell"
   },
   {
     "id": "drift_fixed",

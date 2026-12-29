@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: arch-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/arch.yaml",
-    "contains": "id: arch-up"
+    "regex": "id:\\s+arch\\-up"
   },
   {
     "id": "drift_fixed",

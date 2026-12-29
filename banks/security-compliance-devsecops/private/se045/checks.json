@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains package grpc.authz",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/devsec/opa/grpc.rego",
-    "contains": "package grpc.authz"
+    "regex": "package\\s+grpc\\.authz"
   },
   {
     "id": "drift_fixed",

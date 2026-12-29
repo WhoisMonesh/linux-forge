@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] AWS IAM Least-Privilege Policy for legacy
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-9362** for **AWS IAM Least-Privilege Policy for legacy**.
 
 - **Evidence path:** `/opt/cloud/aws/iam/legacy.json`

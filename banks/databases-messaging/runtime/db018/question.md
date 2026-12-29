@@ -1,5 +1,7 @@
 # [On-Call Handoff] PostgreSQL Tuning: crm (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **PostgreSQL Tuning: crm (postgres)** (`DB018`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/postgresql/16/main/conf.d/crm.conf`

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_mercury:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/mercury/.gitlab-ci.yml",
-    "contains": "test_mercury:"
+    "regex": "test_mercury:"
   },
   {
     "id": "drift_fixed",

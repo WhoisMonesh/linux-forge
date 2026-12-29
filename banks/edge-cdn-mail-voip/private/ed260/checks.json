@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Probe blob",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/suricata/rules/blob.rules",
-    "contains": "Probe blob"
+    "regex": "Probe\\s+blob"
   },
   {
     "id": "drift_fixed",

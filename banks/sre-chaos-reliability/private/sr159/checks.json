@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: fed",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/budgets/fed.yaml",
-    "contains": "service: fed"
+    "regex": "service:\\s+fed"
   },
   {
     "id": "drift_fixed",

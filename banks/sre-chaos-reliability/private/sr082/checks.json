@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/chat",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/chat.js",
-    "contains": "http://localhost/chat"
+    "regex": "http://localhost/chat"
   },
   {
     "id": "drift_fixed",

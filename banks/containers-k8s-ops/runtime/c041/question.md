@@ -1,5 +1,7 @@
 # [Change Request] Compose Stack Definition: traefik-whoami
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-4390** requires bringing **`Compose Stack Definition: traefik-whoami`** back into baseline compliance.
 
 - **Target config:** `/opt/compose/traefik-whoami/docker-compose.yml`

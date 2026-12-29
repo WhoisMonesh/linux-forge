@@ -1,5 +1,7 @@
 # OPA Admission Policy: grpc (opa)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Compliance scan reported a policy violation on **`OPA Admission Policy: grpc (opa)`**. A full configuration file is already staged at **`/opt/devsec/opa/grpc.rego`**.
 
 **Requirements:**

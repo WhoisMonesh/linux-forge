@@ -1,5 +1,7 @@
 # [On-Call Handoff] PostgreSQL Tuning: ingest (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **PostgreSQL Tuning: ingest (postgres)** (`DB042`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/postgresql/16/main/conf.d/ingest.conf`

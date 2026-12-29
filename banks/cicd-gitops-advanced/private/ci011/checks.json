@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_beacon:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/beacon/.gitlab-ci.yml",
-    "contains": "test_beacon:"
+    "regex": "test_beacon:"
   },
   {
     "id": "drift_fixed",

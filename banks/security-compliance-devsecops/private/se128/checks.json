@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect api Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/api.yaml",
-    "contains": "Detect api Shell"
+    "regex": "Detect\\s+api\\s+Shell"
   },
   {
     "id": "drift_fixed",

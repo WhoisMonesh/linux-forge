@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: geo",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/geo.md",
-    "contains": "Runbook: geo"
+    "regex": "Runbook:\\s+geo"
   },
   {
     "id": "drift_fixed",

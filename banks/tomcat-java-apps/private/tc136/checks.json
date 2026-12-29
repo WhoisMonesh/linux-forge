@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/cmsDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-cms/conf/context.xml",
-    "contains": "name=\"jdbc/cmsDS\""
+    "regex": "name=\"jdbc/cmsDS\""
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_epsilon:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/epsilon/.gitlab-ci.yml",
-    "contains": "test_epsilon:"
+    "regex": "test_epsilon:"
   },
   {
     "id": "drift_fixed",

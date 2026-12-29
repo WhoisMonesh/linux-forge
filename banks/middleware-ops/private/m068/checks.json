@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains X-Content-Type-Options nosniff",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nginx/conf.d/nosniff.conf",
-    "contains": "X-Content-Type-Options nosniff"
+    "regex": "X\\-Content\\-Type\\-Options\\s+nosniff"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace ha",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-ha.conf",
-    "contains": "namespace ha"
+    "regex": "namespace\\s+ha"
   },
   {
     "id": "drift_fixed",

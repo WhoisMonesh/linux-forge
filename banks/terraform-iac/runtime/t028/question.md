@@ -1,5 +1,7 @@
 # [SEV-2 Alert] Terraform Resource: aws_sns_topic.alerts
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Automated health checks flagged **Terraform Resource: aws_sns_topic.alerts** (`T028`) after a routine config audit.
 
 - **Affected file:** `/opt/terraform/resources/aws_sns_topic_alerts.tf`

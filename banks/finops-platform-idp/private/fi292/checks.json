@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains team: gql",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/idp/finops/gql.yaml",
-    "contains": "team: gql"
+    "regex": "team:\\s+gql"
   },
   {
     "id": "drift_fixed",

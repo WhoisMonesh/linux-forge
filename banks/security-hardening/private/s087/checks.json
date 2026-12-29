@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/apparmor.d/ -p wa -k mac",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/apparmor.rules",
-    "contains": "-w /etc/apparmor.d/ -p wa -k mac"
+    "regex": "\\-w\\s+/etc/apparmor\\.d/\\s+\\-p\\s+wa\\s+\\-k\\s+mac"
   },
   {
     "id": "drift_fixed",

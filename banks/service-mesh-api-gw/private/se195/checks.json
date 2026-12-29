@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: bak-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/bak.yaml",
-    "contains": "name: bak-svc"
+    "regex": "name:\\s+bak\\-svc"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name: job-svc",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/kong/routes/job.yaml",
-    "contains": "name: job-svc"
+    "regex": "name:\\s+job\\-svc"
   },
   {
     "id": "drift_fixed",

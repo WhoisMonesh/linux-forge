@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains port=\"8421\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-downloads/conf/server.xml",
-    "contains": "port=\"8421\""
+    "regex": "port=\"8421\""
   },
   {
     "id": "drift_fixed",

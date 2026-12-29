@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains PathChanged=/opt/watch/kiosk",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/systemd/system/watch-kiosk.path",
-    "contains": "PathChanged=/opt/watch/kiosk"
+    "regex": "PathChanged=/opt/watch/kiosk"
   },
   {
     "id": "drift_fixed",

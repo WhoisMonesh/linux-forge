@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace cms",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-cms.conf",
-    "contains": "namespace cms"
+    "regex": "namespace\\s+cms"
   },
   {
     "id": "drift_fixed",

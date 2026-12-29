@@ -1,5 +1,7 @@
 # Tomcat HTTP Connector Port 8429 for flags
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Traffic monitoring reported degraded or misrouted responses for **`Tomcat HTTP Connector Port 8429 for flags`**. A full configuration file is already staged at **`/opt/tomcat-flags/conf/server.xml`**.
 
 **Requirements:**

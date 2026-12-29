@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect mail Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/mail.yaml",
-    "contains": "Detect mail Shell"
+    "regex": "Detect\\s+mail\\s+Shell"
   },
   {
     "id": "drift_fixed",

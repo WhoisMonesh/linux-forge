@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains -w /etc/crontab -p wa -k cron",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/audit/rules.d/cron.rules",
-    "contains": "-w /etc/crontab -p wa -k cron"
+    "regex": "\\-w\\s+/etc/crontab\\s+\\-p\\s+wa\\s+\\-k\\s+cron"
   },
   {
     "id": "drift_fixed",

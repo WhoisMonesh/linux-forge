@@ -1,5 +1,7 @@
 # [Post-Deploy Regression] Terraform Resource: google_container_cluster.gke
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Following the latest release window, canary verification caught a regression on **Terraform Resource: google_container_cluster.gke** (`T032`).
 
 - **Host / File:** `/opt/terraform/resources/google_container_cluster_gke.tf`

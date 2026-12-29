@@ -1,5 +1,7 @@
 # [Change Request] AWS IAM Least-Privilege Policy for lantern
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Production change ticket **CR-5683** requires bringing **`AWS IAM Least-Privilege Policy for lantern`** back into baseline compliance.
 
 - **Target config:** `/opt/cloud/aws/iam/lantern.json`

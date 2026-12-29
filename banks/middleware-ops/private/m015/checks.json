@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains 127.0.0.1:8114",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/nginx/sites-available/reports-api.conf",
-    "contains": "127.0.0.1:8114"
+    "regex": "127\\.0\\.0\\.1:8114"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: nimbus-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/nimbus.yaml",
-    "contains": "hostname: nimbus-node"
+    "regex": "hostname:\\s+nimbus\\-node"
   },
   {
     "id": "drift_fixed",

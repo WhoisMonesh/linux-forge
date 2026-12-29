@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] PostgreSQL Tuning: invoice (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-7935** for **PostgreSQL Tuning: invoice (postgres)**.
 
 - **Evidence path:** `/etc/postgresql/16/main/conf.d/invoice.conf`

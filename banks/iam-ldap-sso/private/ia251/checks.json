@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: alert",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-alert",
-    "contains": "service: alert"
+    "regex": "service:\\s+alert"
   },
   {
     "id": "drift_fixed",

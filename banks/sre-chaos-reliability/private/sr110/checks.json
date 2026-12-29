@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/hook",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/hook.js",
-    "contains": "http://localhost/hook"
+    "regex": "http://localhost/hook"
   },
   {
     "id": "drift_fixed",

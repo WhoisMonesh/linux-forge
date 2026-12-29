@@ -1,5 +1,7 @@
 # [Compliance Audit Finding] Non-Root Dockerfile for envoy-proxy
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Internal security & reliability review raised finding **AUD-5259** for **Non-Root Dockerfile for envoy-proxy**.
 
 - **Evidence path:** `/opt/dockerfiles/envoy-proxy/Dockerfile`

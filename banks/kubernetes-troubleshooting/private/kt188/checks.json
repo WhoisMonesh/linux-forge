@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `app: adm`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/svc-adm.yaml",
-    "contains": "app: adm"
+    "regex": "app:\\s+adm"
   }
 ]

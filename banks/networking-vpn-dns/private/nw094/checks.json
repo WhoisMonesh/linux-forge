@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains helix.local:53",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/coredns/conf.d/helix.corefile",
-    "contains": "helix.local:53"
+    "regex": "helix\\.local:53"
   },
   {
     "id": "drift_fixed",

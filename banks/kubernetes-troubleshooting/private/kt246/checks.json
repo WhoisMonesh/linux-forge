@@ -11,9 +11,9 @@
   {
     "id": "ok",
     "desc": "Valid configuration `app: map`",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 5,
     "path": "/opt/k8s-fix/svc-map.yaml",
-    "contains": "app: map"
+    "regex": "app:\\s+map"
   }
 ]

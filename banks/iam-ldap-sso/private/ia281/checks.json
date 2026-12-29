@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: evt",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/pam.d/custom-evt",
-    "contains": "service: evt"
+    "regex": "service:\\s+evt"
   },
   {
     "id": "drift_fixed",

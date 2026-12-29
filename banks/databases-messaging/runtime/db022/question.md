@@ -1,5 +1,7 @@
 # [On-Call Handoff] PostgreSQL Tuning: downloads (postgres)
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **PostgreSQL Tuning: downloads (postgres)** (`DB022`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/etc/postgresql/16/main/conf.d/downloads.conf`

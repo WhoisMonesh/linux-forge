@@ -1,5 +1,7 @@
 # [On-Call Handoff] Terraform Resource: aws_eks_cluster.core
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Terraform Resource: aws_eks_cluster.core** (`T015`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/terraform/resources/aws_eks_cluster_core.tf`

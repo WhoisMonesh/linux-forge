@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: gw",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/gw.md",
-    "contains": "Runbook: gw"
+    "regex": "Runbook:\\s+gw"
   },
   {
     "id": "drift_fixed",

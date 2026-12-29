@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Detect edge Shell",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/falco/rules.d/edge.yaml",
-    "contains": "Detect edge Shell"
+    "regex": "Detect\\s+edge\\s+Shell"
   },
   {
     "id": "drift_fixed",

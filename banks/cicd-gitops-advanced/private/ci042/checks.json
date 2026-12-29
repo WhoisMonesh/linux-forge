@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_lattice:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/lattice/.gitlab-ci.yml",
-    "contains": "test_lattice:"
+    "regex": "test_lattice:"
   },
   {
     "id": "drift_fixed",

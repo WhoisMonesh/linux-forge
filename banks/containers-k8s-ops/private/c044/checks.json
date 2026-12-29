@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains nats-box:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/compose/nats-box/docker-compose.yml",
-    "contains": "nats-box:"
+    "regex": "nats\\-box:"
   },
   {
     "id": "drift_fixed",

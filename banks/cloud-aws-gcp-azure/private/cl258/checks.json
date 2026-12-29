@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains hostname: comet-node",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/cloud/cloud-init/comet.yaml",
-    "contains": "hostname: comet-node"
+    "regex": "hostname:\\s+comet\\-node"
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/dashboardDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-dashboard/conf/context.xml",
-    "contains": "name=\"jdbc/dashboardDS\""
+    "regex": "name=\"jdbc/dashboardDS\""
   },
   {
     "id": "drift_fixed",

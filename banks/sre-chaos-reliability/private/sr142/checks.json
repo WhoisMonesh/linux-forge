@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains service: cdn",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/budgets/cdn.yaml",
-    "contains": "service: cdn"
+    "regex": "service:\\s+cdn"
   },
   {
     "id": "drift_fixed",

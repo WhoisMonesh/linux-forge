@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains http://localhost/cli",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/loadtest/k6/cli.js",
-    "contains": "http://localhost/cli"
+    "regex": "http://localhost/cli"
   },
   {
     "id": "drift_fixed",

@@ -26,9 +26,9 @@
   {
     "id": "structure",
     "desc": "Full configuration structure preserved",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 1,
     "path": "/etc/bind/zones/db.cipher.internal",
-    "contains": "IN TXT"
+    "regex": "IN\\s+TXT"
   }
 ]

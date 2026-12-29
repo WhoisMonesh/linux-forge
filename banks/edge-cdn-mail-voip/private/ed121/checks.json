@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains namespace mail",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/dovecot/conf.d/90-mail.conf",
-    "contains": "namespace mail"
+    "regex": "namespace\\s+mail"
   },
   {
     "id": "drift_fixed",

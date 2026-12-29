@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains id: ci-up",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apisix/upstreams/ci.yaml",
-    "contains": "id: ci-up"
+    "regex": "id:\\s+ci\\-up"
   },
   {
     "id": "drift_fixed",

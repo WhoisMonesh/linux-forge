@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/checkoutDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-checkout/conf/context.xml",
-    "contains": "name=\"jdbc/checkoutDS\""
+    "regex": "name=\"jdbc/checkoutDS\""
   },
   {
     "id": "drift_fixed",

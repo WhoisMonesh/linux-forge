@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains Runbook: git",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/sre/runbooks/git.md",
-    "contains": "Runbook: git"
+    "regex": "Runbook:\\s+git"
   },
   {
     "id": "drift_fixed",

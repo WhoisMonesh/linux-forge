@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains name=\"jdbc/notifyDS\"",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/tomcat-notify/conf/context.xml",
-    "contains": "name=\"jdbc/notifyDS\""
+    "regex": "name=\"jdbc/notifyDS\""
   },
   {
     "id": "drift_fixed",

@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains https://billing.corp.internal/",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/etc/apache2/conf-available/rewrite-billing.conf",
-    "contains": "https://billing.corp.internal/"
+    "regex": "https://billing\\.corp\\.internal/"
   },
   {
     "id": "drift_fixed",

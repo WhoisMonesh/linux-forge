@@ -1,5 +1,7 @@
 # [On-Call Handoff] Compose Stack Definition: jenkins-agent
 
+> **Seeded Context:** Env `{{.env}}` · Owner `{{.owner}}` · Ticket `INC-{{.ticket}}` · Node `{{.node}}`
+
 Previous on-call escalated **Compose Stack Definition: jenkins-agent** (`C037`) after overnight drift alerts fired repeatedly.
 
 - **Config location:** `/opt/compose/jenkins-agent/docker-compose.yml`

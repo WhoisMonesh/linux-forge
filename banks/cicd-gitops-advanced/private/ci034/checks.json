@@ -9,10 +9,10 @@
   {
     "id": "body",
     "desc": "Contains test_helix:",
-    "kind": "file_contains",
+    "kind": "regex_match",
     "points": 4,
     "path": "/opt/gitops/gitlab/helix/.gitlab-ci.yml",
-    "contains": "test_helix:"
+    "regex": "test_helix:"
   },
   {
     "id": "drift_fixed",
