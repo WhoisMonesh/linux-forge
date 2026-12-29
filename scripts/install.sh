@@ -55,7 +55,7 @@ USAGE
                                           |___/      
 ART
     printf "%b" "${RESET}"
-    printf "  %bAutomated Installer%b  |  7,222 Unique Labs · 30 Tracks · 7 Roadmaps\n" "${BOLD}" "${RESET}"
+    printf "  %bAutomated Installer%b  |  7,242 Unique Labs · 31 Tracks · 7 Roadmaps\n" "${BOLD}" "${RESET}"
     printf "  %s\n\n" "https://github.com/WhoisMonesh/linux-forge"
   }
 
@@ -297,7 +297,7 @@ sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null ||
   elif [ "$DRY_RUN" -eq 0 ] && [ -r /dev/tty ]; then
     echo ""
     printf "  %bChoose execution runtime:%b\n" "${BOLD}" "${RESET}"
-    printf "    1) Built-in Root Sandbox  %b(Recommended — instant, zero Docker, all 7,222 labs)%b\n" "${GREEN}" "${RESET}"
+    printf "    1) Built-in Root Sandbox  %b(Recommended — instant, zero Docker, all 7,242 labs)%b\n" "${GREEN}" "${RESET}"
     if [ "$OS" = "Darwin" ]; then
       printf "    2) + OrbStack             (Optional real Ubuntu 24.04 container)\n"
       printf "    3) + Docker Desktop       (Optional real Ubuntu 24.04 container)\n"
@@ -344,7 +344,7 @@ sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null ||
   if [ "$DRY_RUN" -eq 0 ]; then
     chmod +x "$INSTALL_DIR/lf" "$INSTALL_DIR/scripts/"*.sh 2>/dev/null || true
     if command -v python3 >/dev/null 2>&1; then
-      step "Validating all 7,222 labs & uniqueness"
+      step "Validating all 7,242 labs & uniqueness"
       (cd "$INSTALL_DIR" && ./lf validate)
     fi
     step "Building Go backend & React + xterm.js UI"

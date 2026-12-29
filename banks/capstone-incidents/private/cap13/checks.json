@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cert_path",
+    "desc": "ssl_certificate uses live fullchain.pem",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/tls-edge.conf",
+    "contains": "/etc/letsencrypt/live/corp/fullchain.pem"
+  },
+  {
+    "id": "key_mode",
+    "desc": "privkey.pem mode is 0600",
+    "kind": "file_mode",
+    "points": 4,
+    "path": "/opt/tls/privkey.pem",
+    "mode": "0600"
+  },
+  {
+    "id": "cron_ok",
+    "desc": "Cron runs certbot renew --quiet",
+    "kind": "file_contains",
+    "points": 4,
+    "path": "/etc/cron.d/cert-renew",
+    "contains": "certbot renew --quiet"
+  }
+]

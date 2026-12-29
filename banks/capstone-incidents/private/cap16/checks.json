@@ -1,0 +1,29 @@
+[
+  {
+    "id": "rep_3",
+    "desc": "replicaCount is 3",
+    "kind": "yaml_key",
+    "points": 4,
+    "path": "/opt/gitops/values.yaml",
+    "key": "replicaCount",
+    "equals": "3"
+  },
+  {
+    "id": "tag_ok",
+    "desc": "image.tag is v2.4.1",
+    "kind": "yaml_key",
+    "points": 4,
+    "path": "/opt/gitops/values.yaml",
+    "key": "image.tag",
+    "equals": "v2.4.1"
+  },
+  {
+    "id": "rev_main",
+    "desc": "targetRevision is main",
+    "kind": "yaml_key",
+    "points": 4,
+    "path": "/opt/gitops/argocd-app.yaml",
+    "key": "spec.source.targetRevision",
+    "equals": "main"
+  }
+]

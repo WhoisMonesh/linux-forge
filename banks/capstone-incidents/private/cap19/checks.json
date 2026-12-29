@@ -1,0 +1,28 @@
+[
+  {
+    "id": "nofile",
+    "desc": "LimitNOFILE=65536",
+    "kind": "systemd_directive",
+    "points": 4,
+    "path": "/etc/systemd/system/edge-api.service",
+    "section": "Service",
+    "key": "LimitNOFILE",
+    "equals": "65536"
+  },
+  {
+    "id": "wconn",
+    "desc": "worker_connections 4096;",
+    "kind": "regex_match",
+    "points": 4,
+    "path": "/etc/nginx/conf.d/limits.conf",
+    "regex": "worker_connections\\s+4096;"
+  },
+  {
+    "id": "filemax",
+    "desc": "fs.file-max=2097152",
+    "kind": "sysctl_value",
+    "points": 4,
+    "key": "fs.file-max",
+    "equals": "2097152"
+  }
+]

@@ -17,6 +17,7 @@ import {
 } from "./api";
 import { Markdown } from "./components/Markdown";
 import { FileEditorModal } from "./components/FileEditorModal";
+import { CustomLabModal } from "./components/CustomLabModal";
 import { CommandPaletteModal, SettingsModal } from "./components/GlobalModals";
 import { UpgradesPanel } from "./components/UpgradesPanel";
 import { TerminalPane } from "./TerminalPane";
@@ -227,8 +228,15 @@ export function App() {
   const [hintLevel, setHintLevel] = useState(0);
   const [paused, setPaused] = useState(false);
   const [pausedOffset, setPausedOffset] = useState(0);
+  const pausedAtRef = useRef<number | null>(null);
   const [changedCount, setChangedCount] = useState(0);
   const [changedFiles, setChangedFiles] = useState<{ path: string; added: number; removed: number }[]>([]);
+  const [changedOpen, setChangedOpen] = useState(false);
+  const [customLabOpen, setCustomLabOpen] = useState(false);
+
+  const refreshDiffSummary = () => {
+    api.systemDiffSummary().then((r) => { setChangedCount(r.count); setChangedFiles(r.files || []); }).catch(() => {});
+  };
   const [solution, setSolution] = useState("");
   const [runOut, setRunOut] = useState<{ stdout: string; stderr: string; exitCode: number } | null>(null);
   const [runningSol, setRunningSol] = useState(false);
@@ -361,6 +369,7 @@ export function App() {
     setViewed((prev) => new Set(prev).add(currentMeta.id));
     api.question(currentMeta.id).then(setQDetail).catch((e) => setError(e.message));
     api.focus(currentMeta.id).catch(() => {});
+    if (session.examType === "hands-on") refreshDiffSummary();
   }, [session.state, currentMeta?.id]);
 
   useEffect(() => {
@@ -627,6 +636,35 @@ export function App() {
         onToast={setToast}
         onClose={() => setSettingsOpen(false)}
       />
+      <CustomLabModal open={customLabOpen} onClose={() => setCustomLabOpen(false)} onToast={setToast} />
+      {changedOpen && (
+        <div className="modal-bg" onClick={() => setChangedOpen(false)}>
+          <div className="modal" style={{ maxWidth: 620 }} onClick={(e) => e.stopPropagation()}>
+            <div className="row" style={{ marginBottom: "0.6rem" }}>
+              <strong>Modified Lab Files ({changedFiles.length})</strong>
+              <div className="spacer" />
+              <button className="btn btn-sm" onClick={refreshDiffSummary}>Refresh</button>
+              <button className="btn btn-sm" onClick={() => setChangedOpen(false)}>Close</button>
+            </div>
+            {changedFiles.length === 0 ? (
+              <p style={{ color: "var(--muted)", margin: 0 }}>No files modified from initial staged state yet.</p>
+            ) : (
+              <div style={{ display: "grid", gap: "0.4rem" }}>
+                {changedFiles.map((cf) => (
+                  <div key={cf.path} className="row" style={{ justifyContent: "space-between", padding: "0.45rem 0.65rem", border: "1px solid rgba(148,163,184,0.2)", borderRadius: 8 }}>
+                    <code>{cf.path}</code>
+                    <div className="row" style={{ gap: "0.4rem" }}>
+                      <span style={{ color: "#34d399", fontSize: 12 }}>+{cf.added}</span>
+                      <span style={{ color: "#f87171", fontSize: 12 }}>-{cf.removed}</span>
+                      <button className="btn btn-sm btn-primary" onClick={() => { setChangedOpen(false); openFilePreview(cf.path); }}>Open</button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
       <UpdateBanner />
     </>
   );
@@ -651,21 +689,23 @@ export function App() {
                 className="btn btn-sm btn-ghost"
                 title="Pause / Resume Timer"
                 onClick={() => {
-                  setPaused((p) => !p);
-                  if (paused) setPausedOffset((o) => o + 1);
+                  if (!paused) {
+                    pausedAtRef.current = Date.now();
+                    setPaused(true);
+                  } else {
+                    if (pausedAtRef.current) {
+                      setPausedOffset((o) => o + Math.round((Date.now() - pausedAtRef.current!) / 1000));
+                      pausedAtRef.current = null;
+                    }
+                    setPaused(false);
+                  }
                 }}
               >
                 {paused ? "▶" : "⏸"}
               </button>
             )}
             {changedCount > 0 && (
-              <button
-                className="btn btn-sm"
-                title="View modified lab files"
-                onClick={() => {
-                  if (changedFiles[0]) openFilePreview(changedFiles[0].path);
-                }}
-              >
+              <button className="btn btn-sm" title="View all modified lab files" onClick={() => { refreshDiffSummary(); setChangedOpen(true); }}>
                 Δ {changedCount} changed
               </button>
             )}
@@ -1154,6 +1194,33 @@ export function App() {
         <header className="topbar">
           <div className="row"><span className="brand-badge">$_</span><strong>linux-forge Results</strong></div>
           <div className="row">
+            <button
+              className="btn btn-sm"
+              onClick={() => {
+                const lines = [
+                  `# Post-Incident Review — ${results.certification} (${results.bankId})`,
+                  `- **Mode:** \`${results.mode}\` | **Seed:** \`${results.seed}\` | **Score:** **${results.percent}%** (${results.earned}/${results.total} pts)`,
+                  `- **Status:** ${results.passed ? "PASSED" : "FAILED"} (threshold: ${results.passingScore}%)`,
+                  `- **Elapsed:** ${fmtClock(results.elapsedSeconds)}`,
+                  "",
+                  "## Tasks & Remediation",
+                  ...results.questions.flatMap((q) => [
+                    `### ${q.id} — ${q.title} (${q.verdict.toUpperCase()} ${q.earned}/${q.total} pts)`,
+                    ...(q.checks || []).map((c) => `- ${c.passed ? "✓" : "✗"} ${c.desc}: ${c.message}`),
+                    "",
+                  ]),
+                ];
+                const blob = new Blob([lines.join("\n")], { type: "text/markdown" });
+                const a = document.createElement("a");
+                a.href = URL.createObjectURL(blob);
+                a.download = `linux-forge-pir-${results.bankId}-${results.seed}.md`;
+                a.click();
+                URL.revokeObjectURL(a.href);
+                setToast("Downloaded Post-Incident Review (.md)");
+              }}
+            >
+              Export PIR (.md)
+            </button>
             {(() => {
               const failedIds = results.questions.filter((q) => q.verdict !== "correct").map((q) => q.id);
               return failedIds.length > 0 ? (
@@ -1282,7 +1349,7 @@ export function App() {
             </div>
 
             <UpgradesPanel
-              totalTasks={info?.totalTasks || 7222}
+              totalTasks={info?.totalTasks || 7242}
               onToast={setToast}
               onStartTrack={(bankId, questionIds) => {
                 if (questionIds && questionIds.length > 0) {
@@ -1302,6 +1369,7 @@ export function App() {
             {recs.length > 0 && (
               <div className="card" style={{ marginBottom: "0.9rem", padding: "0.75rem 1rem" }}>
                 <div className="row" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
+                  <button className="btn btn-sm btn-primary" onClick={() => setCustomLabOpen(true)}>+ Create Lab</button>
                   <strong style={{ fontSize: "0.86rem" }}>Recommended Next:</strong>
                   {recs.map((rc) => (
                     <button

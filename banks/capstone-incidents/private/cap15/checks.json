@@ -1,0 +1,27 @@
+[
+  {
+    "id": "mtu_ok",
+    "desc": "daemon.json mtu=1450",
+    "kind": "json_key",
+    "points": 4,
+    "path": "/etc/docker/daemon.json",
+    "key": "mtu",
+    "equals": "1450"
+  },
+  {
+    "id": "log_ok",
+    "desc": "daemon.json log-driver=json-file",
+    "kind": "json_key",
+    "points": 4,
+    "path": "/etc/docker/daemon.json",
+    "key": "log-driver",
+    "equals": "json-file"
+  },
+  {
+    "id": "docker_up",
+    "desc": "docker.service active",
+    "kind": "service_active",
+    "points": 4,
+    "target": "docker.service"
+  }
+]

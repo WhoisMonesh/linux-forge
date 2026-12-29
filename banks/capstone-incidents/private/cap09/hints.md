@@ -1,4 +1,4 @@
-**Where to look:** Inspect `/etc/haproxy/haproxy.cfg` and `/etc/apache2/sites-available/edge-tls.conf`.
+**Where to look:** Inspect `/etc/haproxy/haproxy.cfg` and `/etc/apache2/tls-staging/edge-tls.conf`.
 
 ---
 

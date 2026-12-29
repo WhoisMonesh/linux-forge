@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-mkdir -p /etc/haproxy /etc/apache2/sites-available
+mkdir -p /etc/haproxy /etc/apache2/tls-staging
 cat <<'EOF' > /etc/haproxy/haproxy.cfg
 # Seeded: {{.node}} | {{.env}} | INC-{{.ticket}}
 frontend http_front
@@ -8,7 +8,7 @@ frontend http_front
 backend app_back
     server web1 127.0.0.1:19999 check
 EOF
-cat <<'EOF' > /etc/apache2/sites-available/edge-tls.conf
+cat <<'EOF' > /etc/apache2/tls-staging/edge-tls.conf
 <VirtualHost *:443>
     ServerName edge.corp.internal
     SSLEngine on

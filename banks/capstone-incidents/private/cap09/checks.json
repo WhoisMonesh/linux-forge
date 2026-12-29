@@ -21,7 +21,7 @@
     "desc": "Modern TLS protocol enforced",
     "kind": "regex_match",
     "points": 5,
-    "path": "/etc/apache2/sites-available/edge-tls.conf",
+    "path": "/etc/apache2/tls-staging/edge-tls.conf",
     "regex": "SSLProtocol\\s+all\\s+-SSLv3\\s+-TLSv1\\s+-TLSv1\\.1"
   }
 ]

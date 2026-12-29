@@ -2,6 +2,18 @@
 
 All notable changes to **linux-forge** are documented in this file.
 
+## v0.7.0 (2026-12-30)
+
+### Added
+- **Capstone SEV-1 Outages expanded (`10 → 20`):** Added `cap11`–`cap20` covering Redis OOM/overcommit, BIND9 DNS NXDOMAIN, TLS cert expiry/renewal cron, disk exhaustion/logrotate/`fstab`, Docker daemon MTU, ArgoCD/Helm drift, Vault TLS/mode, Kafka advertised listeners/retention, `LimitNOFILE`/`fs.file-max`, and CI runner hooks (**31 tracks / 7,242 unique labs**).
+- **Wave 2 Behavioral Checks & Deep Seeded Params:** Upgraded **+3,482** labs (`4,298` `regex_match` checks) and expanded `{{.param}}` templates by **+400** labs (**520** total).
+- **Custom Lab Builder (`CustomLabModal`):** Create, edit, delete, export, and import `.linuxforge-lab.json` labs right in the browser.
+- **Session QoL & PIR Export:** Fixed exact `pausedAtRef` Pause/Resume timer accounting, added live `Δ N changed` **Modified Lab Files** modal (auto-refreshed on task switches/checks), and added **Export PIR (`.md`)** on Results.
+- **Cross-Task Isolation (`cap09`):** Staged `edge-tls.conf` under `/etc/apache2/tls-staging/` so `cap01`'s `apachectl configtest` passes exit `0` even with all 20 capstone labs staged together.
+- **Updated Banner & Installers:** Re-rendered `assets/banner.png` (`1280×420`) and synced `7,242` / `31 tracks` / `v0.7.0` across `install.sh`, `install.ps1`, and `README.md`.
+- **Real Cryptographic `sha256sum` & `md5sum` (`dev` WASM):** Replaced preview FNV-1a digest with pure-JS FIPS 180-4 SHA-256 and RFC 1321 MD5 matching Ubuntu output bit-for-bit.
+- **Playwright UI Smoke Script:** Added `scripts/ui_smoke.mjs`.
+
 ## v0.6.0 (2026-12-30)
 
 ### Added
