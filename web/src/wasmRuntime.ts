@@ -838,7 +838,7 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
       if (args.includes("configtest") || args.includes("-t")) {
         let bad = false;
         for (const [fp, f] of Object.entries(st.files)) {
-          if (!fp.startsWith("/etc/apache2/")) continue;
+          if (!fp.startsWith("/etc/apache2/sites-available/") && !fp.startsWith("/etc/apache2/sites-enabled/")) continue;
           if (
             f.content.includes("BROKEN_DIRECTIVE") ||
             f.content.includes("LEGACY_DRIFT_") ||
