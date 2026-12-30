@@ -1,4 +1,5 @@
 import type { UpdateStatus } from "./api";
+import { isNewerSemver } from "./otaUser";
 
 declare const __LF_VERSION__: string;
 declare const __LF_COMMIT__: string;
@@ -19,16 +20,20 @@ export async function checkWasmUpdate(): Promise<UpdateStatus | null> {
     if (!res.ok) return null;
     const data = await res.json();
     const curCommit = typeof __LF_COMMIT__ !== "undefined" ? __LF_COMMIT__ : "dev";
-    const curVer = typeof __LF_VERSION__ !== "undefined" ? __LF_VERSION__ : "0.5.0";
-    const latest = String(data.commit || curCommit);
-    const updateAvailable = Boolean(curCommit && curCommit !== "dev" && latest !== curCommit);
+    const curVer = typeof __LF_VERSION__ !== "undefined" ? __LF_VERSION__ : "0.7.1";
+    const latestCommit = String(data.commit || curCommit);
+    const latestVer = String(data.version || curVer).replace(/^v/, "");
+    const verOutdated = isNewerSemver(latestVer, curVer);
+    const commitOutdated = Boolean(curCommit && curCommit !== "dev" && latestCommit && latestCommit !== curCommit);
     return {
-      version: String(data.version || curVer),
+      version: curVer,
+      latestVersion: latestVer,
+      updateReason: verOutdated ? "release" : commitOutdated ? "commit" : undefined,
       currentCommit: curCommit,
-      latestCommit: latest,
+      latestCommit,
       channel: String(data.channel || "dev"),
       profile: "wasm",
-      updateAvailable,
+      updateAvailable: verOutdated || commitOutdated,
       canSelfUpdate: true,
       changelog: Array.isArray(data.changelog) ? data.changelog : [],
       releaseUrl: data.releaseUrl || "https://github.com/WhoisMonesh/linux-forge/commits/dev",

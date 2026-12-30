@@ -14,7 +14,7 @@ import (
 
 // Build-time metadata injected via -ldflags.
 var (
-	DefaultVersion = "0.5.0"
+	DefaultVersion = "0.7.1"
 	DefaultCommit  = "dev"
 	DefaultChannel = "main"
 	DefaultBuiltAt = ""
@@ -28,21 +28,23 @@ type CommitEntry struct {
 }
 
 type Status struct {
-	Version          string        `json:"version"`
-	CurrentCommit    string        `json:"currentCommit"`
-	LatestCommit     string        `json:"latestCommit"`
-	Channel          string        `json:"channel"`
-	Profile          string        `json:"profile"`
-	BuiltAt          string        `json:"builtAt,omitempty"`
-	UpdateAvailable  bool          `json:"updateAvailable"`
-	CanSelfUpdate    bool          `json:"canSelfUpdate"`
-	ManualCommand    string        `json:"manualCommand,omitempty"`
-	Changelog        []CommitEntry `json:"changelog"`
-	DismissedCommit  string        `json:"dismissedCommit,omitempty"`
-	CheckedAt        string        `json:"checkedAt"`
-	LastError        string        `json:"lastError,omitempty"`
-	Repo             string        `json:"repo"`
-	ReleaseURL       string        `json:"releaseUrl,omitempty"`
+	Version         string        `json:"version"`
+	LatestVersion   string        `json:"latestVersion,omitempty"`
+	UpdateReason    string        `json:"updateReason,omitempty"`
+	CurrentCommit   string        `json:"currentCommit"`
+	LatestCommit    string        `json:"latestCommit"`
+	Channel         string        `json:"channel"`
+	Profile         string        `json:"profile"`
+	BuiltAt         string        `json:"builtAt,omitempty"`
+	UpdateAvailable bool          `json:"updateAvailable"`
+	CanSelfUpdate   bool          `json:"canSelfUpdate"`
+	ManualCommand   string        `json:"manualCommand,omitempty"`
+	Changelog       []CommitEntry `json:"changelog"`
+	DismissedCommit string        `json:"dismissedCommit,omitempty"`
+	CheckedAt       string        `json:"checkedAt"`
+	LastError       string        `json:"lastError,omitempty"`
+	Repo            string        `json:"repo"`
+	ReleaseURL      string        `json:"releaseUrl,omitempty"`
 }
 
 type Config struct {
@@ -143,6 +145,7 @@ func (m *Manager) Check() Status {
 	cur := CurrentCommit()
 	st := Status{
 		Version:       CurrentVersion(),
+		LatestVersion: CurrentVersion(),
 		CurrentCommit: cur,
 		LatestCommit:  cur,
 		Channel:       m.cfg.Branch,
@@ -161,6 +164,18 @@ func (m *Manager) Check() Status {
 	st.DismissedCommit = m.dismissedCommit
 	m.mu.Unlock()
 
+	// Check latest GitHub Release tag (semver comparison) so outdated release binaries are always flagged.
+	if relVer, relURL, err := m.fetchLatestRelease(); err == nil && relVer != "" {
+		st.LatestVersion = relVer
+		if isNewerSemver(relVer, st.Version) {
+			st.UpdateAvailable = true
+			st.UpdateReason = "release"
+			if relURL != "" {
+				st.ReleaseURL = relURL
+			}
+		}
+	}
+
 	commits, err := m.fetchCommits(10)
 	if err != nil {
 		st.LastError = err.Error()
@@ -168,6 +183,7 @@ func (m *Manager) Check() Status {
 		if cur == "0000000" {
 			st.LatestCommit = "preview"
 			st.UpdateAvailable = true
+			st.UpdateReason = "preview"
 			st.Changelog = []CommitEntry{{
 				SHA:     "preview",
 				Message: "Preview OTA Update (--test-ota): simulated newer commit on " + m.cfg.Branch,
@@ -182,6 +198,9 @@ func (m *Manager) Check() Status {
 	st.LatestCommit = commits[0].SHA
 	if cur != "" && cur != "dev" && st.LatestCommit != cur {
 		st.UpdateAvailable = true
+		if st.UpdateReason == "" {
+			st.UpdateReason = "commit"
+		}
 		for _, c := range commits {
 			if c.SHA == cur {
 				break
@@ -191,10 +210,64 @@ func (m *Manager) Check() Status {
 		if len(st.Changelog) == 0 {
 			st.Changelog = commits[:min(5, len(commits))]
 		}
-	} else if cur == "dev" {
+	} else if cur == "dev" || st.UpdateAvailable {
 		st.Changelog = commits[:min(5, len(commits))]
 	}
 	return st
+}
+
+func (m *Manager) fetchLatestRelease() (string, string, error) {
+	url := fmt.Sprintf("%s/repos/%s/releases/latest", m.apiBase, m.cfg.Repo)
+	req, err := http.NewRequest(http.MethodGet, url, nil)
+	if err != nil {
+		return "", "", err
+	}
+	req.Header.Set("Accept", "application/vnd.github+json")
+	req.Header.Set("User-Agent", "linux-forge-updater/"+CurrentVersion())
+	resp, err := m.client.Do(req)
+	if err != nil {
+		return "", "", err
+	}
+	defer resp.Body.Close()
+	if resp.StatusCode != http.StatusOK {
+		return "", "", fmt.Errorf("github release API status %d", resp.StatusCode)
+	}
+	var raw struct {
+		TagName string `json:"tag_name"`
+		HTMLURL string `json:"html_url"`
+	}
+	if err := json.NewDecoder(resp.Body).Decode(&raw); err != nil {
+		return "", "", err
+	}
+	return strings.TrimPrefix(strings.TrimSpace(raw.TagName), "v"), raw.HTMLURL, nil
+}
+
+func isNewerSemver(latest, current string) bool {
+	parse := func(v string) [3]int {
+		v = strings.TrimPrefix(strings.TrimSpace(v), "v")
+		if idx := strings.IndexAny(v, "-+"); idx >= 0 {
+			v = v[:idx]
+		}
+		parts := strings.Split(v, ".")
+		var out [3]int
+		for i := 0; i < 3 && i < len(parts); i++ {
+			for _, ch := range parts[i] {
+				if ch >= '0' && ch <= '9' {
+					out[i] = out[i]*10 + int(ch-'0')
+				} else {
+					break
+				}
+			}
+		}
+		return out
+	}
+	a, b := parse(latest), parse(current)
+	for i := 0; i < 3; i++ {
+		if a[i] != b[i] {
+			return a[i] > b[i]
+		}
+	}
+	return false
 }
 
 func (m *Manager) fetchCommits(limit int) ([]CommitEntry, error) {

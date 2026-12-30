@@ -181,6 +181,9 @@ export function SettingsModal({ open, settings, defaults, strictExam, theme, onU
           </label>
         </div>
         <div className="row" style={{ marginTop: "0.8rem", gap: "0.5rem", flexWrap: "wrap" }}>
+          <button className="btn btn-sm btn-primary" onClick={() => { onClose(); window.dispatchEvent(new Event("lf-check-updates")); }}>
+            Check for Updates
+          </button>
           <button className="btn btn-sm" onClick={exportStudyData}>Export Notes &amp; Bookmarks</button>
           <label className="btn btn-sm" style={{ cursor: "pointer" }}>
             Import Notes JSON

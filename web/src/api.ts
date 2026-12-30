@@ -115,6 +115,8 @@ export interface Attempt {
 
 export interface UpdateStatus {
   version: string;
+  latestVersion?: string;
+  updateReason?: string;
   currentCommit: string;
   latestCommit: string;
   channel: string;
