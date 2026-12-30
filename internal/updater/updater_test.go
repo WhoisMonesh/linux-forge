@@ -57,3 +57,29 @@ func TestPreviewOTAMode(t *testing.T) {
 		t.Fatalf("expected preview OTA update when LF_COMMIT=0000000, got %+v", st)
 	}
 }
+
+func TestCheckDetectsNewerReleaseVersion(t *testing.T) {
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Path == "/repos/WhoisMonesh/linux-forge/releases/latest" {
+			_ = json.NewEncoder(w).Encode(map[string]any{
+				"tag_name": "v0.9.0",
+				"html_url": "https://github.com/WhoisMonesh/linux-forge/releases/tag/v0.9.0",
+			})
+			return
+		}
+		_ = json.NewEncoder(w).Encode([]map[string]any{
+			{"sha": "ccc333344445555", "commit": map[string]any{"message": "release v0.9.0", "author": map[string]any{"name": "Dev", "date": "2026-12-30T10:00:00Z"}}},
+		})
+	}))
+	defer srv.Close()
+
+	t.Setenv("LF_VERSION", "0.7.0")
+	t.Setenv("LF_COMMIT", "dev")
+	m := New(Config{Repo: "WhoisMonesh/linux-forge", Branch: "main", Profile: "sandbox"})
+	m.apiBase = srv.URL
+
+	st := m.Check()
+	if !st.UpdateAvailable || st.LatestVersion != "0.9.0" || st.UpdateReason != "release" {
+		t.Fatalf("expected newer release 0.9.0 update, got %+v", st)
+	}
+}

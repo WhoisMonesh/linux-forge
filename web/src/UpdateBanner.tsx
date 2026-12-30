@@ -1,5 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { api, type UpdateStatus } from "./api";
+import {
+  checkLatestReleaseFallback,
+  shouldAutoPopupForUser,
+  skipUpdateForUser,
+  snoozeUpdateForUser,
+  updateKeyOf,
+} from "./otaUser";
 
 export function UpdateBanner() {
   const [status, setStatus] = useState<UpdateStatus | null>(null);
@@ -7,16 +14,28 @@ export function UpdateBanner() {
   const [applying, setApplying] = useState(false);
   const [msg, setMsg] = useState("");
   const [manualCmd, setManualCmd] = useState("");
-  const seenCommitRef = useRef<string>("");
+  const seenKeyRef = useRef<string>("");
 
-  const poll = async () => {
+  const poll = async (forceOpen = false) => {
     try {
-      const st = await api.updateStatus();
+      let st: UpdateStatus | null = null;
+      try {
+        st = await api.updateStatus();
+      } catch {
+        st = null;
+      }
+      // Fallback: check latest GitHub Release directly from the user's browser
+      // so outdated binaries/instances always prompt each user individually.
+      if (!st || !st.updateAvailable) {
+        const rel = await checkLatestReleaseFallback();
+        if (rel) st = rel;
+      }
+      if (!st) return;
       setStatus(st);
-      if (st.updateAvailable && st.latestCommit && st.latestCommit !== st.dismissedCommit && st.latestCommit !== seenCommitRef.current) {
-        const localDismiss = localStorage.getItem("lf.dismissedCommit");
-        if (localDismiss !== st.latestCommit) {
-          seenCommitRef.current = st.latestCommit;
+      if (st.updateAvailable) {
+        const key = updateKeyOf(st);
+        if (forceOpen || (shouldAutoPopupForUser(st) && key !== seenKeyRef.current)) {
+          seenKeyRef.current = key;
           setOpen(true);
         }
       }
@@ -27,16 +46,31 @@ export function UpdateBanner() {
 
   useEffect(() => {
     poll();
-    const t = setInterval(poll, 120000);
-    return () => clearInterval(t);
+    const t = setInterval(() => poll(), 60000);
+    const onFocus = () => poll();
+    const onVis = () => {
+      if (document.visibilityState === "visible") poll();
+    };
+    const onManual = () => poll(true);
+    window.addEventListener("focus", onFocus);
+    document.addEventListener("visibilitychange", onVis);
+    window.addEventListener("lf-check-updates", onManual);
+    return () => {
+      clearInterval(t);
+      window.removeEventListener("focus", onFocus);
+      document.removeEventListener("visibilitychange", onVis);
+      window.removeEventListener("lf-check-updates", onManual);
+    };
   }, []);
 
-  const handleDismiss = async () => {
+  const handleLater = () => {
+    snoozeUpdateForUser();
     setOpen(false);
-    if (status?.latestCommit) {
-      localStorage.setItem("lf.dismissedCommit", status.latestCommit);
-      api.updateDismiss(status.latestCommit).catch(() => {});
-    }
+  };
+
+  const handleSkip = () => {
+    if (status) skipUpdateForUser(status);
+    setOpen(false);
   };
 
   const handleApply = async () => {
@@ -52,45 +86,74 @@ export function UpdateBanner() {
         return;
       }
       if (res.restarting) {
-        // Watch for server to come back online and reload cleanly.
-        const wait = async () => {
-          for (let i = 0; i < 30; i++) {
-            await new Promise((r) => setTimeout(r, 1500));
-            try {
-              const r = await fetch("/healthz", { cache: "no-store" });
-              if (r.ok) {
-                window.location.reload();
-                return;
-              }
-            } catch {
-              // still restarting
+        for (let i = 0; i < 30; i++) {
+          await new Promise((r) => setTimeout(r, 1500));
+          try {
+            const r = await fetch("/healthz", { cache: "no-store" });
+            if (r.ok) {
+              window.location.reload();
+              return;
             }
+          } catch {
+            // still restarting
           }
-          setApplying(false);
-        };
-        wait();
-      } else {
-        setApplying(false);
+        }
       }
+      setApplying(false);
     } catch (e) {
-      setMsg(`Update failed: ${(e as Error).message}`);
+      setMsg(status?.manualCommand ? "Run the command below to upgrade:" : `Update failed: ${(e as Error).message}`);
+      if (status?.manualCommand) setManualCmd(status.manualCommand);
       setApplying(false);
     }
   };
 
-  if (!status?.updateAvailable || !open) return null;
+  if (!status?.updateAvailable) return null;
+
+  const badgeLabel = status.latestVersion && status.latestVersion !== status.version
+    ? `↑ Update v${status.latestVersion}`
+    : `↑ Update ${status.latestCommit}`;
+
+  if (!open) {
+    return (
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        style={{
+          position: "fixed",
+          right: 16,
+          bottom: 16,
+          zIndex: 90,
+          background: "#064e3b",
+          color: "#6ee7b7",
+          border: "1px solid #10b981",
+          borderRadius: 999,
+          padding: "7px 14px",
+          fontSize: 12.5,
+          fontWeight: 700,
+          cursor: "pointer",
+          boxShadow: "0 8px 24px rgba(0,0,0,0.35)",
+        }}
+      >
+        {badgeLabel}
+      </button>
+    );
+  }
 
   return (
-    <div className="modal-bg" onClick={handleDismiss}>
+    <div className="modal-bg" onClick={handleLater}>
       <div className="modal" style={{ maxWidth: 560 }} onClick={(e) => e.stopPropagation()}>
         <div className="row" style={{ marginBottom: "0.6rem" }}>
           <span className="pill pill-green">NEW UPDATE</span>
           <strong>New Version Available</strong>
           <div className="spacer" />
-          <button className="btn btn-sm btn-ghost" onClick={handleDismiss}>Later</button>
+          <button className="btn btn-sm btn-ghost" onClick={handleLater}>Remind Later</button>
         </div>
         <p style={{ fontSize: "0.86rem", color: "var(--text-2)", margin: "0 0 0.6rem" }}>
-          Channel <code>{status.channel}</code>: <code>{status.currentCommit}</code> → <code>{status.latestCommit}</code> (v{status.version})
+          {status.latestVersion && status.latestVersion !== status.version ? (
+            <>You are on <code>v{status.version}</code> → latest release is <strong><code>v{status.latestVersion}</code></strong></>
+          ) : (
+            <>Channel <code>{status.channel}</code>: <code>{status.currentCommit}</code> → <code>{status.latestCommit}</code> (v{status.version})</>
+          )}
         </p>
         {status.changelog && status.changelog.length > 0 && (
           <div style={{ background: "rgba(15,23,42,0.55)", borderRadius: 8, padding: "0.6rem 0.75rem", marginBottom: "0.75rem", maxHeight: 190, overflow: "auto" }}>
@@ -104,20 +167,23 @@ export function UpdateBanner() {
         )}
         {msg && <div className="callout callout-warn" style={{ marginBottom: "0.6rem" }}>{msg}</div>}
         {manualCmd && (
-          <pre style={{ background: "#070b10", color: "#e6edf3", padding: "0.6rem", borderRadius: 6, fontSize: 12, marginBottom: "0.6rem" }}>
+          <pre style={{ background: "#070b10", color: "#e6edf3", padding: "0.6rem", borderRadius: 6, fontSize: 12, marginBottom: "0.6rem", overflowX: "auto" }}>
             {manualCmd}
           </pre>
         )}
-        <div className="row">
+        <div className="row" style={{ flexWrap: "wrap", gap: "0.4rem" }}>
           <button className="btn btn-sm btn-primary" disabled={applying} onClick={handleApply}>
             {applying ? "Updating..." : status.canSelfUpdate ? "Update Now" : "Show Update Command"}
           </button>
-          <button className="btn btn-sm" onClick={() => api.updateReloadBanks().then(() => setMsg("Banks reloaded!")) }>
-            Reload Banks
-          </button>
+          <button className="btn btn-sm" onClick={handleLater}>Remind Me Later (30m)</button>
           <div className="spacer" />
-          <a className="btn btn-sm btn-ghost" href={status.releaseUrl} target="_blank" rel="noreferrer">View Commits ↗</a>
-          <button className="btn btn-sm btn-ghost" onClick={handleDismiss}>Dismiss</button>
+          {status.releaseUrl && (
+            <a className="btn btn-sm btn-ghost" href={status.releaseUrl} target="_blank" rel="noreferrer">View Release ↗</a>
+          )}
+          <button className="btn btn-sm btn-ghost" onClick={handleSkip}>Skip This Version</button>
+        </div>
+        <div style={{ marginTop: "0.55rem", fontSize: 11.5, color: "var(--muted)" }}>
+          Update reminders &amp; skip state are saved per user in your browser (<code>localStorage</code>).
         </div>
       </div>
     </div>
