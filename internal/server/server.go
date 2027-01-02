@@ -876,7 +876,13 @@ func (s *Server) handleHistoryClear(w http.ResponseWriter, _ *http.Request) {
 	writeJSON(w, http.StatusOK, map[string]any{"ok": true})
 }
 
-func (s *Server) handleSystemOverview(w http.ResponseWriter, _ *http.Request) {
+func (s *Server) handleSystemOverview(w http.ResponseWriter, r *http.Request) {
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		if ov, err := s.container.overview(r.Context(), engine); err == nil {
+			writeJSON(w, http.StatusOK, ov)
+			return
+		}
+	}
 	writeJSON(w, http.StatusOK, s.sandbox.Overview())
 }
 
@@ -886,15 +892,19 @@ func (s *Server) handleSystemReset(w http.ResponseWriter, _ *http.Request) {
 	if b, ok := s.banks[snap.BankID]; ok && b.Environment.Hostname != "" {
 		host = b.Environment.Hostname
 	}
-	_ = s.sandbox.Reset(host)
-	if b, ok := s.banks[snap.BankID]; ok && b.ExamType == bank.TypeHandsOn {
-		for _, qid := range snap.QuestionIDs {
-			if script, has, err := b.ReadSetupScript(qid, snap.Params[qid]); err == nil && has {
-				s.sandbox.RunAsRoot(script)
-			}
+	s.labMu.Lock()
+	if b, ok := s.banks[snap.BankID]; ok && b.ExamType == bank.TypeHandsOn && len(snap.QuestionIDs) > 0 {
+		qid := s.activeSeededQID
+		if qid == "" || !slices.Contains(snap.QuestionIDs, qid) {
+			qid = snap.QuestionIDs[0]
 		}
+		delete(s.savedQResults, qid)
+		s.seedSingleLabLocked(b, qid, snap.Params[qid])
+	} else {
+		_ = s.sandbox.Reset(host)
 		s.sandbox.SnapshotBaseline()
 	}
+	s.labMu.Unlock()
 	writeJSON(w, http.StatusOK, map[string]any{"ok": true})
 }
 

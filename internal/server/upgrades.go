@@ -183,13 +183,22 @@ func (s *Server) handleRoadmaps(w http.ResponseWriter, _ *http.Request) {
 	writeJSON(w, http.StatusOK, map[string]any{"roadmaps": out})
 }
 
-func (s *Server) handleTopology(w http.ResponseWriter, _ *http.Request) {
-	st := s.sandbox.StateSnapshot()
-	unitActive := func(name string) bool {
-		if u, ok := st.Units[name]; ok {
-			return u.Active == "active"
+func (s *Server) handleTopology(w http.ResponseWriter, r *http.Request) {
+	var unitActive func(name string) bool
+	source := "sandbox"
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		source = "container"
+		unitActive = func(name string) bool {
+			return s.container.unitActive(r.Context(), engine, name)
 		}
-		return false
+	} else {
+		st := s.sandbox.StateSnapshot()
+		unitActive = func(name string) bool {
+			if u, ok := st.Units[name]; ok {
+				return u.Active == "active"
+			}
+			return false
+		}
 	}
 	nodes := []map[string]any{
 		{"id": "lb-01", "role": "Load Balancer", "tech": "Nginx / HAProxy", "port": 80, "healthy": unitActive("nginx.service")},
@@ -205,7 +214,7 @@ func (s *Server) handleTopology(w http.ResponseWriter, _ *http.Request) {
 		{"from": "ctrl-01", "to": "web-01", "proto": "SSH/22", "ok": unitActive("sshd.service")},
 		{"from": "ctrl-01", "to": "ctr-01", "proto": "API/2375", "ok": unitActive("docker.service")},
 	}
-	writeJSON(w, http.StatusOK, map[string]any{"nodes": nodes, "edges": edges, "profile": s.cfg.Profile})
+	writeJSON(w, http.StatusOK, map[string]any{"nodes": nodes, "edges": edges, "profile": s.cfg.Profile, "source": source})
 }
 
 var chaosScenarios = map[string]struct {

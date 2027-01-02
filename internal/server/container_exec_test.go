@@ -85,3 +85,38 @@ func TestContainerBridgeFileOpsAndDiff(t *testing.T) {
 		t.Fatal("expected traversal path error on write")
 	}
 }
+
+func TestContainerBridgeOverviewAndListFiles(t *testing.T) {
+	cb := newContainerBridge()
+	cb.runFn = func(_ context.Context, _, _, script, _ string) (string, string, int, error) {
+		switch {
+		case strings.Contains(script, "find "):
+			return "/etc/nginx/sites-available/app.conf\t412\t0644\t18\n", "", 0, nil
+		case strings.Contains(script, "HOST="):
+			return "HOST=srv-real-01\nKERNEL=6.8.0\nUPTIME=up 5 minutes\nPROCS=12\nPORTS=3\nUFW=active\n", "", 0, nil
+		case strings.Contains(script, "nginx"):
+			return "", "", 0, nil
+		default:
+			return "", "", 1, nil
+		}
+	}
+
+	ctx := context.Background()
+	files, err := cb.listLabFiles(ctx, "docker")
+	if err != nil || len(files) != 1 || files[0].Path != "/etc/nginx/sites-available/app.conf" || files[0].Lines != 18 {
+		t.Fatalf("unexpected listLabFiles: %+v err=%v", files, err)
+	}
+	if !cb.unitActive(ctx, "docker", "nginx.service") {
+		t.Fatal("expected nginx.service active")
+	}
+	if cb.unitActive(ctx, "docker", "apache2.service") {
+		t.Fatal("expected apache2.service inactive")
+	}
+	ov, err := cb.overview(ctx, "docker")
+	if err != nil {
+		t.Fatalf("overview err=%v", err)
+	}
+	if ov["hostname"] != "srv-real-01" || ov["ufwStatus"] != "active" || ov["processCount"] != 12 || ov["runtime"] != "container" {
+		t.Fatalf("unexpected overview: %+v", ov)
+	}
+}

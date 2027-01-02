@@ -174,8 +174,14 @@ func (s *Server) handleRecommendations(w http.ResponseWriter, _ *http.Request) {
 	writeJSON(w, http.StatusOK, map[string]any{"recommendations": recs})
 }
 
-func (s *Server) handleSystemFiles(w http.ResponseWriter, _ *http.Request) {
-	writeJSON(w, http.StatusOK, map[string]any{"files": s.sandbox.ListLabFiles()})
+func (s *Server) handleSystemFiles(w http.ResponseWriter, r *http.Request) {
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		if files, err := s.container.listLabFiles(r.Context(), engine); err == nil {
+			writeJSON(w, http.StatusOK, map[string]any{"files": files, "source": "container"})
+			return
+		}
+	}
+	writeJSON(w, http.StatusOK, map[string]any{"files": s.sandbox.ListLabFiles(), "source": "sandbox"})
 }
 
 func (s *Server) handleSystemFile(w http.ResponseWriter, r *http.Request) {
