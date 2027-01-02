@@ -17,7 +17,7 @@ import {
 } from "./api";
 import { Markdown } from "./components/Markdown";
 import { FileEditorModal } from "./components/FileEditorModal";
-import { CustomLabModal } from "./components/CustomLabModal";
+import { ReportIssueModal } from "./components/ReportIssueModal";
 import { CommandPaletteModal, SettingsModal } from "./components/GlobalModals";
 import { UpgradesPanel } from "./components/UpgradesPanel";
 import { TerminalPane } from "./TerminalPane";
@@ -232,7 +232,7 @@ export function App() {
   const [changedCount, setChangedCount] = useState(0);
   const [changedFiles, setChangedFiles] = useState<{ path: string; added: number; removed: number }[]>([]);
   const [changedOpen, setChangedOpen] = useState(false);
-  const [customLabOpen, setCustomLabOpen] = useState(false);
+  const [reportOpen, setReportOpen] = useState(false);
 
   const refreshDiffSummary = () => {
     api.systemDiffSummary().then((r) => { setChangedCount(r.count); setChangedFiles(r.files || []); }).catch(() => {});
@@ -312,14 +312,25 @@ export function App() {
     return () => clearTimeout(t);
   }, [paletteOpen, paletteQuery]);
 
+  const extractLabFiles = (md?: string): string[] => {
+    if (!md) return [];
+    const seen = new Set<string>();
+    const out: string[] = [];
+    for (const raw of md.match(/\/(?:opt|etc|usr\/local\/bin|var\/www|var\/log|srv|home|root|tmp)\/[A-Za-z0-9_.\-/]+/g) || []) {
+      const clean = raw.replace(/[.,:;)`'"]+$/, "");
+      if (clean && !clean.endsWith("/") && !seen.has(clean)) {
+        seen.add(clean);
+        out.push(clean);
+      }
+    }
+    return out;
+  };
+
   const openFilePreview = (p: string) => {
     api.systemFile(p).then((res) => setFileModal(res)).catch((e) => setToast(`Cannot open ${p}: ${e.message}`));
   };
 
-  const detectTargetPath = (md: string): string | null => {
-    const m = md.match(/(\/(?:opt|etc|usr\/local\/bin|var\/www|srv)\/[A-Za-z0-9_.\-\/]+)/);
-    return m ? m[1] : null;
-  };
+  const detectTargetPath = (md: string): string | null => extractLabFiles(md)[0] || null;
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -332,6 +343,10 @@ export function App() {
       if (e.key === "Escape") {
         setPaletteOpen(false);
         setHelpOpen(false);
+        setSettingsOpen(false);
+        setReportOpen(false);
+        setChangedOpen(false);
+        setFileModal(null);
         return;
       }
       if ((e.target as HTMLElement)?.closest("input, textarea, .term-box")) return;
@@ -368,8 +383,17 @@ export function App() {
     setNoteText(localStorage.getItem(`lf.note.${session.seed}.${currentMeta.id}`) || "");
     setViewed((prev) => new Set(prev).add(currentMeta.id));
     api.question(currentMeta.id).then(setQDetail).catch((e) => setError(e.message));
-    api.focus(currentMeta.id).catch(() => {});
-    if (session.examType === "hands-on") refreshDiffSummary();
+    api.focus(currentMeta.id)
+      .then(() => {
+        if (session.examType === "hands-on") {
+          refreshDiffSummary();
+          if (rightTab === "system") {
+            api.systemOverview().then(setSysOv).catch(() => {});
+            api.systemFiles().then((r) => setLabFiles(r.files || [])).catch(() => {});
+          }
+        }
+      })
+      .catch(() => {});
   }, [session.state, currentMeta?.id]);
 
   useEffect(() => {
@@ -573,18 +597,26 @@ export function App() {
     setSession((s) => ({ ...s, answers: { ...(s.answers || {}), [qDetail.id]: next } }));
   };
 
-  // Running timer
+  // Running timer (freeze display cleanly while paused)
   let clockText = "Untimed";
   let timerCls = "timer";
   if (session.state === "running" && session.durationSeconds > 0 && session.startedAt) {
-    const elapsed = Math.max(0, Math.floor((Date.now() - new Date(session.startedAt).getTime()) / 1000) - pausedOffset) + tick * 0;
+    const nowMs = paused && pausedAtRef.current ? pausedAtRef.current : Date.now();
+    const elapsed = Math.max(0, Math.floor((nowMs - new Date(session.startedAt).getTime()) / 1000) - pausedOffset) + tick * 0;
     const rem = Math.max(0, session.durationSeconds - elapsed);
     clockText = paused ? `PAUSED ${fmtClock(rem)}` : fmtClock(rem);
     if (rem <= 300) timerCls += " danger";
     else if (rem <= 900) timerCls += " warn";
   }
 
-  const renderGlobalModals = () => (
+  const renderGlobalModals = () => {
+    const activeLabFiles = extractLabFiles(qDetail?.markdown);
+    const activeLabSet = new Set(activeLabFiles);
+    const labScopedChanged =
+      session.state === "running" && qDetail && activeLabFiles.length > 0
+        ? changedFiles.filter((cf) => activeLabSet.has(cf.path))
+        : changedFiles;
+    return (
     <>
       <CommandPaletteModal
         open={paletteOpen}
@@ -592,7 +624,7 @@ export function App() {
         onQuery={setPaletteQuery}
         matches={paletteMatches}
         searchHits={searchHits}
-        totalTasks={info?.totalTasks || 7222}
+        totalTasks={info?.totalTasks || 7242}
         onClose={() => setPaletteOpen(false)}
         onPickLab={(bankId) => {
           setSelectedBankId(bankId);
@@ -604,6 +636,9 @@ export function App() {
       {fileModal && (
         <FileEditorModal
           file={fileModal}
+          labLabel={session.state === "running" ? qDetail?.id : undefined}
+          labFiles={activeLabFiles}
+          onSelectPath={(p) => openFilePreview(p)}
           onClose={() => setFileModal(null)}
           onToast={setToast}
           onSaved={(p, content, lines) => {
@@ -636,21 +671,25 @@ export function App() {
         onToast={setToast}
         onClose={() => setSettingsOpen(false)}
       />
-      <CustomLabModal open={customLabOpen} onClose={() => setCustomLabOpen(false)} onToast={setToast} />
+      <ReportIssueModal
+        open={reportOpen}
+        onClose={() => setReportOpen(false)}
+        context={{ session, question: qDetail, liveCheck, profile: info?.profile }}
+      />
       {changedOpen && (
         <div className="modal-bg" onClick={() => setChangedOpen(false)}>
           <div className="modal" style={{ maxWidth: 620 }} onClick={(e) => e.stopPropagation()}>
             <div className="row" style={{ marginBottom: "0.6rem" }}>
-              <strong>Modified Lab Files ({changedFiles.length})</strong>
+              <strong>{session.state === "running" && qDetail ? `Lab Files — ${qDetail.id} (${labScopedChanged.length} modified)` : `Modified Lab Files (${labScopedChanged.length})`}</strong>
               <div className="spacer" />
               <button className="btn btn-sm" onClick={refreshDiffSummary}>Refresh</button>
               <button className="btn btn-sm" onClick={() => setChangedOpen(false)}>Close</button>
             </div>
-            {changedFiles.length === 0 ? (
+            {labScopedChanged.length === 0 ? (
               <p style={{ color: "var(--muted)", margin: 0 }}>No files modified from initial staged state yet.</p>
             ) : (
               <div style={{ display: "grid", gap: "0.4rem" }}>
-                {changedFiles.map((cf) => (
+                {labScopedChanged.map((cf) => (
                   <div key={cf.path} className="row" style={{ justifyContent: "space-between", padding: "0.45rem 0.65rem", border: "1px solid rgba(148,163,184,0.2)", borderRadius: 8 }}>
                     <code>{cf.path}</code>
                     <div className="row" style={{ gap: "0.4rem" }}>
@@ -667,7 +706,8 @@ export function App() {
       )}
       <UpdateBanner />
     </>
-  );
+    );
+  };
 
   // ==================== ACTIVE LAB / EXAM ====================
   if (session.state === "running") {
@@ -764,6 +804,11 @@ export function App() {
                     }
                   >
                     {flagged.has(currentMeta.id) ? "★" : "☆"}
+                  </button>
+                )}
+                {currentMeta && (
+                  <button className="btn btn-sm" title="Report a bug or issue with this lab on GitHub" onClick={() => setReportOpen(true)}>
+                    ⚑ Report Issue
                   </button>
                 )}
               </div>
@@ -867,11 +912,12 @@ export function App() {
                         </button>
                       )}
                       {settings.showFileInspectorBtns && (() => {
-                        const tp = detectTargetPath(qDetail.markdown);
+                        const files = extractLabFiles(qDetail.markdown);
+                        const tp = files[0];
                         return tp ? (
                           <>
-                            <button className="btn btn-sm" onClick={() => openFilePreview(tp)} title={`Peek ${tp}`}>
-                              Inspect File
+                            <button className="btn btn-sm" onClick={() => openFilePreview(tp)} title={`Inspect ${files.length} lab file(s)`}>
+                              Inspect File{files.length > 1 ? ` (${files.length})` : ""}
                             </button>
                             <button className="btn btn-sm btn-ghost" onClick={() => { setRightTab("terminal"); setQuickCmd({ text: `cat ${tp}`, seq: Date.now() }); }}>
                               cat in term
@@ -982,7 +1028,7 @@ export function App() {
                   <button
                     className="btn btn-sm btn-ghost"
                     onClick={() => {
-                      api.systemReset().then(() => setToast("Sandbox reset to clean baseline"));
+                      api.systemReset().then(() => { setToast("Sandbox reset to clean baseline"); refreshDiffSummary(); });
                     }}
                   >
                     Reset Sandbox
@@ -1146,6 +1192,26 @@ export function App() {
                   {i + 1}
                 </button>
               ))}
+              <div className="spacer" />
+              {currentMeta && (
+                <button
+                  className={`btn btn-sm ${flagged.has(currentMeta.id) ? "btn-warn" : ""}`}
+                  onClick={() =>
+                    setFlagged((p) => {
+                      const n = new Set(p);
+                      n.has(currentMeta.id) ? n.delete(currentMeta.id) : n.add(currentMeta.id);
+                      return n;
+                    })
+                  }
+                >
+                  {flagged.has(currentMeta.id) ? "★" : "☆"}
+                </button>
+              )}
+              {currentMeta && (
+                <button className="btn btn-sm" title="Report a bug or issue with this question on GitHub" onClick={() => setReportOpen(true)}>
+                  ⚑ Report Issue
+                </button>
+              )}
             </div>
             {qDetail && (
               <div className="card">
@@ -1345,7 +1411,7 @@ export function App() {
                 <p>Built from scratch with an isolated root Linux sandbox (zero Docker needed): <strong>Root Admin, Apache, Nginx, Tomcat, HAProxy, App Servers, Troubleshooting, Databases, Ansible, Terraform, AWS/GCP/Azure, Docker, K8s, GitOps &amp; Observability</strong>.</p>
               </div>
               <div className="kpi-strip">
-                <div className="kpi"><div className="kpi-val">{info?.totalTasks || 7222}</div><div className="kpi-lbl">Unique Labs</div></div>
+                <div className="kpi"><div className="kpi-val">{info?.totalTasks || 7242}</div><div className="kpi-lbl">Unique Labs</div></div>
                 <div className="kpi"><div className="kpi-val">{info?.totalTracks || 30}</div><div className="kpi-lbl">Tracks</div></div>
                 <div className="kpi"><div className="kpi-val">{analytics?.totalAttempts || 0}</div><div className="kpi-lbl">Runs</div></div>
               </div>
@@ -1372,7 +1438,7 @@ export function App() {
             {recs.length > 0 && (
               <div className="card" style={{ marginBottom: "0.9rem", padding: "0.75rem 1rem" }}>
                 <div className="row" style={{ flexWrap: "wrap", gap: "0.5rem" }}>
-                  <button className="btn btn-sm btn-primary" onClick={() => setCustomLabOpen(true)}>+ Create Lab</button>
+                  <button className="btn btn-sm" onClick={() => setReportOpen(true)}>⚑ Report Issue</button>
                   <strong style={{ fontSize: "0.86rem" }}>Recommended Next:</strong>
                   {recs.map((rc) => (
                     <button

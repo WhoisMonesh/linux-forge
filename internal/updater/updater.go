@@ -61,6 +61,9 @@ type Manager struct {
 	client          *http.Client
 	dismissedCommit string
 	apiBase         string
+	cachedStatus    *Status
+	cachedAt        time.Time
+	cacheTTL        time.Duration
 }
 
 func New(cfg Config) *Manager {
@@ -83,9 +86,10 @@ func New(cfg Config) *Manager {
 		}
 	}
 	return &Manager{
-		cfg:     cfg,
-		client:  &http.Client{Timeout: 8 * time.Second},
-		apiBase: "https://api.github.com",
+		cfg:      cfg,
+		client:   &http.Client{Timeout: 8 * time.Second},
+		apiBase:  "https://api.github.com",
+		cacheTTL: 2 * time.Minute,
 	}
 }
 
@@ -143,31 +147,45 @@ func (m *Manager) Dismiss(sha string) {
 
 func (m *Manager) Check() Status {
 	cur := CurrentCommit()
+	m.mu.Lock()
+	if m.cachedStatus != nil && m.cacheTTL > 0 && time.Since(m.cachedAt) < m.cacheTTL && os.Getenv("LF_UPDATE_DISABLED") != "1" {
+		cp := *m.cachedStatus
+		cp.DismissedCommit = m.dismissedCommit
+		cp.Changelog = append([]CommitEntry(nil), m.cachedStatus.Changelog...)
+		m.mu.Unlock()
+		return cp
+	}
+	dismissed := m.dismissedCommit
+	m.mu.Unlock()
+
 	st := Status{
-		Version:       CurrentVersion(),
-		LatestVersion: CurrentVersion(),
-		CurrentCommit: cur,
-		LatestCommit:  cur,
-		Channel:       m.cfg.Branch,
-		Profile:       m.cfg.Profile,
-		BuiltAt:       DefaultBuiltAt,
-		CanSelfUpdate: !m.isContainerProfile(),
-		Changelog:     []CommitEntry{},
-		CheckedAt:     time.Now().UTC().Format(time.RFC3339),
-		Repo:          m.cfg.Repo,
-		ReleaseURL:    fmt.Sprintf("https://github.com/%s/commits/%s", m.cfg.Repo, m.cfg.Branch),
+		Version:         CurrentVersion(),
+		LatestVersion:   CurrentVersion(),
+		CurrentCommit:   cur,
+		LatestCommit:    cur,
+		Channel:         m.cfg.Branch,
+		Profile:         m.cfg.Profile,
+		BuiltAt:         DefaultBuiltAt,
+		CanSelfUpdate:   !m.isContainerProfile(),
+		Changelog:       []CommitEntry{},
+		DismissedCommit: dismissed,
+		CheckedAt:       time.Now().UTC().Format(time.RFC3339),
+		Repo:            m.cfg.Repo,
+		ReleaseURL:      fmt.Sprintf("https://github.com/%s/commits/%s", m.cfg.Repo, m.cfg.Branch),
 	}
 	if m.isContainerProfile() {
 		st.ManualCommand = m.manualCommand()
 	}
-	m.mu.Lock()
-	st.DismissedCommit = m.dismissedCommit
-	m.mu.Unlock()
+	if os.Getenv("LF_UPDATE_DISABLED") == "1" {
+		return st
+	}
 
 	// Check latest GitHub Release tag (semver comparison) so outdated release binaries are always flagged.
+	verNewer := false
 	if relVer, relURL, err := m.fetchLatestRelease(); err == nil && relVer != "" {
 		st.LatestVersion = relVer
 		if isNewerSemver(relVer, st.Version) {
+			verNewer = true
 			st.UpdateAvailable = true
 			st.UpdateReason = "release"
 			if relURL != "" {
@@ -176,6 +194,7 @@ func (m *Manager) Check() Status {
 		}
 	}
 
+	isNightly := strings.EqualFold(m.cfg.Branch, "dev") || strings.EqualFold(m.cfg.Branch, "nightly")
 	commits, err := m.fetchCommits(10)
 	if err != nil {
 		st.LastError = err.Error()
@@ -190,17 +209,35 @@ func (m *Manager) Check() Status {
 				Date:    st.CheckedAt,
 			}}
 		}
+		m.mu.Lock()
+		cp := st
+		m.cachedStatus = &cp
+		m.cachedAt = time.Now()
+		m.mu.Unlock()
 		return st
 	}
 	if len(commits) == 0 {
 		return st
 	}
 	st.LatestCommit = commits[0].SHA
-	if cur != "" && cur != "dev" && st.LatestCommit != cur {
+	shaChanged := cur != "" && cur != "dev" && !strings.HasPrefix(st.LatestCommit, cur) && !strings.HasPrefix(cur, st.LatestCommit)
+	// Guard against GitHub API CDN lag returning an older ancestor commit right after a push/update.
+	if shaChanged && !verNewer && cur != "0000000" && m.isRemoteOlderOrSame(cur, st.LatestCommit) {
+		shaChanged = false
+		st.LatestCommit = cur
+	}
+	// Stable (main) only alerts on newer semver releases — never spams CI/docs/chore commit popups.
+	if cur == "0000000" {
 		st.UpdateAvailable = true
-		if st.UpdateReason == "" {
-			st.UpdateReason = "commit"
-		}
+		st.UpdateReason = "preview"
+		st.Changelog = commits[:min(5, len(commits))]
+	} else if verNewer {
+		st.UpdateAvailable = true
+		st.UpdateReason = "release"
+		st.Changelog = commits[:min(5, len(commits))]
+	} else if isNightly && shaChanged {
+		st.UpdateAvailable = true
+		st.UpdateReason = "commit"
 		for _, c := range commits {
 			if c.SHA == cur {
 				break
@@ -210,10 +247,41 @@ func (m *Manager) Check() Status {
 		if len(st.Changelog) == 0 {
 			st.Changelog = commits[:min(5, len(commits))]
 		}
-	} else if cur == "dev" || st.UpdateAvailable {
+	} else if cur == "dev" {
 		st.Changelog = commits[:min(5, len(commits))]
 	}
+	m.mu.Lock()
+	cp := st
+	cp.Changelog = append([]CommitEntry(nil), st.Changelog...)
+	m.cachedStatus = &cp
+	m.cachedAt = time.Now()
+	m.mu.Unlock()
 	return st
+}
+
+func (m *Manager) isRemoteOlderOrSame(cur, lat string) bool {
+	url := fmt.Sprintf("%s/repos/%s/compare/%s...%s", m.apiBase, m.cfg.Repo, cur, lat)
+	req, err := http.NewRequest(http.MethodGet, url, nil)
+	if err != nil {
+		return false
+	}
+	req.Header.Set("Accept", "application/vnd.github+json")
+	req.Header.Set("User-Agent", "linux-forge-updater/"+CurrentVersion())
+	resp, err := m.client.Do(req)
+	if err != nil {
+		return false
+	}
+	defer resp.Body.Close()
+	if resp.StatusCode != http.StatusOK {
+		return false
+	}
+	var raw struct {
+		Status string `json:"status"`
+	}
+	if err := json.NewDecoder(resp.Body).Decode(&raw); err != nil {
+		return false
+	}
+	return raw.Status == "behind" || raw.Status == "identical"
 }
 
 func (m *Manager) fetchLatestRelease() (string, string, error) {

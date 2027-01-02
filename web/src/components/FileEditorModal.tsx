@@ -3,13 +3,16 @@ import { api } from "../api";
 
 interface Props {
   file: { path: string; lines: number; content: string };
+  labLabel?: string;
+  labFiles?: string[];
+  onSelectPath?: (path: string) => void;
   onClose: () => void;
   onSaved: (path: string, content: string, lines: number) => void;
   onRecheck?: () => void;
   onToast: (msg: string) => void;
 }
 
-export function FileEditorModal({ file, onClose, onSaved, onRecheck, onToast }: Props) {
+export function FileEditorModal({ file, labLabel, labFiles = [], onSelectPath, onClose, onSaved, onRecheck, onToast }: Props) {
   const [tab, setTab] = useState<"view" | "edit" | "diff">("view");
   const [draft, setDraft] = useState(file.content);
   const [diffText, setDiffText] = useState("");
@@ -18,7 +21,14 @@ export function FileEditorModal({ file, onClose, onSaved, onRecheck, onToast }: 
 
   useEffect(() => {
     setDraft(file.content);
-  }, [file.path, file.content]);
+    setTab("view");
+    setDiffText("");
+    setDiffChanged(false);
+  }, [file.path]);
+
+  useEffect(() => {
+    setDraft(file.content);
+  }, [file.content]);
 
   const loadDiff = async () => {
     setTab("diff");
@@ -51,7 +61,8 @@ export function FileEditorModal({ file, onClose, onSaved, onRecheck, onToast }: 
     <div className="modal-bg" onClick={onClose}>
       <div className="modal" style={{ maxWidth: 880 }} onClick={(e) => e.stopPropagation()}>
         <div className="row" style={{ marginBottom: "0.6rem", flexWrap: "wrap", gap: "0.4rem" }}>
-          <code><strong>{file.path}</strong></code>
+          <strong style={{ fontSize: 13.5 }}>File Inspector{labLabel ? ` · ${labLabel}` : ""}</strong>
+          <code>{file.path}</code>
           <span className="pill">{file.lines} lines</span>
           {dirty && <span className="pill" style={{ color: "#fbbf24" }}>unsaved</span>}
           <div className="spacer" />
@@ -61,6 +72,25 @@ export function FileEditorModal({ file, onClose, onSaved, onRecheck, onToast }: 
           <button className="btn btn-sm" onClick={() => { navigator.clipboard?.writeText(draft); onToast("Copied file contents"); }}>Copy</button>
           <button className="btn btn-sm" onClick={onClose}>Close</button>
         </div>
+
+        {labFiles.length > 1 && onSelectPath && (
+          <div className="row" style={{ flexWrap: "wrap", gap: "0.35rem", marginBottom: "0.6rem" }}>
+            {labFiles.map((fp) => {
+              const label = fp.split("/").pop() || fp;
+              return (
+                <button
+                  key={fp}
+                  className={`btn btn-sm ${fp === file.path ? "btn-primary" : ""}`}
+                  style={{ fontFamily: "monospace", fontSize: 11.5 }}
+                  title={fp}
+                  onClick={() => onSelectPath(fp)}
+                >
+                  {label}
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {tab === "view" && (
           <pre style={{ background: "#070b10", color: "#e6edf3", padding: "0.9rem", borderRadius: 8, overflow: "auto", maxHeight: "65vh", fontSize: 12.5, lineHeight: 1.5 }}>

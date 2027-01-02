@@ -93,15 +93,31 @@ func (sb *Sandbox) cmdDig(c *cmdCtx, args []string) {
 
 func (sb *Sandbox) cmdCurl(c *cmdCtx, args []string) {
 	headOnly := false
+	writeOut := ""
+	outFile := ""
 	url := ""
-	for _, a := range args {
-		if strings.HasPrefix(a, "-") {
+	for i := 0; i < len(args); i++ {
+		a := args[i]
+		switch {
+		case a == "-w" || a == "--write-out":
+			if i+1 < len(args) {
+				writeOut = args[i+1]
+				i++
+			}
+		case strings.HasPrefix(a, "-w="):
+			writeOut = strings.TrimPrefix(a, "-w=")
+		case a == "-o" || a == "--output":
+			if i+1 < len(args) {
+				outFile = args[i+1]
+				i++
+			}
+		case strings.HasPrefix(a, "-o="):
+			outFile = strings.TrimPrefix(a, "-o=")
+		case strings.HasPrefix(a, "-"):
 			if strings.Contains(a, "I") {
 				headOnly = true
 			}
-			continue
-		}
-		if strings.HasPrefix(a, "http://") || strings.HasPrefix(a, "https://") || url == "" {
+		case strings.HasPrefix(a, "http://") || strings.HasPrefix(a, "https://") || url == "":
 			url = a
 		}
 	}
@@ -110,24 +126,32 @@ func (sb *Sandbox) cmdCurl(c *cmdCtx, args []string) {
 		c.exit = 2
 		return
 	}
+	status := 0
+	body := ""
 	if ep, ok := sb.state.HTTPEndpoints[url]; ok {
-		if headOnly {
-			fmt.Fprintf(c.stdout, "HTTP/1.1 %d OK\nServer: nginx/1.24.0\nContent-Type: text/html\n", ep.Status)
-			return
+		status = ep.Status
+		body = ep.Body
+	} else if strings.Contains(url, "localhost") || strings.Contains(url, "127.0.0.1") {
+		status = 200
+		body = "<h1>Welcome to nginx!</h1>\n"
+	} else {
+		if writeOut != "" {
+			fmt.Fprint(c.stdout, strings.ReplaceAll(writeOut, "%{http_code}", "000"))
 		}
-		c.stdout.WriteString(ep.Body)
+		fmt.Fprintf(c.stderr, "curl: (6) Could not resolve host (offline sandbox): %s\n", url)
+		c.exit = 6
 		return
 	}
-	if strings.Contains(url, "localhost") || strings.Contains(url, "127.0.0.1") {
+	if outFile == "" {
 		if headOnly {
-			fmt.Fprintln(c.stdout, "HTTP/1.1 200 OK\nServer: nginx/1.24.0")
-			return
+			fmt.Fprintf(c.stdout, "HTTP/1.1 %d OK\nServer: nginx/1.24.0\nContent-Type: text/html\n", status)
+		} else {
+			c.stdout.WriteString(body)
 		}
-		fmt.Fprintln(c.stdout, "<h1>Welcome to nginx!</h1>")
-		return
 	}
-	fmt.Fprintf(c.stderr, "curl: (6) Could not resolve host (offline sandbox): %s\n", url)
-	c.exit = 6
+	if writeOut != "" {
+		fmt.Fprint(c.stdout, strings.ReplaceAll(writeOut, "%{http_code}", fmt.Sprintf("%d", status)))
+	}
 }
 
 func (sb *Sandbox) cmdUFW(c *cmdCtx, args []string) {

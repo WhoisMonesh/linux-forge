@@ -27,7 +27,10 @@ var (
 	ErrAlreadyRunning = errors.New("a session is already running")
 	ErrNotRunning     = errors.New("no session is currently running")
 	ErrHelpLocked     = errors.New("hints, solutions, and live checks are only available in training mode")
+	ErrExpired        = errors.New("session time has expired")
 )
+
+const FocusGapCap = 90 * time.Second
 
 type Session struct {
 	Status      State                        `json:"state"`
@@ -173,6 +176,9 @@ func (m *Manager) Focus(qid string) error {
 		return ErrNotRunning
 	}
 	now := m.now().UTC()
+	if m.cur.Expired(now) {
+		return ErrExpired
+	}
 	m.flushLocked(now)
 	m.cur.ActiveQID = qid
 	m.cur.ActiveSince = now
@@ -183,7 +189,11 @@ func (m *Manager) flushLocked(now time.Time) {
 	if m.cur.ActiveQID == "" || m.cur.ActiveSince.IsZero() {
 		return
 	}
-	if secs := int(now.Sub(m.cur.ActiveSince).Seconds()); secs > 0 {
+	gap := now.Sub(m.cur.ActiveSince)
+	if gap > FocusGapCap {
+		gap = FocusGapCap
+	}
+	if secs := int(gap.Seconds()); secs > 0 {
 		if m.cur.TimeSpent == nil {
 			m.cur.TimeSpent = map[string]int{}
 		}
@@ -197,6 +207,9 @@ func (m *Manager) Answer(qid string, selected []int) error {
 	defer m.mu.Unlock()
 	if m.cur.Status != StateRunning {
 		return ErrNotRunning
+	}
+	if m.cur.Expired(m.now().UTC()) {
+		return ErrExpired
 	}
 	if m.cur.Answers == nil {
 		m.cur.Answers = map[string][]int{}

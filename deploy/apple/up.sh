@@ -13,7 +13,7 @@ fi
 
 IMAGE_TAG="linux-forge/lab-node:latest"
 CONTAINER_NAME="linux-forge-lab-node"
-VERSION="$(cat VERSION 2>/dev/null || echo '0.5.0')"
+VERSION="$(cat VERSION 2>/dev/null || echo '0.7.1')"
 COMMIT="$(git rev-parse --short HEAD 2>/dev/null || echo 'dev')"
 BUILT_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 

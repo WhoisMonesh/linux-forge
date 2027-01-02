@@ -84,13 +84,25 @@ ART
 
   # 2. Clean ALL linux-forge Docker resources (compose stacks, containers, volumes, networks, images)
   if command -v docker >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
+    COMPOSE_CMD=""
+    if docker compose version >/dev/null 2>&1; then
+      COMPOSE_CMD="docker compose"
+    elif command -v docker-compose >/dev/null 2>&1; then
+      COMPOSE_CMD="docker-compose"
+    fi
     step "Removing linux-forge Docker containers, volumes, networks & images"
-    if [ -f "$INSTALL_DIR/deploy/linux/compose.yaml" ]; then
-      run docker compose -f "$INSTALL_DIR/deploy/linux/compose.yaml" down -v --remove-orphans </dev/null || true
-    fi
-    if [ -f "$INSTALL_DIR/deploy/k3s/compose.yaml" ]; then
-      run docker compose -f "$INSTALL_DIR/deploy/k3s/compose.yaml" down -v --remove-orphans </dev/null || true
-    fi
+    for cfg in \
+      "$INSTALL_DIR/deploy/linux/compose.yaml" \
+      "$INSTALL_DIR/deploy/k3s/compose.yaml" \
+      "$INSTALL_DIR/deploy/topology/docker-compose.yml"; do
+      if [ -f "$cfg" ] && [ -n "$COMPOSE_CMD" ]; then
+        run $COMPOSE_CMD -f "$cfg" down -v --remove-orphans </dev/null || true
+      fi
+    done
+    # Remove linux-forge://update OS protocol handler if registered
+    [ -d "$HOME/Applications/linux-forge Updater.app" ] && run rm -rf "$HOME/Applications/linux-forge Updater.app" || true
+    [ -f "$HOME/.local/share/applications/linux-forge-updater.desktop" ] && run rm -f "$HOME/.local/share/applications/linux-forge-updater.desktop" || true
+    [ -f "$HOME/.local/share/linux-forge-open-updater.sh" ] && run rm -f "$HOME/.local/share/linux-forge-open-updater.sh" || true
     if [ "$DRY_RUN" -eq 1 ]; then
       printf "  %b[dry-run]%b docker rm -f / volume rm / network rm / rmi for label=com.linux-forge.managed=true and name=linux-forge*\n" "${YELLOW}" "${RESET}"
     else

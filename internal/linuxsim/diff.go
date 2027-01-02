@@ -80,7 +80,7 @@ type ChangedFileSummary struct {
 	Removed int    `json:"removed"`
 }
 
-// ChangedFiles lists all staged lab files whose content differs from baseline.
+// ChangedFiles lists all staged lab files modified or newly created relative to baseline.
 func (sb *Sandbox) ChangedFiles() []ChangedFileSummary {
 	sb.mu.Lock()
 	base := make(map[string]string, len(sb.baseline))
@@ -89,7 +89,9 @@ func (sb *Sandbox) ChangedFiles() []ChangedFileSummary {
 	}
 	sb.mu.Unlock()
 	out := []ChangedFileSummary{}
+	seen := map[string]bool{}
 	for p, orig := range base {
+		seen[p] = true
 		cur, err := sb.ReadFile(p)
 		if err != nil || cur == orig {
 			continue
@@ -115,6 +117,17 @@ func (sb *Sandbox) ChangedFiles() []ChangedFileSummary {
 			}
 		}
 		out = append(out, ChangedFileSummary{Path: p, Added: added, Removed: removed})
+	}
+	// Include newly created files not present in initial baseline.
+	for _, fi := range sb.ListLabFiles() {
+		if seen[fi.Path] {
+			continue
+		}
+		raw, err := sb.ReadFile(fi.Path)
+		if err != nil {
+			continue
+		}
+		out = append(out, ChangedFileSummary{Path: fi.Path, Added: len(splitLines(raw)), Removed: 0})
 	}
 	return out
 }

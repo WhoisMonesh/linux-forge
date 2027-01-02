@@ -27,7 +27,7 @@ detect_runtime() {
 
 build_server() {
   local ver commit chan built_at ldflags
-  ver="$(cat VERSION 2>/dev/null || echo '0.5.0')"
+  ver="$(cat VERSION 2>/dev/null || echo '0.7.1')"
   commit="$(git rev-parse --short HEAD 2>/dev/null || echo 'dev')"
   chan="${LF_CHANNEL:-$(git rev-parse --abbrev-ref HEAD 2>/dev/null || echo 'main')}"
   built_at="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -91,7 +91,7 @@ case "$cmd" in
   doctor)
     echo "linux-forge prerequisite & runtime check"
     echo "────────────────────────────────────────"
-    printf "  %-14s : %s\n" "version" "$(cat VERSION 2>/dev/null || echo '0.5.0') ($(git rev-parse --short HEAD 2>/dev/null || echo 'dev'))"
+    printf "  %-14s : %s\n" "version" "$(cat VERSION 2>/dev/null || echo '0.7.1') ($(git rev-parse --short HEAD 2>/dev/null || echo 'dev'))"
     printf "  %-14s : %s\n" "os/arch" "$(uname -s)/$(uname -m)"
     chk() {
       local label="$1" req="$2" cmd_out="$3"
@@ -140,7 +140,7 @@ case "$cmd" in
   build)
     build_server
     (cd web && VITE_BASE=/ npm run build)
-    echo "Built bin/lf-server (v$(cat VERSION 2>/dev/null || echo '0.5.0')) and web/dist"
+    echo "Built bin/lf-server (v$(cat VERSION 2>/dev/null || echo '0.7.1')) and web/dist"
     ;;
   up|dev)
     copy_extra_ca
@@ -160,7 +160,7 @@ case "$cmd" in
       rt="$(detect_runtime)"
       echo "Starting linux-forge (--profile=${PROFILE}, detected=${rt}) at http://localhost:${PORT} ..."
       if [ "$rt" = "orbstack" ] || [ "$rt" = "docker" ]; then
-        LF_VERSION="$(cat VERSION 2>/dev/null || echo '0.5.0')" LF_COMMIT="$(git rev-parse --short HEAD 2>/dev/null || echo 'dev')" \
+        LF_VERSION="$(cat VERSION 2>/dev/null || echo '0.7.1')" LF_COMMIT="$(git rev-parse --short HEAD 2>/dev/null || echo 'dev')" \
           docker compose -f deploy/linux/compose.yaml up -d --build
       elif [ "$rt" = "podman" ]; then
         podman compose -f deploy/linux/compose.yaml up -d --build 2>/dev/null || podman-compose -f deploy/linux/compose.yaml up -d --build
@@ -195,7 +195,7 @@ case "$cmd" in
     elif [ "$PROFILE" = "lite" ] || [ "$PROFILE" = "docker" ] || [ "$PROFILE" = "full" ]; then
       docker compose -f deploy/linux/compose.yaml up -d --build || true
     fi
-    echo "✓ Updated to v$(cat VERSION 2>/dev/null || echo '0.5.0') ($(git rev-parse --short HEAD))."
+    echo "✓ Updated to v$(cat VERSION 2>/dev/null || echo '0.7.1') ($(git rev-parse --short HEAD))."
     ;;
   docker-up)
     copy_extra_ca

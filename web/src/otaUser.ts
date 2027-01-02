@@ -25,6 +25,9 @@ export function updateKeyOf(st: UpdateStatus): string {
 
 export function shouldAutoPopupForUser(st: UpdateStatus): boolean {
   if (!st.updateAvailable) return false;
+  if ((st.channel === "main" || st.channel === "stable") && st.updateReason === "commit" && !isNewerSemver(st.latestVersion || st.version, st.version)) {
+    return false;
+  }
   const key = updateKeyOf(st);
   if (localStorage.getItem(SKIPPED_KEY) === key) return false;
   const snoozeUntil = Number(localStorage.getItem(SNOOZE_KEY) || "0");

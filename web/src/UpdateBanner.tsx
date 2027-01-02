@@ -24,9 +24,9 @@ export function UpdateBanner() {
       } catch {
         st = null;
       }
-      // Fallback: check latest GitHub Release directly from the user's browser
-      // so outdated binaries/instances always prompt each user individually.
-      if (!st || !st.updateAvailable) {
+      // Fallback: check latest GitHub Release directly from the user's browser only when
+      // the server endpoint is unreachable (prevents redundant unauthenticated 403s).
+      if (!st) {
         const rel = await checkLatestReleaseFallback();
         if (rel) st = rel;
       }

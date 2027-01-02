@@ -8,7 +8,7 @@ services:
       context: .
       dockerfile: Dockerfile
       args:
-        LF_VERSION: "${LF_VERSION:-0.5.0}"
+        LF_VERSION: "${LF_VERSION:-0.7.1}"
         LF_COMMIT: "${LF_COMMIT:-dev}"
         LF_CHANNEL: "${LF_CHANNEL:-main}"
         LF_BUILT_AT: "${LF_BUILT_AT:-}"

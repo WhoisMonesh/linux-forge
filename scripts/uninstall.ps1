@@ -44,9 +44,26 @@ if (Get-Command docker -ErrorAction SilentlyContinue) {
   docker info *> $null
   if ($LASTEXITCODE -eq 0) {
     Write-Host "==> Removing linux-forge Docker containers, volumes, networks & images" -ForegroundColor Cyan
-    $cfg = Join-Path $InstallDir "deploy\linux\compose.yaml"
-    if (Test-Path $cfg) {
-      Invoke-Step "docker compose down -v" { docker compose -f $cfg down -v --remove-orphans 2>$null }
+    $composeExe = $null
+    $composePrefix = @()
+    docker compose version *> $null
+    if ($LASTEXITCODE -eq 0) {
+      $composeExe = "docker"
+      $composePrefix = @("compose")
+    } elseif (Get-Command docker-compose -ErrorAction SilentlyContinue) {
+      $composeExe = "docker-compose"
+      $composePrefix = @()
+    }
+    foreach ($rel in @("deploy\linux\compose.yaml", "deploy\k3s\compose.yaml", "deploy\topology\docker-compose.yml")) {
+      $cfg = Join-Path $InstallDir $rel
+      if ((Test-Path $cfg) -and $composeExe) {
+        $label = ("$composeExe $($composePrefix -join ' ') -f $cfg down -v --remove-orphans").Trim()
+        Invoke-Step $label { & $composeExe @composePrefix -f $cfg down -v --remove-orphans 2>$null }
+      }
+    }
+    $protoRoot = "HKCU:\Software\Classes\linux-forge"
+    if (Test-Path $protoRoot) {
+      Invoke-Step "Remove-Item -Recurse -Force $protoRoot" { Remove-Item -Recurse -Force $protoRoot }
     }
     Invoke-Step "Remove linux-forge Docker containers/volumes/networks/images" {
       docker ps -aq --filter "label=com.linux-forge.managed=true" | ForEach-Object { docker rm -f $_ 2>$null }

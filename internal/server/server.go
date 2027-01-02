@@ -35,17 +35,20 @@ type Config struct {
 }
 
 type Server struct {
-	mu          sync.RWMutex
-	cfg         Config
-	startedAt   time.Time
-	banks       map[string]*bank.Bank
-	order       []string
-	sessions    *session.Manager
-	history     *history.Store
-	sandbox     *linuxsim.Sandbox
-	updater     *updater.Manager
-	lastResults *grader.Results
-	mux         *http.ServeMux
+	mu              sync.RWMutex
+	cfg             Config
+	startedAt       time.Time
+	banks           map[string]*bank.Bank
+	order           []string
+	sessions        *session.Manager
+	history         *history.Store
+	sandbox         *linuxsim.Sandbox
+	updater         *updater.Manager
+	lastResults     *grader.Results
+	labMu           sync.Mutex
+	activeSeededQID string
+	savedQResults   map[string]grader.QuestionResult
+	mux             *http.ServeMux
 }
 
 func New(cfg Config) (*Server, error) {
@@ -75,12 +78,13 @@ func New(cfg Config) (*Server, error) {
 		return nil, err
 	}
 	s := &Server{
-		cfg:       cfg,
-		startedAt: time.Now(),
-		banks:     map[string]*bank.Bank{},
-		sessions:  sm,
-		history:   hs,
-		sandbox:   sb,
+		cfg:           cfg,
+		startedAt:     time.Now(),
+		banks:         map[string]*bank.Bank{},
+		sessions:      sm,
+		history:       hs,
+		sandbox:       sb,
+		savedQResults: map[string]grader.QuestionResult{},
 		updater: updater.New(updater.Config{
 			Repo:    "WhoisMonesh/linux-forge",
 			Branch:  cfg.Channel,
@@ -171,6 +175,8 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("POST /api/update/apply", s.handleUpdateApply)
 	s.mux.HandleFunc("POST /api/update/reload-banks", s.handleUpdateReloadBanks)
 	s.mux.HandleFunc("POST /api/update/dismiss", s.handleUpdateDismiss)
+	s.mux.HandleFunc("GET /api/issues/status", s.handleIssuesStatus)
+	s.mux.HandleFunc("POST /api/issues/report", s.handleIssuesReport)
 	s.mux.HandleFunc("GET /api/reference", s.handleReference)
 	s.mux.HandleFunc("GET /api/guides", s.handleGuides)
 	sandboxWS := linuxsim.WSHandler(func() (*linuxsim.Sandbox, string) {
@@ -334,6 +340,100 @@ func (s *Server) handleGetSession(w http.ResponseWriter, _ *http.Request) {
 	writeJSON(w, http.StatusOK, out)
 }
 
+func (s *Server) seedSingleLabLocked(b *bank.Bank, qid string, pm map[string]string) (string, int) {
+	_ = s.sandbox.Reset(b.Environment.Hostname)
+	stderr := ""
+	code := 0
+	if script, has, err := b.ReadSetupScript(qid, pm); err == nil && has {
+		_, stderr, code = s.sandbox.RunAsRoot(script)
+	}
+	s.sandbox.SnapshotBaseline()
+	s.activeSeededQID = qid
+	return stderr, code
+}
+
+func sameParamsMap(a, b map[string]map[string]string) bool {
+	if len(a) != len(b) || len(a) == 0 {
+		return false
+	}
+	for qid, pa := range a {
+		pb, ok := b[qid]
+		if !ok || len(pa) != len(pb) {
+			return false
+		}
+		for k, v := range pa {
+			if pb[k] != v {
+				return false
+			}
+		}
+	}
+	return true
+}
+
+func (s *Server) mergeSavedResults(b *bank.Bank, res *grader.Results) *grader.Results {
+	if res == nil || b == nil || b.ExamType != bank.TypeHandsOn {
+		return res
+	}
+	s.labMu.Lock()
+	active := s.activeSeededQID
+	saved := make(map[string]grader.QuestionResult, len(s.savedQResults))
+	for k, v := range s.savedQResults {
+		saved[k] = v
+	}
+	s.labMu.Unlock()
+	if len(saved) == 0 {
+		return res
+	}
+	domMap := map[string]grader.DomainResult{}
+	for _, d := range res.Domains {
+		d.Earned = 0
+		d.Total = 0
+		d.QuestionCount = 0
+		domMap[d.Domain] = d
+	}
+	earned, total := 0, 0
+	for i := range res.Questions {
+		qid := res.Questions[i].ID
+		if qid != active {
+			if prev, ok := saved[qid]; ok {
+				res.Questions[i] = prev
+			}
+		}
+		q := res.Questions[i]
+		earned += q.Earned
+		total += q.Total
+		d := domMap[q.Domain]
+		d.Domain = q.Domain
+		d.Earned += q.Earned
+		d.Total += q.Total
+		d.QuestionCount++
+		domMap[q.Domain] = d
+	}
+	var wSum, wScore float64
+	for i := range res.Domains {
+		d := domMap[res.Domains[i].Domain]
+		res.Domains[i] = d
+		if d.Total > 0 {
+			wt := d.WeightPct
+			if wt <= 0 {
+				wt = 1
+			}
+			wSum += wt
+			wScore += wt * (float64(d.Earned) / float64(d.Total))
+		}
+	}
+	res.Earned = earned
+	res.Total = total
+	if total > 0 {
+		res.PointsPercent = (earned * 100) / total
+	}
+	if wSum > 0 {
+		res.Percent = int(wScore*100/wSum + 0.5)
+	}
+	res.Passed = res.Percent >= res.PassingScore
+	return res
+}
+
 func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 	var req struct {
 		BankID      string   `json:"bankId"`
@@ -373,12 +473,23 @@ func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 			writeErr(w, http.StatusBadRequest, "no valid questionIds found")
 			return
 		}
+		var prevParams map[string]map[string]string
+		if req.RetryOfSeed != "" {
+			prevParams = map[string]map[string]string{}
+			for _, q := range picked {
+				prevParams[q.ID] = bank.ResolveParams(req.RetryOfSeed, q)
+			}
+		}
 		for attempt := 0; attempt < 8; attempt++ {
 			candSeed := req.Seed
 			if attempt > 0 || candSeed == "" || (req.RetryOfSeed != "" && candSeed == req.RetryOfSeed) {
 				_, candSeed = draw.Select(b, draw.Options{Length: 1})
 			}
-			if req.RetryOfSeed == "" || candSeed != req.RetryOfSeed {
+			candParams := map[string]map[string]string{}
+			for _, q := range picked {
+				candParams[q.ID] = bank.ResolveParams(candSeed, q)
+			}
+			if req.RetryOfSeed == "" || (candSeed != req.RetryOfSeed && !sameParamsMap(candParams, prevParams)) {
 				seed = candSeed
 				break
 			}
@@ -408,16 +519,7 @@ func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 	case session.ModeExam:
 		dur = b.Duration
 	}
-	// Reset sandbox and run each task's setup.sh for hands-on tracks
-	if b.ExamType == bank.TypeHandsOn {
-		_ = s.sandbox.Reset(b.Environment.Hostname)
-		for _, qid := range qids {
-			if script, has, err := b.ReadSetupScript(qid, params[qid]); err == nil && has {
-				s.sandbox.RunAsRoot(script)
-			}
-		}
-		s.sandbox.SnapshotBaseline()
-	}
+	// Start session BEFORE mutating the sandbox so ErrAlreadyRunning never wipes an active lab.
 	snap, err := s.sessions.Start(session.StartParams{
 		BankID:      b.ID,
 		BankTitle:   b.Title,
@@ -434,6 +536,14 @@ func (s *Server) handleStart(w http.ResponseWriter, r *http.Request) {
 		writeErr(w, http.StatusConflict, err.Error())
 		return
 	}
+	// Strict single-lab isolation: reset sandbox and seed ONLY the first active lab.
+	s.labMu.Lock()
+	s.savedQResults = map[string]grader.QuestionResult{}
+	s.activeSeededQID = ""
+	if b.ExamType == bank.TypeHandsOn && len(qids) > 0 {
+		s.seedSingleLabLocked(b, qids[0], params[qids[0]])
+	}
+	s.labMu.Unlock()
 	s.mu.Lock()
 	s.lastResults = nil
 	s.mu.Unlock()
@@ -503,7 +613,7 @@ func (s *Server) handleHint(w http.ResponseWriter, r *http.Request) {
 
 func (s *Server) handleSolution(w http.ResponseWriter, r *http.Request) {
 	snap := s.sessions.Snapshot()
-	if !snap.HelpAllowed() {
+	if !snap.HelpAllowed() && snap.Status != session.StateEnded {
 		writeErr(w, http.StatusForbidden, session.ErrHelpLocked.Error())
 		return
 	}
@@ -540,8 +650,31 @@ func (s *Server) handleFocus(w http.ResponseWriter, r *http.Request) {
 		writeErr(w, http.StatusBadRequest, "invalid JSON")
 		return
 	}
-	_ = s.sessions.Focus(req.QID)
-	writeJSON(w, http.StatusOK, map[string]any{"ok": true})
+	if err := s.sessions.Focus(req.QID); err != nil {
+		writeErr(w, http.StatusConflict, err.Error())
+		return
+	}
+	snap := s.sessions.Snapshot()
+	if b, ok := s.banks[snap.BankID]; ok && b.ExamType == bank.TypeHandsOn && slices.Contains(snap.QuestionIDs, req.QID) {
+		s.labMu.Lock()
+		prev := s.activeSeededQID
+		if prev != req.QID {
+			if prev != "" && slices.Contains(snap.QuestionIDs, prev) {
+				gctx, gcancel := context.WithTimeout(r.Context(), 15*time.Second)
+				gres := grader.Grade(gctx, b, []string{prev}, grader.Options{
+					Workers: 1, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
+					Mode: string(snap.Mode), Seed: snap.Seed,
+				})
+				gcancel()
+				if len(gres.Questions) > 0 {
+					s.savedQResults[prev] = gres.Questions[0]
+				}
+			}
+			s.seedSingleLabLocked(b, req.QID, snap.Params[req.QID])
+		}
+		s.labMu.Unlock()
+	}
+	writeJSON(w, http.StatusOK, map[string]any{"ok": true, "activeQid": req.QID})
 }
 
 func (s *Server) handleCheckOne(w http.ResponseWriter, r *http.Request) {
@@ -552,7 +685,9 @@ func (s *Server) handleCheckOne(w http.ResponseWriter, r *http.Request) {
 	}
 	qid := r.PathValue("id")
 	b := s.banks[snap.BankID]
-	res := grader.Grade(context.Background(), b, []string{qid}, grader.Options{
+	ctx, cancel := context.WithTimeout(r.Context(), 30*time.Second)
+	defer cancel()
+	res := grader.Grade(ctx, b, []string{qid}, grader.Options{
 		Workers: 1, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
 		Mode: string(snap.Mode), Seed: snap.Seed,
 	})
@@ -560,20 +695,26 @@ func (s *Server) handleCheckOne(w http.ResponseWriter, r *http.Request) {
 		writeErr(w, http.StatusNotFound, "question not found")
 		return
 	}
+	s.labMu.Lock()
+	s.savedQResults[qid] = res.Questions[0]
+	s.labMu.Unlock()
 	writeJSON(w, http.StatusOK, res.Questions[0])
 }
 
-func (s *Server) handleCheckAll(w http.ResponseWriter, _ *http.Request) {
+func (s *Server) handleCheckAll(w http.ResponseWriter, r *http.Request) {
 	snap := s.sessions.Snapshot()
 	if !snap.HelpAllowed() {
 		writeErr(w, http.StatusForbidden, session.ErrHelpLocked.Error())
 		return
 	}
 	b := s.banks[snap.BankID]
-	res := grader.Grade(context.Background(), b, snap.QuestionIDs, grader.Options{
+	ctx, cancel := context.WithTimeout(r.Context(), 90*time.Second)
+	defer cancel()
+	res := grader.Grade(ctx, b, snap.QuestionIDs, grader.Options{
 		Workers: s.cfg.GradeWorkers, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
 		Mode: string(snap.Mode), Seed: snap.Seed,
 	})
+	res = s.mergeSavedResults(b, res)
 	writeJSON(w, http.StatusOK, res)
 }
 
@@ -585,17 +726,18 @@ func (s *Server) handleResetOne(w http.ResponseWriter, r *http.Request) {
 	}
 	qid := r.PathValue("id")
 	b := s.banks[snap.BankID]
-	if script, has, err := b.ReadSetupScript(qid, snap.Params[qid]); err == nil && has {
-		before := s.sandbox.SnapshotCurrentMap()
-		_, errOut, code := s.sandbox.RunAsRoot(script)
-		s.sandbox.RefreshBaselineAfterReset(before)
-		writeJSON(w, http.StatusOK, map[string]any{"ok": code == 0, "stderr": errOut})
+	if !slices.Contains(snap.QuestionIDs, qid) {
+		writeErr(w, http.StatusNotFound, "question not in session")
 		return
 	}
-	writeJSON(w, http.StatusOK, map[string]any{"ok": true})
+	s.labMu.Lock()
+	delete(s.savedQResults, qid)
+	errOut, code := s.seedSingleLabLocked(b, qid, snap.Params[qid])
+	s.labMu.Unlock()
+	writeJSON(w, http.StatusOK, map[string]any{"ok": code == 0, "stderr": errOut})
 }
 
-func (s *Server) handleEnd(w http.ResponseWriter, _ *http.Request) {
+func (s *Server) handleEnd(w http.ResponseWriter, r *http.Request) {
 	snap, err := s.sessions.End()
 	if err != nil {
 		writeErr(w, http.StatusConflict, err.Error())
@@ -603,10 +745,13 @@ func (s *Server) handleEnd(w http.ResponseWriter, _ *http.Request) {
 	}
 	b := s.banks[snap.BankID]
 	elapsed := int(snap.EndedAt.Sub(snap.StartedAt).Seconds())
-	res := grader.Grade(context.Background(), b, snap.QuestionIDs, grader.Options{
+	ctx, cancel := context.WithTimeout(r.Context(), 90*time.Second)
+	defer cancel()
+	res := grader.Grade(ctx, b, snap.QuestionIDs, grader.Options{
 		Workers: s.cfg.GradeWorkers, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
 		Mode: string(snap.Mode), Seed: snap.Seed, DurationSec: int(snap.Duration.Seconds()), ElapsedSec: elapsed,
 	})
+	res = s.mergeSavedResults(b, res)
 	var domScores []history.DomainScore
 	for _, d := range res.Domains {
 		domScores = append(domScores, history.DomainScore{Domain: d.Domain, Earned: d.Earned, Total: d.Total})
@@ -644,6 +789,12 @@ func (s *Server) handleResults(w http.ResponseWriter, _ *http.Request) {
 
 func (s *Server) handleReset(w http.ResponseWriter, _ *http.Request) {
 	_ = s.sessions.Reset()
+	s.labMu.Lock()
+	s.activeSeededQID = ""
+	s.savedQResults = map[string]grader.QuestionResult{}
+	_ = s.sandbox.Reset("srv-prod-01")
+	s.sandbox.SnapshotBaseline()
+	s.labMu.Unlock()
 	s.mu.Lock()
 	s.lastResults = nil
 	s.mu.Unlock()
