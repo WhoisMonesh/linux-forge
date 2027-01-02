@@ -2,6 +2,34 @@
 
 All notable changes to **linux-forge** are documented in this file.
 
+## v0.8.0 (2027-01-02)
+
+### Highlights
+- **Single-Lab Isolation & Core Engine Fixes:**
+  - Strict single-lab isolation across all 30 hands-on banks (`labMu`, `activeSeededQID`, `savedQResults`, `mergeSavedResults`): `handleStart` seeds only the first lab, `handleFocus` grades the leaving lab and resets cleanly before seeding the next lab, and `handleResetOne` / `handleReset` wipe stale `.data/sandbox` state cleanly.
+  - Fixed `handleStart` wiping the active sandbox before checking `ErrAlreadyRunning`.
+  - `ChangedFiles()` now tracks **newly created files** alongside modified baseline files; `cmdCurl` honors `-o` / `-w '%{http_code}'` in both Go `linuxsim` and browser WASM `wasmRuntime.ts`.
+  - Added `FocusGapCap = 90s`, expired-session guards on `Focus`/`Answer`, `StateEnded` solution unlock, `sameParamsMap` retry uniqueness, and the `"set"` shell builtin in both Go `linuxsim` and browser `wasmRuntime.ts` (so all `set -euo pipefail` scripts run cleanly).
+- **100% Pre-Staged Hands-On Labs (`7,102 / 7,102`):**
+  - Added idempotent `setup.sh` scripts for all **229** missing hands-on labs (`devops-sre`: 80, `infra-sysadmin`: 68, `foundations-root`: 56, `security-hardening`: 25).
+  - Enforced `setup.sh` existence in `scripts/validate_banks.py` so every future PR maintains 100% pre-staging.
+- **Unified WASM Browser Mode + Real Container Profile Routing:**
+  - Merged the pure-browser WASM engine (`cmd/lf-wasm`, `wasmBridge.ts`, `wasmRuntime.ts`, `otaWasm.ts`, `nightly-pages.yml`) cleanly into `main`.
+  - Fixed `otaWasm.ts` self-update guard and `ReportIssueModal.tsx` WASM compatibility.
+  - Routed `docker`, `lite`, `apple`, and `full` profiles to `serveContainerWS` when `linux-forge-lab-node` is running, exposed `containerActive` / `containerEngine` in `/api/info`, and added a clear runtime badge in the UI (`Real Linux (<engine>)` / `Browser WASM` / `sandbox: ready`).
+- **Scoped File Inspector & Always-Visible GitHub Issue Reporting:**
+  - Added `internal/server/issues.go` (`GET /api/issues/status`, `POST /api/issues/report`) and `ReportIssueModal.tsx` (replacing `+ Create Lab`).
+  - Placed **`⚑ Report Issue`** in the top `q-strip` bar above every hands-on lab and MCQ (both training and exam modes) and added Flag to MCQ `q-strip`.
+  - Upgraded `FileEditorModal.tsx` to a multi-file scoped switcher showing strictly the active lab's files (expanded path detection, resets tab/diff on file switch), scoped the `Δ N changed` modal, fixed the `api.focus` race, paused-timer countdown bug, and `Escape` closing all modals.
+- **Cross-OS Stable Updater, `lf` CLI & Scripts:**
+  - `stable`/`main` now notifies **only** on newer semver releases (no more commit-SHA popup spam on CI/docs commits); added `2m` `CacheTTL`, CDN lag guard, `LF_*` env stripping on `Exec`, and `LF_UPDATE_DISABLED`.
+  - Added `colima` detection/auto-start, `compose_cmd()` (`docker-compose` / `podman-compose` fallback), tag-safe `lf update` with `validate_banks.py` rollback, `scripts/register-protocol.sh` (`linux-forge://update`), `lf setup-updater`, `lf status`, and `lf logs`.
+  - Fixed `uninstall.sh` / `uninstall.ps1` to tear down `deploy/topology/docker-compose.yml` (now labeled `com.linux-forge.managed=true`) and remove registered protocol handlers.
+- **GitHub PR Protection, Auto-Sync & CI Hardening:**
+  - Added `.github/CODEOWNERS`, `.github/PULL_REQUEST_TEMPLATE.md`, `.github/ISSUE_TEMPLATE/lab_bug.md`, and `.github/workflows/sync-dev.yml` (with `workflow_run` trigger on `nightly-pages.yml`).
+  - Hardened `ci.yml` (`permissions: contents: read`, `pull_request: [main, master, dev]`, `npx tsc --noEmit`, Go WASM compile check).
+  - Enabled `main` branch protection, `dev` ruleset `#31080001`, and `all_external_contributors` fork PR approval.
+
 ## v0.7.1 (2026-12-30)
 
 ### Fixed & Improved

@@ -102,6 +102,8 @@ def main() -> int:
                     stxt = sp.read_text()
                     if not stxt.strip():
                         errs.append(f"{full_id}: empty runtime/setup.sh")
+                else:
+                    errs.append(f"{full_id}: missing runtime/setup.sh")
 
                 cfile = bdir / "private" / qid / "checks.json"
                 if not cfile.exists():

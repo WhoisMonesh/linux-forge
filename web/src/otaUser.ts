@@ -60,7 +60,7 @@ export async function checkLatestReleaseFallback(): Promise<UpdateStatus | null>
     });
     if (!res.ok) return null;
     const data = await res.json();
-    const curVer = typeof __LF_VERSION__ !== "undefined" ? __LF_VERSION__ : "0.7.1";
+    const curVer = typeof __LF_VERSION__ !== "undefined" ? __LF_VERSION__ : "0.8.0";
     const curCommit = typeof __LF_COMMIT__ !== "undefined" ? __LF_COMMIT__ : "dev";
     const latestVer = String(data.tag_name || "").replace(/^v/, "");
     if (!latestVer || !isNewerSemver(latestVer, curVer)) return null;

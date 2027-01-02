@@ -38,6 +38,8 @@ jobs:
         run: go test -count=1 ./...
       - name: Build lf-server binary
         run: go build -o bin/lf-server ./cmd/lf-server
+      - name: Compile browser WASM engine
+        run: GOOS=js GOARCH=wasm go build -trimpath -o /tmp/lf-engine.wasm ./cmd/lf-wasm
       - name: Smoke-check live HTTP API
         run: python3 scripts/smoke_check.py
 

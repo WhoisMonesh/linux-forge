@@ -168,7 +168,7 @@ export function App() {
   const [screen, setScreen] = useState<Screen>("tracks");
   const [theme, setTheme] = useState<"dark" | "light">(() => (localStorage.getItem("lf.theme") as "dark" | "light") || "dark");
   const [banks, setBanks] = useState<BankSummary[]>([]);
-  const [info, setInfo] = useState<{ totalTracks: number; totalTasks: number; profile: string; runtimes?: string[]; uptimeSec?: number } | null>(null);
+  const [info, setInfo] = useState<{ totalTracks: number; totalTasks: number; profile: string; runtimes?: string[]; containerActive?: boolean; containerEngine?: string; uptimeSec?: number } | null>(null);
   const [recs, setRecs] = useState<Recommendation[]>([]);
   const [labFiles, setLabFiles] = useState<LabFileInfo[]>([]);
   const [auditLog, setAuditLog] = useState<AuditEntry[]>([]);
@@ -1408,8 +1408,13 @@ export function App() {
         </div>
         <div className="row">
           <button className="btn btn-sm btn-ghost" onClick={() => { setPaletteOpen(true); setPaletteQuery(""); }} title="Command Palette (Cmd/Ctrl+K)">⌘K Jump</button>
-          <span className="pill pill-green" title={`Active profile: ${info?.profile || "sandbox"} | Detected runtimes: ${(info?.runtimes || []).join(", ") || "none"} | Uptime: ${info?.uptimeSec || 0}s`}>
-            <span className="pulse-dot" /> {info?.profile || "sandbox"}: ready{info?.runtimes?.length ? ` (+${info.runtimes.join("/")})` : ""}
+          <span className="pill pill-green" title={`Active profile: ${info?.profile || "sandbox"} | Container: ${info?.containerActive ? `${info.containerEngine} (linux-forge-lab-node)` : "inactive"} | Detected runtimes: ${(info?.runtimes || []).join(", ") || "none"} | Uptime: ${info?.uptimeSec || 0}s`}>
+            <span className="pulse-dot" />{" "}
+            {info?.profile === "wasm"
+              ? "Browser WASM"
+              : info?.containerActive
+                ? `Real Linux (${info.containerEngine || "docker"})`
+                : `${info?.profile || "sandbox"}: ready${info?.runtimes?.length ? ` (+${info.runtimes.join("/")})` : ""}`}
           </span>
           <button className="btn btn-sm btn-ghost" onClick={() => setSettingsOpen(true)} title="Customize Settings">⚙ Settings</button>
           <button className="btn btn-sm btn-ghost" onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}>

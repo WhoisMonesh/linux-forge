@@ -412,6 +412,7 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
     case "clear":
       return finish(true);
     case "true":
+    case "set":
       return finish();
     case "false":
       exitCode = 1;
@@ -1228,13 +1229,29 @@ function execSingle(st: VState, rawLine: string, stdin = ""): { stdout: string; 
     }
     case "curl": {
       const headOnly = args.includes("-I") || args.includes("--head");
-      const url = args.find((a) => a.startsWith("http://") || a.startsWith("https://")) || args.find((a) => !a.startsWith("-")) || "";
+      let writeOut = "";
+      let outFile = "";
+      let url = "";
+      for (let i = 0; i < args.length; i++) {
+        const a = args[i];
+        if ((a === "-w" || a === "--write-out") && i + 1 < args.length) { writeOut = args[++i]; continue; }
+        if (a.startsWith("-w=")) { writeOut = a.slice(3); continue; }
+        if ((a === "-o" || a === "--output") && i + 1 < args.length) { outFile = args[++i]; continue; }
+        if (a.startsWith("-o=")) { outFile = a.slice(3); continue; }
+        if (a.startsWith("-")) continue;
+        if (a.startsWith("http://") || a.startsWith("https://") || !url) url = a;
+      }
       if (!url) { stderr = "curl: try 'curl --help' for more information\n"; exitCode = 2; return finish(); }
       const isLocal = url.includes("localhost") || url.includes("127.0.0.1") || url.includes(".internal");
-      const body = isLocal ? "<!doctype html><html><body><h1>linux-forge OK</h1></body></html>\n" : `[WASM preview] External fetch disabled in browser sandbox for ${url}\n`;
-      stdout = headOnly
-        ? `HTTP/1.1 200 OK\nServer: nginx/1.24.0 (Ubuntu)\nContent-Type: text/html; charset=utf-8\nContent-Length: ${body.length}\n\n`
-        : body;
+      const status = isLocal ? "200" : "000";
+      const body = isLocal ? "<!doctype html><html><body><h1>linux-forge OK</h1></body></html>\n" : "";
+      if (!outFile) {
+        stdout = headOnly
+          ? `HTTP/1.1 ${status} ${isLocal ? "OK" : "ERROR"}\nServer: nginx/1.24.0 (Ubuntu)\nContent-Type: text/html; charset=utf-8\nContent-Length: ${body.length}\n\n`
+          : (isLocal ? body : `[WASM preview] External fetch disabled in browser sandbox for ${url}\n`);
+      }
+      if (writeOut) stdout += writeOut.replace(/%\{http_code\}/g, status);
+      if (!isLocal) exitCode = 6;
       return finish();
     }
     case "journalctl": {

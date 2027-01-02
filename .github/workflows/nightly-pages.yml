@@ -3,6 +3,11 @@ name: linux-forge WASM Nightly (GitHub Pages)
 on:
   push:
     branches: [dev]
+  workflow_run:
+    workflows: ["Sync dev with main"]
+    types: [completed]
+  schedule:
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,6 +21,7 @@ concurrency:
 
 jobs:
   build-and-deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -23,6 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: dev
           fetch-depth: 12
       - uses: actions/setup-go@v5
         with:

@@ -240,18 +240,21 @@ func (s *Server) handleInfo(w http.ResponseWriter, _ *http.Request) {
 	for _, b := range s.banks {
 		totalQ += len(b.Questions)
 	}
+	cEngine, cActive := detectRunningLabContainer()
 	writeJSON(w, http.StatusOK, map[string]any{
-		"name":         "linux-forge",
-		"version":      updater.CurrentVersion(),
-		"commit":       updater.CurrentCommit(),
-		"channel":      updater.DefaultChannel,
-		"profile":      s.cfg.Profile,
-		"runtimes":     detectRuntimes(),
-		"sandboxReady": s.sandbox != nil,
-		"os":           runtime.GOOS + "/" + runtime.GOARCH,
-		"totalTracks":  len(s.banks),
-		"totalTasks":   totalQ,
-		"uptimeSec":    int(time.Since(s.startedAt).Seconds()),
+		"name":            "linux-forge",
+		"version":         updater.CurrentVersion(),
+		"commit":          updater.CurrentCommit(),
+		"channel":         updater.DefaultChannel,
+		"profile":         s.cfg.Profile,
+		"runtimes":        detectRuntimes(),
+		"containerActive": cActive,
+		"containerEngine": cEngine,
+		"sandboxReady":    s.sandbox != nil,
+		"os":              runtime.GOOS + "/" + runtime.GOARCH,
+		"totalTracks":     len(s.banks),
+		"totalTasks":      totalQ,
+		"uptimeSec":       int(time.Since(s.startedAt).Seconds()),
 	})
 }
 

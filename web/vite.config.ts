@@ -7,7 +7,7 @@ export default defineConfig({
   base,
   plugins: [react()],
   define: {
-    __LF_VERSION__: JSON.stringify(process.env.LF_VERSION || "0.7.1"),
+    __LF_VERSION__: JSON.stringify(process.env.LF_VERSION || "0.8.0"),
     __LF_COMMIT__: JSON.stringify(process.env.LF_COMMIT || "dev"),
   },
   build: {
