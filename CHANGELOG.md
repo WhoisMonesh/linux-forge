@@ -2,6 +2,21 @@
 
 All notable changes to **linux-forge** are documented in this file.
 
+## v0.9.0 (2027-01-02)
+
+### Highlights
+- **Real Linux Container Probes (All 27 Check Kinds):**
+  - Added `internal/grader/real_probes.go` (and `real_probes_test.go`) so when running in a container profile (`docker`, `lite`, `apple`, `full`), **every single check kind** (`user_*`, `group_exists`, `file_exists`, `file_mode`, `file_owner`, `file_executable`, `symlink_target`, `acl_contains`, `file_attr`, `service_*`, `process_absent`, `ufw_*`, `sysctl_value`, `lvm_*`, `mount_exists`, `cron_contains`, `package_installed`, `container_running`, `tcp_listen`) queries the real `ubuntu:24.04` container directly — bypassing `linuxsim` completely.
+- **Full Container Server Bridge:**
+  - Routed `handleSystemOverview`, `handleSystemFiles`, `handleTopology`, and single-lab `handleSystemReset` directly to the running `linux-forge-lab-node` container via `internal/server/container_exec.go` (with automatic fallback to `linuxsim` in sandbox mode).
+  - Fixed `handleSystemReset` to strictly respect single-lab isolation.
+- **Runtime Verification Across All 30 Hands-On Banks (+6,842 Checks):**
+  - Added **6,842 portable `command_exit` checks** (`id: "rt_verify"`) across all remaining file-edit-only labs using POSIX `grep -qE` / `test -x` / `test -e`, synced every `exam.json` weight, and passed all **7,102** hands-on labs end-to-end in CI.
+- **Upgraded `ubuntu:24.04` Lab Container Image (`deploy/linux/Dockerfile`):**
+  - Added real `bind9`, `postgresql`, `redis-server`, `prometheus` (`promtool`), `docker.io`, `kubectl` (`v1.32.0`), and `helm` (`v3.17.0`) with `amd64`/`arm64` auto-detection and `LF_CURL_INSECURE=1` fallback.
+- **Clean Install Commands:**
+  - Removed `--auto-up` / `-AutoUp` from `scripts/install.sh`, `scripts/install.ps1`, `README.md`, `otaUser.ts`, `generate_wasm_data.py`, and release notes.
+
 ## v0.8.1 (2027-01-02)
 
 ### Added & Improved

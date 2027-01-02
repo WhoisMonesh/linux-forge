@@ -20,7 +20,7 @@ export async function checkWasmUpdate(): Promise<UpdateStatus | null> {
     if (!res.ok) return null;
     const data = await res.json();
     const curCommit = typeof __LF_COMMIT__ !== "undefined" ? __LF_COMMIT__ : "dev";
-    const curVer = typeof __LF_VERSION__ !== "undefined" ? __LF_VERSION__ : "0.8.1";
+    const curVer = typeof __LF_VERSION__ !== "undefined" ? __LF_VERSION__ : "0.9.0";
     const latestCommit = String(data.commit || curCommit);
     const latestVer = String(data.version || curVer).replace(/^v/, "");
     const channel = String(data.channel || "dev");
