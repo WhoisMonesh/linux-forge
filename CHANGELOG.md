@@ -2,6 +2,18 @@
 
 All notable changes to **linux-forge** are documented in this file.
 
+## v0.8.1 (2027-01-02)
+
+### Added & Improved
+- **Real Container Execution Bridge (`internal/server/container_exec.go`):**
+  - When a container profile (`docker`, `lite`, `apple`, `full`) is active and `linux-forge-lab-node` is running, lab seeding (`setup.sh`), `Run Solution`, File Inspector (`View` / `Edit` / `Diff vs Initial` / `Δ N changed`), and grading now execute directly inside the real `ubuntu:24.04` container with timeout protection and path-traversal guards (automatically falling back to `linuxsim` when in sandbox mode or when no container is running).
+  - Added optional `ReadFileFn` and `ExecFn` hooks in `internal/grader/grader.go` and `internal/grader/behavioral.go` plus unit tests in `internal/server/container_exec_test.go`.
+- **100% Clean Lab Content (0 Synthetic Drift Tokens):**
+  - Replaced all synthetic placeholder drift tokens (`deprecated_*`, `old_pipeline_dag`, `SIMULATED_WG_KEY`, `LegacyPlaceholder_oXXX`, `broken-dev`) across **8,218 bank files** with realistic, domain-specific configuration tokens.
+  - Added a permanent `SYNTHETIC_TOKEN_RE` regression guard to `scripts/validate_banks.py`.
+- **Capstone Live Behavioral Checks:**
+  - Added real `command_exit` verification checks to `capstone-incidents` (`cap01`, `cap06`, `cap12`, `cap16`, `cap18`) and synced their `exam.json` weights.
+
 ## v0.8.0 (2027-01-02)
 
 ### Highlights
