@@ -1,0 +1,64 @@
+name: linux-forge WASM Nightly (GitHub Pages)
+
+on:
+  push:
+    branches: [dev]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 12
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.26"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Go WASM engine & copy wasm_exec.js
+        run: |
+          VER="$(cat VERSION)"
+          SHA="$(git rev-parse --short HEAD)"
+          mkdir -p web/public
+          GOOS=js GOARCH=wasm go build -ldflags "-X linux-forge/internal/updater.DefaultVersion=${VER} -X linux-forge/internal/updater.DefaultCommit=${SHA} -X linux-forge/internal/updater.DefaultChannel=dev" -o web/public/lf.wasm ./cmd/lf-wasm
+          WASM_EXEC="$(go env GOROOT)/lib/wasm/wasm_exec.js"
+          [ -f "$WASM_EXEC" ] || WASM_EXEC="$(go env GOROOT)/misc/wasm/wasm_exec.js"
+          cp "$WASM_EXEC" web/public/wasm_exec.js
+      - name: Generate version.json OTA manifest & static WASM data bundle
+        run: |
+          LF_CHANNEL=dev python3 scripts/generate_version_manifest.py
+          python3 scripts/generate_wasm_data.py
+      - name: Build React UI for /linux-forge/
+        working-directory: web
+        env:
+          VITE_BASE: /linux-forge/
+          VITE_WASM_MODE: "1"
+        run: |
+          export LF_VERSION="$(cat ../VERSION)"
+          export LF_COMMIT="$(git rev-parse --short HEAD)"
+          npm ci && npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

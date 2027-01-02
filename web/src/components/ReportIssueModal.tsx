@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import type { QuestionDetail, QuestionResult, SessionSnapshot } from "../api";
+import { isWasmMode } from "../otaWasm";
 
 const REPO = "WhoisMonesh/linux-forge";
 const MAX_URL_BODY = 6200;
@@ -123,10 +124,14 @@ export function ReportIssueModal({ open, onClose, context }: Props) {
     setDescription("");
     setSteps("");
     setExpected("");
-    fetch("/api/issues/status")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d: { ghAvailable?: boolean } | null) => setGhAvailable(Boolean(d?.ghAvailable)))
-      .catch(() => setGhAvailable(false));
+    if (!isWasmMode()) {
+      fetch("/api/issues/status")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d: { ghAvailable?: boolean } | null) => setGhAvailable(Boolean(d?.ghAvailable)))
+        .catch(() => setGhAvailable(false));
+    } else {
+      setGhAvailable(false);
+    }
   }, [open, context.question?.id, context.session?.bankId]);
 
   const cat = useMemo(() => CATEGORIES.find((c) => c.id === catId) || CATEGORIES[0], [catId]);

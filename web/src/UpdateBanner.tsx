@@ -7,6 +7,7 @@ import {
   snoozeUpdateForUser,
   updateKeyOf,
 } from "./otaUser";
+import { applyWasmUpdate, checkWasmUpdate, isWasmMode } from "./otaWasm";
 
 export function UpdateBanner() {
   const [status, setStatus] = useState<UpdateStatus | null>(null);
@@ -20,13 +21,13 @@ export function UpdateBanner() {
     try {
       let st: UpdateStatus | null = null;
       try {
-        st = await api.updateStatus();
+        st = isWasmMode() ? await checkWasmUpdate() : await api.updateStatus();
       } catch {
         st = null;
       }
       // Fallback: check latest GitHub Release directly from the user's browser only when
-      // the server endpoint is unreachable (prevents redundant unauthenticated 403s).
-      if (!st) {
+      // running non-WASM and the server endpoint is unreachable (prevents redundant 403s).
+      if (!isWasmMode() && !st) {
         const rel = await checkLatestReleaseFallback();
         if (rel) st = rel;
       }
@@ -40,7 +41,7 @@ export function UpdateBanner() {
         }
       }
     } catch {
-      // Offline or server restarting — ignore silently.
+      // Offline or restarting — ignore silently.
     }
   };
 
@@ -77,6 +78,10 @@ export function UpdateBanner() {
     setApplying(true);
     setMsg("Applying update...");
     setManualCmd("");
+    if (isWasmMode()) {
+      await applyWasmUpdate();
+      return;
+    }
     try {
       const res = await api.updateApply();
       setMsg(res.message);
@@ -143,7 +148,7 @@ export function UpdateBanner() {
     <div className="modal-bg" onClick={handleLater}>
       <div className="modal" style={{ maxWidth: 560 }} onClick={(e) => e.stopPropagation()}>
         <div className="row" style={{ marginBottom: "0.6rem" }}>
-          <span className="pill pill-green">NEW UPDATE</span>
+          <span className="pill pill-green">{isWasmMode() ? "WASM NIGHTLY" : "NEW UPDATE"}</span>
           <strong>New Version Available</strong>
           <div className="spacer" />
           <button className="btn btn-sm btn-ghost" onClick={handleLater}>Remind Later</button>
@@ -173,7 +178,7 @@ export function UpdateBanner() {
         )}
         <div className="row" style={{ flexWrap: "wrap", gap: "0.4rem" }}>
           <button className="btn btn-sm btn-primary" disabled={applying} onClick={handleApply}>
-            {applying ? "Updating..." : status.canSelfUpdate ? "Update Now" : "Show Update Command"}
+            {applying ? "Updating..." : isWasmMode() ? "Reload Nightly" : status.canSelfUpdate ? "Update Now" : "Show Update Command"}
           </button>
           <button className="btn btn-sm" onClick={handleLater}>Remind Me Later (30m)</button>
           <div className="spacer" />
