@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_ecr_repository_api.tf",
-    "contains": "resource \"aws_ecr_repository\" \"deprecated_old\"",
+    "contains": "resource \"aws_ecr_repository\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

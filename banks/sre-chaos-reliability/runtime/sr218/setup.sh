@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/etl.md
 <!-- Operational runbook: etl.md | sr218 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status etl`
 2. Inspect `journalctl -u etl -n 50`

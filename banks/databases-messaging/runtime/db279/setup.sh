@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/finance.yml
 ---
 # Production YAML configuration (elasticsearch-config-finance | databases-messaging/db279)
 # elastic finance
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

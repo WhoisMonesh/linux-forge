@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/HighHTTP5xxRate.yml",
-    "contains": "alert: LegacyPlaceholder_o007",
+    "contains": "alert: UnconfiguredServiceAlert_o007",
     "absent": true
   },
   {

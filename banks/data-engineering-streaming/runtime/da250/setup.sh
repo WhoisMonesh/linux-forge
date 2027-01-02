@@ -2,7 +2,7 @@
 mkdir -p /opt/data/debezium
 cat <<'EOF' > /opt/data/debezium/adm.json
 {
-  "name": "old_pipeline_dag",
+  "name": "legacy_etl_v1_dag",
   "config": {
     "topic.prefix": "adm",
     "table.include.list": "public.adm"

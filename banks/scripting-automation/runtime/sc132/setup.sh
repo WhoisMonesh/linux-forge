@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting bridge.sh"
 set -euo pipefail
 # task: bridge
-deprecated_script_val
+strict_mode_disabled
 log "Completed bridge.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/bridge.sh

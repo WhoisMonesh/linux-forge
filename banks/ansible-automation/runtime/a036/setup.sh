@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-fail2ban.yml
 ---
-# Ansible Automation YAML (ansible-configure-deprecated_pkg-i | a036)
+# Ansible Automation YAML (ansible-configure-legacy_pkg-i | a036)
 - name: Configure Fail2ban Intrusion Playbook
   hosts: all
   become: true

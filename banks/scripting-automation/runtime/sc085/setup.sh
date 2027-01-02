@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting falcon.sh"
 set -euo pipefail
 # task: falcon
-deprecated_script_val
+strict_mode_disabled
 log "Completed falcon.sh"
 EOF
 chmod 0644 /opt/scripts/backup/falcon.sh

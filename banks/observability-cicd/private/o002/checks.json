@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/HighMemoryUsage.yml",
-    "contains": "alert: LegacyPlaceholder_o002",
+    "contains": "alert: UnconfiguredServiceAlert_o002",
     "absent": true
   },
   {

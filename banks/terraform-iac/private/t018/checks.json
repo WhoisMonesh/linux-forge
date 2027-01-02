@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_lb_target_group_api.tf",
-    "contains": "resource \"aws_lb_target_group\" \"deprecated_old\"",
+    "contains": "resource \"aws_lb_target_group\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

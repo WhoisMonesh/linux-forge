@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/SSLCertExpiringSoon.yml",
-    "contains": "alert: LegacyPlaceholder_o006",
+    "contains": "alert: UnconfiguredServiceAlert_o006",
     "absent": true
   },
   {

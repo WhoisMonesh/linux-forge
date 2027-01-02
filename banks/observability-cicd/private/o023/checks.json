@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/DNSResolutionSlow.yml",
-    "contains": "alert: LegacyPlaceholder_o023",
+    "contains": "alert: UnconfiguredServiceAlert_o023",
     "absent": true
   },
   {

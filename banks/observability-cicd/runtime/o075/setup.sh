@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/auth-latency-p95.md
 <!-- Operational runbook: auth-latency-p95.md | o075 -->
 # SLO: auth-latency-p95
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

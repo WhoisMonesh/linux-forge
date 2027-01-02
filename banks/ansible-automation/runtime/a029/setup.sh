@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/install-docker.yml
   tasks:
     - name: Execute install-docker
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

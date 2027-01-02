@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/install-node-exp.yml
   tasks:
     - name: Execute install-node-exp
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

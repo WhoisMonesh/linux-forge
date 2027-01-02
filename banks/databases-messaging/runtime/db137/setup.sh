@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/grpc.conf
 # Production configuration: grpc.conf (redis-hardening-grpc-redis | db137)
 # Track: databases-messaging | Environment: production
 # redis instance grpc
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

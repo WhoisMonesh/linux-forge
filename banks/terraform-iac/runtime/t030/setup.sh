@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_secretsmanager_secret" "deprecated_old" {
+resource "aws_secretsmanager_secret" "legacy_vpc_v1" {
   name = "prod/db"
 }
 EOF

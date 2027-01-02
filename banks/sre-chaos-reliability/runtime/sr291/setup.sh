@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/git.md
 <!-- Operational runbook: git.md | sr291 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: git survives single-AZ failover
 - Abort threshold: 5xx > 2%

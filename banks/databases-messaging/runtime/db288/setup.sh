@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/helpdesk.yml
 ---
 # Production YAML configuration (elasticsearch-config-helpdes | databases-messaging/db288)
 # elastic helpdesk
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

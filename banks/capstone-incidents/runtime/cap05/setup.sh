@@ -20,5 +20,5 @@ cat <<'EOF' > /opt/ansible/site.yml
   tasks:
     - name: Ensure package present
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

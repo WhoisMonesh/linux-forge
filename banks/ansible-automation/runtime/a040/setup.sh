@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-htop.yml
 ---
-# Ansible Automation YAML (ansible-install-deprecated_pkg-diagnos | a040)
+# Ansible Automation YAML (ansible-install-legacy_pkg-diagnos | a040)
 - name: Install Htop Diagnostics Playbook
   hosts: all
   become: true

@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/SystemdUnitFailed.yml
 groups:
   - name: SystemdUnitFailed
     rules:
-      - alert: LegacyPlaceholder_o017
+      - alert: UnconfiguredServiceAlert_o017
         expr: up == 0
         for: 5m
 # Metadata baseline

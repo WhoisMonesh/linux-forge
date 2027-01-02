@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-auth.path
 [Unit]
 Description=Watch auth
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

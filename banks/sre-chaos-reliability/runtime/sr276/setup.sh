@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/db.md
 <!-- Operational runbook: db.md | sr276 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: db survives single-AZ failover
 - Abort threshold: 5xx > 2%

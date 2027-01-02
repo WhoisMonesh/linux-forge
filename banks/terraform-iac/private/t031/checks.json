@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/google_compute_network_vpc.tf",
-    "contains": "resource \"google_compute_network\" \"deprecated_old\"",
+    "contains": "resource \"google_compute_network\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/mail.md
 <!-- Operational runbook: mail.md | sr245 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status mail`
 2. Inspect `journalctl -u mail -n 50`

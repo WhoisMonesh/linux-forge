@@ -77,6 +77,8 @@ type Results struct {
 type Options struct {
 	Workers     int
 	Sandbox     *linuxsim.Sandbox
+	ReadFileFn  func(absPath string) (string, error)
+	ExecFn      func(script string) (stdout, stderr string, exitCode int)
 	Params      map[string]map[string]string
 	Answers     map[string][]int
 	TimeSpent   map[string]int
@@ -84,6 +86,20 @@ type Options struct {
 	Seed        string
 	DurationSec int
 	ElapsedSec  int
+}
+
+func (o Options) readFile(path string) (string, error) {
+	if o.ReadFileFn != nil {
+		return o.ReadFileFn(path)
+	}
+	return o.Sandbox.ReadFile(path)
+}
+
+func (o Options) execCmd(script string) (string, string, int) {
+	if o.ExecFn != nil {
+		return o.ExecFn(script)
+	}
+	return o.Sandbox.RunAsRoot(script)
 }
 
 func Grade(_ context.Context, b *bank.Bank, qids []string, opts Options) *Results {
@@ -180,7 +196,12 @@ func gradeQuestion(b *bank.Bank, q bank.Question, params map[string]string, opts
 		return qr
 	}
 	for _, c := range checks {
-		cr := RunCheck(b, q.ID, c, opts.Sandbox)
+		var cr CheckResult
+		if opts.ReadFileFn != nil || opts.ExecFn != nil {
+			cr = runCheckWithIO(b, q.ID, c, opts.Sandbox, opts.readFile, opts.execCmd)
+		} else {
+			cr = RunCheck(b, q.ID, c, opts.Sandbox)
+		}
 		qr.Checks = append(qr.Checks, cr)
 		qr.Total += cr.Points
 		qr.Earned += cr.Earned
@@ -197,6 +218,20 @@ func gradeQuestion(b *bank.Bank, q bank.Question, params map[string]string, opts
 }
 
 func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) CheckResult {
+	if sb == nil {
+		return CheckResult{ID: c.ID, Desc: c.Desc, Kind: c.Kind, Points: c.Points, Why: c.Why, Message: "sandbox not initialized"}
+	}
+	return runCheckWithIO(b, qid, c, sb, sb.ReadFile, sb.RunAsRoot)
+}
+
+func runCheckWithIO(
+	b *bank.Bank,
+	qid string,
+	c bank.CheckSpec,
+	sb *linuxsim.Sandbox,
+	readFile func(string) (string, error),
+	execCmd func(string) (string, string, int),
+) CheckResult {
 	cr := CheckResult{ID: c.ID, Desc: c.Desc, Kind: c.Kind, Points: c.Points, Why: c.Why}
 	if sb == nil {
 		cr.Message = "sandbox not initialized"
@@ -298,6 +333,15 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 
 	case "file_exists":
 		_, _, _, ok := sb.FileMeta(c.Path)
+		text, readErr := "", error(nil)
+		if !ok {
+			if t, err := readFile(c.Path); err == nil {
+				ok = true
+				text = t
+			} else {
+				readErr = err
+			}
+		}
 		if c.Absent {
 			if !ok {
 				return pass("path absent", "absent")
@@ -308,9 +352,11 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 			return fail(fmt.Sprintf("%s does not exist", c.Path), "missing", c.Path)
 		}
 		if c.MinLines > 0 {
-			text, err := sb.ReadFile(c.Path)
-			if err != nil {
-				return fail(err.Error(), "unreadable", fmt.Sprintf(">= %d lines", c.MinLines))
+			if text == "" && readErr == nil {
+				text, readErr = readFile(c.Path)
+			}
+			if readErr != nil {
+				return fail(readErr.Error(), "unreadable", fmt.Sprintf(">= %d lines", c.MinLines))
 			}
 			lines := countLines(text)
 			if lines < c.MinLines {
@@ -347,7 +393,7 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 		return fail(fmt.Sprintf("owner=%s, want %s", actual, c.Owner), actual, c.Owner)
 
 	case "file_contains":
-		text, err := sb.ReadFile(c.Path)
+		text, err := readFile(c.Path)
 		if err != nil {
 			return fail(err.Error(), "missing", c.Contains)
 		}
@@ -552,25 +598,25 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 
 	case "sudoers_contains":
 		files := []string{"/etc/sudoers"}
-		if text, err := sb.ReadFile("/etc/sudoers.d/" + c.User); err == nil && c.User != "" {
+		if text, err := readFile("/etc/sudoers.d/" + c.User); err == nil && c.User != "" {
 			if strings.Contains(text, c.Contains) {
 				return pass("sudoers.d rule matched", c.Contains)
 			}
 		}
 		for _, f := range files {
-			if text, err := sb.ReadFile(f); err == nil && strings.Contains(text, c.Contains) {
+			if text, err := readFile(f); err == nil && strings.Contains(text, c.Contains) {
 				return pass("sudoers rule matched", c.Contains)
 			}
 		}
 		// Scan all files in /etc/sudoers.d
-		out, _, _ := sb.RunAsRoot("cat /etc/sudoers.d/* 2>/dev/null")
+		out, _, _ := execCmd("cat /etc/sudoers.d/* 2>/dev/null")
 		if strings.Contains(out, c.Contains) {
 			return pass("sudoers.d rule matched", c.Contains)
 		}
 		return fail(fmt.Sprintf("sudoers missing %q", c.Contains), "not found", c.Contains)
 
 	case "cmd_output":
-		out, errb, code := sb.RunAsRoot(c.Command)
+		out, errb, code := execCmd(c.Command)
 		actual := strings.TrimSpace(out)
 		if actual == "" {
 			actual = strings.TrimSpace(errb)
@@ -597,7 +643,7 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 		return fail(fmt.Sprintf("mode=%04o is not executable", m.Mode), fmt.Sprintf("%04o", m.Mode), "+x")
 
 	default:
-		if res, handled := runBehavioralCheck(c, sb, pass, fail); handled {
+		if res, handled := runBehavioralCheckIO(c, sb, readFile, execCmd, pass, fail); handled {
 			return res
 		}
 		return fail(fmt.Sprintf("unknown check kind %q", c.Kind), "", "")

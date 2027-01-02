@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/edge.md
 <!-- Operational runbook: edge.md | sr217 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status edge`
 2. Inspect `journalctl -u edge -n 50`

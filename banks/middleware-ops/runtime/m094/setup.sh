@@ -2,6 +2,6 @@
 mkdir -p /etc/cron.d
 cat <<'EOF' > /etc/cron.d/archive-logs
 # Production configuration (archive-logs | middleware-ops/m094)
-deprecated_mw_val
+keepalive_disabled
 # End managed section (m094)
 EOF

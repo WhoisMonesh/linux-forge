@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting core.py"
 # task: core
-deprecated_script_val
+strict_mode_disabled
 log "Completed core.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/core.py

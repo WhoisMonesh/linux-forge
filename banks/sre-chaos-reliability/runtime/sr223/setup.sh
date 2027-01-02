@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/fin.md
 <!-- Operational runbook: fin.md | sr223 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status fin`
 2. Inspect `journalctl -u fin -n 50`

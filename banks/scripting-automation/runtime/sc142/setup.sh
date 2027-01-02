@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting echo.sh"
 set -euo pipefail
 # task: echo
-deprecated_script_val
+strict_mode_disabled
 log "Completed echo.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/echo.sh

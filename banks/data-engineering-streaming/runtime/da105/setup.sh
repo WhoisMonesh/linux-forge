@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting run-git.sh"
-echo spark-submit old_pipeline_dag /opt/jobs/git.py
+echo spark-submit legacy_etl_v1_dag /opt/jobs/git.py
 log "Completed run-git.sh"
 EOF
 chmod 0644 /opt/data/spark/run-git.sh

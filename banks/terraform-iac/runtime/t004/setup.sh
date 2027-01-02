@@ -21,7 +21,7 @@ locals {
   }
 }
 
-resource "aws_internet_gateway" "deprecated_old" {
+resource "aws_internet_gateway" "legacy_vpc_v1" {
   vpc_id = aws_vpc.main.id
 }
 EOF

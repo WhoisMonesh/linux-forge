@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting apex.sh"
 set -euo pipefail
 # task: apex
-deprecated_script_val
+strict_mode_disabled
 log "Completed apex.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/apex.sh

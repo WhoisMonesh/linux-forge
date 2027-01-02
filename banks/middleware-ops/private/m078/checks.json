@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/security/limits.d/redis.conf",
-    "contains": "deprecated_mw_val",
+    "contains": "keepalive_disabled",
     "absent": true
   },
   {

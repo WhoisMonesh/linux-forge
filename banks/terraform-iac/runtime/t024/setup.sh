@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_cloudwatch_log_group" "deprecated_old" {
+resource "aws_cloudwatch_log_group" "legacy_vpc_v1" {
   name = "/app/prod"
 }
 EOF

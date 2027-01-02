@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/downloads.yml
 ---
 # Production YAML configuration (elasticsearch-config-downloa | databases-messaging/db272)
 # elastic downloads
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

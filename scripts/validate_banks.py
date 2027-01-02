@@ -8,6 +8,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "banks"
 BASH_RE = re.compile(r"```bash\s*\n(.*?)```", re.DOTALL)
 HEREDOC_RE = re.compile(r"<<-?\s*['\"]?[A-Za-z_]")
+SYNTHETIC_TOKEN_RE = re.compile(
+    r"\b(?:deprecated_[A-Za-z0-9_-]*|old_pipeline_dag|SIMULATED_[A-Za-z0-9_-]*|LegacyPlaceholder_[A-Za-z0-9_-]*|broken-dev)\b"
+)
 CORRUPT_SED_PATS = (
     r"command:.*command:",
     r"image:.*image:",
@@ -102,6 +105,10 @@ def main() -> int:
                     stxt = sp.read_text()
                     if not stxt.strip():
                         errs.append(f"{full_id}: empty runtime/setup.sh")
+                    else:
+                        sm = SYNTHETIC_TOKEN_RE.search(stxt)
+                        if sm:
+                            errs.append(f"{full_id}: setup.sh contains synthetic drift token {sm.group(0)!r}")
                 else:
                     errs.append(f"{full_id}: missing runtime/setup.sh")
 

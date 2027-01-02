@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/sre/slos/etl-freshness.md",
-    "contains": "deprecated_alert_val",
+    "contains": "alert_route_unassigned",
     "absent": true
   },
   {

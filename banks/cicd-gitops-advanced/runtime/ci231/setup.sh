@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/flux/nexus.yaml
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
 metadata:
-  deprecated_ci_target
+  legacy_runner_stage
   namespace: flux-system
 spec:
   interval: 5m

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting carbon.sh"
 set -euo pipefail
 # task: carbon
-deprecated_script_val
+strict_mode_disabled
 log "Completed carbon.sh"
 EOF
 chmod 0644 /opt/scripts/backup/carbon.sh

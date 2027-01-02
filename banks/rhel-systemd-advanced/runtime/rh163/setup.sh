@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-flow.slice
 # Systemd unit: app-flow.slice (rh163)
 [Unit]
-deprecated_unit_val
+restart_policy_never
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

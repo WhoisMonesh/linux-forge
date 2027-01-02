@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/search-latency-p99.md
 <!-- Operational runbook: search-latency-p99.md | o076 -->
 # SLO: search-latency-p99
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

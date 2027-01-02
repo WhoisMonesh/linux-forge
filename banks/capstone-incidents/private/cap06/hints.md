@@ -6,4 +6,4 @@
 
 ---
 
-**Fix strategy:** Replace `deprecated_tf_block` with `resource "aws_vpc" "prod"` and rename `deprecated_var` to `aws_region`.
+**Fix strategy:** Replace `legacy_backend_block` with `resource "aws_vpc" "prod"` and rename `legacy_region_var` to `aws_region`.

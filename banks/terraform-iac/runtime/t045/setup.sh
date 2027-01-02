@@ -20,7 +20,7 @@ locals {
   }
 }
 
-variable "deprecated_var" {
+variable "legacy_region_var" {
   type    = string
   default = "1.31"
 }

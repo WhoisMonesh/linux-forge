@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/cert.md
 <!-- Operational runbook: cert.md | sr267 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: cert survives single-AZ failover
 - Abort threshold: 5xx > 2%

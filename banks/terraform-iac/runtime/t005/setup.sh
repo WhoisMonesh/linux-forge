@@ -21,7 +21,7 @@ locals {
   }
 }
 
-resource "aws_nat_gateway" "deprecated_old" {
+resource "aws_nat_gateway" "legacy_vpc_v1" {
   allocation_id = aws_eip.nat.id
 }
 EOF

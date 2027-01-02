@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/onyx/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-onyx | cicd-gitops-advanced/ci056)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing onyx

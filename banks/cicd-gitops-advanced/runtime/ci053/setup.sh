@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/node/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-node | cicd-gitops-advanced/ci053)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing node

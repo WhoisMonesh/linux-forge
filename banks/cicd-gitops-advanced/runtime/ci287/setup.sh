@@ -7,7 +7,7 @@ severity:
   - CRITICAL
   - HIGH
 exit-code: 1
-# deprecated_ci_target
+# legacy_runner_stage
 # Metadata baseline
 # managed-by: linux-forge-ops
 # environment: production

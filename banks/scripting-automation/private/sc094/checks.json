@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/scripts/backup/helix.sh",
-    "contains": "deprecated_script_val",
+    "contains": "strict_mode_disabled",
     "absent": true
   },
   {

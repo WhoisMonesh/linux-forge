@@ -16,5 +16,14 @@
     "path": "/opt/kafka/config/server.properties",
     "key": "log.retention.hours",
     "equals": "168"
+  },
+  {
+    "id": "cmd_kafka_props",
+    "desc": "Kafka broker advertises FQDN with 168h retention",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -q 'kafka.corp.internal:9092' /opt/kafka/config/server.properties && grep -q 'log.retention.hours=168' /opt/kafka/config/server.properties",
+    "expect": "0",
+    "why": "Remote producers require FQDN advertised listener and 7-day retention."
   }
 ]

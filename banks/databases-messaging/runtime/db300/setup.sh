@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/loyalty.yml
 ---
 # Production YAML configuration (elasticsearch-config-loyalty | databases-messaging/db300)
 # elastic loyalty
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

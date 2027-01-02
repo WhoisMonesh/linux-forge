@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/gitops/jenkins/glide/Jenkinsfile",
-    "contains": "deprecated_ci_target",
+    "contains": "legacy_runner_stage",
     "absent": true
   },
   {

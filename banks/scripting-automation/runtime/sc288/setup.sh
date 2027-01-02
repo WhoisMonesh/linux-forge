@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting mercury.py"
 # task: mercury
-deprecated_script_val
+strict_mode_disabled
 log "Completed mercury.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/mercury.py

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-bill.path
 [Unit]
 Description=Watch bill
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

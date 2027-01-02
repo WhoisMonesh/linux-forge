@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/HighLatencyP99.yml
 groups:
   - name: HighLatencyP99
     rules:
-      - alert: LegacyPlaceholder_o008
+      - alert: UnconfiguredServiceAlert_o008
         expr: up == 0
         for: 5m
 # Metadata baseline

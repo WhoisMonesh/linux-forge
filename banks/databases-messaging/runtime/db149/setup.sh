@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/links.conf
 # Production configuration: links.conf (redis-hardening-links-redis | db149)
 # Track: databases-messaging | Environment: production
 # redis instance links
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

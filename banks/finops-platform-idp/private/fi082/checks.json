@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/idp/crossplane/chat.yaml",
-    "contains": "deprecated_policy_val",
+    "contains": "cost_center_unassigned",
     "absent": true
   },
   {

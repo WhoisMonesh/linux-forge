@@ -3,12 +3,30 @@ package server
 import (
 	"encoding/json"
 	"net/http"
+	"linux-forge/internal/linuxsim"
 	"strings"
 	"time"
 )
 
-func (s *Server) handleSystemDiffSummary(w http.ResponseWriter, _ *http.Request) {
-	changed := s.sandbox.ChangedFiles()
+func (s *Server) handleSystemDiffSummary(w http.ResponseWriter, r *http.Request) {
+	var changed []linuxsim.ChangedFileSummary
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		for _, p := range s.container.changedFiles(r.Context(), engine) {
+			added, removed := 0, 0
+			if diff, ok, _ := s.container.unifiedDiff(r.Context(), engine, p); ok {
+				for _, line := range strings.Split(diff, "\n") {
+					if strings.HasPrefix(line, "+") && !strings.HasPrefix(line, "+++") {
+						added++
+					} else if strings.HasPrefix(line, "-") && !strings.HasPrefix(line, "---") {
+						removed++
+					}
+				}
+			}
+			changed = append(changed, linuxsim.ChangedFileSummary{Path: p, Added: added, Removed: removed})
+		}
+	} else {
+		changed = s.sandbox.ChangedFiles()
+	}
 	writeJSON(w, http.StatusOK, map[string]any{"count": len(changed), "files": changed})
 }
 
@@ -18,7 +36,14 @@ func (s *Server) handleSystemFileDiff(w http.ResponseWriter, r *http.Request) {
 		writeErr(w, http.StatusBadRequest, "valid absolute path required")
 		return
 	}
-	diff, changed, err := s.sandbox.UnifiedDiff(p)
+	var diff string
+	var changed bool
+	var err error
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		diff, changed, err = s.container.unifiedDiff(r.Context(), engine, p)
+	} else {
+		diff, changed, err = s.sandbox.UnifiedDiff(p)
+	}
 	if err != nil {
 		writeErr(w, http.StatusNotFound, err.Error())
 		return
@@ -40,7 +65,13 @@ func (s *Server) handleSystemFileSave(w http.ResponseWriter, r *http.Request) {
 		writeErr(w, http.StatusBadRequest, "valid absolute path required")
 		return
 	}
-	if err := s.sandbox.WriteFile(p, body.Content); err != nil {
+	var err error
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		err = s.container.writeFile(r.Context(), engine, p, body.Content)
+	} else {
+		err = s.sandbox.WriteFile(p, body.Content)
+	}
+	if err != nil {
 		writeErr(w, http.StatusInternalServerError, err.Error())
 		return
 	}

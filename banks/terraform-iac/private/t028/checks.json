@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_sns_topic_alerts.tf",
-    "contains": "resource \"aws_sns_topic\" \"deprecated_old\"",
+    "contains": "resource \"aws_sns_topic\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

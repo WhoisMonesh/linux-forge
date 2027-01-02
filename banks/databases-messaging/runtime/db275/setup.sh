@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/events.yml
 ---
 # Production YAML configuration (elasticsearch-config-events- | databases-messaging/db275)
 # elastic events
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/bill.md
 <!-- Operational runbook: bill.md | sr259 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: bill survives single-AZ failover
 - Abort threshold: 5xx > 2%

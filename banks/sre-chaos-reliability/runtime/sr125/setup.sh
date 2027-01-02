@@ -3,7 +3,7 @@ mkdir -p /opt/sre/budgets
 cat <<'EOF' > /opt/sre/budgets/acct.yaml
 ---
 # Production YAML configuration (error-budget-policy-acct-slo | sre-chaos-reliability/sr125)
-deprecated_slo_val
+slo_budget_unbounded
 availability_target: 99.95
 burn_rate_alert: 14.4
 # Metadata baseline

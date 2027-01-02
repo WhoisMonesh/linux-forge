@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/fw.md
 <!-- Operational runbook: fw.md | sr227 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status fw`
 2. Inspect `journalctl -u fw -n 50`

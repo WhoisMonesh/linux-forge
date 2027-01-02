@@ -3,6 +3,6 @@ mkdir -p /etc/tmpfiles.d
 cat <<'EOF' > /etc/tmpfiles.d/app.conf
 # Production configuration: app.conf (tmpfiles-d-cleanup-spec-app- | rh191)
 # Track: rhel-systemd-advanced | Environment: production
-d deprecated_unit_val 0750 root root 1d
+d restart_policy_never 0750 root root 1d
 # End of managed configuration (rh191)
 EOF

@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_https_only" {
   name = "sg_https_only"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 443
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

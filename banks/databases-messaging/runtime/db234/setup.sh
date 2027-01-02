@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/gateway.properties
 # Production configuration: gateway.properties (kafka-broker-config-gateway- | db234)
 # Track: databases-messaging | Environment: production
 # kafka topic gateway
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db234)

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/crm.yml
 ---
 # Production YAML configuration (elasticsearch-config-crm-ela | databases-messaging/db268)
 # elastic crm
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

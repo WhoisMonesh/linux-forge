@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/HighHTTP5xxRate.yml
 groups:
   - name: HighHTTP5xxRate
     rules:
-      - alert: LegacyPlaceholder_o007
+      - alert: UnconfiguredServiceAlert_o007
         expr: up == 0
         for: 5m
 # Metadata baseline

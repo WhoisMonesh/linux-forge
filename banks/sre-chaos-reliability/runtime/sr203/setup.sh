@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/cart.md
 <!-- Operational runbook: cart.md | sr203 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status cart`
 2. Inspect `journalctl -u cart -n 50`

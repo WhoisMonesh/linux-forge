@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting cipher.sh"
 set -euo pipefail
 # task: cipher
-deprecated_script_val
+strict_mode_disabled
 log "Completed cipher.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/cipher.sh

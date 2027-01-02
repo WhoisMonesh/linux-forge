@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_s3_bucket_assets.tf",
-    "contains": "resource \"aws_s3_bucket\" \"deprecated_old\"",
+    "contains": "resource \"aws_s3_bucket\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

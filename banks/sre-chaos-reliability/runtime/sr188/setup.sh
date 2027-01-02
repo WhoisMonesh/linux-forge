@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/adm.md
 <!-- Operational runbook: adm.md | sr188 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status adm`
 2. Inspect `journalctl -u adm -n 50`

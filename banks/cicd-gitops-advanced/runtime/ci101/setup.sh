@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/jenkins/lantern/Jenkinsfile
 pipeline {
   agent any
   stages {
-    stage('deprecated_ci_target') { steps { sh 'echo build lantern' } }
+    stage('legacy_runner_stage') { steps { sh 'echo build lantern' } }
   }
 }
 EOF

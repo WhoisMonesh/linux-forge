@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting edge.sh"
 set -euo pipefail
 # task: edge
-deprecated_script_val
+strict_mode_disabled
 log "Completed edge.sh"
 EOF
 chmod 0644 /opt/scripts/audit/edge.sh

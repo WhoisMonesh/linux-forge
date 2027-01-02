@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/BackupFailed.yml
 groups:
   - name: BackupFailed
     rules:
-      - alert: LegacyPlaceholder_o022
+      - alert: UnconfiguredServiceAlert_o022
         expr: up == 0
         for: 5m
 # Metadata baseline

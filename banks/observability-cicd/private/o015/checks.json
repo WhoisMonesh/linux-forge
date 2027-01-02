@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/KafkaConsumerLag.yml",
-    "contains": "alert: LegacyPlaceholder_o015",
+    "contains": "alert: UnconfiguredServiceAlert_o015",
     "absent": true
   },
   {

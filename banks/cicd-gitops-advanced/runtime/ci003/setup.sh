@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/gamma/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-gamma | cicd-gitops-advanced/ci003)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing gamma

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/modules/opensearch/main.tf",
-    "contains": "module \"deprecated_mod\"",
+    "contains": "module \"legacy_v1_module\"",
     "absent": true
   },
   {

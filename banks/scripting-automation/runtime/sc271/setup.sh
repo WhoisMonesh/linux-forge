@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting glide.py"
 # task: glide
-deprecated_script_val
+strict_mode_disabled
 log "Completed glide.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/glide.py

@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/argocd/alpha.yaml
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  deprecated_ci_target
+  legacy_runner_stage
   namespace: argocd
 spec:
   syncPolicy:

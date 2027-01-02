@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/form.md
 <!-- Operational runbook: form.md | sr288 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: form survives single-AZ failover
 - Abort threshold: 5xx > 2%

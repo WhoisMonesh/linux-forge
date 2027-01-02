@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/backup-rto.md
 <!-- Operational runbook: backup-rto.md | o083 -->
 # SLO: backup-rto
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

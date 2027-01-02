@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/handlers
 cat <<'EOF' > /opt/ansible/handlers/restart_loki.yml
 ---
 # Production YAML configuration (idempotent-ansible-handler-r | ansible-automation/a098)
-- name: deprecated_pkg
+- name: legacy_pkg
   ansible.builtin.service:
     name: loki
     state: restarted

@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/db.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-db-envo | service-mesh-api-gw/se152)
-deprecated_mesh_val
+mtls_mode_disabled
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9327

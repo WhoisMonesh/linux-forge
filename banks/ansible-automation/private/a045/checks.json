@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/create-deploy-user.yml",
-    "contains": "deprecated_pkg",
+    "contains": "legacy_pkg",
     "absent": true
   },
   {

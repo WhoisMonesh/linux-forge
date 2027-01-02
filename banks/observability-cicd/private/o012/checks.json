@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/RedisDown.yml",
-    "contains": "alert: LegacyPlaceholder_o012",
+    "contains": "alert: UnconfiguredServiceAlert_o012",
     "absent": true
   },
   {

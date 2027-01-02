@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/handlers
 cat <<'EOF' > /opt/ansible/handlers/restart_auditd.yml
 ---
 # Production YAML configuration (idempotent-ansible-handler-r | ansible-automation/a099)
-- name: deprecated_pkg
+- name: legacy_pkg
   ansible.builtin.service:
     name: auditd
     state: restarted

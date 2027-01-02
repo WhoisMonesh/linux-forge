@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/flag.md
 <!-- Operational runbook: flag.md | sr224 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status flag`
 2. Inspect `journalctl -u flag -n 50`

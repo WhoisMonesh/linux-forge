@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/cdn.md
 <!-- Operational runbook: cdn.md | sr266 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: cdn survives single-AZ failover
 - Abort threshold: 5xx > 2%

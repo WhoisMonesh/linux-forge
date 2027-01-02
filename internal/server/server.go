@@ -43,6 +43,7 @@ type Server struct {
 	sessions        *session.Manager
 	history         *history.Store
 	sandbox         *linuxsim.Sandbox
+	container       *containerBridge
 	updater         *updater.Manager
 	lastResults     *grader.Results
 	labMu           sync.Mutex
@@ -84,6 +85,7 @@ func New(cfg Config) (*Server, error) {
 		sessions:      sm,
 		history:       hs,
 		sandbox:       sb,
+		container:     newContainerBridge(),
 		savedQResults: map[string]grader.QuestionResult{},
 		updater: updater.New(updater.Config{
 			Repo:    "WhoisMonesh/linux-forge",
@@ -344,14 +346,60 @@ func (s *Server) handleGetSession(w http.ResponseWriter, _ *http.Request) {
 	writeJSON(w, http.StatusOK, out)
 }
 
+func (s *Server) graderOptions(ctx context.Context, snap session.Session, workers int) grader.Options {
+	opts := grader.Options{
+		Workers:   workers,
+		Sandbox:   s.sandbox,
+		Params:    snap.Params,
+		Answers:   snap.Answers,
+		TimeSpent: snap.TimeSpent,
+		Mode:      string(snap.Mode),
+		Seed:      snap.Seed,
+	}
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		opts.ReadFileFn = func(absPath string) (string, error) {
+			return s.container.readFile(ctx, engine, absPath)
+		}
+		opts.ExecFn = func(script string) (string, string, int) {
+			out, errOut, code, err := s.container.exec(ctx, engine, script, "")
+			if err != nil {
+				return out, err.Error(), 1
+			}
+			return out, errOut, code
+		}
+	}
+	return opts
+}
+
 func (s *Server) seedSingleLabLocked(b *bank.Bank, qid string, pm map[string]string) (string, int) {
 	_ = s.sandbox.Reset(b.Environment.Hostname)
 	stderr := ""
 	code := 0
-	if script, has, err := b.ReadSetupScript(qid, pm); err == nil && has {
+	script, has, err := b.ReadSetupScript(qid, pm)
+	if err == nil && has {
 		_, stderr, code = s.sandbox.RunAsRoot(script)
 	}
 	s.sandbox.SnapshotBaseline()
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		ctx, cancel := context.WithTimeout(context.Background(), containerExecTimeout)
+		if has && err == nil {
+			_, cErr, cCode, execErr := s.container.exec(ctx, engine, script, "")
+			if execErr != nil {
+				stderr = execErr.Error()
+				code = 1
+			} else if cCode != 0 {
+				stderr = cErr
+				code = cCode
+			}
+		}
+		labFiles := s.sandbox.ListLabFiles()
+		paths := make([]string, 0, len(labFiles))
+		for _, f := range labFiles {
+			paths = append(paths, f.Path)
+		}
+		s.container.snapshotBaseline(ctx, engine, paths)
+		cancel()
+	}
 	s.activeSeededQID = qid
 	return stderr, code
 }
@@ -665,10 +713,7 @@ func (s *Server) handleFocus(w http.ResponseWriter, r *http.Request) {
 		if prev != req.QID {
 			if prev != "" && slices.Contains(snap.QuestionIDs, prev) {
 				gctx, gcancel := context.WithTimeout(r.Context(), 15*time.Second)
-				gres := grader.Grade(gctx, b, []string{prev}, grader.Options{
-					Workers: 1, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
-					Mode: string(snap.Mode), Seed: snap.Seed,
-				})
+				gres := grader.Grade(gctx, b, []string{prev}, s.graderOptions(gctx, snap, 1))
 				gcancel()
 				if len(gres.Questions) > 0 {
 					s.savedQResults[prev] = gres.Questions[0]
@@ -691,10 +736,7 @@ func (s *Server) handleCheckOne(w http.ResponseWriter, r *http.Request) {
 	b := s.banks[snap.BankID]
 	ctx, cancel := context.WithTimeout(r.Context(), 30*time.Second)
 	defer cancel()
-	res := grader.Grade(ctx, b, []string{qid}, grader.Options{
-		Workers: 1, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
-		Mode: string(snap.Mode), Seed: snap.Seed,
-	})
+	res := grader.Grade(ctx, b, []string{qid}, s.graderOptions(ctx, snap, 1))
 	if len(res.Questions) == 0 {
 		writeErr(w, http.StatusNotFound, "question not found")
 		return
@@ -714,10 +756,7 @@ func (s *Server) handleCheckAll(w http.ResponseWriter, r *http.Request) {
 	b := s.banks[snap.BankID]
 	ctx, cancel := context.WithTimeout(r.Context(), 90*time.Second)
 	defer cancel()
-	res := grader.Grade(ctx, b, snap.QuestionIDs, grader.Options{
-		Workers: s.cfg.GradeWorkers, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
-		Mode: string(snap.Mode), Seed: snap.Seed,
-	})
+	res := grader.Grade(ctx, b, snap.QuestionIDs, s.graderOptions(ctx, snap, s.cfg.GradeWorkers))
 	res = s.mergeSavedResults(b, res)
 	writeJSON(w, http.StatusOK, res)
 }
@@ -751,10 +790,10 @@ func (s *Server) handleEnd(w http.ResponseWriter, r *http.Request) {
 	elapsed := int(snap.EndedAt.Sub(snap.StartedAt).Seconds())
 	ctx, cancel := context.WithTimeout(r.Context(), 90*time.Second)
 	defer cancel()
-	res := grader.Grade(ctx, b, snap.QuestionIDs, grader.Options{
-		Workers: s.cfg.GradeWorkers, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
-		Mode: string(snap.Mode), Seed: snap.Seed, DurationSec: int(snap.Duration.Seconds()), ElapsedSec: elapsed,
-	})
+	gopts := s.graderOptions(ctx, snap, s.cfg.GradeWorkers)
+	gopts.DurationSec = int(snap.Duration.Seconds())
+	gopts.ElapsedSec = elapsed
+	res := grader.Grade(ctx, b, snap.QuestionIDs, gopts)
 	res = s.mergeSavedResults(b, res)
 	var domScores []history.DomainScore
 	for _, d := range res.Domains {

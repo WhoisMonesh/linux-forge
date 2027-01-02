@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/ledger.conf
 # Production configuration: ledger.conf (redis-hardening-ledger-redis | db147)
 # Track: databases-messaging | Environment: production
 # redis instance ledger
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

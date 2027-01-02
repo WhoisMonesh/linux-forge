@@ -23,5 +23,14 @@
     "points": 4,
     "path": "/etc/bind/named.conf.options",
     "regex": "recursion\\s+yes;"
+  },
+  {
+    "id": "cmd_dns_verify",
+    "desc": "DNS zone & recursion options both fixed",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -q '10.20.30.40' /etc/bind/zones/db.corp.internal && grep -q 'recursion yes;' /etc/bind/named.conf.options",
+    "expect": "0",
+    "why": "Both authoritative A record and forwarding recursion must be restored."
   }
 ]

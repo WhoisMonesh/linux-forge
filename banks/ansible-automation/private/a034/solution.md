@@ -1,8 +1,8 @@
 ```bash
-grep -n 'deprecated_pkg' /opt/ansible/playbooks/install-grafana.yml
-sed -i 's|deprecated_pkg|grafana|g' /opt/ansible/playbooks/install-grafana.yml
+grep -n 'legacy_pkg' /opt/ansible/playbooks/install-grafana.yml
+sed -i 's|legacy_pkg|grafana|g' /opt/ansible/playbooks/install-grafana.yml
 ansible-playbook --syntax-check /opt/ansible/playbooks/install-grafana.yml
 cat /opt/ansible/playbooks/install-grafana.yml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/ansible/playbooks/install-grafana.yml` contained a drifted/misconfigured value (`deprecated_pkg`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/ansible/playbooks/install-grafana.yml` contained a drifted/misconfigured value (`legacy_pkg`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

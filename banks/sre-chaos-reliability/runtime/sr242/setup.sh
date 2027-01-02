@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/key.md
 <!-- Operational runbook: key.md | sr242 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status key`
 2. Inspect `journalctl -u key -n 50`

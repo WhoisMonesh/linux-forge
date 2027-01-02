@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/alert.md
 <!-- Operational runbook: alert.md | sr189 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status alert`
 2. Inspect `journalctl -u alert -n 50`

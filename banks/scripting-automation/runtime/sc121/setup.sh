@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting alpha.sh"
 set -euo pipefail
 # task: alpha
-deprecated_script_val
+strict_mode_disabled
 log "Completed alpha.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/alpha.sh

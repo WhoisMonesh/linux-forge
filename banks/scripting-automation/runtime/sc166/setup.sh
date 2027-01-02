@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting matrix.sh"
 set -euo pipefail
 # task: matrix
-deprecated_script_val
+strict_mode_disabled
 log "Completed matrix.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/matrix.sh

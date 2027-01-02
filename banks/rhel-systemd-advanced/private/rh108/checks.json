@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/systemd/system/watch-gw.path",
-    "contains": "deprecated_unit_val",
+    "contains": "restart_policy_never",
     "absent": true
   },
   {

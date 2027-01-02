@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/disable-ipv6.yml
   tasks:
     - name: Execute disable-ipv6
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

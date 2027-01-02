@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting zeta.sh"
 set -euo pipefail
 # task: zeta
-deprecated_script_val
+strict_mode_disabled
 log "Completed zeta.sh"
 EOF
 chmod 0644 /opt/scripts/audit/zeta.sh

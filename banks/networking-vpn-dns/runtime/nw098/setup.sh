@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/jet.corefile
 # Production configuration (jet.corefile | networking-vpn-dns/nw098)
-deprecated_net_rule {
+legacy_accept_all_rule {
     forward . 10.20.30.1
     cache 30
 }

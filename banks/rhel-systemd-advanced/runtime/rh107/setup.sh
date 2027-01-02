@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-grpc.path
 [Unit]
 Description=Watch grpc
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

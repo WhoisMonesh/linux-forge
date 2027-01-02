@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/apisix/upstreams/flow.yaml",
-    "contains": "deprecated_mesh_val",
+    "contains": "mtls_mode_disabled",
     "absent": true
   },
   {

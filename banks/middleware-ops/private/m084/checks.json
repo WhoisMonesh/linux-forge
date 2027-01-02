@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/cron.d/cert-check",
-    "contains": "deprecated_mw_val",
+    "contains": "keepalive_disabled",
     "absent": true
   },
   {

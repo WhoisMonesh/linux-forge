@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/ansible-lint.yml
 ---
 # Production YAML configuration (github-actions-workflow-ansi | observability-cicd/o055)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

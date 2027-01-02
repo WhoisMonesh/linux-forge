@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/InstanceDown.yml",
-    "contains": "alert: LegacyPlaceholder_o005",
+    "contains": "alert: UnconfiguredServiceAlert_o005",
     "absent": true
   },
   {

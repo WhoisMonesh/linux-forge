@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting nimbus.py"
 # task: nimbus
-deprecated_script_val
+strict_mode_disabled
 log "Completed nimbus.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/nimbus.py

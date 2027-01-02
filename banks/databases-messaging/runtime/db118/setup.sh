@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/crm.conf
 # Production configuration: crm.conf (redis-hardening-crm-redis | db118)
 # Track: databases-messaging | Environment: production
 # redis instance crm
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

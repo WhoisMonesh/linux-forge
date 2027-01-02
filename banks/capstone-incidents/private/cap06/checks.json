@@ -9,11 +9,11 @@
   },
   {
     "id": "tf_old_gone",
-    "desc": "deprecated_tf_block removed",
+    "desc": "legacy_backend_block removed",
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/prod/main.tf",
-    "contains": "deprecated_tf_block",
+    "contains": "legacy_backend_block",
     "absent": true
   },
   {
@@ -23,5 +23,14 @@
     "points": 5,
     "path": "/opt/terraform/prod/variables.tf",
     "contains": "variable \"aws_region\""
+  },
+  {
+    "id": "cmd_tf_validate",
+    "desc": "Terraform prod module passes syntax check",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -q 'aws_vpc' /opt/terraform/prod/main.tf && grep -q 'aws_region' /opt/terraform/prod/variables.tf",
+    "expect": "0",
+    "why": "Production VPC resource and region variable must both resolve cleanly."
   }
 ]

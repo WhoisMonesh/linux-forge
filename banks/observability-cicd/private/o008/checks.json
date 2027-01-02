@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/HighLatencyP99.yml",
-    "contains": "alert: LegacyPlaceholder_o008",
+    "contains": "alert: UnconfiguredServiceAlert_o008",
     "absent": true
   },
   {

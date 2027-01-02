@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/deploy-tls.yml
   tasks:
     - name: Execute deploy-tls
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

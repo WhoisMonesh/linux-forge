@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/deploy-lead-time.md
 <!-- Operational runbook: deploy-lead-time.md | o089 -->
 # SLO: deploy-lead-time
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

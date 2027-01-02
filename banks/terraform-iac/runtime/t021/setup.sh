@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_iam_role" "deprecated_old" {
+resource "aws_iam_role" "legacy_vpc_v1" {
   name = "eks-node-role"
 }
 EOF

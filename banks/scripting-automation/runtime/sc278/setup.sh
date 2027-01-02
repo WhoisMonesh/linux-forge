@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting jet.py"
 # task: jet
-deprecated_script_val
+strict_mode_disabled
 log "Completed jet.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/jet.py

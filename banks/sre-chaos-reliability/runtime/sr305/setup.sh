@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/kiosk.md
 <!-- Operational runbook: kiosk.md | sr305 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: kiosk survives single-AZ failover
 - Abort threshold: 5xx > 2%

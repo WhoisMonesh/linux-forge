@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting omega.py"
 # task: omega
-deprecated_script_val
+strict_mode_disabled
 log "Completed omega.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/omega.py

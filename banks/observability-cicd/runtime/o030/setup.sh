@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/redis-aof.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-re | observability-cicd/o030)
 pipeline:
-  deprecated_alert_val
+  alert_route_unassigned
   source: /var/log/redis-aof.log
   sink: http://loki.internal:3100
 # Metadata baseline

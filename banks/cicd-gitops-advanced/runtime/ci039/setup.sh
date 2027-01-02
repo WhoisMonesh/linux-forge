@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/kernel/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-kerne | cicd-gitops-advanced/ci039)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing kernel

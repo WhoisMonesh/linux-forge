@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/fed.md
 <!-- Operational runbook: fed.md | sr283 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: fed survives single-AZ failover
 - Abort threshold: 5xx > 2%

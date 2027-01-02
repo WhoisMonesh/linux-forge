@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/hr.md
 <!-- Operational runbook: hr.md | sr297 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: hr survives single-AZ failover
 - Abort threshold: 5xx > 2%

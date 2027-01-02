@@ -15,9 +15,20 @@ import (
 // regex_match, json_key, yaml_key, ini_value, systemd_directive,
 // command_exit, tcp_listen, http_status.
 func runBehavioralCheck(c bank.CheckSpec, sb *linuxsim.Sandbox, pass func(string, string) CheckResult, fail func(string, string, string) CheckResult) (CheckResult, bool) {
+	return runBehavioralCheckIO(c, sb, sb.ReadFile, sb.RunAsRoot, pass, fail)
+}
+
+func runBehavioralCheckIO(
+	c bank.CheckSpec,
+	sb *linuxsim.Sandbox,
+	readFile func(string) (string, error),
+	execCmd func(string) (string, string, int),
+	pass func(string, string) CheckResult,
+	fail func(string, string, string) CheckResult,
+) (CheckResult, bool) {
 	switch c.Kind {
 	case "regex_match":
-		raw, err := sb.ReadFile(c.Path)
+		raw, err := readFile(c.Path)
 		if err != nil {
 			if c.Absent {
 				return pass("file absent", "absent"), true
@@ -44,7 +55,7 @@ func runBehavioralCheck(c bank.CheckSpec, sb *linuxsim.Sandbox, pass func(string
 		return fail(fmt.Sprintf("%s did not match /%s/", c.Path, c.Regex), "no match", c.Regex), true
 
 	case "json_key":
-		raw, err := sb.ReadFile(c.Path)
+		raw, err := readFile(c.Path)
 		if err != nil {
 			return fail(fmt.Sprintf("%s missing", c.Path), "missing", c.Key), true
 		}
@@ -72,7 +83,7 @@ func runBehavioralCheck(c bank.CheckSpec, sb *linuxsim.Sandbox, pass func(string
 		return pass(fmt.Sprintf("%s=%s", c.Key, got), got), true
 
 	case "ini_value", "systemd_directive":
-		raw, err := sb.ReadFile(c.Path)
+		raw, err := readFile(c.Path)
 		if err != nil {
 			return fail(fmt.Sprintf("%s missing", c.Path), "missing", c.Key), true
 		}
@@ -99,7 +110,7 @@ func runBehavioralCheck(c bank.CheckSpec, sb *linuxsim.Sandbox, pass func(string
 		return pass(fmt.Sprintf("%s=%s", c.Key, val), val), true
 
 	case "yaml_key":
-		raw, err := sb.ReadFile(c.Path)
+		raw, err := readFile(c.Path)
 		if err != nil {
 			return fail(fmt.Sprintf("%s missing", c.Path), "missing", c.Key), true
 		}
@@ -122,7 +133,7 @@ func runBehavioralCheck(c bank.CheckSpec, sb *linuxsim.Sandbox, pass func(string
 		return pass(fmt.Sprintf("%s=%s", c.Key, val), val), true
 
 	case "command_exit":
-		out, errb, code := sb.RunAsRoot(c.Command)
+		out, errb, code := execCmd(c.Command)
 		wantCode := 0
 		if c.Expect != "" {
 			if n, err := strconv.Atoi(strings.TrimSpace(c.Expect)); err == nil {
@@ -183,7 +194,7 @@ func runBehavioralCheck(c bank.CheckSpec, sb *linuxsim.Sandbox, pass func(string
 			want = 200
 		}
 		cmd := "curl -s -o /dev/null -w '%{http_code}' " + c.URL
-		out, _, code := sb.RunAsRoot(cmd)
+		out, _, code := execCmd(cmd)
 		gotCode, _ := strconv.Atoi(strings.TrimSpace(out))
 		if code == 0 && gotCode == want {
 			return pass(fmt.Sprintf("HTTP %d from %s", gotCode, c.URL), strconv.Itoa(gotCode)), true

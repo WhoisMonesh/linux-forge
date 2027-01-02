@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/file.md
 <!-- Operational runbook: file.md | sr284 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: file survives single-AZ failover
 - Abort threshold: 5xx > 2%

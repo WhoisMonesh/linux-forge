@@ -3,7 +3,7 @@ mkdir -p /opt/idp/finops
 cat <<'EOF' > /opt/idp/finops/git.yaml
 ---
 # Production YAML configuration (finops-budget-policy-git-fin | finops-platform-idp/fi291)
-deprecated_policy_val
+cost_center_unassigned
 monthly_budget_usd: 21500
 alert_threshold_pct: 80
 # Metadata baseline

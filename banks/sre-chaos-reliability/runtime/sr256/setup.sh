@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/auto.md
 <!-- Operational runbook: auto.md | sr256 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: auto survives single-AZ failover
 - Abort threshold: 5xx > 2%

@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/KafkaConsumerLag.yml
 groups:
   - name: KafkaConsumerLag
     rules:
-      - alert: LegacyPlaceholder_o015
+      - alert: UnconfiguredServiceAlert_o015
         expr: up == 0
         for: 5m
 # Metadata baseline

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/gql.md
 <!-- Operational runbook: gql.md | sr292 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: gql survives single-AZ failover
 - Abort threshold: 5xx > 2%

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_elasticache_cluster" "deprecated_old" {
+resource "aws_elasticache_cluster" "legacy_vpc_v1" {
   engine = "redis"
 }
 EOF

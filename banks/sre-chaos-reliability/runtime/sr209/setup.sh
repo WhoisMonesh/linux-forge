@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/cms.md
 <!-- Operational runbook: cms.md | sr209 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status cms`
 2. Inspect `journalctl -u cms -n 50`

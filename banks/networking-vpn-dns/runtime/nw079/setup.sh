@@ -2,7 +2,7 @@
 mkdir -p /etc/coredns/conf.d
 cat <<'EOF' > /etc/coredns/conf.d/core.corefile
 # Production configuration (core.corefile | networking-vpn-dns/nw079)
-deprecated_net_rule {
+legacy_accept_all_rule {
     forward . 10.20.30.1
     cache 30
 }

@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/OOMKillDetected.yml
 groups:
   - name: OOMKillDetected
     rules:
-      - alert: LegacyPlaceholder_o019
+      - alert: UnconfiguredServiceAlert_o019
         expr: up == 0
         for: 5m
 # Metadata baseline

@@ -5,5 +5,5 @@ cat <<'EOF' > /opt/loadtest/k6/fw.js
 // Owner: platform-sre | Environment: production
 import http from 'k6/http';
 export const options = { vus: 50, duration: '30s' };
-export default function () { http.get('deprecated_slo_val'); }
+export default function () { http.get('slo_budget_unbounded'); }
 EOF

@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-certbot.yml
 ---
-# Ansible Automation YAML (ansible-automate-deprecated_pkg-tls | a038)
+# Ansible Automation YAML (ansible-automate-legacy_pkg-tls | a038)
 - name: Automate Certbot TLS Playbook
   hosts: all
   become: true

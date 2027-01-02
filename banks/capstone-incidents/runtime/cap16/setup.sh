@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/gitops/values.yaml
 replicaCount: 0
 image:
   repository: ghcr.io/corp/api
-  tag: broken-dev
+  tag: staging-latest-mutable
 EOF
 cat <<'EOF' > /opt/gitops/argocd-app.yaml
 apiVersion: argoproj.io/v1alpha1

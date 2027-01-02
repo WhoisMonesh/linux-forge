@@ -29,7 +29,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/wireguard/wg-bridge.conf",
-    "contains": "deprecated_net_rule",
+    "contains": "legacy_accept_all_rule",
     "absent": true
   },
   {

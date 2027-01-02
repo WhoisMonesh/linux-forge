@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/loyalty.conf
 # Production configuration: loyalty.conf (redis-hardening-loyalty-redi | db150)
 # Track: databases-messaging | Environment: production
 # redis instance loyalty
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

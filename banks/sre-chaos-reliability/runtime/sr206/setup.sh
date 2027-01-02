@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/chat.md
 <!-- Operational runbook: chat.md | sr206 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status chat`
 2. Inspect `journalctl -u chat -n 50`

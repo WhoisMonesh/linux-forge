@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/data/dbt/models/idx.sql",
-    "contains": "old_pipeline_dag",
+    "contains": "legacy_etl_v1_dag",
     "absent": true
   },
   {

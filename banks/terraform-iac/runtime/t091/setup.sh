@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_ssh_bastion" {
   name = "sg_ssh_bastion"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 22
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

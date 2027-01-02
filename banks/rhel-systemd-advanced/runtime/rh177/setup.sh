@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-ing.slice
 # Systemd unit: app-ing.slice (rh177)
 [Unit]
-deprecated_unit_val
+restart_policy_never
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

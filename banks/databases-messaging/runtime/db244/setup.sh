@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/invoice.properties
 # Production configuration: invoice.properties (kafka-broker-config-invoice- | db244)
 # Track: databases-messaging | Environment: production
 # kafka topic invoice
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db244)

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/nexus/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-nexus | cicd-gitops-advanced/ci051)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing nexus

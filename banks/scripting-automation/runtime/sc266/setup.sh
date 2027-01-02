@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting fiber.py"
 # task: fiber
-deprecated_script_val
+strict_mode_disabled
 log "Completed fiber.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/fiber.py

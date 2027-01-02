@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/karpenter/ha.yaml
 apiVersion: karpenter.sh/v1
 kind: NodePool
 metadata:
-  deprecated_policy_val
+  cost_center_unassigned
 spec:
   limits:
     cpu: "100"

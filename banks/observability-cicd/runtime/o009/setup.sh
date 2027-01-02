@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/PostgresDown.yml
 groups:
   - name: PostgresDown
     rules:
-      - alert: LegacyPlaceholder_o009
+      - alert: UnconfiguredServiceAlert_o009
         expr: up == 0
         for: 5m
 # Metadata baseline

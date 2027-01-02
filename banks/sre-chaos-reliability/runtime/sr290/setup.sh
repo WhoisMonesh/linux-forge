@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/geo.md
 <!-- Operational runbook: geo.md | sr290 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: geo survives single-AZ failover
 - Abort threshold: 5xx > 2%

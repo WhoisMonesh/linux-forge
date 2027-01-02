@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/mesh.md
 <!-- Operational runbook: mesh.md | sr247 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status mesh`
 2. Inspect `journalctl -u mesh -n 50`

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting lantern.sh"
 set -euo pipefail
 # task: lantern
-deprecated_script_val
+strict_mode_disabled
 log "Completed lantern.sh"
 EOF
 chmod 0644 /opt/scripts/audit/lantern.sh

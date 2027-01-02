@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/api.conf
 # Production configuration: api.conf (redis-hardening-api-redis | db104)
 # Track: databases-messaging | Environment: production
 # redis instance api
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

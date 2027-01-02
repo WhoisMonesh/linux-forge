@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/ansible-runs.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-an | observability-cicd/o045)
 pipeline:
-  deprecated_alert_val
+  alert_route_unassigned
   source: /var/log/ansible-runs.log
   sink: http://loki.internal:3100
 # Metadata baseline

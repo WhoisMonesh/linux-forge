@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/NginxDown.yml
 groups:
   - name: NginxDown
     rules:
-      - alert: LegacyPlaceholder_o013
+      - alert: UnconfiguredServiceAlert_o013
         expr: up == 0
         for: 5m
 # Metadata baseline

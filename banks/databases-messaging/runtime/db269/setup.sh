@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/dashboard.yml
 ---
 # Production YAML configuration (elasticsearch-config-dashboa | databases-messaging/db269)
 # elastic dashboard
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

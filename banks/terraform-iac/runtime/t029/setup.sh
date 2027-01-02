@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_dynamodb_table" "deprecated_old" {
+resource "aws_dynamodb_table" "legacy_vpc_v1" {
   name = "terraform-locks"
 }
 EOF

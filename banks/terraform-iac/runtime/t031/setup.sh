@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "google_compute_network" "deprecated_old" {
+resource "google_compute_network" "legacy_vpc_v1" {
   name = "prod-vpc"
 }
 EOF

@@ -1,7 +1,7 @@
 ```bash
-grep -n 'deprecated_alert_val' /opt/cicd/.github/workflows/java-maven-ci.yml
-sed -i 's|deprecated_alert_val|name: java-maven-ci|g' /opt/cicd/.github/workflows/java-maven-ci.yml
+grep -n 'alert_route_unassigned' /opt/cicd/.github/workflows/java-maven-ci.yml
+sed -i 's|alert_route_unassigned|name: java-maven-ci|g' /opt/cicd/.github/workflows/java-maven-ci.yml
 cat /opt/cicd/.github/workflows/java-maven-ci.yml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/cicd/.github/workflows/java-maven-ci.yml` contained a drifted/misconfigured value (`deprecated_alert_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/cicd/.github/workflows/java-maven-ci.yml` contained a drifted/misconfigured value (`alert_route_unassigned`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

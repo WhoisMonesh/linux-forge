@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/sshd-auth.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-ss | observability-cicd/o026)
 pipeline:
-  deprecated_alert_val
+  alert_route_unassigned
   source: /var/log/sshd-auth.log
   sink: http://loki.internal:3100
 # Metadata baseline

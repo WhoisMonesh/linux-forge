@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/mysql/mysql.conf.d/jobs.cnf",
-    "contains": "deprecated_db_param",
+    "contains": "autovacuum_off",
     "absent": true
   },
   {

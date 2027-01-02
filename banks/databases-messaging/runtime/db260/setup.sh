@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/booking.yml
 ---
 # Production YAML configuration (elasticsearch-config-booking | databases-messaging/db260)
 # elastic booking
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

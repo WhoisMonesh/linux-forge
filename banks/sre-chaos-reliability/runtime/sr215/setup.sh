@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/dns.md
 <!-- Operational runbook: dns.md | sr215 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status dns`
 2. Inspect `journalctl -u dns -n 50`

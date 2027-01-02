@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/HighMemoryUsage.yml
 groups:
   - name: HighMemoryUsage
     rules:
-      - alert: LegacyPlaceholder_o002
+      - alert: UnconfiguredServiceAlert_o002
         expr: up == 0
         for: 5m
 # Metadata baseline

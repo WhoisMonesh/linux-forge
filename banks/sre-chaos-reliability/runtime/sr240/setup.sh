@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/inv.md
 <!-- Operational runbook: inv.md | sr240 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status inv`
 2. Inspect `journalctl -u inv -n 50`

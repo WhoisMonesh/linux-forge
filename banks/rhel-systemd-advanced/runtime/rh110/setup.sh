@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-hook.path
 [Unit]
 Description=Watch hook
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

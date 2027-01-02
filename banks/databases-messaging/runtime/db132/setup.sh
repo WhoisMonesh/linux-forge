@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/forum.conf
 # Production configuration: forum.conf (redis-hardening-forum-redis | db132)
 # Track: databases-messaging | Environment: production
 # redis instance forum
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

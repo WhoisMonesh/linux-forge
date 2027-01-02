@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/epsilon/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-epsil | cicd-gitops-advanced/ci005)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing epsilon

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/jobs.yml
 ---
 # Production YAML configuration (elasticsearch-config-jobs-el | databases-messaging/db295)
 # elastic jobs
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

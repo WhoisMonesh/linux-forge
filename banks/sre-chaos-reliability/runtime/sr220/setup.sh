@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/exp.md
 <!-- Operational runbook: exp.md | sr220 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status exp`
 2. Inspect `journalctl -u exp -n 50`

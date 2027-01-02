@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting edge.py"
 # task: edge
-deprecated_script_val
+strict_mode_disabled
 log "Completed edge.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/edge.py

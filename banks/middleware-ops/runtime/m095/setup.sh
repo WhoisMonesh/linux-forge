@@ -2,6 +2,6 @@
 mkdir -p /etc/cron.d
 cat <<'EOF' > /etc/cron.d/standup-digest
 # Production configuration (standup-digest | middleware-ops/m095)
-deprecated_mw_val
+keepalive_disabled
 # End managed section (m095)
 EOF

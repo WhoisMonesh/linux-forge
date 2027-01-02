@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/backup-db.yml
   tasks:
     - name: Execute backup-db
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

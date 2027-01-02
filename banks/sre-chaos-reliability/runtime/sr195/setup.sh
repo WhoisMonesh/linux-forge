@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/bak.md
 <!-- Operational runbook: bak.md | sr195 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status bak`
 2. Inspect `journalctl -u bak -n 50`

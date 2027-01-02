@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-tmux.yml
 ---
-# Ansible Automation YAML (ansible-install-deprecated_pkg-multipl | a041)
+# Ansible Automation YAML (ansible-install-legacy_pkg-multipl | a041)
 - name: Install Tmux Multiplexer Playbook
   hosts: all
   become: true

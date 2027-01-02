@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting onyx.py"
 # task: onyx
-deprecated_script_val
+strict_mode_disabled
 log "Completed onyx.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/onyx.py

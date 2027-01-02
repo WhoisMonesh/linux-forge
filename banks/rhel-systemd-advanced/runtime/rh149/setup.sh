@@ -3,7 +3,7 @@ mkdir -p /etc/systemd/system
 cat <<'EOF' > /etc/systemd/system/app-crm.slice
 # Systemd unit: app-crm.slice (rh149)
 [Unit]
-deprecated_unit_val
+restart_policy_never
 [Slice]
 CPUQuota=50%
 MemoryMax=1G

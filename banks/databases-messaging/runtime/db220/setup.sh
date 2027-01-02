@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/data.properties
 # Production configuration: data.properties (kafka-broker-config-data-kaf | db220)
 # Track: databases-messaging | Environment: production
 # kafka topic data
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db220)

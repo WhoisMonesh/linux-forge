@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_db_instance" "deprecated_old" {
+resource "aws_db_instance" "legacy_vpc_v1" {
   engine = "postgres"
 }
 EOF

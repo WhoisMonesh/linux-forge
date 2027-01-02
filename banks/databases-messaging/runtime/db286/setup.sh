@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/graphql.yml
 ---
 # Production YAML configuration (elasticsearch-config-graphql | databases-messaging/db286)
 # elastic graphql
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

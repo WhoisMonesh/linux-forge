@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-map.path
 [Unit]
 Description=Watch map
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

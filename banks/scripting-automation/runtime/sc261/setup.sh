@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting drift.py"
 # task: drift
-deprecated_script_val
+strict_mode_disabled
 log "Completed drift.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/drift.py

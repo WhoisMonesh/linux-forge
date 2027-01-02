@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting nova.py"
 # task: nova
-deprecated_script_val
+strict_mode_disabled
 log "Completed nova.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/nova.py

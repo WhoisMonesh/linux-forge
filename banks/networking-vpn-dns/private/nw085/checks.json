@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/falcon.corefile",
-    "contains": "deprecated_net_rule",
+    "contains": "legacy_accept_all_rule",
     "absent": true
   },
   {

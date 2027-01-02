@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/hr.conf
 # Production configuration: hr.conf (redis-hardening-hr-redis | db139)
 # Track: databases-messaging | Environment: production
 # redis instance hr
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

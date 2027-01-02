@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/geo.conf
 # Production configuration: geo.conf (redis-hardening-geo-redis | db135)
 # Track: databases-messaging | Environment: production
 # redis instance geo
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting mesh.py"
 # task: mesh
-deprecated_script_val
+strict_mode_disabled
 log "Completed mesh.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/mesh.py

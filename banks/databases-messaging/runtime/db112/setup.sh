@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/catalog.conf
 # Production configuration: catalog.conf (redis-hardening-catalog-redi | db112)
 # Track: databases-messaging | Environment: production
 # redis instance catalog
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

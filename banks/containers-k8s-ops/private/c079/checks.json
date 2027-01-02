@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/k8s/poddisruptionbudget-api-pdb.yaml",
-    "contains": "deprecated_k8s_val",
+    "contains": "probes_unconfigured",
     "absent": true
   },
   {

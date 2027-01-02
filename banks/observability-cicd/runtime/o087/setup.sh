@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/incident-mtta.md
 <!-- Operational runbook: incident-mtta.md | o087 -->
 # SLO: incident-mtta
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

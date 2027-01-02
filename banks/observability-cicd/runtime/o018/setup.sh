@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/NodeLoadTooHigh.yml
 groups:
   - name: NodeLoadTooHigh
     rules:
-      - alert: LegacyPlaceholder_o018
+      - alert: UnconfiguredServiceAlert_o018
         expr: up == 0
         for: 5m
 # Metadata baseline

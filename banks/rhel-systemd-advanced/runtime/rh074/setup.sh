@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-blob.path
 [Unit]
 Description=Watch blob
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

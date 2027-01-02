@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/blob.md
 <!-- Operational runbook: blob.md | sr198 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status blob`
 2. Inspect `journalctl -u blob -n 50`

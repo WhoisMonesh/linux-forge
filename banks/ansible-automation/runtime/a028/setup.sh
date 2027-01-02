@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-nginx.yml
 ---
-# Ansible Automation YAML (ansible-install-start-deprecated_pkg- | a028)
+# Ansible Automation YAML (ansible-install-start-legacy_pkg- | a028)
 - name: Install & Start Nginx Playbook
   hosts: all
   become: true

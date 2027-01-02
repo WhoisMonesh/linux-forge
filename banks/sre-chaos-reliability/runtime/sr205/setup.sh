@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/cert.md
 <!-- Operational runbook: cert.md | sr205 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status cert`
 2. Inspect `journalctl -u cert -n 50`

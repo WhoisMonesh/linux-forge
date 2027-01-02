@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/NginxReloadFailed.yml",
-    "contains": "alert: LegacyPlaceholder_o014",
+    "contains": "alert: UnconfiguredServiceAlert_o014",
     "absent": true
   },
   {

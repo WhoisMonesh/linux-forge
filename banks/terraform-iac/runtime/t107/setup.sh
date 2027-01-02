@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_elastic_9200" {
   name = "sg_elastic_9200"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 9200
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

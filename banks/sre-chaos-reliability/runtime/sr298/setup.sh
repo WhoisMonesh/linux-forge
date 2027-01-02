@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/iam.md
 <!-- Operational runbook: iam.md | sr298 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: iam survives single-AZ failover
 - Abort threshold: 5xx > 2%

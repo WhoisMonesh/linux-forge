@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/batch.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-batch-a | service-mesh-api-gw/se258)
-deprecated_mesh_val
+mtls_mode_disabled
 type: roundrobin
 nodes:
   "127.0.0.1:8709": 1

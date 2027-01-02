@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/delta/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-delta | cicd-gitops-advanced/ci004)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing delta

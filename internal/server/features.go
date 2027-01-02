@@ -39,11 +39,21 @@ func (s *Server) handleRunSolution(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	cmd := strings.TrimSpace(m[1])
-	stdout, stderr, exitCode := s.sandbox.RunAsRoot(cmd)
-	res := grader.Grade(context.Background(), b, []string{qid}, grader.Options{
-		Workers: 1, Sandbox: s.sandbox, Params: snap.Params, Answers: snap.Answers, TimeSpent: snap.TimeSpent,
-		Mode: string(snap.Mode), Seed: snap.Seed,
-	})
+	var stdout, stderr string
+	var exitCode int
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		ctx, cancel := context.WithTimeout(r.Context(), containerExecTimeout)
+		var execErr error
+		stdout, stderr, exitCode, execErr = s.container.exec(ctx, engine, cmd, "")
+		cancel()
+		if execErr != nil {
+			stderr = execErr.Error()
+			exitCode = 1
+		}
+	} else {
+		stdout, stderr, exitCode = s.sandbox.RunAsRoot(cmd)
+	}
+	res := grader.Grade(r.Context(), b, []string{qid}, s.graderOptions(r.Context(), snap, 1))
 	var qr any
 	if len(res.Questions) > 0 {
 		qr = res.Questions[0]
@@ -174,7 +184,13 @@ func (s *Server) handleSystemFile(w http.ResponseWriter, r *http.Request) {
 		writeErr(w, http.StatusBadRequest, "valid absolute path required")
 		return
 	}
-	data, err := s.sandbox.ReadFile(p)
+	var data string
+	var err error
+	if engine, ok := s.activeContainer(); ok && s.container != nil {
+		data, err = s.container.readFile(r.Context(), engine, p)
+	} else {
+		data, err = s.sandbox.ReadFile(p)
+	}
 	if err != nil {
 		writeErr(w, http.StatusNotFound, err.Error())
 		return

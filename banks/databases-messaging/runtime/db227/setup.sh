@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/feed.properties
 # Production configuration: feed.properties (kafka-broker-config-feed-kaf | db227)
 # Track: databases-messaging | Environment: production
 # kafka topic feed
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db227)

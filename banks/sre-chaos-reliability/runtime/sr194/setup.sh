@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/auto.md
 <!-- Operational runbook: auto.md | sr194 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status auto`
 2. Inspect `journalctl -u auto -n 50`

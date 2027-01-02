@@ -6,4 +6,4 @@
 
 ---
 
-**Fix strategy:** Update `host_key_checking = False`, rename `web_tier_old` → `[web_tier]`, and replace `deprecated_pkg` → `nginx`.
+**Fix strategy:** Update `host_key_checking = False`, rename `web_tier_old` → `[web_tier]`, and replace `legacy_pkg` → `nginx`.

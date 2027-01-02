@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/grpc.properties
 # Production configuration: grpc.properties (kafka-broker-config-grpc-kaf | db237)
 # Track: databases-messaging | Environment: production
 # kafka topic grpc
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db237)

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/db.md
 <!-- Operational runbook: db.md | sr214 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status db`
 2. Inspect `journalctl -u db -n 50`

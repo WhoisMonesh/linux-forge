@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/udev/rules.d/99-cart.rules",
-    "contains": "deprecated_unit_val",
+    "contains": "restart_policy_never",
     "absent": true
   },
   {

@@ -21,7 +21,7 @@ locals {
   }
 }
 
-resource "aws_vpc" "deprecated_old" {
+resource "aws_vpc" "legacy_vpc_v1" {
   cidr_block = "10.0.0.0/16"
 }
 EOF

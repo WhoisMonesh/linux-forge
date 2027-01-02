@@ -27,7 +27,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/usr/local/bin/ssh-audit.sh",
-    "contains": "deprecated_sre_opt",
+    "contains": "legacy_drain_mode",
     "absent": true
   },
   {

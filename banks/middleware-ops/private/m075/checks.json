@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/nginx/conf.d/status.conf",
-    "contains": "deprecated_mw_val",
+    "contains": "keepalive_disabled",
     "absent": true
   },
   {

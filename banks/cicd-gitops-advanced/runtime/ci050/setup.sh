@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/meteor/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-meteo | cicd-gitops-advanced/ci050)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing meteor

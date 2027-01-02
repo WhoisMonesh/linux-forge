@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/lantern/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-lante | cicd-gitops-advanced/ci041)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing lantern

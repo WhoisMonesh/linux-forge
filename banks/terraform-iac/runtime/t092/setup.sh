@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_postgres_priv" {
   name = "sg_postgres_priv"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 5432
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

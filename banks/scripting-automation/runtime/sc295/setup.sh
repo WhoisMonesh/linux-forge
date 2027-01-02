@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting oasis.py"
 # task: oasis
-deprecated_script_val
+strict_mode_disabled
 log "Completed oasis.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/oasis.py

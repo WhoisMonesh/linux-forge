@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/set-timezone.yml
 ---
 # Ansible Automation YAML (ansible-standardize-utc-time | a059)
-- name: Standardize deprecated_pkg Timezone Playbook
+- name: Standardize legacy_pkg Timezone Playbook
   hosts: all
   become: true
   tasks:

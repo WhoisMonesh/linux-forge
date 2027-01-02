@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_grafana_ui" {
   name = "sg_grafana_ui"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 3000
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-git.path
 [Unit]
 Description=Watch git
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

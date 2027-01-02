@@ -2,6 +2,6 @@
 mkdir -p /etc/cron.d
 cat <<'EOF' > /etc/cron.d/queue-depth
 # Production configuration (queue-depth | middleware-ops/m088)
-deprecated_mw_val
+keepalive_disabled
 # End managed section (m088)
 EOF

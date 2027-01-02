@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/SystemdUnitFailed.yml",
-    "contains": "alert: LegacyPlaceholder_o017",
+    "contains": "alert: UnconfiguredServiceAlert_o017",
     "absent": true
   },
   {

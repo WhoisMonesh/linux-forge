@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting peak.py"
 # task: peak
-deprecated_script_val
+strict_mode_disabled
 log "Completed peak.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/peak.py

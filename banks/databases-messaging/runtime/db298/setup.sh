@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/legal.yml
 ---
 # Production YAML configuration (elasticsearch-config-legal-e | databases-messaging/db298)
 # elastic legal
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

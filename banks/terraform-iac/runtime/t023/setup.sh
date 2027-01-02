@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_ecr_repository" "deprecated_old" {
+resource "aws_ecr_repository" "legacy_vpc_v1" {
   name = "backend-api"
 }
 EOF

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/kong/routes/bus.yaml
 # Production YAML configuration (kong-declarative-route-bus-k | service-mesh-api-gw/se200)
 _format_version: "3.0"
 services:
-  - deprecated_mesh_val
+  - mtls_mode_disabled
     url: http://127.0.0.1:8613
 # Metadata baseline
 # managed-by: linux-forge-ops

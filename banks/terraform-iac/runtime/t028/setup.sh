@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_sns_topic" "deprecated_old" {
+resource "aws_sns_topic" "legacy_vpc_v1" {
   name = "ops-alerts"
 }
 EOF

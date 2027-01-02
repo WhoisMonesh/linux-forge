@@ -2,7 +2,7 @@
 mkdir -p /opt/ansible/playbooks
 cat <<'EOF' > /opt/ansible/playbooks/install-jq.yml
 ---
-# Ansible Automation YAML (ansible-install-deprecated_pkg-json-cli- | a042)
+# Ansible Automation YAML (ansible-install-legacy_pkg-json-cli- | a042)
 - name: Install JQ JSON CLI Playbook
   hosts: all
   become: true

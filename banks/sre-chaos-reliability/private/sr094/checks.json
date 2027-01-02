@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/loadtest/k6/etl.js",
-    "contains": "deprecated_slo_val",
+    "contains": "slo_budget_unbounded",
     "absent": true
   },
   {

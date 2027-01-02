@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/NginxReloadFailed.yml
 groups:
   - name: NginxReloadFailed
     rules:
-      - alert: LegacyPlaceholder_o014
+      - alert: UnconfiguredServiceAlert_o014
         expr: up == 0
         for: 5m
 # Metadata baseline

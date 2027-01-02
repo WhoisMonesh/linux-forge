@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/erp.conf
 # Production configuration: erp.conf (redis-hardening-erp-redis | db124)
 # Track: databases-messaging | Environment: production
 # redis instance erp
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/handlers
 cat <<'EOF' > /opt/ansible/handlers/reload_systemd.yml
 ---
 # Production YAML configuration (idempotent-ansible-handler-r | ansible-automation/a103)
-- name: deprecated_pkg
+- name: legacy_pkg
   ansible.builtin.service:
     name: systemd
     state: reloaded

@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/CronJobMissed.yml
 groups:
   - name: CronJobMissed
     rules:
-      - alert: LegacyPlaceholder_o021
+      - alert: UnconfiguredServiceAlert_o021
         expr: up == 0
         for: 5m
 # Metadata baseline

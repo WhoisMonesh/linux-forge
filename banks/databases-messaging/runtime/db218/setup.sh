@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/crm.properties
 # Production configuration: crm.properties (kafka-broker-config-crm-kafk | db218)
 # Track: databases-messaging | Environment: production
 # kafka topic crm
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db218)

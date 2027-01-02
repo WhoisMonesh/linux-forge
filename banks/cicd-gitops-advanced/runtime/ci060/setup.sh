@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/peak/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-peak | cicd-gitops-advanced/ci060)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing peak

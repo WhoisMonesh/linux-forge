@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/HighCPUUsage.yml
 groups:
   - name: HighCPUUsage
     rules:
-      - alert: LegacyPlaceholder_o001
+      - alert: UnconfiguredServiceAlert_o001
         expr: up == 0
         for: 5m
 # Metadata baseline

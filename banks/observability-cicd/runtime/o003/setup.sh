@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/DiskSpaceLow.yml
 groups:
   - name: DiskSpaceLow
     rules:
-      - alert: LegacyPlaceholder_o003
+      - alert: UnconfiguredServiceAlert_o003
         expr: up == 0
         for: 5m
 # Metadata baseline

@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/trivy-scan.yml
 ---
 # Production YAML configuration (github-actions-workflow-triv | observability-cicd/o052)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-cms.path
 [Unit]
 Description=Watch cms
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

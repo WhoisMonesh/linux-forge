@@ -5,8 +5,8 @@ cat <<'EOF' > /etc/wireguard/wg-mercury.conf
 # Track: networking-vpn-dns | Environment: production
 [Interface]
 Address = 10.80.48.1/24
-deprecated_net_rule
-PrivateKey = SIMULATED_WG_KEY
+legacy_accept_all_rule
+PrivateKey = yAnz5Hc+gXXeD/4v4f7sM2k8pQrTuVwXyZ012345678=
 # End of managed configuration (nw168)
 EOF
 chmod 0644 /etc/wireguard/wg-mercury.conf

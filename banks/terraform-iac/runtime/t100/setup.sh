@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_vault_api" {
   name = "sg_vault_api"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 8200
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

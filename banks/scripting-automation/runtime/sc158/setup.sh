@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting jet.sh"
 set -euo pipefail
 # task: jet
-deprecated_script_val
+strict_mode_disabled
 log "Completed jet.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/jet.sh

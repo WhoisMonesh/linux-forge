@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/nimbus/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-nimbu | cicd-gitops-advanced/ci052)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing nimbus

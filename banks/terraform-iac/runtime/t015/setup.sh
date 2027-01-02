@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_eks_cluster" "deprecated_old" {
+resource "aws_eks_cluster" "legacy_vpc_v1" {
   name = "prod-eks"
 }
 EOF

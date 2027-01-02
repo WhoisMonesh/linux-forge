@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting theta.py"
 # task: theta
-deprecated_script_val
+strict_mode_disabled
 log "Completed theta.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/theta.py

@@ -25,5 +25,14 @@
     "path": "/opt/gitops/argocd-app.yaml",
     "key": "spec.source.targetRevision",
     "equals": "main"
+  },
+  {
+    "id": "cmd_gitops_sync",
+    "desc": "GitOps values & ArgoCD revision match production",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -q 'v2.4.1' /opt/gitops/values.yaml && grep -q 'targetRevision: main' /opt/gitops/argocd-app.yaml",
+    "expect": "0",
+    "why": "ArgoCD must deploy pinned tag v2.4.1 from main branch."
   }
 ]

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_autoscaling_group" "deprecated_old" {
+resource "aws_autoscaling_group" "legacy_vpc_v1" {
   min_size = 2
 }
 EOF

@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/InstanceDown.yml
 groups:
   - name: InstanceDown
     rules:
-      - alert: LegacyPlaceholder_o005
+      - alert: UnconfiguredServiceAlert_o005
         expr: up == 0
         for: 5m
 # Metadata baseline

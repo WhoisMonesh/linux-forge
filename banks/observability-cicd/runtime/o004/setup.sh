@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/InodeExhaustion.yml
 groups:
   - name: InodeExhaustion
     rules:
-      - alert: LegacyPlaceholder_o004
+      - alert: UnconfiguredServiceAlert_o004
         expr: up == 0
         for: 5m
 # Metadata baseline

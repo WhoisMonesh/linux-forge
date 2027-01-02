@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting carbon.py"
 # task: carbon
-deprecated_script_val
+strict_mode_disabled
 log "Completed carbon.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/carbon.py

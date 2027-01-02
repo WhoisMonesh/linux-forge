@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/db-migration.yml
 ---
 # Production YAML configuration (github-actions-workflow-db-m | observability-cicd/o065)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

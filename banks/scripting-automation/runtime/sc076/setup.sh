@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting cloud.sh"
 set -euo pipefail
 # task: cloud
-deprecated_script_val
+strict_mode_disabled
 log "Completed cloud.sh"
 EOF
 chmod 0644 /opt/scripts/backup/cloud.sh

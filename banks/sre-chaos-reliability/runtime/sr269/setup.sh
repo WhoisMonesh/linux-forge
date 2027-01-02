@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/ci.md
 <!-- Operational runbook: ci.md | sr269 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: ci survives single-AZ failover
 - Abort threshold: 5xx > 2%

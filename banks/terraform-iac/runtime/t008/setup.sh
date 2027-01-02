@@ -21,7 +21,7 @@ locals {
   }
 }
 
-resource "aws_instance" "deprecated_old" {
+resource "aws_instance" "legacy_vpc_v1" {
   instance_type = "t3.micro"
 }
 EOF

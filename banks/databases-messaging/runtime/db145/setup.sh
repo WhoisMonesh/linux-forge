@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/jobs.conf
 # Production configuration: jobs.conf (redis-hardening-jobs-redis | db145)
 # Track: databases-messaging | Environment: production
 # redis instance jobs
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

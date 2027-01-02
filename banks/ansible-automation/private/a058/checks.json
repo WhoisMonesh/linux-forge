@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/disable-ipv6.yml",
-    "contains": "deprecated_pkg",
+    "contains": "legacy_pkg",
     "absent": true
   },
   {

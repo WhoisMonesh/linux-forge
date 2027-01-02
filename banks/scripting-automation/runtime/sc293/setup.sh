@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting node.py"
 # task: node
-deprecated_script_val
+strict_mode_disabled
 log "Completed node.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/node.py

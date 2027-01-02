@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/RabbitMQQueueBacklog.yml
 groups:
   - name: RabbitMQQueueBacklog
     rules:
-      - alert: LegacyPlaceholder_o016
+      - alert: UnconfiguredServiceAlert_o016
         expr: up == 0
         for: 5m
 # Metadata baseline

@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/create-deploy-user.yml
   tasks:
     - name: Execute create-deploy-user
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting jade.sh"
 set -euo pipefail
 # task: jade
-deprecated_script_val
+strict_mode_disabled
 log "Completed jade.sh"
 EOF
 chmod 0644 /opt/scripts/backup/jade.sh

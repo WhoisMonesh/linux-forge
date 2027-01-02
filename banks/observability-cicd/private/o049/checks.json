@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/rust-cargo-ci.yml",
-    "contains": "deprecated_alert_val",
+    "contains": "alert_route_unassigned",
     "absent": true
   },
   {

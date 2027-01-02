@@ -9,7 +9,7 @@ log() { printf "%s %s %s\n" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$LOG_PREFIX" "$*";
 trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting dns-probe.sh"
-deprecated_sre_opt
+legacy_drain_mode
 log "Completed dns-probe.sh"
 EOF
 chmod 0644 /usr/local/bin/dns-probe.sh

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting fusion.sh"
 set -euo pipefail
 # task: fusion
-deprecated_script_val
+strict_mode_disabled
 log "Completed fusion.sh"
 EOF
 chmod 0644 /opt/scripts/backup/fusion.sh

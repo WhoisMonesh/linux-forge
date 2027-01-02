@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_app_8080" {
   name = "sg_app_8080"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 8080
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

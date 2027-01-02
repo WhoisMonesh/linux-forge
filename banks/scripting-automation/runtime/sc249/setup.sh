@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting apex.py"
 # task: apex
-deprecated_script_val
+strict_mode_disabled
 log "Completed apex.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/apex.py

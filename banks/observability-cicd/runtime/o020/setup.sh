@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/PodCrashLooping.yml
 groups:
   - name: PodCrashLooping
     rules:
-      - alert: LegacyPlaceholder_o020
+      - alert: UnconfiguredServiceAlert_o020
         expr: up == 0
         for: 5m
 # Metadata baseline

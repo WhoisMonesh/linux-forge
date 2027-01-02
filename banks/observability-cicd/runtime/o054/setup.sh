@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/terraform-apply.yml
 ---
 # Production YAML configuration (github-actions-workflow-terr | observability-cicd/o054)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

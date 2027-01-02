@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-cdn.path
 [Unit]
 Description=Watch cdn
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

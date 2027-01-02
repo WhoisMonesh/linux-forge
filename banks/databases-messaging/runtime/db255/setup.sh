@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/assets.yml
 ---
 # Production YAML configuration (elasticsearch-config-assets- | databases-messaging/db255)
 # elastic assets
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/jobs.properties
 # Production configuration: jobs.properties (kafka-broker-config-jobs-kaf | db245)
 # Track: databases-messaging | Environment: production
 # kafka topic jobs
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db245)

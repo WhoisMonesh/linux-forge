@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-gw.path
 [Unit]
 Description=Watch gw
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

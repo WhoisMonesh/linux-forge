@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/edge/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-edge | cicd-gitops-advanced/ci023)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing edge

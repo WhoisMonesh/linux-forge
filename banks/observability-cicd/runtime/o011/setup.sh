@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/RedisMemoryFull.yml
 groups:
   - name: RedisMemoryFull
     rules:
-      - alert: LegacyPlaceholder_o011
+      - alert: UnconfiguredServiceAlert_o011
         expr: up == 0
         for: 5m
 # Metadata baseline

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/playbooks/install-rsync.yml",
-    "contains": "deprecated_pkg",
+    "contains": "legacy_pkg",
     "absent": true
   },
   {

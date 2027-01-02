@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/api.md
 <!-- Operational runbook: api.md | sr252 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: api survives single-AZ failover
 - Abort threshold: 5xx > 2%

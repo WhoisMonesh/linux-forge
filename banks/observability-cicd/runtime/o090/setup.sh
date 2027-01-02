@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/change-fail-rate.md
 <!-- Operational runbook: change-fail-rate.md | o090 -->
 # SLO: change-fail-rate
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

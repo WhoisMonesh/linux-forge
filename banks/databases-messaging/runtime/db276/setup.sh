@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/export.yml
 ---
 # Production YAML configuration (elasticsearch-config-export- | databases-messaging/db276)
 # elastic export
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

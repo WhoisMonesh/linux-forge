@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/deploy-webapp.yml
   tasks:
     - name: Execute deploy-webapp
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_sqs_queue" "deprecated_old" {
+resource "aws_sqs_queue" "legacy_vpc_v1" {
   name = "async-jobs"
 }
 EOF

@@ -1,7 +1,7 @@
 ```bash
-grep -n 'deprecated_alert_val' /opt/sre/slos/dns-availability.md
-sed -i 's|deprecated_alert_val|99.99%|g' /opt/sre/slos/dns-availability.md
+grep -n 'alert_route_unassigned' /opt/sre/slos/dns-availability.md
+sed -i 's|alert_route_unassigned|99.99%|g' /opt/sre/slos/dns-availability.md
 cat /opt/sre/slos/dns-availability.md
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/sre/slos/dns-availability.md` contained a drifted/misconfigured value (`deprecated_alert_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/sre/slos/dns-availability.md` contained a drifted/misconfigured value (`alert_route_unassigned`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

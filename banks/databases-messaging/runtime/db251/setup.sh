@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/accounts.yml
 ---
 # Production YAML configuration (elasticsearch-config-account | databases-messaging/db251)
 # elastic accounts
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/install-redis.yml
   tasks:
     - name: Execute install-redis
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

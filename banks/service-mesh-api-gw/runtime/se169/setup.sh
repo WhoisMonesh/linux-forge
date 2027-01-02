@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/grpc.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-grpc-en | service-mesh-api-gw/se169)
-deprecated_mesh_val
+mtls_mode_disabled
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9344

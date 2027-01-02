@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/keda/dns.yaml
 apiVersion: keda.sh/v1alpha1
 kind: ScaledObject
 metadata:
-  deprecated_policy_val
+  cost_center_unassigned
 spec:
   minReplicaCount: 1
   maxReplicaCount: 10

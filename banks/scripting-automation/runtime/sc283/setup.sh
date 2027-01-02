@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting legacy.py"
 # task: legacy
-deprecated_script_val
+strict_mode_disabled
 log "Completed legacy.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/legacy.py

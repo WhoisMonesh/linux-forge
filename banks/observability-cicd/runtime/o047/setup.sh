@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/node-lint-build.yml
 ---
 # Production YAML configuration (github-actions-workflow-node | observability-cicd/o047)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/tls-renewal-lead.md
 <!-- Operational runbook: tls-renewal-lead.md | o086 -->
 # SLO: tls-renewal-lead
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

@@ -28,7 +28,7 @@
       "title": "SEV-1 Web Tier Outage: Nginx 502 + Apache VHost + UFW 443",
       "domain": "Multi-Tier Outages",
       "difficulty": "hard",
-      "weight": 15,
+      "weight": 17,
       "points": 15,
       "targetSeconds": 600,
       "params": {
@@ -273,7 +273,7 @@
       "title": "SEV-1 Terraform Production Drift: Provider + Resource + Variable",
       "domain": "IaC & Automation",
       "difficulty": "hard",
-      "weight": 12,
+      "weight": 14,
       "points": 12,
       "targetSeconds": 540,
       "params": {
@@ -567,7 +567,7 @@
       "title": "SEV-1 BIND9 DNS Zone NXDOMAIN + Options + Resolver",
       "domain": "Multi-Tier Outages",
       "difficulty": "hard",
-      "weight": 11,
+      "weight": 13,
       "points": 11,
       "targetSeconds": 540,
       "params": {
@@ -763,7 +763,7 @@
       "title": "SEV-1 GitOps ArgoCD Sync Drift + Helm Values + Probe Port",
       "domain": "IaC & Automation",
       "difficulty": "hard",
-      "weight": 12,
+      "weight": 14,
       "points": 12,
       "targetSeconds": 540,
       "params": {
@@ -861,7 +861,7 @@
       "title": "SEV-1 Kafka Broker Advertised Listener + Retention + Heap",
       "domain": "Data & Reliability",
       "difficulty": "hard",
-      "weight": 10,
+      "weight": 12,
       "points": 10,
       "targetSeconds": 540,
       "params": {

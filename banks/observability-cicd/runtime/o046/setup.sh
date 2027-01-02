@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/go-test-build.yml
 ---
 # Production YAML configuration (github-actions-workflow-go-t | observability-cicd/o046)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

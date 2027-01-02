@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/image-sign.yml
 ---
 # Production YAML configuration (github-actions-workflow-imag | observability-cicd/o072)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

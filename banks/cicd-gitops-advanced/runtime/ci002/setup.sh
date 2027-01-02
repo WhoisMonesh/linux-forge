@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/beta/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-beta | cicd-gitops-advanced/ci002)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing beta

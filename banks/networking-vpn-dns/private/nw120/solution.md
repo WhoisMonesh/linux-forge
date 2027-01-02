@@ -1,7 +1,7 @@
 ```bash
-grep -n 'deprecated_net_rule' /etc/coredns/conf.d/peak.corefile
-sed -i 's|deprecated_net_rule|peak.local:53|g' /etc/coredns/conf.d/peak.corefile
+grep -n 'legacy_accept_all_rule' /etc/coredns/conf.d/peak.corefile
+sed -i 's|legacy_accept_all_rule|peak.local:53|g' /etc/coredns/conf.d/peak.corefile
 cat /etc/coredns/conf.d/peak.corefile
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/coredns/conf.d/peak.corefile` contained a drifted/misconfigured value (`deprecated_net_rule`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/coredns/conf.d/peak.corefile` contained a drifted/misconfigured value (`legacy_accept_all_rule`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/events.properties
 # Production configuration: events.properties (kafka-broker-config-events-k | db225)
 # Track: databases-messaging | Environment: production
 # kafka topic events
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db225)

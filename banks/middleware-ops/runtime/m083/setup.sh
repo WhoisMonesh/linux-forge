@@ -9,7 +9,7 @@ server {
     error_log  /var/log/nginx/m083-error.log warn;
     add_header X-Content-Type-Options "nosniff" always;
     location / {
-        deprecated_mw_val
+        keepalive_disabled
     }
 }
 EOF

@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/PostgresConnectionsHigh.yml
 groups:
   - name: PostgresConnectionsHigh
     rules:
-      - alert: LegacyPlaceholder_o010
+      - alert: UnconfiguredServiceAlert_o010
         expr: up == 0
         for: 5m
 # Metadata baseline

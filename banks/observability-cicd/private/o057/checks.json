@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/cicd/.github/workflows/k8s-deploy.yml",
-    "contains": "deprecated_alert_val",
+    "contains": "alert_route_unassigned",
     "absent": true
   },
   {

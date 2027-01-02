@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/img.md
 <!-- Operational runbook: img.md | sr300 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: img survives single-AZ failover
 - Abort threshold: 5xx > 2%

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/admin.yml
 ---
 # Production YAML configuration (elasticsearch-config-admin-e | databases-messaging/db252)
 # elastic admin
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

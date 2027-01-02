@@ -21,7 +21,7 @@ locals {
   }
 }
 
-resource "aws_s3_bucket" "deprecated_old" {
+resource "aws_s3_bucket" "legacy_vpc_v1" {
   bucket = "prod-assets-lf"
 }
 EOF

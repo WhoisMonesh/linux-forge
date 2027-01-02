@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_kms_key" "deprecated_old" {
+resource "aws_kms_key" "legacy_vpc_v1" {
   description = "Data KMS key"
 }
 EOF

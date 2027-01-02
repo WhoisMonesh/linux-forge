@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/PostgresConnectionsHigh.yml",
-    "contains": "alert: LegacyPlaceholder_o010",
+    "contains": "alert: UnconfiguredServiceAlert_o010",
     "absent": true
   },
   {

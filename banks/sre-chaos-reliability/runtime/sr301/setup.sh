@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/ing.md
 <!-- Operational runbook: ing.md | sr301 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: ing survives single-AZ failover
 - Abort threshold: 5xx > 2%

@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/inventory.yml
 ---
 # Production YAML configuration (elasticsearch-config-invento | databases-messaging/db293)
 # elastic inventory
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting lunar.py"
 # task: lunar
-deprecated_script_val
+strict_mode_disabled
 log "Completed lunar.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/lunar.py

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/etc/coredns/conf.d/iron.corefile",
-    "contains": "deprecated_net_rule",
+    "contains": "legacy_accept_all_rule",
     "absent": true
   },
   {

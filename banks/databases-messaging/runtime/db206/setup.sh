@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/audit.properties
 # Production configuration: audit.properties (kafka-broker-config-audit-ka | db206)
 # Track: databases-messaging | Environment: production
 # kafka topic audit
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db206)

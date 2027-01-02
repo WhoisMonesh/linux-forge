@@ -1,7 +1,7 @@
 ```bash
-grep -n 'deprecated_ci_target' /opt/gitops/flux/omega.yaml
-sed -i 's|deprecated_ci_target|name: omega|g' /opt/gitops/flux/omega.yaml
+grep -n 'legacy_runner_stage' /opt/gitops/flux/omega.yaml
+sed -i 's|legacy_runner_stage|name: omega|g' /opt/gitops/flux/omega.yaml
 cat /opt/gitops/flux/omega.yaml
 ```
 
-**Root cause & fix:** The pre-staged file `/opt/gitops/flux/omega.yaml` contained a drifted/misconfigured value (`deprecated_ci_target`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/opt/gitops/flux/omega.yaml` contained a drifted/misconfigured value (`legacy_runner_stage`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

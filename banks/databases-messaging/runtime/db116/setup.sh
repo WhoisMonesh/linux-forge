@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/redis/conf.d/cms.conf
 # Production configuration: cms.conf (redis-hardening-cms-redis | db116)
 # Track: databases-messaging | Environment: production
 # redis instance cms
-deprecated_db_param
+autovacuum_off
 protected-mode yes
 maxmemory 512mb
 maxmemory-policy allkeys-lru

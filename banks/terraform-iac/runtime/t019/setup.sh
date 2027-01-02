@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_route53_zone" "deprecated_old" {
+resource "aws_route53_zone" "legacy_vpc_v1" {
   name = "corp.internal"
 }
 EOF

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/logging/postgres-slow.yml
 ---
 # Production YAML configuration (loki-log-shipper-pipeline-po | observability-cicd/o029)
 pipeline:
-  deprecated_alert_val
+  alert_route_unassigned
   source: /var/log/postgres-slow.log
   sink: http://loki.internal:3100
 # Metadata baseline

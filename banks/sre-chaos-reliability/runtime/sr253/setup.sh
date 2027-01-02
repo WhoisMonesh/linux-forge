@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/app.md
 <!-- Operational runbook: app.md | sr253 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: app survives single-AZ failover
 - Abort threshold: 5xx > 2%

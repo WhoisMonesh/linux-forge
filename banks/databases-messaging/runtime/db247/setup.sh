@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/ledger.properties
 # Production configuration: ledger.properties (kafka-broker-config-ledger-k | db247)
 # Track: databases-messaging | Environment: production
 # kafka topic ledger
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db247)

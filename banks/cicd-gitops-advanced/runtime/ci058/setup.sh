@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/origin/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-origi | cicd-gitops-advanced/ci058)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing origin

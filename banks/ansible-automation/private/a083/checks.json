@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/ansible/group_vars/lvm_storage.yml",
-    "contains": "deprecated_pkg",
+    "contains": "legacy_pkg",
     "absent": true
   },
   {

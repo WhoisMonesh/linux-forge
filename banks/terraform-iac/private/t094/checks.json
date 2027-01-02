@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/security/sg_redis_priv.tf",
-    "contains": "deprecated_tf_block",
+    "contains": "legacy_backend_block",
     "absent": true
   },
   {

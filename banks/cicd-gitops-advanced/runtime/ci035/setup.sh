@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/horizon/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-horiz | cicd-gitops-advanced/ci035)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing horizon

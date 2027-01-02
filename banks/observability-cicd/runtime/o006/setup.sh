@@ -7,7 +7,7 @@ cat <<'EOF' > /opt/prometheus/alerts/SSLCertExpiringSoon.yml
 groups:
   - name: SSLCertExpiringSoon
     rules:
-      - alert: LegacyPlaceholder_o006
+      - alert: UnconfiguredServiceAlert_o006
         expr: up == 0
         for: 5m
 # Metadata baseline

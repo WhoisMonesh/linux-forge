@@ -20,7 +20,7 @@ locals {
   }
 }
 
-module "deprecated_mod" {
+module "legacy_v1_module" {
   source = "./modules/waf_acl"
   env    = var.environment
 }

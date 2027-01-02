@@ -5,7 +5,7 @@ cat <<'EOF' > /etc/systemd/system/watch-bus.path
 [Unit]
 Description=Watch bus
 [Path]
-deprecated_unit_val
+restart_policy_never
 [Install]
 WantedBy=multi-user.target
 EOF

@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting origin.sh"
 set -euo pipefail
 # task: origin
-deprecated_script_val
+strict_mode_disabled
 log "Completed origin.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/origin.sh

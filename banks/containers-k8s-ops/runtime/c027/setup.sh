@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/web-nginx/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-web | containers-k8s-ops/c027)
 services:
-  deprecated_k8s_val
+  probes_unconfigured
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

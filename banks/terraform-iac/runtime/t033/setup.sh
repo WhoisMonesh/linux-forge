@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "azurerm_resource_group" "deprecated_old" {
+resource "azurerm_resource_group" "legacy_vpc_v1" {
   location = "centralindia"
 }
 EOF

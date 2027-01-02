@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting beta.sh"
 set -euo pipefail
 # task: beta
-deprecated_script_val
+strict_mode_disabled
 log "Completed beta.sh"
 EOF
 chmod 0644 /opt/scripts/audit/beta.sh

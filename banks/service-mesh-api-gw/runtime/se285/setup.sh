@@ -3,7 +3,7 @@ mkdir -p /etc/apisix/upstreams
 cat <<'EOF' > /etc/apisix/upstreams/fin.yaml
 ---
 # Production YAML configuration (apisix-upstream-spec-fin-api | service-mesh-api-gw/se285)
-deprecated_mesh_val
+mtls_mode_disabled
 type: roundrobin
 nodes:
   "127.0.0.1:8736": 1

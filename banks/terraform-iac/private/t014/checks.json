@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_elasticache_cluster_redis.tf",
-    "contains": "resource \"aws_elasticache_cluster\" \"deprecated_old\"",
+    "contains": "resource \"aws_elasticache_cluster\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

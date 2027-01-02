@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_instance_bastion.tf",
-    "contains": "resource \"aws_instance\" \"deprecated_old\"",
+    "contains": "resource \"aws_instance\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

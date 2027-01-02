@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/fin.md
 <!-- Operational runbook: fin.md | sr285 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: fin survives single-AZ failover
 - Abort threshold: 5xx > 2%

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/bus.md
 <!-- Operational runbook: bus.md | sr200 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status bus`
 2. Inspect `journalctl -u bus -n 50`

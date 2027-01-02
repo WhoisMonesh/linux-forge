@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/mesh/mtls/pa-fin.yaml",
-    "contains": "deprecated_mesh_val",
+    "contains": "mtls_mode_disabled",
     "absent": true
   },
   {

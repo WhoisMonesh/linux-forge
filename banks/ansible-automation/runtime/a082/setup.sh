@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/group_vars
 cat <<'EOF' > /opt/ansible/group_vars/swap_setup.yml
 ---
 # Production YAML configuration (vault-vars-config-for-role-s | ansible-automation/a082)
-deprecated_pkg
+legacy_pkg
 app_env: production
 enable_tls: true
 # Metadata baseline

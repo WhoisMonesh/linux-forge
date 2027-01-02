@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting oxide.sh"
 set -euo pipefail
 # task: oxide
-deprecated_script_val
+strict_mode_disabled
 log "Completed oxide.sh"
 EOF
 chmod 0644 /opt/scripts/logscan/oxide.sh

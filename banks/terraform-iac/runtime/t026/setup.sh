@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_launch_template" "deprecated_old" {
+resource "aws_launch_template" "legacy_vpc_v1" {
   instance_type = "t3.small"
 }
 EOF

@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/flare/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-flare | cicd-gitops-advanced/ci027)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing flare

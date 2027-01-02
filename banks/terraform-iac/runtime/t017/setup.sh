@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_lb" "deprecated_old" {
+resource "aws_lb" "legacy_vpc_v1" {
   load_balancer_type = "application"
 }
 EOF

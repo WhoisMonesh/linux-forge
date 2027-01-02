@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/hr.md
 <!-- Operational runbook: hr.md | sr235 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status hr`
 2. Inspect `journalctl -u hr -n 50`

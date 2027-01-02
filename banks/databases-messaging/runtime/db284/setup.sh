@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/gateway.yml
 ---
 # Production YAML configuration (elasticsearch-config-gateway | databases-messaging/db284)
 # elastic gateway
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

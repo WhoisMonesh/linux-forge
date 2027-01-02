@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting kernel.py"
 # task: kernel
-deprecated_script_val
+strict_mode_disabled
 log "Completed kernel.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/kernel.py

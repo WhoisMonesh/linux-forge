@@ -3,7 +3,7 @@ mkdir -p /opt/ansible/group_vars
 cat <<'EOF' > /opt/ansible/group_vars/redis_cluster.yml
 ---
 # Production YAML configuration (vault-vars-config-for-role-r | ansible-automation/a064)
-deprecated_pkg
+legacy_pkg
 app_env: production
 enable_tls: true
 # Metadata baseline

@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/RedisDown.yml
 groups:
   - name: RedisDown
     rules:
-      - alert: LegacyPlaceholder_o012
+      - alert: UnconfiguredServiceAlert_o012
         expr: up == 0
         for: 5m
 # Metadata baseline

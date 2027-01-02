@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_ntp_123" {
   name = "sg_ntp_123"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 123
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

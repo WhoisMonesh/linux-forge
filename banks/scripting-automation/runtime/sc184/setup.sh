@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting delta.sh"
 set -euo pipefail
 # task: delta
-deprecated_script_val
+strict_mode_disabled
 log "Completed delta.sh"
 EOF
 chmod 0644 /opt/scripts/audit/delta.sh

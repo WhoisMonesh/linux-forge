@@ -6,7 +6,7 @@ cat <<'EOF' > /opt/prometheus/alerts/DNSResolutionSlow.yml
 groups:
   - name: DNSResolutionSlow
     rules:
-      - alert: LegacyPlaceholder_o023
+      - alert: UnconfiguredServiceAlert_o023
         expr: up == 0
         for: 5m
 # Metadata baseline

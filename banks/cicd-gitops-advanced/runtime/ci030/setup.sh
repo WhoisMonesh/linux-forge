@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/fusion/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-fusio | cicd-gitops-advanced/ci030)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing fusion

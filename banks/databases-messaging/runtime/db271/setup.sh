@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/docs.yml
 ---
 # Production YAML configuration (elasticsearch-config-docs-el | databases-messaging/db271)
 # elastic docs
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

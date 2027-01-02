@@ -2,6 +2,6 @@
 mkdir -p /etc/cron.d
 cat <<'EOF' > /etc/cron.d/audit-export
 # Production configuration (audit-export | middleware-ops/m097)
-deprecated_mw_val
+keepalive_disabled
 # End managed section (m097)
 EOF

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/mesh.md
 <!-- Operational runbook: mesh.md | sr309 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: mesh survives single-AZ failover
 - Abort threshold: 5xx > 2%

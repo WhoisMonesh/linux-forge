@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/auth.md
 <!-- Operational runbook: auth.md | sr255 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: auth survives single-AZ failover
 - Abort threshold: 5xx > 2%

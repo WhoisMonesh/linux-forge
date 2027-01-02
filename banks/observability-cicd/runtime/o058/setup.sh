@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/sast-semgrep.yml
 ---
 # Production YAML configuration (github-actions-workflow-sast | observability-cicd/o058)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

@@ -1,7 +1,7 @@
 ```bash
-grep -n 'deprecated_unit_val' /etc/udev/rules.d/99-blob.rules
-sed -i 's|deprecated_unit_val|ID_SERIAL}=="blob"|g' /etc/udev/rules.d/99-blob.rules
+grep -n 'restart_policy_never' /etc/udev/rules.d/99-blob.rules
+sed -i 's|restart_policy_never|ID_SERIAL}=="blob"|g' /etc/udev/rules.d/99-blob.rules
 cat /etc/udev/rules.d/99-blob.rules
 ```
 
-**Root cause & fix:** The pre-staged file `/etc/udev/rules.d/99-blob.rules` contained a drifted/misconfigured value (`deprecated_unit_val`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.
+**Root cause & fix:** The pre-staged file `/etc/udev/rules.d/99-blob.rules` contained a drifted/misconfigured value (`restart_policy_never`). Updating it in place with `sed -i` preserves the full production syntax and avoids rewriting the entire file.

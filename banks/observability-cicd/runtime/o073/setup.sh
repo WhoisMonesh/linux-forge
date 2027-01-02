@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/sre/slos/api-availability.md
 <!-- Operational runbook: api-availability.md | o073 -->
 # SLO: api-availability
 
-- Target: **deprecated_alert_val**
+- Target: **alert_route_unassigned**
 - Window: 30d rolling
 - Escalation: PagerDuty On-Call
 

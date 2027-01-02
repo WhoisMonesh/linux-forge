@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/email.properties
 # Production configuration: email.properties (kafka-broker-config-email-ka | db223)
 # Track: databases-messaging | Environment: production
 # kafka topic email
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db223)

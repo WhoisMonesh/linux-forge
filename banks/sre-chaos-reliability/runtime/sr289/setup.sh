@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/fw.md
 <!-- Operational runbook: fw.md | sr289 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: fw survives single-AZ failover
 - Abort threshold: 5xx > 2%

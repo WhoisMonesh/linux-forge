@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/forms.yml
 ---
 # Production YAML configuration (elasticsearch-config-forms-e | databases-messaging/db281)
 # elastic forms
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

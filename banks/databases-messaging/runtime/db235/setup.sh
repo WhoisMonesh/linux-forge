@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/geo.properties
 # Production configuration: geo.properties (kafka-broker-config-geo-kafk | db235)
 # Track: databases-messaging | Environment: production
 # kafka topic geo
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db235)

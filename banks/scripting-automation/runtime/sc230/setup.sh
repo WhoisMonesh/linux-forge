@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting meteor.sh"
 set -euo pipefail
 # task: meteor
-deprecated_script_val
+strict_mode_disabled
 log "Completed meteor.sh"
 EOF
 chmod 0644 /opt/scripts/audit/meteor.sh

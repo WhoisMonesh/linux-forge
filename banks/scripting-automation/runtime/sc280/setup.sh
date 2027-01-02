@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting kite.py"
 # task: kite
-deprecated_script_val
+strict_mode_disabled
 log "Completed kite.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/kite.py

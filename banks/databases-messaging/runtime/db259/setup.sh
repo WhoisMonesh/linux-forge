@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/blog.yml
 ---
 # Production YAML configuration (elasticsearch-config-blog-el | databases-messaging/db259)
 # elastic blog
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "google_container_cluster" "deprecated_old" {
+resource "google_container_cluster" "legacy_vpc_v1" {
   name = "prod-gke"
 }
 EOF

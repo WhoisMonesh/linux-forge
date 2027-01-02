@@ -5,6 +5,6 @@ cat <<'EOF' > /opt/data/dbt/models/boot.sql
 -- Environment: production
 BEGIN;
 {{ config(materialized='table') }}
-SELECT * FROM old_pipeline_dag;
+SELECT * FROM legacy_etl_v1_dag;
 COMMIT;
 EOF

@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/runbooks
 cat <<'EOF' > /opt/sre/runbooks/core.md
 <!-- Operational runbook: core.md | sr210 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 1. Check `systemctl status core`
 2. Inspect `journalctl -u core -n 50`

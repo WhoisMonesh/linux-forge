@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/cli.md
 <!-- Operational runbook: cli.md | sr270 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: cli survives single-AZ failover
 - Abort threshold: 5xx > 2%

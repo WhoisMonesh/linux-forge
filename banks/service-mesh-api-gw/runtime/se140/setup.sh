@@ -3,7 +3,7 @@ mkdir -p /etc/envoy/clusters
 cat <<'EOF' > /etc/envoy/clusters/calc.yaml
 ---
 # Production YAML configuration (envoy-cluster-config-calc-en | service-mesh-api-gw/se140)
-deprecated_mesh_val
+mtls_mode_disabled
 type: STRICT_DNS
 connect_timeout: 2s
 # port 9315

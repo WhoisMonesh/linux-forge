@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/RedisMemoryFull.yml",
-    "contains": "alert: LegacyPlaceholder_o011",
+    "contains": "alert: UnconfiguredServiceAlert_o011",
     "absent": true
   },
   {

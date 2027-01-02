@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/kafka/configs/ingest.properties
 # Production configuration: ingest.properties (kafka-broker-config-ingest-k | db242)
 # Track: databases-messaging | Environment: production
 # kafka topic ingest
-deprecated_db_param
+autovacuum_off
 compression.type=lz4
 num.partitions=6
 # End of managed configuration (db242)

@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/PodCrashLooping.yml",
-    "contains": "alert: LegacyPlaceholder_o020",
+    "contains": "alert: UnconfiguredServiceAlert_o020",
     "absent": true
   },
   {

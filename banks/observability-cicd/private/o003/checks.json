@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/DiskSpaceLow.yml",
-    "contains": "alert: LegacyPlaceholder_o003",
+    "contains": "alert: UnconfiguredServiceAlert_o003",
     "absent": true
   },
   {

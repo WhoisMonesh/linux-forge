@@ -23,7 +23,7 @@ locals {
 resource "aws_security_group" "sg_rabbit_5672" {
   name = "sg_rabbit_5672"
   ingress {
-    deprecated_tf_block
+    legacy_backend_block
     to_port   = 5672
     protocol  = "tcp"
     cidr_blocks = ["10.0.0.0/16"]

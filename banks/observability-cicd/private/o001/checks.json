@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/prometheus/alerts/HighCPUUsage.yml",
-    "contains": "alert: LegacyPlaceholder_o001",
+    "contains": "alert: UnconfiguredServiceAlert_o001",
     "absent": true
   },
   {

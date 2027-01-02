@@ -3,7 +3,7 @@ mkdir -p /opt/cicd/.github/workflows
 cat <<'EOF' > /opt/cicd/.github/workflows/docs-publish.yml
 ---
 # Production YAML configuration (github-actions-workflow-docs | observability-cicd/o071)
-deprecated_alert_val
+alert_route_unassigned
 on: [push]
 jobs:
   run:

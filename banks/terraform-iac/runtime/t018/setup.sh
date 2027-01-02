@@ -20,7 +20,7 @@ locals {
   }
 }
 
-resource "aws_lb_target_group" "deprecated_old" {
+resource "aws_lb_target_group" "legacy_vpc_v1" {
   port = 8080
 }
 EOF

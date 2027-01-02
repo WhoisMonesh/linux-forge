@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/inv.md
 <!-- Operational runbook: inv.md | sr302 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: inv survives single-AZ failover
 - Abort threshold: 5xx > 2%

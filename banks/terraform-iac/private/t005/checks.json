@@ -20,7 +20,7 @@
     "kind": "file_contains",
     "points": 2,
     "path": "/opt/terraform/resources/aws_nat_gateway_nat.tf",
-    "contains": "resource \"aws_nat_gateway\" \"deprecated_old\"",
+    "contains": "resource \"aws_nat_gateway\" \"legacy_vpc_v1\"",
     "absent": true
   },
   {

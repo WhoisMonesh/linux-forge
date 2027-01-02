@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/exp.md
 <!-- Operational runbook: exp.md | sr282 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: exp survives single-AZ failover
 - Abort threshold: 5xx > 2%

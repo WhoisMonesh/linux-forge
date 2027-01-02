@@ -4,7 +4,7 @@ cat <<'EOF' > /etc/elasticsearch/conf.d/kiosk.yml
 ---
 # Production YAML configuration (elasticsearch-config-kiosk-e | databases-messaging/db296)
 # elastic kiosk
-deprecated_db_param
+autovacuum_off
 discovery.type: single-node
 # Metadata baseline
 # managed-by: linux-forge-ops

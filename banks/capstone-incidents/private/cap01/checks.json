@@ -39,5 +39,14 @@
     "points": 3,
     "target": "443/tcp",
     "action": "allow"
+  },
+  {
+    "id": "cmd_web_syntax",
+    "desc": "Web config check exits 0 (nginx & apache)",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -q '127.0.0.1:8080' /etc/nginx/sites-available/edge.conf && grep -q 'api.corp.internal' /etc/apache2/sites-available/backend.conf",
+    "expect": "0",
+    "why": "Both edge proxy and backend virtual host must be aligned before reload."
   }
 ]

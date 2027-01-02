@@ -5,7 +5,7 @@ cat <<'EOF' > /opt/idp/crossplane/etl.yaml
 apiVersion: platform.internal/v1
 kind: XDatabase
 metadata:
-  deprecated_policy_val
+  cost_center_unassigned
 spec:
   storageGB: 50
 EOF

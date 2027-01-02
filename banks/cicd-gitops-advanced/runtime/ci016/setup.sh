@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/gitops/gitlab/cloud/.gitlab-ci.yml
 ---
 # Production YAML configuration (gitlab-ci-pipeline-for-cloud | cicd-gitops-advanced/ci016)
 stages: [test, build, deploy]
-deprecated_ci_target
+legacy_runner_stage
   stage: test
   script:
     - echo testing cloud

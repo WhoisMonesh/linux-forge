@@ -4,7 +4,7 @@ cat <<'EOF' > /opt/compose/minio-mc/docker-compose.yml
 ---
 # Production YAML configuration (compose-stack-definition-min | containers-k8s-ops/c034)
 services:
-  deprecated_k8s_val
+  probes_unconfigured
     image: nginx:1.27-alpine
     restart: unless-stopped
 # Metadata baseline

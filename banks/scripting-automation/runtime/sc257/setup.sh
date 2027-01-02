@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 
 log "Starting cobalt.py"
 # task: cobalt
-deprecated_script_val
+strict_mode_disabled
 log "Completed cobalt.py"
 EOF
 chmod 0644 /opt/scripts/pycheck/cobalt.py

@@ -1,6 +1,6 @@
 ```bash
 sed -i 's|replicaCount: 0|replicaCount: 3|g' /opt/gitops/values.yaml
-sed -i 's|broken-dev|v2.4.1|g' /opt/gitops/values.yaml
+sed -i 's|staging-latest-mutable|v2.4.1|g' /opt/gitops/values.yaml
 sed -i 's|hotfix-stale|main|g' /opt/gitops/argocd-app.yaml
 cat /opt/gitops/values.yaml
 ```

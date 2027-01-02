@@ -2,7 +2,7 @@
 mkdir -p /opt/sre/gameday
 cat <<'EOF' > /opt/sre/gameday/etl.md
 <!-- Operational runbook: etl.md | sr280 -->
-# deprecated_slo_val
+# slo_budget_unbounded
 
 - Hypothesis: etl survives single-AZ failover
 - Abort threshold: 5xx > 2%

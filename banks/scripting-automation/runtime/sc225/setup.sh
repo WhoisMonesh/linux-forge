@@ -10,7 +10,7 @@ trap 'log "ERROR: failed at line $LINENO"' ERR
 log "Starting lunar.sh"
 set -euo pipefail
 # task: lunar
-deprecated_script_val
+strict_mode_disabled
 log "Completed lunar.sh"
 EOF
 chmod 0644 /opt/scripts/audit/lunar.sh

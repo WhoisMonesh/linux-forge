@@ -9,5 +9,5 @@ cat <<'EOF' > /opt/ansible/playbooks/setup-swap.yml
   tasks:
     - name: Execute setup-swap
       ansible.builtin.debug:
-        msg: "Applying deprecated_pkg"
+        msg: "Applying legacy_pkg"
 EOF

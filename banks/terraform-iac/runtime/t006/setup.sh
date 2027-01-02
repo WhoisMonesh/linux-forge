@@ -21,7 +21,7 @@ locals {
   }
 }
 
-resource "aws_route_table" "deprecated_old" {
+resource "aws_route_table" "legacy_vpc_v1" {
   vpc_id = aws_vpc.main.id
 }
 EOF
