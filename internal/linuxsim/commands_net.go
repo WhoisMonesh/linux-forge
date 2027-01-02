@@ -762,6 +762,7 @@ func (sb *Sandbox) registerBuiltins() {
 		"test":     sb.cmdTest,
 		"[":        sb.cmdTest,
 		"true":     func(c *cmdCtx, _ []string) { c.exit = 0 },
+		"set":      func(c *cmdCtx, _ []string) { c.exit = 0 },
 		"false":    func(c *cmdCtx, _ []string) { c.exit = 1 },
 
 		// System & services
