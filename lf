@@ -14,6 +14,8 @@ cd "$SCRIPT_DIR"
 detect_runtime() {
   if command -v orbctl >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
     echo "orbstack"
+  elif command -v colima >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
+    echo "colima"
   elif command -v docker >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
     echo "docker"
   elif command -v podman >/dev/null 2>&1 && podman info >/dev/null 2>&1; then
@@ -22,6 +24,30 @@ detect_runtime() {
     echo "apple-container"
   else
     echo "none"
+  fi
+}
+
+compose_cmd() {
+  if command -v docker >/dev/null 2>&1 && docker compose version >/dev/null 2>&1; then
+    echo "docker compose"
+  elif command -v docker-compose >/dev/null 2>&1; then
+    echo "docker-compose"
+  elif command -v podman >/dev/null 2>&1 && podman compose version >/dev/null 2>&1; then
+    echo "podman compose"
+  elif command -v podman-compose >/dev/null 2>&1; then
+    echo "podman-compose"
+  else
+    echo ""
+  fi
+}
+
+ensure_docker() {
+  if command -v docker >/dev/null 2>&1 && docker info >/dev/null 2>&1; then
+    return 0
+  fi
+  if command -v colima >/dev/null 2>&1; then
+    echo "==> Starting Colima..."
+    colima start || true
   fi
 }
 
@@ -157,25 +183,42 @@ case "$cmd" in
     if [ "$PROFILE" = "apple" ]; then
       ./deploy/apple/up.sh
     elif [ "$PROFILE" = "docker" ] || [ "$PROFILE" = "lite" ]; then
+      ensure_docker
       rt="$(detect_runtime)"
+      cc="$(compose_cmd)"
       echo "Starting linux-forge (--profile=${PROFILE}, detected=${rt}) at http://localhost:${PORT} ..."
-      if [ "$rt" = "orbstack" ] || [ "$rt" = "docker" ]; then
+      if [ -n "$cc" ]; then
         LF_VERSION="$(cat VERSION 2>/dev/null || echo '0.7.1')" LF_COMMIT="$(git rev-parse --short HEAD 2>/dev/null || echo 'dev')" \
-          docker compose -f deploy/linux/compose.yaml up -d --build
-      elif [ "$rt" = "podman" ]; then
-        podman compose -f deploy/linux/compose.yaml up -d --build 2>/dev/null || podman-compose -f deploy/linux/compose.yaml up -d --build
+          $cc -f deploy/linux/compose.yaml up -d --build
       fi
     else
       echo "Starting linux-forge (--profile=sandbox) at http://localhost:${PORT} ..."
     fi
     exec ./bin/lf-server -addr ":${PORT}" -profile "$PROFILE"
     ;;
+  setup-updater)
+    bash scripts/register-protocol.sh
+    ;;
+  status)
+    cc="$(compose_cmd)"
+    [ -n "$cc" ] && $cc -f deploy/linux/compose.yaml ps 2>/dev/null || true
+    curl -sf http://127.0.0.1:8091/api/info 2>/dev/null || echo "API not reachable on :8091"
+    echo ""
+    ;;
+  logs)
+    cc="$(compose_cmd)"
+    [ -n "$cc" ] && $cc -f deploy/linux/compose.yaml logs -f --tail=100 || echo "No compose runtime found."
+    ;;
   update)
     target_branch="${BRANCH:-$(git rev-parse --abbrev-ref HEAD 2>/dev/null || echo 'main')}"
+    [ "$target_branch" = "HEAD" ] && target_branch="main"
+    if ! git config --get-all remote.origin.fetch 2>/dev/null | grep -q 'refs/heads/\*'; then
+      git config --add remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*" 2>/dev/null || true
+    fi
+    git fetch --tags origin "+refs/heads/${target_branch}:refs/remotes/origin/${target_branch}" --quiet
+    local_sha="$(git rev-parse --short=7 HEAD)"
+    remote_sha="$(git rev-parse --short=7 "refs/remotes/origin/${target_branch}")"
     if [ "$CHECK_ONLY" -eq 1 ]; then
-      git fetch origin "$target_branch" --quiet
-      local_sha="$(git rev-parse --short HEAD)"
-      remote_sha="$(git rev-parse --short "origin/${target_branch}")"
       echo "local=${local_sha} remote=${remote_sha} branch=${target_branch}"
       if [ "$local_sha" != "$remote_sha" ]; then
         echo "Update available:"
@@ -185,46 +228,51 @@ case "$cmd" in
       echo "Up to date!"
       exit 0
     fi
-    echo "==> Updating linux-forge (${target_branch})..."
-    git pull --ff-only origin "$target_branch"
+    if [ "$local_sha" = "$remote_sha" ]; then
+      echo "Already up to date (${local_sha})."
+      exit 0
+    fi
+    echo "==> Updating linux-forge (${target_branch}: ${local_sha} -> ${remote_sha})..."
+    cur_branch="$(git rev-parse --abbrev-ref HEAD)"
+    if [ "$cur_branch" = "HEAD" ]; then
+      git checkout -B "$target_branch" "refs/remotes/origin/${target_branch}"
+    else
+      git merge --ff-only "refs/remotes/origin/${target_branch}"
+    fi
+    if command -v python3 >/dev/null 2>&1; then
+      if ! python3 scripts/validate_banks.py; then
+        echo "ERROR: bank validation failed — rolling back to ${local_sha}" >&2
+        git reset --hard "$local_sha"
+        exit 1
+      fi
+    fi
     copy_extra_ca
     build_server
     (cd web && VITE_BASE=/ npm run build)
     if [ "$PROFILE" = "apple" ]; then
       ./deploy/apple/up.sh
     elif [ "$PROFILE" = "lite" ] || [ "$PROFILE" = "docker" ] || [ "$PROFILE" = "full" ]; then
-      docker compose -f deploy/linux/compose.yaml up -d --build || true
+      cc="$(compose_cmd)"
+      [ -n "$cc" ] && $cc -f deploy/linux/compose.yaml up -d --build || true
     fi
     echo "✓ Updated to v$(cat VERSION 2>/dev/null || echo '0.7.1') ($(git rev-parse --short HEAD))."
     ;;
   docker-up)
     copy_extra_ca
-    rt="$(detect_runtime)"
-    if [ "$rt" = "podman" ]; then
-      podman compose -f deploy/linux/compose.yaml up -d --build 2>/dev/null || podman-compose -f deploy/linux/compose.yaml up -d --build
-    else
-      docker compose -f deploy/linux/compose.yaml up -d --build
-    fi
+    ensure_docker
+    cc="$(compose_cmd)"
+    [ -n "$cc" ] || { echo "No docker/podman compose tool found." >&2; exit 1; }
+    $cc -f deploy/linux/compose.yaml up -d --build
     ;;
   docker-down)
-    if command -v docker >/dev/null 2>&1; then
-      docker compose -f deploy/linux/compose.yaml down -v --remove-orphans || true
-    fi
-    if command -v podman >/dev/null 2>&1; then
-      podman compose -f deploy/linux/compose.yaml down -v --remove-orphans 2>/dev/null || true
-    fi
+    cc="$(compose_cmd)"
+    [ -n "$cc" ] && $cc -f deploy/linux/compose.yaml down -v --remove-orphans || true
     ;;
   docker-reset)
-    if command -v docker >/dev/null 2>&1; then
-      docker compose -f deploy/linux/compose.yaml down -v --remove-orphans || true
-      docker compose -f deploy/linux/compose.yaml up -d --build
-    elif command -v podman >/dev/null 2>&1; then
-      podman compose -f deploy/linux/compose.yaml down -v --remove-orphans || true
-      podman compose -f deploy/linux/compose.yaml up -d --build
-    else
-      echo "No Docker/Podman runtime available."
-      exit 1
-    fi
+    cc="$(compose_cmd)"
+    [ -n "$cc" ] || { echo "No docker/podman compose tool found." >&2; exit 1; }
+    $cc -f deploy/linux/compose.yaml down -v --remove-orphans || true
+    $cc -f deploy/linux/compose.yaml up -d --build
     ;;
   lab-shell)
     rt="$(detect_runtime)"
@@ -296,7 +344,7 @@ case "$cmd" in
     echo "Cleared .data sandbox and history state"
     ;;
   *)
-    echo "usage: ./lf {doctor|validate|test|build|up|dev [--profile sandbox|docker|lite|apple] [--test-ota]|update [--check|--profile lite|apple|full|--branch main|dev]|docker-up|docker-down|docker-reset|lab-shell [id]|k3s-up|k3s-down|k3s-status|topology-up|topology-down|topology-status|reset-state}"
+    echo "usage: ./lf {doctor|validate|test|build|setup-updater|status|logs|up|dev [--profile sandbox|docker|lite|apple] [--test-ota]|update [--check|--profile lite|apple|full|--branch main|dev]|docker-up|docker-down|docker-reset|lab-shell [id]|k3s-up|k3s-down|k3s-status|topology-up|topology-down|topology-status|reset-state}"
     exit 1
     ;;
 esac

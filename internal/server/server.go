@@ -194,7 +194,8 @@ func (s *Server) routes() {
 			http.Error(w, "terminal locked: start a lab session first", http.StatusForbidden)
 			return
 		}
-		if s.cfg.Profile == "docker" {
+		switch s.cfg.Profile {
+		case "docker", "lite", "apple", "full":
 			if engine, ok := detectRunningLabContainer(); ok {
 				serveContainerWS(w, r, engine)
 				return
