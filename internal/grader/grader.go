@@ -198,7 +198,7 @@ func gradeQuestion(b *bank.Bank, q bank.Question, params map[string]string, opts
 	for _, c := range checks {
 		var cr CheckResult
 		if opts.ReadFileFn != nil || opts.ExecFn != nil {
-			cr = runCheckWithIO(b, q.ID, c, opts.Sandbox, opts.readFile, opts.execCmd)
+			cr = runCheckWithIO(b, q.ID, c, opts.Sandbox, opts.readFile, opts.execCmd, opts.ExecFn != nil)
 		} else {
 			cr = RunCheck(b, q.ID, c, opts.Sandbox)
 		}
@@ -221,7 +221,7 @@ func RunCheck(b *bank.Bank, qid string, c bank.CheckSpec, sb *linuxsim.Sandbox) 
 	if sb == nil {
 		return CheckResult{ID: c.ID, Desc: c.Desc, Kind: c.Kind, Points: c.Points, Why: c.Why, Message: "sandbox not initialized"}
 	}
-	return runCheckWithIO(b, qid, c, sb, sb.ReadFile, sb.RunAsRoot)
+	return runCheckWithIO(b, qid, c, sb, sb.ReadFile, sb.RunAsRoot, false)
 }
 
 func runCheckWithIO(
@@ -231,9 +231,10 @@ func runCheckWithIO(
 	sb *linuxsim.Sandbox,
 	readFile func(string) (string, error),
 	execCmd func(string) (string, string, int),
+	realMode bool,
 ) CheckResult {
 	cr := CheckResult{ID: c.ID, Desc: c.Desc, Kind: c.Kind, Points: c.Points, Why: c.Why}
-	if sb == nil {
+	if sb == nil && !realMode {
 		cr.Message = "sandbox not initialized"
 		return cr
 	}
@@ -249,6 +250,12 @@ func runCheckWithIO(
 		cr.Actual = actual
 		cr.Expect = expect
 		return cr
+	}
+
+	if realMode {
+		if res, handled := runRealCheck(c, readFile, execCmd, pass, fail); handled {
+			return res
+		}
 	}
 
 	switch c.Kind {
