@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/etc/apache2/sites-enabled/fixsyn-assets.conf",
     "regex": "ServerSignature\\s+Off"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fixsyn-assets.conf matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'ServerSignature[[:space:]]+Off' '/etc/apache2/sites-enabled/fixsyn-assets.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

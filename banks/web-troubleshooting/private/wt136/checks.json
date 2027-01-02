@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/etc/nginx/conf.d/fixsyn-cms.conf",
     "contains": "server_tokens off;"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fixsyn-cms.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'server_tokens\\ off;' '/etc/nginx/conf.d/fixsyn-cms.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

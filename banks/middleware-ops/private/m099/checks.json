@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/staging-stop",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify staging-stop passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '0\\ 22\\ \\*\\ \\*\\ \\*\\ root\\ /usr/local/bin/staging\\-stop\\.sh' '/etc/cron.d/staging-stop'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

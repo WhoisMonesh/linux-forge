@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/nginx-cfg.tar.gz",
     "contains": "nginx.conf"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify nginx-cfg.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'nginx\\.conf' '/var/backups/nginx-cfg.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

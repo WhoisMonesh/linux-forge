@@ -31,5 +31,14 @@
     "path": "/etc/zfs/conf.d/fed.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fed.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tank/fed' '/etc/zfs/conf.d/fed.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

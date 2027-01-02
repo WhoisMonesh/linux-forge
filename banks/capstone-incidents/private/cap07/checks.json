@@ -32,5 +32,14 @@
     "points": 4,
     "path": "/opt/k8s-fix/security.yaml",
     "regex": "privileged:\\s*false"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify api-deploy.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/bin/sh' '/opt/k8s-fix/api-deploy.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

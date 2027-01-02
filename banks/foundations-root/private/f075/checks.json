@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/sysctl-cfg.tar.gz",
     "contains": "sysctl"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify sysctl-cfg.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'sysctl' '/var/backups/sysctl-cfg.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

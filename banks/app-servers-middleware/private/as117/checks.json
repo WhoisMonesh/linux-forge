@@ -31,5 +31,14 @@
     "path": "/etc/caddy/sites/grpc.caddy",
     "contains": ":",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify grpc.caddy passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8617' '/etc/caddy/sites/grpc.caddy'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

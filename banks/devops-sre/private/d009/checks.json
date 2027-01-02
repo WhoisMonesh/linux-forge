@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/usr/local/bin/backup-etc.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify backup-etc.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tar[[:space:]]+\\-czf' '/usr/local/bin/backup-etc.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

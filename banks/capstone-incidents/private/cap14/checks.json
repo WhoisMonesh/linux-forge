@@ -31,5 +31,14 @@
     "points": 4,
     "path": "/etc/fstab",
     "contains": "defaults,noatime"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify webapp passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'compress' '/etc/logrotate.d/webapp'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

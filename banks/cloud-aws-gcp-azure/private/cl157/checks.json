@@ -31,5 +31,14 @@
     "path": "/opt/cloud/gcp/iam/jade.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify jade.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'serviceAccount:jade@prod\\-proj\\.iam\\.gserviceaccount\\.com' '/opt/cloud/gcp/iam/jade.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

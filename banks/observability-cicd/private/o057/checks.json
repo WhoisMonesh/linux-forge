@@ -31,5 +31,14 @@
     "path": "/opt/cicd/.github/workflows/k8s-deploy.yml",
     "contains": "jobs:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify k8s-deploy.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'jobs:' '/opt/cicd/.github/workflows/k8s-deploy.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

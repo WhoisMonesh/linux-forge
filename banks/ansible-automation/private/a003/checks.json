@@ -39,5 +39,14 @@
     "points": 1,
     "path": "/opt/ansible/inventories/stage/hosts.ini",
     "regex": "ansible_host=10\\.42\\.{{.octet}}\\.10"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hosts.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\[stage_web\\]' '/opt/ansible/inventories/stage/hosts.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

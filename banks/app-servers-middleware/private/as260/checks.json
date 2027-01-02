@@ -31,5 +31,14 @@
     "path": "/etc/php/8.3/fpm/pool.d/data.conf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify data.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8760' '/etc/php/8.3/fpm/pool.d/data.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

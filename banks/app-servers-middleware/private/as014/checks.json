@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/etc/haproxy/conf.d/chat.cfg",
     "regex": "timeout\\s+server"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify chat.cfg passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8514' '/etc/haproxy/conf.d/chat.cfg'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

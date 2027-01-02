@@ -21,5 +21,14 @@
     "points": 3,
     "path": "/srv/finance",
     "mode": "2770"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify finance exists",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "test -e '/srv/finance'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

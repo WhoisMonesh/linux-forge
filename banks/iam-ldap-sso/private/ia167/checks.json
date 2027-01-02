@@ -39,5 +39,14 @@
     "path": "/etc/sssd/conf.d/git.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify git.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\[domain/git\\.internal\\]' '/etc/sssd/conf.d/git.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

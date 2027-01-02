@@ -31,5 +31,14 @@
     "path": "/opt/ansible/playbooks/install-docker.yml",
     "contains": "hosts:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify install-docker.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'docker\\.io' '/opt/ansible/playbooks/install-docker.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

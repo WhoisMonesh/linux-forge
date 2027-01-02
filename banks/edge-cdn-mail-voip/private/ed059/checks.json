@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/mail.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify mail.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'mail\\.corp\\.internal' '/etc/postfix/maps/mail.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

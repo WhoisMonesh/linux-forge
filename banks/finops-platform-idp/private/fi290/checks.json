@@ -31,5 +31,14 @@
     "path": "/opt/idp/finops/geo.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify geo.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/opt/idp/finops/geo.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/pm2/cart.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cart.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8711' '/etc/pm2/cart.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

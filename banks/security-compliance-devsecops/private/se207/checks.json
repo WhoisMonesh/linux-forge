@@ -31,5 +31,14 @@
     "path": "/etc/apparmor.d/local/ci",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify ci passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/usr/local/bin/ci' '/etc/apparmor.d/local/ci'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

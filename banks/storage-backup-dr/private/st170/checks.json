@@ -31,5 +31,14 @@
     "path": "/etc/exports.d/gw.exports",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify gw.exports passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/srv/nfs/gw' '/etc/exports.d/gw.exports'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

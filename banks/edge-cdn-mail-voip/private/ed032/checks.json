@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/etl.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify etl.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'etl\\.corp\\.internal' '/etc/postfix/maps/etl.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

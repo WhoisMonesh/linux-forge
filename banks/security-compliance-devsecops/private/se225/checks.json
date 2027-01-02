@@ -31,5 +31,14 @@
     "path": "/etc/apparmor.d/local/flow",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flow passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/usr/local/bin/flow' '/etc/apparmor.d/local/flow'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

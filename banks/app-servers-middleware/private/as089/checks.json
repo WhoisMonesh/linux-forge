@@ -31,5 +31,14 @@
     "path": "/etc/caddy/sites/blog.caddy",
     "contains": ":",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify blog.caddy passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8589' '/etc/caddy/sites/blog.caddy'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

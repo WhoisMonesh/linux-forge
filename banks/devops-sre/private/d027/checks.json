@@ -29,5 +29,14 @@
     "path": "/usr/local/bin/env-guard.sh",
     "contains": "legacy_drain_mode",
     "absent": true
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify env-guard.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'set[[:space:]]+\\-euo[[:space:]]+pipefail' '/usr/local/bin/env-guard.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

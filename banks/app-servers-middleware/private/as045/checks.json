@@ -31,5 +31,14 @@
     "path": "/etc/traefik/dynamic/assets.yml",
     "contains": "services:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify assets.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8545' '/etc/traefik/dynamic/assets.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

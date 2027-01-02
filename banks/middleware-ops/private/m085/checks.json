@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/s3-sync",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify s3-sync passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '0\\ 5\\ \\*\\ \\*\\ \\*\\ root\\ /usr/local/bin/s3\\-sync\\.sh' '/etc/cron.d/s3-sync'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

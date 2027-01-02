@@ -28,7 +28,7 @@
       "title": "Write Disk Space Alert Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -43,7 +43,7 @@
       "title": "Write Memory Usage Report Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -58,7 +58,7 @@
       "title": "Write CPU Core Count Check Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -73,7 +73,7 @@
       "title": "Write Uptime Telemetry Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -88,7 +88,7 @@
       "title": "Write Systemd Service Watchdog Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -103,7 +103,7 @@
       "title": "Write Safe Nginx Reload Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -118,7 +118,7 @@
       "title": "Write SSH Failed Login Auditor",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -133,7 +133,7 @@
       "title": "Write Open Port Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -148,7 +148,7 @@
       "title": "Write /etc Tarball Backup Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -163,7 +163,7 @@
       "title": "Write TLS Expiry Checker Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -178,7 +178,7 @@
       "title": "Write DNS Resolution Probe Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -193,7 +193,7 @@
       "title": "Write HTTP Health Endpoint Probe",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -208,7 +208,7 @@
       "title": "Write Account Enumeration Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -223,7 +223,7 @@
       "title": "Write Sudoers Policy Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -238,7 +238,7 @@
       "title": "Write Crontab Inventory Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "Write Installed Package Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -268,7 +268,7 @@
       "title": "Write Container Status Check Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -283,7 +283,7 @@
       "title": "Write Git Release Preflight Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -298,7 +298,7 @@
       "title": "Write Artifact SHA-256 Verifier",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -313,7 +313,7 @@
       "title": "Write Kernel Sysctl Snapshot Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -328,7 +328,7 @@
       "title": "Write LVM Volume Health Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -343,7 +343,7 @@
       "title": "Write Mountpoint Audit Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -358,7 +358,7 @@
       "title": "Write Network Address Dump Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -373,7 +373,7 @@
       "title": "Write Routing Table Dump Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -388,7 +388,7 @@
       "title": "Write Firewall Snapshot Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -403,7 +403,7 @@
       "title": "Write Journal Error Collector Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -418,7 +418,7 @@
       "title": "Write Strict Bash Env Guard Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 10,
+      "weight": 12,
       "targetSeconds": 180,
       "docs": [
         {
@@ -433,7 +433,7 @@
       "title": "Write Secret File Permission Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -448,7 +448,7 @@
       "title": "Write Atomic Symlink Cutover Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -463,7 +463,7 @@
       "title": "Write Rollback Symlink Reader Script",
       "domain": "Bash Scripting & Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -478,7 +478,7 @@
       "title": "Isolate Primary SSH Attacker IP",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -493,7 +493,7 @@
       "title": "Isolate Secondary SSH Attacker IP",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -508,7 +508,7 @@
       "title": "Capture All HTTP 502 Outage Lines",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -523,7 +523,7 @@
       "title": "Capture HTTP 401 Auth Failures",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -538,7 +538,7 @@
       "title": "Capture Broken Upstream Port 9000",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -553,7 +553,7 @@
       "title": "Save Process Table During Incident",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -568,7 +568,7 @@
       "title": "Save Listening Sockets Snapshot",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -583,7 +583,7 @@
       "title": "Save Open Network File Descriptors",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -598,7 +598,7 @@
       "title": "Save Disk Usage Snapshot",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -613,7 +613,7 @@
       "title": "Save Memory Usage Snapshot",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -628,7 +628,7 @@
       "title": "Save VMStat CPU/IO Snapshot",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -643,7 +643,7 @@
       "title": "Save IOStat Device Snapshot",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -658,7 +658,7 @@
       "title": "Save SAR CPU Baseline",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -673,7 +673,7 @@
       "title": "Save Kernel Ring Buffer",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -688,7 +688,7 @@
       "title": "Save Recent Systemd Journal",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -703,7 +703,7 @@
       "title": "Save Container Inventory",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -718,7 +718,7 @@
       "title": "Capture api-gateway Container Logs",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -733,7 +733,7 @@
       "title": "Capture metrics-agent Container Logs",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -748,7 +748,7 @@
       "title": "Save Kernel Routing Table",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -763,7 +763,7 @@
       "title": "Save Network Interface Dump",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -778,7 +778,7 @@
       "title": "Verify Internal DB DNS Record",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -793,7 +793,7 @@
       "title": "Save Traceroute to Database",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -808,7 +808,7 @@
       "title": "Save Packet Capture Summary",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -823,7 +823,7 @@
       "title": "Save Resolver Diagnostics",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -838,7 +838,7 @@
       "title": "Save NetworkManager Status",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -853,7 +853,7 @@
       "title": "Save Incident Load Average",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -868,7 +868,7 @@
       "title": "Save Recent Login Audit",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "Save Active TTY Sessions",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -898,7 +898,7 @@
       "title": "Save Block Device Layout",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -913,7 +913,7 @@
       "title": "Save Filesystem UUID Map",
       "domain": "Incident Response & Logs",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1303,7 +1303,7 @@
       "title": "Issue Self-Signed TLS Pair for api",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1318,7 +1318,7 @@
       "title": "Issue Self-Signed TLS Pair for auth",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1333,7 +1333,7 @@
       "title": "Issue Self-Signed TLS Pair for billing",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1348,7 +1348,7 @@
       "title": "Issue Self-Signed TLS Pair for checkout",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1363,7 +1363,7 @@
       "title": "Issue Self-Signed TLS Pair for portal",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1378,7 +1378,7 @@
       "title": "Issue Self-Signed TLS Pair for docs",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1393,7 +1393,7 @@
       "title": "Issue Self-Signed TLS Pair for grafana",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1408,7 +1408,7 @@
       "title": "Issue Self-Signed TLS Pair for prometheus",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1423,7 +1423,7 @@
       "title": "Issue Self-Signed TLS Pair for loki",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1438,7 +1438,7 @@
       "title": "Issue Self-Signed TLS Pair for vault",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1453,7 +1453,7 @@
       "title": "Issue Self-Signed TLS Pair for consul",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1468,7 +1468,7 @@
       "title": "Issue Self-Signed TLS Pair for gitlab",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1483,7 +1483,7 @@
       "title": "Issue Self-Signed TLS Pair for jenkins",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1498,7 +1498,7 @@
       "title": "Issue Self-Signed TLS Pair for argocd",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1513,7 +1513,7 @@
       "title": "Issue Self-Signed TLS Pair for harbor",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1528,7 +1528,7 @@
       "title": "Issue Self-Signed TLS Pair for nexus",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1543,7 +1543,7 @@
       "title": "Issue Self-Signed TLS Pair for kafka",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1558,7 +1558,7 @@
       "title": "Issue Self-Signed TLS Pair for postgres",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1573,7 +1573,7 @@
       "title": "Issue Self-Signed TLS Pair for redis",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1588,7 +1588,7 @@
       "title": "Issue Self-Signed TLS Pair for minio",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1603,7 +1603,7 @@
       "title": "Issue Self-Signed TLS Pair for kibana",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1618,7 +1618,7 @@
       "title": "Issue Self-Signed TLS Pair for sentry",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1633,7 +1633,7 @@
       "title": "Issue Self-Signed TLS Pair for keycloak",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1648,7 +1648,7 @@
       "title": "Issue Self-Signed TLS Pair for kong",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1663,7 +1663,7 @@
       "title": "Issue Self-Signed TLS Pair for traefik",
       "domain": "Security, Secrets & TLS",
       "difficulty": "core",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 180,
       "docs": [
         {

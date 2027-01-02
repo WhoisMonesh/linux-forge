@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/webroot.tar.gz",
     "contains": "index.html"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify webroot.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'index\\.html' '/var/backups/webroot.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

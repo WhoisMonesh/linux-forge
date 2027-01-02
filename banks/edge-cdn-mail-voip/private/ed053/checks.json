@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/ing.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify ing.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'ing\\.corp\\.internal' '/etc/postfix/maps/ing.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

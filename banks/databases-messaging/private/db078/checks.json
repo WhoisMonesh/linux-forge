@@ -31,5 +31,14 @@
     "path": "/etc/mysql/mysql.conf.d/files.cnf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify files.cnf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\#\\ files' '/etc/mysql/mysql.conf.d/files.cnf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

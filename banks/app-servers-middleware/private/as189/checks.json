@@ -31,5 +31,14 @@
     "path": "/etc/uwsgi/apps-available/finance.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify finance.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8689' '/etc/uwsgi/apps-available/finance.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/keycloak/clients/cli.json",
     "contains": "{",
     "minLines": 5
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cli.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'cli\\-app' '/etc/keycloak/clients/cli.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

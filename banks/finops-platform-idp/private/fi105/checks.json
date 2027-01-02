@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/idp/crossplane/git.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify git.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:[[:space:]]+git\\-db' '/opt/idp/crossplane/git.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

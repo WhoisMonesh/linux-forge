@@ -31,5 +31,14 @@
     "path": "/opt/cloud/gcp/iam/meadow.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify meadow.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'serviceAccount:meadow@prod\\-proj\\.iam\\.gserviceaccount\\.com' '/opt/cloud/gcp/iam/meadow.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

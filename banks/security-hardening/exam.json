@@ -1153,7 +1153,7 @@
       "title": "Audit Rule: Watch /etc/passwd",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1168,7 +1168,7 @@
       "title": "Audit Rule: Watch /etc/shadow",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1183,7 +1183,7 @@
       "title": "Audit Rule: Watch /etc/group",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1198,7 +1198,7 @@
       "title": "Audit Rule: Watch /etc/sudoers",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1213,7 +1213,7 @@
       "title": "Audit Rule: Watch /etc/sudoers.d",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1228,7 +1228,7 @@
       "title": "Audit Rule: Watch sshd_config",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1243,7 +1243,7 @@
       "title": "Audit Rule: Watch /etc/crontab",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1258,7 +1258,7 @@
       "title": "Audit Rule: Watch /etc/hosts",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1273,7 +1273,7 @@
       "title": "Audit Rule: Watch /etc/sysctl.conf",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1288,7 +1288,7 @@
       "title": "Audit Rule: Watch /etc/pam.d",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1303,7 +1303,7 @@
       "title": "Audit Rule: Watch /etc/selinux",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1318,7 +1318,7 @@
       "title": "Audit Rule: Watch /etc/apparmor.d",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1333,7 +1333,7 @@
       "title": "Audit Rule: Watch /etc/nginx",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1348,7 +1348,7 @@
       "title": "Audit Rule: Watch systemd units",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1363,7 +1363,7 @@
       "title": "Audit Rule: Watch Kernel Module Loads",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1378,7 +1378,7 @@
       "title": "Fail2ban Jail for SSHD",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1393,7 +1393,7 @@
       "title": "Fail2ban Jail for Nginx Auth",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1408,7 +1408,7 @@
       "title": "Fail2ban Recidive Ban Policy",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1423,7 +1423,7 @@
       "title": "CIS Password Complexity Policy",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1438,7 +1438,7 @@
       "title": "SSH Legal Warning Banner Config",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1453,7 +1453,7 @@
       "title": "SSH Idle Session Timeout",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1468,7 +1468,7 @@
       "title": "Disable SSH TCP Forwarding",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1483,7 +1483,7 @@
       "title": "Disable SSH Agent Forwarding",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1498,7 +1498,7 @@
       "title": "Block Empty SSH Passwords",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1513,7 +1513,7 @@
       "title": "Login Legal Notice Banner",
       "domain": "Auditing & Incident Hardening",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {

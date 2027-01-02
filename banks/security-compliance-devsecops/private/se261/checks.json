@@ -31,5 +31,14 @@
     "path": "/etc/vault/policies/boot.hcl",
     "contains": "path ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify boot.hcl passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'secret/data/boot/\\*' '/etc/vault/policies/boot.hcl'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

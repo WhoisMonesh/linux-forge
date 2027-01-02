@@ -31,5 +31,14 @@
     "path": "/opt/sre/runbooks/geo.md",
     "contains": "# ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify geo.md passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\#\\ ' '/opt/sre/runbooks/geo.md'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

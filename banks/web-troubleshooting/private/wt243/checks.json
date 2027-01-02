@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/opt/tomcat-fix-analytics/conf/server.xml",
     "regex": "Connector\\s+port=\"8080\""
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify server.xml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'Connector[[:space:]]+port=\"8080\"' '/opt/tomcat-fix-analytics/conf/server.xml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

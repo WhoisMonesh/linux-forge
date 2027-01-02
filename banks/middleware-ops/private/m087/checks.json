@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/disk-watch",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify disk-watch passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\*/10\\ \\*\\ \\*\\ \\*\\ \\*\\ root\\ /usr/local/bin/disk\\-watch\\.sh' '/etc/cron.d/disk-watch'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

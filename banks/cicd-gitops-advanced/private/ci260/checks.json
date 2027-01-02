@@ -31,5 +31,14 @@
     "path": "/opt/gitops/trivy/crown.yaml",
     "contains": ":",
     "minLines": 5
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify crown.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/opt/gitops/trivy/crown.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/edge.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify edge.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'edge\\.corp\\.internal' '/etc/postfix/maps/edge.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

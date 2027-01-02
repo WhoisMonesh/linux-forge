@@ -28,7 +28,7 @@
       "title": "Terraform Resource: aws_vpc.main",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -84,7 +84,7 @@
       "title": "Terraform Resource: aws_subnet.public_a",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -140,7 +140,7 @@
       "title": "Terraform Resource: aws_subnet.private_a",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -196,7 +196,7 @@
       "title": "Terraform Resource: aws_internet_gateway.igw",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -252,7 +252,7 @@
       "title": "Terraform Resource: aws_nat_gateway.nat",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -308,7 +308,7 @@
       "title": "Terraform Resource: aws_route_table.pub_rt",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -364,7 +364,7 @@
       "title": "Terraform Resource: aws_instance.web",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -420,7 +420,7 @@
       "title": "Terraform Resource: aws_instance.bastion",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -476,7 +476,7 @@
       "title": "Terraform Resource: aws_s3_bucket.assets",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -532,7 +532,7 @@
       "title": "Terraform Resource: aws_s3_bucket.backups",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -588,7 +588,7 @@
       "title": "Terraform Resource: aws_s3_bucket.tfstate",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -637,7 +637,7 @@
       "title": "Terraform Resource: aws_s3_bucket.logs",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -686,7 +686,7 @@
       "title": "Terraform Resource: aws_db_instance.postgres",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -735,7 +735,7 @@
       "title": "Terraform Resource: aws_elasticache_cluster.redis",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -784,7 +784,7 @@
       "title": "Terraform Resource: aws_eks_cluster.core",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -833,7 +833,7 @@
       "title": "Terraform Resource: aws_ecs_cluster.apps",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -882,7 +882,7 @@
       "title": "Terraform Resource: aws_lb.alb",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -931,7 +931,7 @@
       "title": "Terraform Resource: aws_lb_target_group.api",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -980,7 +980,7 @@
       "title": "Terraform Resource: aws_route53_zone.corp",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1029,7 +1029,7 @@
       "title": "Terraform Resource: aws_kms_key.data",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1078,7 +1078,7 @@
       "title": "Terraform Resource: aws_iam_role.eks_node",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1127,7 +1127,7 @@
       "title": "Terraform Resource: aws_iam_role.ci_deploy",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1176,7 +1176,7 @@
       "title": "Terraform Resource: aws_ecr_repository.api",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1225,7 +1225,7 @@
       "title": "Terraform Resource: aws_cloudwatch_log_group.app",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "Terraform Resource: aws_autoscaling_group.web",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1323,7 +1323,7 @@
       "title": "Terraform Resource: aws_launch_template.app",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1372,7 +1372,7 @@
       "title": "Terraform Resource: aws_sqs_queue.jobs",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1421,7 +1421,7 @@
       "title": "Terraform Resource: aws_sns_topic.alerts",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1470,7 +1470,7 @@
       "title": "Terraform Resource: aws_dynamodb_table.locks",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1519,7 +1519,7 @@
       "title": "Terraform Resource: aws_secretsmanager_secret.db",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1568,7 +1568,7 @@
       "title": "Terraform Resource: google_compute_network.vpc",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1617,7 +1617,7 @@
       "title": "Terraform Resource: google_container_cluster.gke",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1666,7 +1666,7 @@
       "title": "Terraform Resource: azurerm_resource_group.core",
       "domain": "Providers, Resources & State",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1715,7 +1715,7 @@
       "title": "Terraform Variable: aws_region (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1764,7 +1764,7 @@
       "title": "Terraform Variable: vpc_cidr (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1813,7 +1813,7 @@
       "title": "Terraform Variable: environment (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1862,7 +1862,7 @@
       "title": "Terraform Variable: instance_type (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1911,7 +1911,7 @@
       "title": "Terraform Variable: min_nodes (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1960,7 +1960,7 @@
       "title": "Terraform Variable: max_nodes (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "Terraform Variable: enable_nat (bool)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2058,7 +2058,7 @@
       "title": "Terraform Variable: enable_https (bool)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2107,7 +2107,7 @@
       "title": "Terraform Variable: db_engine_version (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2156,7 +2156,7 @@
       "title": "Terraform Variable: db_allocated_gb (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2205,7 +2205,7 @@
       "title": "Terraform Variable: redis_node_type (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2254,7 +2254,7 @@
       "title": "Terraform Variable: eks_version (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2303,7 +2303,7 @@
       "title": "Terraform Variable: log_retention_days (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2352,7 +2352,7 @@
       "title": "Terraform Variable: domain_name (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2401,7 +2401,7 @@
       "title": "Terraform Variable: owner_team (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2450,7 +2450,7 @@
       "title": "Terraform Variable: cost_center (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2499,7 +2499,7 @@
       "title": "Terraform Variable: ssh_cidr (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2548,7 +2548,7 @@
       "title": "Terraform Variable: app_port (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2597,7 +2597,7 @@
       "title": "Terraform Variable: replica_count (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2646,7 +2646,7 @@
       "title": "Terraform Variable: backup_window (string)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2695,7 +2695,7 @@
       "title": "Terraform Variable: multi_az (bool)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "Terraform Variable: kms_rotation (bool)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2793,7 +2793,7 @@
       "title": "Terraform Variable: bucket_versioning (bool)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2842,7 +2842,7 @@
       "title": "Terraform Variable: alb_idle_timeout (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2891,7 +2891,7 @@
       "title": "Terraform Variable: waf_enabled (bool)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2940,7 +2940,7 @@
       "title": "Terraform Variable: dns_ttl (number)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2989,7 +2989,7 @@
       "title": "Terraform Variable: spot_enabled (bool)",
       "domain": "Variables, Outputs & Locals",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3038,7 +3038,7 @@
       "title": "Terraform Module Call: vpc",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3053,7 +3053,7 @@
       "title": "Terraform Module Call: eks",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3068,7 +3068,7 @@
       "title": "Terraform Module Call: rds",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3083,7 +3083,7 @@
       "title": "Terraform Module Call: redis",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3098,7 +3098,7 @@
       "title": "Terraform Module Call: alb",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3113,7 +3113,7 @@
       "title": "Terraform Module Call: s3_bucket",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3128,7 +3128,7 @@
       "title": "Terraform Module Call: iam_role",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3143,7 +3143,7 @@
       "title": "Terraform Module Call: kms_key",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3158,7 +3158,7 @@
       "title": "Terraform Module Call: ecr_repo",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3173,7 +3173,7 @@
       "title": "Terraform Module Call: bastion",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3188,7 +3188,7 @@
       "title": "Terraform Module Call: vpn_gateway",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3203,7 +3203,7 @@
       "title": "Terraform Module Call: nat_gateway",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3218,7 +3218,7 @@
       "title": "Terraform Module Call: route53_zone",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3233,7 +3233,7 @@
       "title": "Terraform Module Call: acm_cert",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3248,7 +3248,7 @@
       "title": "Terraform Module Call: waf_acl",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3263,7 +3263,7 @@
       "title": "Terraform Module Call: cloudfront",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3278,7 +3278,7 @@
       "title": "Terraform Module Call: sqs_queue",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3293,7 +3293,7 @@
       "title": "Terraform Module Call: sns_topic",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3308,7 +3308,7 @@
       "title": "Terraform Module Call: lambda_fn",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3323,7 +3323,7 @@
       "title": "Terraform Module Call: api_gateway",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3338,7 +3338,7 @@
       "title": "Terraform Module Call: dynamodb",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3353,7 +3353,7 @@
       "title": "Terraform Module Call: opensearch",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3368,7 +3368,7 @@
       "title": "Terraform Module Call: kafka_msk",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3383,7 +3383,7 @@
       "title": "Terraform Module Call: cloudwatch",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3398,7 +3398,7 @@
       "title": "Terraform Module Call: prometheus_amp",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3413,7 +3413,7 @@
       "title": "Terraform Module Call: grafana_amg",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3428,7 +3428,7 @@
       "title": "Terraform Module Call: secrets_mgr",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3443,7 +3443,7 @@
       "title": "Terraform Module Call: argocd_addon",
       "domain": "Modules & Workspaces",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3458,7 +3458,7 @@
       "title": "TF Security Group: HTTPS-Only Ingress Security Group",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3473,7 +3473,7 @@
       "title": "TF Security Group: HTTP Redirect Security Group",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3488,7 +3488,7 @@
       "title": "TF Security Group: Bastion-Restricted SSH SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3503,7 +3503,7 @@
       "title": "TF Security Group: Private PostgreSQL SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3518,7 +3518,7 @@
       "title": "TF Security Group: Private MySQL SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3533,7 +3533,7 @@
       "title": "TF Security Group: Private Redis SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3548,7 +3548,7 @@
       "title": "TF Security Group: Private Kafka SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3563,7 +3563,7 @@
       "title": "TF Security Group: EKS Control Plane API SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3578,7 +3578,7 @@
       "title": "TF Security Group: Prometheus Scrape SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3593,7 +3593,7 @@
       "title": "TF Security Group: Grafana Dashboard SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3608,7 +3608,7 @@
       "title": "TF Security Group: Loki Ingestion SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3623,7 +3623,7 @@
       "title": "TF Security Group: Vault API SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3638,7 +3638,7 @@
       "title": "TF Security Group: Consul Mesh SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3653,7 +3653,7 @@
       "title": "TF Security Group: Backend API 8080 SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3668,7 +3668,7 @@
       "title": "TF Security Group: gRPC Service SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3683,7 +3683,7 @@
       "title": "TF Security Group: OpenTelemetry OTLP gRPC SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3698,7 +3698,7 @@
       "title": "TF Security Group: OpenTelemetry OTLP HTTP SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3713,7 +3713,7 @@
       "title": "TF Security Group: MinIO Object API SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3728,7 +3728,7 @@
       "title": "TF Security Group: Elasticsearch 9200 SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3743,7 +3743,7 @@
       "title": "TF Security Group: RabbitMQ AMQP SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3758,7 +3758,7 @@
       "title": "TF Security Group: Internal DNS SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3773,7 +3773,7 @@
       "title": "TF Security Group: Internal NTP SG",
       "domain": "Cloud Networking & Security IaC",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {

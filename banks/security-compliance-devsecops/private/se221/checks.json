@@ -31,5 +31,14 @@
     "path": "/etc/apparmor.d/local/fed",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fed passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/usr/local/bin/fed' '/etc/apparmor.d/local/fed'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

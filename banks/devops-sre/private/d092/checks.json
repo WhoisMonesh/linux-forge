@@ -20,5 +20,14 @@
     "kind": "file_exists",
     "points": 2,
     "path": "/etc/ssl/certs/grafana.crt"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify grafana.key exists",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "test -e '/etc/ssl/private/grafana.key'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

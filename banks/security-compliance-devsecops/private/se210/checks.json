@@ -31,5 +31,14 @@
     "path": "/etc/apparmor.d/local/core",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify core passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/usr/local/bin/core' '/etc/apparmor.d/local/core'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

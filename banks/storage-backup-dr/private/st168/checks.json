@@ -31,5 +31,14 @@
     "path": "/etc/exports.d/gql.exports",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify gql.exports passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/srv/nfs/gql' '/etc/exports.d/gql.exports'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

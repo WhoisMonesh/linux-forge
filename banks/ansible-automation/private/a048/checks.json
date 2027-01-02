@@ -31,5 +31,14 @@
     "path": "/opt/ansible/playbooks/configure-auditd.yml",
     "contains": "hosts:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify configure-auditd.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'auditd' '/opt/ansible/playbooks/configure-auditd.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

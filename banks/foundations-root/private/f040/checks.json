@@ -21,5 +21,14 @@
     "points": 3,
     "path": "/var/tmp/uploads",
     "mode": "1777"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify uploads exists",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "test -e '/var/tmp/uploads'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

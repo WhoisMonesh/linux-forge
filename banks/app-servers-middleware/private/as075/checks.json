@@ -31,5 +31,14 @@
     "path": "/etc/traefik/dynamic/geo.yml",
     "contains": "services:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify geo.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8575' '/etc/traefik/dynamic/geo.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

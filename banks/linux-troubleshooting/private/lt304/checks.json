@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/etc/cron.d/fix-key",
     "contains": "0 * * * *"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fix-key passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '0\\ \\*\\ \\*\\ \\*\\ \\*' '/etc/cron.d/fix-key'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

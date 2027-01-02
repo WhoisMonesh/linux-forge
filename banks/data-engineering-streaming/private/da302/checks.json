@@ -31,5 +31,14 @@
     "path": "/opt/data/debezium/inv.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify inv.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'cdc\\-inv' '/opt/data/debezium/inv.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -25,5 +25,14 @@
     "section": "runner",
     "key": "environment",
     "equals": "production"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify concurrent in runner.ini",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'concurrent[[:space:]]*=[[:space:]]*8' '/opt/ci/runner.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

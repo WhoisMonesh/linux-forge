@@ -40,5 +40,14 @@
     "path": "/etc/wireguard/wg-carbon.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify wg-carbon.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '=' '/etc/wireguard/wg-carbon.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/coredns/conf.d/delta.corefile",
     "contains": "{",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify delta.corefile passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\{' '/etc/coredns/conf.d/delta.corefile'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

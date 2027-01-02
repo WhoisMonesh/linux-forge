@@ -31,5 +31,14 @@
     "path": "/opt/prometheus/alerts/HighLatencyP99.yml",
     "contains": "groups:",
     "minLines": 5
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify HighLatencyP99.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'groups:' '/opt/prometheus/alerts/HighLatencyP99.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

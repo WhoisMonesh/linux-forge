@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/deploy-bot",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify deploy-bot passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'deploy\\-bot\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/bin/systemctl\\ restart\\ nginx' '/etc/sudoers.d/deploy-bot'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

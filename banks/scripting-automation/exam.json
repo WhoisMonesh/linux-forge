@@ -29,7 +29,7 @@
       "title": "Automation Healthcheck Script: alpha.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -44,7 +44,7 @@
       "title": "Automation Healthcheck Script: beta.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -59,7 +59,7 @@
       "title": "Automation Healthcheck Script: gamma.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -74,7 +74,7 @@
       "title": "Automation Healthcheck Script: delta.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -89,7 +89,7 @@
       "title": "Automation Healthcheck Script: epsilon.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -104,7 +104,7 @@
       "title": "Automation Healthcheck Script: zeta.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -119,7 +119,7 @@
       "title": "Automation Healthcheck Script: theta.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -134,7 +134,7 @@
       "title": "Automation Healthcheck Script: omega.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -149,7 +149,7 @@
       "title": "Automation Healthcheck Script: apex.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -164,7 +164,7 @@
       "title": "Automation Healthcheck Script: atlas.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -179,7 +179,7 @@
       "title": "Automation Healthcheck Script: beacon.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -194,7 +194,7 @@
       "title": "Automation Healthcheck Script: bridge.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -209,7 +209,7 @@
       "title": "Automation Healthcheck Script: carbon.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -224,7 +224,7 @@
       "title": "Automation Healthcheck Script: cedar.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -239,7 +239,7 @@
       "title": "Automation Healthcheck Script: cipher.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -254,7 +254,7 @@
       "title": "Automation Healthcheck Script: cloud.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -269,7 +269,7 @@
       "title": "Automation Healthcheck Script: cobalt.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -284,7 +284,7 @@
       "title": "Automation Healthcheck Script: comet.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -299,7 +299,7 @@
       "title": "Automation Healthcheck Script: core.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -314,7 +314,7 @@
       "title": "Automation Healthcheck Script: crown.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -329,7 +329,7 @@
       "title": "Automation Healthcheck Script: drift.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -344,7 +344,7 @@
       "title": "Automation Healthcheck Script: echo.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -359,7 +359,7 @@
       "title": "Automation Healthcheck Script: edge.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -374,7 +374,7 @@
       "title": "Automation Healthcheck Script: ember.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -389,7 +389,7 @@
       "title": "Automation Healthcheck Script: falcon.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -404,7 +404,7 @@
       "title": "Automation Healthcheck Script: fiber.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -419,7 +419,7 @@
       "title": "Automation Healthcheck Script: flare.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -434,7 +434,7 @@
       "title": "Automation Healthcheck Script: forge.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -449,7 +449,7 @@
       "title": "Automation Healthcheck Script: frost.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -464,7 +464,7 @@
       "title": "Automation Healthcheck Script: fusion.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -479,7 +479,7 @@
       "title": "Automation Healthcheck Script: glide.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -494,7 +494,7 @@
       "title": "Automation Healthcheck Script: granite.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -509,7 +509,7 @@
       "title": "Automation Healthcheck Script: harbor.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -524,7 +524,7 @@
       "title": "Automation Healthcheck Script: helix.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -539,7 +539,7 @@
       "title": "Automation Healthcheck Script: horizon.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -554,7 +554,7 @@
       "title": "Automation Healthcheck Script: iron.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -569,7 +569,7 @@
       "title": "Automation Healthcheck Script: jade.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -584,7 +584,7 @@
       "title": "Automation Healthcheck Script: jet.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -599,7 +599,7 @@
       "title": "Automation Healthcheck Script: kernel.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -614,7 +614,7 @@
       "title": "Automation Healthcheck Script: kite.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -629,7 +629,7 @@
       "title": "Automation Healthcheck Script: lantern.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -644,7 +644,7 @@
       "title": "Automation Healthcheck Script: lattice.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -659,7 +659,7 @@
       "title": "Automation Healthcheck Script: legacy.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -674,7 +674,7 @@
       "title": "Automation Healthcheck Script: lens.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -689,7 +689,7 @@
       "title": "Automation Healthcheck Script: lunar.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -704,7 +704,7 @@
       "title": "Automation Healthcheck Script: matrix.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -719,7 +719,7 @@
       "title": "Automation Healthcheck Script: meadow.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -734,7 +734,7 @@
       "title": "Automation Healthcheck Script: mercury.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -749,7 +749,7 @@
       "title": "Automation Healthcheck Script: mesh.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -764,7 +764,7 @@
       "title": "Automation Healthcheck Script: meteor.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -779,7 +779,7 @@
       "title": "Automation Healthcheck Script: nexus.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -794,7 +794,7 @@
       "title": "Automation Healthcheck Script: nimbus.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "Automation Healthcheck Script: node.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -824,7 +824,7 @@
       "title": "Automation Healthcheck Script: nova.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -839,7 +839,7 @@
       "title": "Automation Healthcheck Script: oasis.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -854,7 +854,7 @@
       "title": "Automation Healthcheck Script: onyx.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -869,7 +869,7 @@
       "title": "Automation Healthcheck Script: orbit.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -884,7 +884,7 @@
       "title": "Automation Healthcheck Script: origin.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -899,7 +899,7 @@
       "title": "Automation Healthcheck Script: oxide.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -914,7 +914,7 @@
       "title": "Automation Healthcheck Script: peak.sh",
       "domain": "Bash HTTP Healthchecks",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -929,7 +929,7 @@
       "title": "Automation Backup Script: alpha.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -944,7 +944,7 @@
       "title": "Automation Backup Script: beta.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -959,7 +959,7 @@
       "title": "Automation Backup Script: gamma.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -974,7 +974,7 @@
       "title": "Automation Backup Script: delta.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -989,7 +989,7 @@
       "title": "Automation Backup Script: epsilon.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1004,7 +1004,7 @@
       "title": "Automation Backup Script: zeta.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1019,7 +1019,7 @@
       "title": "Automation Backup Script: theta.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1034,7 +1034,7 @@
       "title": "Automation Backup Script: omega.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1049,7 +1049,7 @@
       "title": "Automation Backup Script: apex.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1064,7 +1064,7 @@
       "title": "Automation Backup Script: atlas.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "Automation Backup Script: beacon.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1094,7 +1094,7 @@
       "title": "Automation Backup Script: bridge.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1109,7 +1109,7 @@
       "title": "Automation Backup Script: carbon.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1124,7 +1124,7 @@
       "title": "Automation Backup Script: cedar.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1139,7 +1139,7 @@
       "title": "Automation Backup Script: cipher.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1154,7 +1154,7 @@
       "title": "Automation Backup Script: cloud.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1169,7 +1169,7 @@
       "title": "Automation Backup Script: cobalt.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1184,7 +1184,7 @@
       "title": "Automation Backup Script: comet.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1199,7 +1199,7 @@
       "title": "Automation Backup Script: core.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1214,7 +1214,7 @@
       "title": "Automation Backup Script: crown.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1229,7 +1229,7 @@
       "title": "Automation Backup Script: drift.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1244,7 +1244,7 @@
       "title": "Automation Backup Script: echo.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1259,7 +1259,7 @@
       "title": "Automation Backup Script: edge.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "Automation Backup Script: ember.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1289,7 +1289,7 @@
       "title": "Automation Backup Script: falcon.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1304,7 +1304,7 @@
       "title": "Automation Backup Script: fiber.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1319,7 +1319,7 @@
       "title": "Automation Backup Script: flare.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1334,7 +1334,7 @@
       "title": "Automation Backup Script: forge.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1349,7 +1349,7 @@
       "title": "Automation Backup Script: frost.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1364,7 +1364,7 @@
       "title": "Automation Backup Script: fusion.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1379,7 +1379,7 @@
       "title": "Automation Backup Script: glide.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1394,7 +1394,7 @@
       "title": "Automation Backup Script: granite.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1409,7 +1409,7 @@
       "title": "Automation Backup Script: harbor.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1424,7 +1424,7 @@
       "title": "Automation Backup Script: helix.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1439,7 +1439,7 @@
       "title": "Automation Backup Script: horizon.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1454,7 +1454,7 @@
       "title": "Automation Backup Script: iron.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1469,7 +1469,7 @@
       "title": "Automation Backup Script: jade.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1484,7 +1484,7 @@
       "title": "Automation Backup Script: jet.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1499,7 +1499,7 @@
       "title": "Automation Backup Script: kernel.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1514,7 +1514,7 @@
       "title": "Automation Backup Script: kite.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1529,7 +1529,7 @@
       "title": "Automation Backup Script: lantern.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1544,7 +1544,7 @@
       "title": "Automation Backup Script: lattice.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1559,7 +1559,7 @@
       "title": "Automation Backup Script: legacy.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1574,7 +1574,7 @@
       "title": "Automation Backup Script: lens.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1589,7 +1589,7 @@
       "title": "Automation Backup Script: lunar.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1604,7 +1604,7 @@
       "title": "Automation Backup Script: matrix.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1619,7 +1619,7 @@
       "title": "Automation Backup Script: meadow.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1634,7 +1634,7 @@
       "title": "Automation Backup Script: mercury.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1649,7 +1649,7 @@
       "title": "Automation Backup Script: mesh.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1664,7 +1664,7 @@
       "title": "Automation Backup Script: meteor.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1679,7 +1679,7 @@
       "title": "Automation Backup Script: nexus.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1694,7 +1694,7 @@
       "title": "Automation Backup Script: nimbus.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1709,7 +1709,7 @@
       "title": "Automation Backup Script: node.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1724,7 +1724,7 @@
       "title": "Automation Backup Script: nova.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1739,7 +1739,7 @@
       "title": "Automation Backup Script: oasis.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1754,7 +1754,7 @@
       "title": "Automation Backup Script: onyx.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1769,7 +1769,7 @@
       "title": "Automation Backup Script: orbit.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1784,7 +1784,7 @@
       "title": "Automation Backup Script: origin.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1799,7 +1799,7 @@
       "title": "Automation Backup Script: oxide.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "Automation Backup Script: peak.sh",
       "domain": "Bash Backup Automation",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1829,7 +1829,7 @@
       "title": "Automation Logscan Script: alpha.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1844,7 +1844,7 @@
       "title": "Automation Logscan Script: beta.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1859,7 +1859,7 @@
       "title": "Automation Logscan Script: gamma.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1874,7 +1874,7 @@
       "title": "Automation Logscan Script: delta.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1889,7 +1889,7 @@
       "title": "Automation Logscan Script: epsilon.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1904,7 +1904,7 @@
       "title": "Automation Logscan Script: zeta.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1919,7 +1919,7 @@
       "title": "Automation Logscan Script: theta.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1934,7 +1934,7 @@
       "title": "Automation Logscan Script: omega.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1949,7 +1949,7 @@
       "title": "Automation Logscan Script: apex.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1964,7 +1964,7 @@
       "title": "Automation Logscan Script: atlas.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1979,7 +1979,7 @@
       "title": "Automation Logscan Script: beacon.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1994,7 +1994,7 @@
       "title": "Automation Logscan Script: bridge.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "Automation Logscan Script: carbon.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2024,7 +2024,7 @@
       "title": "Automation Logscan Script: cedar.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2039,7 +2039,7 @@
       "title": "Automation Logscan Script: cipher.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2054,7 +2054,7 @@
       "title": "Automation Logscan Script: cloud.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2069,7 +2069,7 @@
       "title": "Automation Logscan Script: cobalt.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2084,7 +2084,7 @@
       "title": "Automation Logscan Script: comet.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2099,7 +2099,7 @@
       "title": "Automation Logscan Script: core.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2114,7 +2114,7 @@
       "title": "Automation Logscan Script: crown.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2129,7 +2129,7 @@
       "title": "Automation Logscan Script: drift.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2144,7 +2144,7 @@
       "title": "Automation Logscan Script: echo.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2159,7 +2159,7 @@
       "title": "Automation Logscan Script: edge.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2174,7 +2174,7 @@
       "title": "Automation Logscan Script: ember.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2189,7 +2189,7 @@
       "title": "Automation Logscan Script: falcon.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2204,7 +2204,7 @@
       "title": "Automation Logscan Script: fiber.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2219,7 +2219,7 @@
       "title": "Automation Logscan Script: flare.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2234,7 +2234,7 @@
       "title": "Automation Logscan Script: forge.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2249,7 +2249,7 @@
       "title": "Automation Logscan Script: frost.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2264,7 +2264,7 @@
       "title": "Automation Logscan Script: fusion.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2279,7 +2279,7 @@
       "title": "Automation Logscan Script: glide.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2294,7 +2294,7 @@
       "title": "Automation Logscan Script: granite.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2309,7 +2309,7 @@
       "title": "Automation Logscan Script: harbor.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2324,7 +2324,7 @@
       "title": "Automation Logscan Script: helix.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2339,7 +2339,7 @@
       "title": "Automation Logscan Script: horizon.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2354,7 +2354,7 @@
       "title": "Automation Logscan Script: iron.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2369,7 +2369,7 @@
       "title": "Automation Logscan Script: jade.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2384,7 +2384,7 @@
       "title": "Automation Logscan Script: jet.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2399,7 +2399,7 @@
       "title": "Automation Logscan Script: kernel.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2414,7 +2414,7 @@
       "title": "Automation Logscan Script: kite.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2429,7 +2429,7 @@
       "title": "Automation Logscan Script: lantern.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2444,7 +2444,7 @@
       "title": "Automation Logscan Script: lattice.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2459,7 +2459,7 @@
       "title": "Automation Logscan Script: legacy.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2474,7 +2474,7 @@
       "title": "Automation Logscan Script: lens.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2489,7 +2489,7 @@
       "title": "Automation Logscan Script: lunar.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2504,7 +2504,7 @@
       "title": "Automation Logscan Script: matrix.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
       "title": "Automation Logscan Script: meadow.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2534,7 +2534,7 @@
       "title": "Automation Logscan Script: mercury.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "Automation Logscan Script: mesh.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2564,7 +2564,7 @@
       "title": "Automation Logscan Script: meteor.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2579,7 +2579,7 @@
       "title": "Automation Logscan Script: nexus.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2594,7 +2594,7 @@
       "title": "Automation Logscan Script: nimbus.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2609,7 +2609,7 @@
       "title": "Automation Logscan Script: node.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2624,7 +2624,7 @@
       "title": "Automation Logscan Script: nova.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2639,7 +2639,7 @@
       "title": "Automation Logscan Script: oasis.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2654,7 +2654,7 @@
       "title": "Automation Logscan Script: onyx.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2669,7 +2669,7 @@
       "title": "Automation Logscan Script: orbit.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2684,7 +2684,7 @@
       "title": "Automation Logscan Script: origin.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2699,7 +2699,7 @@
       "title": "Automation Logscan Script: oxide.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2714,7 +2714,7 @@
       "title": "Automation Logscan Script: peak.sh",
       "domain": "Bash Log & Alert Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2729,7 +2729,7 @@
       "title": "Automation Audit Script: alpha.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "Automation Audit Script: beta.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2759,7 +2759,7 @@
       "title": "Automation Audit Script: gamma.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2774,7 +2774,7 @@
       "title": "Automation Audit Script: delta.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2789,7 +2789,7 @@
       "title": "Automation Audit Script: epsilon.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2804,7 +2804,7 @@
       "title": "Automation Audit Script: zeta.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2819,7 +2819,7 @@
       "title": "Automation Audit Script: theta.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2834,7 +2834,7 @@
       "title": "Automation Audit Script: omega.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2849,7 +2849,7 @@
       "title": "Automation Audit Script: apex.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2864,7 +2864,7 @@
       "title": "Automation Audit Script: atlas.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2879,7 +2879,7 @@
       "title": "Automation Audit Script: beacon.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2894,7 +2894,7 @@
       "title": "Automation Audit Script: bridge.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2909,7 +2909,7 @@
       "title": "Automation Audit Script: carbon.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2924,7 +2924,7 @@
       "title": "Automation Audit Script: cedar.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2939,7 +2939,7 @@
       "title": "Automation Audit Script: cipher.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2954,7 +2954,7 @@
       "title": "Automation Audit Script: cloud.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2969,7 +2969,7 @@
       "title": "Automation Audit Script: cobalt.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2984,7 +2984,7 @@
       "title": "Automation Audit Script: comet.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2999,7 +2999,7 @@
       "title": "Automation Audit Script: core.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3014,7 +3014,7 @@
       "title": "Automation Audit Script: crown.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3029,7 +3029,7 @@
       "title": "Automation Audit Script: drift.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3044,7 +3044,7 @@
       "title": "Automation Audit Script: echo.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3059,7 +3059,7 @@
       "title": "Automation Audit Script: edge.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3074,7 +3074,7 @@
       "title": "Automation Audit Script: ember.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3089,7 +3089,7 @@
       "title": "Automation Audit Script: falcon.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3104,7 +3104,7 @@
       "title": "Automation Audit Script: fiber.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3119,7 +3119,7 @@
       "title": "Automation Audit Script: flare.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3134,7 +3134,7 @@
       "title": "Automation Audit Script: forge.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3149,7 +3149,7 @@
       "title": "Automation Audit Script: frost.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3164,7 +3164,7 @@
       "title": "Automation Audit Script: fusion.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3179,7 +3179,7 @@
       "title": "Automation Audit Script: glide.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3194,7 +3194,7 @@
       "title": "Automation Audit Script: granite.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3209,7 +3209,7 @@
       "title": "Automation Audit Script: harbor.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3224,7 +3224,7 @@
       "title": "Automation Audit Script: helix.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3239,7 +3239,7 @@
       "title": "Automation Audit Script: horizon.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3254,7 +3254,7 @@
       "title": "Automation Audit Script: iron.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3269,7 +3269,7 @@
       "title": "Automation Audit Script: jade.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3284,7 +3284,7 @@
       "title": "Automation Audit Script: jet.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3299,7 +3299,7 @@
       "title": "Automation Audit Script: kernel.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3314,7 +3314,7 @@
       "title": "Automation Audit Script: kite.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3329,7 +3329,7 @@
       "title": "Automation Audit Script: lantern.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3344,7 +3344,7 @@
       "title": "Automation Audit Script: lattice.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3359,7 +3359,7 @@
       "title": "Automation Audit Script: legacy.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3374,7 +3374,7 @@
       "title": "Automation Audit Script: lens.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3389,7 +3389,7 @@
       "title": "Automation Audit Script: lunar.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3404,7 +3404,7 @@
       "title": "Automation Audit Script: matrix.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3419,7 +3419,7 @@
       "title": "Automation Audit Script: meadow.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3434,7 +3434,7 @@
       "title": "Automation Audit Script: mercury.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3449,7 +3449,7 @@
       "title": "Automation Audit Script: mesh.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3464,7 +3464,7 @@
       "title": "Automation Audit Script: meteor.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3479,7 +3479,7 @@
       "title": "Automation Audit Script: nexus.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3494,7 +3494,7 @@
       "title": "Automation Audit Script: nimbus.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3509,7 +3509,7 @@
       "title": "Automation Audit Script: node.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3524,7 +3524,7 @@
       "title": "Automation Audit Script: nova.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3539,7 +3539,7 @@
       "title": "Automation Audit Script: oasis.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3554,7 +3554,7 @@
       "title": "Automation Audit Script: onyx.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3569,7 +3569,7 @@
       "title": "Automation Audit Script: orbit.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3584,7 +3584,7 @@
       "title": "Automation Audit Script: origin.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3599,7 +3599,7 @@
       "title": "Automation Audit Script: oxide.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3614,7 +3614,7 @@
       "title": "Automation Audit Script: peak.sh",
       "domain": "Bash Security & Audit",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3629,7 +3629,7 @@
       "title": "Automation Pycheck Script: alpha.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3644,7 +3644,7 @@
       "title": "Automation Pycheck Script: beta.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3659,7 +3659,7 @@
       "title": "Automation Pycheck Script: gamma.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3674,7 +3674,7 @@
       "title": "Automation Pycheck Script: delta.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3689,7 +3689,7 @@
       "title": "Automation Pycheck Script: epsilon.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3704,7 +3704,7 @@
       "title": "Automation Pycheck Script: zeta.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3719,7 +3719,7 @@
       "title": "Automation Pycheck Script: theta.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3734,7 +3734,7 @@
       "title": "Automation Pycheck Script: omega.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3749,7 +3749,7 @@
       "title": "Automation Pycheck Script: apex.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3764,7 +3764,7 @@
       "title": "Automation Pycheck Script: atlas.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3779,7 +3779,7 @@
       "title": "Automation Pycheck Script: beacon.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3794,7 +3794,7 @@
       "title": "Automation Pycheck Script: bridge.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3809,7 +3809,7 @@
       "title": "Automation Pycheck Script: carbon.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3824,7 +3824,7 @@
       "title": "Automation Pycheck Script: cedar.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3839,7 +3839,7 @@
       "title": "Automation Pycheck Script: cipher.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3854,7 +3854,7 @@
       "title": "Automation Pycheck Script: cloud.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3869,7 +3869,7 @@
       "title": "Automation Pycheck Script: cobalt.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3884,7 +3884,7 @@
       "title": "Automation Pycheck Script: comet.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3899,7 +3899,7 @@
       "title": "Automation Pycheck Script: core.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3914,7 +3914,7 @@
       "title": "Automation Pycheck Script: crown.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3929,7 +3929,7 @@
       "title": "Automation Pycheck Script: drift.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3944,7 +3944,7 @@
       "title": "Automation Pycheck Script: echo.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3959,7 +3959,7 @@
       "title": "Automation Pycheck Script: edge.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3974,7 +3974,7 @@
       "title": "Automation Pycheck Script: ember.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3989,7 +3989,7 @@
       "title": "Automation Pycheck Script: falcon.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4004,7 +4004,7 @@
       "title": "Automation Pycheck Script: fiber.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4019,7 +4019,7 @@
       "title": "Automation Pycheck Script: flare.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4034,7 +4034,7 @@
       "title": "Automation Pycheck Script: forge.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4049,7 +4049,7 @@
       "title": "Automation Pycheck Script: frost.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4064,7 +4064,7 @@
       "title": "Automation Pycheck Script: fusion.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4079,7 +4079,7 @@
       "title": "Automation Pycheck Script: glide.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4094,7 +4094,7 @@
       "title": "Automation Pycheck Script: granite.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4109,7 +4109,7 @@
       "title": "Automation Pycheck Script: harbor.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4124,7 +4124,7 @@
       "title": "Automation Pycheck Script: helix.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4139,7 +4139,7 @@
       "title": "Automation Pycheck Script: horizon.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4154,7 +4154,7 @@
       "title": "Automation Pycheck Script: iron.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4169,7 +4169,7 @@
       "title": "Automation Pycheck Script: jade.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4184,7 +4184,7 @@
       "title": "Automation Pycheck Script: jet.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4199,7 +4199,7 @@
       "title": "Automation Pycheck Script: kernel.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4214,7 +4214,7 @@
       "title": "Automation Pycheck Script: kite.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4229,7 +4229,7 @@
       "title": "Automation Pycheck Script: lantern.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4244,7 +4244,7 @@
       "title": "Automation Pycheck Script: lattice.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4259,7 +4259,7 @@
       "title": "Automation Pycheck Script: legacy.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4274,7 +4274,7 @@
       "title": "Automation Pycheck Script: lens.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4289,7 +4289,7 @@
       "title": "Automation Pycheck Script: lunar.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4304,7 +4304,7 @@
       "title": "Automation Pycheck Script: matrix.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4319,7 +4319,7 @@
       "title": "Automation Pycheck Script: meadow.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4334,7 +4334,7 @@
       "title": "Automation Pycheck Script: mercury.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4349,7 +4349,7 @@
       "title": "Automation Pycheck Script: mesh.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4364,7 +4364,7 @@
       "title": "Automation Pycheck Script: meteor.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4379,7 +4379,7 @@
       "title": "Automation Pycheck Script: nexus.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4394,7 +4394,7 @@
       "title": "Automation Pycheck Script: nimbus.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4409,7 +4409,7 @@
       "title": "Automation Pycheck Script: node.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4424,7 +4424,7 @@
       "title": "Automation Pycheck Script: nova.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4439,7 +4439,7 @@
       "title": "Automation Pycheck Script: oasis.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4454,7 +4454,7 @@
       "title": "Automation Pycheck Script: onyx.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4469,7 +4469,7 @@
       "title": "Automation Pycheck Script: orbit.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4484,7 +4484,7 @@
       "title": "Automation Pycheck Script: origin.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4499,7 +4499,7 @@
       "title": "Automation Pycheck Script: oxide.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4514,7 +4514,7 @@
       "title": "Automation Pycheck Script: peak.py",
       "domain": "Python Ops Scripts",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {

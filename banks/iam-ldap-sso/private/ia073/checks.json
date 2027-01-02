@@ -31,5 +31,14 @@
     "path": "/etc/krb5.conf.d/bill.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify bill.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'BILL\\.INTERNAL' '/etc/krb5.conf.d/bill.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

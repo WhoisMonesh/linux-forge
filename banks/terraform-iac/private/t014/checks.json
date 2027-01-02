@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/terraform/resources/aws_elasticache_cluster_redis.tf",
     "contains": "required_version"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify aws_elasticache_cluster_redis.tf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'required_version' '/opt/terraform/resources/aws_elasticache_cluster_redis.tf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

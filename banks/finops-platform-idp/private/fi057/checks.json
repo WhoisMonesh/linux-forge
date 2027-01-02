@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/idp/backstage/kiosk.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify kiosk.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'owner:[[:space:]]+team\\-kiosk' '/opt/idp/backstage/kiosk.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

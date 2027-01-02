@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/cart.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cart.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'cart\\.corp\\.internal' '/etc/postfix/maps/cart.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

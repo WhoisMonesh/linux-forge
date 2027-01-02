@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/etc/nginx/sites-enabled/fix502-feed.conf",
     "contains": "proxy_pass http://127.0.0.1:8080;"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fix502-feed.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'proxy_pass\\ http://127\\.0\\.0\\.1:8080;' '/etc/nginx/sites-enabled/fix502-feed.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/traefik/dynamic/catalog.yml",
     "contains": "services:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify catalog.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8552' '/etc/traefik/dynamic/catalog.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

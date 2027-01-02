@@ -31,5 +31,14 @@
     "path": "/etc/traefik/dynamic/config.yml",
     "contains": "services:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify config.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8557' '/etc/traefik/dynamic/config.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

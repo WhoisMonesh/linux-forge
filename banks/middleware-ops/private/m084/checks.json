@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/cert-check",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cert-check passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '0\\ 4\\ \\*\\ \\*\\ \\*\\ root\\ /usr/local/bin/cert\\-check\\.sh' '/etc/cron.d/cert-check'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -6,5 +6,14 @@
     "points": 6,
     "path": "/root/t_sorted_users.txt",
     "contains": "student"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify t_sorted_users.txt passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'student' '/root/t_sorted_users.txt'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

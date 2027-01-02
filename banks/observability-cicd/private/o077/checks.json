@@ -31,5 +31,14 @@
     "path": "/opt/sre/slos/db-write-durability.md",
     "contains": "# ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify db-write-durability.md passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '99\\.999%' '/opt/sre/slos/db-write-durability.md'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/opt/k8s-fix/crash-evt.yaml",
     "regex": "command:\\s+\\[\"/bin/sh\"\\]"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify crash-evt.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'command:[[:space:]]+\\[\"/bin/sh\"\\]' '/opt/k8s-fix/crash-evt.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

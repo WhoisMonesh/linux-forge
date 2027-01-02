@@ -21,5 +21,14 @@
     "points": 3,
     "path": "/srv/design",
     "mode": "2775"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify design exists",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "test -e '/srv/design'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

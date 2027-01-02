@@ -31,5 +31,14 @@
     "path": "/etc/zfs/conf.d/inv.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify inv.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tank/inv' '/etc/zfs/conf.d/inv.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

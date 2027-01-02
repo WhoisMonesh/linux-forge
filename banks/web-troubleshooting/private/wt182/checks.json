@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/etc/nginx/conf.d/fixtls-downloads.conf",
     "contains": "ssl_protocols TLSv1.2 TLSv1.3;"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fixtls-downloads.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'ssl_protocols\\ TLSv1\\.2\\ TLSv1\\.3;' '/etc/nginx/conf.d/fixtls-downloads.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

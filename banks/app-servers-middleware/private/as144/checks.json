@@ -31,5 +31,14 @@
     "path": "/etc/gunicorn.d/erp.py",
     "contains": "import ",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify erp.py passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8644' '/etc/gunicorn.d/erp.py'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

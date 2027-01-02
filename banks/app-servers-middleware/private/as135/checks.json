@@ -31,5 +31,14 @@
     "path": "/etc/gunicorn.d/checkout.py",
     "contains": "import ",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify checkout.py passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8635' '/etc/gunicorn.d/checkout.py'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

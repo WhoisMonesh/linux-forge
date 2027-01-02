@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/devsec/kyverno/cdn.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cdn.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:[[:space:]]+enforce\\-cdn' '/opt/devsec/kyverno/cdn.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

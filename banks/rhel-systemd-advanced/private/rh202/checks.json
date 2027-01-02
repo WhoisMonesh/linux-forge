@@ -31,5 +31,14 @@
     "path": "/etc/tmpfiles.d/calc.conf",
     "contains": " ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify calc.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/run/calc' '/etc/tmpfiles.d/calc.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

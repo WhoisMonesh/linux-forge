@@ -31,5 +31,14 @@
     "path": "/etc/mysql/mysql.conf.d/blog.cnf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify blog.cnf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\#\\ blog' '/etc/mysql/mysql.conf.d/blog.cnf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

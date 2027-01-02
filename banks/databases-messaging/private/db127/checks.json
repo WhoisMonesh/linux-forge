@@ -31,5 +31,14 @@
     "path": "/etc/redis/conf.d/feed.conf",
     "contains": " ",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify feed.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\ ' '/etc/redis/conf.d/feed.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

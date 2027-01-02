@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/tls-renew",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify tls-renew passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tls\\-renew\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/bin/openssl' '/etc/sudoers.d/tls-renew'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

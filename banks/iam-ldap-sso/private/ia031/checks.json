@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/etc/ldap/ldif/edge.ldif",
     "regex": "version:\\s+1"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify edge.ldif passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'uid=edge,ou=users' '/etc/ldap/ldif/edge.ldif'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

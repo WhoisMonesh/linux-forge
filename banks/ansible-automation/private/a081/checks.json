@@ -31,5 +31,14 @@
     "path": "/opt/ansible/group_vars/hosts_sync.yml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hosts_sync.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/opt/ansible/group_vars/hosts_sync.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

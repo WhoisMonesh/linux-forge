@@ -31,5 +31,14 @@
     "path": "/etc/traefik/dynamic/hr.yml",
     "contains": "services:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hr.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8579' '/etc/traefik/dynamic/hr.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

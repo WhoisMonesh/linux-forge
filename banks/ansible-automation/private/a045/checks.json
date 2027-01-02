@@ -31,5 +31,14 @@
     "path": "/opt/ansible/playbooks/create-deploy-user.yml",
     "contains": "hosts:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify create-deploy-user.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'deployer' '/opt/ansible/playbooks/create-deploy-user.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

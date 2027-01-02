@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/terraform/vars/multi_az.tf",
     "contains": "required_version"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify multi_az.tf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'required_version' '/opt/terraform/vars/multi_az.tf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

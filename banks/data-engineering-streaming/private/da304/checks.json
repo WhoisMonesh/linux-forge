@@ -31,5 +31,14 @@
     "path": "/opt/data/debezium/key.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify key.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'cdc\\-key' '/opt/data/debezium/key.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

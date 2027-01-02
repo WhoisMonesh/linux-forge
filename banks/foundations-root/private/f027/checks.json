@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/backup-mgr",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify backup-mgr passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'backup\\-mgr\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/bin/tar' '/etc/sudoers.d/backup-mgr'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

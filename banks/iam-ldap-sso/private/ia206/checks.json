@@ -31,5 +31,14 @@
     "path": "/etc/keycloak/clients/chat.json",
     "contains": "{",
     "minLines": 5
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify chat.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'chat\\-app' '/etc/keycloak/clients/chat.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

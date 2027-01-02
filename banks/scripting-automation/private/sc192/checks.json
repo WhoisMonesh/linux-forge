@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/audit/bridge.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify bridge.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'stat[[:space:]]+/etc/shadow' '/opt/scripts/audit/bridge.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

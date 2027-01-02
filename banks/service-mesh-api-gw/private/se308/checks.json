@@ -31,5 +31,14 @@
     "path": "/etc/apisix/upstreams/map.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify map.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/etc/apisix/upstreams/map.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

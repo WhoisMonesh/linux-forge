@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/idp/karpenter/flow.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flow.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:[[:space:]]+pool\\-flow' '/opt/idp/karpenter/flow.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

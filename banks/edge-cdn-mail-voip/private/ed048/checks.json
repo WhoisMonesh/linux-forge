@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/hook.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hook.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'hook\\.corp\\.internal' '/etc/postfix/maps/hook.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

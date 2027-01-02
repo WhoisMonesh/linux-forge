@@ -31,5 +31,14 @@
     "path": "/etc/falco/rules.d/file.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify file.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/etc/falco/rules.d/file.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

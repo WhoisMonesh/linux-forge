@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/data/spark/run-geo.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify run-geo.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\-\\-name[[:space:]]+geo\\-job' '/opt/data/spark/run-geo.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

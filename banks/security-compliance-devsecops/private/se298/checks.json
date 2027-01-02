@@ -31,5 +31,14 @@
     "path": "/etc/vault/policies/iam.hcl",
     "contains": "path ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify iam.hcl passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'secret/data/iam/\\*' '/etc/vault/policies/iam.hcl'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

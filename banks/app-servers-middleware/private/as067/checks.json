@@ -31,5 +31,14 @@
     "path": "/etc/traefik/dynamic/feed.yml",
     "contains": "services:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify feed.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8567' '/etc/traefik/dynamic/feed.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

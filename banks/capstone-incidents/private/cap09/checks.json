@@ -23,5 +23,14 @@
     "points": 5,
     "path": "/etc/apache2/tls-staging/edge-tls.conf",
     "regex": "SSLProtocol\\s+all\\s+-SSLv3\\s+-TLSv1\\s+-TLSv1\\.1"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify edge-tls.conf matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'SSLProtocol[[:space:]]+all[[:space:]]+-SSLv3[[:space:]]+-TLSv1[[:space:]]+-TLSv1\\.1' '/etc/apache2/tls-staging/edge-tls.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

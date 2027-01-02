@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/fw.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fw.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'fw\\.corp\\.internal' '/etc/postfix/maps/fw.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -29,7 +29,7 @@
       "title": "AWS IAM Least-Privilege Policy for alpha",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -85,7 +85,7 @@
       "title": "AWS IAM Least-Privilege Policy for beta",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -141,7 +141,7 @@
       "title": "AWS IAM Least-Privilege Policy for gamma",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -197,7 +197,7 @@
       "title": "AWS IAM Least-Privilege Policy for delta",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "AWS IAM Least-Privilege Policy for epsilon",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -309,7 +309,7 @@
       "title": "AWS IAM Least-Privilege Policy for zeta",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -365,7 +365,7 @@
       "title": "AWS IAM Least-Privilege Policy for theta",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -421,7 +421,7 @@
       "title": "AWS IAM Least-Privilege Policy for omega",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -477,7 +477,7 @@
       "title": "AWS IAM Least-Privilege Policy for apex",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -533,7 +533,7 @@
       "title": "AWS IAM Least-Privilege Policy for atlas",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -589,7 +589,7 @@
       "title": "AWS IAM Least-Privilege Policy for beacon",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -638,7 +638,7 @@
       "title": "AWS IAM Least-Privilege Policy for bridge",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -687,7 +687,7 @@
       "title": "AWS IAM Least-Privilege Policy for carbon",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -736,7 +736,7 @@
       "title": "AWS IAM Least-Privilege Policy for cedar",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -785,7 +785,7 @@
       "title": "AWS IAM Least-Privilege Policy for cipher",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -834,7 +834,7 @@
       "title": "AWS IAM Least-Privilege Policy for cloud",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "AWS IAM Least-Privilege Policy for cobalt",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -932,7 +932,7 @@
       "title": "AWS IAM Least-Privilege Policy for comet",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -981,7 +981,7 @@
       "title": "AWS IAM Least-Privilege Policy for core",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1030,7 +1030,7 @@
       "title": "AWS IAM Least-Privilege Policy for crown",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "AWS IAM Least-Privilege Policy for drift",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1128,7 +1128,7 @@
       "title": "AWS IAM Least-Privilege Policy for echo",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1177,7 +1177,7 @@
       "title": "AWS IAM Least-Privilege Policy for edge",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1226,7 +1226,7 @@
       "title": "AWS IAM Least-Privilege Policy for ember",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1275,7 +1275,7 @@
       "title": "AWS IAM Least-Privilege Policy for falcon",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1324,7 +1324,7 @@
       "title": "AWS IAM Least-Privilege Policy for fiber",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1373,7 +1373,7 @@
       "title": "AWS IAM Least-Privilege Policy for flare",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1422,7 +1422,7 @@
       "title": "AWS IAM Least-Privilege Policy for forge",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1471,7 +1471,7 @@
       "title": "AWS IAM Least-Privilege Policy for frost",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1520,7 +1520,7 @@
       "title": "AWS IAM Least-Privilege Policy for fusion",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1569,7 +1569,7 @@
       "title": "AWS IAM Least-Privilege Policy for glide",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1618,7 +1618,7 @@
       "title": "AWS IAM Least-Privilege Policy for granite",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1667,7 +1667,7 @@
       "title": "AWS IAM Least-Privilege Policy for harbor",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1716,7 +1716,7 @@
       "title": "AWS IAM Least-Privilege Policy for helix",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1765,7 +1765,7 @@
       "title": "AWS IAM Least-Privilege Policy for horizon",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "AWS IAM Least-Privilege Policy for iron",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1863,7 +1863,7 @@
       "title": "AWS IAM Least-Privilege Policy for jade",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1912,7 +1912,7 @@
       "title": "AWS IAM Least-Privilege Policy for jet",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1961,7 +1961,7 @@
       "title": "AWS IAM Least-Privilege Policy for kernel",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2010,7 +2010,7 @@
       "title": "AWS IAM Least-Privilege Policy for kite",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2059,7 +2059,7 @@
       "title": "AWS IAM Least-Privilege Policy for lantern",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2108,7 +2108,7 @@
       "title": "AWS IAM Least-Privilege Policy for lattice",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2157,7 +2157,7 @@
       "title": "AWS IAM Least-Privilege Policy for legacy",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2206,7 +2206,7 @@
       "title": "AWS IAM Least-Privilege Policy for lens",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2255,7 +2255,7 @@
       "title": "AWS IAM Least-Privilege Policy for lunar",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2304,7 +2304,7 @@
       "title": "AWS IAM Least-Privilege Policy for matrix",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2353,7 +2353,7 @@
       "title": "AWS IAM Least-Privilege Policy for meadow",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2402,7 +2402,7 @@
       "title": "AWS IAM Least-Privilege Policy for mercury",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2451,7 +2451,7 @@
       "title": "AWS IAM Least-Privilege Policy for mesh",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2500,7 +2500,7 @@
       "title": "AWS IAM Least-Privilege Policy for meteor",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "AWS IAM Least-Privilege Policy for nexus",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2598,7 +2598,7 @@
       "title": "AWS IAM Least-Privilege Policy for nimbus",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2647,7 +2647,7 @@
       "title": "AWS IAM Least-Privilege Policy for node",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2696,7 +2696,7 @@
       "title": "AWS IAM Least-Privilege Policy for nova",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2745,7 +2745,7 @@
       "title": "AWS IAM Least-Privilege Policy for oasis",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2794,7 +2794,7 @@
       "title": "AWS IAM Least-Privilege Policy for onyx",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2843,7 +2843,7 @@
       "title": "AWS IAM Least-Privilege Policy for orbit",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2892,7 +2892,7 @@
       "title": "AWS IAM Least-Privilege Policy for origin",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2941,7 +2941,7 @@
       "title": "AWS IAM Least-Privilege Policy for oxide",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2990,7 +2990,7 @@
       "title": "AWS IAM Least-Privilege Policy for peak",
       "domain": "AWS IAM & Security",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3039,7 +3039,7 @@
       "title": "AWS S3 Lifecycle Policy for alpha-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3054,7 +3054,7 @@
       "title": "AWS S3 Lifecycle Policy for beta-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3069,7 +3069,7 @@
       "title": "AWS S3 Lifecycle Policy for gamma-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3084,7 +3084,7 @@
       "title": "AWS S3 Lifecycle Policy for delta-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3099,7 +3099,7 @@
       "title": "AWS S3 Lifecycle Policy for epsilon-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3114,7 +3114,7 @@
       "title": "AWS S3 Lifecycle Policy for zeta-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3129,7 +3129,7 @@
       "title": "AWS S3 Lifecycle Policy for theta-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3144,7 +3144,7 @@
       "title": "AWS S3 Lifecycle Policy for omega-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3159,7 +3159,7 @@
       "title": "AWS S3 Lifecycle Policy for apex-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3174,7 +3174,7 @@
       "title": "AWS S3 Lifecycle Policy for atlas-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3189,7 +3189,7 @@
       "title": "AWS S3 Lifecycle Policy for beacon-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3204,7 +3204,7 @@
       "title": "AWS S3 Lifecycle Policy for bridge-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3219,7 +3219,7 @@
       "title": "AWS S3 Lifecycle Policy for carbon-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3234,7 +3234,7 @@
       "title": "AWS S3 Lifecycle Policy for cedar-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3249,7 +3249,7 @@
       "title": "AWS S3 Lifecycle Policy for cipher-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3264,7 +3264,7 @@
       "title": "AWS S3 Lifecycle Policy for cloud-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3279,7 +3279,7 @@
       "title": "AWS S3 Lifecycle Policy for cobalt-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3294,7 +3294,7 @@
       "title": "AWS S3 Lifecycle Policy for comet-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3309,7 +3309,7 @@
       "title": "AWS S3 Lifecycle Policy for core-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3324,7 +3324,7 @@
       "title": "AWS S3 Lifecycle Policy for crown-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3339,7 +3339,7 @@
       "title": "AWS S3 Lifecycle Policy for drift-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3354,7 +3354,7 @@
       "title": "AWS S3 Lifecycle Policy for echo-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3369,7 +3369,7 @@
       "title": "AWS S3 Lifecycle Policy for edge-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3384,7 +3384,7 @@
       "title": "AWS S3 Lifecycle Policy for ember-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3399,7 +3399,7 @@
       "title": "AWS S3 Lifecycle Policy for falcon-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3414,7 +3414,7 @@
       "title": "AWS S3 Lifecycle Policy for fiber-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3429,7 +3429,7 @@
       "title": "AWS S3 Lifecycle Policy for flare-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3444,7 +3444,7 @@
       "title": "AWS S3 Lifecycle Policy for forge-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3459,7 +3459,7 @@
       "title": "AWS S3 Lifecycle Policy for frost-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3474,7 +3474,7 @@
       "title": "AWS S3 Lifecycle Policy for fusion-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3489,7 +3489,7 @@
       "title": "AWS S3 Lifecycle Policy for glide-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3504,7 +3504,7 @@
       "title": "AWS S3 Lifecycle Policy for granite-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3519,7 +3519,7 @@
       "title": "AWS S3 Lifecycle Policy for harbor-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3534,7 +3534,7 @@
       "title": "AWS S3 Lifecycle Policy for helix-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3549,7 +3549,7 @@
       "title": "AWS S3 Lifecycle Policy for horizon-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3564,7 +3564,7 @@
       "title": "AWS S3 Lifecycle Policy for iron-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3579,7 +3579,7 @@
       "title": "AWS S3 Lifecycle Policy for jade-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3594,7 +3594,7 @@
       "title": "AWS S3 Lifecycle Policy for jet-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3609,7 +3609,7 @@
       "title": "AWS S3 Lifecycle Policy for kernel-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3624,7 +3624,7 @@
       "title": "AWS S3 Lifecycle Policy for kite-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3639,7 +3639,7 @@
       "title": "AWS S3 Lifecycle Policy for lantern-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3654,7 +3654,7 @@
       "title": "AWS S3 Lifecycle Policy for lattice-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3669,7 +3669,7 @@
       "title": "AWS S3 Lifecycle Policy for legacy-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3684,7 +3684,7 @@
       "title": "AWS S3 Lifecycle Policy for lens-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3699,7 +3699,7 @@
       "title": "AWS S3 Lifecycle Policy for lunar-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3714,7 +3714,7 @@
       "title": "AWS S3 Lifecycle Policy for matrix-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3729,7 +3729,7 @@
       "title": "AWS S3 Lifecycle Policy for meadow-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3744,7 +3744,7 @@
       "title": "AWS S3 Lifecycle Policy for mercury-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3759,7 +3759,7 @@
       "title": "AWS S3 Lifecycle Policy for mesh-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3774,7 +3774,7 @@
       "title": "AWS S3 Lifecycle Policy for meteor-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3789,7 +3789,7 @@
       "title": "AWS S3 Lifecycle Policy for nexus-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3804,7 +3804,7 @@
       "title": "AWS S3 Lifecycle Policy for nimbus-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3819,7 +3819,7 @@
       "title": "AWS S3 Lifecycle Policy for node-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3834,7 +3834,7 @@
       "title": "AWS S3 Lifecycle Policy for nova-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3849,7 +3849,7 @@
       "title": "AWS S3 Lifecycle Policy for oasis-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3864,7 +3864,7 @@
       "title": "AWS S3 Lifecycle Policy for onyx-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3879,7 +3879,7 @@
       "title": "AWS S3 Lifecycle Policy for orbit-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3894,7 +3894,7 @@
       "title": "AWS S3 Lifecycle Policy for origin-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3909,7 +3909,7 @@
       "title": "AWS S3 Lifecycle Policy for oxide-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3924,7 +3924,7 @@
       "title": "AWS S3 Lifecycle Policy for peak-logs",
       "domain": "AWS Storage & Compute",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3939,7 +3939,7 @@
       "title": "GCP IAM Role Binding Spec for alpha",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3954,7 +3954,7 @@
       "title": "GCP IAM Role Binding Spec for beta",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3969,7 +3969,7 @@
       "title": "GCP IAM Role Binding Spec for gamma",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3984,7 +3984,7 @@
       "title": "GCP IAM Role Binding Spec for delta",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3999,7 +3999,7 @@
       "title": "GCP IAM Role Binding Spec for epsilon",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4014,7 +4014,7 @@
       "title": "GCP IAM Role Binding Spec for zeta",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4029,7 +4029,7 @@
       "title": "GCP IAM Role Binding Spec for theta",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4044,7 +4044,7 @@
       "title": "GCP IAM Role Binding Spec for omega",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4059,7 +4059,7 @@
       "title": "GCP IAM Role Binding Spec for apex",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4074,7 +4074,7 @@
       "title": "GCP IAM Role Binding Spec for atlas",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4089,7 +4089,7 @@
       "title": "GCP IAM Role Binding Spec for beacon",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4104,7 +4104,7 @@
       "title": "GCP IAM Role Binding Spec for bridge",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4119,7 +4119,7 @@
       "title": "GCP IAM Role Binding Spec for carbon",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4134,7 +4134,7 @@
       "title": "GCP IAM Role Binding Spec for cedar",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4149,7 +4149,7 @@
       "title": "GCP IAM Role Binding Spec for cipher",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4164,7 +4164,7 @@
       "title": "GCP IAM Role Binding Spec for cloud",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4179,7 +4179,7 @@
       "title": "GCP IAM Role Binding Spec for cobalt",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4194,7 +4194,7 @@
       "title": "GCP IAM Role Binding Spec for comet",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4209,7 +4209,7 @@
       "title": "GCP IAM Role Binding Spec for core",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4224,7 +4224,7 @@
       "title": "GCP IAM Role Binding Spec for crown",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4239,7 +4239,7 @@
       "title": "GCP IAM Role Binding Spec for drift",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4254,7 +4254,7 @@
       "title": "GCP IAM Role Binding Spec for echo",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4269,7 +4269,7 @@
       "title": "GCP IAM Role Binding Spec for edge",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4284,7 +4284,7 @@
       "title": "GCP IAM Role Binding Spec for ember",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4299,7 +4299,7 @@
       "title": "GCP IAM Role Binding Spec for falcon",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4314,7 +4314,7 @@
       "title": "GCP IAM Role Binding Spec for fiber",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4329,7 +4329,7 @@
       "title": "GCP IAM Role Binding Spec for flare",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4344,7 +4344,7 @@
       "title": "GCP IAM Role Binding Spec for forge",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4359,7 +4359,7 @@
       "title": "GCP IAM Role Binding Spec for frost",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4374,7 +4374,7 @@
       "title": "GCP IAM Role Binding Spec for fusion",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4389,7 +4389,7 @@
       "title": "GCP IAM Role Binding Spec for glide",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4404,7 +4404,7 @@
       "title": "GCP IAM Role Binding Spec for granite",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4419,7 +4419,7 @@
       "title": "GCP IAM Role Binding Spec for harbor",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4434,7 +4434,7 @@
       "title": "GCP IAM Role Binding Spec for helix",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4449,7 +4449,7 @@
       "title": "GCP IAM Role Binding Spec for horizon",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4464,7 +4464,7 @@
       "title": "GCP IAM Role Binding Spec for iron",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4479,7 +4479,7 @@
       "title": "GCP IAM Role Binding Spec for jade",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4494,7 +4494,7 @@
       "title": "GCP IAM Role Binding Spec for jet",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4509,7 +4509,7 @@
       "title": "GCP IAM Role Binding Spec for kernel",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4524,7 +4524,7 @@
       "title": "GCP IAM Role Binding Spec for kite",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4539,7 +4539,7 @@
       "title": "GCP IAM Role Binding Spec for lantern",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4554,7 +4554,7 @@
       "title": "GCP IAM Role Binding Spec for lattice",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4569,7 +4569,7 @@
       "title": "GCP IAM Role Binding Spec for legacy",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4584,7 +4584,7 @@
       "title": "GCP IAM Role Binding Spec for lens",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4599,7 +4599,7 @@
       "title": "GCP IAM Role Binding Spec for lunar",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4614,7 +4614,7 @@
       "title": "GCP IAM Role Binding Spec for matrix",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4629,7 +4629,7 @@
       "title": "GCP IAM Role Binding Spec for meadow",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4644,7 +4644,7 @@
       "title": "GCP IAM Role Binding Spec for mercury",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4659,7 +4659,7 @@
       "title": "GCP IAM Role Binding Spec for mesh",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4674,7 +4674,7 @@
       "title": "GCP IAM Role Binding Spec for meteor",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4689,7 +4689,7 @@
       "title": "GCP IAM Role Binding Spec for nexus",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4704,7 +4704,7 @@
       "title": "GCP IAM Role Binding Spec for nimbus",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4719,7 +4719,7 @@
       "title": "GCP IAM Role Binding Spec for node",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4734,7 +4734,7 @@
       "title": "GCP IAM Role Binding Spec for nova",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4749,7 +4749,7 @@
       "title": "GCP IAM Role Binding Spec for oasis",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4764,7 +4764,7 @@
       "title": "GCP IAM Role Binding Spec for onyx",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4779,7 +4779,7 @@
       "title": "GCP IAM Role Binding Spec for orbit",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4794,7 +4794,7 @@
       "title": "GCP IAM Role Binding Spec for origin",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4809,7 +4809,7 @@
       "title": "GCP IAM Role Binding Spec for oxide",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4824,7 +4824,7 @@
       "title": "GCP IAM Role Binding Spec for peak",
       "domain": "GCP IAM, GKE & Storage",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4839,7 +4839,7 @@
       "title": "Azure ARM/Bicep Storage Spec for alpha",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4854,7 +4854,7 @@
       "title": "Azure ARM/Bicep Storage Spec for beta",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4869,7 +4869,7 @@
       "title": "Azure ARM/Bicep Storage Spec for gamma",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4884,7 +4884,7 @@
       "title": "Azure ARM/Bicep Storage Spec for delta",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4899,7 +4899,7 @@
       "title": "Azure ARM/Bicep Storage Spec for epsilon",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4914,7 +4914,7 @@
       "title": "Azure ARM/Bicep Storage Spec for zeta",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4929,7 +4929,7 @@
       "title": "Azure ARM/Bicep Storage Spec for theta",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4944,7 +4944,7 @@
       "title": "Azure ARM/Bicep Storage Spec for omega",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4959,7 +4959,7 @@
       "title": "Azure ARM/Bicep Storage Spec for apex",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4974,7 +4974,7 @@
       "title": "Azure ARM/Bicep Storage Spec for atlas",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4989,7 +4989,7 @@
       "title": "Azure ARM/Bicep Storage Spec for beacon",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5004,7 +5004,7 @@
       "title": "Azure ARM/Bicep Storage Spec for bridge",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5019,7 +5019,7 @@
       "title": "Azure ARM/Bicep Storage Spec for carbon",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5034,7 +5034,7 @@
       "title": "Azure ARM/Bicep Storage Spec for cedar",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5049,7 +5049,7 @@
       "title": "Azure ARM/Bicep Storage Spec for cipher",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5064,7 +5064,7 @@
       "title": "Azure ARM/Bicep Storage Spec for cloud",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5079,7 +5079,7 @@
       "title": "Azure ARM/Bicep Storage Spec for cobalt",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5094,7 +5094,7 @@
       "title": "Azure ARM/Bicep Storage Spec for comet",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5109,7 +5109,7 @@
       "title": "Azure ARM/Bicep Storage Spec for core",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5124,7 +5124,7 @@
       "title": "Azure ARM/Bicep Storage Spec for crown",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5139,7 +5139,7 @@
       "title": "Azure ARM/Bicep Storage Spec for drift",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5154,7 +5154,7 @@
       "title": "Azure ARM/Bicep Storage Spec for echo",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5169,7 +5169,7 @@
       "title": "Azure ARM/Bicep Storage Spec for edge",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5184,7 +5184,7 @@
       "title": "Azure ARM/Bicep Storage Spec for ember",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5199,7 +5199,7 @@
       "title": "Azure ARM/Bicep Storage Spec for falcon",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5214,7 +5214,7 @@
       "title": "Azure ARM/Bicep Storage Spec for fiber",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5229,7 +5229,7 @@
       "title": "Azure ARM/Bicep Storage Spec for flare",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5244,7 +5244,7 @@
       "title": "Azure ARM/Bicep Storage Spec for forge",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5259,7 +5259,7 @@
       "title": "Azure ARM/Bicep Storage Spec for frost",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5274,7 +5274,7 @@
       "title": "Azure ARM/Bicep Storage Spec for fusion",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5289,7 +5289,7 @@
       "title": "Azure ARM/Bicep Storage Spec for glide",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5304,7 +5304,7 @@
       "title": "Azure ARM/Bicep Storage Spec for granite",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5319,7 +5319,7 @@
       "title": "Azure ARM/Bicep Storage Spec for harbor",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5334,7 +5334,7 @@
       "title": "Azure ARM/Bicep Storage Spec for helix",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5349,7 +5349,7 @@
       "title": "Azure ARM/Bicep Storage Spec for horizon",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5364,7 +5364,7 @@
       "title": "Azure ARM/Bicep Storage Spec for iron",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5379,7 +5379,7 @@
       "title": "Azure ARM/Bicep Storage Spec for jade",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5394,7 +5394,7 @@
       "title": "Azure ARM/Bicep Storage Spec for jet",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5409,7 +5409,7 @@
       "title": "Azure ARM/Bicep Storage Spec for kernel",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5424,7 +5424,7 @@
       "title": "Azure ARM/Bicep Storage Spec for kite",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5439,7 +5439,7 @@
       "title": "Azure ARM/Bicep Storage Spec for lantern",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5454,7 +5454,7 @@
       "title": "Azure ARM/Bicep Storage Spec for lattice",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5469,7 +5469,7 @@
       "title": "Azure ARM/Bicep Storage Spec for legacy",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5484,7 +5484,7 @@
       "title": "Azure ARM/Bicep Storage Spec for lens",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5499,7 +5499,7 @@
       "title": "Azure ARM/Bicep Storage Spec for lunar",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5514,7 +5514,7 @@
       "title": "Azure ARM/Bicep Storage Spec for matrix",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5529,7 +5529,7 @@
       "title": "Azure ARM/Bicep Storage Spec for meadow",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5544,7 +5544,7 @@
       "title": "Azure ARM/Bicep Storage Spec for mercury",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5559,7 +5559,7 @@
       "title": "Azure ARM/Bicep Storage Spec for mesh",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5574,7 +5574,7 @@
       "title": "Azure ARM/Bicep Storage Spec for meteor",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5589,7 +5589,7 @@
       "title": "Azure ARM/Bicep Storage Spec for nexus",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5604,7 +5604,7 @@
       "title": "Azure ARM/Bicep Storage Spec for nimbus",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5619,7 +5619,7 @@
       "title": "Azure ARM/Bicep Storage Spec for node",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5634,7 +5634,7 @@
       "title": "Azure ARM/Bicep Storage Spec for nova",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5649,7 +5649,7 @@
       "title": "Azure ARM/Bicep Storage Spec for oasis",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5664,7 +5664,7 @@
       "title": "Azure ARM/Bicep Storage Spec for onyx",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5679,7 +5679,7 @@
       "title": "Azure ARM/Bicep Storage Spec for orbit",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5694,7 +5694,7 @@
       "title": "Azure ARM/Bicep Storage Spec for origin",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5709,7 +5709,7 @@
       "title": "Azure ARM/Bicep Storage Spec for oxide",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5724,7 +5724,7 @@
       "title": "Azure ARM/Bicep Storage Spec for peak",
       "domain": "Azure RBAC, AKS & Blob",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5739,7 +5739,7 @@
       "title": "Cloud-Init Bootstrap User-Data for alpha",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5754,7 +5754,7 @@
       "title": "Cloud-Init Bootstrap User-Data for beta",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5769,7 +5769,7 @@
       "title": "Cloud-Init Bootstrap User-Data for gamma",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5784,7 +5784,7 @@
       "title": "Cloud-Init Bootstrap User-Data for delta",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5799,7 +5799,7 @@
       "title": "Cloud-Init Bootstrap User-Data for epsilon",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5814,7 +5814,7 @@
       "title": "Cloud-Init Bootstrap User-Data for zeta",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5829,7 +5829,7 @@
       "title": "Cloud-Init Bootstrap User-Data for theta",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5844,7 +5844,7 @@
       "title": "Cloud-Init Bootstrap User-Data for omega",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5859,7 +5859,7 @@
       "title": "Cloud-Init Bootstrap User-Data for apex",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5874,7 +5874,7 @@
       "title": "Cloud-Init Bootstrap User-Data for atlas",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5889,7 +5889,7 @@
       "title": "Cloud-Init Bootstrap User-Data for beacon",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5904,7 +5904,7 @@
       "title": "Cloud-Init Bootstrap User-Data for bridge",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5919,7 +5919,7 @@
       "title": "Cloud-Init Bootstrap User-Data for carbon",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5934,7 +5934,7 @@
       "title": "Cloud-Init Bootstrap User-Data for cedar",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5949,7 +5949,7 @@
       "title": "Cloud-Init Bootstrap User-Data for cipher",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5964,7 +5964,7 @@
       "title": "Cloud-Init Bootstrap User-Data for cloud",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5979,7 +5979,7 @@
       "title": "Cloud-Init Bootstrap User-Data for cobalt",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5994,7 +5994,7 @@
       "title": "Cloud-Init Bootstrap User-Data for comet",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6009,7 +6009,7 @@
       "title": "Cloud-Init Bootstrap User-Data for core",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6024,7 +6024,7 @@
       "title": "Cloud-Init Bootstrap User-Data for crown",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6039,7 +6039,7 @@
       "title": "Cloud-Init Bootstrap User-Data for drift",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6054,7 +6054,7 @@
       "title": "Cloud-Init Bootstrap User-Data for echo",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6069,7 +6069,7 @@
       "title": "Cloud-Init Bootstrap User-Data for edge",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6084,7 +6084,7 @@
       "title": "Cloud-Init Bootstrap User-Data for ember",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6099,7 +6099,7 @@
       "title": "Cloud-Init Bootstrap User-Data for falcon",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6114,7 +6114,7 @@
       "title": "Cloud-Init Bootstrap User-Data for fiber",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6129,7 +6129,7 @@
       "title": "Cloud-Init Bootstrap User-Data for flare",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6144,7 +6144,7 @@
       "title": "Cloud-Init Bootstrap User-Data for forge",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6159,7 +6159,7 @@
       "title": "Cloud-Init Bootstrap User-Data for frost",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6174,7 +6174,7 @@
       "title": "Cloud-Init Bootstrap User-Data for fusion",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6189,7 +6189,7 @@
       "title": "Cloud-Init Bootstrap User-Data for glide",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6204,7 +6204,7 @@
       "title": "Cloud-Init Bootstrap User-Data for granite",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6219,7 +6219,7 @@
       "title": "Cloud-Init Bootstrap User-Data for harbor",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6234,7 +6234,7 @@
       "title": "Cloud-Init Bootstrap User-Data for helix",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6249,7 +6249,7 @@
       "title": "Cloud-Init Bootstrap User-Data for horizon",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6264,7 +6264,7 @@
       "title": "Cloud-Init Bootstrap User-Data for iron",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6279,7 +6279,7 @@
       "title": "Cloud-Init Bootstrap User-Data for jade",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6294,7 +6294,7 @@
       "title": "Cloud-Init Bootstrap User-Data for jet",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6309,7 +6309,7 @@
       "title": "Cloud-Init Bootstrap User-Data for kernel",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6324,7 +6324,7 @@
       "title": "Cloud-Init Bootstrap User-Data for kite",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6339,7 +6339,7 @@
       "title": "Cloud-Init Bootstrap User-Data for lantern",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6354,7 +6354,7 @@
       "title": "Cloud-Init Bootstrap User-Data for lattice",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6369,7 +6369,7 @@
       "title": "Cloud-Init Bootstrap User-Data for legacy",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6384,7 +6384,7 @@
       "title": "Cloud-Init Bootstrap User-Data for lens",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6399,7 +6399,7 @@
       "title": "Cloud-Init Bootstrap User-Data for lunar",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6414,7 +6414,7 @@
       "title": "Cloud-Init Bootstrap User-Data for matrix",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6429,7 +6429,7 @@
       "title": "Cloud-Init Bootstrap User-Data for meadow",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6444,7 +6444,7 @@
       "title": "Cloud-Init Bootstrap User-Data for mercury",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6459,7 +6459,7 @@
       "title": "Cloud-Init Bootstrap User-Data for mesh",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6474,7 +6474,7 @@
       "title": "Cloud-Init Bootstrap User-Data for meteor",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6489,7 +6489,7 @@
       "title": "Cloud-Init Bootstrap User-Data for nexus",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6504,7 +6504,7 @@
       "title": "Cloud-Init Bootstrap User-Data for nimbus",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6519,7 +6519,7 @@
       "title": "Cloud-Init Bootstrap User-Data for node",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6534,7 +6534,7 @@
       "title": "Cloud-Init Bootstrap User-Data for nova",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6549,7 +6549,7 @@
       "title": "Cloud-Init Bootstrap User-Data for oasis",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6564,7 +6564,7 @@
       "title": "Cloud-Init Bootstrap User-Data for onyx",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6579,7 +6579,7 @@
       "title": "Cloud-Init Bootstrap User-Data for orbit",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6594,7 +6594,7 @@
       "title": "Cloud-Init Bootstrap User-Data for origin",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6609,7 +6609,7 @@
       "title": "Cloud-Init Bootstrap User-Data for oxide",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6624,7 +6624,7 @@
       "title": "Cloud-Init Bootstrap User-Data for peak",
       "domain": "Cloud-Init & Automation",
       "difficulty": "quick",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {

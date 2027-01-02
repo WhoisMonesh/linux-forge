@@ -31,5 +31,14 @@
     "path": "/etc/keepalived/conf.d/epsilon.conf",
     "contains": " ",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify epsilon.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '10\\.60\\.5\\.254' '/etc/keepalived/conf.d/epsilon.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/php/8.3/fpm/pool.d/grpc.conf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify grpc.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8777' '/etc/php/8.3/fpm/pool.d/grpc.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

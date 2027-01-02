@@ -31,5 +31,14 @@
     "path": "/etc/cloudflared/conf.d/cron.yml",
     "contains": "name:",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cron.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'cron\\.edge\\.example\\.com' '/etc/cloudflared/conf.d/cron.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

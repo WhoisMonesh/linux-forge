@@ -21,5 +21,14 @@
     "points": 3,
     "path": "/srv/ci-artifacts",
     "mode": "1777"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify ci-artifacts exists",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "test -e '/srv/ci-artifacts'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/mysql/mysql.conf.d/admin.cnf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify admin.cnf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\#\\ admin' '/etc/mysql/mysql.conf.d/admin.cnf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

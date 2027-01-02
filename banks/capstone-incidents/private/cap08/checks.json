@@ -33,5 +33,14 @@
     "path": "/opt/backup/config.json",
     "key": "retentionDays",
     "equals": "30"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify OnCalendar in nightly-backup.timer",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'OnCalendar[[:space:]]*=[[:space:]]*daily' '/etc/systemd/system/nightly-backup.timer'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

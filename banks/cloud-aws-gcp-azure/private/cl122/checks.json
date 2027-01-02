@@ -31,5 +31,14 @@
     "path": "/opt/cloud/gcp/iam/beta.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify beta.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'serviceAccount:beta@prod\\-proj\\.iam\\.gserviceaccount\\.com' '/opt/cloud/gcp/iam/beta.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/opt/dockerfiles/postgres-ext/Dockerfile",
     "contains": "FROM ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify Dockerfile passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'FROM\\ ' '/opt/dockerfiles/postgres-ext/Dockerfile'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

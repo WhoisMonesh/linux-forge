@@ -31,5 +31,14 @@
     "path": "/opt/sre/slos/cdn-cache-hit.md",
     "contains": "# ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cdn-cache-hit.md passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '95%' '/opt/sre/slos/cdn-cache-hit.md'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

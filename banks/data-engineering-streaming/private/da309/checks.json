@@ -31,5 +31,14 @@
     "path": "/opt/data/debezium/mesh.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify mesh.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'cdc\\-mesh' '/opt/data/debezium/mesh.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

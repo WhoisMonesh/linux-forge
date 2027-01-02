@@ -31,5 +31,14 @@
     "path": "/etc/vault/policies/core.hcl",
     "contains": "path ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify core.hcl passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'secret/data/core/\\*' '/etc/vault/policies/core.hcl'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

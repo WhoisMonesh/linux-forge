@@ -29,7 +29,7 @@
       "title": "OPA Admission Policy: acct (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -85,7 +85,7 @@
       "title": "OPA Admission Policy: adm (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -141,7 +141,7 @@
       "title": "OPA Admission Policy: alert (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -197,7 +197,7 @@
       "title": "OPA Admission Policy: api (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "OPA Admission Policy: app (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -309,7 +309,7 @@
       "title": "OPA Admission Policy: arch (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -365,7 +365,7 @@
       "title": "OPA Admission Policy: auth (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -421,7 +421,7 @@
       "title": "OPA Admission Policy: auto (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -477,7 +477,7 @@
       "title": "OPA Admission Policy: bak (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -533,7 +533,7 @@
       "title": "OPA Admission Policy: batch (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -589,7 +589,7 @@
       "title": "OPA Admission Policy: bill (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -638,7 +638,7 @@
       "title": "OPA Admission Policy: blob (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -687,7 +687,7 @@
       "title": "OPA Admission Policy: boot (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -736,7 +736,7 @@
       "title": "OPA Admission Policy: bus (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -785,7 +785,7 @@
       "title": "OPA Admission Policy: cache (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -834,7 +834,7 @@
       "title": "OPA Admission Policy: calc (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "OPA Admission Policy: cart (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -932,7 +932,7 @@
       "title": "OPA Admission Policy: cdn (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -981,7 +981,7 @@
       "title": "OPA Admission Policy: cert (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1030,7 +1030,7 @@
       "title": "OPA Admission Policy: chat (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "OPA Admission Policy: ci (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1128,7 +1128,7 @@
       "title": "OPA Admission Policy: cli (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1177,7 +1177,7 @@
       "title": "OPA Admission Policy: cms (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1226,7 +1226,7 @@
       "title": "OPA Admission Policy: core (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1275,7 +1275,7 @@
       "title": "OPA Admission Policy: crm (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1324,7 +1324,7 @@
       "title": "OPA Admission Policy: cron (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1373,7 +1373,7 @@
       "title": "OPA Admission Policy: data (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1422,7 +1422,7 @@
       "title": "OPA Admission Policy: db (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1471,7 +1471,7 @@
       "title": "OPA Admission Policy: dns (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1520,7 +1520,7 @@
       "title": "OPA Admission Policy: docs (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1569,7 +1569,7 @@
       "title": "OPA Admission Policy: edge (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1618,7 +1618,7 @@
       "title": "OPA Admission Policy: etl (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1667,7 +1667,7 @@
       "title": "OPA Admission Policy: evt (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1716,7 +1716,7 @@
       "title": "OPA Admission Policy: exp (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1765,7 +1765,7 @@
       "title": "OPA Admission Policy: fed (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "OPA Admission Policy: file (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1863,7 +1863,7 @@
       "title": "OPA Admission Policy: fin (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1912,7 +1912,7 @@
       "title": "OPA Admission Policy: flag (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1961,7 +1961,7 @@
       "title": "OPA Admission Policy: flow (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2010,7 +2010,7 @@
       "title": "OPA Admission Policy: form (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2059,7 +2059,7 @@
       "title": "OPA Admission Policy: fw (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2108,7 +2108,7 @@
       "title": "OPA Admission Policy: geo (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2157,7 +2157,7 @@
       "title": "OPA Admission Policy: git (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2206,7 +2206,7 @@
       "title": "OPA Admission Policy: gql (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2255,7 +2255,7 @@
       "title": "OPA Admission Policy: grpc (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2304,7 +2304,7 @@
       "title": "OPA Admission Policy: gw (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2353,7 +2353,7 @@
       "title": "OPA Admission Policy: ha (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2402,7 +2402,7 @@
       "title": "OPA Admission Policy: hook (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2451,7 +2451,7 @@
       "title": "OPA Admission Policy: hr (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2500,7 +2500,7 @@
       "title": "OPA Admission Policy: iam (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "OPA Admission Policy: idx (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2598,7 +2598,7 @@
       "title": "OPA Admission Policy: img (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2647,7 +2647,7 @@
       "title": "OPA Admission Policy: ing (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2696,7 +2696,7 @@
       "title": "OPA Admission Policy: inv (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2745,7 +2745,7 @@
       "title": "OPA Admission Policy: job (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2794,7 +2794,7 @@
       "title": "OPA Admission Policy: key (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2843,7 +2843,7 @@
       "title": "OPA Admission Policy: kiosk (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2892,7 +2892,7 @@
       "title": "OPA Admission Policy: log (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2941,7 +2941,7 @@
       "title": "OPA Admission Policy: mail (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2990,7 +2990,7 @@
       "title": "OPA Admission Policy: map (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3039,7 +3039,7 @@
       "title": "OPA Admission Policy: mesh (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3054,7 +3054,7 @@
       "title": "OPA Admission Policy: meta (opa)",
       "domain": "OPA Rego",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3069,7 +3069,7 @@
       "title": "Kyverno ClusterPolicy: acct (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3084,7 +3084,7 @@
       "title": "Kyverno ClusterPolicy: adm (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3099,7 +3099,7 @@
       "title": "Kyverno ClusterPolicy: alert (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3114,7 +3114,7 @@
       "title": "Kyverno ClusterPolicy: api (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3129,7 +3129,7 @@
       "title": "Kyverno ClusterPolicy: app (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3144,7 +3144,7 @@
       "title": "Kyverno ClusterPolicy: arch (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3159,7 +3159,7 @@
       "title": "Kyverno ClusterPolicy: auth (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3174,7 +3174,7 @@
       "title": "Kyverno ClusterPolicy: auto (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3189,7 +3189,7 @@
       "title": "Kyverno ClusterPolicy: bak (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3204,7 +3204,7 @@
       "title": "Kyverno ClusterPolicy: batch (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3219,7 +3219,7 @@
       "title": "Kyverno ClusterPolicy: bill (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3234,7 +3234,7 @@
       "title": "Kyverno ClusterPolicy: blob (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3249,7 +3249,7 @@
       "title": "Kyverno ClusterPolicy: boot (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3264,7 +3264,7 @@
       "title": "Kyverno ClusterPolicy: bus (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3279,7 +3279,7 @@
       "title": "Kyverno ClusterPolicy: cache (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3294,7 +3294,7 @@
       "title": "Kyverno ClusterPolicy: calc (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3309,7 +3309,7 @@
       "title": "Kyverno ClusterPolicy: cart (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3324,7 +3324,7 @@
       "title": "Kyverno ClusterPolicy: cdn (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3339,7 +3339,7 @@
       "title": "Kyverno ClusterPolicy: cert (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3354,7 +3354,7 @@
       "title": "Kyverno ClusterPolicy: chat (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3369,7 +3369,7 @@
       "title": "Kyverno ClusterPolicy: ci (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3384,7 +3384,7 @@
       "title": "Kyverno ClusterPolicy: cli (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3399,7 +3399,7 @@
       "title": "Kyverno ClusterPolicy: cms (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3414,7 +3414,7 @@
       "title": "Kyverno ClusterPolicy: core (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3429,7 +3429,7 @@
       "title": "Kyverno ClusterPolicy: crm (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3444,7 +3444,7 @@
       "title": "Kyverno ClusterPolicy: cron (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3459,7 +3459,7 @@
       "title": "Kyverno ClusterPolicy: data (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3474,7 +3474,7 @@
       "title": "Kyverno ClusterPolicy: db (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3489,7 +3489,7 @@
       "title": "Kyverno ClusterPolicy: dns (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3504,7 +3504,7 @@
       "title": "Kyverno ClusterPolicy: docs (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3519,7 +3519,7 @@
       "title": "Kyverno ClusterPolicy: edge (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3534,7 +3534,7 @@
       "title": "Kyverno ClusterPolicy: etl (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3549,7 +3549,7 @@
       "title": "Kyverno ClusterPolicy: evt (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3564,7 +3564,7 @@
       "title": "Kyverno ClusterPolicy: exp (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3579,7 +3579,7 @@
       "title": "Kyverno ClusterPolicy: fed (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3594,7 +3594,7 @@
       "title": "Kyverno ClusterPolicy: file (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3609,7 +3609,7 @@
       "title": "Kyverno ClusterPolicy: fin (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3624,7 +3624,7 @@
       "title": "Kyverno ClusterPolicy: flag (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3639,7 +3639,7 @@
       "title": "Kyverno ClusterPolicy: flow (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3654,7 +3654,7 @@
       "title": "Kyverno ClusterPolicy: form (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3669,7 +3669,7 @@
       "title": "Kyverno ClusterPolicy: fw (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3684,7 +3684,7 @@
       "title": "Kyverno ClusterPolicy: geo (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3699,7 +3699,7 @@
       "title": "Kyverno ClusterPolicy: git (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3714,7 +3714,7 @@
       "title": "Kyverno ClusterPolicy: gql (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3729,7 +3729,7 @@
       "title": "Kyverno ClusterPolicy: grpc (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3744,7 +3744,7 @@
       "title": "Kyverno ClusterPolicy: gw (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3759,7 +3759,7 @@
       "title": "Kyverno ClusterPolicy: ha (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3774,7 +3774,7 @@
       "title": "Kyverno ClusterPolicy: hook (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3789,7 +3789,7 @@
       "title": "Kyverno ClusterPolicy: hr (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3804,7 +3804,7 @@
       "title": "Kyverno ClusterPolicy: iam (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3819,7 +3819,7 @@
       "title": "Kyverno ClusterPolicy: idx (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3834,7 +3834,7 @@
       "title": "Kyverno ClusterPolicy: img (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3849,7 +3849,7 @@
       "title": "Kyverno ClusterPolicy: ing (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3864,7 +3864,7 @@
       "title": "Kyverno ClusterPolicy: inv (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3879,7 +3879,7 @@
       "title": "Kyverno ClusterPolicy: job (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3894,7 +3894,7 @@
       "title": "Kyverno ClusterPolicy: key (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3909,7 +3909,7 @@
       "title": "Kyverno ClusterPolicy: kiosk (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3924,7 +3924,7 @@
       "title": "Kyverno ClusterPolicy: log (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3939,7 +3939,7 @@
       "title": "Kyverno ClusterPolicy: mail (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3954,7 +3954,7 @@
       "title": "Kyverno ClusterPolicy: map (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3969,7 +3969,7 @@
       "title": "Kyverno ClusterPolicy: mesh (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3984,7 +3984,7 @@
       "title": "Kyverno ClusterPolicy: meta (kyverno)",
       "domain": "Kyverno",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3999,7 +3999,7 @@
       "title": "Falco Runtime Rule: acct (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4014,7 +4014,7 @@
       "title": "Falco Runtime Rule: adm (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4029,7 +4029,7 @@
       "title": "Falco Runtime Rule: alert (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4044,7 +4044,7 @@
       "title": "Falco Runtime Rule: api (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4059,7 +4059,7 @@
       "title": "Falco Runtime Rule: app (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4074,7 +4074,7 @@
       "title": "Falco Runtime Rule: arch (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4089,7 +4089,7 @@
       "title": "Falco Runtime Rule: auth (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4104,7 +4104,7 @@
       "title": "Falco Runtime Rule: auto (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4119,7 +4119,7 @@
       "title": "Falco Runtime Rule: bak (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4134,7 +4134,7 @@
       "title": "Falco Runtime Rule: batch (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4149,7 +4149,7 @@
       "title": "Falco Runtime Rule: bill (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4164,7 +4164,7 @@
       "title": "Falco Runtime Rule: blob (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4179,7 +4179,7 @@
       "title": "Falco Runtime Rule: boot (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4194,7 +4194,7 @@
       "title": "Falco Runtime Rule: bus (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4209,7 +4209,7 @@
       "title": "Falco Runtime Rule: cache (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4224,7 +4224,7 @@
       "title": "Falco Runtime Rule: calc (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4239,7 +4239,7 @@
       "title": "Falco Runtime Rule: cart (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4254,7 +4254,7 @@
       "title": "Falco Runtime Rule: cdn (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4269,7 +4269,7 @@
       "title": "Falco Runtime Rule: cert (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4284,7 +4284,7 @@
       "title": "Falco Runtime Rule: chat (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4299,7 +4299,7 @@
       "title": "Falco Runtime Rule: ci (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4314,7 +4314,7 @@
       "title": "Falco Runtime Rule: cli (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4329,7 +4329,7 @@
       "title": "Falco Runtime Rule: cms (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4344,7 +4344,7 @@
       "title": "Falco Runtime Rule: core (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4359,7 +4359,7 @@
       "title": "Falco Runtime Rule: crm (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4374,7 +4374,7 @@
       "title": "Falco Runtime Rule: cron (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4389,7 +4389,7 @@
       "title": "Falco Runtime Rule: data (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4404,7 +4404,7 @@
       "title": "Falco Runtime Rule: db (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4419,7 +4419,7 @@
       "title": "Falco Runtime Rule: dns (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4434,7 +4434,7 @@
       "title": "Falco Runtime Rule: docs (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4449,7 +4449,7 @@
       "title": "Falco Runtime Rule: edge (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4464,7 +4464,7 @@
       "title": "Falco Runtime Rule: etl (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4479,7 +4479,7 @@
       "title": "Falco Runtime Rule: evt (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4494,7 +4494,7 @@
       "title": "Falco Runtime Rule: exp (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4509,7 +4509,7 @@
       "title": "Falco Runtime Rule: fed (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4524,7 +4524,7 @@
       "title": "Falco Runtime Rule: file (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4539,7 +4539,7 @@
       "title": "Falco Runtime Rule: fin (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4554,7 +4554,7 @@
       "title": "Falco Runtime Rule: flag (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4569,7 +4569,7 @@
       "title": "Falco Runtime Rule: flow (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4584,7 +4584,7 @@
       "title": "Falco Runtime Rule: form (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4599,7 +4599,7 @@
       "title": "Falco Runtime Rule: fw (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4614,7 +4614,7 @@
       "title": "Falco Runtime Rule: geo (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4629,7 +4629,7 @@
       "title": "Falco Runtime Rule: git (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4644,7 +4644,7 @@
       "title": "Falco Runtime Rule: gql (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4659,7 +4659,7 @@
       "title": "Falco Runtime Rule: grpc (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4674,7 +4674,7 @@
       "title": "Falco Runtime Rule: gw (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4689,7 +4689,7 @@
       "title": "Falco Runtime Rule: ha (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4704,7 +4704,7 @@
       "title": "Falco Runtime Rule: hook (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4719,7 +4719,7 @@
       "title": "Falco Runtime Rule: hr (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4734,7 +4734,7 @@
       "title": "Falco Runtime Rule: iam (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4749,7 +4749,7 @@
       "title": "Falco Runtime Rule: idx (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4764,7 +4764,7 @@
       "title": "Falco Runtime Rule: img (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4779,7 +4779,7 @@
       "title": "Falco Runtime Rule: ing (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4794,7 +4794,7 @@
       "title": "Falco Runtime Rule: inv (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4809,7 +4809,7 @@
       "title": "Falco Runtime Rule: job (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4824,7 +4824,7 @@
       "title": "Falco Runtime Rule: key (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4839,7 +4839,7 @@
       "title": "Falco Runtime Rule: kiosk (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4854,7 +4854,7 @@
       "title": "Falco Runtime Rule: log (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4869,7 +4869,7 @@
       "title": "Falco Runtime Rule: mail (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4884,7 +4884,7 @@
       "title": "Falco Runtime Rule: map (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4899,7 +4899,7 @@
       "title": "Falco Runtime Rule: mesh (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4914,7 +4914,7 @@
       "title": "Falco Runtime Rule: meta (falco)",
       "domain": "Falco Rules",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4929,7 +4929,7 @@
       "title": "AppArmor Enforce Profile: acct (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4944,7 +4944,7 @@
       "title": "AppArmor Enforce Profile: adm (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4959,7 +4959,7 @@
       "title": "AppArmor Enforce Profile: alert (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4974,7 +4974,7 @@
       "title": "AppArmor Enforce Profile: api (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4989,7 +4989,7 @@
       "title": "AppArmor Enforce Profile: app (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5004,7 +5004,7 @@
       "title": "AppArmor Enforce Profile: arch (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5019,7 +5019,7 @@
       "title": "AppArmor Enforce Profile: auth (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5034,7 +5034,7 @@
       "title": "AppArmor Enforce Profile: auto (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5049,7 +5049,7 @@
       "title": "AppArmor Enforce Profile: bak (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5064,7 +5064,7 @@
       "title": "AppArmor Enforce Profile: batch (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5079,7 +5079,7 @@
       "title": "AppArmor Enforce Profile: bill (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5094,7 +5094,7 @@
       "title": "AppArmor Enforce Profile: blob (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5109,7 +5109,7 @@
       "title": "AppArmor Enforce Profile: boot (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5124,7 +5124,7 @@
       "title": "AppArmor Enforce Profile: bus (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5139,7 +5139,7 @@
       "title": "AppArmor Enforce Profile: cache (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5154,7 +5154,7 @@
       "title": "AppArmor Enforce Profile: calc (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5169,7 +5169,7 @@
       "title": "AppArmor Enforce Profile: cart (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5184,7 +5184,7 @@
       "title": "AppArmor Enforce Profile: cdn (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5199,7 +5199,7 @@
       "title": "AppArmor Enforce Profile: cert (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5214,7 +5214,7 @@
       "title": "AppArmor Enforce Profile: chat (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5229,7 +5229,7 @@
       "title": "AppArmor Enforce Profile: ci (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5244,7 +5244,7 @@
       "title": "AppArmor Enforce Profile: cli (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5259,7 +5259,7 @@
       "title": "AppArmor Enforce Profile: cms (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5274,7 +5274,7 @@
       "title": "AppArmor Enforce Profile: core (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5289,7 +5289,7 @@
       "title": "AppArmor Enforce Profile: crm (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5304,7 +5304,7 @@
       "title": "AppArmor Enforce Profile: cron (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5319,7 +5319,7 @@
       "title": "AppArmor Enforce Profile: data (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5334,7 +5334,7 @@
       "title": "AppArmor Enforce Profile: db (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5349,7 +5349,7 @@
       "title": "AppArmor Enforce Profile: dns (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5364,7 +5364,7 @@
       "title": "AppArmor Enforce Profile: docs (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5379,7 +5379,7 @@
       "title": "AppArmor Enforce Profile: edge (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5394,7 +5394,7 @@
       "title": "AppArmor Enforce Profile: etl (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5409,7 +5409,7 @@
       "title": "AppArmor Enforce Profile: evt (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5424,7 +5424,7 @@
       "title": "AppArmor Enforce Profile: exp (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5439,7 +5439,7 @@
       "title": "AppArmor Enforce Profile: fed (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5454,7 +5454,7 @@
       "title": "AppArmor Enforce Profile: file (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5469,7 +5469,7 @@
       "title": "AppArmor Enforce Profile: fin (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5484,7 +5484,7 @@
       "title": "AppArmor Enforce Profile: flag (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5499,7 +5499,7 @@
       "title": "AppArmor Enforce Profile: flow (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5514,7 +5514,7 @@
       "title": "AppArmor Enforce Profile: form (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5529,7 +5529,7 @@
       "title": "AppArmor Enforce Profile: fw (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5544,7 +5544,7 @@
       "title": "AppArmor Enforce Profile: geo (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5559,7 +5559,7 @@
       "title": "AppArmor Enforce Profile: git (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5574,7 +5574,7 @@
       "title": "AppArmor Enforce Profile: gql (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5589,7 +5589,7 @@
       "title": "AppArmor Enforce Profile: grpc (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5604,7 +5604,7 @@
       "title": "AppArmor Enforce Profile: gw (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5619,7 +5619,7 @@
       "title": "AppArmor Enforce Profile: ha (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5634,7 +5634,7 @@
       "title": "AppArmor Enforce Profile: hook (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5649,7 +5649,7 @@
       "title": "AppArmor Enforce Profile: hr (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5664,7 +5664,7 @@
       "title": "AppArmor Enforce Profile: iam (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5679,7 +5679,7 @@
       "title": "AppArmor Enforce Profile: idx (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5694,7 +5694,7 @@
       "title": "AppArmor Enforce Profile: img (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5709,7 +5709,7 @@
       "title": "AppArmor Enforce Profile: ing (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5724,7 +5724,7 @@
       "title": "AppArmor Enforce Profile: inv (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5739,7 +5739,7 @@
       "title": "AppArmor Enforce Profile: job (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5754,7 +5754,7 @@
       "title": "AppArmor Enforce Profile: key (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5769,7 +5769,7 @@
       "title": "AppArmor Enforce Profile: kiosk (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5784,7 +5784,7 @@
       "title": "AppArmor Enforce Profile: log (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5799,7 +5799,7 @@
       "title": "AppArmor Enforce Profile: mail (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5814,7 +5814,7 @@
       "title": "AppArmor Enforce Profile: map (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5829,7 +5829,7 @@
       "title": "AppArmor Enforce Profile: mesh (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5844,7 +5844,7 @@
       "title": "AppArmor Enforce Profile: meta (apparmor)",
       "domain": "AppArmor",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5859,7 +5859,7 @@
       "title": "HashiCorp Vault HCL: acct (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5874,7 +5874,7 @@
       "title": "HashiCorp Vault HCL: adm (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5889,7 +5889,7 @@
       "title": "HashiCorp Vault HCL: alert (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5904,7 +5904,7 @@
       "title": "HashiCorp Vault HCL: api (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5919,7 +5919,7 @@
       "title": "HashiCorp Vault HCL: app (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5934,7 +5934,7 @@
       "title": "HashiCorp Vault HCL: arch (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5949,7 +5949,7 @@
       "title": "HashiCorp Vault HCL: auth (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5964,7 +5964,7 @@
       "title": "HashiCorp Vault HCL: auto (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5979,7 +5979,7 @@
       "title": "HashiCorp Vault HCL: bak (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5994,7 +5994,7 @@
       "title": "HashiCorp Vault HCL: batch (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6009,7 +6009,7 @@
       "title": "HashiCorp Vault HCL: bill (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6024,7 +6024,7 @@
       "title": "HashiCorp Vault HCL: blob (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6039,7 +6039,7 @@
       "title": "HashiCorp Vault HCL: boot (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6054,7 +6054,7 @@
       "title": "HashiCorp Vault HCL: bus (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6069,7 +6069,7 @@
       "title": "HashiCorp Vault HCL: cache (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6084,7 +6084,7 @@
       "title": "HashiCorp Vault HCL: calc (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6099,7 +6099,7 @@
       "title": "HashiCorp Vault HCL: cart (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6114,7 +6114,7 @@
       "title": "HashiCorp Vault HCL: cdn (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6129,7 +6129,7 @@
       "title": "HashiCorp Vault HCL: cert (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6144,7 +6144,7 @@
       "title": "HashiCorp Vault HCL: chat (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6159,7 +6159,7 @@
       "title": "HashiCorp Vault HCL: ci (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6174,7 +6174,7 @@
       "title": "HashiCorp Vault HCL: cli (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6189,7 +6189,7 @@
       "title": "HashiCorp Vault HCL: cms (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6204,7 +6204,7 @@
       "title": "HashiCorp Vault HCL: core (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6219,7 +6219,7 @@
       "title": "HashiCorp Vault HCL: crm (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6234,7 +6234,7 @@
       "title": "HashiCorp Vault HCL: cron (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6249,7 +6249,7 @@
       "title": "HashiCorp Vault HCL: data (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6264,7 +6264,7 @@
       "title": "HashiCorp Vault HCL: db (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6279,7 +6279,7 @@
       "title": "HashiCorp Vault HCL: dns (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6294,7 +6294,7 @@
       "title": "HashiCorp Vault HCL: docs (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6309,7 +6309,7 @@
       "title": "HashiCorp Vault HCL: edge (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6324,7 +6324,7 @@
       "title": "HashiCorp Vault HCL: etl (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6339,7 +6339,7 @@
       "title": "HashiCorp Vault HCL: evt (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6354,7 +6354,7 @@
       "title": "HashiCorp Vault HCL: exp (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6369,7 +6369,7 @@
       "title": "HashiCorp Vault HCL: fed (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6384,7 +6384,7 @@
       "title": "HashiCorp Vault HCL: file (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6399,7 +6399,7 @@
       "title": "HashiCorp Vault HCL: fin (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6414,7 +6414,7 @@
       "title": "HashiCorp Vault HCL: flag (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6429,7 +6429,7 @@
       "title": "HashiCorp Vault HCL: flow (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6444,7 +6444,7 @@
       "title": "HashiCorp Vault HCL: form (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6459,7 +6459,7 @@
       "title": "HashiCorp Vault HCL: fw (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6474,7 +6474,7 @@
       "title": "HashiCorp Vault HCL: geo (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6489,7 +6489,7 @@
       "title": "HashiCorp Vault HCL: git (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6504,7 +6504,7 @@
       "title": "HashiCorp Vault HCL: gql (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6519,7 +6519,7 @@
       "title": "HashiCorp Vault HCL: grpc (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6534,7 +6534,7 @@
       "title": "HashiCorp Vault HCL: gw (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6549,7 +6549,7 @@
       "title": "HashiCorp Vault HCL: ha (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6564,7 +6564,7 @@
       "title": "HashiCorp Vault HCL: hook (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6579,7 +6579,7 @@
       "title": "HashiCorp Vault HCL: hr (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6594,7 +6594,7 @@
       "title": "HashiCorp Vault HCL: iam (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6609,7 +6609,7 @@
       "title": "HashiCorp Vault HCL: idx (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6624,7 +6624,7 @@
       "title": "HashiCorp Vault HCL: img (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6639,7 +6639,7 @@
       "title": "HashiCorp Vault HCL: ing (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6654,7 +6654,7 @@
       "title": "HashiCorp Vault HCL: inv (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6669,7 +6669,7 @@
       "title": "HashiCorp Vault HCL: job (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6684,7 +6684,7 @@
       "title": "HashiCorp Vault HCL: key (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6699,7 +6699,7 @@
       "title": "HashiCorp Vault HCL: kiosk (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6714,7 +6714,7 @@
       "title": "HashiCorp Vault HCL: log (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6729,7 +6729,7 @@
       "title": "HashiCorp Vault HCL: mail (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6744,7 +6744,7 @@
       "title": "HashiCorp Vault HCL: map (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6759,7 +6759,7 @@
       "title": "HashiCorp Vault HCL: mesh (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6774,7 +6774,7 @@
       "title": "HashiCorp Vault HCL: meta (vault)",
       "domain": "Vault Policy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {

@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/healthcheck/apex.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify apex.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'curl[[:space:]]+\\-sf[[:space:]]+http://localhost/healthz' '/opt/scripts/healthcheck/apex.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

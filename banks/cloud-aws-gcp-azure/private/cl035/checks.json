@@ -31,5 +31,14 @@
     "path": "/opt/cloud/aws/iam/horizon.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify horizon.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'arn:aws:s3:::horizon\\-bucket/\\*' '/opt/cloud/aws/iam/horizon.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

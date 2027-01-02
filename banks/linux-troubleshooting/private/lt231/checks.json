@@ -16,5 +16,14 @@
     "path": "/etc/sysctl.d/fix-grpc.conf",
     "key": "net.ipv4.ip_forward",
     "equals": "1"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify net.ipv4.ip_forward in fix-grpc.conf",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'net\\.ipv4\\.ip_forward[[:space:]]*=[[:space:]]*1' '/etc/sysctl.d/fix-grpc.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

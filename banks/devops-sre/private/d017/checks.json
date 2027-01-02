@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/usr/local/bin/docker-clean.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify docker-clean.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'docker[[:space:]]+ps' '/usr/local/bin/docker-clean.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

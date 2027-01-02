@@ -31,5 +31,14 @@
     "path": "/etc/mysql/mysql.conf.d/inventory.cnf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify inventory.cnf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\#\\ inventory' '/etc/mysql/mysql.conf.d/inventory.cnf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

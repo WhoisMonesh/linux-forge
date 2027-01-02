@@ -31,5 +31,14 @@
     "path": "/opt/cloud/aws/iam/helix.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify helix.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'arn:aws:s3:::helix\\-bucket/\\*' '/opt/cloud/aws/iam/helix.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

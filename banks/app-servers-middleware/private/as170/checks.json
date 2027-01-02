@@ -31,5 +31,14 @@
     "path": "/etc/uwsgi/apps-available/booking.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify booking.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8670' '/etc/uwsgi/apps-available/booking.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

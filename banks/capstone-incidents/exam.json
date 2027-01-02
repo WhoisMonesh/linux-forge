@@ -77,7 +77,7 @@
       "title": "SEV-1 Tomcat OOM Crash + Connector Port + Systemd Restart",
       "domain": "Multi-Tier Outages",
       "difficulty": "hard",
-      "weight": 14,
+      "weight": 16,
       "points": 14,
       "targetSeconds": 540,
       "params": {
@@ -224,7 +224,7 @@
       "title": "SEV-1 Broken Ansible Control Plane: Config + Inventory + Playbook",
       "domain": "IaC & Automation",
       "difficulty": "hard",
-      "weight": 14,
+      "weight": 16,
       "points": 14,
       "targetSeconds": 540,
       "params": {
@@ -322,7 +322,7 @@
       "title": "SEV-1 Kubernetes Trio: CrashLoop + Selector Mismatch + PSA",
       "domain": "Multi-Tier Outages",
       "difficulty": "hard",
-      "weight": 14,
+      "weight": 16,
       "points": 14,
       "targetSeconds": 600,
       "params": {
@@ -371,7 +371,7 @@
       "title": "SEV-1 Backup Pipeline: Script Perms + Systemd Timer + Config JSON",
       "domain": "Data & Reliability",
       "difficulty": "hard",
-      "weight": 15,
+      "weight": 17,
       "points": 15,
       "targetSeconds": 540,
       "params": {
@@ -420,7 +420,7 @@
       "title": "SEV-1 Edge HAProxy + TLS Protocol + DNS Resolver Failure",
       "domain": "Security & Access",
       "difficulty": "hard",
-      "weight": 12,
+      "weight": 14,
       "points": 12,
       "targetSeconds": 540,
       "params": {
@@ -469,7 +469,7 @@
       "title": "SEV-1 Observability Blindspot: Prometheus + Alerts + Alertmanager",
       "domain": "Data & Reliability",
       "difficulty": "hard",
-      "weight": 12,
+      "weight": 14,
       "points": 12,
       "targetSeconds": 540,
       "params": {
@@ -616,7 +616,7 @@
       "title": "SEV-1 TLS Certificate Path + Renewal Cron + Permissions",
       "domain": "Security & Access",
       "difficulty": "hard",
-      "weight": 12,
+      "weight": 14,
       "points": 12,
       "targetSeconds": 540,
       "params": {
@@ -665,7 +665,7 @@
       "title": "SEV-1 Disk Exhaustion: Logrotate Storm + Mount Option + Cleanup",
       "domain": "Data & Reliability",
       "difficulty": "hard",
-      "weight": 14,
+      "weight": 16,
       "points": 14,
       "targetSeconds": 540,
       "params": {
@@ -959,7 +959,7 @@
       "title": "SEV-1 CI Runner Lockout: Hook Mode + Runner Config + Retention",
       "domain": "IaC & Automation",
       "difficulty": "hard",
-      "weight": 12,
+      "weight": 14,
       "points": 12,
       "targetSeconds": 540,
       "params": {

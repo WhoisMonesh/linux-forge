@@ -31,5 +31,14 @@
     "path": "/etc/traefik/dynamic/cms.yml",
     "contains": "services:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cms.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8556' '/etc/traefik/dynamic/cms.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/localbin.tar.gz",
     "contains": "log-rotate.sh"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify localbin.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'log\\-rotate\\.sh' '/var/backups/localbin.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

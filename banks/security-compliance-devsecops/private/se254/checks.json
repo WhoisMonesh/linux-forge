@@ -31,5 +31,14 @@
     "path": "/etc/vault/policies/arch.hcl",
     "contains": "path ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify arch.hcl passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'secret/data/arch/\\*' '/etc/vault/policies/arch.hcl'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

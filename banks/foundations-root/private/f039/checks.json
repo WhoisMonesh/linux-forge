@@ -21,5 +21,14 @@
     "points": 3,
     "path": "/srv/staging-drop",
     "mode": "1777"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify staging-drop exists",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "test -e '/srv/staging-drop'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

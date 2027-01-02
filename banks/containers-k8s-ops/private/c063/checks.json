@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/k8s/secret-db-creds.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify secret-db-creds.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'kind:[[:space:]]+Secret' '/opt/k8s/secret-db-creds.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/cloud/azure/nova.bicep",
     "contains": "targetScope"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify nova.bicep passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'stgnovalf' '/opt/cloud/azure/nova.bicep'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

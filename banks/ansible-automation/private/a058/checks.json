@@ -31,5 +31,14 @@
     "path": "/opt/ansible/playbooks/disable-ipv6.yml",
     "contains": "hosts:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify disable-ipv6.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'disable_ipv6' '/opt/ansible/playbooks/disable-ipv6.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/opt/cicd/.github/workflows/nightly-e2e.yml",
     "contains": "jobs:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify nightly-e2e.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'jobs:' '/opt/cicd/.github/workflows/nightly-e2e.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

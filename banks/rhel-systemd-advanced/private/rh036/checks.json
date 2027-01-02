@@ -31,5 +31,14 @@
     "points": 1,
     "path": "/etc/systemd/system/sock-file.socket",
     "contains": "[Install]"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify sock-file.socket passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\[Install\\]' '/etc/systemd/system/sock-file.socket'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

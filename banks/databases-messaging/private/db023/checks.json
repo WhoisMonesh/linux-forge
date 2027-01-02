@@ -31,5 +31,14 @@
     "points": 1,
     "path": "/etc/postgresql/16/main/conf.d/email.conf",
     "contains": "log_min_duration_statement"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify email.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'log_min_duration_statement' '/etc/postgresql/16/main/conf.d/email.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

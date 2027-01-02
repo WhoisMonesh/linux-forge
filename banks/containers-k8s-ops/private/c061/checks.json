@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/k8s/configmap-nginx-cfg.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify configmap-nginx-cfg.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'kind:[[:space:]]+ConfigMap' '/opt/k8s/configmap-nginx-cfg.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

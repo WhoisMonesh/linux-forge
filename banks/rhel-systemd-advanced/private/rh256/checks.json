@@ -31,5 +31,14 @@
     "path": "/etc/udev/rules.d/99-auto.rules",
     "contains": "ACTION==",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify 99-auto.rules passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'ID_SERIAL\\}==\"auto\"' '/etc/udev/rules.d/99-auto.rules'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

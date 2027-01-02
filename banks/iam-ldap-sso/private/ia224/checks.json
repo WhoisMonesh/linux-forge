@@ -31,5 +31,14 @@
     "path": "/etc/keycloak/clients/flag.json",
     "contains": "{",
     "minLines": 5
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flag.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'flag\\-app' '/etc/keycloak/clients/flag.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

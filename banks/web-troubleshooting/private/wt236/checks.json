@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/etc/apache2/sites-enabled/fixssl-graphql.conf",
     "regex": "SSLEngine\\s+on"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fixssl-graphql.conf matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'SSLEngine[[:space:]]+on' '/etc/apache2/sites-enabled/fixssl-graphql.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

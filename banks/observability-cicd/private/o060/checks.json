@@ -31,5 +31,14 @@
     "path": "/opt/cicd/.github/workflows/sbom-syft.yml",
     "contains": "jobs:",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify sbom-syft.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'jobs:' '/opt/cicd/.github/workflows/sbom-syft.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

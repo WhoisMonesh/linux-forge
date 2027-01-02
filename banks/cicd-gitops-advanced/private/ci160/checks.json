@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/gitops/argocd/kite.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify kite.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:[[:space:]]+kite' '/opt/gitops/argocd/kite.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

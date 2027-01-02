@@ -31,5 +31,14 @@
     "path": "/etc/cloudflared/conf.d/flag.yml",
     "contains": "name:",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flag.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'flag\\.edge\\.example\\.com' '/etc/cloudflared/conf.d/flag.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

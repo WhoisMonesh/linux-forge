@@ -39,5 +39,14 @@
     "path": "/etc/sssd/conf.d/meta.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify meta.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\[domain/meta\\.internal\\]' '/etc/sssd/conf.d/meta.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

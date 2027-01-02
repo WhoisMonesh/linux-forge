@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/etc/ssh/sshd_config.d/fix-meta.conf",
     "regex": "PermitRootLogin\\s+no"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify fix-meta.conf matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'PermitRootLogin[[:space:]]+no' '/etc/ssh/sshd_config.d/fix-meta.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

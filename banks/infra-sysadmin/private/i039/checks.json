@@ -15,5 +15,14 @@
     "path": "/etc/hosts",
     "contains": "10.99.99.39",
     "absent": true
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hosts passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '10\\.20\\.30\\.109\\ jaeger\\.internal' '/etc/hosts'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

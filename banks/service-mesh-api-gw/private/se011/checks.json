@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/mesh/istio/vs-bill.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify vs-bill.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'bill\\.svc\\.cluster\\.local' '/opt/mesh/istio/vs-bill.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

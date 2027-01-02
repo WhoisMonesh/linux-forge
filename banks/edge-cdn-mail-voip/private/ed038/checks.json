@@ -31,5 +31,14 @@
     "path": "/etc/postfix/maps/flag.cf",
     "contains": "[",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flag.cf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'flag\\.corp\\.internal' '/etc/postfix/maps/flag.cf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

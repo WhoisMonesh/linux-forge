@@ -31,5 +31,14 @@
     "path": "/etc/keycloak/clients/dns.json",
     "contains": "{",
     "minLines": 5
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify dns.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'dns\\-app' '/etc/keycloak/clients/dns.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

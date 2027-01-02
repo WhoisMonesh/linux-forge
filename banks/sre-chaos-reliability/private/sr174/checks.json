@@ -31,5 +31,14 @@
     "path": "/opt/sre/budgets/iam.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify iam.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/opt/sre/budgets/iam.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

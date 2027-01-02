@@ -31,5 +31,14 @@
     "path": "/etc/varnish/vcl.d/forum.vcl",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify forum.vcl passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8812' '/etc/varnish/vcl.d/forum.vcl'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

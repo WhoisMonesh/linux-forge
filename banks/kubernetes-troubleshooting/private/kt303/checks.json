@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/opt/k8s-fix/sec-job.yaml",
     "regex": "privileged:\\s+false"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify sec-job.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'privileged:[[:space:]]+false' '/opt/k8s-fix/sec-job.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

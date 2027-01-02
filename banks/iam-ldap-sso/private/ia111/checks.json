@@ -31,5 +31,14 @@
     "path": "/etc/krb5.conf.d/hr.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hr.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'HR\\.INTERNAL' '/etc/krb5.conf.d/hr.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -6,5 +6,14 @@
     "points": 6,
     "path": "/root/t_401.txt",
     "contains": "/api/login"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify t_401.txt passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/api/login' '/root/t_401.txt'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

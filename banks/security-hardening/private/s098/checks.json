@@ -31,5 +31,14 @@
     "path": "/etc/ssh/sshd_config.d/04-agentfwd.conf",
     "contains": " ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify 04-agentfwd.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\ ' '/etc/ssh/sshd_config.d/04-agentfwd.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

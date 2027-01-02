@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/container-op",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify container-op passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'container\\-op\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/bin/docker' '/etc/sudoers.d/container-op'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

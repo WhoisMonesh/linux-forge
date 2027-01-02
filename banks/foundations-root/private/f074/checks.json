@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/sudoers-cfg.tar.gz",
     "contains": "student"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify sudoers-cfg.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'student' '/var/backups/sudoers-cfg.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

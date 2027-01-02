@@ -31,5 +31,14 @@
     "path": "/etc/cloudflared/conf.d/gql.yml",
     "contains": "name:",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify gql.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'gql\\.edge\\.example\\.com' '/etc/cloudflared/conf.d/gql.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

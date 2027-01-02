@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/ssh-cfg.tar.gz",
     "contains": "sshd_config"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify ssh-cfg.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'sshd_config' '/var/backups/ssh-cfg.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

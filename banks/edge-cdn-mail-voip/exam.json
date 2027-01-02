@@ -29,7 +29,7 @@
       "title": "Postfix Transport Map: acct (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -44,7 +44,7 @@
       "title": "Postfix Transport Map: adm (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -59,7 +59,7 @@
       "title": "Postfix Transport Map: alert (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -74,7 +74,7 @@
       "title": "Postfix Transport Map: api (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -89,7 +89,7 @@
       "title": "Postfix Transport Map: app (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -104,7 +104,7 @@
       "title": "Postfix Transport Map: arch (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -119,7 +119,7 @@
       "title": "Postfix Transport Map: auth (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -134,7 +134,7 @@
       "title": "Postfix Transport Map: auto (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -149,7 +149,7 @@
       "title": "Postfix Transport Map: bak (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -164,7 +164,7 @@
       "title": "Postfix Transport Map: batch (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -179,7 +179,7 @@
       "title": "Postfix Transport Map: bill (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -194,7 +194,7 @@
       "title": "Postfix Transport Map: blob (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -209,7 +209,7 @@
       "title": "Postfix Transport Map: boot (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -224,7 +224,7 @@
       "title": "Postfix Transport Map: bus (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -239,7 +239,7 @@
       "title": "Postfix Transport Map: cache (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -254,7 +254,7 @@
       "title": "Postfix Transport Map: calc (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -269,7 +269,7 @@
       "title": "Postfix Transport Map: cart (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -284,7 +284,7 @@
       "title": "Postfix Transport Map: cdn (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -299,7 +299,7 @@
       "title": "Postfix Transport Map: cert (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -314,7 +314,7 @@
       "title": "Postfix Transport Map: chat (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -329,7 +329,7 @@
       "title": "Postfix Transport Map: ci (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -344,7 +344,7 @@
       "title": "Postfix Transport Map: cli (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -359,7 +359,7 @@
       "title": "Postfix Transport Map: cms (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -374,7 +374,7 @@
       "title": "Postfix Transport Map: core (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -389,7 +389,7 @@
       "title": "Postfix Transport Map: crm (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -404,7 +404,7 @@
       "title": "Postfix Transport Map: cron (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -419,7 +419,7 @@
       "title": "Postfix Transport Map: data (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -434,7 +434,7 @@
       "title": "Postfix Transport Map: db (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -449,7 +449,7 @@
       "title": "Postfix Transport Map: dns (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -464,7 +464,7 @@
       "title": "Postfix Transport Map: docs (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -479,7 +479,7 @@
       "title": "Postfix Transport Map: edge (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -494,7 +494,7 @@
       "title": "Postfix Transport Map: etl (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -509,7 +509,7 @@
       "title": "Postfix Transport Map: evt (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -524,7 +524,7 @@
       "title": "Postfix Transport Map: exp (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -539,7 +539,7 @@
       "title": "Postfix Transport Map: fed (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -554,7 +554,7 @@
       "title": "Postfix Transport Map: file (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -569,7 +569,7 @@
       "title": "Postfix Transport Map: fin (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -584,7 +584,7 @@
       "title": "Postfix Transport Map: flag (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -599,7 +599,7 @@
       "title": "Postfix Transport Map: flow (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -614,7 +614,7 @@
       "title": "Postfix Transport Map: form (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -629,7 +629,7 @@
       "title": "Postfix Transport Map: fw (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -644,7 +644,7 @@
       "title": "Postfix Transport Map: geo (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -659,7 +659,7 @@
       "title": "Postfix Transport Map: git (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -674,7 +674,7 @@
       "title": "Postfix Transport Map: gql (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -689,7 +689,7 @@
       "title": "Postfix Transport Map: grpc (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -704,7 +704,7 @@
       "title": "Postfix Transport Map: gw (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -719,7 +719,7 @@
       "title": "Postfix Transport Map: ha (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -734,7 +734,7 @@
       "title": "Postfix Transport Map: hook (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -749,7 +749,7 @@
       "title": "Postfix Transport Map: hr (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -764,7 +764,7 @@
       "title": "Postfix Transport Map: iam (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -779,7 +779,7 @@
       "title": "Postfix Transport Map: idx (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -794,7 +794,7 @@
       "title": "Postfix Transport Map: img (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "Postfix Transport Map: ing (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -824,7 +824,7 @@
       "title": "Postfix Transport Map: inv (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -839,7 +839,7 @@
       "title": "Postfix Transport Map: job (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -854,7 +854,7 @@
       "title": "Postfix Transport Map: key (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -869,7 +869,7 @@
       "title": "Postfix Transport Map: kiosk (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -884,7 +884,7 @@
       "title": "Postfix Transport Map: log (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -899,7 +899,7 @@
       "title": "Postfix Transport Map: mail (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -914,7 +914,7 @@
       "title": "Postfix Transport Map: map (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -929,7 +929,7 @@
       "title": "Postfix Transport Map: mesh (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -944,7 +944,7 @@
       "title": "Postfix Transport Map: meta (postfix)",
       "domain": "Postfix SMTP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -959,7 +959,7 @@
       "title": "Dovecot Mailbox Config: acct (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -974,7 +974,7 @@
       "title": "Dovecot Mailbox Config: adm (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -989,7 +989,7 @@
       "title": "Dovecot Mailbox Config: alert (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1004,7 +1004,7 @@
       "title": "Dovecot Mailbox Config: api (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1019,7 +1019,7 @@
       "title": "Dovecot Mailbox Config: app (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1034,7 +1034,7 @@
       "title": "Dovecot Mailbox Config: arch (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1049,7 +1049,7 @@
       "title": "Dovecot Mailbox Config: auth (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1064,7 +1064,7 @@
       "title": "Dovecot Mailbox Config: auto (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1079,7 +1079,7 @@
       "title": "Dovecot Mailbox Config: bak (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1094,7 +1094,7 @@
       "title": "Dovecot Mailbox Config: batch (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1109,7 +1109,7 @@
       "title": "Dovecot Mailbox Config: bill (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1124,7 +1124,7 @@
       "title": "Dovecot Mailbox Config: blob (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1139,7 +1139,7 @@
       "title": "Dovecot Mailbox Config: boot (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1154,7 +1154,7 @@
       "title": "Dovecot Mailbox Config: bus (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1169,7 +1169,7 @@
       "title": "Dovecot Mailbox Config: cache (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1184,7 +1184,7 @@
       "title": "Dovecot Mailbox Config: calc (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1199,7 +1199,7 @@
       "title": "Dovecot Mailbox Config: cart (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1214,7 +1214,7 @@
       "title": "Dovecot Mailbox Config: cdn (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1229,7 +1229,7 @@
       "title": "Dovecot Mailbox Config: cert (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1244,7 +1244,7 @@
       "title": "Dovecot Mailbox Config: chat (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1259,7 +1259,7 @@
       "title": "Dovecot Mailbox Config: ci (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "Dovecot Mailbox Config: cli (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1289,7 +1289,7 @@
       "title": "Dovecot Mailbox Config: cms (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1304,7 +1304,7 @@
       "title": "Dovecot Mailbox Config: core (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1319,7 +1319,7 @@
       "title": "Dovecot Mailbox Config: crm (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1334,7 +1334,7 @@
       "title": "Dovecot Mailbox Config: cron (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1349,7 +1349,7 @@
       "title": "Dovecot Mailbox Config: data (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1364,7 +1364,7 @@
       "title": "Dovecot Mailbox Config: db (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1379,7 +1379,7 @@
       "title": "Dovecot Mailbox Config: dns (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1394,7 +1394,7 @@
       "title": "Dovecot Mailbox Config: docs (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1409,7 +1409,7 @@
       "title": "Dovecot Mailbox Config: edge (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1424,7 +1424,7 @@
       "title": "Dovecot Mailbox Config: etl (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1439,7 +1439,7 @@
       "title": "Dovecot Mailbox Config: evt (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1454,7 +1454,7 @@
       "title": "Dovecot Mailbox Config: exp (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1469,7 +1469,7 @@
       "title": "Dovecot Mailbox Config: fed (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1484,7 +1484,7 @@
       "title": "Dovecot Mailbox Config: file (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1499,7 +1499,7 @@
       "title": "Dovecot Mailbox Config: fin (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1514,7 +1514,7 @@
       "title": "Dovecot Mailbox Config: flag (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1529,7 +1529,7 @@
       "title": "Dovecot Mailbox Config: flow (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1544,7 +1544,7 @@
       "title": "Dovecot Mailbox Config: form (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1559,7 +1559,7 @@
       "title": "Dovecot Mailbox Config: fw (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1574,7 +1574,7 @@
       "title": "Dovecot Mailbox Config: geo (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1589,7 +1589,7 @@
       "title": "Dovecot Mailbox Config: git (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1604,7 +1604,7 @@
       "title": "Dovecot Mailbox Config: gql (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1619,7 +1619,7 @@
       "title": "Dovecot Mailbox Config: grpc (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1634,7 +1634,7 @@
       "title": "Dovecot Mailbox Config: gw (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1649,7 +1649,7 @@
       "title": "Dovecot Mailbox Config: ha (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1664,7 +1664,7 @@
       "title": "Dovecot Mailbox Config: hook (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1679,7 +1679,7 @@
       "title": "Dovecot Mailbox Config: hr (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1694,7 +1694,7 @@
       "title": "Dovecot Mailbox Config: iam (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1709,7 +1709,7 @@
       "title": "Dovecot Mailbox Config: idx (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1724,7 +1724,7 @@
       "title": "Dovecot Mailbox Config: img (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1739,7 +1739,7 @@
       "title": "Dovecot Mailbox Config: ing (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1754,7 +1754,7 @@
       "title": "Dovecot Mailbox Config: inv (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1769,7 +1769,7 @@
       "title": "Dovecot Mailbox Config: job (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1784,7 +1784,7 @@
       "title": "Dovecot Mailbox Config: key (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1799,7 +1799,7 @@
       "title": "Dovecot Mailbox Config: kiosk (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1814,7 +1814,7 @@
       "title": "Dovecot Mailbox Config: log (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1829,7 +1829,7 @@
       "title": "Dovecot Mailbox Config: mail (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1844,7 +1844,7 @@
       "title": "Dovecot Mailbox Config: map (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1859,7 +1859,7 @@
       "title": "Dovecot Mailbox Config: mesh (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1874,7 +1874,7 @@
       "title": "Dovecot Mailbox Config: meta (dovecot)",
       "domain": "Dovecot IMAP",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1889,7 +1889,7 @@
       "title": "Squid ACL Policy: acct (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1904,7 +1904,7 @@
       "title": "Squid ACL Policy: adm (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1919,7 +1919,7 @@
       "title": "Squid ACL Policy: alert (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1934,7 +1934,7 @@
       "title": "Squid ACL Policy: api (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1949,7 +1949,7 @@
       "title": "Squid ACL Policy: app (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1964,7 +1964,7 @@
       "title": "Squid ACL Policy: arch (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1979,7 +1979,7 @@
       "title": "Squid ACL Policy: auth (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1994,7 +1994,7 @@
       "title": "Squid ACL Policy: auto (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "Squid ACL Policy: bak (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2024,7 +2024,7 @@
       "title": "Squid ACL Policy: batch (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2039,7 +2039,7 @@
       "title": "Squid ACL Policy: bill (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2054,7 +2054,7 @@
       "title": "Squid ACL Policy: blob (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2069,7 +2069,7 @@
       "title": "Squid ACL Policy: boot (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2084,7 +2084,7 @@
       "title": "Squid ACL Policy: bus (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2099,7 +2099,7 @@
       "title": "Squid ACL Policy: cache (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2114,7 +2114,7 @@
       "title": "Squid ACL Policy: calc (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2129,7 +2129,7 @@
       "title": "Squid ACL Policy: cart (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2144,7 +2144,7 @@
       "title": "Squid ACL Policy: cdn (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2159,7 +2159,7 @@
       "title": "Squid ACL Policy: cert (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2174,7 +2174,7 @@
       "title": "Squid ACL Policy: chat (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2189,7 +2189,7 @@
       "title": "Squid ACL Policy: ci (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2204,7 +2204,7 @@
       "title": "Squid ACL Policy: cli (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2219,7 +2219,7 @@
       "title": "Squid ACL Policy: cms (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2234,7 +2234,7 @@
       "title": "Squid ACL Policy: core (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2249,7 +2249,7 @@
       "title": "Squid ACL Policy: crm (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2264,7 +2264,7 @@
       "title": "Squid ACL Policy: cron (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2279,7 +2279,7 @@
       "title": "Squid ACL Policy: data (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2294,7 +2294,7 @@
       "title": "Squid ACL Policy: db (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2309,7 +2309,7 @@
       "title": "Squid ACL Policy: dns (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2324,7 +2324,7 @@
       "title": "Squid ACL Policy: docs (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2339,7 +2339,7 @@
       "title": "Squid ACL Policy: edge (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2354,7 +2354,7 @@
       "title": "Squid ACL Policy: etl (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2369,7 +2369,7 @@
       "title": "Squid ACL Policy: evt (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2384,7 +2384,7 @@
       "title": "Squid ACL Policy: exp (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2399,7 +2399,7 @@
       "title": "Squid ACL Policy: fed (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2414,7 +2414,7 @@
       "title": "Squid ACL Policy: file (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2429,7 +2429,7 @@
       "title": "Squid ACL Policy: fin (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2444,7 +2444,7 @@
       "title": "Squid ACL Policy: flag (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2459,7 +2459,7 @@
       "title": "Squid ACL Policy: flow (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2474,7 +2474,7 @@
       "title": "Squid ACL Policy: form (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2489,7 +2489,7 @@
       "title": "Squid ACL Policy: fw (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2504,7 +2504,7 @@
       "title": "Squid ACL Policy: geo (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
       "title": "Squid ACL Policy: git (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2534,7 +2534,7 @@
       "title": "Squid ACL Policy: gql (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2549,7 +2549,7 @@
       "title": "Squid ACL Policy: grpc (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2564,7 +2564,7 @@
       "title": "Squid ACL Policy: gw (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2579,7 +2579,7 @@
       "title": "Squid ACL Policy: ha (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2594,7 +2594,7 @@
       "title": "Squid ACL Policy: hook (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2609,7 +2609,7 @@
       "title": "Squid ACL Policy: hr (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2624,7 +2624,7 @@
       "title": "Squid ACL Policy: iam (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2639,7 +2639,7 @@
       "title": "Squid ACL Policy: idx (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2654,7 +2654,7 @@
       "title": "Squid ACL Policy: img (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2669,7 +2669,7 @@
       "title": "Squid ACL Policy: ing (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2684,7 +2684,7 @@
       "title": "Squid ACL Policy: inv (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2699,7 +2699,7 @@
       "title": "Squid ACL Policy: job (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2714,7 +2714,7 @@
       "title": "Squid ACL Policy: key (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2729,7 +2729,7 @@
       "title": "Squid ACL Policy: kiosk (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "Squid ACL Policy: log (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2759,7 +2759,7 @@
       "title": "Squid ACL Policy: mail (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2774,7 +2774,7 @@
       "title": "Squid ACL Policy: map (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2789,7 +2789,7 @@
       "title": "Squid ACL Policy: mesh (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2804,7 +2804,7 @@
       "title": "Squid ACL Policy: meta (squid)",
       "domain": "Squid Proxy",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2819,7 +2819,7 @@
       "title": "Cloudflare Tunnel Ingress: acct (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2834,7 +2834,7 @@
       "title": "Cloudflare Tunnel Ingress: adm (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2849,7 +2849,7 @@
       "title": "Cloudflare Tunnel Ingress: alert (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2864,7 +2864,7 @@
       "title": "Cloudflare Tunnel Ingress: api (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2879,7 +2879,7 @@
       "title": "Cloudflare Tunnel Ingress: app (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2894,7 +2894,7 @@
       "title": "Cloudflare Tunnel Ingress: arch (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2909,7 +2909,7 @@
       "title": "Cloudflare Tunnel Ingress: auth (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2924,7 +2924,7 @@
       "title": "Cloudflare Tunnel Ingress: auto (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2939,7 +2939,7 @@
       "title": "Cloudflare Tunnel Ingress: bak (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2954,7 +2954,7 @@
       "title": "Cloudflare Tunnel Ingress: batch (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2969,7 +2969,7 @@
       "title": "Cloudflare Tunnel Ingress: bill (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2984,7 +2984,7 @@
       "title": "Cloudflare Tunnel Ingress: blob (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2999,7 +2999,7 @@
       "title": "Cloudflare Tunnel Ingress: boot (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3014,7 +3014,7 @@
       "title": "Cloudflare Tunnel Ingress: bus (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3029,7 +3029,7 @@
       "title": "Cloudflare Tunnel Ingress: cache (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3044,7 +3044,7 @@
       "title": "Cloudflare Tunnel Ingress: calc (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3059,7 +3059,7 @@
       "title": "Cloudflare Tunnel Ingress: cart (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3074,7 +3074,7 @@
       "title": "Cloudflare Tunnel Ingress: cdn (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3089,7 +3089,7 @@
       "title": "Cloudflare Tunnel Ingress: cert (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3104,7 +3104,7 @@
       "title": "Cloudflare Tunnel Ingress: chat (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3119,7 +3119,7 @@
       "title": "Cloudflare Tunnel Ingress: ci (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3134,7 +3134,7 @@
       "title": "Cloudflare Tunnel Ingress: cli (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3149,7 +3149,7 @@
       "title": "Cloudflare Tunnel Ingress: cms (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3164,7 +3164,7 @@
       "title": "Cloudflare Tunnel Ingress: core (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3179,7 +3179,7 @@
       "title": "Cloudflare Tunnel Ingress: crm (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3194,7 +3194,7 @@
       "title": "Cloudflare Tunnel Ingress: cron (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3209,7 +3209,7 @@
       "title": "Cloudflare Tunnel Ingress: data (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3224,7 +3224,7 @@
       "title": "Cloudflare Tunnel Ingress: db (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3239,7 +3239,7 @@
       "title": "Cloudflare Tunnel Ingress: dns (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3254,7 +3254,7 @@
       "title": "Cloudflare Tunnel Ingress: docs (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3269,7 +3269,7 @@
       "title": "Cloudflare Tunnel Ingress: edge (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3284,7 +3284,7 @@
       "title": "Cloudflare Tunnel Ingress: etl (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3299,7 +3299,7 @@
       "title": "Cloudflare Tunnel Ingress: evt (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3314,7 +3314,7 @@
       "title": "Cloudflare Tunnel Ingress: exp (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3329,7 +3329,7 @@
       "title": "Cloudflare Tunnel Ingress: fed (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3344,7 +3344,7 @@
       "title": "Cloudflare Tunnel Ingress: file (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3359,7 +3359,7 @@
       "title": "Cloudflare Tunnel Ingress: fin (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3374,7 +3374,7 @@
       "title": "Cloudflare Tunnel Ingress: flag (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3389,7 +3389,7 @@
       "title": "Cloudflare Tunnel Ingress: flow (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3404,7 +3404,7 @@
       "title": "Cloudflare Tunnel Ingress: form (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3419,7 +3419,7 @@
       "title": "Cloudflare Tunnel Ingress: fw (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3434,7 +3434,7 @@
       "title": "Cloudflare Tunnel Ingress: geo (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3449,7 +3449,7 @@
       "title": "Cloudflare Tunnel Ingress: git (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3464,7 +3464,7 @@
       "title": "Cloudflare Tunnel Ingress: gql (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3479,7 +3479,7 @@
       "title": "Cloudflare Tunnel Ingress: grpc (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3494,7 +3494,7 @@
       "title": "Cloudflare Tunnel Ingress: gw (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3509,7 +3509,7 @@
       "title": "Cloudflare Tunnel Ingress: ha (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3524,7 +3524,7 @@
       "title": "Cloudflare Tunnel Ingress: hook (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3539,7 +3539,7 @@
       "title": "Cloudflare Tunnel Ingress: hr (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3554,7 +3554,7 @@
       "title": "Cloudflare Tunnel Ingress: iam (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3569,7 +3569,7 @@
       "title": "Cloudflare Tunnel Ingress: idx (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3584,7 +3584,7 @@
       "title": "Cloudflare Tunnel Ingress: img (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3599,7 +3599,7 @@
       "title": "Cloudflare Tunnel Ingress: ing (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3614,7 +3614,7 @@
       "title": "Cloudflare Tunnel Ingress: inv (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3629,7 +3629,7 @@
       "title": "Cloudflare Tunnel Ingress: job (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3644,7 +3644,7 @@
       "title": "Cloudflare Tunnel Ingress: key (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3659,7 +3659,7 @@
       "title": "Cloudflare Tunnel Ingress: kiosk (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3674,7 +3674,7 @@
       "title": "Cloudflare Tunnel Ingress: log (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3689,7 +3689,7 @@
       "title": "Cloudflare Tunnel Ingress: mail (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3704,7 +3704,7 @@
       "title": "Cloudflare Tunnel Ingress: map (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3719,7 +3719,7 @@
       "title": "Cloudflare Tunnel Ingress: mesh (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3734,7 +3734,7 @@
       "title": "Cloudflare Tunnel Ingress: meta (cf)",
       "domain": "Cloudflared",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3749,7 +3749,7 @@
       "title": "Suricata Alert Rule: acct (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3764,7 +3764,7 @@
       "title": "Suricata Alert Rule: adm (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3779,7 +3779,7 @@
       "title": "Suricata Alert Rule: alert (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3794,7 +3794,7 @@
       "title": "Suricata Alert Rule: api (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3809,7 +3809,7 @@
       "title": "Suricata Alert Rule: app (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3824,7 +3824,7 @@
       "title": "Suricata Alert Rule: arch (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3839,7 +3839,7 @@
       "title": "Suricata Alert Rule: auth (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3854,7 +3854,7 @@
       "title": "Suricata Alert Rule: auto (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3869,7 +3869,7 @@
       "title": "Suricata Alert Rule: bak (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3884,7 +3884,7 @@
       "title": "Suricata Alert Rule: batch (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3899,7 +3899,7 @@
       "title": "Suricata Alert Rule: bill (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3914,7 +3914,7 @@
       "title": "Suricata Alert Rule: blob (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3929,7 +3929,7 @@
       "title": "Suricata Alert Rule: boot (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3944,7 +3944,7 @@
       "title": "Suricata Alert Rule: bus (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3959,7 +3959,7 @@
       "title": "Suricata Alert Rule: cache (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3974,7 +3974,7 @@
       "title": "Suricata Alert Rule: calc (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3989,7 +3989,7 @@
       "title": "Suricata Alert Rule: cart (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4004,7 +4004,7 @@
       "title": "Suricata Alert Rule: cdn (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4019,7 +4019,7 @@
       "title": "Suricata Alert Rule: cert (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4034,7 +4034,7 @@
       "title": "Suricata Alert Rule: chat (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4049,7 +4049,7 @@
       "title": "Suricata Alert Rule: ci (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4064,7 +4064,7 @@
       "title": "Suricata Alert Rule: cli (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4079,7 +4079,7 @@
       "title": "Suricata Alert Rule: cms (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4094,7 +4094,7 @@
       "title": "Suricata Alert Rule: core (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4109,7 +4109,7 @@
       "title": "Suricata Alert Rule: crm (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4124,7 +4124,7 @@
       "title": "Suricata Alert Rule: cron (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4139,7 +4139,7 @@
       "title": "Suricata Alert Rule: data (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4154,7 +4154,7 @@
       "title": "Suricata Alert Rule: db (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4169,7 +4169,7 @@
       "title": "Suricata Alert Rule: dns (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4184,7 +4184,7 @@
       "title": "Suricata Alert Rule: docs (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4199,7 +4199,7 @@
       "title": "Suricata Alert Rule: edge (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4214,7 +4214,7 @@
       "title": "Suricata Alert Rule: etl (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4229,7 +4229,7 @@
       "title": "Suricata Alert Rule: evt (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4244,7 +4244,7 @@
       "title": "Suricata Alert Rule: exp (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4259,7 +4259,7 @@
       "title": "Suricata Alert Rule: fed (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4274,7 +4274,7 @@
       "title": "Suricata Alert Rule: file (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4289,7 +4289,7 @@
       "title": "Suricata Alert Rule: fin (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4304,7 +4304,7 @@
       "title": "Suricata Alert Rule: flag (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4319,7 +4319,7 @@
       "title": "Suricata Alert Rule: flow (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4334,7 +4334,7 @@
       "title": "Suricata Alert Rule: form (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4349,7 +4349,7 @@
       "title": "Suricata Alert Rule: fw (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4364,7 +4364,7 @@
       "title": "Suricata Alert Rule: geo (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4379,7 +4379,7 @@
       "title": "Suricata Alert Rule: git (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4394,7 +4394,7 @@
       "title": "Suricata Alert Rule: gql (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4409,7 +4409,7 @@
       "title": "Suricata Alert Rule: grpc (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4424,7 +4424,7 @@
       "title": "Suricata Alert Rule: gw (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4439,7 +4439,7 @@
       "title": "Suricata Alert Rule: ha (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4454,7 +4454,7 @@
       "title": "Suricata Alert Rule: hook (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4469,7 +4469,7 @@
       "title": "Suricata Alert Rule: hr (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4484,7 +4484,7 @@
       "title": "Suricata Alert Rule: iam (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4499,7 +4499,7 @@
       "title": "Suricata Alert Rule: idx (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4514,7 +4514,7 @@
       "title": "Suricata Alert Rule: img (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4529,7 +4529,7 @@
       "title": "Suricata Alert Rule: ing (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4544,7 +4544,7 @@
       "title": "Suricata Alert Rule: inv (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4559,7 +4559,7 @@
       "title": "Suricata Alert Rule: job (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4574,7 +4574,7 @@
       "title": "Suricata Alert Rule: key (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4589,7 +4589,7 @@
       "title": "Suricata Alert Rule: kiosk (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4604,7 +4604,7 @@
       "title": "Suricata Alert Rule: log (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4619,7 +4619,7 @@
       "title": "Suricata Alert Rule: mail (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4634,7 +4634,7 @@
       "title": "Suricata Alert Rule: map (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4649,7 +4649,7 @@
       "title": "Suricata Alert Rule: mesh (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4664,7 +4664,7 @@
       "title": "Suricata Alert Rule: meta (suricata)",
       "domain": "Suricata IDS",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {

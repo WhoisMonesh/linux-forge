@@ -31,5 +31,14 @@
     "path": "/opt/ansible/inventories/edge-mum/hosts.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hosts.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\[edge\\-mum_web\\]' '/opt/ansible/inventories/edge-mum/hosts.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

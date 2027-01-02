@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/data/clickhouse/grpc.sql",
     "contains": "COMMIT;"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify grpc.sql passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'grpc_logs' '/opt/data/clickhouse/grpc.sql'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

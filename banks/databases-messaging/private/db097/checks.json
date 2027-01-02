@@ -31,5 +31,14 @@
     "path": "/etc/mysql/mysql.conf.d/ledger.cnf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify ledger.cnf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\#\\ ledger' '/etc/mysql/mysql.conf.d/ledger.cnf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

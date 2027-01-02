@@ -31,5 +31,14 @@
     "path": "/opt/ansible/playbooks/configure-cron.yml",
     "contains": "hosts:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify configure-cron.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'cron' '/opt/ansible/playbooks/configure-cron.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

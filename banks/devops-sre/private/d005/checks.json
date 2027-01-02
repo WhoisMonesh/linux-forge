@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/usr/local/bin/svc-watch.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify svc-watch.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'systemctl[[:space:]]+is\\-active' '/usr/local/bin/svc-watch.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

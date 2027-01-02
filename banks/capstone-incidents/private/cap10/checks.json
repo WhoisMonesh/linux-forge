@@ -24,5 +24,14 @@
     "path": "/opt/monitoring/alertmanager.json",
     "key": "receiver",
     "equals": "pagerduty-prod"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify alerts.yml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'for:[[:space:]]*5m' '/opt/monitoring/alerts.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

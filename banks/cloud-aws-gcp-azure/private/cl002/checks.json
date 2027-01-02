@@ -31,5 +31,14 @@
     "path": "/opt/cloud/aws/iam/beta.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify beta.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'arn:aws:s3:::beta\\-bucket/\\*' '/opt/cloud/aws/iam/beta.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

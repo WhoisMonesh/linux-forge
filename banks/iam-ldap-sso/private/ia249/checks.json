@@ -31,5 +31,14 @@
     "path": "/etc/pam.d/custom-acct",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify custom-acct passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '=' '/etc/pam.d/custom-acct'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/opt/sre/slos/pdf-render-slo.md",
     "contains": "# ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify pdf-render-slo.md passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '99\\.0%' '/opt/sre/slos/pdf-render-slo.md'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

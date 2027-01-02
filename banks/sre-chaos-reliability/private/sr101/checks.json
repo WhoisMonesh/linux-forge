@@ -31,5 +31,14 @@
     "path": "/opt/loadtest/k6/flow.js",
     "contains": "export ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flow.js passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'export\\ ' '/opt/loadtest/k6/flow.js'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

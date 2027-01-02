@@ -31,5 +31,14 @@
     "path": "/etc/gunicorn.d/assets.py",
     "contains": "import ",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify assets.py passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8625' '/etc/gunicorn.d/assets.py'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

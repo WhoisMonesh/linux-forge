@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/db-dump",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify db-dump passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '0\\ 1\\ \\*\\ \\*\\ \\*\\ root\\ /usr/local/bin/db\\-dump\\.sh' '/etc/cron.d/db-dump'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

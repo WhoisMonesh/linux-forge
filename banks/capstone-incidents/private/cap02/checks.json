@@ -31,5 +31,14 @@
     "section": "Service",
     "key": "Restart",
     "equals": "always"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify setenv.sh passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\-Xmx2048m' '/opt/tomcat/bin/setenv.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

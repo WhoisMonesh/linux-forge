@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/idp/crossplane/dns.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify dns.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:[[:space:]]+dns\\-db' '/opt/idp/crossplane/dns.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

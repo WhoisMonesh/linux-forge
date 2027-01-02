@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/log-reader",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify log-reader passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'log\\-reader\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/bin/journalctl' '/etc/sudoers.d/log-reader'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

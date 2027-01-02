@@ -31,5 +31,14 @@
     "path": "/etc/cloudflared/conf.d/git.yml",
     "contains": "name:",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify git.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'git\\.edge\\.example\\.com' '/etc/cloudflared/conf.d/git.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

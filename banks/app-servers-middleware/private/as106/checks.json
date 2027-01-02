@@ -31,5 +31,14 @@
     "path": "/etc/caddy/sites/export.caddy",
     "contains": ":",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify export.caddy passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8606' '/etc/caddy/sites/export.caddy'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

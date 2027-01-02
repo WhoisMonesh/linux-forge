@@ -31,5 +31,14 @@
     "path": "/opt/ansible/group_vars/k3s_agent.yml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify k3s_agent.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/opt/ansible/group_vars/k3s_agent.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

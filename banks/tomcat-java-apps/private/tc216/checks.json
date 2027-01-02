@@ -38,5 +38,14 @@
     "points": 1,
     "path": "/opt/tomcat-graphql/conf/tomcat-users.xml",
     "contains": "</configuration>"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify tomcat-users.xml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '</configuration>' '/opt/tomcat-graphql/conf/tomcat-users.xml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

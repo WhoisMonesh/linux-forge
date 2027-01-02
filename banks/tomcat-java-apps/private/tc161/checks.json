@@ -22,5 +22,14 @@
     "path": "/opt/tomcat-images/conf/context.xml",
     "contains": "old_tomcat_opt",
     "absent": true
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify context.xml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name=\"jdbc/imagesDS\"' '/opt/tomcat-images/conf/context.xml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

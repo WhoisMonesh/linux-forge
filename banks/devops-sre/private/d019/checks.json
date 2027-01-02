@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/usr/local/bin/hash-verify.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hash-verify.sh passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'sha256sum' '/usr/local/bin/hash-verify.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

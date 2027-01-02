@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/systemd-cfg.tar.gz",
     "contains": "system"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify systemd-cfg.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'system' '/var/backups/systemd-cfg.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

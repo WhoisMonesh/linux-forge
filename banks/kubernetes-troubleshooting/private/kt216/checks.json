@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/opt/k8s-fix/svc-docs.yaml",
     "regex": "app:\\s+docs"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify svc-docs.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'app:[[:space:]]+docs' '/opt/k8s-fix/svc-docs.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

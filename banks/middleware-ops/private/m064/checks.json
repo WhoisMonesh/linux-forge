@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/etc/nginx/conf.d/upload.conf",
     "contains": "server_name"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify upload.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'client_max_body_size\\ 50m;' '/etc/nginx/conf.d/upload.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/usr/local/bin/restic-job.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify restic-job.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'restic[[:space:]]+backup[[:space:]]+/srv/job' '/usr/local/bin/restic-job.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

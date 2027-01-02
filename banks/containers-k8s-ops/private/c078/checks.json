@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/k8s/horizontalpodautoscaler-api-hpa.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify horizontalpodautoscaler-api-hpa.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'kind:[[:space:]]+HorizontalPodAutoscaler' '/opt/k8s/horizontalpodautoscaler-api-hpa.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

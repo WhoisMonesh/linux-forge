@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/backup/echo.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify echo.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tar[[:space:]]+\\-czf[[:space:]]+/var/backups/echo\\.tar\\.gz[[:space:]]+/etc' '/opt/scripts/backup/echo.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

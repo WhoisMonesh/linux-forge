@@ -31,5 +31,14 @@
     "path": "/etc/nginx/sites-available/email-worker.conf",
     "contains": "listen ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify email-worker.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'listen\\ ' '/etc/nginx/sites-available/email-worker.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

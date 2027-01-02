@@ -31,5 +31,14 @@
     "path": "/etc/uwsgi/apps-available/flags.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flags.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8690' '/etc/uwsgi/apps-available/flags.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

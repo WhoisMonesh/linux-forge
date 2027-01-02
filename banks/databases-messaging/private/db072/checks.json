@@ -31,5 +31,14 @@
     "path": "/etc/mysql/mysql.conf.d/downloads.cnf",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify downloads.cnf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\#\\ downloads' '/etc/mysql/mysql.conf.d/downloads.cnf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

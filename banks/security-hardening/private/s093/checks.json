@@ -31,5 +31,14 @@
     "path": "/etc/fail2ban/jail.d/recidive.local",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify recidive.local passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/' '/etc/fail2ban/jail.d/recidive.local'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

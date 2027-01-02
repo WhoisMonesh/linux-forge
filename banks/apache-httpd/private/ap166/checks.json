@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/etc/apache2/sites-available/kiosk-ssl.conf",
     "contains": "</VirtualHost>"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify kiosk-ssl.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '</VirtualHost>' '/etc/apache2/sites-available/kiosk-ssl.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

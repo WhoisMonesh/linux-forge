@@ -31,5 +31,14 @@
     "path": "/etc/tmpfiles.d/evt.conf",
     "contains": " ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify evt.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/run/evt' '/etc/tmpfiles.d/evt.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

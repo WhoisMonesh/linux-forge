@@ -31,5 +31,14 @@
     "path": "/etc/udev/rules.d/99-fw.rules",
     "contains": "ACTION==",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify 99-fw.rules passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'ID_SERIAL\\}==\"fw\"' '/etc/udev/rules.d/99-fw.rules'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

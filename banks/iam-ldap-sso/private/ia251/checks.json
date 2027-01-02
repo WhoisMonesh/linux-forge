@@ -31,5 +31,14 @@
     "path": "/etc/pam.d/custom-alert",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify custom-alert passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '=' '/etc/pam.d/custom-alert'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

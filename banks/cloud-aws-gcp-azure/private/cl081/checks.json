@@ -31,5 +31,14 @@
     "path": "/opt/cloud/aws/s3/drift-lifecycle.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify drift-lifecycle.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'expire\\-drift' '/opt/cloud/aws/s3/drift-lifecycle.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

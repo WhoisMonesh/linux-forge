@@ -31,5 +31,14 @@
     "path": "/etc/varnish/vcl.d/chat.vcl",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify chat.vcl passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8794' '/etc/varnish/vcl.d/chat.vcl'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

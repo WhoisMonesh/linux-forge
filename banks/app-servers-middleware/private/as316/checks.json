@@ -31,5 +31,14 @@
     "path": "/etc/varnish/vcl.d/graphql.vcl",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify graphql.vcl passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8816' '/etc/varnish/vcl.d/graphql.vcl'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

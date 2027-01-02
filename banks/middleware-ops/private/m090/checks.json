@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/metrics-flush",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify metrics-flush passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '0\\ \\*\\ \\*\\ \\*\\ \\*\\ root\\ /usr/local/bin/metrics\\-flush\\.sh' '/etc/cron.d/metrics-flush'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

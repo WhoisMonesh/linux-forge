@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/etc/ldap/ldif/flag.ldif",
     "regex": "version:\\s+1"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify flag.ldif passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'uid=flag,ou=users' '/etc/ldap/ldif/flag.ldif'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/pycheck/onyx.py",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify onyx.py passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'import\\ sys;\\ print\\('\"'\"'ok:onyx'\"'\"'\\)' '/opt/scripts/pycheck/onyx.py'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

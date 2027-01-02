@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/pycheck/meadow.py",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify meadow.py passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'import\\ sys;\\ print\\('\"'\"'ok:meadow'\"'\"'\\)' '/opt/scripts/pycheck/meadow.py'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -13,5 +13,14 @@
     "points": 3,
     "path": "/var/backups/security-cfg.tar.gz",
     "contains": "limits.conf"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify security-cfg.tar.gz passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'limits\\.conf' '/var/backups/security-cfg.tar.gz'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

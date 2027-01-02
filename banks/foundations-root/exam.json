@@ -484,7 +484,7 @@
       "title": "Least-Privilege Nginx Restart Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -499,7 +499,7 @@
       "title": "Least-Privilege Journalctl Read-Only Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -514,7 +514,7 @@
       "title": "Least-Privilege Backup Archive Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -529,7 +529,7 @@
       "title": "Least-Privilege UFW Firewall Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -544,7 +544,7 @@
       "title": "Least-Privilege Package Patching Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -559,7 +559,7 @@
       "title": "Least-Privilege LVM Extend Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -574,7 +574,7 @@
       "title": "Least-Privilege Docker Runtime Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -589,7 +589,7 @@
       "title": "Least-Privilege DNS Diagnostics Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -604,7 +604,7 @@
       "title": "Least-Privilege TLS Rotation Sudoer",
       "domain": "Users, Root & Sudo",
       "difficulty": "core",
-      "weight": 11,
+      "weight": 13,
       "targetSeconds": 180,
       "docs": [
         {
@@ -619,7 +619,7 @@
       "title": "SGID Engineering Workspace",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -638,7 +638,7 @@
       "title": "SGID Finance Vault Directory",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -657,7 +657,7 @@
       "title": "SGID Research Share",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -676,7 +676,7 @@
       "title": "SGID Design Assets Folder",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -695,7 +695,7 @@
       "title": "SGID BI Analytics Share",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -714,7 +714,7 @@
       "title": "Sticky Staging Dropzone",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -733,7 +733,7 @@
       "title": "Sticky Upload Quarantine",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -752,7 +752,7 @@
       "title": "Sticky CI Artifact Drop",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -771,7 +771,7 @@
       "title": "Marketing Webroot Permissions",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -790,7 +790,7 @@
       "title": "Customer Portal Webroot",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -809,7 +809,7 @@
       "title": "Docs Static Site Root",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -828,7 +828,7 @@
       "title": "Status Page Webroot",
       "domain": "Permissions & ACLs",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1222,7 +1222,7 @@
       "title": "Backup Nginx Config Archive",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1237,7 +1237,7 @@
       "title": "Backup SSH Config Archive",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1252,7 +1252,7 @@
       "title": "Backup Systemd Units Archive",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1267,7 +1267,7 @@
       "title": "Backup Sudoers Drop-Ins Archive",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1282,7 +1282,7 @@
       "title": "Backup Sysctl Drop-Ins Archive",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1297,7 +1297,7 @@
       "title": "Archive Default Webroot",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1312,7 +1312,7 @@
       "title": "Archive Local Admin Scripts",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1327,7 +1327,7 @@
       "title": "Backup PAM Limits Archive",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1342,7 +1342,7 @@
       "title": "SHA-256 Digest of /etc/passwd",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1357,7 +1357,7 @@
       "title": "SHA-256 Digest of /etc/group",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1372,7 +1372,7 @@
       "title": "SHA-256 Digest of /etc/hosts",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1387,7 +1387,7 @@
       "title": "SHA-256 Digest of /etc/fstab",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1402,7 +1402,7 @@
       "title": "SHA-256 Digest of /etc/os-release",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1417,7 +1417,7 @@
       "title": "SHA-256 Digest of sshd_config",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1432,7 +1432,7 @@
       "title": "SHA-256 Digest of nginx.conf",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1447,7 +1447,7 @@
       "title": "SHA-256 Digest of sysctl.conf",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1462,7 +1462,7 @@
       "title": "SHA-256 Digest of /etc/crontab",
       "domain": "Filesystem & Archives",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 120,
       "docs": [
         {
@@ -1477,7 +1477,7 @@
       "title": "Filter Root Entries in /etc/passwd",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1492,7 +1492,7 @@
       "title": "Extract All Nologin Accounts",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1507,7 +1507,7 @@
       "title": "List Interactive Bash Accounts",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1522,7 +1522,7 @@
       "title": "Extract Sudo Group Line",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1537,7 +1537,7 @@
       "title": "Extract Docker Group Line",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1552,7 +1552,7 @@
       "title": "Save Sorted Username List",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1567,7 +1567,7 @@
       "title": "Save Sorted Group Names",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1582,7 +1582,7 @@
       "title": "Extract Failed SSH Admin Attempts",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1597,7 +1597,7 @@
       "title": "Extract Accepted SSH Key Logins",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1612,7 +1612,7 @@
       "title": "Extract All 502 Checkout Errors",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1627,7 +1627,7 @@
       "title": "Extract Unauthorized 401 Hits",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1642,7 +1642,7 @@
       "title": "Count Total Lines in /etc/passwd",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1657,7 +1657,7 @@
       "title": "Extract Internal Hosts Entries",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1672,7 +1672,7 @@
       "title": "Extract Nameservers from resolv.conf",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {
@@ -1687,7 +1687,7 @@
       "title": "Extract Sysctl IPv4 Parameters",
       "domain": "Text Processing & CLI",
       "difficulty": "quick",
-      "weight": 6,
+      "weight": 8,
       "targetSeconds": 150,
       "docs": [
         {

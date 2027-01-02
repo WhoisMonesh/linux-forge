@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/devsec/kyverno/cart.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cart.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:[[:space:]]+enforce\\-cart' '/opt/devsec/kyverno/cart.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

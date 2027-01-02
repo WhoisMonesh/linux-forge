@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/queue-depth",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify queue-depth passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\*/15\\ \\*\\ \\*\\ \\*\\ \\*\\ root\\ /usr/local/bin/queue\\-depth\\.sh' '/etc/cron.d/queue-depth'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

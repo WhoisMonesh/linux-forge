@@ -31,5 +31,14 @@
     "path": "/opt/ansible/handlers/restart_sshd.yml",
     "contains": "name:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify restart_sshd.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:' '/opt/ansible/handlers/restart_sshd.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

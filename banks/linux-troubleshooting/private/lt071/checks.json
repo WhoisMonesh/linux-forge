@@ -15,5 +15,14 @@
     "points": 5,
     "path": "/opt/fix-perm/bak.env",
     "regex": "SECRET_SAFE=1"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify bak.env matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'SECRET_SAFE=1' '/opt/fix-perm/bak.env'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

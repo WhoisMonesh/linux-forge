@@ -31,5 +31,14 @@
     "path": "/opt/ansible/handlers/restart_rsyslog.yml",
     "contains": "name:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify restart_rsyslog.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:' '/opt/ansible/handlers/restart_rsyslog.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

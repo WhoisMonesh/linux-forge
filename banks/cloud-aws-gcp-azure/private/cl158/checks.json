@@ -31,5 +31,14 @@
     "path": "/opt/cloud/gcp/iam/jet.yaml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify jet.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'serviceAccount:jet@prod\\-proj\\.iam\\.gserviceaccount\\.com' '/opt/cloud/gcp/iam/jet.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

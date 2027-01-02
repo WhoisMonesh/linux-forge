@@ -31,5 +31,14 @@
     "path": "/opt/cloud/aws/iam/beacon.json",
     "contains": "{",
     "minLines": 6
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify beacon.json passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'arn:aws:s3:::beacon\\-bucket/\\*' '/opt/cloud/aws/iam/beacon.json'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

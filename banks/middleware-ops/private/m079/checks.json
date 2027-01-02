@@ -32,5 +32,14 @@
     "path": "/etc/systemd/journald.conf.d/size.conf",
     "contains": " ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify size.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\ ' '/etc/systemd/journald.conf.d/size.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

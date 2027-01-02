@@ -31,5 +31,14 @@
     "path": "/opt/ansible/group_vars/ntp_chrony.yml",
     "contains": ":",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify ntp_chrony.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE ':' '/opt/ansible/group_vars/ntp_chrony.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

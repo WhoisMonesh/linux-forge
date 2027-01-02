@@ -31,5 +31,14 @@
     "path": "/opt/sre/slos/search-latency-p99.md",
     "contains": "# ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify search-latency-p99.md passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '300ms' '/opt/sre/slos/search-latency-p99.md'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

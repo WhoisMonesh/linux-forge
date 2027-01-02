@@ -28,7 +28,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (acct)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -43,7 +43,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (adm)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -58,7 +58,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (alert)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -73,7 +73,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (api)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -88,7 +88,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (app)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -103,7 +103,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (arch)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -118,7 +118,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (auth)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -133,7 +133,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (auto)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -148,7 +148,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (bak)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -163,7 +163,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (batch)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -178,7 +178,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (bill)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -193,7 +193,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (blob)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -208,7 +208,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (boot)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -223,7 +223,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (bus)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -238,7 +238,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (cache)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -253,7 +253,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (calc)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -268,7 +268,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (cart)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -283,7 +283,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (cdn)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -298,7 +298,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (cert)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -313,7 +313,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (chat)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -328,7 +328,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (ci)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -343,7 +343,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (cli)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -358,7 +358,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (cms)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -373,7 +373,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (core)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -388,7 +388,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (crm)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -403,7 +403,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (cron)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -418,7 +418,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (data)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -433,7 +433,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (db)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -448,7 +448,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (dns)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -463,7 +463,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (docs)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -478,7 +478,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (edge)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -493,7 +493,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (etl)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -508,7 +508,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (evt)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -523,7 +523,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (exp)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -538,7 +538,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (fed)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -553,7 +553,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (file)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -568,7 +568,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (fin)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -583,7 +583,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (flag)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -598,7 +598,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (flow)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -613,7 +613,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (form)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -628,7 +628,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (fw)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -643,7 +643,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (geo)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -658,7 +658,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (git)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -673,7 +673,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (gql)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -688,7 +688,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (grpc)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -703,7 +703,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (gw)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -718,7 +718,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (ha)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -733,7 +733,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (hook)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -748,7 +748,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (hr)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -763,7 +763,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (iam)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -778,7 +778,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (idx)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -793,7 +793,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (img)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -808,7 +808,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (ing)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -823,7 +823,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (inv)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -838,7 +838,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (job)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -853,7 +853,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (key)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -868,7 +868,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (kiosk)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -883,7 +883,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (log)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -898,7 +898,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (mail)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -913,7 +913,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (map)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -928,7 +928,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (mesh)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -943,7 +943,7 @@
       "title": "Fix CrashLoopBackOff Bad Command (meta)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -958,7 +958,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (acct)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -973,7 +973,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (adm)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -988,7 +988,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (alert)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1003,7 +1003,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (api)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1018,7 +1018,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (app)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1033,7 +1033,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (arch)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1048,7 +1048,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (auth)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1063,7 +1063,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (auto)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1078,7 +1078,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (bak)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1093,7 +1093,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (batch)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1108,7 +1108,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (bill)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1123,7 +1123,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (blob)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1138,7 +1138,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (boot)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1153,7 +1153,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (bus)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1168,7 +1168,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (cache)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1183,7 +1183,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (calc)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1198,7 +1198,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (cart)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1213,7 +1213,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (cdn)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1228,7 +1228,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (cert)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1243,7 +1243,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (chat)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1258,7 +1258,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (ci)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1273,7 +1273,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (cli)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1288,7 +1288,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (cms)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1303,7 +1303,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (core)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1318,7 +1318,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (crm)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1333,7 +1333,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (cron)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1348,7 +1348,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (data)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1363,7 +1363,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (db)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1378,7 +1378,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (dns)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1393,7 +1393,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (docs)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1408,7 +1408,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (edge)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1423,7 +1423,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (etl)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1438,7 +1438,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (evt)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1453,7 +1453,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (exp)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1468,7 +1468,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (fed)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1483,7 +1483,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (file)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1498,7 +1498,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (fin)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1513,7 +1513,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (flag)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1528,7 +1528,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (flow)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1543,7 +1543,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (form)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1558,7 +1558,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (fw)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1573,7 +1573,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (geo)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1588,7 +1588,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (git)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1603,7 +1603,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (gql)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1618,7 +1618,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (grpc)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1633,7 +1633,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (gw)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1648,7 +1648,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (ha)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1663,7 +1663,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (hook)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1678,7 +1678,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (hr)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1693,7 +1693,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (iam)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1708,7 +1708,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (idx)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1723,7 +1723,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (img)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1738,7 +1738,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (ing)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1753,7 +1753,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (inv)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1768,7 +1768,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (job)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1783,7 +1783,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (key)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1798,7 +1798,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (kiosk)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1813,7 +1813,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (log)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1828,7 +1828,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (mail)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1843,7 +1843,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (map)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1858,7 +1858,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (mesh)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1873,7 +1873,7 @@
       "title": "Fix ImagePullBackOff Typo Tag (meta)",
       "domain": "Workload Break/Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1888,7 +1888,7 @@
       "title": "Fix OOMKilled Low Memory Limit (acct)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1903,7 +1903,7 @@
       "title": "Fix OOMKilled Low Memory Limit (adm)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1918,7 +1918,7 @@
       "title": "Fix OOMKilled Low Memory Limit (alert)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1933,7 +1933,7 @@
       "title": "Fix OOMKilled Low Memory Limit (api)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1948,7 +1948,7 @@
       "title": "Fix OOMKilled Low Memory Limit (app)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1963,7 +1963,7 @@
       "title": "Fix OOMKilled Low Memory Limit (arch)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1978,7 +1978,7 @@
       "title": "Fix OOMKilled Low Memory Limit (auth)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -1993,7 +1993,7 @@
       "title": "Fix OOMKilled Low Memory Limit (auto)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2008,7 +2008,7 @@
       "title": "Fix OOMKilled Low Memory Limit (bak)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2023,7 +2023,7 @@
       "title": "Fix OOMKilled Low Memory Limit (batch)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2038,7 +2038,7 @@
       "title": "Fix OOMKilled Low Memory Limit (bill)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2053,7 +2053,7 @@
       "title": "Fix OOMKilled Low Memory Limit (blob)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2068,7 +2068,7 @@
       "title": "Fix OOMKilled Low Memory Limit (boot)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2083,7 +2083,7 @@
       "title": "Fix OOMKilled Low Memory Limit (bus)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2098,7 +2098,7 @@
       "title": "Fix OOMKilled Low Memory Limit (cache)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2113,7 +2113,7 @@
       "title": "Fix OOMKilled Low Memory Limit (calc)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2128,7 +2128,7 @@
       "title": "Fix OOMKilled Low Memory Limit (cart)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2143,7 +2143,7 @@
       "title": "Fix OOMKilled Low Memory Limit (cdn)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2158,7 +2158,7 @@
       "title": "Fix OOMKilled Low Memory Limit (cert)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2173,7 +2173,7 @@
       "title": "Fix OOMKilled Low Memory Limit (chat)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2188,7 +2188,7 @@
       "title": "Fix OOMKilled Low Memory Limit (ci)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2203,7 +2203,7 @@
       "title": "Fix OOMKilled Low Memory Limit (cli)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2218,7 +2218,7 @@
       "title": "Fix OOMKilled Low Memory Limit (cms)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2233,7 +2233,7 @@
       "title": "Fix OOMKilled Low Memory Limit (core)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2248,7 +2248,7 @@
       "title": "Fix OOMKilled Low Memory Limit (crm)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2263,7 +2263,7 @@
       "title": "Fix OOMKilled Low Memory Limit (cron)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2278,7 +2278,7 @@
       "title": "Fix OOMKilled Low Memory Limit (data)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2293,7 +2293,7 @@
       "title": "Fix OOMKilled Low Memory Limit (db)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2308,7 +2308,7 @@
       "title": "Fix OOMKilled Low Memory Limit (dns)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2323,7 +2323,7 @@
       "title": "Fix OOMKilled Low Memory Limit (docs)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2338,7 +2338,7 @@
       "title": "Fix OOMKilled Low Memory Limit (edge)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2353,7 +2353,7 @@
       "title": "Fix OOMKilled Low Memory Limit (etl)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2368,7 +2368,7 @@
       "title": "Fix OOMKilled Low Memory Limit (evt)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2383,7 +2383,7 @@
       "title": "Fix OOMKilled Low Memory Limit (exp)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2398,7 +2398,7 @@
       "title": "Fix OOMKilled Low Memory Limit (fed)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2413,7 +2413,7 @@
       "title": "Fix OOMKilled Low Memory Limit (file)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2428,7 +2428,7 @@
       "title": "Fix OOMKilled Low Memory Limit (fin)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2443,7 +2443,7 @@
       "title": "Fix OOMKilled Low Memory Limit (flag)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2458,7 +2458,7 @@
       "title": "Fix OOMKilled Low Memory Limit (flow)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2473,7 +2473,7 @@
       "title": "Fix OOMKilled Low Memory Limit (form)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2488,7 +2488,7 @@
       "title": "Fix OOMKilled Low Memory Limit (fw)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2503,7 +2503,7 @@
       "title": "Fix OOMKilled Low Memory Limit (geo)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2518,7 +2518,7 @@
       "title": "Fix OOMKilled Low Memory Limit (git)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2533,7 +2533,7 @@
       "title": "Fix OOMKilled Low Memory Limit (gql)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2548,7 +2548,7 @@
       "title": "Fix OOMKilled Low Memory Limit (grpc)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2563,7 +2563,7 @@
       "title": "Fix OOMKilled Low Memory Limit (gw)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2578,7 +2578,7 @@
       "title": "Fix OOMKilled Low Memory Limit (ha)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2593,7 +2593,7 @@
       "title": "Fix OOMKilled Low Memory Limit (hook)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2608,7 +2608,7 @@
       "title": "Fix OOMKilled Low Memory Limit (hr)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2623,7 +2623,7 @@
       "title": "Fix OOMKilled Low Memory Limit (iam)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2638,7 +2638,7 @@
       "title": "Fix OOMKilled Low Memory Limit (idx)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2653,7 +2653,7 @@
       "title": "Fix OOMKilled Low Memory Limit (img)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2668,7 +2668,7 @@
       "title": "Fix OOMKilled Low Memory Limit (ing)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2683,7 +2683,7 @@
       "title": "Fix OOMKilled Low Memory Limit (inv)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2698,7 +2698,7 @@
       "title": "Fix OOMKilled Low Memory Limit (job)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2713,7 +2713,7 @@
       "title": "Fix OOMKilled Low Memory Limit (key)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2728,7 +2728,7 @@
       "title": "Fix OOMKilled Low Memory Limit (kiosk)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2743,7 +2743,7 @@
       "title": "Fix OOMKilled Low Memory Limit (log)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2758,7 +2758,7 @@
       "title": "Fix OOMKilled Low Memory Limit (mail)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2773,7 +2773,7 @@
       "title": "Fix OOMKilled Low Memory Limit (map)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2788,7 +2788,7 @@
       "title": "Fix OOMKilled Low Memory Limit (mesh)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2803,7 +2803,7 @@
       "title": "Fix OOMKilled Low Memory Limit (meta)",
       "domain": "Resource & Probe Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2818,7 +2818,7 @@
       "title": "Fix Service Selector Mismatch (acct)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2833,7 +2833,7 @@
       "title": "Fix Service Selector Mismatch (adm)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2848,7 +2848,7 @@
       "title": "Fix Service Selector Mismatch (alert)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2863,7 +2863,7 @@
       "title": "Fix Service Selector Mismatch (api)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2878,7 +2878,7 @@
       "title": "Fix Service Selector Mismatch (app)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2893,7 +2893,7 @@
       "title": "Fix Service Selector Mismatch (arch)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2908,7 +2908,7 @@
       "title": "Fix Service Selector Mismatch (auth)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2923,7 +2923,7 @@
       "title": "Fix Service Selector Mismatch (auto)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2938,7 +2938,7 @@
       "title": "Fix Service Selector Mismatch (bak)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2953,7 +2953,7 @@
       "title": "Fix Service Selector Mismatch (batch)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2968,7 +2968,7 @@
       "title": "Fix Service Selector Mismatch (bill)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2983,7 +2983,7 @@
       "title": "Fix Service Selector Mismatch (blob)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -2998,7 +2998,7 @@
       "title": "Fix Service Selector Mismatch (boot)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3013,7 +3013,7 @@
       "title": "Fix Service Selector Mismatch (bus)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3028,7 +3028,7 @@
       "title": "Fix Service Selector Mismatch (cache)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3043,7 +3043,7 @@
       "title": "Fix Service Selector Mismatch (calc)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3058,7 +3058,7 @@
       "title": "Fix Service Selector Mismatch (cart)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3073,7 +3073,7 @@
       "title": "Fix Service Selector Mismatch (cdn)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3088,7 +3088,7 @@
       "title": "Fix Service Selector Mismatch (cert)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3103,7 +3103,7 @@
       "title": "Fix Service Selector Mismatch (chat)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3118,7 +3118,7 @@
       "title": "Fix Service Selector Mismatch (ci)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3133,7 +3133,7 @@
       "title": "Fix Service Selector Mismatch (cli)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3148,7 +3148,7 @@
       "title": "Fix Service Selector Mismatch (cms)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3163,7 +3163,7 @@
       "title": "Fix Service Selector Mismatch (core)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3178,7 +3178,7 @@
       "title": "Fix Service Selector Mismatch (crm)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3193,7 +3193,7 @@
       "title": "Fix Service Selector Mismatch (cron)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3208,7 +3208,7 @@
       "title": "Fix Service Selector Mismatch (data)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3223,7 +3223,7 @@
       "title": "Fix Service Selector Mismatch (db)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3238,7 +3238,7 @@
       "title": "Fix Service Selector Mismatch (dns)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3253,7 +3253,7 @@
       "title": "Fix Service Selector Mismatch (docs)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3268,7 +3268,7 @@
       "title": "Fix Service Selector Mismatch (edge)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3283,7 +3283,7 @@
       "title": "Fix Service Selector Mismatch (etl)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3298,7 +3298,7 @@
       "title": "Fix Service Selector Mismatch (evt)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3313,7 +3313,7 @@
       "title": "Fix Service Selector Mismatch (exp)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3328,7 +3328,7 @@
       "title": "Fix Service Selector Mismatch (fed)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3343,7 +3343,7 @@
       "title": "Fix Service Selector Mismatch (file)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3358,7 +3358,7 @@
       "title": "Fix Service Selector Mismatch (fin)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3373,7 +3373,7 @@
       "title": "Fix Service Selector Mismatch (flag)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3388,7 +3388,7 @@
       "title": "Fix Service Selector Mismatch (flow)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3403,7 +3403,7 @@
       "title": "Fix Service Selector Mismatch (form)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3418,7 +3418,7 @@
       "title": "Fix Service Selector Mismatch (fw)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3433,7 +3433,7 @@
       "title": "Fix Service Selector Mismatch (geo)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3448,7 +3448,7 @@
       "title": "Fix Service Selector Mismatch (git)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3463,7 +3463,7 @@
       "title": "Fix Service Selector Mismatch (gql)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3478,7 +3478,7 @@
       "title": "Fix Service Selector Mismatch (grpc)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3493,7 +3493,7 @@
       "title": "Fix Service Selector Mismatch (gw)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3508,7 +3508,7 @@
       "title": "Fix Service Selector Mismatch (ha)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3523,7 +3523,7 @@
       "title": "Fix Service Selector Mismatch (hook)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3538,7 +3538,7 @@
       "title": "Fix Service Selector Mismatch (hr)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3553,7 +3553,7 @@
       "title": "Fix Service Selector Mismatch (iam)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3568,7 +3568,7 @@
       "title": "Fix Service Selector Mismatch (idx)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3583,7 +3583,7 @@
       "title": "Fix Service Selector Mismatch (img)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3598,7 +3598,7 @@
       "title": "Fix Service Selector Mismatch (ing)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3613,7 +3613,7 @@
       "title": "Fix Service Selector Mismatch (inv)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3628,7 +3628,7 @@
       "title": "Fix Service Selector Mismatch (job)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3643,7 +3643,7 @@
       "title": "Fix Service Selector Mismatch (key)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3658,7 +3658,7 @@
       "title": "Fix Service Selector Mismatch (kiosk)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3673,7 +3673,7 @@
       "title": "Fix Service Selector Mismatch (log)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3688,7 +3688,7 @@
       "title": "Fix Service Selector Mismatch (mail)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3703,7 +3703,7 @@
       "title": "Fix Service Selector Mismatch (map)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3718,7 +3718,7 @@
       "title": "Fix Service Selector Mismatch (mesh)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3733,7 +3733,7 @@
       "title": "Fix Service Selector Mismatch (meta)",
       "domain": "Networking & Service Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3748,7 +3748,7 @@
       "title": "Fix Privileged Container Security Risk (acct)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3763,7 +3763,7 @@
       "title": "Fix Privileged Container Security Risk (adm)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3778,7 +3778,7 @@
       "title": "Fix Privileged Container Security Risk (alert)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3793,7 +3793,7 @@
       "title": "Fix Privileged Container Security Risk (api)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3808,7 +3808,7 @@
       "title": "Fix Privileged Container Security Risk (app)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3823,7 +3823,7 @@
       "title": "Fix Privileged Container Security Risk (arch)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3838,7 +3838,7 @@
       "title": "Fix Privileged Container Security Risk (auth)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3853,7 +3853,7 @@
       "title": "Fix Privileged Container Security Risk (auto)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3868,7 +3868,7 @@
       "title": "Fix Privileged Container Security Risk (bak)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3883,7 +3883,7 @@
       "title": "Fix Privileged Container Security Risk (batch)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3898,7 +3898,7 @@
       "title": "Fix Privileged Container Security Risk (bill)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3913,7 +3913,7 @@
       "title": "Fix Privileged Container Security Risk (blob)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3928,7 +3928,7 @@
       "title": "Fix Privileged Container Security Risk (boot)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3943,7 +3943,7 @@
       "title": "Fix Privileged Container Security Risk (bus)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3958,7 +3958,7 @@
       "title": "Fix Privileged Container Security Risk (cache)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3973,7 +3973,7 @@
       "title": "Fix Privileged Container Security Risk (calc)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -3988,7 +3988,7 @@
       "title": "Fix Privileged Container Security Risk (cart)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4003,7 +4003,7 @@
       "title": "Fix Privileged Container Security Risk (cdn)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4018,7 +4018,7 @@
       "title": "Fix Privileged Container Security Risk (cert)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4033,7 +4033,7 @@
       "title": "Fix Privileged Container Security Risk (chat)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4048,7 +4048,7 @@
       "title": "Fix Privileged Container Security Risk (ci)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4063,7 +4063,7 @@
       "title": "Fix Privileged Container Security Risk (cli)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4078,7 +4078,7 @@
       "title": "Fix Privileged Container Security Risk (cms)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4093,7 +4093,7 @@
       "title": "Fix Privileged Container Security Risk (core)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4108,7 +4108,7 @@
       "title": "Fix Privileged Container Security Risk (crm)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4123,7 +4123,7 @@
       "title": "Fix Privileged Container Security Risk (cron)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4138,7 +4138,7 @@
       "title": "Fix Privileged Container Security Risk (data)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4153,7 +4153,7 @@
       "title": "Fix Privileged Container Security Risk (db)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4168,7 +4168,7 @@
       "title": "Fix Privileged Container Security Risk (dns)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4183,7 +4183,7 @@
       "title": "Fix Privileged Container Security Risk (docs)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4198,7 +4198,7 @@
       "title": "Fix Privileged Container Security Risk (edge)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4213,7 +4213,7 @@
       "title": "Fix Privileged Container Security Risk (etl)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4228,7 +4228,7 @@
       "title": "Fix Privileged Container Security Risk (evt)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4243,7 +4243,7 @@
       "title": "Fix Privileged Container Security Risk (exp)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4258,7 +4258,7 @@
       "title": "Fix Privileged Container Security Risk (fed)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4273,7 +4273,7 @@
       "title": "Fix Privileged Container Security Risk (file)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4288,7 +4288,7 @@
       "title": "Fix Privileged Container Security Risk (fin)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4303,7 +4303,7 @@
       "title": "Fix Privileged Container Security Risk (flag)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4318,7 +4318,7 @@
       "title": "Fix Privileged Container Security Risk (flow)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4333,7 +4333,7 @@
       "title": "Fix Privileged Container Security Risk (form)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4348,7 +4348,7 @@
       "title": "Fix Privileged Container Security Risk (fw)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4363,7 +4363,7 @@
       "title": "Fix Privileged Container Security Risk (geo)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4378,7 +4378,7 @@
       "title": "Fix Privileged Container Security Risk (git)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4393,7 +4393,7 @@
       "title": "Fix Privileged Container Security Risk (gql)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4408,7 +4408,7 @@
       "title": "Fix Privileged Container Security Risk (grpc)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4423,7 +4423,7 @@
       "title": "Fix Privileged Container Security Risk (gw)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4438,7 +4438,7 @@
       "title": "Fix Privileged Container Security Risk (ha)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4453,7 +4453,7 @@
       "title": "Fix Privileged Container Security Risk (hook)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4468,7 +4468,7 @@
       "title": "Fix Privileged Container Security Risk (hr)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4483,7 +4483,7 @@
       "title": "Fix Privileged Container Security Risk (iam)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4498,7 +4498,7 @@
       "title": "Fix Privileged Container Security Risk (idx)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4513,7 +4513,7 @@
       "title": "Fix Privileged Container Security Risk (img)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4528,7 +4528,7 @@
       "title": "Fix Privileged Container Security Risk (ing)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4543,7 +4543,7 @@
       "title": "Fix Privileged Container Security Risk (inv)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4558,7 +4558,7 @@
       "title": "Fix Privileged Container Security Risk (job)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4573,7 +4573,7 @@
       "title": "Fix Privileged Container Security Risk (key)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4588,7 +4588,7 @@
       "title": "Fix Privileged Container Security Risk (kiosk)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4603,7 +4603,7 @@
       "title": "Fix Privileged Container Security Risk (log)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4618,7 +4618,7 @@
       "title": "Fix Privileged Container Security Risk (mail)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4633,7 +4633,7 @@
       "title": "Fix Privileged Container Security Risk (map)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4648,7 +4648,7 @@
       "title": "Fix Privileged Container Security Risk (mesh)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {
@@ -4663,7 +4663,7 @@
       "title": "Fix Privileged Container Security Risk (meta)",
       "domain": "Security & RBAC Fix",
       "difficulty": "core",
-      "weight": 8,
+      "weight": 10,
       "targetSeconds": 240,
       "docs": [
         {

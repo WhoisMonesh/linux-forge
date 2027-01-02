@@ -28,7 +28,7 @@
       "title": "PostgreSQL Tuning: accounts (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -84,7 +84,7 @@
       "title": "PostgreSQL Tuning: admin (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -140,7 +140,7 @@
       "title": "PostgreSQL Tuning: analytics (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -196,7 +196,7 @@
       "title": "PostgreSQL Tuning: api (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -252,7 +252,7 @@
       "title": "PostgreSQL Tuning: assets (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -308,7 +308,7 @@
       "title": "PostgreSQL Tuning: audit (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -364,7 +364,7 @@
       "title": "PostgreSQL Tuning: auth (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -420,7 +420,7 @@
       "title": "PostgreSQL Tuning: billing (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -476,7 +476,7 @@
       "title": "PostgreSQL Tuning: blog (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -532,7 +532,7 @@
       "title": "PostgreSQL Tuning: booking (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -588,7 +588,7 @@
       "title": "PostgreSQL Tuning: cart (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -637,7 +637,7 @@
       "title": "PostgreSQL Tuning: catalog (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -686,7 +686,7 @@
       "title": "PostgreSQL Tuning: cdn (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -735,7 +735,7 @@
       "title": "PostgreSQL Tuning: chat (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -784,7 +784,7 @@
       "title": "PostgreSQL Tuning: checkout (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -833,7 +833,7 @@
       "title": "PostgreSQL Tuning: cms (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -882,7 +882,7 @@
       "title": "PostgreSQL Tuning: config (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -931,7 +931,7 @@
       "title": "PostgreSQL Tuning: crm (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -980,7 +980,7 @@
       "title": "PostgreSQL Tuning: dashboard (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1029,7 +1029,7 @@
       "title": "PostgreSQL Tuning: data (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1078,7 +1078,7 @@
       "title": "PostgreSQL Tuning: docs (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1127,7 +1127,7 @@
       "title": "PostgreSQL Tuning: downloads (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1176,7 +1176,7 @@
       "title": "PostgreSQL Tuning: email (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1225,7 +1225,7 @@
       "title": "PostgreSQL Tuning: erp (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1274,7 +1274,7 @@
       "title": "PostgreSQL Tuning: events (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1323,7 +1323,7 @@
       "title": "PostgreSQL Tuning: export (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1372,7 +1372,7 @@
       "title": "PostgreSQL Tuning: feed (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1421,7 +1421,7 @@
       "title": "PostgreSQL Tuning: files (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1470,7 +1470,7 @@
       "title": "PostgreSQL Tuning: finance (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1519,7 +1519,7 @@
       "title": "PostgreSQL Tuning: flags (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1568,7 +1568,7 @@
       "title": "PostgreSQL Tuning: forms (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1617,7 +1617,7 @@
       "title": "PostgreSQL Tuning: forum (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1666,7 +1666,7 @@
       "title": "PostgreSQL Tuning: fraud (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1715,7 +1715,7 @@
       "title": "PostgreSQL Tuning: gateway (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1764,7 +1764,7 @@
       "title": "PostgreSQL Tuning: geo (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1813,7 +1813,7 @@
       "title": "PostgreSQL Tuning: graphql (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1862,7 +1862,7 @@
       "title": "PostgreSQL Tuning: grpc (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1911,7 +1911,7 @@
       "title": "PostgreSQL Tuning: helpdesk (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -1960,7 +1960,7 @@
       "title": "PostgreSQL Tuning: hr (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2009,7 +2009,7 @@
       "title": "PostgreSQL Tuning: identity (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2058,7 +2058,7 @@
       "title": "PostgreSQL Tuning: images (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2107,7 +2107,7 @@
       "title": "PostgreSQL Tuning: ingest (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2156,7 +2156,7 @@
       "title": "PostgreSQL Tuning: inventory (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2205,7 +2205,7 @@
       "title": "PostgreSQL Tuning: invoice (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2254,7 +2254,7 @@
       "title": "PostgreSQL Tuning: jobs (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2303,7 +2303,7 @@
       "title": "PostgreSQL Tuning: kiosk (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2352,7 +2352,7 @@
       "title": "PostgreSQL Tuning: ledger (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2401,7 +2401,7 @@
       "title": "PostgreSQL Tuning: legal (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2450,7 +2450,7 @@
       "title": "PostgreSQL Tuning: links (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2499,7 +2499,7 @@
       "title": "PostgreSQL Tuning: loyalty (postgres)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2548,7 +2548,7 @@
       "title": "MySQL/MariaDB Tuning: accounts (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2597,7 +2597,7 @@
       "title": "MySQL/MariaDB Tuning: admin (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2646,7 +2646,7 @@
       "title": "MySQL/MariaDB Tuning: analytics (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2695,7 +2695,7 @@
       "title": "MySQL/MariaDB Tuning: api (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2744,7 +2744,7 @@
       "title": "MySQL/MariaDB Tuning: assets (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2793,7 +2793,7 @@
       "title": "MySQL/MariaDB Tuning: audit (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2842,7 +2842,7 @@
       "title": "MySQL/MariaDB Tuning: auth (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2891,7 +2891,7 @@
       "title": "MySQL/MariaDB Tuning: billing (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2940,7 +2940,7 @@
       "title": "MySQL/MariaDB Tuning: blog (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -2989,7 +2989,7 @@
       "title": "MySQL/MariaDB Tuning: booking (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3038,7 +3038,7 @@
       "title": "MySQL/MariaDB Tuning: cart (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3053,7 +3053,7 @@
       "title": "MySQL/MariaDB Tuning: catalog (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3068,7 +3068,7 @@
       "title": "MySQL/MariaDB Tuning: cdn (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3083,7 +3083,7 @@
       "title": "MySQL/MariaDB Tuning: chat (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3098,7 +3098,7 @@
       "title": "MySQL/MariaDB Tuning: checkout (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3113,7 +3113,7 @@
       "title": "MySQL/MariaDB Tuning: cms (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3128,7 +3128,7 @@
       "title": "MySQL/MariaDB Tuning: config (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3143,7 +3143,7 @@
       "title": "MySQL/MariaDB Tuning: crm (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3158,7 +3158,7 @@
       "title": "MySQL/MariaDB Tuning: dashboard (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3173,7 +3173,7 @@
       "title": "MySQL/MariaDB Tuning: data (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3188,7 +3188,7 @@
       "title": "MySQL/MariaDB Tuning: docs (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3203,7 +3203,7 @@
       "title": "MySQL/MariaDB Tuning: downloads (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3218,7 +3218,7 @@
       "title": "MySQL/MariaDB Tuning: email (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3233,7 +3233,7 @@
       "title": "MySQL/MariaDB Tuning: erp (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3248,7 +3248,7 @@
       "title": "MySQL/MariaDB Tuning: events (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3263,7 +3263,7 @@
       "title": "MySQL/MariaDB Tuning: export (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3278,7 +3278,7 @@
       "title": "MySQL/MariaDB Tuning: feed (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3293,7 +3293,7 @@
       "title": "MySQL/MariaDB Tuning: files (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3308,7 +3308,7 @@
       "title": "MySQL/MariaDB Tuning: finance (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3323,7 +3323,7 @@
       "title": "MySQL/MariaDB Tuning: flags (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3338,7 +3338,7 @@
       "title": "MySQL/MariaDB Tuning: forms (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3353,7 +3353,7 @@
       "title": "MySQL/MariaDB Tuning: forum (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3368,7 +3368,7 @@
       "title": "MySQL/MariaDB Tuning: fraud (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3383,7 +3383,7 @@
       "title": "MySQL/MariaDB Tuning: gateway (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3398,7 +3398,7 @@
       "title": "MySQL/MariaDB Tuning: geo (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3413,7 +3413,7 @@
       "title": "MySQL/MariaDB Tuning: graphql (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3428,7 +3428,7 @@
       "title": "MySQL/MariaDB Tuning: grpc (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3443,7 +3443,7 @@
       "title": "MySQL/MariaDB Tuning: helpdesk (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3458,7 +3458,7 @@
       "title": "MySQL/MariaDB Tuning: hr (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3473,7 +3473,7 @@
       "title": "MySQL/MariaDB Tuning: identity (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3488,7 +3488,7 @@
       "title": "MySQL/MariaDB Tuning: images (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3503,7 +3503,7 @@
       "title": "MySQL/MariaDB Tuning: ingest (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3518,7 +3518,7 @@
       "title": "MySQL/MariaDB Tuning: inventory (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3533,7 +3533,7 @@
       "title": "MySQL/MariaDB Tuning: invoice (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3548,7 +3548,7 @@
       "title": "MySQL/MariaDB Tuning: jobs (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3563,7 +3563,7 @@
       "title": "MySQL/MariaDB Tuning: kiosk (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3578,7 +3578,7 @@
       "title": "MySQL/MariaDB Tuning: ledger (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3593,7 +3593,7 @@
       "title": "MySQL/MariaDB Tuning: legal (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3608,7 +3608,7 @@
       "title": "MySQL/MariaDB Tuning: links (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3623,7 +3623,7 @@
       "title": "MySQL/MariaDB Tuning: loyalty (mysql)",
       "domain": "PostgreSQL & MySQL",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3638,7 +3638,7 @@
       "title": "Redis Hardening: accounts (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3653,7 +3653,7 @@
       "title": "Redis Hardening: admin (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3668,7 +3668,7 @@
       "title": "Redis Hardening: analytics (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3683,7 +3683,7 @@
       "title": "Redis Hardening: api (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3698,7 +3698,7 @@
       "title": "Redis Hardening: assets (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3713,7 +3713,7 @@
       "title": "Redis Hardening: audit (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3728,7 +3728,7 @@
       "title": "Redis Hardening: auth (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3743,7 +3743,7 @@
       "title": "Redis Hardening: billing (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3758,7 +3758,7 @@
       "title": "Redis Hardening: blog (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3773,7 +3773,7 @@
       "title": "Redis Hardening: booking (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3788,7 +3788,7 @@
       "title": "Redis Hardening: cart (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3803,7 +3803,7 @@
       "title": "Redis Hardening: catalog (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3818,7 +3818,7 @@
       "title": "Redis Hardening: cdn (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3833,7 +3833,7 @@
       "title": "Redis Hardening: chat (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3848,7 +3848,7 @@
       "title": "Redis Hardening: checkout (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3863,7 +3863,7 @@
       "title": "Redis Hardening: cms (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3878,7 +3878,7 @@
       "title": "Redis Hardening: config (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3893,7 +3893,7 @@
       "title": "Redis Hardening: crm (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3908,7 +3908,7 @@
       "title": "Redis Hardening: dashboard (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3923,7 +3923,7 @@
       "title": "Redis Hardening: data (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3938,7 +3938,7 @@
       "title": "Redis Hardening: docs (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3953,7 +3953,7 @@
       "title": "Redis Hardening: downloads (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3968,7 +3968,7 @@
       "title": "Redis Hardening: email (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3983,7 +3983,7 @@
       "title": "Redis Hardening: erp (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -3998,7 +3998,7 @@
       "title": "Redis Hardening: events (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4013,7 +4013,7 @@
       "title": "Redis Hardening: export (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4028,7 +4028,7 @@
       "title": "Redis Hardening: feed (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4043,7 +4043,7 @@
       "title": "Redis Hardening: files (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4058,7 +4058,7 @@
       "title": "Redis Hardening: finance (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4073,7 +4073,7 @@
       "title": "Redis Hardening: flags (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4088,7 +4088,7 @@
       "title": "Redis Hardening: forms (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4103,7 +4103,7 @@
       "title": "Redis Hardening: forum (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4118,7 +4118,7 @@
       "title": "Redis Hardening: fraud (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4133,7 +4133,7 @@
       "title": "Redis Hardening: gateway (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4148,7 +4148,7 @@
       "title": "Redis Hardening: geo (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4163,7 +4163,7 @@
       "title": "Redis Hardening: graphql (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4178,7 +4178,7 @@
       "title": "Redis Hardening: grpc (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4193,7 +4193,7 @@
       "title": "Redis Hardening: helpdesk (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4208,7 +4208,7 @@
       "title": "Redis Hardening: hr (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4223,7 +4223,7 @@
       "title": "Redis Hardening: identity (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4238,7 +4238,7 @@
       "title": "Redis Hardening: images (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4253,7 +4253,7 @@
       "title": "Redis Hardening: ingest (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4268,7 +4268,7 @@
       "title": "Redis Hardening: inventory (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4283,7 +4283,7 @@
       "title": "Redis Hardening: invoice (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4298,7 +4298,7 @@
       "title": "Redis Hardening: jobs (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4313,7 +4313,7 @@
       "title": "Redis Hardening: kiosk (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4328,7 +4328,7 @@
       "title": "Redis Hardening: ledger (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4343,7 +4343,7 @@
       "title": "Redis Hardening: legal (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4358,7 +4358,7 @@
       "title": "Redis Hardening: links (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4373,7 +4373,7 @@
       "title": "Redis Hardening: loyalty (redis)",
       "domain": "Redis & Caching",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4388,7 +4388,7 @@
       "title": "RabbitMQ Config: accounts (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4403,7 +4403,7 @@
       "title": "RabbitMQ Config: admin (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4418,7 +4418,7 @@
       "title": "RabbitMQ Config: analytics (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4433,7 +4433,7 @@
       "title": "RabbitMQ Config: api (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4448,7 +4448,7 @@
       "title": "RabbitMQ Config: assets (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4463,7 +4463,7 @@
       "title": "RabbitMQ Config: audit (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4478,7 +4478,7 @@
       "title": "RabbitMQ Config: auth (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4493,7 +4493,7 @@
       "title": "RabbitMQ Config: billing (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4508,7 +4508,7 @@
       "title": "RabbitMQ Config: blog (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4523,7 +4523,7 @@
       "title": "RabbitMQ Config: booking (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4538,7 +4538,7 @@
       "title": "RabbitMQ Config: cart (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4553,7 +4553,7 @@
       "title": "RabbitMQ Config: catalog (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4568,7 +4568,7 @@
       "title": "RabbitMQ Config: cdn (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4583,7 +4583,7 @@
       "title": "RabbitMQ Config: chat (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4598,7 +4598,7 @@
       "title": "RabbitMQ Config: checkout (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4613,7 +4613,7 @@
       "title": "RabbitMQ Config: cms (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4628,7 +4628,7 @@
       "title": "RabbitMQ Config: config (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4643,7 +4643,7 @@
       "title": "RabbitMQ Config: crm (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4658,7 +4658,7 @@
       "title": "RabbitMQ Config: dashboard (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4673,7 +4673,7 @@
       "title": "RabbitMQ Config: data (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4688,7 +4688,7 @@
       "title": "RabbitMQ Config: docs (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4703,7 +4703,7 @@
       "title": "RabbitMQ Config: downloads (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4718,7 +4718,7 @@
       "title": "RabbitMQ Config: email (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4733,7 +4733,7 @@
       "title": "RabbitMQ Config: erp (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4748,7 +4748,7 @@
       "title": "RabbitMQ Config: events (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4763,7 +4763,7 @@
       "title": "RabbitMQ Config: export (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4778,7 +4778,7 @@
       "title": "RabbitMQ Config: feed (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4793,7 +4793,7 @@
       "title": "RabbitMQ Config: files (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4808,7 +4808,7 @@
       "title": "RabbitMQ Config: finance (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4823,7 +4823,7 @@
       "title": "RabbitMQ Config: flags (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4838,7 +4838,7 @@
       "title": "RabbitMQ Config: forms (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4853,7 +4853,7 @@
       "title": "RabbitMQ Config: forum (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4868,7 +4868,7 @@
       "title": "RabbitMQ Config: fraud (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4883,7 +4883,7 @@
       "title": "RabbitMQ Config: gateway (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4898,7 +4898,7 @@
       "title": "RabbitMQ Config: geo (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4913,7 +4913,7 @@
       "title": "RabbitMQ Config: graphql (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4928,7 +4928,7 @@
       "title": "RabbitMQ Config: grpc (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4943,7 +4943,7 @@
       "title": "RabbitMQ Config: helpdesk (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4958,7 +4958,7 @@
       "title": "RabbitMQ Config: hr (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4973,7 +4973,7 @@
       "title": "RabbitMQ Config: identity (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -4988,7 +4988,7 @@
       "title": "RabbitMQ Config: images (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5003,7 +5003,7 @@
       "title": "RabbitMQ Config: ingest (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5018,7 +5018,7 @@
       "title": "RabbitMQ Config: inventory (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5033,7 +5033,7 @@
       "title": "RabbitMQ Config: invoice (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5048,7 +5048,7 @@
       "title": "RabbitMQ Config: jobs (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5063,7 +5063,7 @@
       "title": "RabbitMQ Config: kiosk (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5078,7 +5078,7 @@
       "title": "RabbitMQ Config: ledger (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5093,7 +5093,7 @@
       "title": "RabbitMQ Config: legal (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5108,7 +5108,7 @@
       "title": "RabbitMQ Config: links (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5123,7 +5123,7 @@
       "title": "RabbitMQ Config: loyalty (rabbitmq)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5138,7 +5138,7 @@
       "title": "Kafka Broker Config: accounts (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5153,7 +5153,7 @@
       "title": "Kafka Broker Config: admin (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5168,7 +5168,7 @@
       "title": "Kafka Broker Config: analytics (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5183,7 +5183,7 @@
       "title": "Kafka Broker Config: api (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5198,7 +5198,7 @@
       "title": "Kafka Broker Config: assets (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5213,7 +5213,7 @@
       "title": "Kafka Broker Config: audit (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5228,7 +5228,7 @@
       "title": "Kafka Broker Config: auth (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5243,7 +5243,7 @@
       "title": "Kafka Broker Config: billing (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5258,7 +5258,7 @@
       "title": "Kafka Broker Config: blog (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5273,7 +5273,7 @@
       "title": "Kafka Broker Config: booking (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5288,7 +5288,7 @@
       "title": "Kafka Broker Config: cart (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5303,7 +5303,7 @@
       "title": "Kafka Broker Config: catalog (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5318,7 +5318,7 @@
       "title": "Kafka Broker Config: cdn (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5333,7 +5333,7 @@
       "title": "Kafka Broker Config: chat (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5348,7 +5348,7 @@
       "title": "Kafka Broker Config: checkout (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5363,7 +5363,7 @@
       "title": "Kafka Broker Config: cms (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5378,7 +5378,7 @@
       "title": "Kafka Broker Config: config (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5393,7 +5393,7 @@
       "title": "Kafka Broker Config: crm (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5408,7 +5408,7 @@
       "title": "Kafka Broker Config: dashboard (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5423,7 +5423,7 @@
       "title": "Kafka Broker Config: data (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5438,7 +5438,7 @@
       "title": "Kafka Broker Config: docs (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5453,7 +5453,7 @@
       "title": "Kafka Broker Config: downloads (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5468,7 +5468,7 @@
       "title": "Kafka Broker Config: email (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5483,7 +5483,7 @@
       "title": "Kafka Broker Config: erp (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5498,7 +5498,7 @@
       "title": "Kafka Broker Config: events (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5513,7 +5513,7 @@
       "title": "Kafka Broker Config: export (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5528,7 +5528,7 @@
       "title": "Kafka Broker Config: feed (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5543,7 +5543,7 @@
       "title": "Kafka Broker Config: files (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5558,7 +5558,7 @@
       "title": "Kafka Broker Config: finance (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5573,7 +5573,7 @@
       "title": "Kafka Broker Config: flags (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5588,7 +5588,7 @@
       "title": "Kafka Broker Config: forms (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5603,7 +5603,7 @@
       "title": "Kafka Broker Config: forum (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5618,7 +5618,7 @@
       "title": "Kafka Broker Config: fraud (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5633,7 +5633,7 @@
       "title": "Kafka Broker Config: gateway (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5648,7 +5648,7 @@
       "title": "Kafka Broker Config: geo (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5663,7 +5663,7 @@
       "title": "Kafka Broker Config: graphql (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5678,7 +5678,7 @@
       "title": "Kafka Broker Config: grpc (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5693,7 +5693,7 @@
       "title": "Kafka Broker Config: helpdesk (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5708,7 +5708,7 @@
       "title": "Kafka Broker Config: hr (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5723,7 +5723,7 @@
       "title": "Kafka Broker Config: identity (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5738,7 +5738,7 @@
       "title": "Kafka Broker Config: images (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5753,7 +5753,7 @@
       "title": "Kafka Broker Config: ingest (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5768,7 +5768,7 @@
       "title": "Kafka Broker Config: inventory (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5783,7 +5783,7 @@
       "title": "Kafka Broker Config: invoice (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5798,7 +5798,7 @@
       "title": "Kafka Broker Config: jobs (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5813,7 +5813,7 @@
       "title": "Kafka Broker Config: kiosk (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5828,7 +5828,7 @@
       "title": "Kafka Broker Config: ledger (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5843,7 +5843,7 @@
       "title": "Kafka Broker Config: legal (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5858,7 +5858,7 @@
       "title": "Kafka Broker Config: links (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5873,7 +5873,7 @@
       "title": "Kafka Broker Config: loyalty (kafka)",
       "domain": "Kafka & RabbitMQ",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5888,7 +5888,7 @@
       "title": "Elasticsearch Config: accounts (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5903,7 +5903,7 @@
       "title": "Elasticsearch Config: admin (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5918,7 +5918,7 @@
       "title": "Elasticsearch Config: analytics (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5933,7 +5933,7 @@
       "title": "Elasticsearch Config: api (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5948,7 +5948,7 @@
       "title": "Elasticsearch Config: assets (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5963,7 +5963,7 @@
       "title": "Elasticsearch Config: audit (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5978,7 +5978,7 @@
       "title": "Elasticsearch Config: auth (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -5993,7 +5993,7 @@
       "title": "Elasticsearch Config: billing (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6008,7 +6008,7 @@
       "title": "Elasticsearch Config: blog (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6023,7 +6023,7 @@
       "title": "Elasticsearch Config: booking (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6038,7 +6038,7 @@
       "title": "Elasticsearch Config: cart (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6053,7 +6053,7 @@
       "title": "Elasticsearch Config: catalog (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6068,7 +6068,7 @@
       "title": "Elasticsearch Config: cdn (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6083,7 +6083,7 @@
       "title": "Elasticsearch Config: chat (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6098,7 +6098,7 @@
       "title": "Elasticsearch Config: checkout (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6113,7 +6113,7 @@
       "title": "Elasticsearch Config: cms (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6128,7 +6128,7 @@
       "title": "Elasticsearch Config: config (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6143,7 +6143,7 @@
       "title": "Elasticsearch Config: crm (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6158,7 +6158,7 @@
       "title": "Elasticsearch Config: dashboard (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6173,7 +6173,7 @@
       "title": "Elasticsearch Config: data (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6188,7 +6188,7 @@
       "title": "Elasticsearch Config: docs (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6203,7 +6203,7 @@
       "title": "Elasticsearch Config: downloads (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6218,7 +6218,7 @@
       "title": "Elasticsearch Config: email (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6233,7 +6233,7 @@
       "title": "Elasticsearch Config: erp (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6248,7 +6248,7 @@
       "title": "Elasticsearch Config: events (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6263,7 +6263,7 @@
       "title": "Elasticsearch Config: export (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6278,7 +6278,7 @@
       "title": "Elasticsearch Config: feed (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6293,7 +6293,7 @@
       "title": "Elasticsearch Config: files (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6308,7 +6308,7 @@
       "title": "Elasticsearch Config: finance (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6323,7 +6323,7 @@
       "title": "Elasticsearch Config: flags (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6338,7 +6338,7 @@
       "title": "Elasticsearch Config: forms (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6353,7 +6353,7 @@
       "title": "Elasticsearch Config: forum (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6368,7 +6368,7 @@
       "title": "Elasticsearch Config: fraud (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6383,7 +6383,7 @@
       "title": "Elasticsearch Config: gateway (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6398,7 +6398,7 @@
       "title": "Elasticsearch Config: geo (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6413,7 +6413,7 @@
       "title": "Elasticsearch Config: graphql (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6428,7 +6428,7 @@
       "title": "Elasticsearch Config: grpc (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6443,7 +6443,7 @@
       "title": "Elasticsearch Config: helpdesk (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6458,7 +6458,7 @@
       "title": "Elasticsearch Config: hr (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6473,7 +6473,7 @@
       "title": "Elasticsearch Config: identity (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6488,7 +6488,7 @@
       "title": "Elasticsearch Config: images (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6503,7 +6503,7 @@
       "title": "Elasticsearch Config: ingest (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6518,7 +6518,7 @@
       "title": "Elasticsearch Config: inventory (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6533,7 +6533,7 @@
       "title": "Elasticsearch Config: invoice (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6548,7 +6548,7 @@
       "title": "Elasticsearch Config: jobs (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6563,7 +6563,7 @@
       "title": "Elasticsearch Config: kiosk (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6578,7 +6578,7 @@
       "title": "Elasticsearch Config: ledger (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6593,7 +6593,7 @@
       "title": "Elasticsearch Config: legal (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6608,7 +6608,7 @@
       "title": "Elasticsearch Config: links (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {
@@ -6623,7 +6623,7 @@
       "title": "Elasticsearch Config: loyalty (elastic)",
       "domain": "Search & MongoDB",
       "difficulty": "core",
-      "weight": 9,
+      "weight": 11,
       "targetSeconds": 180,
       "docs": [
         {

@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/mesh/istio/vs-gw.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify vs-gw.yaml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'gw\\.svc\\.cluster\\.local' '/opt/mesh/istio/vs-gw.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

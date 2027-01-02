@@ -31,5 +31,14 @@
     "path": "/etc/uwsgi/apps-available/export.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify export.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8686' '/etc/uwsgi/apps-available/export.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

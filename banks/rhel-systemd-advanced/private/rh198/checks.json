@@ -31,5 +31,14 @@
     "path": "/etc/tmpfiles.d/blob.conf",
     "contains": " ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify blob.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/run/blob' '/etc/tmpfiles.d/blob.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

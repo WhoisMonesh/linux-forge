@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/logscan/frost.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify frost.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'grep[[:space:]]+\\-i[[:space:]]+error[[:space:]]+/var/log/syslog' '/opt/scripts/logscan/frost.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

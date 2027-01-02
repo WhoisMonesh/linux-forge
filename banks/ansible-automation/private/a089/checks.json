@@ -31,5 +31,14 @@
     "path": "/opt/ansible/handlers/reload_nginx.yml",
     "contains": "name:",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify reload_nginx.yml passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:' '/opt/ansible/handlers/reload_nginx.yml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

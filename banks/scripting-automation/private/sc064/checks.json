@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/backup/delta.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify delta.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tar[[:space:]]+\\-czf[[:space:]]+/var/backups/delta\\.tar\\.gz[[:space:]]+/etc' '/opt/scripts/backup/delta.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

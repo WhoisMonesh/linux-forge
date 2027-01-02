@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/usr/local/bin/http-probe.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify http-probe.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'curl[[:space:]]+\\-sf' '/usr/local/bin/http-probe.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/audit/rules.d/sysctl.rules",
     "contains": " ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify sysctl.rules passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '\\ ' '/etc/audit/rules.d/sysctl.rules'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

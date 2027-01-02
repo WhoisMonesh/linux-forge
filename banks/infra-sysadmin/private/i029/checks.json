@@ -31,5 +31,14 @@
     "path": "/etc/fstab.d/mount-09.conf",
     "contains": "defaults",
     "minLines": 2
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify mount-09.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/mnt/store\\-09' '/etc/fstab.d/mount-09.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

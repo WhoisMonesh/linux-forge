@@ -31,5 +31,14 @@
     "path": "/etc/keepalived/conf.d/comet.conf",
     "contains": " ",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify comet.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '10\\.60\\.18\\.254' '/etc/keepalived/conf.d/comet.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

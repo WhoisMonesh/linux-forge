@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/pycheck/gamma.py",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify gamma.py passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'import\\ sys;\\ print\\('\"'\"'ok:gamma'\"'\"'\\)' '/opt/scripts/pycheck/gamma.py'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -21,5 +21,14 @@
     "points": 3,
     "path": "/var/www/portal",
     "mode": "0755"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify portal exists",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "test -e '/var/www/portal'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

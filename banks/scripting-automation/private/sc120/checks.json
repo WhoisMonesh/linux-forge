@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/backup/peak.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify peak.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tar[[:space:]]+\\-czf[[:space:]]+/var/backups/peak\\.tar\\.gz[[:space:]]+/etc' '/opt/scripts/backup/peak.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

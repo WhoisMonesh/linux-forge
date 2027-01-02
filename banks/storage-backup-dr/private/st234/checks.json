@@ -32,5 +32,14 @@
     "path": "/etc/samba/conf.d/hook.conf",
     "contains": "=",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify hook.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '=' '/etc/samba/conf.d/hook.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

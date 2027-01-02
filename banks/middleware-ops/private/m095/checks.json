@@ -31,5 +31,14 @@
     "path": "/etc/cron.d/standup-digest",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify standup-digest passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '0\\ 6\\ \\*\\ \\*\\ 1\\-5\\ root\\ /usr/local/bin/standup\\-digest\\.sh' '/etc/cron.d/standup-digest'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

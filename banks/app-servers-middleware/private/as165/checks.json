@@ -31,5 +31,14 @@
     "path": "/etc/uwsgi/apps-available/assets.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify assets.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8665' '/etc/uwsgi/apps-available/assets.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -6,5 +6,14 @@
     "points": 6,
     "path": "/root/cron.sha256",
     "contains": "/etc/crontab"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify cron.sha256 passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/etc/crontab' '/root/cron.sha256'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

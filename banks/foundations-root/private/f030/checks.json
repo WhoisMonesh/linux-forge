@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/storage-op",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify storage-op passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'storage\\-op\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/sbin/lvextend' '/etc/sudoers.d/storage-op'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

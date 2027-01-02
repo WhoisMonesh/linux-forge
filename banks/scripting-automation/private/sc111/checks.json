@@ -37,5 +37,14 @@
     "points": 1,
     "path": "/opt/scripts/backup/nexus.sh",
     "regex": "set\\s+\\-euo\\s+pipefail"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify nexus.sh matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'tar[[:space:]]+\\-czf[[:space:]]+/var/backups/nexus\\.tar\\.gz[[:space:]]+/etc' '/opt/scripts/backup/nexus.sh'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

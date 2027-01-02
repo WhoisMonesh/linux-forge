@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/dns-mgr",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify dns-mgr passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'dns\\-mgr\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/bin/dig' '/etc/sudoers.d/dns-mgr'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

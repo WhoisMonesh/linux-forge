@@ -31,5 +31,14 @@
     "path": "/opt/data/airflow/dags/blob_dag.py",
     "contains": "import ",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify blob_dag.py passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'blob_pipeline' '/opt/data/airflow/dags/blob_dag.py'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

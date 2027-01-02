@@ -31,5 +31,14 @@
     "path": "/etc/uwsgi/apps-available/files.ini",
     "contains": "=",
     "minLines": 4
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify files.ini passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8688' '/etc/uwsgi/apps-available/files.ini'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/etc/apache2/sites-available/gateway.conf",
     "contains": "</VirtualHost>"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify gateway.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '</VirtualHost>' '/etc/apache2/sites-available/gateway.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

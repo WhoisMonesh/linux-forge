@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/mesh/mtls/pa-cron.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify pa-cron.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'name:[[:space:]]+cron\\-strict' '/opt/mesh/mtls/pa-cron.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

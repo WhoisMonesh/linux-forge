@@ -31,5 +31,14 @@
     "path": "/etc/caddy/sites/billing.caddy",
     "contains": ":",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify billing.caddy passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '8588' '/etc/caddy/sites/billing.caddy'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/idp/backstage/key.yaml",
     "regex": "apiVersion:"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify key.yaml matches spec",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'owner:[[:space:]]+team\\-key' '/opt/idp/backstage/key.yaml'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

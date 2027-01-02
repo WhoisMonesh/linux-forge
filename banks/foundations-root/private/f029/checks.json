@@ -39,5 +39,14 @@
     "path": "/etc/sudoers.d/pkg-updater",
     "contains": "/",
     "minLines": 3
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify pkg-updater passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'pkg\\-updater\\ ALL=\\(ALL\\)\\ NOPASSWD:/usr/bin/apt' '/etc/sudoers.d/pkg-updater'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

@@ -31,5 +31,14 @@
     "path": "/etc/fstab.d/mount-05.conf",
     "contains": "defaults",
     "minLines": 2
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify mount-05.conf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE '/mnt/store\\-05' '/etc/fstab.d/mount-05.conf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

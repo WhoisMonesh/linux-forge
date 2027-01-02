@@ -6,5 +6,14 @@
     "points": 6,
     "path": "/root/incidents/inc-resolv.txt",
     "contains": "DNS Servers"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify inc-resolv.txt passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'DNS\\ Servers' '/root/incidents/inc-resolv.txt'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]

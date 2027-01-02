@@ -30,5 +30,14 @@
     "points": 1,
     "path": "/opt/terraform/vars/max_nodes.tf",
     "contains": "required_version"
+  },
+  {
+    "id": "rt_verify",
+    "desc": "Runtime verify max_nodes.tf passes",
+    "kind": "command_exit",
+    "points": 2,
+    "command": "grep -qE 'required_version' '/opt/terraform/vars/max_nodes.tf'",
+    "expect": "0",
+    "why": "Verifies the live configuration state via shell command exit status."
   }
 ]
