@@ -114,7 +114,7 @@ def main() -> int:
             "level": "beginner",
             "readTime": "2 min",
             "summary": "How to practice all 7,222 labs & 140 MCQs right inside your browser with zero install.",
-            "markdown": "# WASM Nightly (Pure Browser Mode)\n\n- **All 30 tracks & 7,222 tasks** load directly from static JSON + Go WebAssembly (`lf.wasm`).\n- **All 140 MCQs** are graded live in-browser via Go WASM with **Retry Failed · Fresh Names** and `localStorage` Progress history.\n- **All 7,082 hands-on labs** include full incident prompts, hints, `checks.json` criteria, root-cause explanations, and Quick Ref.\n- For the live **root Linux terminal** (`xterm.js`, real Ubuntu 24.04 container, or native Apple `container`), install locally:\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up\n```",
+            "markdown": "# WASM Nightly (Pure Browser Mode)\n\n- **All 30 tracks & 7,222 tasks** load directly from static JSON + Go WebAssembly (`lf.wasm`).\n- **All 140 MCQs** are graded live in-browser via Go WASM with **Retry Failed · Fresh Names** and `localStorage` Progress history.\n- **All 7,082 hands-on labs** include full incident prompts, hints, `checks.json` criteria, root-cause explanations, and Quick Ref.\n- For the live **root Linux terminal** (`xterm.js`, real Ubuntu 24.04 container, or native Apple `container`), install locally:\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash\n```",
         },
         {
             "id": "linux-troubleshooting-playbook",

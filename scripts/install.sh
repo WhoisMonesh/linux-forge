@@ -8,7 +8,6 @@ main() {
   INSTALL_DIR="${LINUX_FORGE_HOME:-$HOME/.linux-forge}"
   BIN_DIR="${LINUX_FORGE_BIN:-$HOME/.local/bin}"
   REF="${LINUX_FORGE_REF:-main}"
-  AUTO_UP="${LINUX_FORGE_AUTO_UP:-0}"
   RUNTIME="${LINUX_FORGE_RUNTIME:-}"
   UNINSTALL=0
   REMOVE_RUNTIME=0
@@ -16,7 +15,6 @@ main() {
 
   for arg in "$@"; do
     case "$arg" in
-      --auto-up) AUTO_UP=1 ;;
       --dry-run) DRY_RUN=1 ;;
       --uninstall) UNINSTALL=1 ;;
       --remove-runtime) REMOVE_RUNTIME=1 ;;
@@ -26,7 +24,6 @@ main() {
         cat <<'USAGE'
 usage: install.sh [options]
   --runtime=sandbox|orbstack|docker|podman|apple-container|skip   Runtime mode (default: sandbox, zero Docker needed)
-  --auto-up                                                Build & start linux-forge immediately after install
   --ref=<branch|tag>                                       Git ref/tag to install (default: main)
   --dry-run                                                Preview actions without modifying the system
   --uninstall                                              Remove linux-forge cleanly
@@ -372,16 +369,6 @@ sys.exit(0 if p(sys.argv[1]) >= p(sys.argv[2]) else 1)' "$1" "$2" 2>/dev/null ||
       } >> "$PROFILE_FILE"
       ok "Added ${BIN_DIR} to ${PROFILE_FILE}"
     fi
-  fi
-
-  if [ "$AUTO_UP" -eq 1 ] && [ "$DRY_RUN" -eq 0 ]; then
-    step "Auto-starting linux-forge (--auto-up) at http://localhost:8091"
-    if [ "$OS" = "Darwin" ]; then
-      (sleep 2 && open "http://localhost:8091") >/dev/null 2>&1 &
-    elif command -v xdg-open >/dev/null 2>&1; then
-      (sleep 2 && xdg-open "http://localhost:8091") >/dev/null 2>&1 &
-    fi
-    exec "$BIN_DIR/linux-forge" up
   fi
 
   printf "\n%bInstallation complete!%b\n\n" "${GREEN}${BOLD}" "${RESET}"

@@ -68,15 +68,15 @@
 
 ### macOS &amp; Linux
 ```bash
-curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up
+curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash
 ```
-*(Flags: `--auto-up`, `--runtime=sandbox|orbstack|docker|podman|apple-container|skip`, `--ref=<tag>`, `--dry-run`, `--uninstall`, `--remove-runtime`)*
+*(Flags: `--runtime=sandbox|orbstack|docker|podman|apple-container|skip`, `--ref=<tag>`, `--dry-run`, `--uninstall`, `--remove-runtime`)*
 
 ### Windows (PowerShell)
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.ps1))) -AutoUp
+irm https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.ps1 | iex
 ```
-*(Flags: `-AutoUp`, `-Runtime sandbox|docker|rancher|podman|skip`, `-Ref <tag>`, `-DryRun`, `-Uninstall`, `-RemoveRuntime`)*
+*(Flags: `-Runtime sandbox|docker|rancher|podman|skip`, `-Ref <tag>`, `-DryRun`, `-Uninstall`, `-RemoveRuntime`)*
 
 ## Complete Cleanup / Uninstall
 

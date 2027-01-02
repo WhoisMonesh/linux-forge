@@ -74,7 +74,7 @@ export async function checkLatestReleaseFallback(): Promise<UpdateStatus | null>
       profile: "release",
       updateAvailable: true,
       canSelfUpdate: false,
-      manualCommand: "curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up",
+      manualCommand: "curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash",
       changelog: [{ sha: data.tag_name, message: data.name || `Release ${data.tag_name}`, date: data.published_at || "" }],
       releaseUrl: data.html_url || "https://github.com/WhoisMonesh/linux-forge/releases/latest",
     };

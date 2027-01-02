@@ -2,7 +2,6 @@
   [string]$Ref = "main",
   [ValidateSet("", "sandbox", "docker", "rancher", "podman", "skip")]
   [string]$Runtime = "",
-  [switch]$AutoUp,
   [switch]$DryRun,
   [switch]$Uninstall,
   [switch]$RemoveRuntime
@@ -255,15 +254,6 @@ if ($userPath -notlike "*$BinDir*") {
     $env:Path = "$env:Path;$BinDir"
   }
   Ok "Added $BinDir to User PATH"
-}
-
-if ($AutoUp -and -not $DryRun) {
-  Step "Auto-starting linux-forge (-AutoUp) at http://localhost:8091"
-  Start-Process "http://localhost:8091"
-  Push-Location $InstallDir
-  & ".\bin\lf-server.exe" -addr :8091
-  Pop-Location
-  exit 0
 }
 
 Write-Host "`nInstallation complete!" -ForegroundColor Green

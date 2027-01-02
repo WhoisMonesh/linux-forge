@@ -79,7 +79,7 @@ jobs:
           ### Recommended Install (zero Gatekeeper warning)
           - **macOS & Linux:**
             \`\`\`bash
-            curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash -s -- --auto-up
+            curl -fsSL https://raw.githubusercontent.com/WhoisMonesh/linux-forge/main/scripts/install.sh | bash
             \`\`\`
           - **Windows (PowerShell):**
             \`\`\`powershell
