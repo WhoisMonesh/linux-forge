@@ -24,14 +24,15 @@ ENV DEBIAN_FRONTEND=noninteractive \
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     sudo openssh-server nginx apache2 haproxy ufw iptables nftables cron rsyslog auditd \
-    acl lvm2 iproute2 dnsutils bind9-utils net-tools curl wget jq vim nano git unzip gnupg \
+    acl lvm2 iproute2 dnsutils bind9 bind9-utils net-tools curl wget jq vim nano git unzip gnupg \
     python3 python3-yaml ansible gawk sed grep findutils coreutils libxml2-utils \
-    openjdk-17-jre-headless postgresql-client redis-tools tmux tree \
+    openjdk-17-jre-headless postgresql postgresql-client redis-server redis-tools \
+    prometheus docker.io tmux tree \
     tar gzip bzip2 xz-utils openssl ca-certificates \
     procps psmisc lsof htop fail2ban rsync strace sysstat \
     && rm -rf /var/lib/apt/lists/*
 
-# Install official Terraform CLI (amd64/arm64 auto-detected, honors LF_CURL_INSECURE=1 fallback)
+# Install official Terraform, kubectl, and Helm CLIs (amd64/arm64 auto-detected, honors LF_CURL_INSECURE=1 fallback)
 RUN ARCH="$(dpkg --print-architecture)" \
     && CURL_FLAGS="-fsSL" \
     && if [ "${LF_CURL_INSECURE}" = "1" ]; then \
@@ -40,7 +41,13 @@ RUN ARCH="$(dpkg --print-architecture)" \
        fi \
     && curl ${CURL_FLAGS} "https://releases.hashicorp.com/terraform/1.10.3/terraform_1.10.3_linux_${ARCH}.zip" -o /tmp/tf.zip \
     && unzip -q /tmp/tf.zip -d /usr/local/bin \
-    && rm -f /tmp/tf.zip
+    && rm -f /tmp/tf.zip \
+    && curl ${CURL_FLAGS} "https://dl.k8s.io/release/v1.32.0/bin/linux/${ARCH}/kubectl" -o /usr/local/bin/kubectl \
+    && chmod +x /usr/local/bin/kubectl \
+    && curl ${CURL_FLAGS} "https://get.helm.sh/helm-v3.17.0-linux-${ARCH}.tar.gz" -o /tmp/helm.tar.gz \
+    && tar -xzf /tmp/helm.tar.gz -C /tmp \
+    && mv "/tmp/linux-${ARCH}/helm" /usr/local/bin/helm \
+    && rm -rf /tmp/helm.tar.gz "/tmp/linux-${ARCH}"
 
 RUN useradd -m -s /bin/bash -G sudo student \
     && echo "student ALL=(ALL) NOPASSWD:ALL" > /etc/sudoers.d/student \
